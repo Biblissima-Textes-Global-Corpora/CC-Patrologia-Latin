@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Excerptum ex litaniis rhythmicis</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">99</biblScope>
+        <biblScope unit="column" from="795C" to="796C"/>
+        <idno type="mlat-text">8643</idno>
+        <idno type="mlat-source">AucInc.ExExLiR</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/3622/8643"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>EX LITANIA I.</head>
+
+<pb ed="PL" n="795C"/>
+<l>Fundavit insuper tria loca pariter</l>
+<l rend="indent">Numero locorum, quo et populorum</l>
+<l> <hi>Werthinam, Helmenstad</hi> monachis fundaverat,</l>
+<l rend="indent">De proprietate vel haereditate,</l>
+<l>Et episcopium dictum monasterium, etc.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>EX LITANIA II.</head>
+<l>Ita ut plurimis studeret discipulis</l>
+<l rend="indent">Omni semper mane lectionem dare.</l> 
+<l>Quos et erudiens ipse et instituens,</l>
+<l rend="indent">Per honestos mores duxit ad honores.</l> 
+<l>De quibus plurimi facti sunt episcopi;</l>
+<l rend="indent">Suus sicut primus frater Hildegrimus:</l>
+<l>Qui in Ecclesia dudum fuit aliqua,</l>
+<l rend="indent">Catalaunensi praesul, sub Rhemensi:</l>
+<l>
+<pb ed="PL" n="796C"/>Ubi dum degeret, et commissa regeret;</l>
+<l rend="indent">Et prosperitatem habuisse fratrem</l>
+<l>Ludgerum cerneret, ut gentes converteret,</l>
+<l rend="indent">Quos de paganismo acquisivit Christo;</l>
+<l>Et ipse monitus nimirum divinitus,</l>
+<l rend="indent">Ad Northuringensem se committit gentem,</l>
+<l>Usus auxilio fratris et hospitio,</l>
+<l rend="indent">Manentis in loco Helmenstad vocato:</l>
+<l>Ubi sanctissima ordinantes semina</l>
+<l rend="indent">Evangeliorum, in Northuringorum</l>
+<l>Jecerunt pectora, donec Dei gratia,</l>
+<l rend="indent">Fecit ibi fructum coelos usque ductum.</l> 
+<l>Est episcopium adhuc testimonium,</l>
+<l rend="indent">Quo incepit sedem Hildegrimus idem,</l>
+<l>Qui quamvis Werthinae sit conditus corpore,</l>
+<l rend="indent">Haluerstadis tamen sit patronus. Amen.</l> 
+
+</div>
+</div></body></text></TEI>

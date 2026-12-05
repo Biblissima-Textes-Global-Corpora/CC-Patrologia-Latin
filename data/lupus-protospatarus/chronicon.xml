@@ -1,0 +1,1702 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Chronicon</title>
+      <author><persName>Lupus Protospatarus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Lupus Protospatarus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">155</biblScope>
+        <biblScope unit="column" from="123" to="144A"/>
+        <idno type="mlat-text">10548</idno>
+        <idno type="mlat-source">LupPro.Chroni31</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2071/5512/10548"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>ADMONITIO.</head>
+<p>Cycli decennovennales in Ecclesia Barensi adnotationibus aucti compluribus opusculis inde derivatis
+originem dederunt. Habemus enim Annales Barenses, quos ex codice 1) Vaticano inter Urbinates n. 983
+signato et circa annum 1490 scripto ope Nicolai Aloysiae descriptos Muratorius Antiquitatum, t. I sub titulo
+Chronici Barensis primus evulgavit, nosque jam opere V. Cl.  D. Heyse Ph. doctoris cum codice
+collatos multo emendatiores sistimus. Qua in re usi sumus praeterea 2) C. regio Matritensi V. 83, membranaceo,
+saec. XV, qui magnam Annalium nostrorum partem Chronico Lupi Protospatarii illatum in linguam
+Italam convertit, atque ex codice vetustiore, Urbinatis fonte, derivatus est; qui quo fato Matritum
+pervenerit si nescitur, id saltem constat eum antea in Italia descriptum fuisse, prout in codice Lupi apud
+ducem Andriae olim asservato factum videtur. Complures etiam notitiae in 3) Chronicon quod sub ignoti
+Barensis nomine a Peregrinio primum editum est emanarunt.--Ultimam Annalium partem circa annos
+1040-1043 adjectam fuisse, facile credas.</p>
+<p>Annalibus Barensibus usus est etiam auctor Chronici quod sub Lupi Barensis Protospatae nomine inde
+a saeculo XVII laudatur. Ediderat id Antonius Caracciolus in Chronologis quatuor Neapoli a. 1626 evulgatis,
+p. 93, ex apographo codicis Urbinatis male confecto, adhibita versione Itala ducis Andriae; cujus editionem
+Muratorius, Burmannus, Carusius et Pratillus repetiverunt. Auctor quisquis fuerit--nam
+Lupi nomen codicum nullus profitetur--patria Barensis, cyclis antiquis et Annalibus supra laudatis
+usus, exeunte saeculo XI, fortasse annis 1082-1090, scripsisse videtur, nisi etiam annorum 1091-1102
+historiam ei potius quam continuatori cuidam Materensi attribuas. Fontibus aut minus accuratis usus aut
+bonis abusus est, siquidem e. g. Ottonis I victoriam de Ungris anno 945, Ottonis II pugnam cum Sarracenis
+anno 981, Ottonis III obitum anno 1000 tribuit, loco Heinrici III Cononem, pro Wilhelmo I Conquestore
+Robertum scribit. Annum nonnunquam cum Salernitanis ab Incarnatione Domini d. 25 Martii
+inchoat.</p>
+<p>Novam operis recensionem subsidiis compluribus in rem nostram collatis instituere licuit, quorum primum
+locum obtinet.</p>
+<p>1) C. Vaticanus inter Urbinates n. 983, supra laudatus, circa a. 1490 exaratus, quem in usus nostros
+cum editis contulit cl. Heyse Ph. D.. Ad quem proxime accedit versio Itala sive</p>
+<p>1ª) C. Matritensis V. 83, membr., saec. XV, a beatae memoriae F. Heinrico Knust Hannoverano, sodali
+nostro nuper heu! praematuro fato exstincto, exscriptus, quem ex Annalibus Barensibus interpolatum
+supra monui. Versionis auctor textum nonnunquam male intellectum in universum tamen bene expressit,
+Inscribitur ita: INCOMINCIA IL LIBRO DE LI ANNALI DE LI GESTI FACTI IN ITALIA AB ANNO DOMINI VI<hi rend="superscript">c</hi>
+            <hi rend="superscript">m</hi>º IN FINE
+AD M<hi rend="superscript">m</hi>º C<hi rend="superscript">m</hi>º H<hi rend="superscript">d</hi>º.</p>
+<p>2) C. Regius Parisiensis n. 6061, chart., in-8<hi rend="superscript">v</hi>º, saec. XVI ineuntis, in compluribus quidem cum codice
+Urbinate consentit, in aliis tamen una cum reliquis ab isto recedit. Contulit eum cum editis Bethmannus
+noster</p>
+<p>3) C. Musei Burbonici Neapolitanus, chart., in-4º, saec. XVI vel XVII ineuntis, V. F. 52 signatus, cujus
+in Annalibus nostris t. V, p. 157, mentionem feci, jam anno 1822 a memetipso cum editis collatus, in
+universum cum superioribus consentit; et cum iis a corrupto.</p>
+<p>4) Editorum textu recedit, cujus singula vitia repetere nefas duxi, cum omnibus facile ad manus sit.
+Adjeci lectiones paucas.</p>
+<p>5) et 5<hi rend="superscript">b</hi>). Chronici sub nomine ignoti Barensis supra laudati, cujus auctor nostrum ante oculos habuit,
+sed multa addidit, quae utpote a re nostra aliena et librariorum incuria vitiata omittenda statui.</p>
+<p>
+            <pb ed="PL" n="123"/>Chronicon breve Northmannicum annorum 1041-1085 a Muratorio in SS. t. V, p. 278-279 editum,
+maximam partem ex Lupi Annalibus fluxit.
+</p>
+        </div>
+      <div type="textpart" n="2">
+        <head>ANNALES BARENSES.</head>
+
+<pb ed="PL" n="123A"/>
+<p>Anno 605 obitus sancti Gregorii papae. Focas regnavit
+annis 8.</p>
+<div type="textpart" n="1">
+          <head>782.</head>
+          <p>
+ Hoc anno Carolus rex celebravit sanctum
+pascha in Roma, et baptizatus est Pipinus, filius
+ejus, ab Adriano papa.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>902.</head>
+          <p>
+ Hoc anno descendit Habraam rex Saracenorum
+in Calabriam, et mortuus est in Cosentia in
+ecclesia sancti Pacratii.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>925.</head>
+          <p>
+ Hoc anno Orie capta est a gente Saracenorum
+mense Julio, et obitus Eusebii in Clauso.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>928.</head>
+          <p>
+ Hoc anno comprendit Michael, rex Sclavorum,
+civitatem Sipontum mense Julio, die sanctae
+Felicitatis, secunda feria, indictione 15 <note>( <hi>an.</hi> 
+926, Jul. 10)</note>.
+<pb ed="PL" n="123B"/>
+</p>
+        </div>
+<div type="textpart" n="5">
+          <head>929. </head>
+          <p>
+Hoc anno Tarentum captum est a gente
+Saracenorum mense Augusti, in solemnitate sanctae
+Mariae <note>( <hi>Aug.</hi> 15)</note>.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>949.</head>
+          <p>
+ Hoc anno intraverunt Hungari in Italiam,
+et venerunt usque ad Idrontum, et fuit interitus
+[boum]. Et Placipodi obsedit Cupersanum.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>979.</head>
+          <p>
+ Hic inchoatum est monasterium Barense
+sancti Benedicti a domino Iheronymo, venerabili
+abbate.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>981.</head>
+          <p>
+ Hoc anno fecerunt bellum Sipontini et Asculenses
+in Vado Somilo.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>996.</head>
+          <p>
+ Hoc anno obsessa est Materies tribus
+mensibus currentibus ab iniqua gente Saracenorum;
+et in quarto mense, id est Decembri, per vim
+inde eam comprehenderunt; in qua quaedam femina
+<pb ed="PL" n="123C"/>
+filium suum comedit.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>1003.</head>
+          <p>
+ Hoc anno obsessa est civitas Bari a Saphi
+apostata atque caiti, et perseveravit ipsa obsidio
+a mense Maio usque ad 10 Kal. Octobr. Et liberata
+est per Petrum, ducem Venetiarum, bonae
+memoriae.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>1011.</head>
+          <p>
+ Hoc anno rebellavit Longobardia cum
+<pb ed="PL" n="125A"/>
+Mele ad ipsum Curcua mense Maio, 9 die intrante.
+Et fecerunt bellum in Betete, ubi multi
+Barenses ceciderunt. Et Ismael fecit bellum in
+Monte Peluso cum ipsis Graecis, et cecidit illic Pasiano.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>1013.</head>
+          <p>
+ Hoc anno obsessa est Bari a catepano
+Basilio cognomento Sardonti, undecimo die astante
+mense Aprilis, et completis diebus sexaginta unum
+fecit pacem cum ipsis, et ipse intravit castellum
+Bari, ubi sedes est nunc Graecorum magnatum.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>1021.</head>
+          <p>
+ Hic fecit proelium Basilius Vulcano cum
+Francis, et vicit illos in civitate Canni.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>1027.</head>
+          <p>
+ Hoc anno descendit Ispo chitoniti in
+Italiam cum exercitu magno, id est Russorum,
+<pb ed="PL" n="125B"/>
+Guandalorum, Turcorum, Burgarorum, Vlachorum,
+Macedonum aliorumque, ut caperet Siciliam. Et
+Regium restaurata est a Vulcano catepano. Sed peccatis
+praepedientibus, mortuus in secundo anno
+Basilius imperator; qui omnes frustra reversi
+sunt.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>1035.</head>
+          <p>
+ Hic in epiphania Domini obiit Bisantius
+episcopus, qui fuit piissimus pater orfanorum, et
+fundator sanctae ecclesiae Barensis, et cunctae urbis
+custos ac defensor, atque terribilis et sine metu
+contra omnes Graecos. Et electus est in ipso episcopatu
+ab omni populo Romualt prothospatarius. Et
+in mense Aprilis vocavit eum ad se imperator in
+exilium; et quinto Idus intrante Augusto electus est
+Nicolaus.
+<pb ed="PL" n="125C"/>
+</p>
+        </div>
+<div type="textpart" n="16">
+          <head>1040. </head>
+          <p>
+Hic nono die intrante Januarii obiit Nichiforus,
+qui et Dulchiano, catepanus in civitate Ascolo.
+Et quinto die intrante mense Maii occisus est Michael
+Criti, qui vocatur Kirosfacti, sub castello
+Mutulae ab ipsis conteratis . Et septimo die
+astante venerunt omnes in civitate Bari cum Argiro,
+filio Meli. Tunc ipse Argiro sauciavit Musondo, qui
+erat primus inter eos, et ligatis manibus, misit eum
+in carcere cum Johanne Stonense. Et omnes conterati
+dispersi sunt.
+</p>
+        </div>
+<div type="textpart" n="17">
+          <head>1041. </head>
+<p>
+            <pb ed="PL" n="127A"/>Hic venit a Sicilia in Lombardia Michael
+protospatarius et catepanus, qui et Dulkiano junior.
+Mense Novembri intravit in Bari; qui et jussit in
+patibulo furcae appendi quatuor homines super
+murum Bottontinum. Mense Martio decimo septimo
+intrante factum est proelium Normannorum et Graecorum
+juxta fluvium Dulibentis . Et ceciderunt
+ibi multi Russi et Obsequiani . Ipse vero
+Dulkiano cum reliquo exercitu, qui remanserat ex
+ipso proelio, fugam petierunt in Montem Pelosum.
+Deinde collectis mense Maii in unum omnibus Graecis
+apud Montem Majorem juxta fluenta Aufidi, initiatum
+est proelium quarto die intrante, ubi perierunt
+plurimi Natulichi et Obsequiani, Russi,
+<pb ed="PL" n="127B"/>
+Trachici, Calabrici, Longobardi, Capitinates.
+Et Angelus presbyter episcopus Trojanus atque Stephanus
+Acherontinus episcopus ibi interfecti sunt.
+Nam nempe, ut dictum est ab omnibus qui haec noverunt,
+aut plures quam duo milia Normandi
+fuerunt, Graeci vero decem et octo milia, exceptis
+servitoribus. Hinc rediens Michael confusus cum
+paucis, relictis semivivis pro pavore Normannorum
+sevientium, scripsit ad Siciliam, et venerunt ipsi
+miseri Macedones et Paulikani et Calabrenses; et
+collectis insimul cum reliquis in catuna Montis
+Pilosi, tunc descendit catepanus filius Budiano
+in Apuliam; Michael rediit ad Siciliam, jubente imperatore,
+unde venerat.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>1042.</head>
+          <p>
+ Hoc anno tertia die intrante mense Septembri
+<pb ed="PL" n="127C"/>
+Graecorum exercitus descenderunt ex Monte Piloso,
+et Normanni ex castello Siricolo; inter duos
+montes inierunt conflictum maximum, in quo omnes
+miseri Macedones ceciderunt, et pauci de reliquo
+remanserunt exercitu. Ibi quippe Bugiano vivus captus,
+et portatus est per totam Apuliam usque Beneventi
+patriam. Nam, ut aiunt veraciter qui in ipso
+bello inventi sunt, Normanni septingenti, et Graeci
+decem milia fuerunt. Postmodum peracto bello tertio
+jam dicto, inierunt pactum cum ipsis Franchis Materienses
+<pb ed="PL" n="129A"/>
+et Barenses, dum non esset qui ex ipsorum
+manibus eos eriperet. Deinde mense Februarii
+Normanni et cives Barisani elegerunt Argiro, qui et
+Meli, principem et seniorem sibi. Mense Aprilis descendit
+Manichi in Tarentum, qui et magister, et
+coadunavit omnem exercitum Graecorum, et fecit
+suda in loco qui dicitur Tara. Tunc scripsit Argiri
+in Aversam ad ipsos Normandos et in Melfiam,
+et omnes venientes quasi septem milia in Mutulam.
+Tunc ipse iniquus Manichi una cum cuncto
+agmine hostium pavore nimio exterriti, nocte fugientes
+reclusi sunt in Tarentum. At ipsi Normanni cum
+starent ante portam terraneam, quaerentes pugnam,
+et minime esset qui eis percunctaret, depraedaverunt
+<pb ed="PL" n="129B"/>
+totam terram Oriae, et sic reversi sunt ad sua.
+Mense quidem Julio miseri Juvenatienses, peracto
+foedere cum ipsis Graecis manentibus in Trane,
+ipse princeps Argiro circumdedit eandem miseram
+Juvenatiam cum Normannis et Barensibus;
+et eo flebilis tertia die suae obsessionis per vim
+capta est et expoliata omni suppellectili; et Graeci
+nec non interfecti in eadem sunt. Populum vero ipse
+princeps virorum ac mulierum multa praece liberavit
+ex Normannorum manibus. Postea vero dum
+Tranenses non acquiescerent Baresanis malum ingerere,
+ultima hebdomada mensis Junii ipse princeps
+cum Normannis et Barensibus obsederunt
+eam triginta sex diebus. Quam proellis vel aliis
+calamitatibus angustiavit eandem fortiter. Nam talem
+<pb ed="PL" n="129C"/>
+turrem ex strue lignorum ibidem componere
+fecit, qualis humanis oculis nusquam visa est modernis
+temporibus. Sed ipse Argiro, susceptis imperialibus
+litteris foederatis et patriciatus an cathepanatus
+ vel vestati honoribus, jussit argumenta
+incendi. Et reversi Bari, ad laudem dedit
+sancto imperatori. Constantino Monomacho cum
+suis concivibus. Hactenus facti talia; nunc ad Maniachi
+impietatem reducam articulum. Igitur remotis,
+ut dixero, Normannis ab ejus finibus, conglobato
+in unum exercitu, mense Junio Maniachi sub
+nocte una ad Materiem civitatem profectus est;
+ubi quantos per segetes et undecumque homines
+capiat, ante coram Materialis oculis plus quam
+<pb ed="PL" n="129D"/>
+ducentum occidi fecit impius. Similiter secunda
+<pb ed="PL" n="131A"/>
+profectione in Monopolim iniquus facere non timuit.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>1043.</head>
+          <p>
+ Hoc anno mense Septembri descendit Tubachi
+prothospatarius et Pardus patricius et Nicolaus
+archiepiscopus Idruntum cum Chrysubulo
+et Simpatia. Tunc ipse iniquus Maniachi pacifica
+fraude eis obviam exiens, statim occidi jussit Pardum
+gladio, et Tubachi retrudi in custodia, quem
+mense Octobris occidi similiter fecit.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="3">
+        <head>LUPUS PROTOSPATARIUS.</head>
+
+<pb ed="PL" n="124A"/>
+<p>A transitu sancti Gregorii papae anni 252, anni
+Domini 855, indictio 3.</p>
+<p>Anno 860 indictione 8. Hoc anno comprehensa
+est civitas Barum ab imperatore.</p>
+<div type="textpart" n="1">
+          <head>861.</head>
+          <p>
+ Mortuus est Michael imperator, et surrexit
+Basilius parakenumenus [filius ejus] et regnavit
+ann. 21 ipse solus, et ann. 9 cum filiis</p>
+        </div>
+<div type="textpart" n="2">
+          <head>866.</head>
+          <p>
+ Intravit Ludovicus imperator Beneventum</p>
+        </div>
+<div type="textpart" n="3">
+          <head>867.</head>
+          <p>
+ Incensa est Matera a Ludovico imperatore,
+et idem Ludovicus imperator intravit civitatem
+Oriae .</p>
+        </div>
+<div type="textpart" n="4">
+          <head>868.</head>
+          <p>
+ Exierunt Agareni a Baro civitate per Francos,
+tertio die intrante mense Februarii; eodemque
+anno comprensus est praedictus Ludovicus in
+<pb ed="PL" n="124B"/>
+Benivento.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>875.</head>
+          <p>
+ Intraverunt Graeci in Baro mense Decembr.,
+die natalis Domini, feria 3 Gregorius
+stratico, qui et Bajulus dicebatur.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>880.</head>
+          <p>
+ Exierunt Agareni de Tarento .</p>
+        </div>
+<div type="textpart" n="7">
+          <head>884.</head>
+          <p>
+ Surrexit Aio princeps mense Octobris.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>885.</head>
+          <p>
+ Mortuus est Basilius imperator, et coeperunt
+regere Leo et Alexander, filii ejus, annis 26
+soli, et cum eo annis 9.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>886.</head>
+          <p>
+ Facta fuit perditio in Baro mense Junii,
+quando princeps fecit proelium cum stratico Trapezi
+  et Graecis.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>890.</head>
+          <p>
+ Obiit Aio princeps, et surrexit Ursus frater
+ejus.
+<pb ed="PL" n="124C"/>
+</p>
+        </div>
+<div type="textpart" n="11">
+          <head>891. </head>
+          <p>
+Intraverunt Graeci Beneventum mense
+Octobris, et stratigo Sabbatichi in Siponto mense
+Junii.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>894.</head>
+          <p>
+ Exierunt Graeci de Benevento in mense Aug.
+per Francos.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>900.</head>
+          <p>
+ Descendit Melisiano stratigo in Apulia.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>901.</head>
+          <p>
+ Descendit Abrami rex Sarracenorum in Calabriam,
+<pb ed="PL" n="126A"/>
+et ivit Cosentiam civitatem, et percussus
+est ictu fulguris.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>912.</head>
+          <p>
+ Complentur ab obitu sancti Martini 500
+anni.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>913.</head>
+          <p>
+ Coronatus est Constantinus imperator, filius
+praefati Leonis, qui regnavit ann. 47.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>916.</head>
+          <p>
+ Exierunt Agareni a Garaliano, et sunt
+anni 350 quo intraverunt Langobardi in Italiam sub
+Alboin rege eorum.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>919.</head>
+          <p>
+ Explentur octoginta anni, ex quo Agareni
+introierunt in Italiam.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>920.</head>
+          <p>
+ Introierunt Hungari, id est Hunni, in Italiam
+mense Februarii.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>921.</head>
+          <p>
+ Interiit Ursileo stratigo in proelio de Asculo
+<pb ed="PL" n="126B"/>
+mense Aprilis, et apprehendit Nadulfus Apuleo
+ .</p>
+        </div>
+<div type="textpart" n="21">
+          <head>924.</head>
+          <p>
+ Capta est Oria a Sarracenis mense Julii, et
+interfecerunt cunctos mares, reliquos vero duxerunt
+in Africam, eos venundantes.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>926.</head>
+          <p>
+ Comprehendit Michael Sclabus Sipontum
+mense Julii.</p>
+        </div>
+<div type="textpart" n="23">
+          <head>927.</head>
+          <p>
+ Fuit excidium Tarenti patratum, et perempti
+sunt omnes viriliter pugnando; reliqui vero
+deportati sunt in Africam. Factum est in mense
+Augusti in festivitate sanctae Mariae.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>929.</head>
+          <p>
+ Nandolfus et Guaimari principes intraverunt
+in Apuliam.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>936.</head>
+          <p>
+ Venerunt Hungari in Capuam.
+<pb ed="PL" n="126C"/>
+</p>
+        </div>
+<div type="textpart" n="26">
+          <head>939. </head>
+          <p>
+Obscuratus est sol et apparuerunt stellae
+mense Julii adstante tertia die, feria 3, hora 3,
+luna 29.</p>
+        </div>
+<div type="textpart" n="27">
+          <head>940.</head>
+          <p>
+ Intraverunt Hungari in Italiam mense Aprilis.
+Et in ipso anno factum est proelium in Matera
+a Graecis cum Langobardis cum stratigo Imogalapto
+ . Et necavit Pao in mari.</p>
+        </div>
+<div type="textpart" n="28">
+          <head>942.</head>
+          <p>
+ Obiit Nandolfus princeps decima die
+astante mensis Aprilis.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>945.</head>
+          <p>
+ Ceciderunt Romanus  et Ubo
+<pb ed="PL" n="128A"/>
+mense Decembri, et perierunt Ungari a rege Ottone
+ .</p>
+        </div>
+<div type="textpart" n="30">
+          <head>946.</head>
+          <p>
+ Factum est homicidium in Baro mense Decembris.</p>
+        </div>
+<div type="textpart" n="31">
+          <head>947.</head>
+          <p>
+ Introierunt Ungari in Italiam, et perrexerunt
+usque Idrontum. Et Platopodi obsedit civitatem
+Cupersani. Fuit eodem anno interitus bovum
+per omnem terram.</p>
+        </div>
+<div type="textpart" n="32">
+          <head>950.</head>
+          <p>
+ Obsiderunt Graeci Ascolum.</p>
+        </div>
+<div type="textpart" n="33">
+          <head>951.</head>
+          <p>
+ Malachiano fecit proelium in Calabria cum
+Sarracenis, et cecidit .</p>
+        </div>
+<div type="textpart" n="34">
+          <head>956.</head>
+          <p>
+ Incensi sunt Marantius Clemeri et Excessula
+ in Baro.</p>
+        </div>
+<div type="textpart" n="35">
+          <head>960.</head>
+          <p>
+ Obiit Constantinus imperator, qui regnavit
+<pb ed="PL" n="128B"/>
+ann. 47, et surrexit Romanus, filius ejus. Et fuit
+proelium inter Adralistum et Ismael.</p>
+        </div>
+<div type="textpart" n="36">
+          <head>961.</head>
+          <p>
+ Insula Cretes comprensa est a Graecis sub
+Romano Mense Martii, et Trabomen capta
+est a Sarracenis, et obscuratus est sol.</p>
+        </div>
+<div type="textpart" n="37">
+          <head>963.</head>
+          <p>
+ Obiit Romano imperator, et elevatus est Nichiphorus,
+qui regnavit ann. 7; et Otto rex intravit
+Romam, et obscuratus est sol.</p>
+        </div>
+<div type="textpart" n="38">
+          <head>965.</head>
+          <p>
+ Introivit Manuyli patritius in Siciliam, et
+mortuus est ibi.</p>
+        </div>
+<div type="textpart" n="39">
+          <head>966.</head>
+          <p>
+ Introivit Nichoforus magister in civitatem
+Bari, et sunt anni 400 ex quo intraverunt Langobardi
+ in Italiam.</p>
+        </div>
+<div type="textpart" n="40">
+          <head>967.</head>
+          <p>
+ Descendit Otto rex et senex, pater Ottonis regis,
+qui pugnavit cum Bulchassino rege Sarracenorum
+<pb ed="PL" n="128C"/>
+et interfecit eum.</p>
+        </div>
+<div type="textpart" n="41">
+          <head>969.</head>
+          <p>
+ Introivit Otto rex in Apuliam mense Martii,
+et obsedit civitatem Bari, et in alio anno intravit
+in Calabriam mense Octobris; et sol obscuratus est
+in mense Decembris.</p>
+        </div>
+<div type="textpart" n="42">
+          <head>970.</head>
+          <p>
+ Occidit Simischi Nichiforum imperatorem,
+et elevatus est ille.</p>
+        </div>
+<div type="textpart" n="43">
+          <head>972.</head>
+          <p>
+ Pugnavit Atto, filius Transamundi 
+marcise, cum 40 milibus Sarracenorum. Caytus
+eorum Bucoboli vocabatur; et vicit Atto cum 60
+<pb ed="PL" n="130A"/>
+milibus suis, persequens Agarenos usque Tarentum.</p>
+        </div>
+<div type="textpart" n="44">
+          <head>973.</head>
+          <p>
+ Obiit Passarus prothospatarius</p>
+        </div>
+<div type="textpart" n="45">
+          <head>975.</head>
+          <p>
+ Ismael interfectus est, et Zacharias Botuntum
+ accepit.</p>
+        </div>
+<div type="textpart" n="46">
+          <head>976.</head>
+          <p>
+ Sarraceni obsederunt Gravinam, et obiit
+Simischi imperator, qui et Joannes, et coeperunt
+regnare Basilius et Constantinus germani.</p>
+        </div>
+<div type="textpart" n="47">
+          <head>977.</head>
+          <p>
+ Incenderunt Agareni civitatem Oriae, et
+cunctum vulgus in Siciliam deduxerunt.</p>
+        </div>
+<div type="textpart" n="48">
+          <head>978.</head>
+          <p>
+ Mortuus est Joannes episcopus, et surrexit
+Pao archiepiscopus indict. 6.</p>
+        </div>
+<div type="textpart" n="49">
+          <head>979.</head>
+          <p>
+ Occidit Porfirius prothospatarius Andream
+episcopum Oretanum in mense Augusti.
+<pb ed="PL" n="130B"/>
+</p>
+        </div>
+<div type="textpart" n="50">
+          <head>981. </head>
+          <p>
+Fecit proelium Otto rex cum Sarracenis in
+Calabria in civitate Columnae, et mortui sunt ibi
+50 milia paganorum cum rege eorum, nomine
+Bullicassinus.</p>
+        </div>
+<div type="textpart" n="51">
+          <head>982.</head>
+          <p>
+ Tradita est Barus in manu Calochiri patritii,
+qui et Dalfina, a duobus fratribus Sergio et Theophilacto
+mense Junii 11 die. Et Otto rex obiit
+Romae.</p>
+        </div>
+<div type="textpart" n="52">
+          <head>983.</head>
+          <p>
+ Comprehendit praedictus Dalfina patritius
+civitatem Asculum mense Decembris.</p>
+        </div>
+<div type="textpart" n="53">
+          <head>985.</head>
+          <p>
+ Descendit Romanus patritius cum filio suo
+in Apuliam.</p>
+        </div>
+<div type="textpart" n="54">
+          <head>986.</head>
+          <p>
+ Sarraceni comprehenderunt sanctam Chiriachi
+ civitatem, et dissipaverunt Calabriam
+<pb ed="PL" n="130C"/>
+.</p>
+        </div>
+<div type="textpart" n="55">
+          <head>987.</head>
+          <p>
+ Occisus est Sergius prothospatarius a Barensibus
+mense Februarii quintodecimo die. Et
+in ipso anno mortuus est Andralistus a Nicolao
+Criti mense Augusti die 15, et obscuratus est
+sol.</p>
+        </div>
+<div type="textpart" n="56">
+          <head>988.</head>
+          <p>
+ Sarraceni depopulaverunt vicos Barenses,
+et viros ac mulieres in Siciliam captivos
+duxerunt.</p>
+        </div>
+<div type="textpart" n="57">
+          <head>989.</head>
+          <p>
+ Descendit Joannes patritius, qui et Ammiropolus,
+et occidit Leonem Cannatum et Nicolaum
+Critis et Porfirium.</p>
+        </div>
+<div type="textpart" n="58">
+          <head>990.</head>
+          <p>
+ Occisus est Bubali et Petrus exubitus
+ mense Martii.
+<pb ed="PL" n="130D"/>
+</p>
+        </div>
+<div type="textpart" n="59">
+          <head>991. </head>
+          <p>
+Fecit bellum Atto comes cum Sarracenis
+<pb ed="PL" n="132A"/>
+in Tarento, et ibi cecidit ille cum multis Barensibus.</p>
+        </div>
+<div type="textpart" n="60">
+          <head>992.</head>
+          <p>
+ Facta est fames magna per omnem Italiam
+.</p>
+        </div>
+<div type="textpart" n="61">
+          <head>993.</head>
+          <p>
+ Defunctus est Pao archiepiscopus, et Chrysostomus
+elevatus est.</p>
+        </div>
+<div type="textpart" n="62">
+          <head>994.</head>
+          <p>
+ Obsessa est Matera a gente Sarracenorum
+tribus mensibus, et in quarto mense comprehensa
+est ab eis.</p>
+        </div>
+<div type="textpart" n="63">
+          <head>997.</head>
+          <p>
+ Occisus est marco Theodorus exubitus
+<pb ed="PL" n="131"/>
+in civitate Oriae a Smaragdo et Petro germanis.</p>
+        </div>
+<div type="textpart" n="64">
+          <head>998.</head>
+          <p>
+ Venit Busitu caitus cum Smaragdo praefato in Barum mense Octobris, et praefatus Smaragdus
+eques intravit Barum per vim a porta occidentali, et exiit iterum; tunc Busitu cognita fraude
+discessit.</p>
+        </div>
+<div type="textpart" n="65">
+          <head>999.</head>
+          <p>
+ Descendit Trachamoti catepanus, qui et Gregorius, et obsedit civitatem Gravinam, et comprehendit
+Theophilactum.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="4">
+        <head>LUPUS PROTOSPATARIUS.</head>
+
+<pb ed="PL" n="131sq"/>
+<p>
+          <pb ed="PL" n="131B"/>Anno 1000. ab incarnatione Domini indict. 13.
+captus est praedictus Smaragdus a Trachamoti
+mense Julii 11. die, et in ipso anno obiit rex Otto
+in Roma.</p>
+<div type="textpart" n="1">
+          <head>1002.</head>
+          <p>
+ Obsedit Sapi caytus Barum astante Maio 2.
+die usque ad sanctum Lucam mense Octobris;
+tuncque liberata est per Petrum ducem Venetorum.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>1003.</head>
+          <p>
+ Obsederunt Sarraceni Montem Caveosum
+mense Martii.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>1005.</head>
+          <p>
+ Rediit Durachium in manus imperatoris
+per Theodorum.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>1006.</head>
+          <p>
+ Descendit Siphea catepanus mense
+Julii.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>1007.</head>
+          <p>
+ Defunctus est praefatus catepanus in civitate
+<pb ed="PL" n="131C"/>
+Bari.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>1008.</head>
+          <p>
+ Descendit Curcua patritius in mense
+Maii.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>1009.</head>
+          <p>
+ Cecidit maxima nix, ex qua siccaverunt
+arbores olivae, et pisces et volatilia mortua sunt.
+Et in mense Maii incepta est rebellio, et in mense
+Augusti comprehenderunt Sarraceni civitatem
+Cosentiae rupto foedere nomine cayti Sati.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>1010.</head>
+          <p>
+ Obiit Curcua, et descendit Basilius catepanus
+Marsedonici mense Martii; et Sillictus
+incendit ipsos homines in civitate Trani.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>1014.</head>
+          <p>
+ Venit Henricus imperator Romam mense
+Februarii, et Cassanum incensum in mense Augusti.
+<pb ed="PL" n="132B"/>
+</p>
+        </div>
+<div type="textpart" n="10">
+          <head>1015. </head>
+          <p>
+Apparuit stella cometae mense Februarii,
+et Samuel rex obiit, et regnavit filius ejus.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>1016.</head>
+          <p>
+ Occisus est ipse filius praefati Samuelis
+a suo consobrino, filio Aronis, et regnavit ipse. Et
+civitas Salerni obsessa est a Sarracenis per mare et
+per terram.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>1017.</head>
+          <p>
+ Obiit in Butruntio Marsedonici catepanus,
+et in mense Novembrio interfectus est Leo,
+frater Argiro. Et in hoc anno descendit Turnichi
+catepani mense Maii. Et fecit proelium cum Mele
+et Normannis Leo Patiano exubitus. Iterum in mense
+Junii 22. die proelium fecit praefatus Turnichi
+catepani, et vicit Melem et Normannos, et mortuus
+est Patiano ibi; Condoleo descendit in ipso
+anno.
+<pb ed="PL" n="132C"/>
+</p>
+        </div>
+<div type="textpart" n="13">
+          <head>1018. </head>
+          <p>
+Descendit Basilius catepanus, qui et Bugianus,
+et Abalanti patricius mense Decembris.
+Et Ligorius Tepoterici fecit proelium in Trane,
+et occisus est ibi Joannatius prothospatarius, et Romoald
+ captus est, et in Constantinopolim deportatus
+est.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>1019.</head>
+          <p>
+ Fecit proelium supradictus Bugiano in
+mense Octobris cum Francis et vicit. Et Mel fugit
+cum aliquantis Francis ad Enerichum imperatorem.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>1020.</head>
+          <p>
+ Descenderunt Sarraceni cum Rayca, et
+obsederunt Bisinianum et apprehenderunt eam; et
+mortuus est ipse admira et Melis dux Apuleae.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>1021.</head>
+          <p>
+ Captus est Dactus et intravit in civitatem
+<pb ed="PL" n="133A"/>
+Bari equitatus in asina 15. mensis Junii.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>1022.</head>
+          <p>
+ Venit Enerich imperator in Beneventum
+mense Martii, et obsedit civitatem Trojorum.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>1023.</head>
+          <p>
+ Venit Rayca cum Jaffari criti in civitate
+Bari in mense Junii, et obsedit eam uno die;
+et amoti exinde comprehenderunt Palagianum 
+oppidum, et fabricatum est castellum Mutulae.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>1024.</head>
+          <p>
+ Factum est signum magnum in episcopatu
+Acherontino sub praesule secundo Stephano Materiensi
+in sancto die paschae: crucifixus magnus
+argenteus concussus est tribus vicibus capite, brachiis
+et pedibus, cunctis hoc aspicientibus. Et in
+hoc anno cecidit nix magna. Et in hoc anno transfretavit
+Bugiano in Chorvatia, et comprehendit
+ipsam Patrocissam uxorem Cismigi, et direxit
+<pb ed="PL" n="133B"/>
+illam Constantinopolim. Et hoc anno mortuus
+est Enerich imperator, et surrexit Conus, nepos
+ejus.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>1028.</head>
+          <p>
+ Descendit Oresti chetoniti in mense
+Aprilis, et tunc obiit Barensis episcopus Joannes,
+et factus est Bisancius archiepiscopus.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>1029.</head>
+          <p>
+ Venit Eustachius cum filiis Basilisco et
+Mandatora, et adduxit honorem catepani ad Christoforum;
+et Orestes praefatus descendit in Constantinopolim
+cum Bugiano. Et hoc anno mortuus Constantinus
+imperator in vigilia sancti Martini, et se
+vivente imposuit in sede sua Romano, et dedit ei
+uxorem Zoi, filiam suam. Tandem Raycha et Zaffari
+ obsiderunt castellum Obbianum; qui Obbianenses,
+extraneos tradentes, pacificaverunt cum
+<pb ed="PL" n="133C"/>
+ipsis. Et in mense Julii venit Potho catepani,
+fecitque pugnam cum Raycha in Baro.
+Hoc anno obiit Guamarius princeps Salerni.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>1031.</head>
+          <p>
+ In mense Junii Sarraceni comprehenderunt
+civitatem Cassani; et tertia die astante mense Julii
+fecit proelium Potho cum Sarracenis, et ceciderunt
+Graeci.
+<pb ed="PL" n="134A"/>
+</p>
+        </div>
+<div type="textpart" n="23">
+          <head>1032. </head>
+          <p>
+Descendit Hychiacon ketoniti, et secum
+adduxit ipsos Anatolichi.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>1033.</head>
+          <p>
+ Prima die intrante Maio descendit Constantinus
+prothospatarius, qui et Opo vocabatur,
+catepani Italiae.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>1034.</head>
+          <p>
+ 11. die intrante mense Aprilis obiit Romanus
+imperator, et surrexit Michael imperator. Et
+Argiro Barensis obiit Constantinopoli.</p>
+        </div>
+<div type="textpart" n="26">
+          <head>1038.</head>
+          <p>
+ Descendit Michael patricius et dux, qui et
+Sfrondili vocabatur, et transfretavit cum Maniachi
+ patricio in Sicilia.</p>
+        </div>
+<div type="textpart" n="27">
+          <head>1039.</head>
+          <p>
+ In mense Februarii descendit Nichiforus
+ catepani, qui et Dulchiano dicebatur.</p>
+        </div>
+<div type="textpart" n="28">
+          <head>1040.</head>
+          <p>
+ Praedictus Dulchianus excussit conteratos
+ 201 de Apulia, et praedicti conterati occiderunt
+<pb ed="PL" n="134B"/>
+Chirisfactira critiri imperator 204 subtus
+Mutulam et Romano Materiense mense Maii.
+Eodemque mense obsedit Argiro, filius Melis, Barum
+civitatem, et percussit Musandum, et ligavit
+eum vinculo, et introivit cum eo in Baro. Et
+conterati dispersi sunt.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>1041.</head>
+          <p>
+ Descendit Dulchiano a Sicilia ivitque
+Ascolum, et in mense Martii Arduinus Lombardus
+convocavit Normannos in Apuliam in civitate
+Malfiae, et praedictus Dulchianus fecit proelium
+cum Normannis fere tribus milibus, et ceciderunt
+Graeci; et mense Maii iterum proeliati sunt
+Normanni feria 4. cum Graecis, et fugit Dulchianus
+in Baro.</p>
+        </div>
+<div type="textpart" n="30">
+          <head>1042.</head>
+          <p>
+ Venit Exaugusto  fecitque bellum
+<pb ed="PL" n="134C"/>
+cum Normannis 3. die intrante mense Septembris,
+et comprehensus est ille ibi et in Melfia deportatus
+est. Et in mense Decembris obiit Michail imperator,
+et elevatus est caesar nepos ejus nomine
+Michail imperator. Et in mense Febr. factus
+est Argiro Barensis princeps et dux Italiae. Et in mense
+Aprilis descendit Maniaki  magistro Tarentum
+<pb ed="PL" n="135A"/>,
+et in mense Junii deportavit Monopolim
+civitatem, abiitque in civitatem Matheriem, et fecit
+ibi grande homicidium. Et in mense Septembris
+Guilelmus electus est comes a Matera. Et hoc
+anno depositus est praefatus caesar Michail a
+regno, caecatusque et Zoi et Theodorae sororum jussione,
+et Constantinus Monomachus factus est
+imperator. Et 3 die intrante Julio captum est Juvenatium
+ ab Argiro duce; et in mense Augusti
+ivit praedictus Argiro ad obsidendum Tranem,
+seditque super eam mense uno.</p>
+        </div>
+<div type="textpart" n="31">
+          <head>1043.</head>
+          <p>
+ Reversum est Barum ad manus imperatoris.
+Et in mense Septembris descendit Pardus patricius
+cum multo auro, quem Maniaki fecit occidi,
+seque imperatorem ab omnibus appellari.
+<pb ed="PL" n="135B"/>
+Et mense Octobris venit Barum, minimeque illum
+recepit. In mense vero Februarii descendit Theodorus
+Canus magister et cathepanus, et Maniaki praedictus
+perrexit Durachium .</p>
+        </div>
+<div type="textpart" n="32">
+          <head>1044.</head>
+          <p>
+ Guilelmus, filius Tancredi, descendit
+cum Guarimari principe in Calabriam, feceruntque
+ipsam Stridulam castellum.</p>
+        </div>
+<div type="textpart" n="33">
+          <head>1046.</head>
+          <p>
+ Perrexit Argiro patricius Constantinopolim,
+et Palatinus cathepanus, qui et Eustasius, revocavit
+omnes exiliatos in Barum; perrexitque Tarentum.
+Et 8 die intrante mense Maii commisit
+praelium cum Normannis, et ceciderunt Graeci. Et
+hoc anno venit Conus rex Alomannorum Romam,
+eo quod erant ibi tres papae, Silvester in ecclesia
+sancti Petri, in Laterano Gregorius, et Benedictus
+<pb ed="PL" n="135C"/>
+in Tusculano; quibus ejectis, consecratus est
+Clemens a praedicto imperatore; deinde praedictus
+imperator venit Beneventum. Beneventani vero ad
+ejus injuriam absciderunt strennas  equi
+ejus. Et hoc anno obiit Guilelmus, et frater ejus
+Drago factus est comes.</p>
+        </div>
+<div type="textpart" n="34">
+          <head>1047.</head>
+          <p>
+ Comprehensum est oppidum Stira a Guarangis
+ in mense Octobris, et in mense Decembris
+depopulaverunt Liccem, et in mense Junii
+supradictus papa Benedictus per poculum veneni
+occidit papam Clementem.</p>
+        </div>
+<div type="textpart" n="35">
+          <head>1050.</head>
+          <p>
+ Obiit Zoi imperatrix, soror Theodorae,
+quae fuerunt filiae Constantini imperatoris. Zoi
+<pb ed="PL" n="135D"/>
+enim habuit viros tres, primum Romanum, secundum
+<pb ed="PL" n="136A"/>
+Michail, tertium Constantinum Monomachum
+; regnavit cum his tribus viris annis 22.
+Post mortem vero praedictae Zoi regnavit ipse
+Constantinus imperator cum Theodora, sua cognata,
+jam annis novem.</p>
+        </div>
+<div type="textpart" n="36">
+          <head>1051.</head>
+          <p>
+ Descendit Argiro magister vesti et
+dux Italiae, filius Melis, in mense Martii et abiit Barum;
+et non receperunt illum Adralistus et Romoaldus
+cum Petro ejus germano. Sed non post
+multum tempus Barenses receperunt illum sine voluntate
+Adralisti et aliorum; sed Adralistus fugiit.
+Romoaldus vero et Petrus fratres ab Argiro sunt
+comprehensi, ac catenis vincti Constantinopolim
+deportati sunt. Hoc anno Drago occisus est in
+monte Ilari a suo compatre Concilio, et frater
+<pb ed="PL" n="136B"/>
+ejus Umfreda factus est comes.</p>
+        </div>
+<div type="textpart" n="37">
+          <head>1053.</head>
+          <p>
+ In feria 6. de mense Junii Normanni fecerunt
+bellum cum Alamannis, quos papa Leo conduxerat,
+et vicerunt. Et hoc anno fuit magna fames.</p>
+        </div>
+<div type="textpart" n="38">
+          <head>1054.</head>
+          <p>
+ Obiit Sico prothospatarius Materiensis.</p>
+        </div>
+<div type="textpart" n="39">
+          <head>1055.</head>
+          <p>
+ Obiit Constantinus imperator, qui et Monomachus
+.</p>
+        </div>
+<div type="textpart" n="40">
+          <head>1056.</head>
+          <p>
+ Coepit regnare praedicta Theodora augusta,
+soror Zoi imperatricis. Et Umfreda obiit, et Robertus,
+frater ejus, factus est dux. Et hoc anno obiit
+Petrus archiepiscopus Cosentinus.</p>
+        </div>
+<div type="textpart" n="41">
+          <head>1057.</head>
+          <p>
+ Mortua est Theodora augusta, et Michail
+Bringa factus est imperator.</p>
+        </div>
+<div type="textpart" n="42">
+          <head>1058.</head>
+          <p>
+ Trombi patricius fecit occidere Scribones
+ in Cutroni civitate.
+<pb ed="PL" n="136C"/>
+</p>
+        </div>
+<div type="textpart" n="43">
+          <head>1059. </head>
+          <p>
+Mortuus est Michail Bringa, et Isaki
+o Comni factus est imperator.</p>
+        </div>
+<div type="textpart" n="44">
+          <head>1060.</head>
+          <p>
+ Elevatus est imperator Constantinus o
+Ducos.</p>
+        </div>
+<div type="textpart" n="45">
+          <head>1061.</head>
+          <p>
+ Robertus dux cepit civitatem Acherontinam.</p>
+        </div>
+<div type="textpart" n="46">
+          <head>1062.</head>
+          <p>
+ Factus est papa Alexander Lucanus. Et in
+hoc anno intravit Robertus dux in civitatem Oriem,
+et iterum apprehendit Brundusium et ipsum miriarcham
+.</p>
+        </div>
+<div type="textpart" n="47">
+          <head>1063.</head>
+          <p>
+ Comprehensum est Tarentum a Normannis.</p>
+        </div>
+<div type="textpart" n="48">
+          <head>1064.</head>
+          <p>
+ Comprehensa est Matera a Roberto mense
+Aprilis.
+<pb ed="PL" n="136D"/>
+</p>
+        </div>
+<div type="textpart" n="49">
+          <head>1065. </head>
+          <p>
+Robertus dux intravit Siciliam, et interfecit
+<pb ed="PL" n="137A"/>
+Agarenorum multitudinem, et tulit obsides ex civitate
+Panhormi.</p>
+        </div>
+<div type="textpart" n="50">
+          <head>1066.</head>
+          <p>
+ Lofredus comes, filius Petronii, voluit
+ire in Romaniam cum multa gente, sed obstitit illi
+quidam ductor Graecorum nomine Mambrita. Et hoc
+anno princeps Ricardus intravit terram Campaniae,
+obseditque Ciperanum, et comprehendit
+eam, et devastando usque Romam pervenit.</p>
+        </div>
+<div type="textpart" n="51">
+          <head>1067.</head>
+          <p>
+ In mense Maii mortuus est Constantinus o
+Ducos imperator, et Michail, filius ejus, suscepit
+imperium. Et hoc anno apparuit stella cometis; et
+comes Normannus Robertus fecit bellum cum Araldo
+ rege Anglorum, et vicit Robertus, qui et
+factus est rex super gentem Anglorum.</p>
+        </div>
+<div type="textpart" n="52">
+          <head>1068.</head>
+          <p>
+ In 16 die mensis Februarii Robertus dux
+<pb ed="PL" n="137B"/>
+obsedit civitatem nomine Montempillosum; ubi nihil
+proficiens, cum paucis abiit Obianum, et cepit eam.
+Et ex traditione cujusdam Gotifredi intravit ipse
+dux in praefatam civitatem Montispillosi.</p>
+        </div>
+<div type="textpart" n="53">
+          <head>1069.</head>
+          <p>
+ In mense Septembris praefatus dux Robertus
+ obsedit civitatem Bari; et Romano Diogenis,
+qui cum praefato Michail privigno suo tenebat imperium,
+fraude praedicti Michail privigni sui apud
+quandam civitatem Armeniae  comprehensus
+et caecatus est.</p>
+        </div>
+<div type="textpart" n="54">
+          <head>1070.</head>
+          <p>
+ Mense Januarii magnum homicidium factum
+est in civitate Brundusii; nam Normanni volentes
+eam comprehendere, tenti sunt ex eis quadraginta
+cum aliis eorum ministris quadraginta tribus, et
+capita omnium praedictorum ad imperatorem deportata
+<pb ed="PL" n="137C"/>
+sunt.</p>
+        </div>
+<div type="textpart" n="55">
+          <head>1071.</head>
+          <p>
+ Robertus dux intravit Brundusiapolim, dimissa
+ante Barum obsidione; nam ipse dux fecit
+fieri pontem in mari, quatenus concluderet portum
+praefatae urbis Bari. Hoc etiam anno dolo cujusdam
+Argirichi, filii Joannaci, occisus est Bisantius
+cognomento Guirdeliku in Baro. Et in
+15 die mensis Aprilis cepit Robertus dux civitatem
+Bari, et in mense Julii dux praedictus transmeavit
+Adriatici maris pelagus perrexitque Siciliam cum 58
+navibus.</p>
+        </div>
+<div type="textpart" n="56">
+          <head>1072.</head>
+          <p>
+ Mense Januarii die 10 introivit Robertus
+dux in Panhormum civitatem Siciliae.</p>
+        </div>
+<div type="textpart" n="57">
+          <head>1073.</head>
+          <p>
+ Intraverunt primo Normanni in Tranem
+ in octava epiphaniae cum Petrono comite.
+<pb ed="PL" n="138A"/>
+Sed Robertus dux, ejecto Petrono, introivit
+in ipsam civitatem in purificatione sanctae Mariae.</p>
+        </div>
+<div type="textpart" n="58">
+          <head>1076.</head>
+          <p>
+ Comprehensus est quidam nepos Africani
+regis a Rogerio, fratre ducis Roberti, qui praeerat
+Siciliae, cum 150 navibus in civitate Mazaria.
+Et hoc anno dedit praefatus dux filiam
+suam nurum imperatori Constantinopolis.</p>
+        </div>
+<div type="textpart" n="59">
+          <head>1077.</head>
+          <p>
+ Obsessa est civitas Salerni a Roberto duce
+Normannorum, et comprehensa est ab eo.</p>
+        </div>
+<div type="textpart" n="60">
+          <head>1078.</head>
+          <p>
+ Obsessa est Neapolis a Ricardo principe, et
+minime comprehensa; et Robertus dux obsedit Beneventum,
+sed ejus obsessio dissipata est a Rodulfo
+Pipino comite. Et hoc anno obiit praefatus Ricardus
+princeps.
+<pb ed="PL" n="138B"/>
+</p>
+        </div>
+<div type="textpart" n="61">
+          <head>1079. </head>
+          <p>
+Intravit Petronus in Tranem; et Barum rebellavit,
+ejecto exinde praesidio ducis. Et Bajalardus,
+filius Umfredae, comprehendit Ascolum. Et in hoc
+anno ejectus est imperator praedictus Michail a regno,
+et Botoniati quidam factus imperator, qui abstulit
+praefato Michail uxorem, et abusus est ea.
+Hoc anno fuit mortalitas hominum in Matera.</p>
+        </div>
+<div type="textpart" n="62">
+          <head>1080.</head>
+          <p>
+ Inventum est corpus beati Canionis in Acheruntia
+ ab Arnaldo archiepiscopo, et idem archiepiscopus
+construere coepit novum episcopium, id
+est ecclesiam sanctae Dei Matris Mariae. Hoc anno
+civitas Bari reversa est in potestate Roberti ducis;
+et idem dux obsedit civitatem Tarenti, et in mense
+Aprilis comprehendit eam; et iterum obsedit
+Castellanetam, et cepit eam. Et hoc anno imperator
+<pb ed="PL" n="138C"/>
+Michail descendit in Apuliam, quaerendo auxilium
+a Roberto duce contra Botaniati . Et in
+mense Julii 26 die ejusdem mensis mortuus est
+Robertus comes eximius, et ejecti sunt Normanni
+de Matera secundo; et coepit regnare Lofredus comes,
+filius ejus, pro eo in Matera, in vigilia sanctae
+Mariae mense Augusti.</p>
+        </div>
+<div type="textpart" n="63">
+          <head>1081.</head>
+          <p>
+ Robertus dux intravit Tricarim mense Octobris.
+Et in mense Aprilis Archirici perrexit ad Michalam
+regem Sclavorum, deditque ejus filio suam
+filiam uxorem, et Robertus dux cum praefato Michaele
+imperatore perrexit Idrontum; missisque antea
+navibus in insula Corifo, quae apprehenderunt
+eam, ubi et ipse post paululum una cum
+imperatore transfretavit, posueruntque in mense Julii
+<pb ed="PL" n="139A"/>
+ante Duracmum obsidionem per mare et per terram
+; quam stolus Veneticorum veniens dissipavit,
+apertumque est mare Durachii. Hoc
+anno Botaniatim factus est monachus, et Alexius
+factus est imperator. Et Alamannorum rex Henricus
+ venit Romam, ut ejiceret exinde papam Gregorium.</p>
+        </div>
+<div type="textpart" n="64">
+          <head>1082.</head>
+          <p>
+ Hoc anno complentur ab initio mundi 6281
+et ab Urbe condita 1824. Et hoc anno Alexius
+imperator collecto grandi exercitu iniit bellum
+cum Roberto duce aut longe a Durachio, et
+terga versus fugit, cecideruntque in ea pugna plus
+quam 6000 ex suis; fuerunt autem in ejus exercitu
+70 milia hominum. [Et dominante isto
+Alexio imperatore episcopus Rubensis nomine
+<pb ed="PL" n="139B"/>
+Guislibertus donavit priori Montispilosi ecclesiam
+sancti Sabini, quae est in civitate Rubi; qui prior
+tenebatur omni anno ad quatuor libras cerae in die
+sabbati sancti, et mittere unum hominem equestrem
+ad suas expensas, quando episcopus Rubensis ibat ad
+Barensem civitatem seu ad Canusium]. Et in
+mense Januarii Robertus dux cepit civitatem Durachii
+ traditione quorumdam Veneticorum. Et
+hoc tempore praedictus rex Henricus obsedit Romam,
+ut ibi introiret et faceret ibidem papam Ravennensem
+archiepiscopum. Et dux Robertus
+rediens ab Epidauro, relicto ibi Boamundo filio
+suo, perrexit Romam, ferens auxilium papae Gregorio,
+cum jam rex in partibus moraretur Liguriae
+ ad debellandum Mathildae provinciam,
+<pb ed="PL" n="139C"/>
+quae cum papa tenebat Gregorio. Hoc anno Bajalardus
+perrexit ad Constantinopolitanum imperatorem
+Alexium causa auxilii. Et in eodem anno 16 die
+intrante mense Maii dedicatum est in Matera novum
+templum in honore sancti Eustachii ab Arnaldo
+archiepiscopo sub domno Stephano abbate, auctore
+ ipsius templi.</p>
+        </div>
+<div type="textpart" n="65">
+          <head>1083.</head>
+          <p>
+ Hoc anno complentur 517 anni, ex quo
+intraverunt Longobardi in Italiam. Hoc anno cyclus
+solaris 28 extitit et cyclus lunaris 17 et cyclus
+novennalis primus, et epacta luna nulla. Et hoc
+tempore Romani a papae Gregorii societate discedentes,
+legatos ad praedictum direxerunt regem,
+<pb ed="PL" n="139D"/>
+quo eum Romae mitteret. sed dux hoc anticipans,
+<pb ed="PL" n="140A"/>
+direxit plus quam triginta milia solidorum
+Romanis, quatenus sibi eos papaeque reconciliaret;
+quod et factum est. Attamen rex Romam adveniens,
+cepit totam regionem trans Tyberim, in qua apostolorum
+principis eminet templum. Et in mense
+Junii, relicto ibidem suo praesidio ac filio in castellum,
+quod ille illic construxit, ad debellandum
+Gregorium papam, qui in Laterano ac in Coelio
+monte se continebat, ablatis secum quadraginta a
+Roma obsidibus, secessit in partes Tusciae; et dux
+in mense Maii posuit ante Cannas civitatem
+Apuleae obsidionem, et in mense Junii comprehendit
+eam.</p>
+        </div>
+<div type="textpart" n="66">
+          <head>1084.</head>
+          <p>
+ Robertus dux, collecta multitudine Normannorum,
+Longobardorum aliarumque gentium,
+<pb ed="PL" n="140B"/>
+perrexit Romam, ut papam Gregorium dura obsidione
+retentum liberaret; quod et factum est;
+nam Romam adveniens, Urbis maximam partem
+cepit, et papam exinde viriliter abstrahens, secum
+adduxit Salernum.</p>
+        </div>
+<div type="textpart" n="67">
+          <head>1085.</head>
+          <p>
+ Praedictus dux grandem apparatum navium
+multitudinemque hominum innumerabili exercitu
+Brundusiopolim venit, et disposita ibidem navali
+machinatione, ingressus est Adriaticum pelagus,
+perrexitque in insulam nomine Cassopim, ubi
+stolus Veneticorum et filius ducis Venetiarum cum
+plurimis navibus erat infestus duci Roberto;
+sed bello in mari inter eos confecto, victoria ad
+Normannos concessit. Caesi sunt in ea pugna plus
+<pb ed="PL" n="140C"/>
+quam mille hominum, praeterea naves quinque
+captae; duae cum hominibus submersae sunt, ita ut
+qui gladium potuerunt evadere bellatoris, pelagi
+eos vorago glutiret. Hoc anno mense Maii
+praedictus papa Gregorius dum moraretur Salerni,
+diem clausit extremum; quo moriente, tanta
+fertur grandinum tonitruumque extitisse procella,
+ut omnes illic positi hujus terribilitatis procella
+putarent interire. Mense Julii dum jam dictus dux
+Robertus [Guiscardus] moraretur in loco, qui
+dicitur . . . . . . devictis Veneticis, exercitusque
+ejus ob quandam civitatem capiendam in
+Cefalonia moraretur insula, ipse autem in praedicto
+loco cum parte exercitus resideret, praeparans se,
+<pb ed="PL" n="140D"/>
+qualiter cum grandi apparatu navium et militum
+<pb ed="PL" n="141A"/>
+innumera multitudine ad regiam tenderet
+navigio urbem , jussu misericordissimi
+omnipotentis Dei, qui dissipat ac reprobat cogitationes
+atque consilia principum non ex
+suo procedentia, profluvio ventris extinctus
+est .</p>
+        </div>
+<div type="textpart" n="68">
+          <head>1086.</head>
+          <p>
+ Rogerius, filius praedicti Roberti ducis,
+factus est dux.</p>
+        </div>
+<div type="textpart" n="69">
+          <head>1087.</head>
+          <p>
+ In mense Maii corpus beatissimi Nicolai
+Mirrensis episcopi a quibusdam Barensibus a praedicta
+Mirrea ablatum, in Barum devectum, caput
+civitatum Apuleae. Hoc anno abbas Desiderius
+Sancti Benedicti montis Casini, consensu quorumdam
+nobilium Romanorum, factus est papa Romanus,
+vivente adhuc Clemente papa, qui fuerat
+<pb ed="PL" n="141B"/>
+Ravennae archiepiscopus.</p>
+        </div>
+<div type="textpart" n="70">
+          <head>1088.</head>
+          <p>
+ Mense Septembris factus est grandis terremotus
+per totam Apuleam, ita ut in quibusdam locis
+turres ac domos subruisse fertur; tunc enim coepta
+est guerra inter Rogerium ducem et Boamundum,
+fratrem ejus. Hoc anno comprehensa est Syracusa,
+Siciliae condam caput, a Rogerio comite; in qua
+fertur homines comestos ac infantes ob diuturnitatem
+obsidionis.</p>
+        </div>
+<div type="textpart" n="71">
+          <head>1089.</head>
+          <p>
+ Facta est synodus omnium Apuliensium,
+Calabrorum ac Bruziorum episcoporum in civitate
+Malfiae, ubi affuit etiam dux Rogerius et
+universi comites Apuleae et Calabriae aliarumque
+provinciarum. Qua statutum est, ut sancta treuva
+ Dei teneretur ab omnibus sibi subjectis.
+<pb ed="PL" n="141C"/>
+Hoc anno obiit Ursus Barensis archiepiscopus; et
+papa Urbanus nomine venit in civitatem Bari, et
+consecravit illic confessionem sancti Nicolai et
+Heliam archiepiscopum, qui venerat adhuc cum
+praedicto papa Clemente, et consecravit Brundusinam
+ecclesiam praefatus papa Urbanus.</p>
+        </div>
+<div type="textpart" n="72">
+          <head>1090.</head>
+          <p>
+ Mense Augusti Acheruntia cremata est
+a se ipsa. Et hoc anno mortuus est Jordanus
+princeps.</p>
+        </div>
+<div type="textpart" n="73">
+          <head>1091.</head>
+          <p>
+ Jurata est treuva Dei a Normannis, et
+complentur ab initio mundi anni 6291, epacta
+29.</p>
+        </div>
+<div type="textpart" n="74">
+          <head>1092.</head>
+          <p>
+ Dum obsideretur Ories civitas a Boamundo,
+auxilio quorumdam Orietani dissipaverunt ejus
+<pb ed="PL" n="141D"/>
+obsidionem, et ipse Boamundus fugam petens,
+cunctum ejus apparatum et signa ceperunt.
+<pb ed="PL" n="142A"/>
+</p>
+        </div>
+<div type="textpart" n="75">
+          <head>1093. </head>
+          <p>
+Obiit abbatissa Eugenia Sancti Benedicti
+monasterii Materiensis mense Octobris. Et in
+eodem mense ipsius anni Urbanus papa venit Materiem,
+et applicuit coenobium sancti Eustachii
+cum grandi plebe hominum suorum.</p>
+        </div>
+<div type="textpart" n="76">
+          <head>1095.</head>
+          <p>
+ De mense Aprilis in nocte quinta feria
+subito visi sunt igniculi cadere de coelo quasi stellae
+per totam Apuliam, qui repleverunt universam superficiem
+ terrae. Et ex tunc coeperunt Galliae
+populi pergere, immo totius Italiae, ad sepulchrum
+Domini cum armis, ferentes in humero dextro
+crucis vexillum.</p>
+        </div>
+<div type="textpart" n="77">
+          <head>1096.</head>
+          <p>
+ Rogerius comes Siciliae cum 20 milibus
+Sarracenorum et cum innumera multitudine
+aliarum gentium, et universi comites Apuleae obsederunt
+<pb ed="PL" n="142B"/>
+Amalfim, et cum ibi perseverarent, subito
+ inspiratione Dei Boamundus cum aliis
+comitibus et plus quam 500 equitibus, facientes
+sibi signum crucis super pannos in humero dextro,
+reliquerunt obsidionem; et transfretantes perrexerunt
+in regiam urbem, quatenus cum Alexii
+imperatoris auxilio bellandum cum paganis pergerent
+ Hierusalem ad sanctum sepulchrum
+domini Jesu Christi, redemptoris nostri.</p>
+        </div>
+<div type="textpart" n="78">
+          <head>1097.</head>
+          <p>
+ Boamundus cum comite Sancti Egidii et
+cum comite Normanniae et aliis comitibus occidentis
+cum innumera multitudine in mense Aprilis
+a regia urbe se moventes transfretaverunt, et ceperunt
+ terras, quas Turchi imperatoribus abstulerant;
+<pb ed="PL" n="142C"/>
+et facto bello cum Turchis, victoriamque
+Christus suis concessit christianis; fertur enim
+fuisse de paganis 140 milia. Hoc autem est juxta
+Nicenam civitatem.</p>
+        </div>
+<div type="textpart" n="79">
+          <head>1098.</head>
+          <p>
+ De mense Octobris apparuit stella cometis,
+et christiani bellando venerunt usque Antiochiam,
+et obsederunt eam. Et de mense Aprilis comprehendentes
+interfecerunt ibi plus quam 60 milia hominum.
+Iterumque commissa pugna, christiani vicerunt,
+et ceperunt multa spolia Turcorum. Et
+hoc anno comprehensa est Capua a Rogerio comite
+mense Maii.</p>
+        </div>
+<div type="textpart" n="80">
+          <head>1099.</head>
+          <p>
+ De mense Octobris papa Urbanus congregavit
+universalem synodum in civitate Bari,
+in qua fuerunt 185 episcopi. Et hoc anno in mense
+<pb ed="PL" n="142D"/>
+Junii in festivitate sancti Petri apostoli comprehensa
+est civitas Hierusalem per pugnam a christianis, et
+<pb ed="PL" n="143A"/>
+omnes, quos ibi invenerunt, occiderunt. Fertur autem
+occisa esse ibi 200 milia hominum. Et tunc levaverunt
+sibi christiani regem Gotofredum, qui fuerat
+Suevorum dux. Et de mense Julii praedictus
+papa Urbanus obiit, et electus est Pascalis
+papa.</p>
+        </div>
+<div type="textpart" n="81">
+          <head>1100.</head>
+          <p>
+ Mortuus est Gotofredus praedictus ab urso,
+egrediens a saltu, quem antea eum
+fortiter feriens.</p>
+        </div>
+<div type="textpart" n="82">
+          <head>1101.</head>
+          <p>
+ Comprehensa est Caesarea a christianis et
+<pb ed="PL" n="144A"/>
+ad solum usque perducta. Et in hoc anno de mense
+Septembris mortuus est Goffridus comes, et Alexius,
+filius ejus, intravit Materiem, et superiora
+coeperunt habitari a Montensibus. Hoc anno
+obiit Arnaldus archiepiscopus Acherontinus, et Rogerius
+comes Siciliae in mense Junii.</p>
+        </div>
+<div type="textpart" n="83">
+          <head>1102.</head>
+          <p>
+ De mense Novembris obiit Stephanus abbas
+Materiensis, et Symeon abbas successit ei. Et in
+mense Maii electus est Petrus Acherontinus archiepiscopus
+.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

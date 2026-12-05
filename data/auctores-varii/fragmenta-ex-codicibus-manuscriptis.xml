@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmenta ex codicibus manuscriptis</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">99</biblScope>
+        <biblScope unit="column" from="977D" to="980B"/>
+        <idno type="mlat-text">8650</idno>
+        <idno type="mlat-source">AucVar.FrExCoM</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/3628/8650"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. Ex Poenitentiali magistri Bartholomei Oxoniensis episcopi, cujus apographum mecum communicavit D. Tonelerius bibliothecae S. Victoris moderator vigilantissimus. <hi>De infirmis in periculo mortis constitutis.</hi> <note>(Ex Poenitentiali Theodori.)</note>
+        </head>
+<div type="textpart" n="1">
+          <head>CAP. XLVIII. </head>
+          <p>
+Ab infirmis in periculo mortis positis
+<pb ed="PL" n="977D"/>per presbyteros pura inquirenda est peccatorum confessio,
+<pb ed="PL" n="978D"/>
+non tamen imponenda est illis poenitentiae
+quantitas, sed innotescenda, et cum amicorum orationibus
+et eleemosynarum studiis pondus sublevandum,
+si forte migraverint, ne obligati a communione
+alieni vel consortio veniae fiant. A quo periculo si
+divinitus erepti convaluerint, poenitentiae modum a
+suo confessore impositum diligenter observent. Et
+ideo secundum canonicam auctoritatem, ne illis janua
+<pb ed="PL" n="979A"/>
+pietatis clausa videatur, orationibus et consolationibus
+ecclesiasticis sacra cum unctione olei animati,
+secundum statuta sanctorum Patrum communione
+viatici reficiantur. Si autem peccatum mortale
+fuerit sed occultum, innotescenda eis poenitentia
+quae imponeretur, si peccatum publicum esset; sed
+nulla sunt imponenda quae observari absque peccati
+publicatione non possunt, quale est extra ecclesiam
+poenitere, et similia quae nonnisi laicis et publice
+peccantibus sunt injungenda. Ex hoc vero intelligant
+ad quid teneantur ex merito, vel quantum eis parcatur,
+eo quod per secretam confessionem facti sunt
+ipsorum primi accusatores; et ut pro erubescentia
+quam sustinerent in publica poenitentia, abundantiorem
+cordis contritionem et devotionem, cum charitatis
+<pb ed="PL" n="979B"/>
+operibus recompensent.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="2">
+        <head>II. Ex interrogationibus ad confessionem dandam, quae subjiciuntur antiquissimae canonum Collectioni codicis viri clarissimi Antonii Vionis domini Herovallii.</head>
+<p> <hi>Theodorus dixit:</hi> Monachus fornicationem faciens
+<pb ed="PL" n="980A"/>
+cum puella, tribus annis poeniteat Si cum sanctimoniali,
+septem annis poeniteat. Laicus maculans se
+cum ancilla Dei, duobus. Si genuerit ex ea filium,
+tribus annis. Si sine concubitu, tribus quadragesimis.
+Quidam quadraginta dies judicant.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>III. EX COLLECTIONE CANONUM, QUAE SERVATUR IN BIBLIOTHECA S. VICTORIS. CAP. CONTRA SIMONIAM. <note>(Ex Theodoro.)</note> <hi>Ut nullus ordinatus de ministeriis Ecclesiae aliquid vendere praesumat.</hi> </head>
+<p>Si quis presbyter, aut diaconus inventus fuerit de
+<pb ed="PL" n="980B"/>
+ministeriis Ecclesiae aliquid venundasse, quia sacrilegium
+commisit, placuit eum in ordinatione Ecclesiae
+non haberi. Judicio tamen episcopi dimittendum
+est, sive sit dignus, sive indignus, in suo recipi
+gradu.
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola</title>
+      <author><persName>Auctor incertus (Zosimus papa?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Zosimus papa?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1845">1845</date>
+        <biblScope unit="volume">20</biblScope>
+        <biblScope unit="column" from="703B" to="704B"/>
+        <idno type="mlat-text">7070</idno>
+        <idno type="mlat-source">AuInZoP.Episto28</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/983/515/7070"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>CENSURA EPISTOLAE.</head>
+<p>Hanc primus Joannes a Bosco ad calcem Bibliothecae
+Floriacensis vulgavit. Placet quidem atque
+antiquitatem redolere videtur ejus simplicitas. Sed
+eidem antiquitati primum adversatur usurpatum in
+ipsius inscriptione <hi>archiepiscopi</hi> vocabulum. Tum
+eorum, quae in eadem asseruntur, falsitatem convincunt
+ipsius Zosimi epistolae 5 et 6,  « datae III kal.
+ « Octobris Honorio aug. XI et Constantio II conss., » 
+in quarum prima Zosimus vehementer indignatur
+adversus Proculum Massiliensem, quod et ipse in
+synodo Taurinensi subripiendum id putavit, ut haec
+synodus sibi praestaret ordinandorum in Narbonensi
+secunda provincia sacerdotum potestatem, et  « socium
+sibi Simplicium Viennensis civitatis ascivit,
+qui non dissimili impudentia postularet, ut sibi
+quoque creandorum sacerdotum permitteretur arbitrium. » <hi>Deinde ut id jus</hi> 
+  « inviolabili in utraque
+Narbonensi et Viennensi auctoritate possideat metropolitanus
+Arelatensis civitatis episcopus, »  constituit;
+<pb ed="PL" n="703B"/>
+quod et epist. 6 confirmat. An sententiam,
+quam a se  « numerosa cognitione »  praemissa pronuntiatam
+testatur, quarto post die mutasse dicendus
+est? Suspicionem hujusmodi tam a vero abhorrentem
+admitti prorsus non sinunt ejusdem pontificis
+epistolae 10 et 11, Martii 5 die anni 418 consignatae,
+ex quibus eum in praedicta sententia constantem
+fuisse exploratum est. Eo autem firmiora sunt
+ista falsitatis epistolae hujus argumenta, quod ejus
+artifex litterarum Zosimi in Arelatensis episcopi
+gratiam scriptarum veritatem agnoscat ipse, ac pro
+certo habeat.
+<pb ed="PL" n="704A"/>
+          </p>
+</div>
+      <div type="textpart" n="2">
+        <head>AD SIMPLICIUM VIENNENSEM EPISCOPUM <hi>Ut viciniores intra provinciam civitates, donec res plenius excutiatur, sibi vindicet. Lazarum damnatum esse.</hi> </head>
+<p>
+          <emph>ZOSIMUS episcopus SIMPLICIO Viennensi archiepiscopo
+salutem.</emph>
+        </p>
+<p>Revelatum nobis est, qualiter in Taurinensi synodo
+causas tuae dioeceseos prosecutus fueris. Et
+licet Arelatensi episcopo, antequam legatus tuus
+venisset, propter reverentiam sancti Trophimi, jus
+et pontificium super tres provincias habere scripserimus:
+tamen si ita est, ut scripta tua nobis
+<pb ed="PL" n="704B"/>
+missa continent, interim usque dum lucidius ventiletur,
+potestatem antiquam tibi manere permittimus:
+ut sicut in Taurinensi gravissimorum episcoporum
+synodo, pacis consilio decretum est, viciniores
+tibi intra provinciam civitates vindices, donec
+plenius rei ordinem charitas apostolica prosequatur.
+Lazarum indebite episcopum criminatorem
+fratris ordinatum, scias nostro judicio esse damnatum.
+Data sub die kalend. Octobris <note>(Octob. I
+ann. 417)</note>, Honorio XI et Constantio consulibus.
+
+</p>
+      </div>
+</div></body></text></TEI>

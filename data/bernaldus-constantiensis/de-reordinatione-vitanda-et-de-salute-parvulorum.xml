@@ -1,0 +1,559 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De reordinatione vitanda et de salute parvulorum</title>
+      <author><persName>Bernaldus Constantiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Bernaldus Constantiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">148</biblScope>
+        <biblScope unit="column" from="1257" to="1266A"/>
+        <idno type="mlat-text">10250</idno>
+        <idno type="mlat-source">BerCon.DeReViE</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1941/5217/10250"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p>Non legimus Gebhardum aliquando Italiam accessisse ante annum 1100, quo obiit Bernaldus, qui hanc
+ad eum epistolam scripsit, in qua sententiam de sacramentis excommunicatorum, quam opusculo II statuerat,
+<pb ed="PL" n="1257"/>
+denuo partim iisdem, partim novis argumentis confirmat. Haec res demum in concilio Guastallensi
+ann. 1106 tractata et decisa est, praesente tunc etiam Gebhardo, quem Heinricus V priore anno Romam
+ad pontificem miserat. Arbitror autem Gebhardo jam antea fuisse propositum, concilio cuidam Romano
+interesse, ac desuper Bernaldum consuluisse, quin tamen id exsequi potuerit vivente Heinrico IV,
+ejusque factione Alpes praecludente impeditus. Unde de tempore, quo scripta est haec epistola,
+nil statui potest, quamvis omnino ante annum 1100 reponenda sit, cum scriptor eodem anno fatis
+concesserit.</p>
+<p>
+            <pb ed="PL" n="1257A"/>Domno ac reverendissimo antistiti GEBEHARDO,
+apostolicae legationis auctoritate sublimato,
+BERNALDUS solo nomine presbyter non moribus, suae
+qualiscunque orationis et servitii certitudinem.
+
+          </p>
+          <div type="textpart" n="1">
+              <head>I.</head>
+            <p>
+ Vestrae paternitatis excellentia nuperrime per
+legationem meae parvitati injungere dignata est, ut
+vobis breviter aliqua scribere festinarem, quae vobis
+in proxime futuro domni apostolici concilio
+ necessaria putarem. Quam quidem injunctionem
+quamvis vires meas excedere non dubitem,
+satius tamen esse judico, me in periculum mittere,
+quam vestrae petitioni, imo praeceptioni non
+obedire.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>II.</head>
+            <p>
+ De his ergo, qui hactenus apud excommunicatos
+ordinati sunt, in illa synodo ventilandum esse
+<pb ed="PL" n="1257B"/>
+non dubito, qualiter in Ecclesiam recipiendi sunt.
+Unde ego vester cliens authenticas sanctiones de
+hac causa singulari diligentia perquirens satis abundanter
+usquequaque inveni, quod nullus eorum
+juxta rigorem canonicum in Ecclesia officium ordinis
+administrare debeat, quem in excommunicatione
+acceperat. Sed quia modo summa necessitas
+illum rigorem quodammodo emolliri cogit, illud
+summopere praevideamus, ut ipsam emollitionem
+nequaquam contra canones, sed secundum canones
+temperemus: videlicet, ut si quem eorum de excommunicatione
+conversum ecclesiastica necessitas
+cum officio recipi cogit, nequaquam illum contra
+canones reordinemus, sed potius secundum canones
+<pb ed="PL" n="1257C"/>
+cum ordine recipiamus. Sic enim sacratissimum
+concilium Nicaenum, a SS. Patribus Evangelio comparatum,
+clericos Novatianorum cum ordine suscipi,
+non iterum ordinari decrevit, quod, cap. 8, ita
+praecepit <note>(LABB., t. II, p. 41)</note>: <hi>De his, qui seipsos
+cognominant Catharos, id est, mundos, si aliquando
+veniunt ad Ecclesiam catholicam, placuit sancto et
+magno concilio, ut impositionem manus accipientes
+sic in clero permaneant.</hi> Et post pauca in eodem capitulo:
+<pb ed="PL" n="1258A"/> <hi>Qui eorum inveniuntur in clero, in eodem
+habitu perseverent.</hi> 
+ Et iterum. <hi>Providebit episcopus,
+ut in clero prorsus esse videantur.</hi> Hi autem Cathari
+sive Novatiani sectatores fuerunt cujusdam haeresiarchae
+Novati, qui cum B. Cornelio papa
+per contentionem ordinatus legitur, sicut et Wibertus
+(Guibertus) haeresiarcha cum venerabili Gregorio
+papa. Hi etiam non solum ecclesiastico, sed et
+proprio eorum judicio condemnati ab Ecclesia discesserunt,
+et in perpetuam eorum confusionem proprii
+nominis haeresim condiderunt: quos tamen
+conversos SS. Patres cum ordine susceperunt, non
+utique iterum ordinaverunt. Est ergo satis rationabile,
+ut et nos illum modum in receptione Wibertistarum
+ teneamus, quem sanctos Patres in
+<pb ed="PL" n="1258B"/>
+eorum similibus tenuisse, et tenendum praescripsisse
+legimus.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>III.</head>
+            <p>
+ Sic etiam et Africanum concilium, cui legatio
+sedis apostolicae et B. Augustinus interfuit, clericos
+Donatistarum cum ordine recipiendos, non iterum
+ordinandos praescribit, quod in capitulo 35 <note>(LABB., t. II, p. 1651)</note> 
+ ita decernit: <hi>Placuit, ut ex
+ipsis Donatistis quicunque clerici correcto consilio ad
+catholicam unitatem transire voluerint, secundum
+uniuscujusque episcopi catholici voluntatem atque
+consilium, qui in eodem loco gubernat Ecclesiam, si
+hoc paci catholicae prodesse visum fuerit, in suis honoribus
+suscipiantur, sicut prioribus ejusdem divisionis
+temporibus factum esse manifestum est; quod
+<pb ed="PL" n="1258C"/>
+multarum et pene omnium Africanarum Ecclesiarum
+exempla testantur.</hi> S. Augustinus de eisdem Donatistis
+scribens ad Bonifacium: <hi>Sint,</hi> inquit, <hi>in Ecclesia
+clerici, sint episcopi utiliter, qui contra illam
+fuerunt hostiliter.</hi> Beatus quoque Innocentius I
+papa, quamvis ordinationem haereticorum damnationem
+potius quam consecrationem esse judicaverit <note>(epist. 22, cap. 3; LABB., t. II, pag. 1273)</note>,
+sententiam
+tamen Nicaeni concilii de receptione Novatianorum
+<pb ed="PL" n="1259A"/>
+in decretis suis <note>(LABB., l. c., pag. 1274)</note> 
+venerabiliter suscepit, non reordinavit:
+quem tamen ipse ab excommunicatis et in excommunicatione
+ordinatum declaravit, cujus ordinationem
+nec consecrationem dicendum esse asseruit,
+ita protestatus: <hi>Quam rem,</hi> inquit, <hi>nullo modo possumus
+dicere consecrationem, quia ab excommunicatis
+celebrata est.</hi> Hunc tamen ipse conversum et per
+poenitentiam purgatum cum ordine recepit, non reordinavit,
+ne illi suae sententiae quoquomodo adversaretur,
+in qua reordinationem penitus ut rebaptizationem
+proscripsisse videtur, videlicet quam scribit
+ad Joannem archiepiscopum Ravennatem <note>(GREGOR.
+l. II, epist. 46)</note>: <hi>Sicut,</hi> inquit, <hi>semel baptizatus
+iterum baptizari non debet, ita consecratus
+<pb ed="PL" n="1259B"/>
+semel in eodem ordine non valet iterum consecrari.</hi> 
+</p>
+            <p>Eamdem quoque sententiam de cavenda reconsecratione
+S. Innocentius papa Naisitano episcopo <note>(epist. 16; LABB., tom. II, p. 1271)</note> 
+ scribens tenuisse
+non dubitatur; qui eidem episcopo clericos summopere
+suos reconciliari studuit, quos zelo justitiae
+ductos pro quodam reconsecrato in Ecclesia retento
+rationabiliter doluisse cognovit. Item Africanum
+concilium apostolica auctoritate congregatum et
+confirmatum, cui B. Augustinus interfuit et subscripsit,
+capitulo 15 firmissime constituit ut reordinationes
+aeque ut rebaptizationes penitus fieri non liceat <note>(LABB., t. II, p. 1644)</note>.
+Item canones apostolorum <note>(can. 67; LABB., t. I p. 39)</note>:
+ <hi>Si quis episcopus,
+<pb ed="PL" n="1259C"/>
+presbyter vel diaconus secundam manus impositionem
+acceperit ab aliquo, deponatur et ipse et ordinator
+ejus</hi>. Nec hoc temere dixerim, quod nusquam
+in authenticis statutis aliquos ex haeresi conversos
+esse legimus ordinandos, nisi Paulianistas et alios
+hujusmodi, qui non more catholicorum invocationem
+sanctae Trinitatis faciunt, qui etiam iterum baptizandi
+sunt, cum ad nos veniunt.</p>
+          </div>
+<div type="textpart" n="4">
+            <head>IV.</head>
+            <p>
+ Sunt tamen quidam simplices nimiumque zelotes,
+qui quoslibet in excommunicatione ordinatos,
+si resipuerint, non cum ordine recipiendos, sed omnino
+reordinandos esse putant: et hoc ideo, quia
+sacramenta in excommunicatione usurpata penitus
+exsufflare non dubitant. Sed nos magis B. Anastasio
+praesuli apostolico credere debemus, qui ad Anastasium
+<pb ed="PL" n="1259D"/>
+imperatorem scribens sacramenta Ecclesiae
+tam in ordinatoribus quam in ordinatis rata esse
+comprobavit, quae Acacius patriarcha Constantinopolitanus,
+licet a Felice papa damnatus, in excommunicatione
+administravit. Scribit enim ita ad eumdem
+imperatorem <note>(LABB., t. IV, pag. 1280)</note>:  « Secundum,
+inquit, Ecclesiae catholicae consuetudinem
+sacratissimum serenitatis tuae pectus agnoscat, quod
+<pb ed="PL" n="1260A"/>
+nullum de his, quos vel baptizavit Acacius, vel quos
+sacerdotes vel levitas secundum canones ordinavit,
+ulla eos ex nomine Acacii portio laesionis attingat,
+quae forsitan per iniquum tradita sacramenti gratia
+minus firma videatur. Nam et baptismum, quod procul
+sit ab Ecclesia sive ab adultero sive a fure
+fuerit datum, ad percipientem munus pervenit illibatum,
+quia vox illa, quae per columbam sonuit omnem
+maculam humanae pollutionis excludit, qua declaratur
+et dicitur:  « Hic est, qui baptizat in Spiritu
+sancto et igni <note>(Luc. III)</note>. »  Et post pauca:  « Acacius,
+cujus nomen dicimus esse reticendum, male
+bona ministrando sibi tantum nocuit; nam inviolabile
+sacramentum, quod per illum datum est, aliis
+perfectionem suae virtutis obtinuit. Quod si est aliquorum
+<pb ed="PL" n="1260B"/>
+in tantum se extendens curiosa suspicio, ut
+imaginetur, prolato a Felice papa judicio <note>(LABB.,
+t. IV, pag. 1095)</note> postea inefficaciter in sacramentis,
+quae Acacius usurpavit, egisse, ac perinde eos metuere,
+qui vel in consecrationibus vel in baptismate
+tradita mysteria susceperunt, ne irrita divina beneficia
+videantur, meminerint, in hanc quoque partem
+similiter tractatum praevalere superiorem, quia non
+sine usurpatione nominis sacerdotii adjudicatus hoc
+egit, in quo virtutem suam obtinentibus mysteriis in
+hoc quoque rea sibi persona, aliis non nocuit. Nam
+ad illum pertinuit, quod tuba Davidica canitur:  « Verumtamen
+Deus conquassabit capita inimicorum
+suorum, et verticem capilli perambulantium in delictis
+<pb ed="PL" n="1260C"/>
+suis <note>(Psal. LXVII)</note>. »  Nam superbia semper
+sibi, non aliis facit ruinam, quod universa coelestium
+Scripturarum testatur auctoritas, sicut per
+Spiritum sanctum dicitur in prophetia  « : Non habitabit
+in medio domus meae, qui facit superbiam <note>(Psal. C)</note>.
+Unde cum sibi sacerdotis nomen vindicaverit
+condemnatus, in ipsius verticem superbiae
+tumor inflictus est, non populus Dei, qui in mysteriis
+donum ipsius sitiebat, exclusus est. » 
+</p>
+            <p>Beatus etiam Augustinus itidem sentire non dubitatur,
+qui ad Vincentium Donatistam <note>(epist. 93,
+Opp. t. II, p. 249)</note> scribens ita protestatur:  « Ecclesiae,
+inquit, sunt omnia sacramenta Dominica, quae
+sic habetis et datis, quomodo habebantur et dabantur
+etiam antequam exiretis; non tamen ideo non
+<pb ed="PL" n="1260D"/>
+habetis, quia non estis ibi, unde sunt, quae habetis. » 
+Et post pauca:  « Nobiscum estis in symbolo,
+in baptismo, in caeteris sacramentis; in spiritu autem
+unitatis et in vinculo pacis, in ipsa denique catholica
+Ecclesia nobiscum non estis. »  Item in epistola
+ad Festum <note>(epist. 89, n. 7, l. c., pag. 222)</note>:
+ « Neque, inquit, sacramenta haereticorum nobis inimica
+sunt, quae in illis nobis sunt communia, quia
+<pb ed="PL" n="1261A"/>
+non humana sunt sed divina. Proprius eorum error
+auferendus est, quae male imbiberunt, non sacramenta,
+quae similiter acceperunt, quae ad poenam
+suam portant et habent, quanto indignius habent, et
+tamen habent. »  Item in epistola ad Emeritum haereticum <note>(epist. 87, n. 9, l. c., pag. 212)</note>:
+Vos, inquit,
+mutamini ex ea parte qua dissentiebatis, quamvis
+sacramenta, quae habetis, cum eadem sint in omnibus,
+sancta sunt. Quapropter vos mutari volumus a
+perversitate, ut denuo radicetur praecisio vestra. Nam
+sacramenta quae non mutastis, sicut habetis, approbantur
+a nobis, ne forte, cum vestram pravitatem
+corrigere volumus, illis mysteriis Christi, quae in
+vestra pravitate depravata non sunt, sacrilegam faciamus
+injuriam. »  Item in libro ad Constantinum
+<pb ed="PL" n="1261B"/> <hi>De unico baptismo 
+ <note>(t. IX Opp., cap. 2, pag, 528)</note>
+              </hi>:
+ « Hoc est justum, ut cum mala hominum reprobamus,
+quaecunque in illis bona Dei reperimus, approbemus.
+Hoc, inquam, justum est, ut etiam in sacrilego
+non violem, quod verum invenio sacramentum,
+nec ita emendem sacrilegum, ut in eo perpetrem
+sacrilegium. »  Item in eodem <note>(l. c., cap. 3)</note>:  « Cum
+ad nos venit schismaticus vel haereticus, ut catholicus
+fiat, schisma ejus et haeresim dissuadendo et
+destruendo rescindimus; sacramenta vero Christiana,
+si eadem in illo invenimus, et quidquid aliud
+veri tenet, absit ut violemus, absit, ut si semel data
+novimus, iteremus, ne dum vitia humana curamus,
+divina medicamenta damnemus; aut quaerendo sanare
+quod vulneratum non est, hominem saucium
+<pb ed="PL" n="1261C"/>
+et ubi sanus est vulneremus. »  Item in libro I contra
+Donatistas, <hi>De baptismo <note>(cap. 1, l. c., p. 80)</note>
+              </hi> tam ordinem
+quam baptismum extra Ecclesiam haberi
+posse pronuntians:  « Nulli, inquit, sacramento injuria
+facienda est; si discedit a malis, utrumque
+discedit; si permanet in malis, utrumque permanet. » 
+Item in eodem <note>(cap. 13)</note>:  « Sacramenta, quae
+schismatici et haeretici non aliter habent, nec aliter
+agunt, quam vera Ecclesia, cum ad nos veniunt,
+non emendamus, sed potius approbamus. »  Item in
+tertio <note>(cap. 10)</note>:  « Non ideo non sunt sacramenta
+Christi et Ecclesiae, quia eis illicite utuntur non solum
+haeretici, sed etiam iniqui offerunt et impii; sed
+tamen illi corrigendi aut puniendi, illa vero agnoscenda
+et veneranda sunt. »  Item in eodem cap. 19:
+<pb ed="PL" n="1261D"/>
+ « Haeretici sacramenta et Scripturas tenent ad speciem,
+non ad salutem. »  Item in eodem, cap. 15:
+ « Sacramenta si eadem sunt, ubique sunt integra,
+etiam si prave intelligantur, et discordiose tractentur;
+sicut scriptura ipsius Evangelii (si) eadem ipsa
+(est) ubique integra est. »  Item in quarto, cap. 11:
+ « Intus et foris perversitas hominum corrigenda est,
+divina vero sacramenta et eloquia non hominibus
+tribuenda. »  Item in quinto, cap. 19:  « Deus adest sacramentis
+et verbis suis, per qualeslibet administrentur,
+et sacramenta Dei ubique recta sunt, et mali
+homines, quibus nihil prosunt, ubique perversi
+sunt, »  id est, intus et foris. Item in eodem, cap. 27:
+ « Munera divinitus concessa partim sunt propria
+<pb ed="PL" n="1262A"/>
+bonorum, sicut in hoc tempore infatigabilis charitas,
+et in saeculo futuro vita aeterna; partim vero cum
+malis perversisque communia, sicut omnia caetera,
+in quibus sunt et sacrosancta mysteria. » </p>
+<p>Sed epistolarem brevitatem observare non possem,
+si omnia hujusmodi testimonia colligere voluissem.
+Caeterum si quis haec plenius explorare voluerit,
+scripta B. Augustini contra Donatistas fideliter
+perscrutetur, et deinceps dubitare non permittitur
+sacramenta Ecclesiae tam extra Ecclesiam
+quam intra Ecclesiam dari et haberi posse, sed
+extra utrumque omnino perniciose. Hucusque de
+clericis in excommunicatione ordinatis</p>
+          </div>
+<div type="textpart" n="5">
+            <head>V.</head>
+            <p>
+ De infantibus quoque itidem in excommunicatione
+baptizatis aliquam mentionem in futura synodo
+<pb ed="PL" n="1262B"/>
+faciendam puto, id est, si salvi sint, etiamsi
+ante reconciliationem obierint? Unde nobis itidem
+auctoritas S. Augustini satisfacere poterit, si fideliter
+legerimus quid ipse censuerit. De majoribus
+post hujusmodi baptismum statim obeuntibus scribit
+itidem ita in primo libro <hi>De baptismo <note>(cap. 2, l. c.
+pag. 81)</note>
+            </hi>:  « Si quem forte coegerit extrema necessitas,
+ubi catholicum, per quem accipiat, non invenerit,
+et in animo pace catholica custodita per aliquem
+extra unitatem catholicam positum acceperit,
+quod erat in ipsa catholica unitate accepturus, si
+statim etiam de hac vita migraverit, nonnisi eum
+catholicum deputamus. Si autem a corporali morte
+liberatur, cum se catholicae congregationi etiam
+praesentia corporali reddiderit, unde nunquam corde
+<pb ed="PL" n="1262C"/>
+discessit, non solum non improbamus quod fecit,
+sed (etiam) securissime verissimeque laudamus.
+quia praesentem Deum credidit corde suo, ubi unitatem
+servabat, et sine sacri baptismi sacramento,
+quod ubicunque invenit, non hominum sed Dei esse
+cognovit, noluit ex hac vita migrare. Si quis autem,
+cum possit in ipsa catholica percipere, per aliquam
+mentis perversitatem elegit in schismate baptizari,
+etiamsi postea venire ad catholicam cogitat, quia
+certus est ibi prodesse sacramentum, quod alibi
+quidem accipi potest, prodesse autem nihil potest,
+procul dubio perversus et iniquus est, et tanto perniciosius,
+quanto scientius. »  Item in sexto libro <hi>De
+baptismo <note>(cap. 5, l. c., pag. 163)</note>
+            </hi>:  « Omnes mali spiritualiter
+a bonis sejuncti sunt, si autem etiam corporaliter
+<pb ed="PL" n="1262D"/>
+aperta dissensione separentur, pejores
+fiunt. Sed ut dictum est, nihil interest ad baptismi
+sanctitatem, quando quisque pejor id habeat et
+quanto pejori tradat. Potest tamen tradere separatus,
+sicut potest habere separatus; sed quam perniciose
+habere, tam perniciose tradere. Ille autem, cui
+tradit, potest salubriter accipere, si ipse non separatus
+accipiat, sicut plerisque accidit aliqua necessitate
+mortis. » </p>
+          </div>
+<div type="textpart" n="6">
+            <head>VI.</head>
+            <p>
+ Si hoc ergo de majoribus et scientibus, quanto
+magis credendum est de infantibus, qui penitus
+haeresim nesciunt, nec a separato baptismum recipiunt?
+Nam aversio cordis ubilibet solet impedire
+donum remissionis: quae cum in parvulo baptizato
+<pb ed="PL" n="1263A"/>
+non inveniatur, mirum, si non salvari posse per
+vim sacramenti credatur, quod et in adultis, si absit
+aversio cordis, salutem operari non dubitabatur?
+Nempe <choice><sic>bapstismus</sic><corr>baptismus</corr></choice> haereticorum majus praejudicium
+adultis quam parvulis solet inferre, cum illos juxta
+canones ab ecclesiasticis ordinationibus prohibeat,
+hos autem, postquam adoleverint, canonice ordinari
+non renuat. Sic enim Africanum concilium capitulo
+24 testatur. Praeterea B. Augustinus nullum parvulum
+ecclesiastico more baptizatum in libro XXI <hi>De civitate Dei 
+ <note>(cap. 16, Opp. t. VII, p. 636)</note>
+            </hi> excepit,
+ubi generaliter de salute parvulorum ita tractavit:
+ « Tanta, inquit, misericordia Dei est in vasa
+misericordiae quae praeparavit in gloriam, ut etiam
+aetas hominis prima, id est infantia, quae sine ullo
+<pb ed="PL" n="1263B"/>
+renisu subjacet carni; et secunda, quae pueritia nuncupatur
+(ubi nondum ratio suscepit hanc pugnam,
+et fere sub nullis vitiosis delectationibus jacet,
+quia licet jam fari valeat, et ideo infantia transisse
+videatur, nondum in ea est praecepti capax infirmitas
+mentis), si sacramenta mediatoris acceperit,
+etiamsi in eis annis vitam finiat, translata scilicet a
+potestate tenebrarum in regnum Christi, non solum
+poenis non praeparetur aeternis, sed ne illa quidem
+post mortem purgatoria tormenta patiatur. Sufficit
+enim sola spiritualis regeneratio, post mortem ne
+obsit quod carnalis generatio cum morte contraxit. » 
+In hac sententia B. Augustinus nullum in infantia
+baptizatum excepisse videtur; unde nec nobis
+<pb ed="PL" n="1263C"/>
+tutum est, aliquem parvulum excipere, quem integro
+mediatoris sacramento initiatum absque cordis
+aversione nequaquam possumus denegare.</p>
+          </div>
+<div type="textpart" n="7">
+            <head>VII.</head>
+            <p>
+ Praeterea si quis etiam ex majoribus ab haeretico,
+haeresin penitus nesciendo, et corde non ficto,
+catholico more baptizatus statim moreretur, nunquid
+non ille catholicus et Christianae saluti idoneus
+merito crederetur? Nam plane juxta Augustinum
+nullum contaminant, nedum damnent, aliena peccata,
+si penitus fuerint incognita; ita enim ad Vincentium
+Donatistam scribens <note>(epist. 93, Opp. t. II.,
+p. 236)</note>: <hi>Nullius,</hi> inquit, <hi>crimen maculat nescientem.</hi> 
+Item ad Emeritum <note>(Ibid., n. 2, pag. 209)</note>: <hi>Illud,</hi> 
+inquit, <hi>nunc attendat vigilantia mentis tuae, neminem
+posse contaminari ignotum ignotisque criminibus.</hi> 
+<pb ed="PL" n="1263D"/>
+Idem in libro <hi>De fide et operibus <note>(cap. 7, n. 10, Opp.
+t. VI, p. 170)</note>
+            </hi> virginem etiam de adulterio excusat,
+si alieno nescienter nupserit, et hoc tandiu, quandiu
+ipsa ignoraverit. Si ergo hoc rite creditur de majoribus,
+quanto magis de parvulis omnia mala ignorantibus,
+videlicet ut alienis peccatis baptizantium
+non condemnentur, per quos divina sacramenta
+cum nulla fictione cordis ignoranter perceperunt.</p>
+          </div>
+<div type="textpart" n="8">
+            <head>VIII.</head>
+            <p>
+ Sed objicitur, quod haeretici nec Spiritum
+sanctum dare valeant, nec peccatorum remissam.
+Et nos quoque itidem de haereticis dicimus, quod B.
+<pb ed="PL" n="1264A"/>
+Augustinum etiam de quibuslibet membris diaboli
+infra Ecclesiam baptizantibus asseruisse legimus.
+Nimis est autem longum, et huic quaestioni non adeo
+necessarium, ut pleniter discutiatur, unde baptizati
+remissam peccatorum accipiant, etiam cum perfidi
+eos baptizant. Sufficienter tamen ita respondere possumus
+ad objecta, ut et parvuli inde remissam
+peccatorum accepisse credantur, unde et homines
+magni ab haereticis non ficto corde vel ignoranter
+baptizati. Si quis autem pleniter de gratia Spiritus
+sancti, sive de remissa peccatorum, unde accipiatur
+scire voluerit, in libris B. Augustini contra Donatistas
+sufficienter invenire poterit: in quibus et hoc
+satis evidenter asseritur quod divina sacramenta per
+quoslibet reprobos administrata percipientibus salutifera
+<pb ed="PL" n="1264B"/>
+esse possint, quicunque ea non ficto corde vel
+averso corde perceperint.</p>
+          </div>
+<div type="textpart" n="9">
+            <head>IX.</head>
+            <p>
+ Adhuc fortasse et hoc objicitur quod SS.
+Patres parvulos in haeresi baptizatos per manus impositionem
+in catholicam recipiendos fore non dicerent,
+si penitus illos inculpabiles esse judicarent.
+Sic ergo B. Gregorius papa I parvulos ab Arianis
+baptizatos reconciliari praecepit <note>(lib. I, epist. 17)</note>,
+sicut Africanum concilium a Donatistis baptizatos
+reconciliari debere notavit. Nec nos utique
+his contradicimus, imo libentissime acquiescimus;
+videlicet ut parvuli apud haereticos baptizati per
+manus impositionem recipiantur, si tamen tandiu
+vixerint, ut ad reconciliationem pervenire possint.
+<pb ed="PL" n="1264C"/>
+Si autem mors illos in ipsa infantia praeoccupaverit,
+mirum est, si necessitas mortis eos de culpa ignorantiae
+non poterit excusare, quae et majores natu
+de culpa industriae excusare consuevit, sicut B.
+Augustinus supra demonstravit. Sic multi saepissime
+de multis observationibus pro necessitate mortis
+excusantur, quos tamen, si supervixerint, ecclesiastico
+more merito persolvere jubentur. Sic quippe
+poenitentes ante peractam poenitentiam pro periculo
+mortis saepenumero communioni sociantur, qui
+tamen juxta Nicaenum concilium <note>(can. 13; LABB.,
+t. II, pag. 35)</note>, si supervixerint, legitimo ordine
+poenitentiam peragere jubentur. Nec hoc utique SS.
+Patres ita jussisse credendi sunt, quasi penitus de
+salute poenitentium desperarent, etiamsi ante peractam
+<pb ed="PL" n="1264D"/>
+poenitentiam communione donati obirent. Nam
+juxta S. Leonem papam <note>(epist. 91, LABB., t. III,
+pag. 1402)</note>: <hi>Divinae pietati mensuram ponere nec
+possumus nec debemus;</hi> cum et latro in cruce poenituerit,
+et de cruce statim ad paradisum transierit.
+Scriptum est item: <hi>In quacunque die peccator conversus
+ingemuerit, salvus erit <note>(Ezech. XXXIII)</note>
+            </hi>. Sic ergo
+nec nos de parvulis in haeresi baptizatis desperare
+debemus, si mors eos praeoccupaverit, antequam ad
+legitimam manus impositionis reconciliationem
+pervenerint: quam tamen nullus in haeresi baptizatus
+<pb ed="PL" n="1265A"/>
+negligere debebit, si necessitas mortis non impedierit.</p>
+          </div>
+<div type="textpart" n="10">
+            <head>X.</head>
+            <p>
+ Haec ergo ego vester cliens vestrae paternitati
+libentissime obediens breviter et fideliter notare
+festinavi, quae vobis futura in synodo necessaria non
+<pb ed="PL" n="1266A"/>
+dubitavi. Deus autem pacis et solatii iter vestrum
+in sua prosperitate disponat, vestramque beatitudinem
+semper incolumem nobis cito reducere dignetur,
+domine Pater amantissime.
+
+</p>
+          </div>
+        </div>
+      </div></body></text></TEI>

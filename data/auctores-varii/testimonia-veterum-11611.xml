@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Testimonia veterum</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">202</biblScope>
+        <biblScope unit="column" from="401D" to="404A"/>
+        <idno type="mlat-text">11611</idno>
+        <idno type="mlat-source">AucVar.TesVet11</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/518/11611"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. <hi>Nicolai monachi Clarevallensis epistola 25, quam prioris sui nomine scripsit ad Henricum episcopum Trecensem.</hi> </head>
+
+<pb ed="PL" n="401D"/>
+<p>Abbas Cellensis vir religiosus ac timens Deum,
+<pb ed="PL" n="402D"/>
+homo bonus et testimonium bonum habens a bonis,
+vita et litteratura conspicuus, nobis quoque
+tanta familiaritate devinctus, ut non sit unus de
+caeteris, sed prae caeteris unus. Omnia nostra sua
+sunt, et sua nostra sunt; nos in illo, et ipse in nobis
+<pb ed="PL" n="403A"/>
+unus est de ordine suo, in quo domino abbati
+nostro <note>( <hi>S. Bernardo</hi> )</note> amico vestro multum complacuit,
+etc.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>II. <hi>Joannis Saresberiensis epistola 172 ad Henricum comitem.</hi> </head>
+<p>Quas quaestiones cum mihi Albericus Remensis,
+quem cognominant de porta Veneris, quae vulgo
+Valesia dicitur, nomine vestro adhibitis aliquot litteratis
+viris proposuisset, ut verum, domine, fatear
+obstupui, nec quaerenti potui habere fidem,
+donec venerabilem virum, fidelissimum et devotissimum
+vobis, abbatem S. Remigii adduceret, qui
+et ipsas proponeret quaestiones, et ad eas cum
+multa precum instantia pro amore vestro et suo
+peteret responderi: pro certo affirmans vobis in
+<pb ed="PL" n="404A"/>
+vita nihil esse jucundius quam cum litteratis viris
+et de litteris habere sermonem.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>III. <hi>Kalendarium Ecclesiae Carnotensis.</hi> IX <hi>Kalend. Martii.</hi> </head>
+<p>Obiit piae recordationis D. Petrus Carnotensis
+episcopus, qui prius fuerat abbas S. Remigii Remensis,
+qui antiquam banni consuetudinem Theobaldo
+comite assentiente reformavit.</p>
+<p> <hi>Petro abbati de Cella scribunt Bernardus epistola
+293; Joannes Saresberiensis epistola</hi> 75, 77, 81, etc., <hi>et Nicolaus Clarevall. epist.</hi> 
+ 20, 24, 28, etc. <hi>Eidem abbati S. Remigii Saresberiensis idem epist.
+280, et Alexander papa III, passim. Episcopi vero
+Carnotensis meminit Stephanus Tornacensis epistola</hi> 
+136.
+
+</p>
+      </div>
+</div></body></text></TEI>

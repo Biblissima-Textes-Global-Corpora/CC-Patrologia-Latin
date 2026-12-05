@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Hildegardem</title>
+      <author><persName>Catwallonus Rothonensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Catwallonus Rothonensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">141</biblScope>
+        <biblScope unit="column" from="1281B" to="1284A"/>
+        <idno type="mlat-text">9867</idno>
+        <idno type="mlat-source">CatRot.EpAdHi2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1804/4835/9867"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad Hildegardem</head>
+<p>
+          <pb ed="PL" n="1281B"/>Abbas CATWALLONUS Rothonensis coenobii cum
+sibi commisso grege, HILD. Andegavorum reginae,
+salutarium munus orationum.</p>
+<p>
+          <pb ed="PL" n="1282B"/>Gratias referimus, quod per nuntios et litteras
+frequentes humilitatem nostram visitare non es dedignata,
+obsecrans in orationibus nostris tui meminisse.
+<pb ed="PL" n="1283A"/>
+Unde si tibi Deum aliqua per nos fiducia confidis
+propitiari, scito quia, licet sumus peccatores,
+pro nobis ipsis non sufficientes, tui quotidie memoriam
+agimus ad Dominum. Jam dudum enim nobis
+non incognitum est, quam sincerissime Deo religionis
+exhibeas cultum, et Dei servis obsequium: quae
+si fama silentio tegeret, ipsorum claritas operum
+non taceret. Hoc unum omnimodis monemus, ut in
+bono ardentius proficere studeas. Quoniam igitur
+monasterium nostrum, quod vetustate sui pene vicinum
+est ruinae, proximo Martio restaurare, si annuerit
+Divinitas, disponimus; transmittimus ad te
+<pb ed="PL" n="1284A"/>
+hunc fratrem gratia mercandi vinum in concessis
+Dei munificentia vindemiis. De quo non ignavi sollicitudine
+formidamus, ne ob discordiam, quae inter
+dominum tuum et principem Britanniae agitatur, ab
+aliquo patiens impediatur. Tuo itaque eum committimus
+tutamini, postulantes, ut pro Salvatoris, cui
+famulamur, honore, in quocunque negotio eguerit
+subsidio, ei non negligas adsistere. Sed et de teloneis
+in omni loco et portu, qui vestrae ditioni subjacet,
+oramus ut liberum abire sinas, sicut in te
+confidimus, Vale.
+
+</p>
+      </div>
+</div></body></text></TEI>

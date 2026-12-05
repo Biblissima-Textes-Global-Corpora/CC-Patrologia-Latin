@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Additio ex codice Vallicellano</title>
+      <author><persName>Benedictus canonicus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Benedictus canonicus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">78</biblScope>
+        <biblScope unit="column" from="1053B" to="1054C"/>
+        <idno type="mlat-text">8081</idno>
+        <idno type="mlat-source">BenCan.AdExCoV</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1272/3078/8081"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Additio ex codice Vallicellano</head>
+<p>
+          <pb ed="PL" n="1053B"/>Hae sunt festivitates, in quibus dominus pontifex
+debet coronari. In festivitate videlicet sanctorum
+quatuor Coronatorum, in festivitate sancti Martini,
+ubi dicitur titulus Aequitii; in festivitate sancti Clementis;
+in Dominica de Adventu; in Dominica de <hi>Jerusalem;</hi> 
+ in Dominica de <hi>Gaudete,</hi> in festivitate
+Domini, in festivitate sancti Stephani, in Epiphania,
+in Dominica <hi>Laetare, Jerusalem,</hi> in Pascha, in feria
+secunda ad sanctum Petrum, in Dominica <hi>Ego sum
+Pastor bonus,</hi> in Ascensione, in Pentecoste, in festivitate
+<pb ed="PL" n="1053C"/>
+sancti Petri, in anniversario suo, in festivitate
+sancti Silvestri.</p>
+<p>Hae sunt nocturnales stationes sancti Petri. Dominica
+de <hi>Gaudete,</hi> Epiphania, Ascensio Domini, Pentecostes,
+festivitas sancti Petri, et ejus Octava;
+festivitas sancti Andreae. In unaquaque earum stationum
+scholae palatii, scilicet cardinales, diacones,
+subdiacones, cantores regionarii, acolythi debent
+habere V solid. den. de altari sancti Petri pro coenatica.
+<pb ed="PL" n="1054B"/>
+Archidiaconus XVIII den., pro his qui cantant LX,
+canonici XII solid., et ad Missam medietatem altaris
+inter eos et capellanos domini papae usque ad finem.
+Si deerit dominus pontifex, et venerit cardinalis solus
+cantare Missam, in quacunque statione totam
+medietatem altaris habent praedictae scholae. Cardinalis
+qui cantat Missam habet tertiam partem oblationis;
+sed si habet aliquem socium cardinalem, non
+fit ita; sed oblatio, sicut mos est, communiter dividatur
+per scholas.</p>
+<p>
+          <pb ed="PL" n="1054C"/>Hae sunt sancti Petri diurnae stationes. In omnibus
+Sabbatis quatuor temporum, in Dominica Quinquagesimae,
+Dominica in Passione, feria secunda post
+Pascha, Dominica <hi>Ego sum Pastor bonus,</hi> in litanias
+majores, in Dedicatione, et in Cathedra sancti Petri.
+In unaquaque harum stationum accipiunt V solid, et
+oblationem. Sed dominus pontifex accipit <emph>154</emph> XX
+solid. in nocturnis stationibus, quando accenduntur
+ retia; et in diurnis, quando accenduntur candelae.
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Orationes</title>
+      <author><persName>Julianus Toletanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Julianus Toletanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">96</biblScope>
+        <biblScope unit="column" from="757" to="760B"/>
+        <idno type="mlat-text">8591</idno>
+        <idno type="mlat-source">JulTol.Oratio</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1426/3573/8591"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>INLATIO.</head>
+
+<pb ed="PL" n="757"/>
+<p>Dignum et justum est, nos tibi gratias agere, Domine
+sancte, Pater aeterne, omnipotens Deus, per Jesum
+<pb ed="PL" n="758"/>
+Christum Filium tuum Dominum nostrum. Cujus
+divinitatis immensitas sic ineffabiliter circumplectitur
+omnia, ut in singulis creaturis permaneat tota,
+<pb ed="PL" n="759A"/>
+et in omnibus habitet universa. Non minoratur in
+minimis, non augetur in magnis. Non concluditur
+tempore, non astringitur quantitate. Non initio
+coepta, non termino finienda. A quo totus homo et
+creatus est ad justitiam sine peccato, et reparatus est
+post ruinam sacrificio ejusdem Christi mundissimo.
+Per ipsum quem in unitate trinae virtutis conlaudant
+coelestia pariter et terrena, hymnum dulci modulatione
+proclamantia, atque ita dicentia. Sanctus, etc.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>AD ORATIONEM DOMINICAM.</head>
+<p>Accepturi, fratres charissimi, intra mortalia viscera
+coeleste sacrificium, et intra cubiculum humani
+pectoris hospitem Deum; mundemus conscientias
+nostras ab omni labe vitiorum, ut nihil sit in nobis
+subdolum vel superbum; sed in humilitatis studium,
+<pb ed="PL" n="759B"/>
+et charitatis assensum per escam et sanguinem Domini
+corporis fraternitas cuncta copuletur, ut cum
+<pb ed="PL" n="760A"/>
+fiducia dicere mereamur e terris: Pater noster qui
+es, etc.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>ORATIO <hi>In missa Mozarabica post manuum lotionem recitanda</hi> </head>
+<p>Accedam ad te in humilitate spiritus mei, loquar
+ad te, quia multam spem <hi>in fortitudine</hi> dedisti me.
+Tu ergo, Fili David, qui revelato mysterio ad nos in <hi>carnem</hi> 
+ venisti, <hi>clave</hi> crucis tuae secreta cordis mei
+adaperi, mittens unum de seraphim, <hi>qui candenti carbone
+illo qui</hi> de altari tuo <hi>sublatus est,</hi> sordentia labia
+mea <hi>emundet,</hi> mentem enubilet, <hi>docendique</hi> materiam
+subministret, ut lingua, quae proximorum utilitati
+per charitatem servit, <hi>nec</hi> erroris <hi>insonet</hi> casum,
+sed veritatis <hi>resultet</hi> sine fine praeconium. <hi>Per te,
+Deus meus, qui vivis et regnas in saecula saeculorum.
+<pb ed="PL" n="760B"/>
+Amen.</hi> 
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Prologus ad sermones S. Petri Chrysologi</title>
+      <author><persName>Felix Ravennatensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Felix Ravennatensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">89</biblScope>
+        <biblScope unit="column" from="359D" to="360D"/>
+        <idno type="mlat-text">8383</idno>
+        <idno type="mlat-source">FelRav.PrAdSeS</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1382/3367/8383"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Prologus ad sermones S. Petri Chrysologi</head>
+<p>
+          <pb ed="PL" n="359D"/>Divina charismatum dona de coelesti thesauro prolata,
+dum largis virtutum mysteriis religiosa corda
+uberrime replevere, ita suavitatem sancti Spiritus
+odorifica narratione distribuunt, ut manifestis pandantur
+elogiis, et ornamenta salutis existant, juxta
+Domini vocem in sacris Evangelii paginis intonantem: <hi>Qui credit in me, flumina de ventre ejus fluent
+aquae vivae;</hi> 
+ et iterum: <hi>Aperi ostium, et implebo illud;</hi> 
+et Salomon: <hi>Spiritus dabit sapientiam quaerentibus
+se, et docentium linguas facit disertas.</hi> Quamobrem
+venerabilis beatusque pontifex Petrus, Ravennatis
+Ecclesiae praefulgidum decus, et catholicae
+veritatis praecipuus doctor, calore superni amoris
+<pb ed="PL" n="360D"/>
+accensus, et rigatione perennis gratiae irroratus,
+digno eloquii ornamento, vernantium lectionum
+opuscula de singulis Evangeliorum parabolis polito
+sermone conficiens, delectabili dulcedine aures omnium
+replevit et corda. Proinde, dilectissimi, tanti
+pastoris intenta et anxia mente scripta legamus, et
+ardenti desiderio ulnisque spiritualibus amplectamur:
+quatenus fructum laboris in nostrae mentis cellaria
+recondentes, simul cum eo magnificae laudis gloria
+perfruamur, et praemia aeterni muneris capiamus.
+Hoc humilis praesul Felix, de pauperculi cordis
+cellario, sermones legentibus exiguum obtulit
+munus.
+</p>
+</div>
+</div></body></text></TEI>

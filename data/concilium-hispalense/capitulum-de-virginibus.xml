@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Capitulum de virginibus</title>
+      <author><persName>Concilium Hispalense</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Concilium Hispalense</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">88</biblScope>
+        <biblScope unit="column" from="1071B" to="1072B"/>
+        <idno type="mlat-text">8317</idno>
+        <idno type="mlat-source">ConHis.CaDeVi</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1100/3304/8317"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Capitulum de virginibus</head>
+<p>
+          <pb ed="PL" n="1071B"/>Undecima actione cum consensu communi decrevimus,
+ut monasteria virginum in provincia Baetica
+condita monachorum administratione ac praesidio
+gubernentur. Tunc enim salubria Christo dicatis virginibus
+providemus, quando eis patres spirituales
+eligimus, quorum non solum gubernaculis tueri, sed
+etiam doctrinis aedificari possint. Hac tamen circa
+monachos cautela servata, ut remoti ab earum peculiaritate
+nec usque ad vestibulum habeant accedendi
+familiaritate permissum, sed neque abbati, vel ei qui
+praeficitur extra eam quae praeest, loqui virginibus
+Christi aliquid, quod ad institutionem morum pertinet,
+licebit. Nec cum sola quae praeest frequenter eos
+colloqui oportet; sed cum testimonio duarum aut
+trium sororum: ita ut rara sit accessio, brevis locutio.
+<pb ed="PL" n="1071C"/>
+Absit enim ut monachos, quod etiam dictu nefas
+<pb ed="PL" n="1072B"/>
+est, Christi virginibus familiares esse velimus: sed
+juxta ut jussa regularum vel canonum admonent,
+longe segregatos atque sejunctos, eorum tantum easdem
+gubernaculis deputamus: constituentes, ut
+unus monachorum probatissimus eligatur, cujus curae
+sit praedia earum rustica vel urbana intendere, fabricas
+instruere, vel si quid aliud ad necessitatem monasterii
+providere: ut Christi famulae pro animae suae
+tantum utilitate sollicitae, solis divinis cultibus vivant,
+operibusque suis inserviant. Sane is qui ab abbate
+praeponitur, judicio sui episcopi comprobetur. Vestes
+autem illae iisdem coenobiis faciant, quibus tuitionem
+exspectant, ab iisdem denuo, ut praedictum est, laborum
+fructus et procurationis suffragium recepturae.
+</p>
+</div>
+</div></body></text></TEI>

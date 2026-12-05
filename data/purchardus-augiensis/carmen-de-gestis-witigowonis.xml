@@ -1,0 +1,842 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Carmen de gestis Witigowonis</title>
+      <author><persName>Purchardus Augiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Purchardus Augiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="351A" to="364D"/>
+        <idno type="mlat-text">9809</idno>
+        <idno type="mlat-source">PurAug.CaDeGeW</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1780/4780/9809"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  <particDesc><listPerson type="speakers"><person xml:id="poeta"><persName>Poeta</persName></person><person xml:id="augia"><persName>Augia</persName></person></listPerson></particDesc></profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>ADMONITIO PRAEVIA.</head>
+<p>
+            <pb ed="PL" n="351A"/>Witigowo abbas Augiae divitis post Ruodmannum,
+Sangallensibus infestum, annis 985-997 praefuit.
+Cujus domi forisque gesta Purchart monachus
+ex decreto Patrum Augiensium scribenda
+suscepit, et anno 993 aut 994, incepta atque ad
+hoc tempus usque perducta anno demum 996,
+continuatione auxit, qua iter Ottonis III Romanum
+verbo attigit. Liber, sub forma dialogi inter Poetam
+et Augiam versibus hexametris scriptus, curas abbatis
+in colligendis bonis monasterii dispersis, in
+construendis adornandisque ecclesiis, recenset,
+itinera ejus in obsequio regis facta et iter Romanum
+leviter perstringit, et privilegia inde reportata memorat.
+Versus quisque, quemadmodum supra in
+Hrotsuithae operibus vidimus, duabus partibus
+constat, in eumdem fere sonum exeuntibus.</p>
+<p>Codex unicus ex monasterio Augiae divitis bibliothecae
+Carlsruhanae illatus, referente socio doctissimo
+et de re nostra optime merito v. cl. Molter,
+consiliario intimo et bibliothecae praefecto, nobis innotuit
+<pb ed="PL" n="352A"/>,
+et serenissimi principis, Leopoldi Magni
+Ducis Badensis, jussu flagitanti mihi transmissus,
+jam editione nostra exprimetur. Est membranaceus
+in-4<hi rend="superscript">t</hi>º autographus, manu saeculi X exeuntis exaratus,
+ab auctore ipso hinc inde correctus, et calamo
+paulo graciliori ad finem perductus. Habetur carmen
+in codice n. CCV, olim signato, foll. 71-84.
+Post Alcuini quaestiones in Genesim et Capitula
+propositionum ad acuendos juvenes, atque interpretationem
+parabolarum Salomonis praecedit, cujus
+primae paginae partem adversam explet; sed libro
+pauca ante saecula denuo compacto, ordo paginarum
+turbatus est, ita ut quae hodie numeris 71, 72, 73,
+84, continuis male signantur, ut sententiarum ratio
+indicat, numeris 71, 72, 79, 80, 81, 82, 77, 78,
+73, 74, 75, 76, 83, 84, signandae sint; quarum qui
+dem 71-78 quaternionem, 79-82 duernionem efficiunt,
+83 dimidiata est, 84 parte aversa Parabolarum
+initium exhibet. Jam, justo ordine restituto,
+poetam nostrum audiamus.
+</p>
+        </div>
+      <div type="textpart" n="2">
+        <head>DE GESTIS WITIGOWONIS ABBATIS.</head>
+
+<pb ed="PL" n="351"/>
+<p>
+          <pb ed="PL" n="351B"/>Reverentissimo Augiensium Patrum senatui, spiritalem
+vitam in Christi dilectione possidenti, Purchart,
+juxta tantae sublimitatis velle se ut inferiorem
+in omnibus obedire.</p>
+<p> « Cum totius fons sapientiae videatur derivatim e
+vestri cordium fluentis emanare, atque virentia
+prata vestrorum secundum apostolicam regenerationem
+filiorum indaganter irrigare, miror, cur me
+horum omnium stolidissimum, qui nec flosculo exarescentis
+feni ulla ratione possum comparari, ad
+tam sublime opus scribendum sicut in sequentibus
+apparet eligere dignaremini. Sed me ut existimo
+scire, vestra paternitas, semper pietatis visceribus
+redundans, doluit me somno pigritiae deditum imis
+incumbere, ac numquam ad aliorum matura studia
+<pb ed="PL" n="351C"/>
+me ipsum provocando erigere; ac ob id, ut credo,
+non pro idoneae artis peritia, sed ut otio vacanti
+alicujus operis preberentur medicamina, injuncta
+est mihi a vobis sequentium rerum ad explicandam
+seriem, licet herilis, mihi tamen minus diserto impossibilis
+<pb ed="PL" n="352B"/>
+oboedientia. Scripsi enim, vestra coactus
+jussione, quando cepit, vel quomodo dominus noster
+venerabilis abbas Witigowo virtutum studiis in hac
+floruit potestate, quomodo etiam in suae prelationis
+initio praedia nostra, tempore Ruodmanni abbatis
+captivata pace, ab invasoribus direpta penitusque
+vastata, in integrum adquirendo restituit, et quanto
+ardore in servitio Dei flagrans, ad ipsa divina officia
+celebranda qualia vel quanta aecclesiarum templa
+in quibusdam ad nos pertinentibus locis constituit,
+suisque de rebus opulentissime dotavit. Quid
+enim per decem annos hujus jam prelationis regimen
+subeundo in hoc loco fecerit sub aecclesiarum
+structuris, et in variis diversi operis arcuum columnarumque
+celaturis, in altaribus quoque et in crucibus
+<pb ed="PL" n="352C"/>
+auro atque argento fabrefactis, illis quippe
+preciosis monilibus mira gemmarum textura insertis,
+non pretermittit intactum stilus haec omnia
+scribentis. Et quod per singulos annos fecisse probatur,
+in uniuscujusque operis consummatione
+<pb ed="PL" n="353A"/>
+singulariter declaratur. Igitur sub quadam apellatione
+loci personam feci meis assertionibus occurrere;
+scribensque sub exametris versibus in pronum
+currentibus, omnia studui, Deo adjuvante,
+vestrisque orationibus, fine tenus perficere.--Sed
+quia vestro, Patres reverentissimi, alligatus imperio,
+licet me per nullum utilitatis incrementum
+sciam subsistere, et tamen conatus sim me ad ea
+quasi audacter objicere, quae etiam alii fortioris
+<pb ed="PL" n="354A"/>
+ingenii expavescendo neglexere, rogo, ut in tam
+audacibus ceptis non superbam aestimationem meae
+protervitatis, sed pocius intueri velitis mei humillimam
+ intentionem oboedientis. Si qua etiam
+reprehensio, quam multam esse non nego, latitantis
+vitii in hoc opusculo a vobis possit videri, hanc, ne
+offendiculo fiat vera cognoscere volentibus, latenter
+emendare dignamini. » 
+<l>
+<pb ed="PL" n="353"/>INCIPIT HIC TEXTUS PER DICTA POETICA SCRIPTUS,</l>
+<l>FLOREAT IN QUANTIS ORNATIBUS AUGIA FELIX</l>
+<l>HAC IN STRUCTURA, QUAM FECIT NOBILIS ABBA</l>
+<l>DANS STUDIUM CHRISTO, QUI NOMEN HABET WITIGOWO.</l>
+        </p>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<lg>
+
+<pb ed="PL" n="353B"/>
+<l>Inquisita refer, quid plores, Augia mater,</l>
+<l>Auctrix cunctorum, Domino donante, bonorum;</l>
+<l>Vertice crispantes aut quid divellere crines</l>
+<l>Tu conare, genas aut dilaniare tenellas?</l> 
+<l n="5">Quidve rigans lacrimis malas residere videris,</l>
+<l>Vultu summisso, veluti sub carceris antro?</l> 
+<l>Quid pia mater, habes, quod sic tua tempora defles,</l>
+<l>Aureolae pacis semper vernantia ramis?</l> 
+<l>An donis Domini vis sic ingrata videri,</l>
+<l n="10">Anne recordaris niteas quo stemmate lucis?</l> 
+<l>Ipse tibi talem quoniam concessit honorem,</l>
+<l>Semet in orbe locus de quo non jactitat ullus.</l> 
+<l>Nam pietate sua sic disponente, remota</l>
+<l>
+<pb ed="PL" n="353C"/>Omnibus e terris, spetiali pace quiescis,</l>
+<l n="15">Libertate potens, terrena negotia spernens,</l>
+<l>Solius Domini tantum sociaris amori,</l>
+<l>Quod libertatis laus creditur esse perennis.</l> 
+<l>Servitioque sacrae fervens devota Mariae,</l>
+<l>Dignius in terris ejus thorus ipsa vocaris;</l>
+<l n="20">Quod speciale decus tibi contulit ipse benignus,</l>
+<l>Inspirata sacro genuit quem Pneumate Virgo.</l> 
+<l>Cur non exultas, opibus quae plena redundas?</l> 
+<l>Quod super astra volat, quicquid maris unda ministrat,</l>
+<l>Si quid gignit humus, tis suppeditatur in usus.</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<lg>
+<l n="25">Fili, quid loqueris? puer es, puerilia dicis.</l> 
+<l>Quid me vexari luctu mentiris inani?</l> 
+<l>
+<pb ed="PL" n="353D"/>Cum me despiciat sponsus solamque relinquat,</l>
+<l>Acsi captivam, nullo solamine fultam.</l>
+          </lg>
+        </sp>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<lg>
+<l>Ut mos est puero si nunc puerilia dico,</l>
+<l n="30">Est mihi dicendum, nulla racione silendum,</l>
+<l>Numquam femineis credi debere querelis;</l>
+<l>Sed de quo sperni videaris prode roganti.</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<lg>
+<l>Credo, tui cordis non est presumptio talis:</l>
+<l>Nescio sed cujus solamine tutus alius,</l>
+<l n="35">
+<pb ed="PL" n="354B"/>Plasphemas audes me contra mittere voces.</l> 
+<l>Non tamen hoc miror, cum sponso spreta relinquor,</l>
+<l>Me vilem precii retinent quo judice cuncti.</l> 
+<l>Sed non sum vanis mulier clamosa querelis,</l>
+<l>Perfectae fidei volo qui succumbere legi,</l>
+<l n="40">Pulcher apostolico quam laudat dogmate sermo</l>
+<l>Dicens:  « Vir talis qui non datur esse fidelis,</l>
+<l>Debet salvari fretus muliere fideli. » </l>
+<l>Et veniet tempus quando devictus amicus</l>
+<l>Languet amore meo; remeat, stabilisque manendo</l>
+<l n="45">Congaudendo suae sua tollit gaudia sponsae.</l> 
+<l>Tuque tui similes, post foedera tanta, calones,</l>
+<l>Non estis ausi me voce lacessere turpi.</l>
+          </lg>
+        </sp>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<pb ed="PL" n="354C"/><lg>
+<l>Qui sub jure tuo servili compede vivo,</l>
+<l>Debeo, si merui, te precipiente feriri;</l>
+<l n="50">Nam decet ut propriis dicionibus ipsa fruaris,</l>
+<l>Atque regenda regas tu, non aliena potestas.</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<lg>
+<l>Non aliena mihi possunt haec jura videri,</l>
+<l>In quibus ipsa potens sum sponsi sceptra capescens,</l>
+<l>Tantum si stabilem mecum retinere valerem</l>
+<l n="55">Hunc preceptorem, virtutum flore nitentem,</l>
+<l>Qui mihi totus amor sacer et moderaminis auctor</l>
+<l>Claret, propterea sine quo non est mihi vita;</l>
+<l>Nam sitis igne pio magis uror cumque bibendo.</l>
+          </lg>
+        </sp>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<lg>
+<l>
+<pb ed="PL" n="354D"/>Cum stulte fusis a me sis lesa loquelis,</l>
+<l n="60">Territus inde meus coepit decrescere sensus,</l>
+<l>Ac ad quae loqueris mihi surdo non patet auris.</l> 
+<l>Fac, rogo, quapropter, tibi quod sapientia mater</l>
+<l>Suadendo jubeat, sonti tua dextera parcat;</l>
+<l>In veniae donis mihi sit correptio dulcis.</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<lg>
+<l n="65">Esto securus, quoniam patientia virtus</l>
+<l>Me docuit verae convitia spernere queque;</l>
+<l>Rebus in adversis nec abessent prospera mentis,</l>
+<l>
+<pb ed="PL" n="355A"/>Si sponsus solum vellet sibi vivere mecum</l>
+<l>Continuus, stabilis, nusquam pergendo localis.</l>
+          </lg>
+        </sp>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<lg>
+<l n="70">De pietate tua confidens, obtima domna,</l>
+<l>Ex his quae dixi veniam me posse mereri,</l>
+<l>Quae nunc ignoro de te perquirere tempto.</l> 
+<l>Dic mihi, Ruodmanni post funera, patris amandi,</l>
+<l>Qui diversorum tibi dotes auxit honorum,</l>
+<l n="75">Sed pro morte sua viduatis vestibus usa,</l>
+<l>Quid sit quod thalamis iterum sociata fruaris.</l> 
+<l>Quis vel quantus erit, quem sic tuus ignis adurit,</l>
+<l>Aut quando taedas celebrasti dic, rogo, tantas?</l> 
+<l>Quae sic obscurae me tunc tenuere latebre,</l>
+<l n="80">Quod non me tantis licitum fuit adfore festis?</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<pb ed="PL" n="355B"/><lg>
+<l>Haec si nosse velis, penetrale revisere mentis</l>
+<l>Te jubeo; pateat tibi quod mea dictio firmat.</l> 
+<l>Quod me conjugiis iterato foedere cernis</l>
+<l>Innexam, vita postquam privabar amata</l>
+<l n="85">Ruodmanni patris, mihi qui largitor honoris</l>
+<l>Augebat dotes sub gaza divite pollens,</l>
+<l>Ut ne mireris per dicta futura moneris.</l> 
+<l>Nam me cum solam, nullo custode, relictam</l>
+<l>Sentirent homines sub iniqua peste latentes,</l>
+<l n="90">In me, nullus erat quia vindex, arma movebant,</l>
+<l>Rebus me patriis, eversis funditus arvis,</l>
+<l>Privantes, tractu sub predae, flebile dictu!</l> 
+<l>Aequabatque solo me sternens dira cupido</l>
+<l>Illorum, quondam caeli super astra levatam.</l> 
+<l n="95">
+<pb ed="PL" n="355C"/>Ambicione pari necnon in pectore capti,</l>
+<l>Predia sub scripto mihi tradita tempore prisco.</l> 
+<l>Nil sibi justiciae servantes, obtinuere.</l> 
+<l>Talibus in furiis impune furentibus illis,</l>
+<l>Sedi deplorans, pectus manibusque cruentans;</l>
+<l n="100">Nam fuit augmentum luctus geminata malorum</l>
+<l>Sors, funus patris, funestaque preda latronis.</l> 
+<l>Sed tamen e tanto tractabam plurima damno.</l> 
+<l>Inter tot casus defensor cum mihi nullus</l>
+<l>Staret, quo talem possem superare laborem.</l> 
+<l n="105">Devenere mei turbato corde coloni</l>
+<l>Acciti de me, mihi consiliumque dedere</l>
+<l>Utile, quod signis ratio firmabat apertis.</l> 
+<l>Nostrum communem nam me replicante laborem,</l>
+<l>Illorumque mei per casus damna videri:</l>
+<l n="110">
+<pb ed="PL" n="355D"/> <hi>Mater consiliis,</hi> dicebant, <hi>utere nostris.</hi> </l>
+<l> <hi>Exagitent lites si te bellique furores,</hi> </l>
+<l> <hi>Nec tibi nec nobis nullius summa salutis</hi> </l>
+<l> <hi>Adsit, fautoris nec spes solatia dantis,</hi> </l>
+<l> <hi>Te magis obtamus, quod honestius esse probamus,</hi> </l>
+<l n="115"> <hi>Huic desponsari, cujus dicione tueri</hi> </l>
+<l> <hi>Possis, raptori maneas quam pastus hianti:</hi> </l>
+<l> <hi>Res etiam nostrae cujus munimine salvae</hi> </l>
+<l> <hi>Tutentur nobis sub pacis flore prioris.</hi> </l>
+<l>Hunc ego conquirens, has coepi promere voces:</l>
+<l n="120"> <hi>Dicite, filioli, si vir queat unus haberi</hi> </l>
+<l>
+<pb ed="PL" n="356A"/> <hi>Inventus, mundo qui conversetur in isto,</hi> </l>
+<l> <hi>Talis vel tantus, virtutibus undique septus,</hi> </l>
+<l> <hi>Ut pacem capiam, cui certo foedere nubam,</hi> </l>
+<l> <hi>Atque fugans hostes nobis hucusque nocentes,</hi> </l>
+<l n="125"> <hi>Robur virtutis sponsi gerat ipse prioris.</hi> </l>
+<l>Tunc monstrabatur, qui nunc superesse videtur,</l>
+<l>Vir magni meriti, laudamine congruus omni,</l>
+<l>Christo dilectus, domnus Witigowo vocatus,</l>
+<l>Utilis in lingua, cui sancta sophya magistra.</l> 
+<l n="130">Fecerat hunc omni doctorem celitus orbi,</l>
+<l>Et bona quae verbis docet, haec colit omnia factis.</l> 
+<l>Nullius plectrum linguae, non organa vocum,</l>
+<l>Nec quae de factis resonat scriptura beatis,</l>
+<l>Enarrare valet pietas quam maxima constet</l>
+<l n="135">Huic domino patri, qui templum Pneumatis almi</l>
+<l>
+<pb ed="PL" n="356B"/>Factus, divinae sedes est atque sophiae.</l> 
+<l>Hinc quoque consilii capiens munimina tanti,</l>
+<l>Per regale datum, per pontificumque senatum,</l>
+<l>Talibus electo meritis sum tradita sponso,</l>
+<l n="140">Qui decus omne mihi retulit mox dote recenti;</l>
+<l>Ejus quin totum sub dextro jure sinistrum</l>
+<l>Deficiens, in me nullam vim posset habere,</l>
+<l>Ipse domi mecum si vellet vivere tantum,</l>
+<l>Ut jam precinui, cessans hinc inde vagari.</l>
+          </lg>
+        </sp>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<lg>
+<l n="145">Quae modo dicuntur de te, si firma probantur,</l>
+<l>Tristibus abjectis decet ut magis ipsa fruaris</l>
+<l>Laeticia, munitor cujus manet iste senator,</l>
+<l>Tantas vel tales cujus fert actio laudes.</l> 
+<l>Sed quos flendo canis grandi gemituque revolvis</l>
+<l n="150">
+<pb ed="PL" n="356C"/>Motus instabiles ejus gressusque vagantes,</l>
+<l>Ni fallor, credo, dubia nec mente recondo,</l>
+<l>Ejus pergentis non se res ducit inanis;</l>
+<l>Tu, tam continuus quo tendat transitus ejus</l>
+<l>Dic inquirenti tantum ratione patenti,</l>
+<l n="155">Menteque qua vadit res protinus ipsa probabit.</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<lg>
+<l>Pulsat sepe viam diverso tramite tritam</l>
+<l>Circumquaque vagus meus hic per devia sponsus.</l> 
+<l>Sepius ad regem cursum tenet ecce frequentem;</l>
+<l>Quo per multorum morulas tardando dierum</l>
+<l n="160">Congaudet regi, quia collaetatur et illi.</l> 
+<l>Nam cum doctiloquum sapientia conderet ipsum,</l>
+<l>Dicitur os regis, populorum lingua salubris,</l>
+<l>Inter catholicas primas rutilando columnas;</l>
+<l>
+<pb ed="PL" n="356D"/>Regum rectores, comitum docet atque cohortes.</l> 
+<l n="165">Rege jubente, suis parent simul omnia dictis.</l> 
+<l>Contra velle suum se vertit nemo retrorsum;</l>
+<l>Esse manum regis nam plebs hunc predicat omnis.</l> 
+<l>Taliter hic tardans, sceptris regalibus astans,</l>
+<l>Ecce domi sponsae non vult memor esse relictae.</l> 
+<l n="170">Tandem sceptrigeram cum tardus deserit aulam,</l>
+<l>Ad patriam rediens, demum venit alter ut hospes,</l>
+<l>Mansitat atque meis exosa mente sub alis</l>
+<l>Vix unam noctem, quod cogit transitus idem.</l> 
+<l>Hinc iterum votis capitur mens ire volentis,</l>
+<l n="175">
+<pb ed="PL" n="357A"/>Oret apostolicas ut prona mente lucernas;</l>
+<l>Ad persolvendum Romam vult visere votum.</l> 
+<l>Nilque moratur iter, veluti per tristia semper</l>
+<l>Me paciens solitis post se clamare querelis.</l> 
+<l>Cursu continuo tardans hic tempore longo,</l>
+<l n="180">Clauso multorum remeat sub fine dierum:</l>
+<l>Et veniens ad me, dicit:  « Carissima, salve! » </l>
+<l>Hoc etiam dicto, dicit:  « Celer inde valeto! » </l>
+<l>Primo fitque Vale, quam signent oscula Salve.</l> 
+<l>Circuit hinc omnem variis discursibus orbem,</l>
+<l n="185">Caute prospiciens cujus sit cespitis haeres,</l>
+<l>Invenit et de me se predia multa tenere.</l> 
+<l>Tunc faciendo moras, sedet illic rite gubernans</l>
+<l>Omne quod est fractum dinoscitur atque solutum,</l>
+<l>Sedes desertas destructaque tecta reformans.</l> 
+<l n="190">
+<pb ed="PL" n="357B"/>Colligit et fructus generat quos herbida tellus,</l>
+<l>Nolens incultae sine fructu rura jacere.</l> 
+<l>Dives possessis ita semper gaudet in arvis;</l>
+<l>Ex quorum sumptu desudat divite cultu</l>
+<l>Pervigil, aecclesias Domini sub honore dicatas</l>
+<l n="195">Gemmis ornari varium per stemma metalli,</l>
+<l>Et per structuras studet has augere politas;</l>
+<l>Cujus opus studii tibi paucis intimo, fili.</l> 
+<l>Purchardus ductor, summae probitatis amator,</l>
+<l>Regalem fiscum, Sleitheim cognomine dictum,</l>
+<l n="200">Ad laudem matris nobis dedit Omnicreantis,</l>
+<l>Sic tamen hunc tribuens, post ejus vivere presens</l>
+<l>Conjugis atque suae post nostrum dixerat esse.</l> 
+<l>Tunc stetit hic multos sine nostris usibus annos;</l>
+<l>
+<pb ed="PL" n="357C"/>Nam postquam vitae finem dux clauserat ipse,</l>
+<l n="205">Juxta condictum conjux possederat illum,</l>
+<l>Quae post hunc multis in mundo vixerat annis.</l> 
+<l>At quando domini, superest qui, jura subivi,</l>
+<l>Congruit ut donis promptus servivit in amplis</l>
+<l>Matronae tali regali stirpe fluenti,</l>
+<l n="210">Quod gessit studio sperans de foenore tanto,</l>
+<l>Quatinus haec eadem flaglando sic per amorem</l>
+<l>Hunc sibi continuo sociaret foedere firmo.</l> 
+<l>Et devicta suis per dona monentia votis,</l>
+<l>In sua jura locum propriae dedit ante notatum.</l> 
+<l n="215">Plurima quid refero? Confestim venerat <choice><sic>iilo</sic><corr>illo</corr></choice>,</l>
+<l>Moenibus et cunctis noviter docteque paratis,</l>
+<l>In partes varias quae solverat ipsa vetustas,</l>
+<l>
+<pb ed="PL" n="357D"/>Aedibus aecclesiam gemuit censuque neglectam.</l> 
+<l>Quam circumcingens et fundum lacius augens,</l>
+<l n="220">Fecit opus clarum, Domino pernobile templum,</l>
+<l>Adjungens omnem qui congruit, ecce decorem.</l> 
+<l>Rebus et ipsius nunc aecclesiasticus usus</l>
+<l>Sufficit ecce loco; laudetur Christus in illo.</l> 
+<l>Est alterque pagus noster Funginga vocatus,</l>
+<l n="225">Pulcher in aspectu, sub cultus fertilis usu,</l>
+<l>Quem dedit inprimis mihi certo foedere dotis</l>
+<l>
+<pb ed="PL" n="358A"/>Me sed adhuc teneram cum primo flore puellam</l>
+<l>Presul Pirminius cepisset amare beatus,</l>
+<l>Norma justitiae sub sobrietatis amore;</l>
+<l n="230">Hunc Witigowo meus pro cujus amore maritus</l>
+<l>Diligit in tantum, ni fallor protinus ipsum</l>
+<l>Ut mihi preferret, si res fortunaque vellet;</l>
+<l>Praecinui deflens nam me velut ante relinquens,</l>
+<l>Perdurare loco non semper cessat in illo.</l> 
+<l n="235">Ac ibi cum modicum spectaret stare sacellum,</l>
+<l>Quod signum tituli vox clamat garrula vulgi</l>
+<l>Presulis ob meritum venerandi, qui dedit illum,</l>
+<l>Esset ut ad munus mihi dotis in ordine primus,</l>
+<l>Has minimas aedes ex cunctis partibus augens</l>
+<l n="240">Alte constructum perfecit nobile templum.</l> 
+<l>
+<pb ed="PL" n="358B"/>Per girumque loci faciens habitacula claustri,</l>
+<l>Adjunxit cellas Domino famulantibus aptas,</l>
+<l>Hic ut securi vivant sine turbine mundi,</l>
+<l>Addens ex opibus quaecumque poposcerat usus.</l> 
+<l n="245">Tale monasterium Christi sub honore dicatum</l>
+<l>Iste meus studio patravit vir Witigowo.</l> 
+<l>Est tamen hoc operum tenuis velut umbra suorum,</l>
+<l>Nam graviora quidem perterrent quemque loquentem</l>
+<l>Sit quamvis sapiens, his est tractatibus expers.</l> 
+<l n="250">Finibus in multis, qua latus tenditur orbis,</l>
+<l>Servitium Domini celebratur corde fideli</l>
+<l>In sacris domibus, quas faecerat ipse benignus.</l>
+          </lg>
+        </sp>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<lg>
+<l>
+<pb ed="PL" n="358C"/>Mater, mira refers muliebri pectore merens.</l> 
+<l>Gaudia laetitiae tibi tergant vivere triste;</l>
+<l n="255">Convenit hoc pocius sub patris laudibus hujus.</l> 
+<l>Id non contemptus, sed honor tibi dicitur auctus.</l> 
+<l>Intendit recte regum secreta tenere,</l>
+<l>Ut sit principibus pariter perfectus amicus;</l>
+<l>Inde potens vere tuus est defensor ubique.</l> 
+<l n="260">Dic, si regificis umquam solamina donis</l>
+<l>Ille tibi ferret, quando de rege rediret.</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<lg>
+<l>Pre tulerat certe; non est mihi posse negare.</l> 
+<l>Nam testamentum quod per regale sigillum</l>
+<l>Munitum fuerat, dudum redeundo ferebat,</l>
+<l n="265">
+<pb ed="PL" n="358D"/>In quo libertas mea firmaturque potestas.</l>
+          </lg>
+        </sp>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<lg>
+<l>Per quae debet ei dare grates contio nostri;</l>
+<l>Nam sunt communis liberrima scripta salutis.</l> 
+<l>Hoc ad gaudendum, non tristi more dolendum,</l>
+<l>Te, rogo, commoveat quia sic tua sceptra coruscant.</l> 
+<l n="270">Dic et, apostolicos cum viseret ille patronos</l>
+<l>Romae, post reditum tibi ferret quale dativum.</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<pb ed="PL" n="359A"/><lg>
+<l>Quod dedit ipse mihi, licet essem pectore tristi,</l>
+<l>Tale fuit donum, quo non preciosius ullum;</l>
+<l>In quo ponendo spem, nulla pericla pavesco:</l>
+<l n="275">Vas cristallinum, Christi de sanguine plenum.</l>
+          </lg>
+        </sp>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<lg>
+<l>Dico laetanter: Gaude nunc, Augia mater,</l>
+<l>Munere pro tali, cum sis felicior omni</l>
+<l>Mundo; quam felix est et tuus ille fidelis,</l>
+<l>Subtilis talem tibi cui conjunxit honorem,</l>
+<l n="280">In quo, domna, vales culparum tergere sordes,</l>
+<l>Hostes ac gemini tibi non sunt, crede, timendi.</l> 
+<l>Et reliquis opibus si te pater ipse beatus</l>
+<l>Non claram faceret, tamen haec data dona notarent,</l>
+<l>
+<pb ed="PL" n="359B"/>Ut praecessores meritis precelleret omnes.</l> 
+<l n="285">Tantorum laudes operum, Deus accipe clemens!</l> 
+<l>Nam quod in his canitur tua gloria lausque probatur,</l>
+<l>Es qui per patrem dignatus mittere talem</l>
+<l>Augensi matri, quo plaudant munere nati.</l> 
+<l>Nobis alternis est sermo sed quia dictis,</l>
+<l n="290">Horum templorum structuram, quaeso, tuorum</l>
+<l>Ad laudem Domini quis fecerit, ede roganti.</l> 
+<l>Pingitur astrorum vario velut ordine coelum,</l>
+<l>Sic redimita tuis stellaris et ipsa sacellis.</l> 
+<l>Hoc decus esse tibi nec prisco tempore vidi,</l>
+<l n="295">Cum pater in mundo Ruodmannus vixerat isto,</l>
+<l>Quamvis et ipsius stares ditissima rebus.</l> 
+<l>Moenia tanta virum peragi sic posse per unum,</l>
+<l>
+<pb ed="PL" n="359C"/>Miror, bis quinis tam parvi temporis annis,</l>
+<l>Ex obitu numerus quos ordine continet ejus.</l> 
+<l n="300">In meliora locum mutavit quis, rogo, totum</l>
+<l>Hunc pulchre renovans gemmisque micantibus ornans?</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<lg>
+<l>Pulchrius ut cernis quod fulget in aedibus istis,</l>
+<l>Hoc totum fecit, modo qui proximus haesit.</l> 
+<l>Nam velut ipse canis, domini de morte prioris</l>
+<l n="305">Ascendit decimum nunc orbita solis in annum,</l>
+<l>Quos me predoctae Witigowo rexerat iste.</l> 
+<l>Ac ut precinui, licet huc illucque vagari</l>
+<l>Numquam cessaret, mihi rarus semper et esset,</l>
+<l>Impigre nullum tamen intermiserat annum,</l>
+<l n="310">Hunc operis facto quin claudere vellet in uno;</l>
+<l>
+<pb ed="PL" n="359D"/>Et quando cepit vel quando cepta peregit,</l>
+<l>Nunc tibi colloquiis a me monstratur apertis.</l> 
+<l rend="indent">Ceperat in primo mihi cum dominarier anno (985),</l>
+<l>Est latus aecclesiae levum genitricis ad almae,</l>
+<l n="315">Fundans eximium devota mente sacellum,</l>
+<l>Quod Januarii voluit sub honore dicari,</l>
+<l>Caelestis patriae quem fecit amore subire</l>
+<l>Palmam martyrii victrix confessio Christi</l>
+<l>In quo dispositis divinis cultibus aris,</l>
+<l n="320">
+<pb ed="PL" n="360A"/>Una beate tibi protomartyr, Stephane, Christi</l>
+<l>Est erecta, preces ut clemens ipse receptes,</l>
+<l>Quas devotorum tibi fundit contio fratrum</l>
+<l>Altera, Laurenti, tibi cernitur atque dicari,</l>
+<l>Tu simul ut votis te rite precantibus adsis.</l> 
+<l n="325">In medio quarum Witigowo, norma bonorum,</l>
+<l>Erexit celsam studiis ferventibus aram,</l>
+<l>Hanc ornans tabula gemmis auroque parata</l>
+<l>Qua Januarii concluserat ossa beati.</l> 
+<l>In tali primum studio perduxerat annum.</l> 
+<l n="330">Voces omnigenae dicant: Tibi gloria, Christe! (I)</l>
+<l rend="indent">Ut cursus anni tunc advenere secundi (986),</l>
+<l>Divini cultus non immemor ille beatus,</l>
+<l>Pulchre formatam cepit fundare capellam,</l>
+<l>Porta monasterii qua pandit pervia claustri,</l>
+<l n="335">
+<pb ed="PL" n="360B"/>Omnibus aggressum demonstrans atque regressum</l>
+<l>Quam sub Pirminii sacravit honore beati,</l>
+<l>Qui pastor primo me rexit amore paterno.</l> 
+<l>Inde morans operi nil, junxit moenia claustri,</l>
+<l>Hic ubi circuitus fuerat non rite peractus,</l>
+<l n="340">Hac Januarii supera de parte beati</l>
+<l>Culminis aecclesiae, quem tum perfecerat ipse,</l>
+<l>Atque gradus saxo fecit post ista polito,</l>
+<l>Scanditur aecclesiae per quos ad limina portae.</l> 
+<l>Picta manet muro necnon Genitricis imago,</l>
+<l n="345">In gremio Christum gestantis, pignus amorum,</l>
+<l>Quam graduum fratres proni super alta jacentes,</l>
+<l>Orando tangunt, ac sancta per oscula lambunt.</l> 
+<l>At latus ad dextrum signat pictura beatum</l>
+<l>
+<pb ed="PL" n="360C"/>Evangelistam Marcum, faciemque decoram</l>
+<l n="350">Fert Januarius levo sub margine pictus,</l>
+<l>Orat quos ambos devotio nostra patronos;</l>
+<l>Pingi quos ideo voluit domnus Witigowo,</l>
+<l>Ut defensores defendant undique tales</l>
+<l>Nos ex insidiis his adversantibus hostis.</l> 
+<l n="355">Jusserat et totum pictores pingere claustrum;</l>
+<l>Sunt illae tabulae quae per laquearia pictae,</l>
+<l>Signantes patrum facti monimenta priorum;</l>
+<l>Vivere quod bellis, quae conversatio pacis</l>
+<l>Illis tunc fuerat, totum pictura figurat</l>
+<l n="360">Introitum claustri, quem verbis ante notavi,</l>
+<l>Sub forma patrum jussit variare meorum,</l>
+<l>Quos mihi prelatos fecit prelatio dignos,</l>
+<l>In quocumque loco soliti sunt cernere primo</l>
+<l>
+<pb ed="PL" n="360D"/>Qui veniunt templum Domino sit quale paratum:</l>
+<l n="365"> « Tu quoque vilescis tanti privata decoris,</l>
+<l>Un non una tibi domus est, quae possit haberi</l>
+<l>Apta ministerio Christi, popularis et ordo.</l> 
+<l>Nec teneat spatium, sub quo glomeretur in unum.</l> 
+<l>Juxta quod possum, nunc est mihi velle benignum:</l>
+<l n="370">Structurae veteri, modo pars quae tota sacelli</l>
+<l>Constat, adaequatos forma conjungere muros</l>
+<l>
+<pb ed="PL" n="361A"/>Aequalis spatii junctura circiter omni;</l>
+<l>Fiat obumbratum pariter tectumque per unum</l>
+<l>Illud opus nostrum, superest et quod modo priscum,</l>
+<l n="375">Et sic aecclesiae firmemus culmina magnae. » </l>
+<l>Gaudia tunc animo fateor me promere leto,</l>
+<l>Ejus quod dulci verbo me contigit uti;</l>
+<l>Mecum nam raro verbum permusitat ullum.--</l>
+<l> « Gratia, domne, tibi! tum flexo poplite dixi,</l>
+<l n="380">Miro qui cultu rerum varioque paratu</l>
+<l>Me decus esse facis diversis partibus orbis.</l> 
+<l>Omnia quae placeant, tibi quod sapientia pandat,</l>
+<l>Fac, rogo, fac gaudens, ex ipsis nulla relinquens. » --</l>
+<l>Plurima quid refero nimium jam tarda loquendo?</l> 
+<l n="385">
+<pb ed="PL" n="361B"/>Omnia quae dixit, tribus annis ipse peregit,</l>
+<l>Aequali forma faciens compage venusta</l>
+<l>Tale Deo templum, quo non spatiosius ullum.</l> 
+<l>Omni structura diverso stemmate fulta,</l>
+<l>Ut domnus voluit, festinans ipse paravit</l>
+<l n="390">Huic arcus camyros et subdidit undique sculptos</l>
+<l>Gipso, sub variis et verno flore figuris.</l> 
+<l>Fecerat hos sectas et sustentare columnas</l>
+<l>Pulchrae de saxis distinctis atque politis.</l> 
+<l>Tunc opus omne quidem cum perduxisset ad unguem,</l>
+<l n="395">Laetitia grandi templum sollemne dicari</l>
+<l>Fecerat in sanctae devotus honore Mariae,</l>
+<l>
+<pb ed="PL" n="361C"/>Virgineique chori, pro nobis in prece proni,</l>
+<l>Et sub apostolicis Petri Paulique coronis.</l> 
+<l>Largitor studii talis tibi, Christe, volenti</l>
+<l n="400">Jura potestatis sex taliter indidit annis. <note>(VI.)</note> </l>
+<l rend="indent">Mox ut septeni devenit circulus anni (991),</l>
+<l>Altius arrectam sursum construxerat aulam,</l>
+<l>Sancte, dicata tibi, Michahel archangele Christi,</l>
+<l>Quae micat Otmaro pulchrae pariterque beato.</l> 
+<l n="405">Quam per utrumque latus firmaverat ille benignus</l>
+<l>Cum turri gemina, tereti sub imagine facta,</l>
+<l>Fornicibus curvis per circuitumque reductis,</l>
+<l>Ad quas ascensum monstrat gradus esse supinum.</l> 
+<l>
+<pb ed="PL" n="361D"/>Has inter, pretii mercatus pondere magni,</l>
+<l n="410">Cymbala signorum suspendit dulce sonantum.</l> 
+<l>Ante domus sanctae limen post ista Mariae</l>
+<l>Excoluit pulchrum, parvi licet aequoris, hortum.</l> 
+<l>Quem cingens muris ac arcubus undique curvis,</l>
+<l>Fecit terrestrem paradysum luce micantem,</l>
+<l n="415">Qua longe splendet templi decus atque relucet,</l>
+<l>Huc adventanti nova dans spectacula plebi.</l> 
+<l>
+<pb ed="PL" n="362A"/>Hujus in aecclesiae medio, quam fecit et ipse,</l>
+<l>In gradibus positam sublimem sustulit aram,</l>
+<l>Fronte sub adversa quae respicit ostia contra,</l>
+<l n="420">Ut mos est, tabulam cui tunc prefecerat unam</l>
+<l>Fulgentem solidis auri de mole talentis.</l> 
+<l>Per cujus medium speculum patet ecce serenum,</l>
+<l>Quod pariter viridis vitrei manet atque coloris,</l>
+<l>In quo quisque suum valet apte cernere vultum.</l> 
+<l n="425">Si quis in aecclesiam graditur vel pervius ipsam</l>
+<l>Coram se pronus, naturae poscit ut usus,</l>
+<l>Ecce retro positum rutilat spectabile totum.</l> 
+<l>Talibus in studiis me sic senioris amantis</l>
+<l>Hoc pergrande decus se clausit septimus annus. <note>(VII.)</note> </l>
+<l n="430">Auctor tantorum tibi sit laus, Christe, bonorum!</l> 
+<l rend="indent">
+<pb ed="PL" n="362B"/>Ut sol octavi metam tunc volverat anni (992),</l>
+<l>Hoc paradisyaco coram fundaverat horto</l>
+<l>Aeclesiam sancti prepulcram Bartholomei,</l>
+<l>Atque salutiferum juxta sacraria templum</l>
+<l n="435">Fecit, Herasme, tibi, simul et tibi, martyr Heracli.</l> 
+<l>Hoc statuit causam domnus Witigowo per istam.</l> 
+<l>Aedibus in sacris prefulgens ut locus omnis</l>
+<l>Esset confugium, spes, tuta salusque precantum,</l>
+<l>Illorum sordes ut Christus diluat omnes,</l>
+<l n="440">Sanctorum meritis intervenientibus ipsis,</l>
+<l>Nomen per quorum micat unumquodque sacellum.</l> 
+<l rend="indent">
+<pb ed="PL" n="362C"/>Sic ex octavo florens virtutibus anno <hi>(VIII)</hi>,</l>
+<l>Ascendit nonum (993), quem cepit ducere totum,</l>
+<l>Ornans aureolis altaria singula gemmis.</l> 
+<l n="445">Ante, Maria, tuam, virgo praenobilis, aram</l>
+<l>Una sub ascensu graduum miranda paratu,</l>
+<l>Gemmis ac auro vestita nitescit ab illo.</l> 
+<l>Fecit et argenti plectro tabulata parari,</l>
+<l>Cum quibus est laterum precingens undique textum,</l>
+<l n="450">Arae quem lecti speciae circumtulit ipsi,</l>
+<l>Voceque de nostra Confessio dicitur alma.</l> 
+<l>Hidria post ipsam Domini stans comminus aram,</l>
+<l>Qua fieri vinum fluxum praecepit aquosum,</l>
+<l>Orantum votis et adhuc fert dona salutis.</l> 
+<l n="455">
+<pb ed="PL" n="362D"/>Hinc iterum Marco gaudens altare beato</l>
+<l>Et simul in sanctae Crucis unum fecit honore,</l>
+<l>Pulchrae quae cocto vestivit funditus auro</l>
+<l>Et pinxit variae per gemmas atque monile.</l>
+          </lg>
+        </sp>
+<sp who="#poeta"><speaker>POETA.</speaker>
+<lg>
+<l>Hujus de cura cum sis de stercore fulta,</l>
+<l n="460">Dic pocius, vitae sibi sint ut tempora longae.</l> 
+<l>Talibus in votis appellans jura Tonantis.</l> 
+<l>
+<pb ed="PL" n="363A"/>Nam tibi cum patrem retinere licentia talem</l>
+<l>Constat, reginae semper dominaris in arce;</l>
+<l>At, quod non fiat! si te pius ille relinquat,</l>
+<l n="465">Turpis semper eris, velut est ancillula vilis.</l>
+          </lg>
+        </sp>
+<sp who="#augia"><speaker>AUGIA.</speaker>
+<lg>
+<l>Cum quis tristatur, qui captus mente tenetur,</l>
+<l>Per consolantem sibi quaerit habetque quietem;</l>
+<l>Sic ego, crede mihi, tua per solamina, fili,</l>
+<l>Tristibus abjectis extollo gaudia mentis;</l>
+<l n="470">Nam promissa tui firmat sententia veri.</l> 
+<l>Dum me norma regit senioris qui modo vivit,</l>
+<l>Florent interea, stant firmiter et mea jura;</l>
+<l>Post haec, ni fallor, capitis cum culmine privor</l>
+<l>
+<pb ed="PL" n="363B"/>Tanti, continuo vulgaris fabula fio,</l>
+<l n="475">Errans sicut ovis tergo prolapsa regentis.</l> 
+<l>Mecum propterea tua, fili, fundere vota</l>
+<l>Da studium Christo, ne nos fortuna sinistro</l>
+<l>Cum pede prosternat, nobis et gaudia demat</l>
+<l>Tanti pastoris, pleni caelestis amoris!</l> 
+<l n="480">Sancta Dei mater, Virgo, da vota frequenter</l>
+<l>Nato, pro nobis, pro vita nosque regentis!</l> 
+<l>Ac omnes sancti, quorum sub honore dicari</l>
+<l>Templa Dei fecit, quae circumquaque paravit,</l>
+<l>Ejus apud Dominum memores sine fine per evum,</l>
+<l n="485">Jura potestatis vernantia flore quietis</l>
+<l>Adquirant illi, pro consolamine Christi;</l>
+<l>Et post depositam mortalis corporis umbram</l>
+<l>
+<pb ed="PL" n="363C"/>Fiat eis socius coelesti sede locatus!</l> 
+<l>Hoc velit ipse Deus, qui constat trinus et unus,</l>
+<l n="490">Ut Witigowo pater valeat jubeatque potenter,</l>
+<l>Ac ipsius, Amen, vivat per secula nomen!</l> 
+<l> <hi>Carminis hic finem dat clausula, fertque quietem</hi> </l>
+<l> <hi>Curae scribentis, quia labilis est labor omnis,</hi> </l>
+<l> <hi>Premia sed semper stabunt sine fine potenter</hi>.</l> 
+<l n="495">+ Post, ut in undecimum venit feliciter annum,</l>
+<l>Commissas animas aequo moderamine frenans,</l>
+<l>Martyris aecclesiae Christi sub honore dicatae,</l>
+<l>Est qui Pelagius, canit ut scriptura, vocatus,</l>
+<l>Aedes inclusas ac arto limite septas,</l>
+<l n="500">Quas structura prius non congrua sustulit intus,</l>
+<l>
+<pb ed="PL" n="363D"/>Lumine quam nemo sapientum viderat aequo,</l>
+<l>Dicens, hanc studiis fultam minus esse peritis,</l>
+<l>Nunc sic informem pater instauraverat idem,</l>
+<l>Aequans pulvereae glomeratum pondus harenae</l>
+<l n="505">Fecit honorificum spacioso margine templum.</l> 
+<l rend="indent">Haud procul hinc domus est, regali stemmate fulgens,</l>
+<l>Rebus et arte sua satis augustissima facta,</l>
+<l>
+<pb ed="PL" n="364A"/>Ipsius augusti quoniam construxit honori.</l> 
+<l>Est nec multorum series revoluta dierum,</l>
+<l n="510">Hic quod cum primis, quod nutrit Suevia dulcis (996),</l>
+<l>Ad Latium regem primus perduxerat orbem.</l> 
+<l>Illius hunc juri frenans terrore minaci.</l> 
+<l>Romulidas arces audenter et inde petentes</l>
+<l>Milite cum multo, quem secum contulit illo,</l>
+<l n="515">Accumulans acies latae fuit imperiales.</l> 
+<l>Dicebant Itali subita formidine laesi:</l>
+<l> <hi>Tantae virtutis quem vos hunc esse putatis?</hi> </l>
+<l> <hi>Isti sceptrigero non contradicere nemo</hi> </l>
+<l> <hi>Debet, qui tantas hominum veit</hi>, <hi>ecce, columnas!</hi> </l>
+<l n="520">Hoc ut dixerunt, alii responsa dederunt:</l>
+<l>
+<pb ed="PL" n="364B"/> <hi>Quam docet atque regit, nobis hunc Augia misit;</hi> </l>
+<l> <hi>Suevorum primas erit hic simul aureus abbas,</hi> </l>
+<l> <hi>Utilitas nostri manet hoc, famulemur ut illi.</hi> </l>
+<l>Romani proceres tunc se sua cunctaque dantes,</l>
+<l n="525">Regi caesaream mox imposuere coronam;</l>
+<l>Caesar et augustus post hac est ille vocatus.</l> 
+<l>His ita transactis remeavit pastor herilis</l>
+<l>Ad gremium sponsae, recreans sua membra quiete <hi>(IX)</hi> </l>
+<l rend="indent">Quis vel quantus erit, pietas sua rite probabit;</l>
+<l n="530">Quam si scire velis nunc auribus ebibe cordis.</l> 
+<l>Vivit enim caste, gemino succensus amore,</l>
+<l>Ac evangelico munitus corde sigillo.</l> 
+<l>
+<pb ed="PL" n="364C"/>Serpentem nivea fovet absque timore columba,</l>
+<l>Omnis et invidiae fugit illum pallor ubique.</l> 
+<l n="535">Jurgia semper odit, tranquilla silentia poscit;</l>
+<l>Sed velut exemplis res est bene cognita multis,</l>
+<l>Gloria justorum, furor est ac ira malorum!</l> 
+<l>Hunc ita temptari patitur permissio Christi</l>
+<l>Rebus in adversis, minima sed parte nocivis.</l> 
+<l n="540">Nam cum per damnum tulerit quid mente molestum,</l>
+<l>Armatur telis quae dat patientia fortis,</l>
+<l>Invocat atque Deum, redimit qui protinus illum.</l> 
+<l>Saepius hunc tanto vidi fluitare periclo,</l>
+<l>Ut manus hostilis caneret cum voce jocantis:</l>
+<l n="545"> <hi>Qui sapias gaude! miser est jam perditus ille,</hi> </l>
+<l>
+<pb ed="PL" n="364D"/> <hi>Hostibus et laetis, fit luctus amarus amicis!</hi> </l>
+<l>Interea Domino clamans de pectore prompto,</l>
+<l>Omnia sustinuit, secum patienter et egit.</l> 
+<l>Post modicum Dominus venit, fit et iste redemptus;</l>
+<l n="550">Gloria venit ei, mox erubuere superbi.</l> 
+<l>Hic est de numero pacientum damna beato,</l>
+<l>Cum Domino quorum sunt regna beata polorum.</l> 
+
+</lg>
+        </sp>
+      </div>
+</div></body></text></TEI>

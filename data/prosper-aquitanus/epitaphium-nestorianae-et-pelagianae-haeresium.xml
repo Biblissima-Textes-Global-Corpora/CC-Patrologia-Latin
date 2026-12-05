@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium Nestorianae et Pelagianae haeresium</title>
+      <author><persName>Prosper Aquitanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Prosper Aquitanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1846">1846</date>
+        <biblScope unit="volume">51</biblScope>
+        <biblScope unit="column" from="153A" to="154A"/>
+        <idno type="mlat-text">7581</idno>
+        <idno type="mlat-source">ProAqu.EpNeEtP</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1016/2594/7581"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium Nestorianae et Pelagianae haeresium</head>
+
+<l>
+<pb ed="PL" n="153A"/> <emph>197</emph> Nestoriana lues successi Pelagianae,</l>
+<l rend="indent">Quae tamen est utero praegenerata meo.</l> 
+<l>Infelix miserae genitrix et filia natae,</l>
+<l rend="indent">Prodivi ex ipso germine quod peperi.</l> 
+<l>Nam fundare arcem meritis prior orsa superbis,</l>
+<l rend="indent"> De capite ad corpus ducere opus volui.</l> 
+<l>Sed mea dum proles in summa armatur ab imis,</l>
+<l rend="indent">Congrua bellandi tempora non habui.</l> 
+<l> <emph>199</emph> Et consanguineae post tristia vulnera fraudis,</l>
+<l rend="indent">Aspera conserui praelia fine pari.</l> 
+<l>Me tamen una dedit victam sententia letho:</l>
+<l rend="indent">Illa volens iterum surgere bis cecidit.</l> 
+<l>
+<pb ed="PL" n="154A"/>Mecum oritur, mecum moritur, mecumque sepulcrum</l>
+<l rend="indent">Intrat, et inferni carceris ima subit.</l> 
+<l>Quo nos praecipites insana superbia mersit,</l>
+<l rend="indent">Exutas donis, et tumidas meritis?</l> 
+<l>Nam Christum pietate operum et mercede volentes</l>
+<l rend="indent">Esse Deum, in capitis foedere non stetimus;</l>
+<l>Sperantesque animi de libertate coronam,</l>
+<l rend="indent">Perdidimus quam dat gratia justitiam.</l> 
+<l>Quique igitur geminae miseraris busta ruinae,</l>
+<l rend="indent">Ne nostro exitio consociare cave.</l> 
+<l>Nam si quae Domini data munera sero fatemur,</l>
+<l rend="indent">Haec homini credis debita, noster eris.</l> 
+
+</div>
+</div></body></text></TEI>

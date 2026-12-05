@@ -1,0 +1,693 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita Theophili metrica</title>
+      <author><persName>Marbodus Redonensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Marbodus Redonensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">171</biblScope>
+        <biblScope unit="column" from="1593A" to="1604C"/>
+        <idno type="mlat-text">10969</idno>
+        <idno type="mlat-source">MarRed.ViThMe</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2206/5930/10969"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM IN VITAM SEQUENTEM.</head>
+<p> <hi>Ad hanc Vitam nihil aliud praefanaum esse duximus, quam id ex quo posset erui hoc poema posse censeri
+genuinum Marbodi fetum. Hoc autem censuerunt et probaverunt eruditissimi et sagacissimi Patres Bollandus
+et Henschenius in praevio Commentario ad hanc Vitam, prosa editam ab Eutychiano, quae apud ipsos praecedit
+Vitam metro a Marbodo editam, quorum, tom. I, ad 4 Februarii, haec sunt verba: Est nobis codex ms.
+in quo vario carmine heroico haec continentur, et quidem hoc ordine:</hi> Passio S. Laurentii; Vita S. Alexii;
+Poenitentia vicedomini per Genitricem Dei mirabiliter salvati; Passio SS. Thebaeorum martyrum; Poema
+de Gemmis. <hi>Excerptum de scriptis Solini,</hi> etc. <hi>Nullus auctor apponitur, quem opinamur</hi> Marbodum, <hi>ex archidiacono
+Andegavensi episcopum Redonensem, ann. 1096 in concilio Turonensi, tum mense Martio ad tertiam
+Quadragesimae hebdomadam habito, ab Urbano II pont. Rom. creatum.</hi> </p>
+<p> <hi>Hujus porro historiae (quam nonnulli critici fabulosam opinati sunt) veritatem tot insignibus monimentis
+iidem Bollandiani ibidem probavere, ut de illa dubitare minus <choice><sic>aeguum</sic><corr>aequum</corr></choice>, vel etiam minus pium, et minus summa
+B. Mariae Dei genitricis erga Filium pro peccatoribus auctoritate dignum existimaverim. Illa autem hic
+transcribenda non duximus, ne actum agere, et volumen nostrum alienis observationibus inflare voluisse
+videamur. Ex illis etiam lector studiosus addiscere poterit quaenam olim in Ecclesia fuerit</hi> vicedominorum
+( <hi>qualis erat Theophilus), seu Oeconomorum dignitas, et quanta in rebus Ecclesiae dispensandis auctoritas.</hi> 
+</p>
+
+<div type="textpart" n="1">
+            <head>CAPUT PRIMUM. <hi>Theophili Vita pie coepta; lapsus in scelera, Christo et sancta Maria abjuratis.</hi> </head>
+
+<pb ed="PL" n="1593A"/>
+<l rend="indent">Quidam magnorum vicedomnus erat meritorum,</l>
+<l>Theophilus nomen; tenuit quoque nominis omen.</l> 
+<l>Quippe malum cavit, cultum Deitatis amavit;</l>
+<l>Totus in Ecclesiae causis, totus theoriae,</l>
+<l>Totus in activis studiis, quo pro Patre quivis</l>
+<l>Pauper gaudebat, per eum nec egenus egebat.</l> 
+<l>Pontificem, clerum, plebes, hic publica rerum</l>
+<l>Spes sustentabat, et ad omnia sancta vacabat [ <hi>f.</hi> vocabat.</l>
+<l>Mortuus hinc fletur praesul, conventus habetur</l>
+<l>Pro successore, sit eo qui dignus honore.</l> 
+<l>Complacuit sacer, ut meruit vir ad hoc memoratus;</l>
+<l>Hic vetuit quod onus metuit grave pontificatus.</l> 
+<l>
+<pb ed="PL" n="1593B"/>Dum petitur, nec is obsequitur, communiter itur:</l>
+<l>Eligitur, quia diligitur, meritus quia scitur.</l> 
+<l>Consilium sanum venit ad metropolitanum,</l>
+<l>Qui jubet ut veniat, quo confirmatio fiat.</l> 
+<l>Cogitur, excusat vicedomnus, et ire recusat:</l>
+<l>Nec valuit, quia plebs voluit, quem sustulit almum;</l>
+<l>Ut decuit, fert; nec tacuit quoque dicere psalmum.</l> 
+<l>Tunc a pontifice summo rogitatur amice,</l>
+<l>Ut flectat mentem, laudet magis Omnipotentem,</l>
+<l>Consilium mutet, nec pontificare refutet.</l> 
+<l>Clerus et accessit, eademque monendo lacessit:</l>
+<l>Plebs eadem dicit, nec eum sententia vicit.</l> 
+<l>Ast importunus obnititur omnibus unus,</l>
+<l>Dicens non esse se plura subire necesse;</l>
+<l>
+<pb ed="PL" n="1594A"/>Sed sibi sufficere bene credita jura tenere:</l>
+<l>Non attentandum quo se metuat superandum.</l> 
+<l>Ergo renitentem, nec Patrum jussa sequentem,</l>
+<l>Hunc dimiserunt, alium cui substituerunt,</l>
+<l>Ordine qui functus, ritu quoque praesulis unctus,</l>
+<l>Cum dispensaret, res Ecclesiaeque notaret</l>
+<l>Invidiae fastu, facienteque daemonis astu,</l>
+<l>Praesul pulsatur, a multis cum videatur</l>
+<l>Parte quod ex omni praestaret honor vicedomni,</l>
+<l>Et nimis elatus ejusdem sit dominatus,</l>
+<l>Quo nisi privetur, cito quilibet experietur,</l>
+<l>Culmen ut inde male vilescat pontificale.</l> 
+<l>His praesul fractus, vicedomni discutit actus,</l>
+<l>Quos quasi devovit, hunc officioque removit;</l>
+<l>Cui successorem promovit deteriorem.</l> 
+<l>Theophili tunc res nihili factae tenuantur,</l>
+<l>
+<pb ed="PL" n="1594B"/>Dissimili vice, nec stabili, quia cuncta rotantur.</l> 
+<l>Dum sua copia, priscaque gratia ratificantur;</l>
+<l>Sic opulentia, sicque potentia se comitantur.</l> 
+<l>Deficiunt ubi res, marcescunt illico vires;</l>
+<l>Dat famulos fatum, sequiturque favor dominatum.</l> 
+<l>Ista recordatus vicedomnus praememoratus,</l>
+<l>Ingemuit miser, et doluit se despoliatum;</l>
+<l>Poenituit modo, postposuit quia pontificatum.</l> 
+<l>Displicuit, prius ut viguit per prospera fultus;</l>
+<l>Nunc eguit, populoque fuit probro quasi stultus.</l> 
+<l> <emph>1509</emph> Sic stupuit, sic desipuit pro sorte malorum,</l>
+<l>Cui nocuit, cui subripuit fraus daemoniorum.</l> 
+<l>Nunc aliquis siquidem vir pestifer et magus idem,</l>
+<l>Hebraeus gente, se daemone plenus agente,</l>
+<l>
+<pb ed="PL" n="1595A"/>Ut videt afflictum, nec non quasi mente relictum,</l>
+<l>Mox adit, hortatur dolor instans ut referatur;</l>
+<l>Forsan prodesse; nihil, etsi narret, obesse.</l> 
+<l>Ille refert moestus causas ex ordine questus,</l>
+<l>Divitiae quantae, seu quantus amor fuit ante,</l>
+<l>Quomodo privatus vilesceret annihilatus;</l>
+<l>Huncque recepturum, seu mature periturum.</l> 
+<l>Laetior his factus, est consilium dare pactus;</l>
+<l>Pactus et hoc jurat, quod (si certum fore curat,</l>
+<l>Juret et ipse fidem pacto, quod tradet, eidem)</l>
+<l>Jura gratus prisci poterit quoque sic adipisci,</l>
+<l>Ut vicedomnatum ferat ultra pontificatum,</l>
+<l>Summus summorum, quanto magis inferiorum.</l> 
+<l>Ille fidem spondet tantum monet irrita non det</l>
+<l>Rerum promissa, nec nutet mente remissa.</l> 
+<l>
+<pb ed="PL" n="1595B"/>Nunc, ait, ausculta qua mando fide tibi multa.</l> 
+<l>Rex meus est Satanas, res non solitus dare vanas;</l>
+<l>Sed miseris solitus succurrere, dans quoque ritus</l>
+<l>Quosque servandos illis quos ducit amandos.</l> 
+<l>His bona suppeditat, hos rebus honoreque ditat.</l> 
+<l>Sub tenebris noctu, serva tempus memor hoc tu,</l>
+<l>Illi te sistam; sed ne trepidaveris istam</l>
+<l>Pompam, praemoneo, veniet splendente trophaeo.</l> 
+<l>Stans tantum credas, tibi nec signum crucis edas,</l>
+<l>Per quod eum signum nequeas reperire benignum.</l> 
+<l>Experiere bonum tunc ad tua vota patronum.</l> 
+<l>Ergo miser laetus, hoc consolamine fretus,</l>
+<l>Jussis parere, nec signiter illa tenere,</l>
+<l>Sese promittit quem sic magus in sua mittit.</l> 
+<l>Inde per horrorem noctis, dum cuncta soporem</l>
+<l>
+<pb ed="PL" n="1595C"/>In terris agerent, nec quavis luce niterent</l>
+<l>Stellae vel luna, dictus miser et magus una,</l>
+<l>Ut convenerunt ad quae loca constituerunt.</l> 
+<l>Vociferante mago, Satanas rex, mortis imago,</l>
+<l>Illius signa, turba comitante maligna,</l>
+<l>Ipse teter, fuscus, barathri tamen igne coruscus,</l>
+<l>Splendentique parum, decet ut regem tenebrarum,</l>
+<l>Adveniens sedit sublimis. Huic magus edit:</l>
+<l>Ecce, pater, quali, vel quam cura speciali,</l>
+<l>Ut tua laus et honor crescant, tua juraque, conor.</l> 
+<l>Est par servire dominis, jussis et obire;</l>
+<l>Est bene servire dominis, adversa ferire.</l> 
+<l>Gloria majorum plebs est numerosa suorum.</l> 
+<l>Ergo tuam partem lucror per quamlibet artem,</l>
+<l>
+<pb ed="PL" n="1595D"/>Subducens Christo proprios, ut cernis in isto.</l> 
+<l>Iste potestate spoliatus, opem petit a te,</l>
+<l>Cui nimium laeso solita faveas ope, quaeso;</l>
+<l>Exemplo ductus quo proveniet tibi fructus,</l>
+<l>Qui sic augetur, dum quis tua dona sequetur.</l> 
+<l>Haec modo praetende miserendo, pater reverende,</l>
+<l>Hujus perpes eris dominator, si misereris.</l> 
+<l>Fili, delinquit multum, Satanas ferus inquit,</l>
+<l>Qui favet indignis per debita dona benignis,</l>
+<l>Et nocet, ut nosti, sibimet, qui consulit hosti.</l> 
+<l>Hostis et hic meus est, nec dona ferat mea jus est.</l> 
+<l>Non mihi fas sisti signatos stigmate Christi:</l>
+<l>His dare nil possum, quia valde perosus eos sum.</l> 
+<l>Ast hic, praestari si quid vult, seque juvari,</l>
+<l>Christum cum Christi baptismate, matreque Christi</l>
+<l>
+<pb ed="PL" n="1596A"/>Abneget, abscedat et eis, mihi sponteque credat.</l> 
+<l>Ut tunc gratetur me principe, quando fruetur</l>
+<l>Sorte mei regni sub averni sede perenni.</l> 
+<l>Condelectatus mihi quando feret cruciatus,</l>
+<l>Sustineat laetus vermes, incendia, fletus.</l> 
+<l>Hoc mihi concivis poterit pacto fore quivis.</l> 
+<l>Tunc mea dona feret, si nobis fidus adhaeret;</l>
+<l> <emph>1510</emph> Sed mihi suspecta nimis est haec perfida secta</l>
+<l>Christi cultorum, quoniam mihi quilibet horum</l>
+<l>Obsequitur, fractus adversis, votaque nactus,</l>
+<l>A me discedit, et Christo rursus obedit;</l>
+<l>Qui vehemens mea jura premens, fovet hunc revocando,</l>
+<l>Quem pia grata cogit, ut omnia salvet amando.</l> 
+<l>
+<pb ed="PL" n="1596B"/>Theophilus dixit: Illum, quem plebs crucifixit,</l>
+<l>Christum cum Christi baptismate, matreque Christi</l>
+<l>Abnego: Credo tibi, Satanas. Mox talia scribi</l>
+<l>Foedera praecepit, et eo signante recepit.</l> 
+<l>Hoc ubi perficitur, ambobus ovantibus itur.</l> 
+<l>Exerit ergo dolum daemon, non pristina solum</l>
+<l>Reddere, sed plura superaddere complacitura,</l>
+<l>Ut princeps mundi, dispensans gaudia mundi.</l> 
+<l>Nec mora, compunctus praesul, populus quoque cunctus,</l>
+<l>Pro prius abjecto, nec jure, nec ordine recto,</l>
+<l>Se peccasse sonat, vicedomnatumque redonat.</l> 
+<l>Qui mox elatus subito fastu, dominatus</l>
+<l>Jus exercebat, renovans ut quaeque volebat:</l>
+<l>
+<pb ed="PL" n="1596C"/>Ipsi parebant, ipsum cuncti metuebant</l>
+<l>Saepius invisit magus hunc, cui fors ita risit,</l>
+<l>Ut congratetur, socius quia mortis habetur;</l>
+<l>Ut moneat pacti Satana cum principe facti;</l>
+<l>Neve sui doni foret immemor atque patroni,</l>
+<l>Imo pro dono paret per cuncta patrono.</l> 
+<l>His miser intendit monitis, gratesque rependit;</l>
+<l>Foedus mandatum fore jurat et inviolatum.</l> 
+</div>
+
+<div type="textpart" n="2">
+            <head>CAPUT II. <hi>Poenitentia Theophili.</hi> </head>
+<l rend="indent">Sic irretitus, et rerum flore potitus,</l>
+<l>Exsultat stultus, jam Lazarus ille sepultus,</l>
+<l>Jam desperatus, fetensque jacet religatus.</l> 
+<l>Sed verus medicus: Dormit meus, inquit, amicus,</l>
+<l>
+<pb ed="PL" n="1596D"/>Excitet hunc mea vis. O Christi gratia suavis!</l> 
+<l>Non peccatoris vult mortem, sed melioris</l>
+<l>Ad studium vitae conversum vivere rite.</l> 
+<l>Hujus praeteritae nec despexit bona vitae,</l>
+<l>Quam studiis vivis inopi succurrere cuivis,</l>
+<l>Quam, quae debebat, bene dispensare solebat.</l> 
+<l>Utilis ad quaeque, sibi providus Ecclesiaeque.</l> 
+<l>Haec Deus attendit, qui centuplicata rependit,</l>
+<l>Vere propitius, qui Petrum vidit, et hujus</l>
+<l>Cor vidit, tetigit, et in hoc sua spicula figit.</l> 
+<l>Figit; quippe redit miser ad cor, protinus edit</l>
+<l>Cordis moerorem, stupet, ingeminatque dolorem;</l>
+<l>Namque status prisci sane cepit reminisci.</l> 
+<l>Pensat confusus, a daemonibus male lusus,</l>
+<l>Lapsus quomodo sit de culmine, cum neque prosit,</l>
+<l>
+<pb ed="PL" n="1597A"/>Quod beat incipere, sed fine beante carere.</l> 
+<l>Estque recordatus simul aeterni cruciatus,</l>
+<l>Ignis inexstinctus barathro quia personat intus,</l>
+<l>Et damnatorum stridor, planctusque reorum,</l>
+<l>Fetor et impurus, et vermis non moriturus.</l> 
+<l>Cogitat haec animo tunc moerens cordis ab imo;</l>
+<l>Insomnis durat, non jam sua gaudia curat.</l> 
+<l>Quo prius immensum tumuit formidine sensum,</l>
+<l>Dejicit afflictus, ceu vulnere qui stupet ictus;</l>
+<l>Seque perisse putat. Tunc talia mente volutat:</l>
+<l>Ecce per admissum scelus, heu miser! heu mihi quis sum!</l> 
+<l>Dum starem tutus, quo sum labendo volutus?</l> 
+<l>Quo pergam? Quid agam? qui mortiferam gero plagam.</l> 
+<l>
+<pb ed="PL" n="1597B"/>Non est salvator, nisi tu Deus ipse creator;</l>
+<l> <emph>1511</emph> Ergo Dei Nato tecum Genitrice negato,</l>
+<l>Quis me salvabit, fideique reconciliabit?</l> 
+<l>Quid prosunt fastus per iniquos daemonis astus,</l>
+<l>Sic conquisiti, sic principe daemone niti?</l> 
+<l>En servus factus, en perpetuo fore pactus</l>
+<l>Sum civem Satanae me propter nomen inane,</l>
+<l>Et pactum scripsi, quod tradens obligor ipsi.</l> 
+<l>Hei mihi! quod scripsi quis fortior abstrahet ipsi?</l> 
+<l>O si nescissem, si nunquam consuluissem</l>
+<l>Hunc detestandum, barathroque magum cruciandum,</l>
+<l>Judice damnatum longe prius ut sceleraturm!</l> 
+<l>Cur, qui te prodit, cur quisquis te Deus odit,</l>
+<l>Sic exaltatur, et honoribus amplificatur?</l> 
+<l>
+<pb ed="PL" n="1597C"/>Quid valuit mihi quod placuit, quod ab hoste petivi?</l> 
+<l>Quippe fluit quod manc cluit, quod mane cupivi.</l> 
+<l>Sola terit, nec culpa perit, nisi quae venialis</l>
+<l>Exstiterit, ceu culpa ferit mea me specialis.</l> 
+<l>Judicium, non effugium, mihi denique restat.</l> 
+<l>Auxilium, vel consilium quia quis mihi praestat,</l>
+<l>Ante Deum mea causa reum me quando vocabit;</l>
+<l>Quodque meum scelus est, in eum spes nulla piabit.</l> 
+<l>Cumque sciam quod non veniam mea causa meretur,</l>
+<l>Quid faciam, cui nulla viam spes ferre videtur?</l> 
+<l>Quisque sibi meditatur ibi se quomodo purget,</l>
+<l>Vixque sibi valet; omnis ibi justos timor urget.</l> 
+<l>
+<pb ed="PL" n="1597D"/>Pro me non aliquis stabit, cum jungar iniquis.</l> 
+<l>Vae mihi tunc misero, tunc plangetur quia sero!</l> 
+<l>Hic dolor aeternus, nec luctum finit Avernus:</l>
+<l>Hic facies saevae, nihil auditur, nisi vae, vae.</l> 
+<l>Qui cruciatur, ad hoc reparatur, ut hic patiatur;</l>
+<l>Dumque precatur ut excipiatur, ut eripiatur,</l>
+<l>Nemo juvatur, nemo levatur, poena novatur:</l>
+<l>Mors dominatur, nec miseratur, nec satiatur.</l> 
+<l>Heu defraudatus, sum luce Dei spoliatus,</l>
+<l>Obsitus illecebris, circumfususque tenebris!</l> 
+<l>Demens ergo mei sum proditor atque fidei;</l>
+<l>Perdit enim mentem qui denegat Omnipotentem.</l> 
+<l>Heu quam peccavi, qui memet mortificavi!</l> 
+<l>Apprime vitiis animae miser implicui me,</l>
+<l>Et minime datur ut lacrymae veniant. At opimae</l>
+<l>
+<pb ed="PL" n="1598A"/>Si venient, non sufficient mala tanta lavare.</l> 
+<l>Inficient magis, et facient mala cor stimulare.</l> 
+<l>Sponte rui nec pertimui me subdere sordi.</l> 
+<l>Desipui miser, ut sapui mala dulcia cordi.</l> 
+<l>Esse meum datur esse reum, nocet, heu! nocer esse,</l>
+<l>Sic piceum, sic tartareum, dum vivitur esse:</l>
+<l>Esse perenne deinde paratur in igne gehennae.</l> 
+<l>O mi! quid faciam? pars Christi quomodo fiam,</l>
+<l>Ut justis jungar, fidei meritisque refungar?</l> 
+<l>Heu! quo deveni, prolapsus in extima coeni?</l> 
+<l>Surgere non fas est, non surgere velle nefas est.</l> 
+<l>Hoc sed conabor, sed opem cujusque precabor.</l> 
+<l>Quamvis peccarim, quamvis te, Christe, negarim,</l>
+<l>Et regnatricem per saecla tuam Genitricem,</l>
+<l>
+<pb ed="PL" n="1598B"/>Ocius ibo tamen, ejus quaerendo juvamen,</l>
+<l>Poscens reginae coelestis opem sine fine,</l>
+<l>Nec capiens escam, nec potum, nec requiescam</l>
+<l>Unde cibor, fletus erit, et dolor irrequietus,</l>
+<l>Mente Deo tota fundendo gemens mea vota.</l> 
+<l>Haec audere tamen, puto criminis est cumulamen,</l>
+<l>Dum peccatoris oratio sordeat oris.</l> 
+<l>Plus irritatur infensus, quando rogatur.</l> 
+<l>Et si praesumam, primordia qualia sumam?</l> 
+<l>Rumpat vindicta ne coelestis mea dicta?</l> 
+<l>Vocibus indignis ultor ne concrepet ignis?</l> 
+<l>Utraque poena gravis orare tacereque pravis;</l>
+<l>Dissuadet terror, vult spes, gemitusque fit error.</l> 
+<l>Sed fas transibo, quamvis temerarius ibo.</l> 
+<l> <emph>1512</emph> Ut potero faciam, pulsando, rogando Mariam.</l> 
+<l>
+<pb ed="PL" n="1598C"/>Sic exhortatus vicedomnus se memoratus,</l>
+<l>Et confortatus abit, in templo quoque stratus</l>
+<l>Consolatricis mundi Domini Genitricis,</l>
+<l>Jejunans, plorans, pernox et perdius orans;</l>
+<l>Atque quaterdenos peragendo dies ita plenos,</l>
+<l>Perstitit immotus, contrito pectore totus.</l> 
+</div>
+
+<div type="textpart" n="3">
+            <head>CAPUT III. <hi>Increpatio sanctae Mariae apparentis, et spes veniae impetrandae data Theophilo.</hi> </head>
+<l rend="indent">Astitit inde pia dicens huic virgo Maria:</l>
+<l>Cur sic vexaris, homo, nec fletum moderaris,</l>
+<l>Me vexans Nati matrem per scripta negati?</l> 
+<l>Quaeris et hoc per me, cum prodideris pariter me,</l>
+<l>
+<pb ed="PL" n="1598D"/>Aut mos est hostem placari posse per hostem?</l> 
+<l>Offendet potius, et causa gravabitur ejus.</l> 
+<l>Cur igitur poscis, quos sic temerasse renoscis?</l> 
+<l>Sed dum clamatis ad me matrem pietatis,</l>
+<l>Non poterit fieri, quo possum non misereri.</l> 
+<l>Nam non grata parum gens est mihi Christicolarum,</l>
+<l>Gratis prae reliquis recolit mea lumina si quis,</l>
+<l>Nominis estque mei memor amplo corde fidei;</l>
+<l>Hunc quovis pacto salvare benigna retracto,</l>
+<l>Hunc extollendo, refovendo, monendo, regendo:</l>
+<l>Ast irritatum labor est accedere Natum,</l>
+<l>Me pariter potius offensio commovet ejus.</l> 
+<l>Nunc tamen accedam, nec eum complexa recedam,</l>
+<l>Dum fractum placem, dum missa feram tibi pacem</l>
+<l>
+<pb ed="PL" n="1599A"/>Est judex equidem pius, at justissimus idem,</l>
+<l>Dans quod debetur, illos premit, his miseretur.</l> 
+<l>Percutit, ignoscit, ut res et gratia poscit.</l> 
+<l>Expedit hoc ergo, quo linquens crimina tergo,</l>
+<l>Solers quisque vacet reus, illum quomodo placet.</l> 
+<l>Si tamen aequetur, plagae bene cura medetur:</l>
+<l>Lenior hos curat dolor, hos decet acrior urat.</l> 
+<l>Nunc opus unguentis, nunc fortibus experimentis:</l>
+<l>Quos nequit unctio, sedat adustio saepe tumores;</l>
+<l>Sanat sectio, non confectio saepe dolores;</l>
+<l>Sic correptio, quos non suasio, dat meliores;</l>
+<l>Corrigit hos percussio, dirigit hos miseratio.</l> 
+<l>Dixerat. Huic fatus vir reddidit haec animatus:</l>
+<l>Inclyta coelorum regina, salus populorum,</l>
+<l>Gloria sanctorum, speculumque decoris eorum,</l>
+<l>
+<pb ed="PL" n="1599B"/>Electissima, praecelsissima mater honorum,</l>
+<l>Virgo piissima, tu certissima spes miserorum,</l>
+<l>Tu studii, tu consilii latrix potioris,</l>
+<l>Naufragii simul et varii tutela laboris.</l> 
+<l>Peccavi, domina, nimis, et premit ista ruina;</l>
+<l>O quam peccavi, qui te Dominumque negavi!</l> 
+<l>Confiteor, quia detineor culpis miserandus:</l>
+<l>Et vereor, quia, quod mereor, ferar ecce cremandus.</l> 
+<l>Quippe caret venia scelus hoc, mi sancta Maria;</l>
+<l>At sunt inulta [ <hi>f.</hi> multa] satis exempla datae pietatis,</l>
+<l>Indelinquentes, miserabiliterque ruentes.</l> 
+<l>Sic Ninivitae protelant tempora vitae.</l> 
+<l>Sicque salvatur Rahab, Israel sociatur.</l> 
+<l>Sicque manu fortis David rex crimine mortis</l>
+<l>
+<pb ed="PL" n="1599C"/>Sese foedavit quod majori duplicavit;</l>
+<l>Sed quod peccavit, deflendo gradum reparavit;</l>
+<l>Inde prophetia clarus quoque psalmigraphia.</l> 
+<l>Si liceat fari, mea culpa valet similari</l>
+<l>Petro constanti Dominum bis terve neganti:</l>
+<l>Quem quia respexit Salvator, protinus exit</l>
+<l> <emph>1513</emph> Flendo satisfacere dignus, Dominumque videre,</l>
+<l>Ecclesiae princeps, veniae quoque forma deinceps.</l> 
+<l>Donatur venia quoque Magdalena Maria,</l>
+<l>Quae bene dum flevit, scelerum maculas abolevit,</l>
+<l>Jam Domino grata, jam saeclis concelebrata.</l> 
+<l>Sicque vocante reus Domino placet ille Zachaeus.</l> 
+<l>Sic statuit Paulum, quae stravit gratia Saulum.</l> 
+<l>Qui graviter cecidit, talem Corinthia vidit.</l> 
+<l>
+<pb ed="PL" n="1599D"/>Hinc Paulus scribit; quia talis carne peribit,</l>
+<l>Ut vivat melius salvatus spiritus ejus.</l> 
+<l>Talis et insanus magus exstiterat Cyprianus:</l>
+<l>Quot sordes illi, tot erant non forte capilli.</l> 
+<l>Quippe malignatus et daemonibus sociatus,</l>
+<l>Justa profanabat, parvos uteroque necabat.</l> 
+<l>Tandem compunctus redit, Ecclesiae quoque junctus</l>
+<l>Est per Justinam, mentem mutando ferinam.</l> 
+<l>Hinc praesul factus, aliorum corrigit actus,</l>
+<l>Martyrio dignus. Fecit Deus ista benignus:</l>
+<l>Ut vult, ut praescit, qui nil, nisi nescio nescit.</l> 
+<l>
+<pb ed="PL" n="1600A"/>Me quoque tantorum relevant exempla virorum,</l>
+<l>Ne male desperem, quia desperans remanerem,</l>
+<l>Namque mei miseri potis est Dominus misereri.</l> 
+<l>Sic tu, sancta, roges, si Natum parcere coges.</l> 
+<l>Parcet enim pro te, quem parcere coge, rogo te.</l> 
+<l>Velle tuum faciet Natus, tu praecipe, fiet.</l> 
+<l>Nempe tui juris est ferre manum ruituris.</l> 
+<l>Cum naturalis tibi sit pietas specialis,</l>
+<l>Conditionalis, et sit tibi gratia talis:</l>
+<l>Humani generis ut casibus auxilieris</l>
+<l>Sicut tutatrix, ut mater et ut mediatrix.</l> 
+<l>Ipse Deus certe sit nobis hic homo per te.</l> 
+<l>Ergo Deo mediam praestans hominique Mariam</l>
+<l>Te, Pater, ille dedit, cui mundus totus obedit.</l> 
+<l>Huic est affandi tibi fas, Natumque precandi.</l> 
+<l>
+<pb ed="PL" n="1600B"/>Dumque loqui proli tibi sit facundia soli,</l>
+<l>Tam prolis carae tu viscera sancta precare.</l> 
+<l>Virgo sub haec: Fili, dixit, jam more virili</l>
+<l>Ad bona prisca redi, credas quoque debita credi:</l>
+<l>Voceque sincerae fidei mentisque fatere,</l>
+<l>Ex me quod natus, et per tua scripta negatus,</l>
+<l>Semper viventis Christus Patris omnipotentis</l>
+<l>Filius est vere, qui finem nescit habere;</l>
+<l>Et qui venturus est, judiciumque daturus</l>
+<l>Secum victuris, nec non a se perituris.</l> 
+<l>Talibus attractus, respondit homo tremefactus,</l>
+<l>Qualiter audendo, Dominum Deumque fatendo,</l>
+<l>Os queo tam dire foedatum nunc aperire;</l>
+<l>Quod male foedavi, cum te, praesancta, negavi,</l>
+<l>Ac ex te genitum, sacramenti quoque ritum,</l>
+<l>
+<pb ed="PL" n="1600C"/>Gratia quo quemque salvat baptisma, crucemque?</l> 
+<l>Tota salus hominis his rebus inest quia binis.</l> 
+<l>Abjurans sprevi, sic ad mea damna recrevi;</l>
+<l>Fascibus elatus, sed crimine praecipitatus.</l> 
+<l>Absit mens dubia, respondit sancta Maria,</l>
+<l>Constans accede tantum, credendaque crede,</l>
+<l>Atque salutaris bona pristina confitearis.</l> 
+<l>Namque Deus vehemens pietate per omnia clemens,</l>
+<l>Suscipiet flentem te sicque satisfacientem.</l> 
+<l>Respondit: Credo, totum tibi me quoque dedo,</l>
+<l>Confiteorque baptisma, crucisque trophaeum;</l>
+<l>Quod Patris et Nati, vel Flaminis est Deitati</l>
+<l>Compar majestas, nec dispar et una potestas.</l> 
+<l>Nescit et utrumque qui finem principiumque,</l>
+<l>
+<pb ed="PL" n="1600D"/>Est tamen utrumque qui finis principiumque,</l>
+<l>Per quem subsistunt elementa, nec ulla resistunt.</l> 
+<l>Hinc Patris aeterna proles de sede superna</l>
+<l>In saecli fine veniens carnis genuinae</l>
+<l> <emph>1514</emph> Functus natura, prodit te Virgine pura:</l>
+<l>Te speciei, te regalis progeniei,</l>
+<l>Te meriti deici, supra quam copia dici.</l> 
+<l>Utpote scrutantem renes et corda probantem,</l>
+<l>Quem peperisti, cui placuisti, femina Christi.</l> 
+<l>Sic humanatus Deus est homines miseratus,</l>
+<l>Praeter peccata patiens mortalia fata.</l> 
+<l>Hinc moriens, mortis fractis apud infera portis,</l>
+<l>
+<pb ed="PL" n="1601A"/>Sanctis illuxit optabilis, unde reduxit</l>
+<l>Secum captivum populum, se mox redivivum</l>
+<l>Discipulis pandit: hinc victor sidera scandit,</l>
+<l>Qua sedet a dextris consors Patris Omnipotentis,</l>
+<l>Hinc et venturus est, judiciumque daturus</l>
+<l>Secum victuris, nec non a se perituris.</l> 
+<l>Non accusante quoquam, vel justificante,</l>
+<l>Hic certis signis erit omne probans opus ignis.</l> 
+<l>Nam sibi justorum mens conscia, sive malorum</l>
+<l>Hic accusabit illos, vel justificabit,</l>
+<l>Cuique suum donans, condemnans, sive coronans.</l> 
+<l>Haec credens animo confessus, ob hoc tua primo</l>
+<l>Inde patrocinia cunctorum quaero, Maria.</l> 
+<l>Ut juver, ut relever, ut in hoc examine server,</l>
+<l>Tu pia me Nati supplex offer bonitati.</l> 
+<l>
+<pb ed="PL" n="1601B"/>Nec tibi sit durum quod flagitat os male purum.</l> 
+<l>Purifica potius illud cum vocibus ejus,</l>
+<l>Maxima delicta ne praepediant mea dicta.</l> 
+<l>Tuque Dei mater, Satanas fac reddat ut ater</l>
+<l>Quod testamentum scripsi sceleris monimentum;</l>
+<l>Cautio nam talis me terret ut exitialis.</l> 
+<l>Hanc precor, ut nosti, tollas, quoniam potes hosti.</l> 
+<l>Nam tibi posse dedit, cui vis contraria cedit.</l> 
+<l>Exere posse tuum, mea spes, defensio, scutum,</l>
+<l>Exere posse, bonam te demonstrando patronam.</l> 
+<l>Perdar, salvabor, quiscunque tuus reputabor.</l> 
+<l>Tunc pia praenatis hominum mater pietatis</l>
+<l>Talia dicentem, miseransque satisfacientem,</l>
+<l>Sicut, ait, dixi, vos cultores crucifixi,</l>
+<l>Una fides, chrisma, vel spirituale charisma,</l>
+<l>
+<pb ed="PL" n="1601C"/>Quotquot rite dicat, sacer hos mihi cultus amicat;</l>
+<l>Praecipuae tales, qui culti sunt speciales.</l> 
+<l>Ergo meum Jesum pro te, quamvis ita laesum,</l>
+<l>Supplex affabor; pedibusque voluta precabor,</l>
+<l>Ut restaureris gradu quo lapsus haberis.</l> 
+<l>Haec ubi verba dedit, disparens illa recedit.</l> 
+</div>
+
+<div type="textpart" n="4">
+            <head>CAPUT IV. <hi>Theophilo peccata remissa; chirographum restitutum; ejus obitus.</hi> </head>
+<l rend="indent">Tunc homo commotus tremit hoc affamine totus.</l> 
+<l>Ac ibi perstabat triduo, precibusque vacabat,</l>
+<l>Fletibus infundens faciem, loca sanctaque tundens;</l>
+<l>Nec quam dilexit oculos ab imagine flexit.</l> 
+<l>Astat rursus ei blandae Virgo faciei,</l>
+<l>Quem solans dicit: Tua jam constantia vicit,</l>
+<l>
+<pb ed="PL" n="1601D"/>Ut tibi Salvator parcat vere miserator,</l>
+<l>Commissis veniam propter me dando Mariam.</l> 
+<l>Hanc igitur serves, mala nec rursus coacerves,</l>
+<l>Sit felix obitus pro fine boni tibi ritus.</l> 
+<l>Constat opus fine, quod quisque metet sine fine.</l> 
+<l>Ne cedas igitur, quia cedens quisque feritur</l>
+<l>Turpius a tergo; pugnans ne cesseris ergo.</l> 
+<l>Ille refert: Utique, mi sancta, Deoque tibique</l>
+<l>Me voveo totum, firmet tua gratia votum.</l> 
+<l>Te duce, te comite, regar usque sub ultima vitae.</l> 
+<l> <emph>1515</emph> Non est spes alia praeter te, sancta Maria;</l>
+<l>Humani generis sortem tu prima tueris.</l> 
+<l>Nemo speravit frustra, te nemo vocavit.</l> 
+<l>Salvas quaerentes, exaudis quoque petentes.</l> 
+<l>
+<pb ed="PL" n="1602A"/>Me credo soli tibi, tu me spernere noli.</l> 
+<l>Sitque mei cura tibi sectantis tua jura.</l> 
+<l>Et quod adhuc restat, quod adhuc me valde molestat,</l>
+<l>Membranam dico, data quae prius est inimico,</l>
+<l>Qua teneor strictus, qua mente reverberor ictus;</l>
+<l>Haec fac reddatur, quia mens hinc excruciatur.</l> 
+<l>Sic iterans plorat, iterum se sternit, et orat,</l>
+<l>Ut reddatur ei proscriptae charta fidei.</l> 
+<l>Rursus postridie splendens persona Mariae,</l>
+<l>Porrigit in somno testamentum vicedomno,</l>
+<l>Cera signante munitum, ceu fuit ante.</l> 
+<l>Experrectus at is tremit hoc signo novitatis,</l>
+<l>Ex nimia quem laetitia stupor, ut solet, angit.</l> 
+<l>Exsiluit, tum quae monuit spes carmina pangit,</l>
+<l>
+<pb ed="PL" n="1602B"/>Carmina talia, quae magnalia testificantur.</l> 
+<l>O sapientia, quae regit omnia, quaeque creantur,</l>
+<l>Magnificentia, summa potentia quam comitantur!</l> 
+<l>Indignos vocat, unde duces locat Ecclesiarum,</l>
+<l>Dans sua foedera, dans quoque munera justitiarum,</l>
+<l>Sacro numine praestruit ordine quos animarum;</l>
+<l>Haec veneretur, glorificetur, magnificetur.</l> 
+<l>Ergo die, quae pro requie Domino feriatur,</l>
+<l>Turba frequens, pia jura sequens, ad templa gregatur:</l>
+<l>Officiorum cumque sacrorum laus celebratur,</l>
+<l>Haud tulit ille moram, sed stratus praesule coram,</l>
+<l>Omnia quae gesta fuerant fecit manifesta:</l>
+<l>Artibus ut magicis, sese credens inimicis,</l>
+<l>Deceptus fuerit, dum mundi gaudia quaerit.</l> 
+<l>
+<pb ed="PL" n="1602C"/>Quomodo jurarit hosti, Dominumque negarit,</l>
+<l>Scripserit et pactum, signando per hoc scelus actum</l>
+<l>Et quia compunctus sit abhinc, fideique rejunctus</l>
+<l>Per matrem Christi, quae chartam reddidit ipsi.</l> 
+<l>Chartaque monstratur cunctis; petit, illa legatur.</l> 
+<l>Haec legitur: lecta postquam, sunt gesta retecta.</l> 
+<l>Illico quam pangit populus laus aethera tangit.</l> 
+<l>Praesul et ipse pius praecentor carminis hujus,</l>
+<l>Sic ait: Audite, cunctique videre venite</l>
+<l>Quae Dominus fecit; fecit magnalia quae scit:</l>
+<l>Magna potens fecit, animam lassamque refecit.</l> 
+<l>Imo quam stravit fera mors, hic vivificavit.</l> 
+<l>Hinc exsultate, Dominoque Deo jubilate,</l>
+<l>Quem peccatoris mortem sic nolle probate.</l> 
+<l>Nam revocans movet, et solita fovet hunc pietate,</l>
+<l>
+<pb ed="PL" n="1602D"/>Datque pium sanctis socium, vitaeque beatae.</l> 
+<l>Ista videntes, ista stupentes glorificate:</l>
+<l>Talia munera, tam pia viscera magnificate.</l> 
+<l>Qualis et enitet hic qui poenitet, ecce notate.</l> 
+<l>Fructiferarum vim lacrymarum considerate.</l> 
+<l>Nam lacrymis tumor ex animis plagaeque medentur</l>
+<l>Harum flumine pectora crimine lota foventur.</l> 
+<l>Hoc medicamine pro relevamine quaeque fruentur.</l> 
+<l>Morbida, sordida, turgida, lurida sic abolentur;</l>
+<l>Poenaque vindicis, iraque judicis effugientur,</l>
+<l>Quas miseratio, sive remissio vera sequentur.</l> 
+<l>Promeritus dolor, interitus, lacrymis removentur.</l> 
+<l>Per gemitus, lacrymas, reditus super astra merentur.</l> 
+<l>
+<pb ed="PL" n="1603A"/>Ergo mirari non sufficit, et venerari,</l>
+<l>Non enarrari, non laudibus aequiparari,</l>
+<l>Quae sapientia, quae patientia Cunctipotentis,</l>
+<l>Quae compassio, quae dilectio sit miserentis</l>
+<l>Circa peccantes, et criminibus famulantes.</l> 
+<l> <emph>1516</emph> Sed jam signorum vestigia cerno priorum;</l>
+<l>Nam Moyses lator legis sacer, et mediator</l>
+<l>Inter parentum populum, Dominumque jubentem,</l>
+<l>Escis et rebus dum quadraginta diebus</l>
+<l>Abstinet, atque vacat precibus, Dominum bene placat</l>
+<l>Iratum populo; legem meruitque secundo.</l> 
+<l>Exemplo simili pius hic vir mente virili,</l>
+<l>In templo Jesu matris, sine corporis esu,</l>
+<l>Explevit numerum totidem lacrymando dierum,</l>
+<l>
+<pb ed="PL" n="1603B"/>Ipsum placatum dum redderet ante negatam</l>
+<l>Propitiante pia, nec non mediante Maria.</l> 
+<l>Talia praestantem, lapsos quoque sponte vocantem,</l>
+<l>Summum laudemus, veneremur, glorificemus,</l>
+<l>Ipsius et matrem, restauravit quia fratrem:</l>
+<l>Quae lucis fons est, quae lucis ad atria pons est,</l>
+<l>Quae fovet afflictos, peccati turbine victos.</l> 
+<l>Ipsa levat fessos, vitiorum pondere pressos.</l> 
+<l>Haec desperatis spes, praestat opem bonitatis,</l>
+<l>Porta Dei, portis haec est contraria mortis,</l>
+<l>Mentis sincerae precibus quae sueta patere,</l>
+<l>Per se tendentes, se suppliciterque petentes,</l>
+<l>Cunctos admittit, Dominoque poloque remittit.</l> 
+<l>Ad quam pulsamus, oculos et corda levamus;</l>
+<l>Ad quam pulsamus humiles, aditumque rogamus;</l>
+<l>
+<pb ed="PL" n="1603C"/>Ad quam clamamus animis, precibus vigilamus;</l>
+<l>Ad quam clamamus, exclusi ne maneamus.</l> 
+<l>Haec nos confortet, ut vult, et sicut oportet.</l> 
+<l>Haec nos tutetur, haec et nostri memoretur,</l>
+<l>Nosque sui memores det per placitos sibi mores,</l>
+<l>Jugi conatu gaudere suo famulatu.</l> 
+<l>Quod det possimus, det quo cum posse velimus.</l> 
+<l>
+<pb ed="PL" n="1604A"/>Nam cui servimus, hac si spernente perimus?</l> 
+<l>Hanc nos expetimus, cujus praeconia scimus,</l>
+<l>Ad quam confugimus, quo non fugisse nequimus.</l> 
+<l>Conspicimus siquidem per eam qua frater hic idem</l>
+<l>Clade sit ereptus, meritum super haec et adeptus.</l> 
+<l>Ex hoc gratatur Pater, et bonus ille profatur:</l>
+<l>Jam ritu festo sint annulus et stola praesto,</l>
+<l>Velenturque pedes; vituli pinguis quoque caedes</l>
+<l>Nos convivari, gaudere det, ac epulari.</l> 
+<l>Namque tibi, Christe, peccans frater reus iste,</l>
+<l>Vivere desivit, sed jam post funera vivit.</l> 
+<l>Ac est inventus, sub perditione retentus.</l> 
+<l>Hinc quid dicamus, his cum non sufficiamus?</l> 
+<l>Sed formidamus, vindictam si taceamus,</l>
+<l>Ergo nunc flentes dulci pro carmine mentes,</l>
+<l>
+<pb ed="PL" n="1604B"/>Hoc suspiremus, quod non proferre valemus.</l> 
+<l>Haec gaudens cecinit praesul sacer: Ac ubi finit,</l>
+<l>Surgit humi stratus vicedomnus, eumque precatus</l>
+<l>Est, ne servetur, sed charta nefando cremetur.</l> 
+<l>Utque cremabatur, laus a populis iteratur,</l>
+<l>Et Kyrie eleison, est missarum quoque Canon</l>
+<l>Ordine perfectus; sacramentisque refectus</l>
+<l>In virtute Dei vicedomnus, per faciei</l>
+<l>Fulsit splendorem, rutilo non sole minorem.</l> 
+<l>Cuncti mirantur haec, et trepidi venerantur.</l> 
+<l>Plausibus hymnidicis sic ad templum Genitricis</l>
+<l>Est Christi ductus, post praeteritos ubi luctus,</l>
+<l>Corpore jam mutans aegro, tamen illa salutans</l>
+<l>Jugi, devota prece, spe, loca, signaque nota,</l>
+<l>Per triduum durat, nec jam mortalia curat.</l> 
+<l>
+<pb ed="PL" n="1604C"/>Cumque salutasset fratres, et quod superesset</l>
+<l>Ex rebus, servis Christi, miserisque catervis</l>
+<l>Ut dispertivit, sine fine beatus obivit.</l> 
+<l>Quaeque prius stratus, fovet haec loca nunc tumulatus.</l> 
+<l>Qua collaudatur, qua virtutes operatur,</l>
+<l>Praestans solamen justis precibus Deus. Amen.</l> 
+
+</div>
+        </div>
+      </div></body></text></TEI>

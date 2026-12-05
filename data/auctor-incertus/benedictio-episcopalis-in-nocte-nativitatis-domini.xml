@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Benedictio episcopalis in nocte Nativitatis Domini</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">147</biblScope>
+        <biblScope unit="column" from="153B" to="154B"/>
+        <idno type="mlat-text">10175</idno>
+        <idno type="mlat-source">AucInc.BeEpInN</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5143/10175"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Benedictio episcopalis in nocte Nativitatis Domini</head>
+<p>
+          <pb ed="PL" n="153B"/>Populum tuum, quaesumus, Domine, pio favore
+prosequere, pro quo dignatus es in hac sacratissima
+nocte tuam mundo praesentiam exhibere. Amen.</p>
+<p>A cunctis eum adversitatibus paterna pietate
+custodi, pro quo in mundo hoc in tempore dignatus
+<pb ed="PL" n="154B"/>
+es ex Virgine nasci. Amen.</p>
+<p> <emph>246</emph> Utinam te Redemptorem suum semper intelligat,
+et tuam veraciter gratiam comprehendat.
+Amen.</p>
+<p>Quod ipse praestare dignetur. Amen.
+
+</p>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,5311 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Prisca editio canonum</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1846">1846</date>
+        <biblScope unit="volume">56</biblScope>
+        <biblScope unit="column" from="747" to="816A"/>
+        <idno type="mlat-text">7645</idno>
+        <idno type="mlat-source">AucVar.PrEdCa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/2657/7645"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>ADMONITIO IN COLLECTIONEM SEQUENTEM.</head>
+ <ab><emph>477</emph>
+</ab><div type="textpart" n="1">
+            <head>1.</head>
+            <p>
+ Priscam canonum editionem Latinam ex antiquissimo ac prorsus singulari ms. exemplo, cui nullum
+aliud simile invenire uspiam licuit, Gulielmus Voellus et Henricus Justellus Christophori filius Parisiis
+ediderunt anno 1661, tomo I Bibliothecae Juris canonici veteris, pag. 277 et seqq. Cum vero haec editio ab
+ipso Dionysio Exiguo <hi>Priscae translationis</hi> nomine allegata, et ob ejus antiquitatem venerabilis, in hac sola Parisiensi
+editione inveniatur, quae et rarissima et prohibita paucissimis usui esse potest; cumque praeterea ex
+unico codice typis impressa, aliquot locis sit mutila, ac nonnullis etiam mendis vitiata; interesse non modicum
+credidimus si eam hoc loco integram, et, quoad fieri, poterit, emendatam recuderemus. Licet autem nullum
+codicem Justelliano similem, in quo tota prisca editio continenter exhibeatur, nancisci potuimus, aliquot
+tamen manuscriptas collectiones diversae originis et antiquas reperimus, in quibus, licet disjunctim ac separatim,
+omnia et singula ejusdem priscae editionis monumenta inserta fuerunt; ac ex his defectus supplere, et
+errores non paucos emendare feliciter obtigit. Tales sunt mss. collectiones Vaticana Reginae 1997, in qua
+praeter Nicaenos canones caeteri omnes ex Prisca sumpti fuere; Lucensis 88, in qua Antiocheni, Constantinopolitani,
+et Chalcedonenses canones ejusdem versionis Priscae describuntur; Barberina 2888, et Vat. 1342, ubi
+Nicaeni, Antiocheni, Constantinopolitani et Chalcedonenses ex Prisca inveniuntur decerpti; et codices praecedentis
+collectionis Quesnellianae, quae Chalcedonenses ex eadem interpretatione recepit. Sardicenses vero
+canones priscae editioni inserti, cum proficiscantur ex originali Latino, ut alibi demonstravimus, ad manuscripta
+exemplaria Lucense 88 et Vat. 1342 potissimum exegimus, emendavimus atque supplevimus.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>2.</head>
+            <p>
+ Nonnulli hujus versionis barbarie et difficultatibus offenduntur. At quae remotiori aevo Latinitate donata
+fuere, eodem plerumque vitio laborant, uti animadvertimus in praefatione ad epistolas S. Leonis num. 51,
+tomo I, neque propterea eruditi viri ejusmodi interpretationes antiquas negligendas putarunt; sed
+<pb ed="PL" n="747"/>
+ipsas summo studio vulgantes non modicum ex iisdem fructum percipi posse opinati sunt. Ita vero obscura
+identidem et involuta haec Prisca interpretatio est, ut quamvis ex memoratis collectionibus non pauca emendarimus,
+plura tamen adhuc difficilia loca supersint, quae non semper librariorum oscitantiae, sed saepius
+interpretis imperitiae tribuenda videntur. Quae si ex Graeco, vel ex aliis versionibus mutando quasdam voces
+ad clariorem sensum revocare conaremur, primigenium textum a nobis non exhiberi jure omnes conquererentur.
+Lectorum vero intelligentiae consulemus vel in postillis margini appositis, vel in notationibus quae ad
+calcem subjicientur. Quanto autem usui haec versio apud antiquos fuerit, ex iisdem antiquis collectionibus liquet
+quae ex hac canones derivarunt. Vide quae de hac eadem versione pluribus disseruimus in Tractatu praemisso
+part. II, c. 2, § 3.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>3.</head>
+            <p>
+ Nunc praefatiunculam a Voello et Justello huic interpretationi praefixam hic appendimus.
+</p>
+          </div>
+        </div>
+      <div type="textpart" n="2">
+        <head>LECTORI.</head>
+<p> « Ut nihil desiderares, erudite lector, quod ad antiquitatis canonicae et ecclesiasticae memoriam conservandam
+posteris usui esse posset, huic operi nostro Priscam illam canonum editionem Latinam, a caeteris
+quae hactenus editae sunt aliam atque diversam, quam multi iique gravissimi viri saepe laudarunt, inserendam
+esse duximus. Hanc ex venerandae antiquitatis codice ms. litteris majusculis et bene quadratis descripto Bibliothecae
+Christophori Justelli tibi repraesentamus. Continebat olim ille praestantissimus codex canones conciliorum
+Ancyrani, Neocaesariensis, Nicaeni, Sardicensis, <emph>479</emph> Gangrensis, Antiocheni, Laodicensis, Constantinopolitani
+I et Chalcedonensis; sed, quod maxime dolendum, synodi Laodicenae integri canones, et
+maxima pars Sardicensium, cum postrema parte subscriptionum concilii Nicaeni injuria temporum periere.
+Quae tamen supersunt concilii Sardicensis fragmenta, post Nicaenam synodum collocavimus. Auctorem namque
+hujusce editionis non dignitatem conciliorum, sed ordinem temporis secutum fuisse in sua collectione
+verosimile est. Nec obstat quod in eo codice Chalcedonensis synodus ordine praepostero ante Constantinopolitanam
+ponatur, et canon 28 Chalcedonensis inter Constantinopolitanos referatur; cum id potius allucinationi
+vel incogitantiae amanuensis qui hunc codicem exscripsit, quam auctoris errori, vel imperitiae tribuendum
+esse videatur. Et quamvis alia non pauca depravata, corrupta, et confusa in eodem libro passim occurrant,
+quae non abs re amanuensis errata judicari possent, nobis tamen in tam eleganti et tantae vetustatis
+cimelio aliquid emendare aut immutare religio fuit; satis esse rati, si ad marginem scriptoris <foreign xml:lang="greek">σφάλματα</foreign> annotaremus. » </p>
+<div type="textpart" n="1">
+          <head>4.</head>
+          <p>
+ Tria in hanc praefatiunculam annotanda. Primo falsum est, quod aiunt, Laodicenae synodi integros canones
+hujus versionis injuria temporum intercidisse. Hos enim ab interprete in Graeco codice quo usus est,
+haudquaquam inventos, nec Latine redditos satis probabiliter ostendimus in Tractatu loco paulo ante laudato.
+Secundo quod affirmant in Sardicensibus canonibus codicem fuisse mutilum; qua de causa id acciderit, ibidem
+ex Stephano Baluzio exposuimus. Tandem quod allucinationi vel incogitantiae amanuensis potius quam
+interpretis errori tribuitur, Constantinopolitanos canones post Chalcedonenses describi, iisdemque annecti
+canonem de primatu sedis Constantinopolitanae, qui in Chalcedonensi synodo conditus fuit, falsum pariter
+credimus. Hanc nimirum praeposteram hujusmodi canonum descriptionem et confusionem nec amanuensi,
+nec interpreti Latino, sed Graeco alicui codici vertendam arbitramur, ut in eodem Tractatu et in annotationibus
+ad ipsos canones plenius dicetur.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="3">
+        <head> <emph>481</emph> INCIPIT CAPITULA <hi>Canonum Ancyrensium.</hi> </head>
+        <p>
+
+<pb ed="PL" n="747A"/>
+<list>
+<item> II. <hi>De diaconis</hi>.</item>
+</list>
+<list>
+<item>I. <hi>De presbetyris qui immolaverunt in persecutione.</hi> </item>
+        </list>
+
+<pb ed="PL" n="748A"/> <hi>qui immolaverunt.</hi> 
+<item> III. <hi>De his qui per vim paganizaverunt.</hi> </item>
+<item> IV. <hi>De his qui multifarie cum paganis conveniunt.</hi> </item>
+
+<pb ed="PL" n="748A-2"/>
+<list>
+<item> VIII. <hi>De his</hi>.</item>
+</list>
+<list>
+<item>VI. <hi>De his</hi>.</item>
+</list>
+<list>
+<item>V. <hi>De his qui timori lapsi sunt.</hi> </item>
+        </list>
+
+<pb ed="PL" n="748A-3"/> <hi>qui in idolorum loca</hi> [Lege <hi>locis] comederunt.</hi> 
+<item> VII. <hi>De his qui saepius immolaverunt.</hi> </item>
+
+<pb ed="PL" n="748A-4"/> <hi>qui et alios suadent idolis immolarem</hi> 
+[Lege <hi>immolare</hi> ].
+
+
+<pb ed="PL" n="749A"/>
+<list>
+<item> <emph>482</emph> XIX..</item>
+</list>
+<list>
+<item>XVIII. <hi>De his qui virginitatem promittunt, et quasi
+sororibus</hi>.</item>
+</list>
+<list>
+<item>IX. <hi>De his qui in ordinatione nuptias contestantur.</hi> </item>
+<item> X. <hi>De disponsatis</hi> [Lege <hi>desponsatis] puellis, et ab
+aliis corruptis.</hi> </item>
+<item> XI. <hi>De catechumenis lapsis.</hi> </item>
+<item> XII. <hi>Ut nullum liceat ordinare chorepiscopum.</hi> </item>
+<item> XIII. <hi>De his qui abstinent a carnibus.</hi> </item>
+<item> XIV. <hi>De distrahentibus res ecclesiasticas.</hi> </item>
+<item> XV. <hi>De his qui in animalibus coierunt.</hi> </item>
+<item> XVI. <hi>Ut supra, aut in masculis vel corrupti sunt, aut
+corrumpunt.</hi> </item>
+<item> XVII. <hi>De ordinatis episcopis et non susceptis.</hi> </item>
+        </list>
+
+<pb ed="PL" n="749C"/> <hi>fingunt commorari.</hi> 
+
+
+<pb ed="PL" n="749Csq"/> <hi>Qui adulteras habent uxores.</hi> 
+<item> XX. <hi>De his qui ex fornicatione interficiunt natos.</hi> </item>
+
+<pb ed="PL" n="749B"/>
+<list>
+<item>XXIII..</item>
+</list>
+<list>
+<item>XXI. <hi>De homicidiis.</hi> </item>
+<item> XXII. <hi>De extra voluntatem homicidio.</hi> </item>
+        </list>
+
+<pb ed="PL" n="749D"/> <hi>De divinantibus vel maleficis.</hi> 
+<item> XXIV. <hi>De consciis corruptionis virginum.</hi> </item>
+</p>
+        <p>
+          <emph>Explicit [ <hi>Lege</hi> expliciunt] capitula canonum Ancyrensium.</emph>
+</p>
+</div>
+
+<div type="textpart" n="4">
+        <head>INCIPIT CONSTITUTA <hi>ejusdem concilii.</hi> </head>
+<p> Isti canones priores quidem sunt Nicaenis canonibus
+expositis; sed tamen Nicaeni primo accepti
+sunt, propter auctoritatem sancti et magni concilii
+quod factum est in Niciam.</p>
+</div>
+
+<div type="textpart" n="5">
+        <head>CANONES CONSTITUTI <hi>a SS. Patribus qui congregati sunt per sanctum Spiritum in civitate Ancyrense. Tit.</hi> XXIV.</head>
+<p> <hi>De presbyteris qui immolaverunt in persecutione, reluctaverunt</hi> 
+[Lege <hi>et reluctaverunt].</hi> 
+
+        </p>
+        <div type="textpart" n="1">
+            <head>I.</head>
+          <p>
+ Presbyteri qui immolaverunt et iterum resipuerunt,
+et neque reluctaverunt <emph>483</emph> per remedium
+aliquem [ <hi>Lege</hi> aliquod], sed ex veritate; neque ante
+per compositum ea quae egerunt firmantes, ut ostenderent
+se quasi suppliciis missos, ut videantur et
+<pb ed="PL" n="750A"/>
+credantur per schemate offerri eis; de istis placuit
+honorem quidem secundum cathedram eos habere;
+ offerre autem eos, aut patere [ <hi>Lege</hi> pascere], aut
+agere, aut sacro ministerio ministrare non liceat.</p>
+        </div>
+<p>
+          <emph> <hi>De diaconis qui immolaverunt.</hi> </emph>
+</p>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ Diaconi similiter qui immolaverunt et postea
+resipuerunt, dignitatem quidem suam habere, et cessare
+eos a sacro ministerio panis et calicis, non
+portare, neque praedicare. Si autem aliqui episcoporum
+ ipsorum scientes laborare eos, humilitatem
+mansuetudinis habere, voluerint plus aliquid dare
+eis, vel minuere, in eorum esse potestate.
+</p>
+          <p>
+            <emph> <hi>De his qui in fuga tenti per vim paganizaverunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ Qui fugientes tenti sunt, aut a domesticis suis
+traditi, aut substantias suas perdiderunt; passos
+<pb ed="PL" n="750B"/>
+autem supplicia, aut in carcerem missos clamantes
+Christianos se esse tentos adque in manibus ferro
+violenter mittentes, et escam cum paganis necessitate
+acceperunt, confitentes quia sunt Christiani, et
+luctum de hoc quod evenit semper ostendentes, cum
+omni humilitate et scemate bonitatis, et saeculi
+hujus humilitate istos, quasi foris a peccato factos,
+de communione non privari. Sin autem privati sunt
+ab aliquibus, ut possent plus probari, et ab aliquot
+mox suscipi. Haec autem similiter apud clericos vel
+laicos. Discussum est, ut si possibile et laici tale
+necessitate subjecti ad provectionem honoris possunt
+[ <hi>Lege</hi> possint] venire. Placuit ergo et istos, quasi
+nihil peccantes, aut antea inveniatur recta <emph>484</emph> vita
+eorum, ad ordinationem venire cleri.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="750C"/> <hi>De his qui multifarie egerunt paganis</hi> [Lege <hi>cum paganis].</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ De his qui per vim immolaverunt, qui et aput
+idolis [ <hi>Forte</hi> idola] coenaverunt, quanti et scemate
+ inlustri ascenderunt, et veste usi sunt pretiosa, et
+acceperunt ex praeparata coena diversi; placuit
+eos audire, et subjacere eos tres annos, orationi
+
+<pb ed="PL" n="751A"/>
+simul communicare eos biennio, et sic ad perfectum
+venire. Quanticunque vero ascenderunt cum veste
+in luctu, et recumbentes comederunt cum tristitia
+et lacrymis, si compleverunt subjectum triennium,
+sine oblatione recipiantur. Si autem non ederunt,
+biennio subjecti sint, et tertio anno communicent
+sine oblatione ut perfecti quarto anno accipiant.
+Episcopi autem habere potestatem, mores conversionis
+eorum probantes, humaniter aut amplius addere
+tempus: obiens autem et vita qui antecedet
+et qui [ <hi>Lege</hi> quae antecessit et quae] sequitur probatur
+[ <hi>Lege</hi> probetur]. Et sic humanitas superadnumeretur.
+</p>
+          <p>
+            <emph> <hi>De his qui timori paganizaverunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="5">
+          <head>V.</head>
+          <p>
+ De his qui per minas et timorem paganizaverunt,
+<pb ed="PL" n="751B"/>
+per supplicia et substantiae perditionis [ <hi>Lege</hi> 
+perditionem] aut transmigrationis [ <hi>Lege</hi> transmigrationem]
+immolaverunt, et usque ad presente tempore
+[ <hi>Lege</hi> ad praesens tempus] non poenituerunt, neque
+conversi sunt, et nunc extra tempore synodi supplicantes
+ et in sensum conversionis venientes; placuit
+eos usque ad majorem diem ad audientiam suscipi,
+et post majorem diem subjacere triennio; et postea
+communicare sine oblatione, et sic venire ad perfectum,
+ut tempus sex annorum compleant. Si
+autem aliqui ante synodum suscepti sunt ad poenitentiam,
+ab illo tempore numerari eis principium
+annorum sex. Si autem aliqui periculum mortis,
+vel exspectatio ab <emph>485</emph> infirmitate, aut alterius
+[ <hi>Lege</hi> alia aliqua] occasione, oportet istos sub hora
+<pb ed="PL" n="751C"/>
+suscipi.
+</p>
+          <p>
+            <emph> <hi>De his qui in idolorum locis comederunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+          <p>
+ De his qui in festivitate in locis abominandis
+Gentilium simul edunt, et suam escam defendentes
+[ <hi>Lege</hi> deferentes] pollutam comederunt, placuit eos
+biennio subjacere, et sic suscipi, quia oportet post
+oblationem unumquemque episcopum eos probare,
+et vitam singulorum agnoscere.
+</p>
+          <p>
+            <emph> <hi>De his qui saepius immolaverunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+          <p>
+ Qui secundo et tertio immolaverunt per vim,
+quatuor annis subjaceant, et duo sine oblatione communicent,
+et septimo ad perfectum suscipiantur.
+</p>
+          <p>
+            <emph> <hi>De his qui et alios suadent idolis immolare.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+          <p>
+ Quanti autem non solum apostatarunt, sed
+<pb ed="PL" n="752A"/>
+et fratres sollicitaverunt, et rei fuerunt pro hoc quia
+[ <hi>Subauditur</hi> fratres] sollicitati sunt, hi tribus annis
+locum audientiae suscipiant, in aliis autem sex annis
+ locum eo quo deciderunt vacent, alium autem annum
+communicent sine oblatione, ut decem annos
+complentes perfectum suscipiant locum: in hoc autem
+oportet eorum custodire vitam.
+</p>
+          <p>
+            <emph> <hi>De diaconibus qui in ordinatione nubtias contestantur</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+          <p>
+ Diaconi qui sunt ordinandi, si contestati sun
+ante ordinationem, et dixerunt oportere se nubere,
+non posse eos sic manere, hi post hoc nubentes, sint
+in ministerio pro quod praeceptum [ <hi>Id est</hi> concessum]
+eis est ab episcopo. Si autem aliqui non contestati
+tacuerunt, et placuit eis in ordinatione perseverare
+innupti, et postmodum venerunt ad nuptias, cessare
+<pb ed="PL" n="752B"/>
+eos omnino a ministerio diaconi.
+</p>
+          <p>
+            <emph> <emph>486</emph> <hi>De puellis quae sponsatae sunt, et ab aliis
+distipulatae sunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="10">
+          <head>X.</head>
+          <p>
+ Quae sponsatae sunt, et ab aliis sunt raptae, placuit
+post hoc eas reddi cui ante desponsatae sunt,
+etiamsi et vim ab his aliquid perpessae sint.
+</p>
+          <p>
+            <emph> <hi>De his qui cum catechumeni essent immolaverunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+          <p>
+ Qui ante baptismum immolaverunt, postea
+autem baptizati, placuit eos ad officium venire, sicut
+eos qui et baptizati sunt.
+</p>
+          <p>
+            <emph> <hi>Ut non sine episcopo liceat quemquam ordinare ab iis
+qui dicuntur chorepiscopi.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+          <p>
+ Chorepiscopis non licere presbyteros aut diaconos
+ordinare, sed neque presbyteris civitatis sine
+<pb ed="PL" n="752C"/>
+jussione episcopi, sed cum eisdem litteris eundi ad
+singulas parochias.
+</p>
+          <p>
+            <emph> <hi>De his qui abstinent a carnibus.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+          <p>
+ Qui in clero sunt presbyteri vel diaconi abstinentes
+a carnibus, placuit ut tangerent; et si
+non obaudierint canonem, placuit cessare eos de
+ordine.
+</p>
+          <p>
+            <emph> <hi>De his qui temere res ecclesiasticas distrahunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+          <p>
+ De his quae adpertinent Dominico, si qua,
+dum non esset episcopus, presbyteri venundaverunt,
+revocare, atque repetere Dominicum; et in arbitrio
+episcopi esse, si oportuerit, recipere pretium, sive
+ reditus eorum quae sunt venundata, reddere in his
+ipsis pretium.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="753A"/> <emph>487</emph> <hi>De his qui in</hi> [Lege <hi>cum] animalibus coierunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="15">
+          <head>XV.</head>
+          <p>
+ Qui animaliter in animalibus tale aliquid committunt,
+ qui amplius [ <hi>Lege</hi> prius] quam viginti annorum
+fuerint, et hoc commiserint, quindecim annis
+subjaceant, et sic communionem mereantur orationum,
+et in hoc perdurantes annis quinque tunc oblationes
+attingant. Requiratur autem eorum vita quae
+sit adhuc subjacentibus, et sic mereantur humanitatem;
+si autem incessanter ad peccandum perseveraverint,
+longam habeant poenitentiam. Quanti superfuerint
+[ <hi>Supple</hi> hanc] aetatem, et si uxores habentes
+ peccaverint in hoc delicto, viginti quinque annis
+subjaceant, ita ut post quinquennium communionem
+orationis mereantur. Si autem et aliqui et uxores habentes,
+et amplius quinquaginta annorum hoc peccantes,
+<pb ed="PL" n="753B"/>
+in exitum vitae suae mereantur viaticum accipere.
+</p>
+          <p>
+            <emph> <hi>De his qui in animalibus aut masculis, aut aliquando
+corrupti sunt, aut corrumpunt libidini.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+          <p>
+ Pro his qui in animalibus, aut animalia fraciscunt
+[ <hi>Lege</hi> fracescunt], vel in masculis leprosi efficiuntur,
+de his praeceptum est, ut cum eis qui tempestatem
+patiuntur, orare.
+</p>
+          <p>
+            <emph> <hi>De his qui in episcopatu sunt probati, et non suscepti.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+          <p>
+ Qui in episcopatum consecrati sunt, et non
+suscepti in parociis in quibus sunt nominati, et in
+aliis voluerint ire parociis, et per vim obprimere
+ibidem constitutos, et lites contra eos movere; ipsos
+perpelli et alienare [ <hi>Lege</hi> alienari]. Si autem voluerint
+in presbyterium [ <hi>Lege</hi> in presbyterio] in quo
+<pb ed="PL" n="753C"/>
+fuerunt primum sedere ut presbyteri, non eos pelli.
+Si enim voluerint resultare eis qui ibidem sunt constituti
+episcopi, expelli eos censemus et de ordine
+presbyterorum, et fieri expraedicatores.
+</p>
+          <p>
+            <emph> <emph>488</emph> <hi>De eis qui in virginitate se permanere
+promittunt, et quasi sororibus fingunt commanere.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="18">
+          <head>XVIII.</head>
+          <p>
+ Quanti virginitati se promiserunt, et evacuantes
+promissum, bigami constitutionem sectantur.
+Cui [ <hi>Lege</hi> quae] vero convenerint virgines aliquibus
+sicut sorores, vetamus.
+</p>
+          <p>
+            <emph> <hi>De his qui adulteras habent mulieres, at ipsi adulterant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+          <p>
+ Si alicujus uxor adulterata fuerit, aut adulterium
+<pb ed="PL" n="754A"/>
+ vir suus commiserit, septem annis oportet
+eum subici, et postea perfectam communionem mereri,
+secundum gradus qui procedunt.
+</p>
+          <p>
+            <emph> <hi>De eis quae gemunt ex fornicatione et interficiunt
+natos.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="20">
+          <head>XX.</head>
+          <p>
+ Quae erunt fornicatae, et interficiunt natos,
+et festinant abortivum facere, primum constitutum
+usque ad exitum vetuit; et hoc definito humaniore
+[ <hi>Lege</hi> ut <hi>et</hi> humanius] aliquid consequantur, constituimus
+eas decennio tempore, secundum gradus qui
+sunt constituti.
+</p>
+          <p>
+            <emph> <hi>De homicidiis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="21">
+          <head>XXI.</head>
+          <p>
+ De voluntarie homicidio admisso subjacent
+quidem omni tempore; et de perfecto ad finem vitae
+mereantur viaticum.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="754B"/> <hi>De extra voluntatem homicidio.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="22">
+          <head>XXII.</head>
+          <p>
+ De homicidio extra voluntatem admisso
+primum constitutum in septem annis praecepit perfecti
+dignum esse; et ut fiat secundum gradus constitutos,
+quinquennium censemus perficere.
+</p>
+          <p>
+            <emph> <hi>De his qui quoquo modo divinant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="23">
+          <head>XXIII.</head>
+          <p>
+ Qui divinant et consuetudines gentium
+sequentes, aut introducentes <emph>489</emph> aliquos in domibus
+suis ad requisitionem divinando, qualibet causa
+maleficiorum, aut incantantium, si de clero sunt, abiciantur;
+si vero saeculares, in canone jaceant quinquennii
+secundum gradus definitos.
+</p>
+          <p>
+            <emph> <hi>De his qui conscii sunt corruptionis virginum.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="24">
+          <head>XXIV.</head>
+          <p>
+ Si desponsatus aliquis puellam, corrupit
+<pb ed="PL" n="754C"/>
+sororem ejus, ut gravet [ <hi>Lege</hi> gravidam fecit] eam,
+nupserit autem quam desponsavit; postmodum quae
+corrupta est laqueo se suspendit; hi qui conscii sunt
+praecipiuntur undecim annis suspendi constanter,
+secundum gradus qui jam ordinati sunt.
+</p>
+          <p>
+            <emph> Et subscripserunt:</emph>
+<list>
+<item>Lupus.</item>
+</list>
+<list>
+<item>Vitalis Antiociae.</item>
+<item>Marcellus Ancyrae.</item>
+<item>Agricolaus Caesariae.</item>
+            </list>
+
+<pb ed="PL" n="754D"/> Tarsi.
+<item>Basilius Amesays [ <hi>Lege</hi> Amaseae].</item>
+<item>Philadelphus Juliopolis.</item>
+<item>Eustolus Nicomediae.</item>
+
+<pb ed="PL" n="755A"/>
+<list>
+<item>Petrus.</item>
+</list>
+<list>
+<item> Heraclius Zenoniae [ <hi>Lege</hi> Zeloniae].</item>
+            </list>
+
+<pb ed="PL" n="755D"/> Iconii.
+<item>Nunechius Laodiciae.</item>
+<item>Sergianus Antiociae Pisid.</item>
+<item>Epidaurus Perges.</item>
+<item>Narcissus Merodiades [ <hi>Lege</hi> Neroniadis].</item>
+          </p>
+<p>
+            <emph>Explicit constituta canonum Ancyrensium.</emph>
+
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="6">
+        <head>INCIPIT CAPITULA <hi>Canonum Neocaesariensium.</hi> </head>
+        <p>
+<list>
+<item>II..</item>
+</list>
+<list>
+<item>I. <hi>De presbyteris lapsis.</hi> </item>
+        </list>
+
+<pb ed="PL" n="755D-2"/> <hi>De nubtias</hi> [Lege <hi>nubtiis] duorum fratrum.</hi> 
+<item> III. <hi>De his qui pluribus mulieribus nupserint.</hi> </item>
+<item> IV. <hi>De his qui constituti sunt fornicarive</hi> [Lege <hi>constituunt fornicari], et vetantur.</hi> </item>
+<item> V. <hi>De catechumenis lapsis.</hi> </item>
+
+<pb ed="PL" n="755B"/>
+<list>
+<item>XI..</item>
+</list>
+<list>
+<item> <emph>490</emph> VI. <hi>Mulieres praegnantes quae sunt catechuminas</hi> 
+[Lege <hi>catechumenae] baptizandas.</hi> </item>
+<item> VII. <hi>In nuptiis bigami presbyteri orare non debent.</hi> </item>
+<item> VIII. <hi>De his qui adulteris mulieribus sociantur.</hi> </item>
+<item> IX. <hi>De his qui ante ordinem peccant, et postea confitentur.</hi> </item>
+<item> X. <hi>De diaconis similiter.</hi> </item>
+        </list>
+
+<pb ed="PL" n="755D-3"/> <hi>Qua aetate debeant clerici in ordine promoveri.</hi> 
+<item> XII. <hi>De his qui in aegritudine baptizantur.</hi> </item>
+<item> XIII. <hi>De presbyteris parociae.</hi> </item>
+<item> XIV. <hi>De numero diaconorum.</hi> </item>
+</p>
+        <p>Expliciunt capitula Neocaesariensium.</p>
+</div>
+
+<div type="textpart" n="7">
+        <head>INCIPIT TEXTUS <hi>ejusdem concilii.</hi> </head>
+<p> Isti canones secundi sunt Ancyrensium Neocaesariam
+<pb ed="PL" n="755C"/>
+[ <hi>Lege</hi> Neocesariae] sunt expositi, et hi priores
+sunt Nicaenis.</p>
+<p>
+          <emph> <hi>De presbyteris lapsis.</hi> </emph>
+
+        </p>
+        <div type="textpart" n="1">
+            <head>I.</head>
+          <p>
+ Presbyter si nubserit, deponi eum de ordine; si
+autem fornicatus fuerit, aut in quolibet adulteraverit,
+pelli eum a communione etiam, et ad poenitentiam
+adduci censemus.</p>
+        </div>
+<p>
+          <emph> <hi>De nubtias</hi> [Lege <hi>nubliis] duorum fratrum.</hi> </emph>
+        </p>
+
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ Mulier si nubserit, et a duobus fratribus corrupta
+fuerit, expellatur usque ad mortem; tamen in
+hora mortis sui [ <hi>Lege</hi> suae] viaticum accipiat, si agnoverit
+errorem; et si jam corrupta vetaverit nubtias,
+et egerit poenitentiam, perfectam mereatur communionem.
+Si vero moriatur mulier in talibus nubtiis
+posita, aut vir talis corruptor, difficilis eorum [ <hi>Lege</hi> 
+<pb ed="PL" n="756A"/>
+ejus] qui remanet, poenitentiae [ <hi>Lege</hi> poenitentia] remittatur.
+</p>
+          <p>
+            <emph> <emph>491</emph> <hi>De his qui multum nubserint.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ De his qui pluribus nubtiis inciderunt, tempus
+quidem agnitus qui [ <hi>Lege</hi> agnitum quod] institutum
+est; conversatio autem et fides eorum perincidet
+[ <hi>Id est</hi> abbreviabit] tempus.
+</p>
+          <p>
+            <emph> <hi>De his qui constituunt fornicari, et vetantur.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ Si disponens aliquis et desiderans mulierem
+alienam, dormire cum ea et constituerit, et non veniat
+ad dispositum suum, apparet quia gratia Dei liberatus
+est.
+</p>
+          <p>
+            <emph> <hi>De catechumenis peccantibus.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="5">
+          <head>V.</head>
+          <p>
+ Catechuminus si in Dominico catechuminum
+<pb ed="PL" n="756B"/>
+stat in ordinem [ <hi>Lege</hi> catechumenorum stat in ordine],
+iste autem si pareat peccans, genua flectat. Si
+autem genua flectens et audiens jam non peccaverit,
+consequatur gratiam; si autem audiens adhuc peccat,
+expellatur.
+</p>
+          <p>
+            <emph> <hi>De praegnantibus mulieribus.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+          <p>
+ Mulierem gravidam oportet baptizare quandoque
+voluerit; nihil enim hoc communicat qui nascitur,
+quoniam singuli propriam voluntatem ad confessionem
+ostendunt.
+</p>
+          <p>
+            <emph> <hi>In nuptiis bigami presbyteros non orare.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+          <p>
+ Presbyterum ad nuptias bigami non comedere;
+quia poenitentiam petens bigamus, quis ausus est
+presbyter ut propter convivium componat nuptias.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="756C"/> <hi>De his qui mulieribus adulteris sociantur.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+          <p>
+ Mulier cujusque adulterata laico constituto
+ si doceatur, talis ad ministerium venire non potest.
+Si autem postquam ordinatus fuerit adulteretur, dimittere
+eam debet; si autem convivere cum ea voluerit,
+non potest attingere quod ei creditum est ministerium.
+</p>
+          <p>
+            <emph> <emph>492</emph> <hi>De his qui ante ordinem peccant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+          <p>
+ Presbyter si ante peccavit corpore, probetur
+et confiteatur, quia peccavit antequam ordinaretur,
+non offerat, permanens in reliquis; pro reliqua festinantur
+migrare; quia reliqua peccata dixerunt multi
+per manus impositionis [ <hi>Lege</hi> impositionem] posse
+dimitti. Si autem ipse non confiteatur, et argui palam
+non potuerit, insuper hoc facere potest.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="757A"/> <hi>De diaconis similiter.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="10">
+          <head>X.</head>
+          <p>
+ Si in hoc ipso peccato diaconus inciderit, ministerii
+locum non habeat.
+</p>
+          <p>
+            <emph> <hi>Qua aetate debeant ad ordines promoveri.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+          <p>
+ Presbyter ante triginta annos non ordinetur:
+etsi forsitan sit homo dignus, tamen hoc in eo observari
+debere, quia Dominus in trincesimo anno baptizatus
+docere coepit.
+</p>
+          <p>
+            <emph> <hi>De his qui in aegritudine baptizantur.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+          <p>
+ Si quis aegrotus baptizatus fuerit, in ordinem
+presbyteri venire non potest, quia non ex voluntate
+fides ei accessit, sed ex necessitate. Si forte enim
+postmodum ferventiam fidei, aut hospitalitatem hominum
+erogata probetur.
+</p>
+          <p>
+            <emph> <hi>De presbyteris diocensium.</hi> </emph>
+          </p>
+<pb ed="PL" n="757B"/>
+</div>
+<div type="textpart" n="13">
+          <head>XIII. </head>
+          <p>
+De aliquibus locis presbyteri in Dominico civitatis
+offerre non possunt, praesente episcopo aut
+presbyteris civitatis; neque panem dare in oratione,
+neque calicem. Si autem absentes sint, et in oratione
+vocatus fuerit qui de eo loco est chorepiscopus, solus
+dat; quia chorepiscopi sunt quidem forma de septuaginta,
+et sicut comministrantes propter curam
+pauperum offerent, honorantes eos.
+</p>
+          <p>
+            <emph> <hi>De numero diaconorum.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+          <p>
+ Diaconi septem debent esse secundum canonem.
+Et si fortiter [ <hi>Lege</hi> forte] magna sit <emph>493</emph> civitas;
+sed ut credas inquire a volumine Actuum Apostolorum.
+</p>
+          <p>
+            <emph>Et subscripserunt qui convenerant in synodo
+Neocaesariae.</emph>
+          </p>
+<p>
+            <pb ed="PL" n="757C"/>Vitalis, Lupus, Leontius, Basileus, Gregorius,
+Longinus, Heraclius, Amphition, Sebius, Erytrius,
+ Xantulus, Valentinus, Narcissus, Dicasius,
+Alphion, Germanus, Gerontius, Stephanus, Salaminus,
+Leontius.</p>
+<p>
+            <emph>Expliciunt constituta canonum Neocaesariae.</emph>
+</p>
+</div>
+      </div>
+
+<div type="textpart" n="8">
+        <head> INCIPIUNT CONSTITUTA <hi>canonum sanctorum Patrum qui apud Nicaeam sunt congregati.</hi> </head>
+
+<pb ed="PL" n="758A"/>
+<p>
+          <emph>Incipiunt capitula Nicaeni concilii.</emph>
+<list>
+<item> I. <hi>De his qui se abscidunt vel eunicizant.</hi> </item>
+<item> II. <hi>De neophitis.</hi> </item>
+<item> III. <hi>De commanentibus.</hi> </item>
+<item> <emph>494</emph> IV. <hi>De ordinandis episcopis.</hi> </item>
+<item> V. <hi>De his qui excommunicantur per singulas provincias.</hi> </item>
+<item> VI. <hi>De primatu Ecclesiae Romanae.</hi> </item>
+<item> VII. <hi>De honore Hierosolymitani episcopi.</hi> </item>
+<item> VIII. <hi>De his qui nominantur Cataroae</hi> (lege <hi>Cathari</hi> ).</item>
+<item> IX. <hi>De his qui inexaminati ordinantur.</hi> </item>
+<item> X. <hi>De his qui in persecutione negaverunt fidem.</hi> </item>
+          </list>
+
+<pb ed="PL" n="758B"/>
+<list>
+<item> XI. <hi>De his qui praevaricati sunt praeter necessitatem.</hi> </item>
+<item> XII. <hi>De reconciliatione danda.</hi> </item>
+<item> XIII. <hi>De catechumenis lapsis.</hi> </item>
+<item> XIV. <hi>De clericis ne de civitate ad aliam transeant.</hi> </item>
+<item> XV. <hi>Ut nullus alienum suscipiat clericum et promoveat.</hi> </item>
+<item> XVI. <hi>Ut nullus alienum clericum ordinet.</hi> </item>
+<item> XVII. <hi>Ut nullus clericus feneret.</hi> </item>
+<item> XVIII. <hi>De diaconi</hi> [lege <hi>diaconis], ne supra presbyteros
+possint.</hi> </item>
+<item> XIX. <hi>De Paulianistis baptizandis.</hi> </item>
+<item> XX. <hi>De diaconissis.</hi> </item>
+<item> XXI. <hi>De flectendo genu.</hi> </item>
+          </list>
+        </p>
+<p>
+          <emph>Explicit capitula Nicaeni concilii.</emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="9">
+        <head>INCIPIT PRAEFATIO NICAENI CONCILII.</head>
+
+<pb ed="PL" n="758C"/>
+<l> <hi>Concilium sacrum venerandi culmina juris</hi> </l>
+<l rend="indent"> <hi>Condidit, et nobis congrua frena dedit,</hi> </l>
+<l> <hi>Ut bene fundatus justo moderamine possit</hi> </l>
+<l rend="indent"> <hi>Intemerata gerens clericus ordo regi:</hi> </l>
+<l> <hi>Pontifices summi veterum praecepta sequentes,</hi> </l>
+<l rend="indent"> <hi>Planius haec monitis exposuere suis;</hi> </l>
+<l>
+<pb ed="PL" n="759A"/> <hi>Hinc fidei nostrae se pandit semita, et omnes</hi> </l>
+<l rend="indent"> <hi>Errorum damnant dogmata sancta vias.</hi> </l>
+<l> <hi>Quisque Dei famulus fuerit, Christique sacerdos,</hi> </l>
+<l rend="indent"> <emph>495</emph> <hi>Hoc sale conditus dulcia mella fluet.</hi> </l>
+<p>
+          <emph>Explicit praefatio.</emph>
+</p>
+</div>
+
+<div type="textpart" n="10">
+        <head>INCIPIT FIDES NICAENI CONCILII.</head>
+<p>Cum convenisset sanctum et magnum concilium
+aput Niciam metropolim Bythiniae, statuta sunt quae
+infra scripta sunt. Et placuit ut haec omnia mitterentur
+ad episcopum urbis Romae Silvestrum. Facta est
+autem synodus consulatu Constantini Aug. et Licinii
+XIII kal. Jul., qui est aput Graecos 18 dies, mensis
+eorum secundus, anno ab Alexandro 636.</p>
+<p>Ab universis episcopis dictum est.</p>
+<p>
+          <emph>Confessio fidei.</emph>
+        </p>
+<p>
+          <pb ed="PL" n="759B"/>Credimus in unum Deum Patrem omnipotentem,
+omnium visibilium et invisibilium factorem; et in
+unum Dominum Jesum Christum natum ex Patre
+unigenitum, hoc est ex substantia Patris; Deum verum
+de Deo vero, natum, non factum, homousion,
+hoc est ejusdem cum Patris substantia [ <hi>Lege</hi> cum Patre
+substantiae], per quem omnia facta sunt quae in
+coelo et quae in terra; qui propter nos homines et
+propter nostram salutem descendit, et incarnatus
+est, et homo factus, passus est, et resurrexit tertia
+die, ascendit in coelum, unde venturus est judicare
+vivos et mortuos; et in Spiritum sanctum. Eos autem
+qui dicunt: erat tempus quando non erat, et
+prius quam nasceretur non erat, et quia ex nullis
+subsistentibus factus est, aut ex alia substantia vel
+<pb ed="PL" n="759C"/>
+essentia dicunt esse <foreign xml:lang="greek">τρέπτον,</foreign> hoc est convertibilem
+aut mutabilem Filium Dei, hos anathematizat catholica
+et apostolica Ecclesia.</p>
+<p>
+          <emph> <hi>De his qui seipsos abscidunt, vel eununcizant, in
+totum ad clerum admitti non debere.</hi> </emph>
+
+        </p>
+        <div type="textpart" n="1">
+            <head>I.</head>
+          <p>
+ Si quis per languorem a medicis sectus est, aut
+barbaris abscissus, iste remaneat <emph>496</emph> in clero; si
+quis autem sanus se abscidit, etsi in clero positum,
+abici oportet, et caeterum nullum ex his debere promoveri.
+Sicut autem hoc manifestum est de his qui
+se audent abscidere, ita eos qui a barbaris aut a dominis
+castrati sunt, invenientur etiam alias tales
+digni, ad clerum applicat canon.</p>
+        </div>
+<p>
+          <emph>
+            <pb ed="PL" n="760A"/> <hi>De neophitis qui post baptisma ad clerum adplicantur.</hi> </emph>
+</p>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ Plurima sive necessitate, aut aliter festinantibus
+hominibus facta sunt extra canonem ecclesiasticum,
+ut homines ex gentili vita nuper accedentes
+ad fidem, et pauco tempore catechizati, statim spiritale
+lavacrum accipiant, et cum baptizati fuerint,
+promoveantur ad episcopatum aut presbyterium,
+bene haberi placuit; de caetero nihil tale fieri. Nam
+et tempore opus est qui catechizatur, et post baptisma
+adprobatio amplius manifesta. Etenim est
+apostolica scribtura quae dicit <hi>non neophytum <note>(I Tim.
+III)</note>
+          </hi>, ne forte stupore ductus in judicium incidat et laqueum
+diaboli. Si autem procedente tempore animae
+aliquid [ <hi>Lege</hi> aliquod] peccatum inveniatur circa aliquam
+personam, et convincatur a duobus vel tribus
+<pb ed="PL" n="760B"/>
+testibus, cesset iste a clero. Si quis autem praeter
+haec facit, quasi adversus sanctum et magnum concilium
+superviens, ipse se periclitans privabitur a
+clero.
+</p>
+          <p>
+            <emph> <hi>De commanentibus.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ De mulieribus quae cum episcopis vel presbyteris,
+vel diaconibus commorantur, sive viduae vel
+virgines, interdixit omnimodo sanctum et magnum
+concilium, neque episcopo, neque presbytero, neque
+diacono, neque ex his qui in clero sunt, licere secum
+commanere, praeter forte sororem, aut Tiam [ <hi>In Graeco</hi> <foreign xml:lang="greek">ἣ θείαν,</foreign>
+ <hi>Italice</hi> Zia], aut solas personas quae refugiunt
+omnem suspicionem.
+</p>
+          <p>
+            <emph> <emph>497</emph> <hi>De ordinandis episcopis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ Placuit autem ut ab omnibus episcopis qui
+<pb ed="PL" n="760C"/>
+sunt in provincia ordinari episcopum. Si autem difficile
+ erit hoc propter urgentem necessitatem aut
+longitudinem itineris, omnimodo tres in unum convenientes
+oportet constitui [ <hi>Lege</hi> constituere] episcopum,
+consentientes et hi qui absentes fuerint, per
+scribta sua, tanquam si praesentes; confirmationem
+autem eorum quae fiunt habentes uniuscujusque
+provinciae metropolitani.
+</p>
+          <p>
+            <emph> <hi>De his qui excommunicantur per singulas provincias.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="5">
+          <head>V.</head>
+          <p>
+ Sive de clero sit [ <hi>Lege</hi> sint], sive de laico
+agmine, ab episcopis per singulas provincias obtineat
+sententia secundum canonem; eos vero qui ab
+aliis abiciuntur, ab aliis non suscipiendos aut admittendos.
+<pb ed="PL" n="761A"/>
+Requirantur autem ne pusillanimitate, aut
+pertinacia, aut aliquo alio episcopi odio excommunicati
+sint. Ut autem hoc decentem adquisitionem accipiat,
+bene haberi placuit, et singulis annis per
+singulas provincias bis in anno concilia fieri, ut omnes
+simul episcopi in unum congregati tales quaestiones
+inquirant; et si qui incunctanter offenderint
+episcopum suum, et rationabiliter excommunicati
+apud omnes esse probatum et omnium concilio innotescat,
+quandiu episcopo placeat humaniorem pro
+his ferre sententiam. Concilia autem fiant, unum
+quidem ante Quadragesimam, ut omnium animositate
+amputata, munus mundum offeratur Deo; secundum
+vero fiat circa autumnum tempus.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="761B"/> <emph>498</emph> <hi>De primatu Ecclesiae Romanae vel aliarum civitatum episcopis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+          <p>
+ Antiqui moris est ut urbis Romae episcopus
+habeat principatum, ut suburbicaria loca, et omnem
+provinciam suam sollicitudine gubernet. Quae vero
+apud Aegyptum sunt, Alexandriae episcopus omnium
+habeat sollicitudinem. Similiter autem et circa Antiochiam,
+et in caeteris provinciis privilegia propria
+serventur metropolitanis Ecclesiis. Omnimodo autem
+manifestum est illud, ut si quis sine arbitrio ejus qui
+est in metropolim constituerit episcopum, hunc censuit
+sanctum et magnum concilium non esse episcopum.
+Si vero communi omnium rationabili [ <hi>Supple</hi> 
+electioni], et secundum canonem ecclesiasticum,
+duo aut tres propter propinquas [ <hi>Dion. melius,</hi> proprias]
+inimicitias contradixerint, obtineat sententia
+<pb ed="PL" n="761C"/>
+plurimorum quia consuetudo obtinuit, et traditio
+antiqua apud Hierosolyma.
+</p>
+          <p>
+            <emph> <hi>De honore Hierosolymitani episcopi.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+          <p>
+ Quoniam consuetudo obtinuit, et traditio antiqua,
+ut qui in Helia est episcopus, id est Hierosolymis,
+honoretur, et habeat secundum ordinem
+suum honorem, metropolitani manente dignitate.
+</p>
+          <p>
+            <emph> <hi>De his qui nominantur Catharoes.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+          <p>
+ De his qui sepios [ <hi>Lege</hi> seipsos] Catharos, id
+<pb ed="PL" n="762A"/>
+est, mundos vocant. Si quis ex his ad Ecclesiam catholicam
+veniat, placuit sancto et magno concilio
+huic, ut per manus impositionem sacerdotum maneat
+in clero. Ante omnia autem hoc manifestum
+sit, profiteri se quod consentiat et sequatur catholicae
+et apostolicae Ecclesiae dogmata, <emph>499</emph> hoc est et
+cum bigamis communicare, et cum his qui in persecutione
+lapsi sunt, circa quos et tempus constitutum
+est, et dies definitus, ut sequantur in omnibus quae
+placuerint catholicae Ecclesiae. Ubicunque vero
+fuerint sive in castellis, sive in vicis, sive in civitatibus,
+veniam mereantur, ordinati vero in clero sint,
+et in eodem statu permaneant. Quod cum autem
+[ <hi>Supple</hi> ad] catholicae Ecclesiae episcopos aut presbyteros
+accesserint, manifestum quia episcopus quidem
+<pb ed="PL" n="762B"/>
+Ecclesiae habebit dignitatem episcopatus; qui autem
+nominatur aput eos qui se mundos dicunt, in Ecclesia
+catholica presbyterii honorem habebit, nisi forte
+placuerit episcopo honoris sui eum frui; si vero non
+ei placuerit, providendum est locum ubi aut corepiscopatus,
+aut presbyterii sit, ut in clero omnino
+esse videatur, ut non videantur in una civitate duo
+episcopi esse.
+</p>
+          <p>
+            <emph> <hi>De ordinandis episcopis et presbyteris.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+          <p>
+ Si qui inexaminati promoti sunt episcopi vel
+presbyteri, et postea interrogati confessi sunt delicta
+sua, vel ab aliis convincti, et praeterea confitentibus
+citra ordinem et disciplinam moti homines manus
+eis temere imposuerunt; tales enim canon non suscipit:
+quod autem inreprehensibile est defendit catholica
+<pb ed="PL" n="762C"/>
+et apostolica Ecclesia.
+</p>
+          <p>
+            <emph> <hi>De his qui negaverunt in persecutione.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="10">
+          <head>X.</head>
+          <p>
+ Quicunque ordinati sunt per ignorantiam de his
+qui lapsi sunt, aut dissimulantibus eis qui eos ordinaverunt,
+hoc non praejudicat canoni ecclesiastico;
+cogniti enim dejiciuntur.
+</p>
+          <p>
+            <emph> <emph>500</emph> <hi>De his qui praevaricati sunt praeter necessitatem</hi>.</emph>
+          </p>
+</div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+          <p>
+ Hi qui praevaricati sunt praeter ablationem facultatum,
+<pb ed="PL" n="763A"/>
+aut pericula, aut tale aliquid quod factum
+est sub tyrannide Licinii, placuit sancto concilio huic,
+licet indigni sint misericordia Dei, verumtamen placuit
+misereri eis. Quotquot igitur dignam poenitentiam
+egerint, triennio inter audientes sint, et septem anni
+prostrati jacebunt, biennio autem sine Eucharistia
+communicabunt plebis orationibus. Qui autem vocati
+sunt ad gratiam, et confessi, primos impetus
+suos ostendunt proicientes baltea, postea vero reversi
+sunt ad vomitum suum, quidam enim et pecunias
+dederunt, et multa munera, ut rursus militiam
+reparent; hi decem annis prostrati jacebunt post
+triennii auditionis tempus. In omnibus autem his
+oportet discutere eorum voluntatem et poenitentiam;
+quotquot enim timore et lacrimis, et perseverantia,
+<pb ed="PL" n="763B"/>
+et bonis operibus conversationis [ <hi>Lege</hi> conversionem]
+opere, non simulatione demonstrantes, isti adimplentes
+tempus constitutum auditionis, sine dubio
+communicabunt orationi; postea vero licebit episcopo
+humanitatis auxilium eis impertiri. Qui autem
+indiscrete tulerunt, vel neglegenter, et ingressu
+[ <hi>Lege</hi> ingressum] Ecclesiae sibi sufficere arbitrati sunt
+ad conversationem [ <hi>Lege</hi> conversionem], omne compleant
+tempus.
+</p>
+          <p>
+            <emph> <hi>De reconciliatione danda morientibus.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+          <p>
+ Vetus et canonica lex custodietur in eis, et
+nunc si qui mori speratur, novissimo jubamine viatico
+non privetur; si vero disperatus Eucharistia promerita,
+si oblatione percepta iterum ad superstes
+<pb ed="PL" n="763C"/>
+redeat, sit inter eos qui orationibus tantum communicant.
+Omnino autem cuilibet morituro petenti sibi
+dari gratiam, episcopus cum probatione oblationem
+tradat.
+</p>
+          <p>
+            <emph> <emph>501</emph> <hi>De cathecumenis lapsis</hi>.</emph>
+          </p>
+</div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+          <p>
+ De catechumenis lapsis, placuit sancto et
+magno concilio ut triennio audiant Scripturas tantum;
+postea vero communicent oratione cum catechumenis.
+</p>
+          <p>
+            <emph> <hi>De clericis, ne de civitate ad aliam transeant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+          <p>
+ Propter frequentem tumultum et seditiones
+quae factae sunt, placuit omnimodis auferri consuetudo
+quae est contra canonem, ut si inventi fuerint in
+quibusdam partibus de civitate ad civitatem migrare,
+<pb ed="PL" n="763D"/>
+nec episcopo, nec presbytero, nec diacono liceat. Si
+quis autem post sancti et magni concilii definitionem,
+tale aliquid temptaverit, aut sese dederit negotio, infirmabitur
+omnimodo hujusmodi machinatio, et restituetur
+<pb ed="PL" n="764A"/>
+Ecclesiae cujus episcopus, aut presbyter, aut
+diaconus fuerit ordinatus.
+</p>
+          <p>
+            <emph> <hi>De non suscipiendis alterius Ecclesiae clericis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="15">
+          <head>XV.</head>
+          <p>
+ Si qui facile se periculo ingerentes, neque
+timorem Dei ante oculos habentes, neque ecclesiasticum
+canonem scientes, discedunt ab Ecclesia sua
+presbyteri, aut diaconi, aut quicunque in canone
+sunt constituti, isti nullo modo suscipi debent in alia
+Ecclesia, sed omnem eis necessitatem imponi debere
+reverti ad suas Ecclesias; si vero permanserint in
+obstinatione sua, excommunicatos esse oportere.
+</p>
+          <p>
+            <emph> <hi>De non ordinando quemquam qui ad alium pertinet.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+          <p>
+ Si quis autem ausus fuerit per subreptionem
+aut contumaciam hoc agere, ut qui ad alium pertinet,
+<pb ed="PL" n="764B"/>
+sibi vindicando eum constituerit episcopum vel presbyterum,
+inrita fiat ejus ordinatio.
+</p>
+          <p>
+            <emph> <hi>Ut nullus clericus feneret.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+          <p>
+ Quoniam plures in canone constituti avaritiam
+et lucra turpia sectantes, obliti sunt sanctae
+Scripturae dicentis, <hi>qui pecuniam suam non dedit ad
+usuram <note>(Psal. XIV)</note>
+          </hi>, et fenerantes centesimas exigunt;
+juste statuit sanctum <emph>502</emph> et magnum concilium, ut
+si quis inventus fuerit post hanc definitionem usuras
+accipiens ex hoc contractu, aut quovis modo tale
+negotium gerens, aut dimidiam exigens, aut aliud
+quid excogitans turpis lucri gratia, abiciatur a clero,
+et alienus a communione et a canone ecclesiastico
+fiat.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="764C"/> <hi>De diaconis ne supra presbyteros sint.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="18">
+          <head>XVIII.</head>
+          <p>
+ Pervenit ad sanctum et magnum concilium
+quod in quibusdam locis et civitatibus episcopis et
+presbyteris Eucharistiam diaconi porrigant, quod
+neque canon, neque consuetudo tradidit, ut qui potestatem
+non habent offerendi hii [ <hi>Lege</hi> ii] offerentibus
+corpus Christi porrigant; illud etiam cognitum est
+a nobis, quod quidam diaconi per usurpationem et
+temeritatem corpus Christi priores contingant. Omnia
+igitur haec amputentur, et maneant diaconi in
+priori ordinatione, scientes quoniam quidem episcoporum
+ministri sunt, presbyterorum autem inferiores
+sunt; accipiant autem secundum ordinem post presbyteros,
+dante eis aut episcopo aut presbytero;
+<pb ed="PL" n="764D"/>
+ etiam nec sedere eis permittitur in medio presbyterorum;
+extra canonem est enim, et extra ordinem
+quod fit. Si quis vero noluerit obedire post haec statuta,
+privabitur de ordine diaconii.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="765A"/> <hi>De Paulianistis</hi>.</emph>
+          </p>
+</div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+          <p>
+ De Paulianistis qui refugiunt ad catholicam
+et apostolicam Ecclesiam, decretum est hos omnino
+rebaptizari. Si quis autem eorum praeterito tempore
+in clero fuerunt constituti, siquidem inlibati et inreprehensibiles
+fuerint inventi, per manus impositionem
+episcopi Ecclesiae catholicae ordinandi erunt in
+ordine clericorum; si vero discussio eos minus idoneos
+invenerit, deponi eos convenit, et sint in
+ordine laicorum; similiter autem, et de eorum diaconissis,
+et de omnibus his qui in eodem canone versantur,
+eadem forma servabitur.
+</p>
+          <p>
+            <emph> <hi>De diaconissis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="20">
+          <head>XX.</head>
+          <p>
+ Meminimus autem de diaconissis quae in
+scismate sunt constitutae, quoniam neque per manus
+<pb ed="PL" n="765B"/>
+impositionem sunt <emph>503</emph> ordinatae, omnino inter
+laicas oportet eas dinumerari.
+</p>
+          <p>
+            <emph> <hi>De flectendo genu.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="21">
+          <head>XXI.</head>
+          <p>
+ Quoniam quidam sunt qui die Dominico
+flectunt genu, et in Pentecostes diebus, placuit
+<pb ed="PL" n="766A"/>
+sancto et magno synodo cunctos in omnibus locis
+constanter et consentienter stantes Dominum orare
+debere.
+</p>
+          <p>
+            <emph> Et subscripserunt.</emph>
+          </p>
+<p>Osius episcopus civitatis Cortubensis provinciae
+Spaniae dixit: Ita credo, sicut superius scriptum est.</p>
+<p>Victor et Vincentius presbyteri urbis Romae.</p>
+</div>
+      </div>
+
+<div type="textpart" n="11">
+        <head> <emph>504</emph> <hi>Alexandriae.</hi> </head>
+        <p>
+<list>
+<item>Tiberius.</item>
+</list>
+<list>
+<item>Gaius.</item>
+</list>
+<list>
+<item>Potamion Eracliensis.</item>
+</list>
+<list>
+<item>Philippus.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Alphocration.</item>
+</list>
+<list>
+<item>Alexander Alexandriae magnae.</item>
+        </list>
+
+<pb ed="PL" n="766C"/> Alphocratiensis.
+
+
+<pb ed="PL" n="766Csq"/> Adamantius Cinensis.
+<item>Arbitio de Pharbeto.</item>
+
+<pb ed="PL" n="766D"/> Panepynensis.
+
+
+<pb ed="PL" n="766D-2"/>.
+<item>Secundus Ptolomaidae.</item>
+<item>Dorotheus Pelusianus.</item>
+
+<pb ed="PL" n="766D-3"/> de Thmueos.
+<item>Antiochus Memphensis.</item>
+
+<pb ed="PL" n="766D-4"/> Tauthitanus.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="12">
+        <head> <emph>505</emph> <hi>Thebaidis.</hi> </head>
+
+<pb ed="PL" n="767A"/>
+<list>
+<item>Atthas Schediensis.</item>
+<item>Tyrannus Antinoensis.</item>
+<item>Volusianus de Lyco.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="13">
+        <head> <hi>Libyae superioris.</hi> </head>
+        <p>
+<list>
+<item>Secundus.</item>
+</list>
+<list>
+<item>Serapion.</item>
+</list>
+<list>
+<item>Zofirus.</item>
+</list>
+<list>
+<item> Daches Berenicensis.</item>
+        </list>
+
+<pb ed="PL" n="767C"/> Barcensis.
+
+
+<pb ed="PL" n="767C-2"/> Antypirgensis.
+
+
+<pb ed="PL" n="767C-3"/> Tauchitanus.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="14">
+        <head> <hi>Libyensis.</hi> </head>
+<list>
+<item>Titus de Paratonio.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="15">
+        <head> <hi>Palaestinae.</hi> </head>
+        <p>
+<list>
+<item>Macharius Hierosolym.</item>
+<item>Germanus Neapolitan.</item>
+<item>Marinus Sebastenus.</item>
+        </list>
+
+<pb ed="PL" n="767B"/>
+<list>
+<item>Patrofilus.</item>
+</list>
+<list>
+<item>Haeliodorus.</item>
+</list>
+<list>
+<item>Gajanus Sebastensis.</item>
+<item>Eusebius Caesariensis,</item>
+<item>Sabinus Gadarensis.</item>
+<item>Longinus Ascalonitanus.</item>
+<item>Petrus Nicopolitanus.</item>
+<item>Macrinius Jamniensis.</item>
+<item>Maximus Eleutheropolitanus.</item>
+<item>Paulus Maximianopolit.</item>
+<item>Januarius Hiericunctius.</item>
+        </list>
+
+<pb ed="PL" n="767D"/> Diabolinites.
+<item>Aetius Lyddensis.</item>
+<item>Silvanus Azoti.</item>
+
+<pb ed="PL" n="767D-2"/> Scythopolitanus.
+<item>Asclepius Gazensis.</item>
+<item>Petrus Ailensis.</item>
+
+<pb ed="PL" n="767C-4"/>
+<list>
+<item>Antiocus Capitoliensis.</item>
+        </list>
+
+</p>
+      </div>
+
+<div type="textpart" n="16">
+        <head> <emph>506</emph> <hi>Phaenices.</hi> </head>
+        <p>
+<list>
+<item>Aeneas.</item>
+</list>
+<list>
+<item>Zenon Tyrius.</item>
+        </list>
+
+<pb ed="PL" n="767D-3"/> a Ptolemaide.
+<item>Magnus a Damasco.</item>
+<item>Theodorus Sidonius.</item>
+<item>Hellanicus Tripolitanus.</item>
+
+<pb ed="PL" n="768A"/>
+<list>
+<item>Gregorius.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Marinus Palmyrensis.</item>
+        </list>
+
+<pb ed="PL" n="767D-4"/> Thadonius Alasiae.
+<item>Filocalus a Paneade.</item>
+
+<pb ed="PL" n="767D-5"/> Berastensis.
+<item>Anatholius Emisenus.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="17">
+        <head> <hi>Syriae Coele.</hi> </head>
+        <p>
+<list>
+<item>Archelaus.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Asienus.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Eustatius Antiochenus.</item>
+<item>Zenobius Seleuciae.</item>
+<item>Theodorus Laodicensis.</item>
+        </list>
+
+<pb ed="PL" n="767D-6"/> Alypius Appamenus.
+
+
+<pb ed="PL" n="767D-7"/> Rephaneotanus.
+<item>Phyloxenus Hierapolitanus.</item>
+
+<pb ed="PL" n="768C"/> Salamenses Germaniciae.
+<item>Piperius Samosatenus.</item>
+
+<pb ed="PL" n="768C-2"/> Dolaenus.
+
+
+<pb ed="PL" n="768B"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Gerontius.</item>
+</list>
+<list>
+<item> Euphration Balaneorum.</item>
+<item>Pallidius chorepiscopus.</item>
+<item>Zoilus Gabalitanus.</item>
+<item>Bassus Zeumatenus.</item>
+        </list>
+
+<pb ed="PL" n="768C-3"/> Larissenus.
+<item>Manicius Epiphaniae.</item>
+<item>Eustatius Aretusae.</item>
+<item>Paulus Neocaesariensis.</item>
+<item>Syricius a Cyro.</item>
+<item>Seleucius chorepiscopus.</item>
+
+<pb ed="PL" n="768D"/> Petrus Geddonensis.
+<item>Pegasius Arbocadamae.</item>
+<item>Bassunis Gabalensis.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="18">
+        <head> <emph>507</emph> <hi>Arabiae.</hi> </head>
+        <p>
+<list>
+<item>Nicomas Bostritanus.</item>
+        </list>
+
+<pb ed="PL" n="768C-4"/>
+<list>
+<item>Severus.</item>
+</list>
+<list>
+<item>Cyrion Phyladelfiae.</item>
+<item>Gennadius Ybutensis.</item>
+<item>Severus Sodomitanus.</item>
+<item>Sopater Berthanensis.</item>
+        </list>
+
+<pb ed="PL" n="768Dsq"/> Adsodianensis.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="19">
+        <head> <hi>Mesopotamiae.</hi> </head>
+        <p>
+<list>
+<item> Ethilaus Edessenus.</item>
+        </list>
+
+<pb ed="PL" n="769A"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Jacobus Nisibiensis.</item>
+<item>Antiocus Reymitanus.</item>
+        </list>
+
+<pb ed="PL" n="769C"/> Macrias Macedoniopolitanus.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="20">
+        <head> <hi>A Persida.</hi> </head>
+<list>
+<item> Neopolitanus a Persida.</item>
+<item>Joannes Persa.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="21">
+        <head> <hi>Ciliciae.</hi> </head>
+        <p>
+<list>
+<item>Macedonius.</item>
+</list>
+<list>
+<item>Niceta.</item>
+</list>
+<list>
+<item>Theodorus Tarsensis.</item>
+<item>Amphion Epiphaniensis.</item>
+<item>Narcisus Nerodianus.</item>
+<item>Moyses Cartabalitanus.</item>
+        </list>
+
+<pb ed="PL" n="769C-2"/> Flavidensis.
+<item>Eudemon corepiscopus.</item>
+<item>Paulinus Adanensis.</item>
+
+<pb ed="PL" n="769D"/> Mopsuestensis.
+
+
+<pb ed="PL" n="769B"/>
+<list>
+<item> Tarcodimantus Aegeitanus.</item>
+<item>Esicius Alexandriae Minoris.</item>
+<item>Narcissus Hieropolitanus.</item>
+        </list>
+
+</p>
+      </div>
+
+<div type="textpart" n="22">
+        <head> <hi>Cappadociae.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Leontius Caesariensis.</item>
+<item>Eupsicius Thianeus.</item>
+<item>Horitrius Choboniensis.</item>
+<item> <emph>508</emph> Timotheus Eubistensis.</item>
+        </list>
+
+<pb ed="PL" n="769D-2"/> Helpidius Comanensis.
+<item>Gorgonius corepiscopus.</item>
+
+<pb ed="PL" n="769D-3"/> Andronius corepiscopus.
+<item>Theophanius corepiscopus.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="23">
+        <head> <hi>Armeniae Minoris.</hi> </head>
+<list>
+<item>Eulalius Sebastenus.</item>
+<item>Evetius Satalitensis.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="24">
+        <head> <hi>Armeniae Majoris.</hi> </head>
+
+<pb ed="PL" n="769C-3"/>
+<list>
+<item> Aristarces,</item>
+<item>et Acrites Armeni.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="25">
+        <head> <hi>Diosponti.</hi> </head>
+<list>
+<item>Euticius Amasiae.</item>
+<item>Helpidius Comanensis.</item>
+        </list>
+
+<pb ed="PL" n="770A"/>
+<list>
+<item>Eracleus Zolonensis.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="26">
+        <head> <hi>Ponti Polemoniaci.</hi> </head>
+        <p>
+<list>
+<item>Stratophilus.</item>
+</list>
+<list>
+<item>Longinianus Novacaesariensis.</item>
+<item>Domnus Trapezeuntensis.</item>
+        </list>
+
+<pb ed="PL" n="770C"/> Pithionita.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="27">
+        <head> <hi>Paflagoniae.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Petronius.</item>
+</list>
+<list>
+<item>Philadelphus Pompeiopolitan.</item>
+        </list>
+
+<pb ed="PL" n="770C-2"/> Jenopolitanus.
+
+
+<pb ed="PL" n="770C-3"/> Eupsicius Amastrianensis.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="28">
+        <head> <hi>Galatiae.</hi> </head>
+<list>
+<item>Marcellus Anquirensis.</item>
+<item>Dicasius Tabiensis.</item>
+<item>Erectius Gadavitanus.</item>
+<item>Gorgonius Cynonensis.</item>
+<item>Philadelphus Juliopolitanus.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="29">
+        <head> <emph>509</emph> <hi>Asiae.</hi> </head>
+        <p>
+
+<pb ed="PL" n="770B"/>
+<list>
+<item>Paulus.</item>
+</list>
+<list>
+<item>Orion.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Theonas Cyzicenus.</item>
+        </list>
+
+<pb ed="PL" n="770D"/> Nenofantus Ephesianus.
+
+
+<pb ed="PL" n="770D-2"/> Heleniensis.
+<item>Euticius Zmyrnensis.</item>
+<item>Mithres Popanensis.</item>
+<item>Narinus Liolypontianus.</item>
+
+<pb ed="PL" n="770D-3"/> Andensis.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="30">
+        <head> <hi>Lydiae.</hi> </head>
+        <p>
+<list>
+<item>Seras.</item>
+</list>
+<list>
+<item>Artemidorus Sardiensis.</item>
+        </list>
+
+<pb ed="PL" n="770D-4"/> Thiatyrensis.
+<item>Ethemasius Philadelfensis.</item>
+<item>Polyon Barensis.</item>
+<item>Agogius Tripolitanus.</item>
+<item>Florentius Ancyrae Ferreae.</item>
+
+<pb ed="PL" n="770C-4"/>
+<list>
+<item>Anthiocus Aureliopolitanus.</item>
+<item>Marcus Standitanus.</item>
+        </list>
+
+</p>
+      </div>
+
+<div type="textpart" n="31">
+        <head> <hi>Phrygiae.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Nunccius Leodiciae.</item>
+        </list>
+
+<pb ed="PL" n="770D-5"/> Flaccus Sanabensis.
+<item>Procopius Sinnadensis.</item>
+
+<pb ed="PL" n="771A"/>
+<list>
+<item>Athenodorus.</item>
+</list>
+<list>
+<item> Phristicus Azanensis.</item>
+        </list>
+
+<pb ed="PL" n="771C"/> Doryleitanus.
+<item>Paulus Appamenus.</item>
+<item>Eugenius Eucarpensis.</item>
+<item>Flaccus Hieropolitanus.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="32">
+        <head> <hi>Pysidiae.</hi> </head>
+        <p>
+<list>
+<item>Academius.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Thelemacus.</item>
+</list>
+<list>
+<item>Eulalius Scomensis.</item>
+        </list>
+
+<pb ed="PL" n="771D"/> Andrinopolitanus.
+<item>Esicius Neapolitanus.</item>
+<item> <emph>510</emph> Eutices Seleuciae.</item>
+
+<pb ed="PL" n="771D-2"/> Aramius Limenensis.
+<item>Tharsicius Apamiensis.</item>
+<item>Patricius Ambladinitanus.</item>
+<item>Policarpus metropolitanus.</item>
+
+<pb ed="PL" n="771D-3"/> a Paro.
+
+
+<pb ed="PL" n="771B"/>
+<list>
+<item> Heraclius Bartensis.</item>
+<item>Theodorus Usensis.</item>
+<item>Adon Byciae.</item>
+        </list>
+
+</p>
+      </div>
+
+<div type="textpart" n="33">
+        <head> <hi>Lyciae.</hi> </head>
+<list>
+<item>Eudemius Pacaritanus.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="34">
+        <head> <hi>Pamphyliae.</hi> </head>
+        <p>
+<list>
+<item>Zeuxius.</item>
+</list>
+<list>
+<item>Gallites Pergensis.</item>
+<item>Euresius Thermiensis.</item>
+        </list>
+
+<pb ed="PL" n="771D-4"/> Siarbitanus.
+<item>Domnus Aspendevitanus.</item>
+<item>Quintianus Seleuciae.</item>
+<item>Patricius Maximianopolitanus.</item>
+<item>Afrodisius Magedensis.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="35">
+        <head> <hi>Insulani.</hi> </head>
+        <p>
+<list>
+<item>Eufrosinus Rhodus.</item>
+        </list>
+
+<pb ed="PL" n="771Csq"/>
+<list>
+<item>Apollodorus.</item>
+</list>
+<list>
+<item>Melifroon a Coo.</item>
+<item>Stratigius a Lemno.</item>
+        </list>
+
+<pb ed="PL" n="772C"/> Corquiritanus.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="36">
+        <head> <hi>Cariae.</hi> </head>
+<list>
+<item>Eusebius Anthiocensis.</item>
+        </list>
+
+<pb ed="PL" n="772A"/>
+<list>
+<item> Ammonius Afrodisitanus.</item>
+<item>Eugenius Apolliniades.</item>
+<item>Laetodorus Cibritanus.</item>
+<item>Eusebius a Mileto.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="37">
+        <head> <emph>511</emph> <hi>Isauriae.</hi> </head>
+        <p>
+<list>
+<item>Quirillus.</item>
+</list>
+<list>
+<item>Nestor.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Stefanus Barthensis.</item>
+        </list>
+
+<pb ed="PL" n="772D"/> Antheneus Corpissitanus.
+<item>Ethesius Claudiopolitanus.</item>
+<item>Agapius Seleuciae.</item>
+<item>Silvanus Isauriae Metropolitan.</item>
+<item>Faustus phanemuticensis.</item>
+
+<pb ed="PL" n="772D-2"/> Antoninus Anthiociae.
+
+
+<pb ed="PL" n="772D-3"/> Suedritanus.
+<item>Isicius corepiscopus.</item>
+
+<pb ed="PL" n="772D-4"/> Comanadensis.
+
+
+<pb ed="PL" n="772B"/>
+<list>
+<item>Eusebius.</item>
+</list>
+<list>
+<item>Theodorus Utalbitanus.</item>
+<item>Anatholius corepiscopus.</item>
+<item>Paulus Larandensis.</item>
+<item>Quintus corepiscopus.</item>
+<item>Tiberius Alistrensis.</item>
+<item>Aquila corepiscopus.</item>
+        </list>
+
+<pb ed="PL" n="772D-5"/> dioecesis Isauriae.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="38">
+        <head> <hi>Cypri.</hi> </head>
+<list>
+<item>Quirillus a Pafo.</item>
+<item>Gelasius Salamiensis.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="39">
+        <head> <hi>Bithyniae.</hi> </head>
+        <p>
+<list>
+<item>Eusebius Nicomediae.</item>
+<item>Theogenus Nicaenus.</item>
+<item>Maris Calcedoniae.</item>
+<item>Quirillus a Cio.</item>
+        </list>
+
+<pb ed="PL" n="772Csq"/>
+<list>
+<item>Theophanes corepiscopus.</item>
+</list>
+<list>
+<item>Esicius Prusensis.</item>
+<item>Gorgonius ab Apolloniade.</item>
+<item>Evetius Hadrianensis.</item>
+        </list>
+
+<pb ed="PL" n="772D-6"/>.
+<item>Rufus Caesariensis.</item>
+
+<pb ed="PL" n="773A"/>
+<list>
+<item>Eulalius corepiscopus.</item>
+        </list>
+
+</p>
+      </div>
+
+<div type="textpart" n="40">
+        <head> <hi>Europae.</hi> </head>
+<list>
+<item>Phederus Heracliae.</item>
+<item>Marcus Comeonsis.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="41">
+        <head> <emph>512</emph> <hi>Daciae.</hi> </head>
+<list>
+<item>Protogenes Sardicensis.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="42">
+        <head> <hi>Calabriae.</hi> </head>
+<list>
+<item>Marcus Calabriensis.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="43">
+        <head> <hi>Moesaie.</hi> </head>
+<list>
+<item>Pistus Marcianopolitanus.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="44">
+        <head> <hi>Civitates Aphricae, Macedoniae, Dardaniae minoris, Achaiae.</hi> </head>
+        <p>
+<list>
+<item>Caecilianus Carthaginensis.</item>
+<item>Alexander Thessalonicensis.</item>
+<item>Dacus Macedoniae.</item>
+        </list>
+
+<pb ed="PL" n="773B"/>
+<list>
+<item>Marcus.</item>
+</list>
+<list>
+<item>Pistus Atheniensis.</item>
+        </list>
+
+<pb ed="PL" n="773C"/> Boe.
+<item>Strategius Ephestiensis.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="45">
+        <head> <hi>Aliae civitates Thessaliae, Dardaniae, Pannoniae, Galliarum, Gotthiae, Bosphori.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Nicasius.</item>
+</list>
+<list>
+<item>Claudianus Thessaliae.</item>
+<item>Budius Stobiensis.</item>
+<item>Domnus Pannoniae.</item>
+        </list>
+
+<pb ed="PL" n="773C-2"/> Dovensis.
+<item>Theophilus Gothiae.</item>
+
+<pb ed="PL" n="773D"/> Cathirius Bosphorensis.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="46">
+        <head> <emph>513</emph> INCIPIUNT CAPITULA <hi>Canonum Sardicensium.</hi> </head>
+<div type="textpart" n="1">
+          <head>I. </head>
+<p>
+            <pb ed="PL" n="773C-3"/> <hi>De episcopis etiam laica communione privandis,
+qui civitates mutaverunt.</hi> </p>
+        </div>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ <hi>De episcopis alienam sedem praecipiti temeritate
+petentibus.</hi> </p>
+        </div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ <hi>Ut inter episcopos discordes comprovinciales
+audiant episcopi. Quod si damnandus</hi> [Forte <hi>damnatus]
+<pb ed="PL" n="774A"/>
+appellaverit Romanum pontificem, id observandum
+quod ipse censuerit.</hi> </p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ <hi>Ut nullus accusati sedem usurpet episcopus.</hi> </p>
+        </div>
+<div type="textpart" n="5">
+          <head>V.</head>
+          <p>
+ <hi>Quando liceat in aliena provincia episcopis ordinare.</hi> </p>
+        </div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+          <p>
+ <hi>De non faciendis episcopis per vicos et modicas
+civitates.</hi> </p>
+        </div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+          <p>
+ <hi>De retractanda synodo provinciali per vicarios
+episcopi urbis Romae si fuerit appellatum.</hi> </p>
+        </div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+          <p>
+ <hi>Quando episcopi, vel in quibus causis ad comitatum
+ire debeant.</hi> </p>
+        </div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+          <p>
+ <hi>Diacones ad comitatum dirigendi.</hi> </p>
+        </div>
+<div type="textpart" n="10">
+          <head>X.</head>
+          <p>
+ <hi>De pupillis et viduis.</hi> </p>
+        </div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+          <p>
+ <hi>Qui in canali sunt constituti episcopi habeant
+potestatem discutiendi episcopos ad comitatum euntes.</hi> 
+<pb ed="PL" n="774B"/>
+</p>
+        </div>
+<div type="textpart" n="12">
+          <head>XII. </head>
+          <p>
+ <hi>De his qui ignorant synodi constituta.</hi> </p>
+        </div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+          <p>
+ <hi>De laicis cito non faciendis episcopis.</hi> </p>
+        </div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+          <p>
+ <hi>Quandiu episcopus in aliena civitate peregrinari
+debeat, excepta gravi necessitate.</hi> </p>
+        </div>
+<div type="textpart" n="15">
+          <head>XV.</head>
+          <p>
+ <hi>Ut non liceat episcopo pluribus hebdomadibus
+abesse</hi>. <emph>514</emph>
+</p>
+        </div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+          <p>
+ <hi>De clericis excommunicatis ab aliis
+minime suscipiendis.</hi> </p>
+        </div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+          <p>
+ <hi>De excommunicatis apud vicinos episcopos
+audiendis.</hi> </p>
+        </div>
+<div type="textpart" n="18">
+          <head>XVIII.</head>
+          <p>
+ <hi>De non sollicitandis clericis alienis.</hi> </p>
+        </div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+          <p>
+ <hi>De non ordinandis clericis alienis sine consensu
+episcopi sui.</hi> </p>
+        </div>
+<div type="textpart" n="20">
+          <head>XX.</head>
+          <p>
+ <hi>De clericis qui Thessalonicam veniunt.</hi> </p>
+        </div>
+<div type="textpart" n="21">
+          <head>XXI.</head>
+          <p>
+ <hi>De suscipiendis his qui propter periculum et
+<pb ed="PL" n="774C"/>
+persecutionem fugiunt.</hi> 
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="47">
+        <head>INCIP. CANONES SARDICENSES. <hi>De episcopis etiam laica communione privandis, qui civitates mutaverunt.</hi> </head>
+<div type="textpart" n="1">
+          <head>I.</head>
+          <p>
+ Osius episcopus dixit. Tam mala consuetudo
+quam ipsa rerum perniciosa corruptela funditus eradicanda
+<pb ed="PL" n="775A"/>
+est, ut non liceat episcopo de civitate sua
+ad aliam transire civitatem. Manifesta est enim causa
+qua hoc facere quis temptet; cum nullus in hac re
+inventus sit episcopus qui de majore civitate ad minorem
+transiret. Unde apparet avaritiae ardore eos
+inflammari, et ambitioni servire, et ut dominationem
+exerceant. Si omnibus hoc placet, ut hujusmodi
+pernicies saevissime et austerius vindicetur, ita ut
+nec laicam habeat communionem qui talis est. Responderunt
+universi: Placet.
+</p>
+          <p>
+            <emph> <emph>515</emph> <hi>De episcopis alienam sedem praecipiti temeritate
+petentibus.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ Osius episcopus dixit: Etiamsi talis aliquis
+exstiterit furiosus vel temerarius ut fortassis talem
+excusationem attulerit, adseverans quod populi litteras
+<pb ed="PL" n="775B"/>
+acceperit; manifestum est autem illum potuisse
+praemio paucos et mercede corrumpere, ut seditiosis
+clamoribus in Ecclesiis agant, qui sinceram
+fidem non habent, ut ipsum petere videantur episcopum;
+omnino has fraudes removendas esse et
+damnandas arbitror, ita ut nec in fine saltem laicam
+communionem talis accipiat sive episcopus, sive
+presbyter ista committens. Si ergo placet haec
+sententia, respondete. Responderunt: Quae dicta
+sunt placet.
+</p>
+          <p>
+            <emph> <hi>Ut inter episcopos discordes comprovinciales audiant
+episcopi. Quod si damnandus appellaverit Romanum
+pontificem, id observandum quod ipse censuerit.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ Osius episcopus dixit: Illud quoque statuendum
+ est, ut episcopi de provincia ad aliam provinciam
+<pb ed="PL" n="775C"/>
+in qua sunt episcopi non transeant, nisi forte
+a fratribus suis fuerit invitatus [ <hi>Lege</hi> fuerint invitati],
+ne videamur januam charitatis claudere. Hoc tantum
+providendum est, ut si in una provincia forte
+aliquis episcopus contra fratrem suum episcopum,
+quod absit, litem habuerit, nullus ex his de alia
+<pb ed="PL" n="776A"/>
+provincia advocet episcopum ad judicium. Quod si
+aliquis episcopus adjudicatus fuerit in aliqua causa,
+et putaverit bonam causam se habere, et petierit <emph>516</emph> 
+ ut iterum judicium renovetur; si placet omnibus,
+ut sanctissimi apostoli Petri memoriam honoremus,
+ scribatur vel ab his qui examinarunt judicium,
+ vel ab episcopis qui in proxima provincia
+morantur, Romano episcopo; et si judicaverit inovandum
+esse judicium, renovetur, et det judices.
+Si vero probaverit talem causam esse, ut ea non
+refricentur quae acta sunt; quae decreverit Romanus
+episcopus confirmata erunt. Si hoc ergo omnibus
+placet, statuatur. Synodus respondit: Placet.
+</p>
+          <p>
+            <emph> <hi>Ut nullus accusati sedem usurpet episcopus.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ Gaudentius episcopus dixit: Addendum, si
+<pb ed="PL" n="776B"/>
+placet, huic sententiae quam plenam sanctitatis
+protulistis, ut cum aliquis episcopus depositus fuerit
+eorum episcoporum judicio qui in vicinis locis commorantur,
+et proclamaverit agendum sibi negotium in
+urbe Roma, alter episcopus in ejus cathedra post
+appellationem ejus qui videtur esse depositus, omnino
+non ordinetur, nisi causa fuerit in judicio episcopi
+Romani determinata.
+</p>
+          <p>
+            <emph> <hi>Quando liceat in aliena provincia episcopis ordinare.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="5">
+          <head>V.</head>
+          <p>
+ Osius episcopus dixit: Si contigerit in una
+provincia in qua plurimi fuerint episcopi, unum forte
+remanere episcopum, ille vero per negligentiam
+noluerit ordinare episcopum, et populi confugerint
+ad vicinos provinciae episcopos, [ <hi>Supple</hi> hos per
+<pb ed="PL" n="776C"/>
+litteras] debere illum prius convenire episcopum <emph>517</emph> 
+ qui in eadem provincia moratur, et ostendere
+quod populi petant sibi rectorem; et hoc justum
+esse, ut ipse veniat, et cum eo ordinent episcopum.
+Quod si conventus litteris tacuerit, et dissimulaverit,
+nihilque rescripserit, tunc satisfaciendum esse populis,
+<pb ed="PL" n="777A"/>
+ut conveniant ex vicina provincia episcopi, et
+ordinent eis episcopum.
+</p>
+          <p>
+            <emph> <hi>De non faciendis episcopis per vicos et modicas
+civitates.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+          <p>
+ Licentia vero danda non est ordinandi episcopum,
+si aut vicus aliquis, aut modica civitas, cui
+satis fuerit unus presbyter, voluerit petere episcopum
+sibi ordinari, ad hoc ut vilescat nomen episcopatus;
+nullo modo permittitur eis qui ex alia
+provincia fuerint invitati, facere episcopum, nisi aut
+in his civitatibus quae semper episcopos habuerunt,
+aut si qua talis quae tam [ <hi>Lege</hi> et tam] populosa est
+civitas, ut mereatur habere episcopum. Si hoc omnibus
+placet. Synodus respondit: Placet.
+</p>
+          <p>
+            <emph> <hi>De retractanda synodo provinciali per vicarios episcopi
+urbis Romae, si fuerit appellatum.</hi> </emph>
+          </p>
+<pb ed="PL" n="777B"/>
+</div>
+<div type="textpart" n="7">
+          <head>VII. </head>
+          <p>
+Osius episcopus dixit: Placuit autem, ut si
+episcopus accusatus fuerit, et judicaverint congregati
+episcopi regionis ipsius, et de gradu suo dejecerint
+eum, si appellasse videatur qui dejectus est, et confugerit
+ad beatissimum Urbis episcopum, et voluerit
+se audiri; si justum putaverit ut renovetur examen,
+scribere his episcopis dignetur qui in finitima et
+propinqua provincia sunt, ut ipsi diligenter omnia
+exquirant, et juxta fidem veritatis <emph>518</emph> definiant.
+Quod si is qui rogat iterum causam suam audiri deprecatione
+sua moverit episcopum Romanae Ecclesiae,
+ut ex latere suo presbyterum mittat, erit in ejus potestate
+ episcopi quid velit et quid aestimet; et si
+decreverit mittendos esse qui praesentes cum episcopis
+<pb ed="PL" n="777C"/>
+judicent habentes ejus auctoritatem a quo destinati
+sunt, erit in suo arbitrio. Si vero crediderit sufficere
+episcopos provinciales ut negotio terminum
+imponant, faciet quod sapientissimo consilio suo
+judicaverit.
+</p>
+          <p>
+            <emph> <hi>Quando episcopi, vel in quibus causis ad Comitatum
+ire debeant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+          <p>
+ Osius episcopus dixit: Importunitas nimia
+<pb ed="PL" n="778A"/>
+et injustae frequenter petitiones fecerunt nos non tantum
+habere gratiam, nec fiduciam, dum quidam non
+cessant ad comitatum ire episcopi et maxime Afri,
+qui, sicut cognovimus, sanctissimi fratris et coepiscopi
+nostri Grati salutaria consilia spernunt atque
+contemnunt; et non solum ad comitatum multas et
+diversas Ecclesiae profuturas non perferant causas,
+nec, ut fieri solet aut oportet, ut pauperibus, aut
+viduis, aut pupillis subveniatur, sed et dignitates
+saeculares et administrationes quibusdam postulant.
+Haec itaque pravitas olim non solum murmurationes,
+sed et scandala excitat. Honestum est autem ut episcopus
+intercessionem suam his praestet qui aliqua
+iniqua vi opprimuntur, aut si vidua affligatur, aut
+pupillus exspolietur, tamen ista omnia si justam
+<pb ed="PL" n="778B"/>
+habeant causam aut petitionem. Si vobis ergo, fratres
+charissimi, placet, decernite ut nullus episcopus ad
+comitatum accedat, nisi forte hi qui religiosissimi
+ imperatoris litteris vel invitati fuerint, <emph>519</emph> vel
+evocati. Sed quoniam saepe contigit ut ad misericordiam
+Ecclesiae confugiant qui injuriam patiuntur, et
+qui peccantes in exsilium vel insulas damnantur, aut
+certe quamcunque sententiam suscipiunt; ideoque
+subveniendum est, et sine dubitatione eis petenda per
+Ecclesiam indulgentia. Si ergo et hoc vobis placet,
+decernite. Universi dixerunt: Placet, et constituatur.
+</p>
+          <p>
+            <emph> <hi>Diacones ad comitatum dirigendi.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+          <p>
+ Osius episcopus dixit: Hoc quoque providentia
+<pb ed="PL" n="778C"/>
+vestra tractare debet, ut quia decrevistis, ne
+episcoporum importunitas depravetur ad comitatum
+pergendo. Quicunque vero, quales superius commemoravimus,
+preces habuerint vel acceperint, per diaconum
+suum mittant; quia persona ministri non erit
+invidiosa, et quae impetraverit, celerius poterit referre.
+Et hoc consequens esse videtur, ut de qualibet
+<pb ed="PL" n="779A"/>
+provincia episcopi ad fratrem et coepiscopum
+nostrum preces mittant qui in metropoli consistit, ut
+ille per diaconum suum supplicationes mittat, tribuens
+commendatitias epistolas pari ratione ad fratres
+et coepiscopos nostros qui illo tempore in his
+regionibus morantur in quibus felix et beatus Augustus
+rempublicam gubernat. Si vero habet quis
+episcopus amicos in palatio, et aliquid cupiat quod
+tamen honestum sit impetrare per eos ab imperatore,
+non prohibeatur per diaconum suum rogare, et significare
+ eis quos scit benigna <emph>520</emph> intercessione sibi
+absenti posse praestare.
+</p>
+          <p>
+            <emph> <hi>De pupillis et viduis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="10">
+          <head>X.</head>
+          <p>
+ Qui vero Romam venerint, sicut dictum est,
+sanctissimo fratri et coepiscopo nostro Romanae Ecclesiae
+<pb ed="PL" n="779B"/>
+preces quas habent contradant, ut et ipse prius
+examinet si honestae et justae sunt, et praestet diligentiam
+atque sollicitudinem ut ad comitatum perferantur.
+Universi responderunt placere sibi et honestum
+esse consilium. Alypius episcopus dixit: Si
+ enim propter pupillos et viduas vel laborantes qui
+causas non iniquas habent, susceperint peregrinationis
+incommoda, habebunt aliquid justae rationis.
+Nunc vero cum ea postulent praecipue quae sine invidia
+omnium et sine reprehensione esse non possunt,
+non necesse est ipsos ire ad comitatum.
+</p>
+          <p>
+            <emph> <hi>Qui in canali constituti sunt episcopi habeant potestatem
+discutiendi episcopos ad comitatum euntes.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+          <p>
+ Gaudentius episcopus dixit: Salubriter providendum
+est ex consensu omnium sacerdotum, et
+<pb ed="PL" n="779C"/>
+Deo placitura, et hominibus probabilia tenere hactenus
+et firmari oportere si metus huic sententiae conjungatur.
+Scimus enim etiam ipsi saepissime propter
+paucorum imprudentiam sacrum et religiosum sacerdotale
+nomen fuisse reprehensum. Si igitur aliquis
+<pb ed="PL" n="780A"/>
+contra omnium <emph>521</emph> sententiam nisus, voluerit ambitioni
+magis quam Deo, debet etiam scire se causas
+esse dicturum, et honorem atque dignitatem amissurum.
+Hoc autem tunc scire et compleri oportebit, si
+unusquisque nostrum, qui in canali est constitutus,
+cum progredientem viderit episcopum, inquirat transitum
+ejus, causas videat, quo tendat agnoscat. Et
+siquidem eum invenerit ad comitatum velle transire,
+requirere eum debere [ <hi>Lege</hi> debebit] conditione superius
+comprehensa, si invitatus est, ut ei facultas
+eundi permittatur. Si vero, ut superius meminit sanctitas
+vestra, propter desideria et ambitiones ad comitatum
+ire temptaverit; neque litteris ejus subscribatur
+neque in communionem recipiatur. Si vobis placet,
+debet omnium sententia confirmari. Universi dixerunt:
+<pb ed="PL" n="780B"/>
+Hoc honestum est, et placere sibi constitutionem.
+</p>
+          <p>
+            <emph> <hi>De his qui ignorant synodi constituta.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+          <p>
+ Osius episcopus dixit: Sed et moderatio necessaria
+est, dilectissimi fratres, ne subito adhuc
+quidam non scientes quid decretum sit in synodo,
+venerint subito ad civitates quae in canali sunt. Debet
+episcopus civitatis ipsius admonere et instruere
+illum; et ex eo loco ille pro eo ad comitatum suum
+diaconum mittat; admonitus tamen ipse redeat in
+parrochiam suam.
+</p>
+          <p>
+            <emph> <hi>De laicis cito non faciendis episcopis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+          <p>
+ Osius episcopus dixit: Et hoc necessarium
+arbitror, ut diligentissime tractetis, ut si forte aut
+dives, aut scholasticus de foro aut de administratione
+fuerit postulatus episcopus, non prius ordinetur,
+<pb ed="PL" n="780C"/>
+nisi ante lectoris munere, et officio diaconi, <emph>522</emph> 
+ et ministerio presbyteri per ordinem fuerit
+perfunctus, et per singulos gradus, si dignus fuerit,
+promoveatur ad episcopatus honorem. Potest
+enim per hos gradus, qui habent utique prolixum
+<pb ed="PL" n="781A"/>
+tempus, probari qua fide sit, qua modestia, gravitate
+et verecundia. Et si dignus fuerit inventus, divino
+sacerdotio illustretur? Nam nec conveniens est,
+nec ratio vel disciplina patitur, ut temere ac leviter
+ordinetur episcopus, aut presbyter, aut diaconus,
+maxime qui sit neophytus: quod beatissimus apostolus
+magister gentium, ne hoc fiat, prohibuisse videtur;
+sed hi, qui [ <hi>Lege</hi> longo tempore] longi temporis
+examinati sunt, quorum merita, et vita probatur.
+Universi dixerunt placere sibi haec omnia.
+</p>
+          <p>
+            <emph> <hi>Quandiu episcopus in aliena civitate peregrinari
+debeat, excepta gravi necessitate.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+          <p>
+ Osius episcopus dixit: Et hoc quoque statuere
+debetis, ut episcopus ex alia civitate cum venerit
+ad aliam civitatem, vel ex provincia sua ad
+<pb ed="PL" n="781B"/>
+aliam provinciam, ambitioni magis serviens quam
+devotioni, et voluerit in alia civitate multo tempore
+residere, et contigerit, ut episcopus civitatis ipsius
+non facile instructus sit, nec tam doctus; is vero
+qui advenerit, incipiat contemnere eum, et frequenter
+facere sermonem, ut dehonestet et infirmet
+illius personam; ita ut ex hac occasione non dubitet
+relinquere assignatam sibi Ecclesiam, et transire ad
+alienam. Definite ergo tempus, quia et non suscipere
+episcopum coepiscopum suum inhumanum est, et
+perniciosum, si diutius resideat. Ne fiat ergo providendum
+est: nemini autem amplius liceat, quam
+superiori tempore quod <emph>523</emph> fratres nostri constituerunt,
+remorari, ut si quis laicus in ea, in qua
+commanet civitate, tres dominicas, id est tres septimanas
+<pb ed="PL" n="781C"/>
+non celebrasset conventum, communione
+privaretur. Si ergo haec circa laicos constituta sunt,
+<pb ed="PL" n="782A"/>
+ quanto magis nec licet, nec decet episcopum, si
+nullam gravem habeat necessitatem, nec tam difficilem
+rationem, diutius abesse ab Ecclesia sua, ut populum
+contristet. Universi dixerunt placere sibi.
+</p>
+          <p>
+            <emph> <hi>Ut non liceat episcopo pluribus hebdomadibus
+abesse.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="15">
+          <head>XV.</head>
+          <p>
+ Osius episcopus dixit: Quia nihil praetermitti
+oportet, sunt quidam fratres et coepiscopi nostri,
+qui non in ea civitate possident, in qua ordinati
+sunt episcopi, vel certe parvam rem illic habent;
+alibi autem idonea praedia habere noscuntur, vel affectiones
+proximorum, quibus indulgeant. Hactenus
+igitur permitti eis oportet, ut accedant ad suas
+possessiones, et disponant, vel ordinent fructum laboris
+sui, ita tamen ut post tres dominicas, id est,
+<pb ed="PL" n="782B"/>
+post tres hebdomadas, si morari necesse sit, in suis
+potius fundis morentur; et si est proxima civitas, in
+qua presbyter est, ne sine ecclesia facere videantur
+diem dominicum, veniant, ut nec res ejus domesticae
+per ejus absentiam detrimentum sustineant, et
+non frequenter veniendo ad aliam civitatem, in qua
+est constitutus episcopus [ <hi>Forte</hi> careant] careat suspicione
+ambitionis atque jactantiae. Universi dixerunt
+placere sibi.
+</p>
+          <p>
+            <emph> <emph>524</emph> <hi>De clericis excommunicatis ab aliis minime
+suscipiendis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+          <p>
+ Osius episcopus dixit: Hoc quoque omnibus
+ placet, ut sive presbyter, sive diaconus, sive quis
+clericorum ab episcopo suo communione fuerit privatus,
+et ad alterum perrexerit episcopum, et sciverit
+<pb ed="PL" n="782C"/>
+ille, ad quem confugit, eum ab episcopo suo fuisse abjectum,
+non oportet ut ei communionem indulgeat.
+<pb ed="PL" n="783A"/>
+Quod si quis fecerit, sciat se apud congregatos episcopos
+pro eo causam esse dicturum. Universi dixerunt:
+Hoc statutum, et pacem servabit, et concordiam
+custodiet.
+</p>
+          <p>
+            <emph> <hi>De excommunicatis apud vicinos episcopos audiendis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+          <p>
+ Osius episcopus dixit: Quid me adhuc
+moveat, reticere non debeo. Si episcopus quis forte
+iracundus (quod esse non debet) cito et aspere
+commovetur adversus presbyterum, sive diaconum
+suum, et exterminare eum de Ecclesia voluerit; providendum
+est, ne innocens damnetur, aut perdat
+communionem: et ideo habeat potestatem ejectus
+finitimos rogare episcopos ut ejus causam audiant,
+et diligentius tractent; quia non oportet negari audientiam
+roganti; et ille episcopus, qui juste aut
+<pb ed="PL" n="783B"/>
+injuste eum abjecit, patienter accipiat, ut negotium
+discutiatur, et aut probetur ejus temeritas, aut emendetur
+sententia. Prius tamen quam omnia diligenter <emph>525</emph> 
+ et fideliter fuerint examinata, eum, qui fuerat
+a communione separatus, ante cognitionem nullus
+alius debet praesumere, ut recipiat, et communioni
+societ. Hi vero qui convenerint ad audiendum,
+si viderint clericorum esse fastidium et superbiam,
+quod non decet ut episcopus injuriam, aut
+contumeliam patiatur; severioribus eos verbis castigent,
+ut obediant honesta praecipienti episcopo;
+quia sicut ille ministris sincerum exhibere debet
+amorem charitatis, ita quoque ministri infucata debent
+episcopo suo exhibere obsequia.
+</p>
+          <p>
+            <emph> <hi>De non sollicitandis clericis alienis.</hi> </emph>
+          </p>
+<pb ed="PL" n="783C"/>
+</div>
+<div type="textpart" n="18">
+          <head>XVIII. </head>
+          <p>
+Januarius episcopus dixit: Illud praeterea
+<pb ed="PL" n="784A"/>
+statuat sanctitas vestra, ut nulli episcopo liceat alterius
+civitatis clericum sollicitare, et in suis parochiis
+ordinare. Universi dixerunt: Quia ex his contentionibus
+solent nasci discordiae, prohibet omnium
+sententia, ne quis hoc facere audeat.
+</p>
+          <p>
+            <emph> <hi>De non ordinandis clericis alienis sine consensu episcopi
+sui.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+          <p>
+ Osius episcopus dixit: Et hoc universi constituimus,
+ut quicumque ex alia parochia alienum
+ministrum sine conscientia vel voluntate sui episcopi
+voluerit in ordine promovere, non sit rata ejus
+ordinatio. Quicunque autem hoc usurpare <emph>526</emph> temptaverit,
+ a fratribus et coepiscopis nostris et admoneri
+debet et corrigi.
+</p>
+          <p>
+            <emph> <hi>De clericis qui Thessalonicam veniunt</hi>.</emph>
+          </p>
+<pb ed="PL" n="784B"/>
+</div>
+<div type="textpart" n="20">
+          <head>XX. </head>
+          <p>
+Aetius episcopus dixit: Non ignoratis, fratres
+charissimi, quanta et qualis sit Thessalonicensium
+civitas, quod saepe ad eam veniant ex aliis
+regionibus presbyteri et diaconi, et non sunt contenti,
+ut brevi tempore morentur, aut resideant ibi,
+ et nisi per vim post longa spatia ad sua redire
+cogantur. Universi dixerunt: Ea tempora, quae constituta
+sunt circa episcopos, et ad omnium clericorum
+personas observari debent.
+</p>
+          <p>
+            <emph> <hi>De suscipiendis his qui propter periculum et persecutionem
+fugiunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="21">
+          <head>XXI.</head>
+          <p>
+ Osius episcopus dixit: Suggerente fratre et
+coepiscopo nostro Olympio etiam hoc placuit, ut si
+aliquis vim perpessus est, et inique expulsus propter
+doctrinam vel catholicam confessionem, vel
+<pb ed="PL" n="784C"/>
+defensionem veritatis, effugiens pericula, innocens et
+<pb ed="PL" n="785A"/>
+devolutus ad aliam venerit civitatem, non prohibeatur
+demorari, quandiu aut redire potuerit, aut
+injuria ejus remedium accipiat; quia durum est eum
+qui persecutionem patitur, non recipi, sed etiam et
+larga benevolentia et humanitas est ei exhibenda.
+</p>
+          <p> <emph>527</emph> Omnis synodus dixerunt: Universa quae
+constituta sunt, catholica Ecclesia in universo orbe
+diffusa custodiet.</p>
+<p>Et subscripserunt qui convenerant</p>
+<p>Osius ab Spania Cordubensis.</p>
+</div>
+      </div>
+
+<div type="textpart" n="48">
+        <head>INCIPIUNT CAPITULA <hi>canonum Gangrensium.</hi> </head>
+        <p>
+<list>
+<item>III. <hi>De servis qui</hi>.</item>
+</list>
+<list>
+<item>II. <hi>De his</hi>.</item>
+</list>
+<list>
+<item>I. <hi>De his qui abominantur nubtias.</hi> </item>
+        </list>
+
+<pb ed="PL" n="786C"/> <hi>qui carnes abominantur.</hi> 
+
+
+<pb ed="PL" n="786C-2"/> <hi>dominos contemnunt.</hi> 
+
+
+<pb ed="PL" n="785B"/>
+<list>
+<item> <emph>528</emph> XVI. <hi>De his qui occasione religionis despiciunt</hi>
+          </item>
+</list>
+<list>
+<item> XIV. <hi>De his quae de nuptiis</hi>.</item>
+</list>
+<list>
+<item>X..</item>
+</list>
+<list>
+<item>VIII..</item>
+</list>
+<list>
+<item>VII. <hi>De oblationibus Ecclesiae</hi>.</item>
+</list>
+<list>
+<item>V. <hi>De his qui</hi>.</item>
+</list>
+<list>
+<item>IV. <hi>De presbyteris nuptis.</hi> </item>
+        </list>
+
+<pb ed="PL" n="786C-3"/> <hi>ecclesiae congregationes humiliant.</hi> 
+<item> VI. <hi>De his qui extra ecclesiam congregant.</hi> </item>
+
+<pb ed="PL" n="786C-4"/>.
+
+
+<pb ed="PL" n="786C-5"/> <hi>De his quae pauperibus conferuntur.</hi> 
+<item> IX. <hi>De virginitate et abstinentia.</hi> </item>
+
+<pb ed="PL" n="786C-6"/> <hi>De elatis propter nomen virginitatis.</hi> 
+<item> XI. <hi>De his qui agapes inrident.</hi> </item>
+<item> XII. <hi>De his qui in pallio gloriantur.</hi> </item>
+<item> XIII. <hi>De</hi> [Lege <hi>mulieribus] mulieres quae virili veste
+utuntur.</hi> </item>
+
+<pb ed="PL" n="786C-7"/> <hi>recedunt.</hi> 
+<item> XV. <hi>De his qui excusatione religionis filios relinquunt.</hi> </item>
+
+<pb ed="PL" n="785C"/>
+parentes. 
+
+
+<pb ed="PL" n="786A"/>
+<list>
+<item> XVII. <hi>De mulieribus quae se tondent.</hi> </item>
+<item> XVIII. <hi>De his qui jejunia ecclesiastica contemnunt.</hi> </item>
+<item> XIX. <hi>De his qui dominico die jejunant</hi> </item>
+<item> XX. <hi>De his qui abominantur martyrum congregationes.</hi> </item>
+        </list>
+
+</p>
+      </div>
+
+<div type="textpart" n="49">
+        <head>CANONES GANGRENSES.</head>
+<p>Dominis honorabilibus in Armenia constitutis sanctis
+et comministris.</p>
+<p>Eusebius, Elianus, Eugenius, Olympius, Bythinicus,
+Gregorius, Feliculus, Papus, Eulalius, Hypatius,
+ Proeresius, Basilius, Bassus, Eugenius, Heraclius,
+qui convenerunt in sanctam synodum in civitatem
+Gangrensem.</p>
+<p>Quoniam congregata est sancta synodus episcoporum
+aput Gangrensem [ <hi>Lege</hi> Ecclesiam sanctam] Ecclesiae
+<pb ed="PL" n="786B"/>
+sanctae propter aliquas quae opus sunt, Ecclesiae
+necessitates, discutientes quae secundum Eustatium
+inveniantur aliqua indisposita plurima facta,
+omnino necessarie disposuit, et omnibus manifestum
+facere celerius festinavit, ut auferantur omnia quae
+ab eis male fiunt; quia in eo quod vetant nubtias, et
+dicunt, quia nullus qui nubtiarum conjugia sit sortitus,
+spem possit ad Deum habere, multae mulieres
+maritatae seductae recesserunt a suis viris,
+et viri a suis mulieribus, et postmodum, cum <emph>529</emph> 
+ non possent sufferre, adulteratae sunt, et propter
+hanc causam opprobriatae sunt. Inveniebantur
+enim et secedentes a domo Dei et ab Ecclesia, et
+contemnendo videbantur contra Ecclesiam proprias
+congregationes facientes, et convocationes et doctrinas
+<pb ed="PL" n="786C-8"/>
+ alias contra ecclesiasticam doctrinam, ita ut
+<pb ed="PL" n="787A"/>
+docerent peregrina [ <hi>Lege</hi> Veste] vestimenta uti ad
+ruinam [ <hi>Lege</hi> communionis] communionem pertinere,
+congregantes fructus Ecclesiae, et oblationes quae ab
+initio traditae sunt Ecclesiae, ad semetipsos tollentes,
+et suis rationibus et eorum, qui cum ipsis sunt, sicut
+sanctis et rogata facientibus: et servi a dominis secedentes,
+et in peregrino vestimento contemnentes
+suos dominos, et mulieres extra consuetudinem pro
+muliebri vestimento virile induentes, et in hoc judicantes
+se justificari. Multae autem tondentes se, occasione
+venerabili natura capillorum mulierum: jejunia
+autem in dominico facientes, et libertatem sancti
+diei contemnentes; et jejunia quae in Ecclesia sunt
+constituta contemnentes, et ex eis quidam accipere
+carnes timentes, et [ <hi>Lege</hi> in domibus, quarum] in domos,
+<pb ed="PL" n="787B"/>
+cujus domini nubserint, orare nolentes, et
+dum fiunt orationes, contemnunt, et multotiens oblationes,
+quae fiunt in domos qui nubserunt non recipientes,
+et presbyteros qui nubserint reprobantes,
+et de sacrosancto quod ab eis ministratur, non contingentes,
+et loca ubi martyres positi sunt, contemnentes,
+et qui ibi conveniunt et agunt, reprehendunt:
+et divites qui ab omne substantia divitiarum non recedunt,
+spem aput Dominum non habere dicunt,
+et quanta alia quae numerare nemo possit. Singuli
+enim eorum qui <emph>530</emph> a canone ecclesiastico [ <hi>Lege</hi> 
+exierunt, <hi>et</hi> habuere] exiit, sicut leges proprias
+habuit. Quia nec [ <hi>Lege</hi> communis] communicare
+jam voluntas eis fuit: sed unusquisque quod voluit
+hoc addit, et hoc ei placuit, (Et sicut non dominante
+<pb ed="PL" n="787C"/>
+habuit cogitatum) ad incusationem Ecclesiae, et suam
+laesionem.</p>
+<p> Propter hoc coacta et veniens in Gangra sancta
+synodus condemnare eos, et terminos exponere, et
+foris eos esse Ecclesia. Si autem poeniteantur et anathematizent
+singula, quae male dixerunt, suscipi eos.
+<pb ed="PL" n="788A"/>
+ Et propter hoc exposuit sancta synodus singula quae
+anathematizare [ <hi>Supple</hi> debent], et sic suscipi eos.
+Si autem aliquis non consenserit ad ea quae sunt disposita,
+sicut haereticum eum anathema esse feriendum,
+et esse excommunicatum, et separatum ab Ecclesia.
+Oportet etiam episcopos aput omnes, qui
+inventi fuerint tales, haec custodire.</p>
+<p>Hi canones post sanctam synodum Nicaenam expositi
+sunt in Gangram [ <hi>Lege</hi> titulis] titulos XX.</p>
+<p>
+          <emph> <hi>De his qui abominantur nubtias.</hi> </emph>
+
+        </p>
+        <div type="textpart" n="1">
+            <head>I.</head>
+          <p>
+ Si quis nubtias abominatur, vel queritur, et
+eam quae cum marito suo dormierit, cum sit fidelis
+et venerabilis, abominatur, aut queritur, dicens eos
+ad regnum non posse venire, anathema sit.</p>
+        </div>
+<p>
+          <emph> <hi>De his qui abominantur edere carnes.</hi> </emph>
+        </p>
+<pb ed="PL" n="788B"/>
+
+<div type="textpart" n="2">
+          <head>II. </head>
+          <p>
+Si quis [ <hi>Lege</hi> edat <hi>et supple</hi> carnes] edens absque
+sanguine et idololatria, et suffocato, sed cum
+veneratione et fide qui eum condemnat pro hoc <emph>531</emph> 
+quod accepit [ <hi>Lege</hi> et] ei dixerit eum spem minime
+habere, anathema sit.
+</p>
+          <p>
+            <emph> <hi>De servis qui dominos contemnunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ Si quis servus excusatione venerandi Deum
+contemnere doceat dominum, et recedere ab ejus
+ministerio, et non cum obedientia et [ <hi>Lege</hi> tota festinatione
+suo domino] totius festinationis suae domino
+servire, sit anathema.
+</p>
+          <p>
+            <emph> <hi>De nubtis presbyteris.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ Si quis dubitet [ <hi>Lege</hi> de presbytero] a presbytero,
+qui nubsit, quasi non oportere ab eo consecrante
+oblationem accipere, sit anathema.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="788C"/> <hi>De his qui ecclesiae congregationes humiliant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="5">
+          <head>V.</head>
+          <p>
+ Si quis docet domum Dei contemni, et quae in
+ea sunt congregationes, anathema sit.
+</p>
+          <p>
+            <emph> <hi>De his qui extra ecclesiam congregant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+          <p>
+ Si quis praeter ecclesiam [ <hi>Lege</hi> propriam] proprie
+congregat et contemnens Ecclesiam voluerit
+<pb ed="PL" n="789A"/>
+extra agere non consentiente episcopo aut presbytero,
+sit anathema.
+</p>
+          <p>
+            <emph> <hi>De oblationibus ecclesiae.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+          <p>
+ Si quis ea quae conferuntur ecclesiae, voluerit
+foris ecclesia accipere, aut dare, sine consensu episcopi,
+aut ejus cui ista injuncta sunt, et non cum conscientia
+ejus voluerit aliquid agere, anathema sit.
+</p>
+          <p>
+            <emph> <hi>De iis quae pauperibus conferuntur.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+          <p>
+ Si quis dat aut accipit de hoc quod offertur,
+extra episcopum, aut eum qui ordinatus est ad dispensandam
+misericordiam pauperibus, et qui dat et
+qui accipit, sit anathema.
+</p>
+          <p>
+            <emph> <emph>532</emph> <hi>De virginitate et abstinentia</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+          <p>
+ Si qui virginitate aut [ <hi>Forte</hi> abstinentia] abstinentiae
+gloriantur, et quasi abominandis nubtiis recedunt,
+<pb ed="PL" n="789B"/>
+et non secundum fidem hoc ipsum bonum,
+et sanctum virginitatis nomen custodiunt, anathema
+sit.
+</p>
+          <p>
+            <emph> <hi>De his qui propter virginitatem elati sunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="10">
+          <head>X.</head>
+          <p>
+ Si quis virginitatem custodiens exaltat se ab his
+qui nubunt, sit anathema.
+</p>
+          <p>
+            <emph> <hi>De his qui pauperum agapes inrident.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+          <p>
+ Si quis contemnit fidelium agapes facientes, et
+propter honorem Domini convocant fratres, et noluerint
+communicare cum eis inridentes, ut adnihilent
+hoc quod fit, anathema sit.
+</p>
+          <p>
+            <emph> <hi>De his qui in pallio elati gloriantur.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+          <p>
+ Si quis virorum pro aestimatione [ <hi>Lege</hi> religiosae]
+religionis vitae et venerabili pallio utatur, et
+aestimet se ab eo posse justificari, et reprobet eos qui
+<pb ed="PL" n="789C"/>
+venerabiliter [ <hi>Lege</hi> veste consueta] vestem consuetam
+utuntur, et [ <hi>Lege</hi> et communem quae in consuetudine
+est vestem] communia quae in consuetudinis est
+vestis, anathema sit
+</p>
+          <p>
+            <emph> <hi>De [Lege</hi> mulieribus] <hi>mulieres quae virile veste utuntur.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+          <p>
+ Si qua mulier arripuerit scemate vestem, pro
+consueta muliebre, virilem accipiat, anathema sit.
+</p>
+          <p>
+            <emph> <hi>De his quae de nubtiis recedunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+          <p>
+ Si qua mulier derelinquens virum suum recedere
+ab eo voluerit, quasi abominans nubtias, sit
+anathema.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="790A"/> <hi>De his qui excusatione religionis natos relinquunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="15">
+          <head>XV.</head>
+          <p>
+ Si quis dereliquerit filios suos, et non eos
+enutriat: sed quantum ad se quasi pro Dei cultu deserat,
+quemlibet occasione asceseos neglegat, anathema
+sit. <emph>533</emph> 
+</p>
+          <p>
+            <emph> <hi>De his qui occasione Christi nominis despiciunt
+parentes.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+          <p>
+ Si [ <hi>Lege</hi> qui] quis fidelium filii despiciant
+parentes occasione Dei venerationis, et non debitum
+honorem parentibus reddant honorificantes eos,
+quia in hoc Dei veneratio est, sit anathema.
+</p>
+          <p>
+            <emph> <hi>De mulieribus quae se tondent.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+          <p>
+ Si qua mulier existimet Dei veneratione
+[ <hi>Lege</hi> tondere] tondent caput suum, quod Dominus ad
+commemorationem praecepit ei, ut sit subdita viro,
+<pb ed="PL" n="790B"/>
+et solverit praeceptum, anathema sit.
+</p>
+          <p>
+            <emph> <hi>De his qui ecclesiastica jejunia contemnunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="18">
+          <head>XVIII.</head>
+          <p>
+ Quicunque religiosus sine corporis necessitate
+ superviens, et quae traduntur jejunia, [ <hi>Supple</hi> 
+quaeque] in commune ab omnibus servantur in
+Ecclesia, contempserit, et suo sensu dicat non esse
+perfecta, sit anathema.
+</p>
+          <p>
+            <emph> <hi>De his qui dominico die jejunant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+          <p>
+ Si quis ea, quae arbitratur ascensem, aut
+dissimulatione et diem dominicum jejunat, sit anathema.
+</p>
+          <p>
+            <emph> <hi>De his qui abominantur martyrum congregationes.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="20">
+          <head>XX.</head>
+          <p>
+ Si quis superviens dispositioni et abominaverit
+congregationes sanctorum martyrum, et quae
+in eis fiunt celebritates, et derogaverit memoriae
+<pb ed="PL" n="790C"/>
+eorum, sit anathema.
+</p>
+          <p> Haec scripsimus non recedentes ab his, qui
+sunt in Ecclesia secundum scribturas custodire secundum
+voluntatem Dei. Eos vero, qui accipient
+dispositionem [ <hi>Lege</hi> superbient <hi>vel</hi> superbiunt, <hi>et
+antea</hi> accipiunt] ascesis, et qui superbiant contra
+eos qui simpliciter vivunt et elatos contra scribturas
+et <emph>534</emph> ecclesiasticos canones, et novitatem introducentes
+aliquam abicit catholica et apostolica Ecclesia.
+Nos autem virginitatem cum humilitate miramur
+et abstinentiam cum pudicitia, et nubtias cum
+<pb ed="PL" n="791A"/>
+habitatione pudica honorificavimus, et cum veneratione
+fienda suscipimus, et recedere a saeculi rebus
+cum humilitate suscipimus, et divitias cum justitia et
+misericordia non reprobamus, et paucitatem [ <hi>Lege</hi> 
+et vilitatem] et multitudinem vestimentorum pro
+[ <hi>Lege</hi> diligentia] diligentiam corporis non curiosam
+laudamus; solutas autem et conteritas in vestibus
+processiones non suscipimus, et domum Dei nostri
+honorificamus, et quae in ea fiunt orationes sacras,
+et [ <hi>Ex Graec.</hi> utiles] sanandas accipimus, non
+concludentes pietatem domibus: sed omnem locum
+in nomine Dei aedificatum honoramus, et quae in
+eo congregatio [ <hi>Supple</hi> fit] communem Ecclesiam
+ad salutem nostram, et omnium [ <hi>Lege</hi> utilitatem]
+diversitatem suscipimus, et plurimas misericordias
+<pb ed="PL" n="791B"/>
+fratrum, quae secundum traditionem per Ecclesias
+pauperibus fient beatas dicimus, et omnia, quae secundum
+divinas Scribturas tradita sunt, et apostolorum
+traditiones, in sancta Ecclesia fieri exoramus.
+Amen. Ita subscripsimus feliciter.</p>
+</div>
+      </div>
+
+<div type="textpart" n="50">
+        <head> INCIPIUNT CAPITULA <hi>Canonum Anthiociensium.</hi> </head>
+<div type="textpart" n="1">
+          <head>I.</head>
+          <p>
+ <hi>De his qui contradicunt Nicaenis canonibus, et
+de [Lege</hi> sancto] <hi>sanctum Pascha.</hi> </p>
+        </div>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ <hi>De his qui se ab [Lege</hi> ecclesiis] <hi>Ecclesia separant,
+et in domibus communicant.</hi> </p>
+        </div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ <hi>De [Lege</hi> invadentibus] <hi>invadentes parocias
+alienas.</hi> </p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ <hi>De [Lege</hi> communicatis] <hi>excommunicatos qui
+praesumunt agere.</hi> 
+<pb ed="PL" n="791C"/>
+</p>
+        </div>
+<div type="textpart" n="5">
+          <head>V. </head>
+          <p>
+ <hi>De his qui occulte ab Ecclesia segregant.</hi> </p>
+        </div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+          <p>
+ <hi>De excommunicatis clericis vel laicis.</hi> </p>
+        </div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+          <p>
+ <hi>De dandis epistulis.</hi> </p>
+        </div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+          <p>
+ <hi>De non suscipiendis peregrinis.</hi> </p>
+        </div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+          <p>
+ <hi>De metropolitanis.</hi> <emph>535</emph>
+</p>
+        </div>
+<div type="textpart" n="10">
+          <head>X.</head>
+          <p>
+ <hi>De his qui vocantur corepiscopi.</hi> </p>
+        </div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+          <p>
+ <hi>De his qui imperatoribus supplicant.</hi> </p>
+        </div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+          <p>
+ <hi>De his qui degradati imperatori supplicant.</hi> </p>
+        </div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+          <p>
+ <hi>De episcopis qui in aliena parocia ordinant.</hi> </p>
+        </div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+          <p>
+ <hi>Si accusatus episcopus inter provinciales minime
+judicium conveniat.</hi> 
+<pb ed="PL" n="792A"/>
+</p>
+        </div>
+<div type="textpart" n="15">
+          <head>XV. </head>
+          <p>
+ <hi>De conaemnatis episcopis.</hi> </p>
+        </div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+          <p>
+ <hi>De episcopis vagantibus.</hi> </p>
+        </div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+          <p>
+ <hi>De his qui ad episcopatum vocantur, et contemnunt</hi> </p>
+        </div>
+<div type="textpart" n="18">
+          <head>XVIII.</head>
+          <p>
+ <hi>De ordinatio et non suscepto episcopo.</hi> </p>
+        </div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+          <p>
+ <hi>De episcopis ordinandis.</hi> </p>
+        </div>
+<div type="textpart" n="20">
+          <head>XX.</head>
+          <p>
+ <hi>Ut secundo in anno synodus fiat.</hi> </p>
+        </div>
+<div type="textpart" n="21">
+          <head>XXI.</head>
+          <p>
+ <hi>Ut nullus episcopus de propria migret Ecclesia.</hi> </p>
+        </div>
+<div type="textpart" n="22">
+          <head>XXII.</head>
+          <p>
+ <hi>De his qui in aliena parocia ordinant quemquam.</hi> </p>
+        </div>
+<div type="textpart" n="23">
+          <head>XXIII.</head>
+          <p>
+ <hi>Ut nulli episcoporum liceat [Lege</hi> post se] <hi>posse successorem eligere.</hi> </p>
+        </div>
+<div type="textpart" n="24">
+          <head>XXIV.</head>
+          <p>
+ <hi>De rebus Ecclesiae, et quae sunt episcopi.</hi> </p>
+        </div>
+<div type="textpart" n="25">
+          <head>XXV.</head>
+          <p>
+ <hi>Et ut episcopus potestatem habeat res Ecclesiae
+<pb ed="PL" n="792B"/>
+gubernare</hi> 
+</p>
+          <p>
+            <emph>Expliciunt capitula.</emph>
+</p>
+</div>
+      </div>
+
+<div type="textpart" n="51">
+        <head>INCIPIUNT CONSTITUTA <hi>Canonum Anthiociensium in Dedicatione.</hi> </head>
+<p>Sancta et pacissima synodus, [ <hi>Lege</hi> quae] qui a
+Deo congregata est Anthiociae, his qui secundum
+provincias unanimes sanctis et comministris in Domino
+salutem. Gratia et veritas Domini salvatoris
+nostri Jesu Christi, visitans sanctam Anthiocensem
+Ecclesiam, et in unum nos congregans, communi
+et uno sensu in spiritu pacis multa quidem
+alia corrigit: in omnibus autem et corrigit, ex praecepto
+sancti et pacifici Spiritus bene haberi placuit,
+cum multo tractatu, <emph>536</emph> et judicio simul omnium
+<pb ed="PL" n="792C"/>
+nostrum in hoc ipso congregatis episcopis apud Anthiocenam
+civitatem ex diversis provinciis ad notitiam
+vestram suggerimus, credentes Domini nostri
+gratia et pacis in Spiritu sancto, quia et ipsi consentiatis
+per virtutem ejus, sicut nobiscum praesentes,
+et orationibus cooperantes, magis autem confirmati,
+et sancto Spiritu coagentes, haec ipsa nobiscum
+consentientes et constituentes, et haec ipsa
+quae placuerunt assignantes et firmantes per sanctum
+Spiritum consonanter. Sunt enim qui instituti
+sunt canones ecclesiastici, qui subditi sunt a sancta
+<pb ed="PL" n="793A"/>
+et pacissima synodo, quae in Anthiocia congregata
+est.</p>
+</div>
+
+<div type="textpart" n="52">
+        <head>TITULI XXV.</head>
+<p>
+          <emph> <hi>De his qui contraria temptant Nicaenis canonibus, et
+de sancto Pascha.</hi> </emph>
+
+        </p>
+        <div type="textpart" n="1">
+            <head>I.</head>
+          <p>
+ Omnes qui temptant solvere terminos sanctae
+et magnae synodi, [ <hi>Lege</hi> qui . . . constituti] quae in Nicaea
+constituta sunt sub praesentia piissimi imperatoris
+Constantini de sacratissima festivitate sanctae
+Paschae salvatoris Domini nostri, excommunicatos et
+expulsos esse a sancta Ecclesia, si permanserint in
+eo stantes et contendentes contra ea, quae bene sunt
+constituta: et hoc si de laicis. Si autem de his,
+qui praesunt Ecclesiae, episcopis, aut presbyteris, vel
+diaconis post hoc constitutum praesumpserint ad
+<pb ed="PL" n="793B"/>
+evertendum populum, et conturbationem ecclesiarum,
+et singuli cum Judaeis, vel ante Judaeos celebrare
+Pascha voluerint: hunc sancta synodus abs se
+et ab Ecclesia alienum esse censuit; quia non solum
+sibi facit peccatum; sed et multis [ <hi>Lege</hi> praevaricationis <hi>et</hi> 
+ destructionis] praevaricationem et distructionem
+esse auctorem: et non solum tales dejci
+de ministerio; sed etiam et eos, qui temptant communicare
+cum <emph>537</emph> eis, postea degradandum eos.
+Etiam degradati fraudari oportet [ <hi>Lege</hi> honore,
+quem] honores quae sanctus canon, et Dei sacerdotium
+accipit.</p>
+        </div>
+<p>
+          <emph> <hi>De his qui se avertunt ab Ecclesia, et in domibus
+communicant.</hi> </emph>
+</p>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ Omnes, qui ingrediuntur domum Dei, et sacras
+<pb ed="PL" n="793C"/>
+Scribturas audiunt, et non communicant eucharistia
+cum populo; sed avertunt se a [ <hi>Lege</hi> sancto munere
+per] sanctum munus prae nescio quam inquietudinem,
+et in suis domibus communicant; de his censuimus
+projci ab Ecclesia, quandiu confessi fructum
+ostendant conversionis, et supplicantes tunc possunt
+mereri indulgentiam. Nam non licere eis, cum excommunicati
+<pb ed="PL" n="794A"/>
+fuerint, communicare, neque in domo
+convenientes simul orare, quia Ecclesiae sanctae non
+condeprecantur, neque eos in alia Ecclesia suscipi,
+ qui in alia non congregantur. Si autem visus fuerit
+aliquis episcoporum, aut presbyterorum, aut diaconorum,
+aut quicunque de canone Ecclesiae excommunicatis
+communicare, nunc et ipsum excommunicatum
+esse, pro eo quod nisus est confusionem facere
+canoni Ecclesiae.
+</p>
+          <p>
+            <emph> <hi>De his qui [Lege</hi> de aliis parrociis in alias] <hi>de alias
+parrocias in aliis se immergunt.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ Si quis presbyter, aut diaconus, vel aliquis ex
+[ <hi>Lege</hi> sacro ministerio] sacri ministerii derelinquens
+suam parrociam ad aliam vadat, etiam omnino post
+tarditatem in alienam parrociam temptat multo
+<pb ed="PL" n="794B"/>
+tempore, non ministrare. Si forte evocatus a proprio
+episcopo, ut <emph>538</emph> revertatur ad propriam, et correptus
+non audiat, et permanserit [ <hi>Lege</hi> in inquietudine]
+inquietudine, omnino degradari eum a ministerio,
+et nullam eum spem habere ad revertendum. Si
+autem degradatum pro hac culpa suscipiat eum alius
+episcopus, et ille [ <hi>Lege</hi> culpetur a communi] culpatur
+a communione synodo, eo quod destruat dispositiones
+ecclesiasticas.
+</p>
+          <p>
+            <emph> <hi>De his qui degradati praesumunt sacrosanctum agere.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ Si quis episcopus a synodo depositus, aut presbyter,
+aut diaconus a proprio episcopo excommunicatus
+praesumpserit aliquid ministerii agere, ipse in
+se damnationem firmavit. Si episcopus sit, similiter
+<pb ed="PL" n="794C"/>
+secundum morem consuetudinis, nunquam eis licere
+in alia synodo spem ad restituendos habere, neque
+satisfactionis locus eis datur: sed et qui eis communicaverint,
+omnes abicit sancta Ecclesia: [ <hi>Legendum
+est</hi> maxime si] praeterea si agnoscentes sententiam
+contra memoratos datam, temere voluerint eis communicare.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="795A"/> <hi>De his qui se ab Ecclesia retrahunt et occulte congregantur.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="5">
+          <head>V.</head>
+          <p>
+ Si quis presbyter, aut diaconus contemnens
+suum episcopum separaverit se ab Ecclesia, et secretius
+congregans [ <hi>Lege</hi> altare <hi>et</hi> evocanti] altarem
+statuat, et evocante eum episcopo non obaudierit,
+ eum et primo et secundo vocantem contempserit,
+noverit se omnino degradari, et medicinam non mereri,
+neque suam dignitatem habere posse. Si autem
+permanserit conturbans et resultans Ecclesiae, [ <hi>Supple</hi> 
+debent, <hi>et lege</hi> quae] qui a foris sunt potestates,
+sicut rebellem eum corrigere.
+</p>
+          <p>
+            <emph> <emph>539</emph> <hi>De his qui excommunicantur clerici vel laici.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+          <p>
+ Si quis a proprio episcopo excommunicatus
+fuerit, non eum debere ab alio suscipi in communione,
+<pb ed="PL" n="795B"/>
+si non primo eum revocaverit proprius episcopus,
+aut in synodo occurrens satisfaciat, et agnoverit synodus,
+causa ejus suscipiatur, aut si de eo secundam
+sententiam dixerint. Definitum est in eo institutum
+de laicis, presbyteris, et diaconibus, [ <hi>Lege</hi> et
+omnibus] et omnes, qui sunt in canone, ita judicandos.
+</p>
+          <p>
+            <emph> <hi>De dandis epistulis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+          <p>
+ Ut non liceat presbytero, qui [ <hi>Lege</hi> in loco, <hi>ex Graeco</hi> 
+ in pagis] in locum est, canonicas epistulas
+dare, nisi solum ad vicinos episcopos epistulas dirigere.
+Inreprehensibiles autem corepiscopos dare pacificas.
+</p>
+          <p>
+            <emph> <hi>De non suscipiendis peregrinis</hi>.</emph>
+          </p>
+</div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+          <p>
+ Nullum sine formata suscipere peregrinum.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="795C"/> <hi>De metropolitanis uniuscujusque provinciae.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+          <p>
+ Uniuscujusque provinciae debemus agnoscere
+metropolitanos, et praeesse episcopis, et sollicitudinem
+suscipere totius provinciae, pro eo quod in metropolim
+undique concurrunt omnes, qui causas habent:
+unde placuit ut honore praeponantur, et nihil
+agere plus aliquid liceat caeteris episcopis sine ipso
+ secundum antiquum a Patribus nostris manentem
+canonem, nisi hoc solum quantum cujusque pertinet
+<pb ed="PL" n="796A"/>
+parrociam, et quae sub ipsa pertinent loca. Singulos
+autem et unumquemque episcopum potestatem
+habere [ <hi>Lege</hi> gubernandae, <hi>et supple</hi> suae parochiae]
+gubernandam secundum uniuscujusque venerationem,
+et provisionem facere totius loci, qui est sub ejus civitate, <emph>540</emph> 
+ ut ordinet presbyteros, et diaconos, et
+cum judicio singula perspicere, et nihil aliud agere,
+aut praesumere sine metropolitano episcopo, et nec
+ipsi liceat sine caeteris in concilio.
+</p>
+          <p>
+            <emph> <hi>De his qui vocantur corepiscopi</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="10">
+          <head>X.</head>
+          <p>
+ Qui in locis aut vicis sunt constituti corepiscopi,
+non audeant manus imponere ordini cuique: sed
+placuit sanctae synodo circa eos suam mensuram
+[ <hi>Supple</hi> tenere, et] gubernare [ <hi>Lege</hi> quae] qui subjacent
+eis, Ecclesias, et eorum sufficere sollicitudini
+<pb ed="PL" n="796B"/>
+et jubamini. Constituere autem subdiaconos, et
+exorcistas, et lectores, et eorum sufficere provectioni,
+et neque presbyterum aut diaconum ordinare
+praesumant sine civitatis episcopo, cui subjacet ipse,
+et loca ipsa. Si vero temptaverit aliquis transgredi
+Patrum constituta, degradari eum ab honore quo
+fungitur, et excorepiscopum fieri, et a civitate, in
+qua fuerat, abici.
+</p>
+          <p>
+            <emph> <hi>De his qui apud imperatorem supplicant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+          <p>
+ Si quis episcopus, aut presbyter, aut si qui de
+canone sine conscientia aut [ <hi>Lege</hi> litteris] litteras,
+qui in provincia sunt episcopi, et maxime metropolitani,
+pergat ad imperatorem; hunc diffamari et expelli
+non solum a communione, sed etiam dignitatem
+qua fungitur amittat, propter quod molestus
+<pb ed="PL" n="796C"/>
+exstitit piissimis imperatoribus nostris extra dispositionem
+Ecclesiae. Si autem necessario evocatus ad
+imperatorem, [ <hi>Supple</hi> facultatem habeat, <hi>vel aliquid
+simile</hi> ] eundi, et hoc cum tractatu et conscientia metropolitani
+provinciae episcopi, et eorum qui in ea
+sunt, et eorum scribtis instrui debeat.
+</p>
+          <p>
+            <emph> <hi>De his qui degradati imperatori supplicant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+          <p>
+ Si quis a proprio episcopo degradatus presbyter
+aut diaconus, aut si episcopus a synodo, et molesti
+<pb ed="PL" n="797A"/>
+fuerint ad <emph>541</emph> aures imperatoris: oportet
+etiam in universali synodo conveniri eos, et [ <hi>Lege</hi> 
+qui] quae dicunt se justitiam habere, allegare apud
+plurimos episcopos, et ab eorum discussione, et
+[ <hi>Lege</hi> judicio] judicium exspectare spem. Si autem
+in hoc anxiati, molesti fuerint imperatori; censemus
+hoc in nulla venia pervenire, neque locum satisfactionis
+habere, neque spem futurae restitutionis exspectare.
+</p>
+          <p>
+            <emph> <hi>De episcopis qui in aliena parrocia ordinant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+          <p>
+ Placuit, ut nullus episcopus audeat ab alia
+provincia in aliam ingredi, et ordinare in Ecclesiis
+aliquos ad provectum sacri ministerii, neque si comitari
+secum fecerit socios; nisi rogatus abierit per
+litteras metropolitam, et qui cum eo sunt, episcoporum,
+<pb ed="PL" n="797B"/>
+et sic ad ordinandum transeat. Si autem nullo
+vocante comitetur inquiete ad ordinationem aliquorum,
+et dispositionem ecclesiasticarum rerum non ad
+eum pertinentium; inaniter quidem ab eo acta sunt,
+et ipsum non suscipi, propter [ <hi>Lege</hi> inquietudinem
+suam et inrationabilem temeritatem] inquietudinis
+suae, et inrationabilis temeritatis suae, de qua oportet
+judicium ferre, deinde et [ <hi>Lege</hi> depositus] depositum
+abiciatur a sancta synodo
+</p>
+          <p>
+            <emph> <hi>De episcopis qui adpetuntur, et inter provinciales judices
+non consonant.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+          <p>
+ Si quis episcopus in aliquibus criminibus accusatus
+ judicatur, et postmodum eveniat [ <hi>Abundat</hi> 
+et] et pro eo dissonare inter eos qui sunt in provincia
+episcopi, [ <hi>Lege</hi> aliquibus innocentem . . . asserentibus,
+<pb ed="PL" n="797C"/>
+aliis autem] aliquorum innocens qui judicatur asserentes,
+ aliorum autem reum; pro elimatione discussionis
+totius causae placuit sanctae synodo, ut metropolitanus
+episcopus, [ <hi>Lege</hi> eos] et qui ex vicina
+provincia [ <hi>Lege</hi> convocet] convocentur, et collegas
+aliquos, qui judicent, et dubietatem dissolvant, et
+per hos firmare [ <hi>Lege</hi> comprovincialibus] cum comprovinciales,
+quae eis videntur.
+</p>
+          <p>
+            <emph> <emph>542</emph> <hi>De condemnatis episcopis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="15">
+          <head>XV.</head>
+          <p>
+ Si quis episcopus in aliquibus criminibus accusatus
+judicetur ab omnibus qui sunt in provincia
+episcopis, [ <hi>Lege</hi> et <hi>vel</hi> ita ut] ut omnes uno consensu
+unam contra eum proferant sententiam; hunc nullo
+modo ab aliis judicari: sed permanere firmam et
+consonantem, quae a provincialibus episcopis data
+<pb ed="PL" n="797D"/>
+sententia est.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="798A"/> <hi>De episcopis vacantibus.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+          <p>
+ Si quis episcopus vacans, suam relinquens
+Ecclesiam, et adripuerit alienam sedem sine perfecta
+synodo; hunc esse omnino dejectum, etiamsi contigerit,
+ut omnis populus, quem subrepsit, desiderent
+eum: perfectam autem esse eam [ <hi>Lege</hi> synodum]
+synodus censuit, maxime ubi et metropolitanus
+praeest.
+</p>
+          <p>
+            <emph> <hi>De his qui vocati ad episcopatum, contemnunt</hi>.</emph>
+          </p>
+</div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+          <p>
+ Si quis episcopus ordinatus, praeesse populo
+noluerit, et ministeria non suscipiens, non adsentiat
+pergere in commissam sibi Ecclesiam; hunc
+esse alienum a communione, quousque coactus suscipiat,
+aut postremo disponat de ipso perfecta synodus,
+qui sunt in provincia, episcoporum.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="798B"/> <hi>De ordinato episcopo et non suscepto.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="18">
+          <head>XVIII.</head>
+          <p>
+ Si quis episcopus ordinatus, et in parociam,
+in qua ordinatus est, non eat, non suo vitio, sed populo
+vetante, aut pro alia culpa non ab eo facta: hunc
+autem censemus habere dignitatem et ministerium
+solum, quod causa non videatur habere in rebus ipsius
+Ecclesiae, in qua est ordinatus: sed exspectare eum
+oportere, quousque provinciae synodus de eo quae
+eis videntur ordinet.
+</p>
+          <p>
+            <emph> <emph>543</emph> <hi>De ordinandis episcopis</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+          <p>
+ Episcopum non ordinari absque synodo vel
+praesentia metropolitani provinciae, quia ipso praesente
+melius, et cum eodem omnes [ <hi>Supple</hi> aderunt],
+qui sunt intra provinciam episcopi, quos etiam oportet
+<pb ed="PL" n="798C"/>
+per epistulam metropolitanum postulare. Et si
+omnes occurrerint, melius; si autem minime, hoc
+tantum plures esse praesentes oportet, [ <hi>Lege</hi> aliis..
+consentientibus] alii per litteras suas consentientes
+et sic cum consensu plurimorum sive praesentia, sive
+electione fieri oportere ordinationem. Si autem aliter
+extra quae ordinata sunt fiant, non valere ordinationem.
+Si autem secundum ordinatum canonem fiant,
+et aliqui contradicant per propriam intentionem, obtinere
+multorum electionem [ <hi>Haec verba redundant</hi> ]
+omnino non valeant.
+</p>
+          <p>
+            <emph> <hi>Ut</hi> [Secundo <hi>pro</hi> bis] <hi>secundo in anno synodus fiat.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="20">
+          <head>XX.</head>
+          <p>
+ Propter ecclesiasticas necessitates, et querelarum
+perfinitiones optime habere placuit [ <hi>Lege</hi> sanctae
+synodo] sancta synodus, per singulas provincias
+<pb ed="PL" n="798D"/>
+episcoporum fieri concilia [ <hi>Id est</hi> bis in anno] secundo
+<pb ed="PL" n="799A"/>
+in anno: semel post tertiam hebdomadem festivitatis
+Paschae, ut quarta hebdomada Pentecosten celebrari
+synodus possit, et [ <hi>Lege</hi> commonere] commemorare
+metropolitanos provinciarum episcopos. Secundam
+autem synodum idus Octobr. quae est decima
+ Yperberethei, et in ea synodo presbyteros supplicare,
+et diacones, et omnes qui laesi sunt, et a synodo
+judicatum mereri: et nunquam liceat aliquibus inter
+semetipsos synodum facere absque [ <hi>Lege</hi> eis] eos,
+qui creditas habent metropolitanas civitates.
+</p>
+          <p>
+            <emph> <hi>Ut nullus episcoporum de propria migret Ecclesia.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="21">
+          <head>XXI.</head>
+          <p>
+ Ut episcopo non liceat a parocia in aliam parociam
+transire, neque per voluntatem <emph>544</emph> suam,
+neque a populis vim passum, neque ab aliquibus episcopis
+coactum: permanere autem eum oportere in
+<pb ed="PL" n="799B"/>
+qua ordinatus est a Domino in principio Ecclesia, et
+non eum transire, sicut jam dudum de hoc terminum
+prolatum est.
+</p>
+          <p>
+            <emph> <hi>De his qui ordinatur [Lege</hi> ab aliarum prociarum] <hi>ab
+aliorum parociis episcopis.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="22">
+          <head>XXII.</head>
+          <p>
+ Episcopum non subintrare alienam civitatem,
+quae non ei subjacet, neque [ <hi>Lege</hi> in loca] in locis,
+quae ad eum non pertinent, neque ad ordinationem
+alicujus, neque consecrare presbyterum vel
+diaconem in locis alieni episcopi, nisi forte postulatus
+cum consensu proprii episcopi. Si quis autem
+hoc temptaverit, infirma [ <hi>Lege</hi> sit, <hi>vel supple</hi> debet <hi>ut can. seq.</hi> 
+] esse manus impositio ordinis ejus, et
+ipse confusionem a synodo patiatur, quia quod vindicare
+non potest, ordinare non debet.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="799C"/> <hi>Ut nullus episcopus post se successorem eligat.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="23">
+          <head>XXIII.</head>
+          <p>
+ Nulli episcoporum licere sibi constituere
+successorem in exitum vitae suae. Et si aliquid tale
+factum fuerit, infirma esse debet ordinatio ejus.
+Illud autem observari dispositionem ecclesiasticam
+instituentem non aliter fieri, nisi cum synodo et
+judicio episcoporum, ut post transitum quiescentis
+potestatem habeant ordinare eum qui dignus est.
+</p>
+          <p>
+            <emph>
+              <pb ed="PL" n="800A"/> <hi>De substantia Ecclesiae, et quae sunt episcopi.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="24">
+          <head>XXIV.</head>
+          <p>
+ Ut quae sunt ecclesiastica, optime et diligenter
+debeant custodiri, sicut oportet, cum bona
+conscientia et timore [ <hi>Lege</hi> et fide] fidei, scientes
+quia apud eum sunt, qui omnia respicit Dominus;
+quae et gubernare oportet cum judicio et potestate
+episcopi, qui creditum habet populum et omnia, <emph>545</emph> 
+ quae intra ecclesiam congregantur. Probata
+autem et certa esse quae sunt Ecclesiae, cum notitia
+presbyterorum et diaconorum, et omnia eos scire et
+non ignorare, quae sunt propria Ecclesiae, et nihil
+eos lateat, ut cum venerit episcopus exire de saeculo,
+scientes ea quae sunt Ecclesiae, rerum per negligentiam
+perire minime patiantur, ut neque propria
+episcopi pulsentur occasione ecclesiasticarum rerum.
+<pb ed="PL" n="800B"/>
+Justum enim et beneplacitum est Deo et hominibus,
+ut propria sua episcopus, quibus ipse voluerit, derelinquat;
+ita tamen, ut quae Ecclesiae sunt, ipse in vita
+sua [ <hi>Lege</hi> custodiat] custodire, et non patiatur aliquid
+Ecclesia detrimentum. Et neque episcopus occasione
+Ecclesiae [ <hi>Lege</hi> proscribatur, <hi>et . . .</hi> cadant] praescribi,
+et in causas cadere, qui ad eum pertinent
+haeredes, ut et ipsi post mortem de eo [ <hi>Lege</hi> blasphemiis
+non detrahant] blasphemiae non detrahi.
+</p>
+          <p>
+            <emph> <hi>Ut episcopus potestatem habeat res Ecclesiae gubernare.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="25">
+          <head>XXV.</head>
+          <p>
+ Episcopus habeat rerum Ecclesiae gubernationem
+ad omnes, qui expetunt cum omni veneratione
+et timore Dei accipere, et ea quae opus sunt
+ad necessaria ejus, et [ <hi>Subauditur</hi> ad eorum] qui
+<pb ed="PL" n="800C"/>
+apud eum suscipiuntur, fratrum necessaria, ut nullo
+impedimento occasionis [ <hi>Lege</hi> fraudentur aliqui] fraudari
+aliquos secundum Apostolum dicentem: <hi>Habentes
+autem escas et tegumentum, his contenti sumus <note>(II
+Tim. VI)</note>
+          </hi>. Si enim in his non sufficit, et convertat
+res Ecclesiae in proprias et domesticas necessitates,
+et lucra Ecclesiae et possessionum fruges non cum
+notitia presbyterorum et diaconorum tractet, sed [ <hi>Redundat</hi> 
+<pb ed="PL" n="801A"/>
+cum] cum domesticis suis et affinibus, aut
+fratribus, aut filiis praestet potestatem, ut per eos tales
+absconse [ <hi>Lege</hi> laedantur certae res] laedere certas
+res Ecclesiae, hunc autem convinctum <emph>546</emph> subjacere
+synodo provinciae. Si autem et aliter incusetur episcopus,
+ aut ii, qui cum eo sunt presbyteri, eo quod
+de agris, sive ex aliqua substantia Ecclesiae in semetipsos
+[ <hi>Lege</hi> usurpent, ut pauperes] quae pertinent
+ad Ecclesiam, sive usurpantes, et pauperes tribulentur,
+ accusationem autem et blasphemiam fieri rationibus,
+qui sic eum gubernaverint: hos per correctionem
+lucrare apud sanctam synodum. Et subscripserunt.
+</p>
+          <p>Eusebius praesens omnibus subscripsi, Theodorus
+omnibus constitutis in sancta synodo praesens subscripsi,
+ Tharcudamantes, Mauricius, Machedonius,
+<pb ed="PL" n="801B"/>
+Eutherius, Alphion, Bassus, Paulus, Theodotus,
+Niceta, Anatholius, Narcissus, Archelaus, Siricius,
+Hisichius, Manicius, Moses, Agapius,
+ Theodotus, Mocimus, Eustatius.</p>
+<p>Ordinavimus subscribentes, Amen.</p>
+<p>
+            <emph> <hi>Explicit concilium Anthiocensium.</hi> </emph>
+</p>
+</div>
+      </div>
+
+<div type="textpart" n="53">
+        <head> <emph>547</emph> INCIPIUNT CAPITULA CALCIDONENSIS.</head>
+<div type="textpart" n="1">
+          <head>I.</head>
+          <p>
+ <hi>De his qui praemio ordines adipiscuntur.</hi> </p>
+        </div>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ <hi>De accusatoribus episcoporum.</hi> </p>
+        </div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ <hi>Ut clerici conductores non sint.</hi> </p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ <hi>De his qui vitam solitariam sectantur, et quo
+honore fungantur.</hi> </p>
+        </div>
+<div type="textpart" n="5">
+          <head>V.</head>
+          <p>
+ <hi>Ut nullus clericus de Ecclesia sua in aliam
+transeat.</hi> 
+<pb ed="PL" n="802A"/>
+</p>
+        </div>
+<div type="textpart" n="6">
+          <head>VI. </head>
+          <p>
+ <hi>Ut nullum absolute liceat ordinare.</hi> </p>
+        </div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+          <p>
+ <hi>De his qui profitentur se clerici esse, vel monaci.</hi> </p>
+        </div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+          <p>
+ <hi>De dispensatoribus Ecclesiae.</hi> </p>
+        </div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+          <p>
+ <hi>De causis clericorum.</hi> </p>
+        </div>
+<div type="textpart" n="10">
+          <head>X.</head>
+          <p>
+ <hi>Ut nulli clericorum liceat de Ecclesia sua discedere.</hi> </p>
+        </div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+          <p>
+ <hi>De non temere dandis epistulis synodicis.</hi> </p>
+        </div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+          <p>
+ <hi>In una provincia unum debere esse metropolitanum
+episcopum.</hi> </p>
+        </div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+          <p>
+ <hi>Nulli clericorum liceat in alterius civitate
+ministrare.</hi> </p>
+        </div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+          <p>
+ <hi>Ut nullus clericus uxorem haereticam vel paganam
+accipiat.</hi> </p>
+        </div>
+<div type="textpart" n="15">
+          <head>XV.</head>
+          <p>
+ [ <hi>Lege</hi> Quot] <hi>Quod annorum velari debeant ancillae
+<pb ed="PL" n="802B"/>
+Dei.</hi> </p>
+        </div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+          <p>
+ <hi>De virginibus et monacis.</hi> </p>
+        </div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+          <p>
+ <hi>De [Lege</hi> parrociis rusticis] <hi>parrocias rusticias.</hi> </p>
+        </div>
+<div type="textpart" n="18">
+          <head>XVIII.</head>
+          <p>
+ <hi>De conjuratis.</hi> </p>
+        </div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+          <p>
+ <hi>Ut</hi> [secundo <hi>pro</hi> bis] <hi>secundo in anno concilia
+faint.</hi> </p>
+        </div>
+<div type="textpart" n="20">
+          <head>XX.</head>
+          <p>
+ <hi>De non suscipiendis alterius Ecclesiae clericis,
+et de susceptoribus eorum.</hi> <emph>548</emph>
+</p>
+        </div>
+<div type="textpart" n="21">
+          <head>XXI.</head>
+          <p>
+ <hi>De [Lege</hi> accusatoribus] <hi>accusatores
+episcoporum.</hi> </p>
+        </div>
+<div type="textpart" n="22">
+          <head>XXII.</head>
+          <p>
+ <hi>Ut nullus clericus aliena diripiat.</hi> </p>
+        </div>
+<div type="textpart" n="23">
+          <head>XXIII.</head>
+          <p>
+ <hi>De clericis et monacis excommunicatis.</hi> </p>
+        </div>
+<div type="textpart" n="24">
+          <head>XXIV.</head>
+          <p>
+ <hi>De [Lege</hi> sacratis monasteriis] <hi>sacrata monasteria.</hi> 
+<pb ed="PL" n="803A"/>
+</p>
+        </div>
+<div type="textpart" n="25">
+          <head>XXV. </head>
+          <p>
+ <hi>De ordinandis episcopis, et de [Lege</hi> reditibus] <hi>reditus Ecclesiarum.</hi> </p>
+        </div>
+<div type="textpart" n="26">
+          <head>XXVI.</head>
+          <p>
+ <hi>De [Lege</hi> dispensatoribus] <hi>dispensatores
+Ecclesiarum.</hi> </p>
+        </div>
+<div type="textpart" n="27">
+          <head>XXVII.</head>
+          <p>
+ <hi>De [Lege</hi> corruptoribus] <hi>corruptores mulierum.</hi> 
+</p>
+          <p>
+            <emph>Expliciunt capitula.</emph>
+</p>
+</div>
+      </div>
+
+<div type="textpart" n="54">
+        <head> INCIPIT CONCILIUM CALCIDONENSE <hi>quingentesimo anno sub imperatore piissimo Marciano.</hi> </head>
+<p>Statuta, quae per singulas synodos a sanctis Patribus
+constituta sunt, hactenus habere firmitatem
+censuerunt dicentes.</p>
+<p>
+          <emph> <hi>De his qui premio ordines adipiscuntur.</hi> </emph>
+
+        </p>
+        <div type="textpart" n="1">
+            <head>I.</head>
+          <p>
+ Si quis episcopus ordinationem pro pecunia fecerit,
+<pb ed="PL" n="803B"/>
+etc., <hi>uti capite</hi> XXV <hi>collectionis praecedentis,
+ubi canones hujus versionis cum nostrorum mss. variantibus
+descriptos invenies. Solum tituli singulis canonibus
+praefixi, qui ibidem desiderantur, et a Justello
+proferuntur, ex praemissa tabula repetendi sunt. Post
+ultimum canonem ibidem descriptum haec ex prisca
+versione sequuntur.</hi> </p>
+        </div>
+<p>
+          <emph> <emph>549</emph> Et subscripserunt.</emph>
+        </p>
+<p> Paschasinus episcopus statui et subscripsi.</p>
+<p> Luculensis episcopus statui et subscripsi.</p>
+<p>Bonifacius presbyter legatus sanctae Ecclesiae Romanae
+statui et subscripsi, et caeteri episcopi infra
+scripti.
+<list>
+<item>Anatolius Constantinopolitanus.</item>
+<item>Julianus legatus.</item>
+          </list>
+
+<pb ed="PL" n="803C"/>
+<list>
+<item>Pergamius.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Lucianus.</item>
+</list>
+<list>
+<item>Thalasius Caesareae Cappadociae.</item>
+<item>Eusebius Anquirensis.</item>
+          </list>
+
+<pb ed="PL" n="803D"/> Byzae Eracl.
+
+
+<pb ed="PL" n="803D-2"/> Diogenes metrop. Cizic.
+<item>Calogerus Claudiopol.</item>
+<item>Seleucus metrop. Amasiae.</item>
+
+<pb ed="PL" n="803D-3"/> Meltius Syriae.
+<item>Florentius Sardensis.</item>
+<item>Onesiforus Iconiae.</item>
+
+<pb ed="PL" n="803D-4"/> Anthi.
+<item>Anastasius Nicaenus.</item>
+<item>Marianus Sinadensis.</item>
+
+<pb ed="PL" n="804A"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Francio.</item>
+</list>
+<list>
+<item> Constantinus Bostrenus.</item>
+<item>[ <hi>Lege</hi> Critonianus] Petronianus Afrodisiadae.</item>
+<item>Romanus Mirensium.</item>
+<item>Eunomius Nicomediae.</item>
+          </list>
+
+<pb ed="PL" n="804D"/> Afrodienus.
+<item>Petrus Gangrensis.</item>
+<item>Heleuterius Calcidoniae.</item>
+<item>Theodorus [ <hi>Lege</hi> Damasci] Lamasci</item>
+<item>[ <hi>Lege</hi> Nunechius] Nunecius Laodiciae.</item>
+<item>Fotius Tyri.</item>
+<item>Basilius [ <hi>Lege</hi> Seleuciae] Seleuci metrop</item>
+<item>Joannes Sebastiae.</item>
+<item>Cyrus Anazarbi.</item>
+
+<pb ed="PL" n="804D-2"/> Constantius Meleti insul.
+<item>Callinicus [ <hi>Lege</hi> Apameae Bithyniae] Pameneae.</item>
+
+<pb ed="PL" n="804B"/>
+<list>
+<item>Philippus.</item>
+</list>
+<list>
+<item>Fronto.</item>
+</list>
+<list>
+<item>Patricius [ <hi>Lege</hi> Thyanensis] Tyensis.</item>
+<item>Stephanus Jeropolita.</item>
+<item>Cecropius Sebastiopol.</item>
+<item>Theoctistus Posinunt.</item>
+<item> <emph>550</emph> Lucianus Byzae Arcadiopol.</item>
+<item>Trifon [ <hi>Lege</hi> Chiensis] Dioensis.</item>
+<item>Julianus Thabiae.</item>
+<item>Amphilocius Sydensis.</item>
+<item>[ <hi>Lege</hi> Ibas Edessae] Libas Aedissae.</item>
+<item>Acacius [ <hi>Lege</hi> Ariarathiae] Ariathiae.</item>
+<item>Antiochus [ <hi>Lege</hi> Sinopensis] Synoensis.</item>
+          </list>
+
+<pb ed="PL" n="804D-3"/> Faseliensis Lyciae.
+
+
+<pb ed="PL" n="804D-4"/> pro v. c. Balburen.
+<item>Patricius [ <hi>Lege</hi> Acrasitanae] Acasitanae Lyciae.</item>
+<item>Gemellus Stratonicae.</item>
+
+<pb ed="PL" n="804C"/>
+<list>
+<item>Leucius.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Stephanus Poemanensis.</item>
+          </list>
+
+<pb ed="PL" n="804D-5"/> Consensius Jerocaesariae.
+<item>Eulalius [ <hi>Lege</hi> Pioniensis] Phyoniensis</item>
+<item>Hermias [ <hi>Lege</hi> Abydi] Abidae Helesp.</item>
+<item>Cyriacus Trocnadensis.</item>
+<item>Acyllas Eudoxiadae.</item>
+<item>Danihel [ <hi>Lege</hi> Cadensis] Caldensis.</item>
+<item>Fontejanus [ <hi>Lege</hi> Sagalassensis] Sallagassiensis.</item>
+<item>Helias Blandi.</item>
+<item>Policarpus [ <hi>Lege</hi> Gabalensis] Alensis.</item>
+
+<pb ed="PL" n="804D-6"/> Irensis.
+<item>[ <hi>Lege</hi> Amachius Setensis] Amachis Seggensis.</item>
+
+<pb ed="PL" n="805A"/>
+<list>
+<item>Johannes.</item>
+</list>
+<list>
+<item>Andreas Avalensis.</item>
+<item>Eusebius Dorilensis.</item>
+<item>[ <hi>Lege</hi> Alchimedes Silandicus] Alchimedissi Landipus.</item>
+<item>Dionysius Atthaliae.</item>
+<item>Andreas Achajae.</item>
+<item>Olympius Sozopolitanus.</item>
+<item>Paulus [ <hi>Lege</hi> Philomeliensis] Flomeliensis.</item>
+<item>Modestus Sebastenus.</item>
+<item>Evandrus Diocliae.</item>
+          </list>
+
+<pb ed="PL" n="805D"/> Brauclensis.
+<item>Eulalius [ <hi>Lege</hi> Sibliae] Fibliae.</item>
+<item>Helpidius Thermensis.</item>
+<item>Theodorus Heracliae.</item>
+<item>Olympius [ <hi>Lege</hi> Paneadis] Phaniodos.</item>
+
+<pb ed="PL" n="805B"/>
+<list>
+<item>Eusthocius Docimiensis.</item>
+</list>
+<list>
+<item>Atticus.</item>
+</list>
+<list>
+<item> <emph>551</emph>.</item>
+</list>
+<list>
+<item>Nicolaus.</item>
+</list>
+<list>
+<item>Thomas [ <hi>Lege</hi> Porphyrionensis] Phorfireonensis.</item>
+<item>Mysterius [ <hi>Lege</hi> Amoriensis] Anoriensis.</item>
+<item>Longinus Orcisti.</item>
+<item>Manasses [ <hi>Lege</hi> Theodosiopolis] Theodopol.</item>
+          </list>
+
+<pb ed="PL" n="805D-2"/> Acarasseon.
+<item>Romanus [ <hi>Lege</hi> Bubonensis] Bubbensis.</item>
+<item>Musonius [ <hi>Lege</hi> Nissae] Nisiae.</item>
+
+<pb ed="PL" n="805D-3"/> Acacius Ariaratiae.
+
+
+<pb ed="PL" n="805D-4"/> Zelohensis.
+<item>Menecrates [ <hi>Lege</hi> Ceracensis] Ciras.</item>
+<item>Helias Blandi.</item>
+
+<pb ed="PL" n="805D-5"/>.
+<item>Mirus Eulandrensis.</item>
+<item>Philippus [ <hi>Lege</hi> Lysiadensis] Lygiadensis.</item>
+<item>Cyriacus Eucarpiae.</item>
+
+<pb ed="PL" n="805C"/>
+<list>
+<item>Basilius.</item>
+</list>
+<list>
+<item>Matthias.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Apragmonius.</item>
+</list>
+<list>
+<item> Abircius Jeropolitanus.</item>
+<item>Messalinus Laodiciae.</item>
+<item>Gerontius Basilinopol.</item>
+          </list>
+
+<pb ed="PL" n="805D-6"/> Tii.
+
+
+<pb ed="PL" n="805D-7"/> Danihel Caldonensis.
+
+
+<pb ed="PL" n="805D-8"/> Thimenutii.
+<item>Thoman Theodosiopol.</item>
+<item>David Hadrianiae.</item>
+<item>Zenodotus Thelmeseon.</item>
+<item>Meliphtongus Juliopol.</item>
+
+<pb ed="PL" n="805D-9"/> Nacoliae.
+<item>Danihel Lampsaci.</item>
+<item>[ <hi>Lege</hi> Themistius] Themistrius Amastridos.</item>
+<item>Alfius [ <hi>Lege</hi> Myndi] Myli.</item>
+
+<pb ed="PL" n="806A"/>
+<list>
+<item>Rufinus.</item>
+</list>
+<list>
+<item>Nephtolemus.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Renus Jonopolitanus.</item>
+          </list>
+
+<pb ed="PL" n="806D"/> Fontianus Salagassaenae.
+
+
+<pb ed="PL" n="806D-2"/> Nicolaus Carasseon.
+<item>Eupitius Stratonicae.</item>
+<item>Johannis [ <hi>Lege</hi> Amyzonis] Amozonis.</item>
+<item>Theodoritus Alavandon.</item>
+<item>Florentius [ <hi>Lege</hi> Hadrianopol.] Hadriapol</item>
+
+<pb ed="PL" n="806D-3"/> Cormonopol.
+<item>Paulus Dervensis.</item>
+<item>Plutarcus Lystron</item>
+<item>Eugenius [ <hi>Lege</hi> Cannensis Lyciae] Canoniensis.</item>
+
+<pb ed="PL" n="806D-4"/> Ydesienus.
+<item>Acholius Larandon.</item>
+<item>[ <hi>Lege</hi> Pionius] Plonius Throados.</item>
+<item>Joannes Tripolitanus.</item>
+
+<pb ed="PL" n="806B"/>
+<list>
+<item>Obrimus.</item>
+</list>
+<list>
+<item>Eugenius.</item>
+</list>
+<list>
+<item>Acharius.</item>
+</list>
+<list>
+<item>Epiphanius.</item>
+</list>
+<list>
+<item>Jacobus.</item>
+</list>
+<list>
+<item>Rusticianus corepiscopus.</item>
+<item>Basilius Ocyrensis.</item>
+          </list>
+
+<pb ed="PL" n="806D-5"/> Pipminensis.
+
+
+<pb ed="PL" n="806D-6"/> Medalu.
+<item>[ <hi>Lege</hi> Acilas Aurocrorum] Acilius Aurocen.</item>
+<item>Gennadius Hacmonensis.</item>
+
+<pb ed="PL" n="806D-7"/> Aennensis.
+<item>Cyrinus [ <hi>Lege</hi> Pataron] Potaron.</item>
+<item> <emph>552</emph> Marcianus [ <hi>Lege</hi> Corallitanus] Caralitanus.</item>
+
+<pb ed="PL" n="806D-8"/> Cotoniensis.
+
+
+<pb ed="PL" n="806D-9"/> Coracesii.
+<item>Theodoritus Cirritanus.</item>
+<item>Johannes Germanitiae.</item>
+<item>Uranius Emissae.</item>
+<item>Damyanus [ <hi>Lege</hi> Sidonis] Ildonis.</item>
+
+<pb ed="PL" n="806C"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Joseph Eliopolitanus.</item>
+<item>Julianus [ <hi>Id est</hi> Rosiensis] Rosvensis.</item>
+          </list>
+
+<pb ed="PL" n="806D-10"/> Olympius Peneades.
+<item>Theodorus Claudiopolit.</item>
+<item>Tyrannus Germanicopolit.</item>
+<item>Paulus [ <hi>Lege</hi> Aradiensis] Radiensis.</item>
+<item>Rufinus [ <hi>Forte</hi> Samosaten.] Amorathion.</item>
+<item>Sabinianus [ <hi>Lege</hi> Perrhenut.] Pirrenus.</item>
+<item>Patricius Neocaesari.</item>
+<item>Philippus Adanae.</item>
+<item>Indimus Jeropolitan.</item>
+<item>Saba Palti.</item>
+<item>Theodorus [ <hi>Lege</hi> Tripolitanus] Pentapolit.</item>
+<item>Noes [ <hi>Lege</hi> Cepha castelli] Chefraenus.</item>
+
+<pb ed="PL" n="807A"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>[ <hi>Lege</hi> Zebenus Martyropolitanus] Zebenneus
+Marthiopolit.</item>
+          </list>
+
+<pb ed="PL" n="807B"/> Maragentus Enzitinensis
+
+
+<pb ed="PL" n="807C"/> Valens Laod. Foen.
+<item>Paternus corepiscopus.</item>
+<item>Eulogius Philadelfiae.</item>
+<item>Proculus Adraonensis.</item>
+<item>Theodosius Canotasenus.</item>
+<item>Hormisda Philippopolitanus.</item>
+<item>Joannis Flaviados.</item>
+<item>Evolcius [ <hi>Lege</hi> Zeugmatenus] Zeumatenus.</item>
+<item>Abramius Circensis</item>
+<item>Romulus [ <hi>Lege</hi> Chalcidensis] Alchidensis.</item>
+<item>Timotheus [ <hi>Lege</hi> Balaneensis] Balensis.</item>
+<item>Eusebius [ <hi>Lege</hi> Seleucobeli] Eleucobilo.</item>
+
+<pb ed="PL" n="807Bsq"/>
+<list>
+<item>Paulus [ <hi>Lege</hi> Mariamnensis] Mariansis.</item>
+<item>Euthycianus Epiphaniensis.</item>
+<item>Marcus Aretusae.</item>
+<item>Johannes [ <hi>Lege</hi> Carrhensis] Carroniensis.</item>
+<item>Bassianus corepiscopus.</item>
+          </list>
+        </p>
+<p>
+          <emph> <hi>Expliciunt canon. Calcidonensis.</hi> </emph>
+</p>
+</div>
+
+<div type="textpart" n="55">
+        <head> <emph>553</emph> INCIPIUNT TITULI <hi>Canonum Constantinopolitanorum.</hi> </head>
+<div type="textpart" n="1">
+          <head>I.</head>
+          <p>
+ <hi>Ut permaneant quae in Nicia sunt legitime, et immobiliter
+constituta.</hi> </p>
+        </div>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ <hi>De anathemate Arianorum, Eunomianorum, Machedonianorum,
+<pb ed="PL" n="808A"/>
+Sabellii, Photini, Marcellini, et
+Apollinaris.</hi> </p>
+        </div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ <hi>De singulis parrociis ordinandis et de primatu 
+ episcoporum metropolitanorum.</hi> </p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ <hi>De Maximi indisposita ordinatione.
+De primatu Ecclesiae Constantinopolitanae.</hi> 
+</p>
+          <p>
+            <emph>Expliciunt.</emph>
+</p>
+</div>
+      </div>
+
+<div type="textpart" n="56">
+        <head>INCIPIUNT CANONES.</head>
+<p> Hi canones expositi sunt ab episcopis CL [ <hi>Lege</hi> 
+congregatis] congregati in unum Constantinopoli,
+quando ordinatus est beatus Nectarius episcopus,
+consulatu piissimi, atque amatoris Christi imperatoris
+nostri Fl. Marciani Aug. III kalend. Novembres
+per gratiam Dei, et constitutione piissimorum, et fidelium
+imperatorum una cum sancta synodo, <emph>554</emph> 
+<pb ed="PL" n="808B"/>
+in basilica sanctae et victricis martyris Euphemiae
+conjubante eos precibus suis. Sancta synodus dixit.
+
+        </p>
+        <div type="textpart" n="1">
+            <head>I.</head>
+          <p>
+ Non transgredi fidem sanctorum Patrum
+318, qui in Nicaea Bithyniae convenerunt: sed permanere
+eam firmam, et dominam censemus.</p>
+        </div>
+<p>
+          <emph> <hi>Anathema esse omnem haeresem.</hi> </emph>
+</p>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ Id est Eunomianorum similium Arrianorum,
+ Eudoxianorum, et Semiarrianorum Spiritui sancto
+[ <hi>Lege</hi> adversorum] adversi et Sabellii, et Marcellianorum,
+et [ <hi>Lege</hi> Apollinariorum] Apollianorum.
+</p>
+          <p>
+            <emph> <hi>Quae debeantur Aegypto, Antiociae, et Constantinopoli.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ Ut extra terminos non ingredere alienos,
+<pb ed="PL" n="809A"/>
+neque confusionem facere Ecclesiis; sed secundum
+canones observare.
+</p>
+          <p>Ut Alexandrinum quidem episcopum, quae in Aegypto
+sunt, gubernare, servatis quae in Nicaenis canonibus
+primatus Anthiocenae Ecclesiae: et Asiae
+gubernationis <emph>555</emph> episcopi, quae per Asiam sunt,
+parrocias solum gubernare: qui vero sunt Ponto,
+Ponticae tantum; qui sunt Traciae, Traciarum solum.</p>
+<p>Non vocatos autem episcopos super parrociam alienam
+non debere ingredi ad ordinandum, aut pro aliquibus
+aliis gubernationibus ecclesiasticis, servato
+quod scriptum est de parrociis canone et constitutum,
+et ut per singulas provincias, provinciae synodus gubernet,
+secundum ea quae in Nicia constituta sunt.</p>
+<p>Quae autem in barbaricis gentibus sunt Ecclesiae
+<pb ed="PL" n="809B"/>
+Dei, ita gubernari oportet, secundum quod obtinuit a
+Patribus consuetudo. Constantinopolitanum autem
+episcopum habere primatum honoris post Romanum
+episcopum, pro quod eam esse censemus juniorem
+Romam.</p>
+<p>
+            <emph> <hi>De Maximo Cynico, et adversum ejus iniquitates, et
+delubra ejus, quae Constantinopolim facta sunt.</hi> </emph>
+</p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ In omnibus placuit, ut neque Maximum episcopum
+fuisse, aut esse, neque ipsos qui ab eo ordinati
+sunt in quocunque gradu clericorum, vel quaelibet
+facta sunt, infirmata esse censemus.
+</p>
+          <p>
+            <emph> <hi>De primatu Ecclesiae Constantinopolitanae.</hi> </emph>
+          </p>
+<p>Sancta synodus dixit. Ubique sanctorum Patrum
+terminis subjacentes, et quem nunc legimus canonem
+<pb ed="PL" n="809C"/>
+CL reverentissimorum episcoporum, qui congregati
+sunt in hanc regiam civitatem, cognoscentes,
+haec censuimus de primatu sanctae Ecclesiae Constantinopolitanae
+civitatis junioris Romae, quia [ <hi>Lege</hi> 
+sedi] sedis magnae Romae, pro eo quod regnaret, sancti
+Patres statuerunt [ <hi>Dele</hi> ei] ei primatum; ita nunc
+et nos in hoc constitutum firmantes venerabiles CL,
+primatum reddimus <emph>556</emph> juniori Romae, rationabiliter
+judicantes, ut quae regno et senatu honorificatur
+civitas, obtineat et firmitatem primatus secundum
+<pb ed="PL" n="810A"/>
+magnam Romam, et in ecclesiasticis causis magnificam
+eam esse, sicut et Romam, et secundam post
+eam esse censemus.</p>
+<p>Et ut Ponticam, et Asiam, et Traciam gubernationem
+metropolitani habeant. Etiam qui in barbaricis
+sunt episcopi, a sede suprascribta parrocias eis ordinentur.
+Et ut [ <hi>Lege</hi> singuli metropolitani per memoratas]
+singulum metropolitanum memoratas parrocias
+cum provinciarum episcopis ordinent episcopum,
+sicut divini canones censuerunt.</p>
+<p>Manus impositionem autem, sicut superius dictum
+est, a metropolitanis episcopis fieri debere; electionem
+autem facere secundum consuetudinem, ad eos
+referre oportet.</p>
+<p>
+            <emph>Et subscripserunt.</emph>
+          </p>
+<p>
+            <pb ed="PL" n="810B"/>Nectarius Constantinopolitanus episcopus statui et
+subscripsi.</p>
+<p> Paschasinus episcopus legatus sanctae Ecclesiae
+Rom. statui et subscripsi.</p>
+<p> Lucentinus presbyter legatus Ecclesiae Rom.
+subscripsi.</p>
+<p>Bonifacius presbyter legatus Ecclesiae suprascriptae
+SS. subscripsi. Et caeteri subscripserunt.</p>
+</div>
+      </div>
+
+<div type="textpart" n="57">
+        <head> <hi>Aegypti.</hi> </head>
+<list>
+<item>Timotheus Alexandrinus.</item>
+<item>Dorotheus Oxyrinco.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="58">
+        <head> <hi>Palaestini.</hi> </head>
+        <p>
+<list>
+<item>Cyrillus Hierosolymitanus.</item>
+<item>Gelasius Caesariensis.</item>
+<item>Macer [ <hi>Lege</hi> Hiericuntis] Hierocontis.</item>
+        </list>
+
+<pb ed="PL" n="810C"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item> <emph>557</emph> Dionysius Diospolitanus.</item>
+<item>Priscianus Nicopolitanus.</item>
+<item>Saturninus Sebastenus.</item>
+        </list>
+
+<pb ed="PL" n="810D"/> Rufus Scythopolitanus.
+<item>Auxentius Ascalonis.</item>
+<item>Aelianus Jamnensis.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="59">
+        <head> <hi>Phoenices.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Zenon Tyri.</item>
+<item>Paulus Sidonis.</item>
+        </list>
+
+<pb ed="PL" n="810Dsq"/> Nestatius Ptolomaidae.
+
+
+<pb ed="PL" n="811A"/>
+<list>
+<item>Alexander Archis.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Philippus Damascenus.</item>
+        </list>
+
+<pb ed="PL" n="811C"/> Bracchus Paneadensis
+<item>Timotheus [ <hi>Lege</hi> Berytensis] Brittamensis.</item>
+
+<pb ed="PL" n="811C-2"/> Basilides Bybli.
+<item>Mucimus Aradi.</item>
+
+<pb ed="PL" n="811C-3"/> per Theodo.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="60">
+        <head> <hi>Syriae Coeles.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>[ <hi>Lege</hi> Meletius] Mellitus Antiociae.</item>
+<item>Pelagius Laodicensis.</item>
+<item>Acacius Beraeae.</item>
+<item>Johannes Apamenus.</item>
+        </list>
+
+<pb ed="PL" n="811D"/> Bizas Seleuciae.
+<item>Eusebius Epiphaniae.</item>
+<item>Marcianus Seleucobili.</item>
+<item>Patrophilus Larissenus.</item>
+
+<pb ed="PL" n="811B"/>
+<list>
+<item>Seberus Palti.</item>
+<item>Flavianus et Helpidius presbyteri Antiocaeni.</item>
+<item>Eusebius Chalcidis.</item>
+<item>Domnus Gabalae.</item>
+<item>Basilius Rafaneu.</item>
+        </list>
+
+</p>
+      </div>
+
+<div type="textpart" n="61">
+        <head> <hi>Arabiae.</hi> </head>
+        <p>
+<list>
+<item>Uranius.</item>
+</list>
+<list>
+<item> Asapius et Balapus Boetrum.</item>
+<item>Helpidius Dionisiadis.</item>
+        </list>
+
+<pb ed="PL" n="811D-2"/> Adarensis.
+<item>Cilum Constantines.</item>
+<item>Severus [ <hi>Lege</hi> Neapoleos] Nespoleos.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="62">
+        <head> <emph>558</emph> <hi>Osroenis.</hi> </head>
+        <p>
+<list>
+<item>Habramius.</item>
+</list>
+<list>
+<item> Eulalius Edissae.</item>
+<item>Vitus Carru.</item>
+        </list>
+
+<pb ed="PL" n="811D-3"/> Batumum.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="63">
+        <head> <hi>Mesopotamiae.</hi> </head>
+        <p>
+
+<pb ed="PL" n="811C-4"/>
+<list>
+<item>Jobinus.</item>
+</list>
+<list>
+<item>Batenus.</item>
+</list>
+<list>
+<item>Maras Amidis.</item>
+        </list>
+
+<pb ed="PL" n="811D-4"/> Constantines.
+
+
+<pb ed="PL" n="811D-5"/> Etmarias.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="64">
+        <head> <hi>Augustae Eufratesiae.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Teodotus Hierapoleos.</item>
+<item>Antiochus [ <hi>Lege</hi> Samosatae] Samastheos.</item>
+<item>Isidorus Cyro.</item>
+<item>Jovinus [ <hi>Lege</hi> Perrhensis] Perriensis.</item>
+        </list>
+
+<pb ed="PL" n="812C"/> Maris Lolliensis.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="65">
+        <head> <hi>Ciliciae.</hi> </head>
+        <p>
+
+<pb ed="PL" n="812A"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Diodorus Tharso.</item>
+<item>Cyriacus Adanu.</item>
+<item>Ysicius Epiphaniae.</item>
+<item>Germanus Corici.</item>
+        </list>
+
+<pb ed="PL" n="812C-2"/> Aerius Zephiriensis.
+
+
+<pb ed="PL" n="812C-3"/> Filomusus Pompeiopolitanus.
+<item>Olympius [ <hi>Lege</hi> Mopsuestias] Monsiestias.</item>
+<item>Theophilus Alexandriae per Alipium presbyterum.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="66">
+        <head> <hi>Cappadociae.</hi> </head>
+<list>
+<item>Helladius [ <hi>Lege</hi> Caesarias] Carias.</item>
+<item>Gregorius [ <hi>Lege</hi> Nyssenus] Nisius.</item>
+<item>Aetherius Tiano.</item>
+<item>Bosphorius Coloniae.</item>
+        </list>
+
+<pb ed="PL" n="812B"/>
+<list>
+<item>Olympius Parnasi.</item>
+<item>Gregorius Nazancenus.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="67">
+        <head> <hi>Isauriae.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Musonius.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Sympesius Seleuciae.</item>
+<item>Montanus Claudiopol. per <emph>559</emph> Paulimpium
+presbyterum.</item>
+<item>Filotheus Hierapolitanus.</item>
+        </list>
+
+<pb ed="PL" n="812D"/> Pistus Philadelphiae.
+
+
+<pb ed="PL" n="812D-2"/> Celenderum.
+<item>Marinus Dalisandi.</item>
+<item>Theodosius Antiociae.</item>
+<item>Artemius Titiopolitanus.</item>
+
+<pb ed="PL" n="812D-3"/> Neu Selinuntos.
+<item>Montanus Neocaesariae.</item>
+<item>Eusebius Olbis.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="68">
+        <head> <hi>Cypri.</hi> </head>
+        <p>
+
+<pb ed="PL" n="812C-4"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Julius Paphu.</item>
+        </list>
+
+<pb ed="PL" n="812D-4"/> Theopropus Trimitountus.
+<item>Ticon [ <hi>Lege</hi> Tamassanus] Tamastanus.</item>
+
+<pb ed="PL" n="812D-5"/> Nemius Cethius.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="69">
+        <head> <hi>Pamphyliae</hi> </head>
+        <p>
+<list>
+<item>Longinus.</item>
+</list>
+<list>
+<item>Gajus.</item>
+</list>
+<list>
+<item>Troilus Aegeon.</item>
+        </list>
+
+<pb ed="PL" n="812D-6"/> Libris.
+
+
+<pb ed="PL" n="812D-7"/> Colibarsu.
+<item>Theodulus Coracisii.</item>
+
+<pb ed="PL" n="813A"/>
+<list>
+<item>Theodulus.</item>
+</list>
+<list>
+<item>Isicius Cotenu.</item>
+<item>Tuisianus Casso.</item>
+<item>Midos [ <hi>Lege</hi> Panemutichi] Panentu.</item>
+<item>Heraclides Thicusitanus.</item>
+        </list>
+
+<pb ed="PL" n="813C"/> Sialitanus.
+<item>Pammenius [ <hi>Lege</hi> Ariasso] Ariasto.</item>
+
+</p>
+      </div>
+
+<div type="textpart" n="70">
+        <head> <hi>Lycaoniae.</hi> </head>
+        <p>
+<list>
+<item>Theodosius.</item>
+</list>
+<list>
+<item>Leontius.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Cyrillus.</item>
+</list>
+<list>
+<item>Amphilochius Iconii.</item>
+        </list>
+
+<pb ed="PL" n="813C-2"/> Eumanadi.
+<item> <emph>560</emph> Aristophanes [ <hi>Lege</hi> Sabatrae] Supatru.</item>
+<item>Paulus Listro.</item>
+
+<pb ed="PL" n="813C-3"/> Ininius Corinun.
+
+
+<pb ed="PL" n="813C-4"/> Darius Mistiae.
+
+
+<pb ed="PL" n="813D"/> Pertun.
+
+
+<pb ed="PL" n="813D-2"/> Idisenus.
+
+
+<pb ed="PL" n="813B"/>
+<list>
+<item>Severus.</item>
+</list>
+<list>
+<item>Illyrius.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item> Eustracius Cannuensis.</item>
+        </list>
+
+<pb ed="PL" n="813D-3"/> Dafenes Deruis.
+<item>Eugenius [ <hi>Forte</hi> Pasalonensis] Posadum.</item>
+
+<pb ed="PL" n="813D-4"/> Isauron.
+
+
+<pb ed="PL" n="813D-5"/> Ambladum.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="71">
+        <head> <hi>Pisidiae.</hi> </head>
+        <p>
+<list>
+<item>Patricius.</item>
+</list>
+<list>
+<item>Calenicus.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Attalus.</item>
+</list>
+<list>
+<item>Optimus Anthiociae.</item>
+<item>Theumistius Hadrianapolit.</item>
+        </list>
+
+<pb ed="PL" n="813D-6"/> Postadun.
+<item>Amantius [ <hi>Forte</hi> Odadun <hi>ab Odada</hi> ] Adadun.</item>
+<item>Faustus Limenun.</item>
+
+<pb ed="PL" n="813D-7"/> Johannes Salagessitanus.
+
+
+<pb ed="PL" n="814C"/> Thymadun.
+<item>Eustathius metropolitanus.</item>
+
+<pb ed="PL" n="814C-2"/> Parlaxit.
+
+
+<pb ed="PL" n="813C-5"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Lucius [ <hi>Lege</hi> Neapoleos] Narpoleos.</item>
+        </list>
+
+<pb ed="PL" n="814C-3"/> Lollianus Sozopoltit per Simplicium presbyterum.
+
+
+<pb ed="PL" n="814C-4"/> Tyrannus presbyter Amuranus.
+
+
+<pb ed="PL" n="814C-5"/> Auxanius presbyter Apamensis.
+
+
+<pb ed="PL" n="814A"/>
+<list>
+<item>Theosebius.</item>
+</list>
+<list>
+<item> Helladius presbyter Cunamen.</item>
+        </list>
+
+<pb ed="PL" n="814C-6"/> Philominas per Bassum presbyterum.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="72">
+        <head> <emph>561</emph> <hi>Lyciae.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Macedo.</item>
+</list>
+<list>
+<item>Patricius.</item>
+</list>
+<list>
+<item> Tatianus Meronensis.</item>
+<item>Pionius Comatis.</item>
+<item>Eudimus Pataronensis.</item>
+        </list>
+
+<pb ed="PL" n="814D"/> Inomandum.
+<item>Lupicinus Lymerun.</item>
+
+<pb ed="PL" n="814D-2"/> Scindun.
+<item>Romanus [ <hi>Lege</hi> Phaselidum <hi>a Phaseli</hi> ] Pasilidun.</item>
+<item>Hermeus [ <hi>Lege</hi> Bubonensis] Bubuteun.</item>
+
+<pb ed="PL" n="814D-3"/> Thantianus Araxitanus.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="73">
+        <head> <hi>Phrygiae Salutaris.</hi> </head>
+<list>
+<item>
+<pb ed="PL" n="814B"/>Vitus [ <hi>Lege</hi> Primnesiae] Primisiae.</item>
+<item>Eusanius Eucarpiae.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="74">
+        <head> <hi>Phrygiae Pacantianae.</hi> </head>
+<list>
+<item>Nectarius Appias.</item>
+<item>Theodorus Eumeniae per Profuturum presbyterum.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="75">
+        <head> <hi>Cariae.</hi> </head>
+<list>
+<item> Hecdicius Afrodisiadae.</item>
+<item>Leontius [ <hi>Lege</hi> Cibyrae] Cimirun.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="76">
+        <head> <hi>Bithyniae.</hi> </head>
+<list>
+<item>Eufrasius Nicomediae.</item>
+<item>Dorotheus Nicaeae.</item>
+<item>Olympius Neocaesariae.</item>
+<item>Theodolus Calcidonensis.</item>
+<item>Eustatius Prusenus.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="77">
+        <head> <emph>562</emph> <hi>Ponti Amasiae.</hi> </head>
+
+<pb ed="PL" n="814C-7"/>
+<list>
+<item>Pansopius [ <hi>Lege</hi> Berorum] Hibero.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="78">
+        <head> <hi>Mysiae.</hi> </head>
+<list>
+<item>Martyrius [ <hi>Lege</hi> Marcianopolitanus] Marciopolitanus.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="79">
+        <head> <hi>Scythiae.</hi> </head>
+        <p>
+
+<pb ed="PL" n="815A"/>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Terentius Tomeun.</item>
+<item>Aetherius Cersonissi.</item>
+        </list>
+
+<pb ed="PL" n="815B"/> Sebastenus Anchialis.
+
+
+</p>
+      </div>
+
+<div type="textpart" n="80">
+        <head> <hi>Spaniae.</hi> </head>
+<list>
+<item>Agrius Ymimontu.</item>
+        </list>
+
+</div>
+
+<div type="textpart" n="81">
+        <head> <hi>Ponti Polemoniaci.</hi> </head>
+        <p>
+<list>
+<item>.</item>
+</list>
+<list>
+<item>Atarbius per Cyrillum lectorem.</item>
+        </list>
+
+<pb ed="PL" n="815Bsq"/> <hi>Expliciunt canones concilii</hi> 
+<item> <hi>Constantinopolitanorum.</hi> </item>
+
+</p>
+      </div>
+
+<div type="textpart" n="82">
+        <head> <emph>563</emph> INCIPIT PRAEFATIO.</head>
+<p> Placitum est in concilio habito, in quo credimus
+posse placere omnibus catholicis, ut a Synodo accepto
+recedi omnino non debere, quod in conlatione
+<pb ed="PL" n="816A"/>
+aput omnes integrum recognovimus, nec a fide non
+recessuros, quae per prophetas a Domino Deo Patre
+per Christum Dominum docente Spiritu sancto in
+Evangelio, et apostolis omnibus suscepimus per
+traditionem <emph>564</emph> Patrum, secundum traditionem
+apostolorum, quae aput Niciam tractata sunt contra
+haereses, quae eo tempore surrexerunt praepositum
+est nunc usque permanet. Quibus a nobis omnibus
+nec addendum aliquid credimus, nec minuere posse
+manifestum est. Placuit ergo nihil fieri novum: substantia,
+quod Graeci dicunt usiam, nomen quidem in
+multis sanctis Scribturis insinuatum mentibus nostris
+obtinere sui debere firmitatem. Quam rem
+cum suo nomine Ecclesia catholica cum doctrina
+deifica semper confiteri et profiteri consuevit.
+</p>
+</div>
+</div></body></text></TEI>

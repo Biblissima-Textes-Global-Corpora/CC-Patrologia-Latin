@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Decretum</title>
+      <author><persName>Deusdedit papa</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Deusdedit papa</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">80</biblScope>
+        <biblScope unit="column" from="362D" to="364"/>
+        <idno type="mlat-text">8137</idno>
+        <idno type="mlat-source">DeuPap.Decret9</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1293/3134/8137"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>
+<pb ed="PL" n="362D"/> <hi>Deusdedit Romanus pontifex decreto suo instituit,
+dicens:</hi> </head>
+<p>Quia sancta Romana Ecclesia, cui, Deo auctore
+praesidemus, plurimas patitur violentias, pontifice
+<pb ed="PL" n="363"/>
+obeunte, quae ob haec inferuntur, quod absque imperatoris
+notitia et suorum legatorum praesentia pontificis
+fit consecratio, nec canonico ritu et consuetudine
+ab imperatore directi sunt nuntii, qui violentiam
+et scandala in ejus consecratione non permittant
+fieri, volumus ut id deinceps obdicetur ( <hi>sic</hi> ), et
+cum praestituendus est pontifex, convenientibus episcopis
+et univero clero, eligatur, expetente senatu et
+<pb ed="PL" n="364"/>
+populo eum qui ordinandus est, sic in conspectu
+omnium celeberrime electus, praesentibus legatis imperialibus
+consecretur, nullusque sine sui periculo
+juramenta aut promissiones aliquas nova adinventione
+audeat extorquere, nisi quae antiqua exigit
+consuetudo, ne Ecclesia scandalizetur, aut imperatoris
+honorificentia minuatur.
+</p>
+</div>
+</div></body></text></TEI>

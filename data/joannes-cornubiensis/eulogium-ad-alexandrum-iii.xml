@@ -1,0 +1,2817 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Eulogium ad Alexandrum III</title>
+      <author><persName>Joannes Cornubiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Joannes Cornubiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">199</biblScope>
+        <biblScope unit="column" from="1043" to="1086B"/>
+        <idno type="mlat-text">11579</idno>
+        <idno type="mlat-source">JoaCor.EuAdAlI</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2359/6531/11579"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="front">
+<head>ADMONITIO PRAEVIA.</head>
+<p> <hi>Saeculo duodecimo inter doctores scholasticos plurimae agitari coeperunt quaestiones, quae cum subtilitatis
+et curiositatis plus haberent quam veritatis, non paucos in errorem inducere, sed et praecipuae Christianae
+religionis fundamenta convellere poterant. Harum praecipui propagatores fuere Petrus Abaelardus et Gilbertus
+Porretanus Pictavorum episcopus, quorum ille in concilio Suessionensi primum, deinde in Senonensi,
+<pb ed="PL" n="1043"/>
+alter in Remensi, agente praesertim S. Bernardo, debitam suis erroribus censuram pertulere. Ab
+hoc naevo non immunis fuit Petrus Lombardus, qui postea fuit Parisiensis episcopus, magistrorum sua
+aetate facile princeps, unde et</hi> Magistri <hi>titulum hactenus retinuit; nam inter varios quos in academia Parisiensi
+legens docuerat errores, Christum, secundum quod homo, non esse aliquid, Verbumque divinum
+corpori et animae humanae ita unitum fuisse, non secus ac si indumento vestitum fuisset, praedicare non
+reformidavit, Ecclesiae de personali Verbi cum natura humana unione fidem perverso hoc dogmate evertens.
+Hanc doctrinam ex lectione librorum Petri Abaelardi, qua plurimum delectabatur, hauserat, eaque
+postmodum innumeros prope imbuit, seu potius infecit: tametsi illam ut propriam sententiam nunquam docuerit,
+sed veluti opinionem quae in scholis proponi, ac disputando discuti poterat. Verum istius opinionis
+tot ac tantos patronos habuit, ut ad eam dissipandam concilia episcoporum congregari necesse fuerit. Hujusmodi
+fuit Turonense ab Alexandro papa III, anno 1163, convocatum, cui utriusque Gallicanae et
+Anglicanae Ecclesiae episcopi perplures interfuere, sed et idem summus pontifex datis litteris ad Guillemum
+Senonensem postea Remensem archiepiscopum, eamdem doctrinam proscripsit, jussit auctoritate apostolica
+convocari magistros Parisienses coram suffraganeis, quatenus interdicerent ne quis deinceps doceret</hi> 
+Christum non esse aliquid secundum quod homo; quia sicut verus est Deus, ita et verus est homo ex
+anima rationali et humana carne subsistens. <hi>Alexandri epistola ad annum 1179 a Matthaeo Paride relata
+est hujusmodi:</hi> Cum in nostra olim esses praesentia constitutus, tibi viva voce injunximus, ut suffraganeis
+tuis Parisiis tibi adscitis, abrogationem pravae doctrinae Petri quondam Parisiensis episcopi,
+qua dicitur, <hi>quod Christus secundum quod est homo, non est aliquid,</hi> omnino intenderes, et efficacem
+operam adhiberes. Inde siquidem est, quod fraternitati tuae per apostolica scripta mandamus, quatenus
+quod tibi cum praesens esses, praecipimus, suffraganeos tuos Parisios convoces, et una cum illis et aliis
+viris religiosis et prudentibus praescriptam doctrinam studeas penitus abrogare, et a magistris studentibus
+Christum, sicut perfectum Deum, sic et perfectum hominem ac verum hominem ex anima et corpore
+consistentem praecipias edoceri; universis firmiter et districte injungens, quod doctrinam illam
+de caetero nequaquam praesumant, sed ipsam penitus detestentur.</p>
+<p> <hi>Inter eos vero qui hujus doctrinae veneno infecti fuerant, Joannes Cornubiensis nonnisi aegre et post
+multos annos illud evomuit. Verum agnita tandem veritate, errorem non abjuravit modo et condemnavit:
+sed insuper egregium opus ad Alexandrum papam, ut illum impugnaret, conscripsit, quod Eulogii titulo
+insignivit. Quis autem fuerit iste Joannes non omnino constat, eum tamen fuisse virum eruditissimum ac
+in Patrum lectione, S. Augustini praesertim, versatum, ex hoc opusculo facile colligi potest, imo et doctoris
+laurea decoratum satis indicat</hi> Magistri <hi>titulus, quo in hujus libelli inscriptione donatur. Petri
+Lombardi discipulum se profitetur Mauricium qui post Petrum Parisiensis Ecclesiae thronum ascendit, in
+academia Parisiensi legentem non semel audiit ut et Robertum Melidensem. Scripsit autem post annum
+1175, cum jam Guillemus archiepiscopus, a sede Senonensi translatus esset ad Remensem.</hi> 
+</p>
+        </div>
+      <div type="textpart" n="2">
+<head>EULOGIUM M. JOANNIS CORNUBIENSIS.</head>
+
+<pb ed="PL" n="1043sq"/>
+<p>
+          <pb ed="PL" n="1043A"/>In Turonensi concilio quod dudum, convocatis
+plerisque omnibus tam Anglicanae quam Gallicanae
+praelatis Ecclesiae, auctoritate vestra celebratum est
+et praesentia illustratum, dogma quorumdam asserentium
+quod Christus non est aliquis homo, et
+quod Christus secundum quod homo non est quid,
+disputando ventilari coepit. Utra vero pars disputantium
+in pugna verborum praevaluerit, nescio,
+sed tam iniquam et fidei Christianae inimicam falsitatem
+in tali ac tanto Christi auditorio nullis,
+credo, fuisse veritatis aut victoriae titulis insignitam.
+Noluit tamen tam dives et copiosa mansuetudinis
+vestrae clementia assertionem illam statim canonica
+ferire censura, ne ejus auctores et defensores,
+qui forte non pertinacia, sed ignorantia deliquerant,
+<pb ed="PL" n="1043B"/>
+vel ipsa condemnatio pravitatis tantum
+involveret, vel perpetuam eis infamiae notam impingeret.
+Ex eadem vero mansuetudine vestra multo
+postmodum temporis sustentationis elapso, etiam
+quadam epistola decretali, quae super arrogationem
+pravae illius doctrinae ad venerabilem Guillelmum
+tunc Senonensem hodie Remensem archiepiscopum
+legitur directa, nequaquam exprimitur anathemate
+perculsos vel etiam percellendos esse, qui errorem
+illum tenere seu docere praesumerent. Quoniam
+itaque infiniti scholares hoc calice debriati et in
+furorem versi usque in hodiernum diem patientia
+<pb ed="PL" n="1044A"/>
+vestra contumaciter abutuntur, qui nequaquam misericordiae
+vestrae piam dispensationem laudant,
+sed impium dogma velut catholicum praedicant;
+fiat tandem illud Prosperi quod in decretis legitur:
+In eis, inquit, qui diu portati et salubriter objurgati
+corrigi noluerint, tanquam putridae corporis partes
+debent ferro excommunicationis abscidi, ne sicut
+caro morbis emortua, sed si abscissa non fuerit,
+salutem reliquae carnis putredinis suae contagione
+corrumpit; ita isti qui emendari contemnunt, et in
+suo morbo persistunt, alios exemplo suae perditionis
+inficiant. Unde et Calixtus papa: Justum
+est, ut qui divina contemnunt mandata, et
+inobedientes paternis existunt jussionibus, saevioribus
+corrigantur vindictis. Quatenus caeteri committere
+<pb ed="PL" n="1044B"/>
+talia caveant, et omnes gaudeant fraterna
+concordia, et cuncti sumant severitatis ac bonitatis
+exemplum. Item Pelagius papa: Apostolicae auctoritatis
+exemplo di dicimus errantium et in errorem
+mittentium spiritus tradendos esse Satanae, ut
+dediscant blasphemare. Item Hieronymus: Secandae
+sunt putridae carnes, et scabiosa a caulis ovis repellenda,
+ne tota domus massa, corpus et pecora
+ardeant, corrumpantur, putrescant, intereant.</p>
+<p>
+          <emph> <hi>Confessionis auctoris cum captatione benevola.</hi> </emph>
+        </p>
+<p>Hic est nimirum ecclesiasticae rigor pietatis, quo
+percutit ut sanet, destruit ut aedificet, evellit ut
+<pb ed="PL" n="1045A"/>
+plantet. Ne deserat, quaeso, pastor agnos, pater
+filios; et si contradicentium error corrigi non potest,
+vel sanae fidei professionem in me et similibus
+indefessam perire non sinat. Quod, si ego cum
+sim cinis et pulvis recte sentio, auctoritas vestra
+roboret infirmitatem meam, sicubi erro, ad se revocet
+simplitatem meam. Credo enim Christum esse
+aliquem hominem, et ipsum esse aliquid secundum
+humanitatem, et quod secundum divinitatem incorporea
+substantia est, secundum humanitatem
+corpoream esse substantiam; et secundum alteram
+naturam rem simplicem, secundum alteram vero
+rem compositam. Credo etiam quod ipse idem qui
+secundum deitatem increatus et infectus est, secundum
+humanitatem et creatus est, et factus est; et
+<pb ed="PL" n="1046A"/>
+qui secundum alteram naturam creator est, secundum
+alteram creatura est. Haec autem evidentissimis
+sanctorum testimoniis munita esse sequentia
+declarabunt. Sed ante haec omnia, quatenus
+singula repertu faciliora sint, praenotanda sunt ex
+more capitula. Mox etiam ut quae dicturi sumus
+lucidiora fiant, et praenotanda sunt ex more capitula.
+Mox etiam ut quae dicturi sumus lucidiora
+fiant, et firmius consistant, tres illas sententias,
+quas magister Petrus Lombardus scriptas reliquit,
+breviter proponendas arbitramur. Sic enim fiet ut
+quia omnia contraria juxta se posita magis apparent,
+ex collatione secundae et tertiae, veritas primae
+fortius vigeat et amplius enitescat.</p>
+</div>
+
+<div type="textpart" n="3">
+<head>CAPITULA TOTIUS LIBELLI.</head>
+
+<pb ed="PL" n="1045"/>
+<list>
+<item>CAP. I. <hi>Tres sententiae de homine assumpto cum explanationibus suis.</hi> </item>
+<item>CAP. II. <hi>Auctoritates sanctorum, quibus secunda et tertia roborari videntur.</hi> </item>
+<item>CAP. III. <hi>Auctoritates magistrorum pro illis duabus sententiis.</hi> </item>
+<item>CAP. IV. <hi>Auctoritates magistrorum contra illas duas sententias.</hi> </item>
+<item>CAP. V. <hi>Auctoritates sanctorum, quibus probatur quod Christus est aliquis homo.</hi> </item>
+<item>CAP. VI. <hi>Rationes quibus idem probatur.</hi> </item>
+<item>CAP. VII. <hi>Auctoritates quibus probatur quod Christus secundum quod homo est aliquid</hi> </item>
+<item>CAP. VIII. <hi>Rationes quibus probatur quod Christus essentialiter et substantialiter est homo.</hi> </item>
+<item>CAP. IX. <hi>Quae contra objici possunt dissolvuntur, Joannis Damasceni involucrum enodatur.</hi> </item>
+<item>CAP. X. <hi>Auctoritates quibus probatur quod Christus est aliud et aliud.</hi> </item>
+<item>CAP. XI. <hi>Auctoritates quae videntur esse contrariae.</hi> </item>
+<item>CAP. XII. <hi>Auctoritates quibus probatur quod Christus est animal et corpus.</hi> </item>
+<item>CAP. XIII. <hi>Auctoritates quod Christus est aliquid totum sive compositum.</hi> </item>
+<item>CAP. XIV. <hi>Rationes quibus id probatur.</hi> </item>
+<item>CAP. XV. <hi>Auctoritates quod Christus dicitur totum.</hi> </item>
+<item>CAP. XVI. <hi>Auctoritates quibus probatur quod Christus est factus et creatus et creatura.</hi> </item>
+<item>CAP. XVII. <hi>Auctoritates quae videntur esse contrariae et solutiones non inutiles, ubi inter alia quaeritur de
+illo toto utrum fuerit in triduo sepulturae, vel non fuerit.</hi> </item>
+<item>CAP. XVIII. <hi>Auctoritates quibus probatur quod Christus non semper fuit.</hi> </item>
+<item>CAP. XIX. <hi>Auctoritates quae videntur contrariae et competentes contrarietatis solutiones et repetitio praecedentium
+ad multa utilis.</hi> </item>
+<item> <hi>Conclusio ex praemissis, inferens quae in exordio proposita sunt.</hi> </item>
+    </list>
+      </div>
+
+<pb ed="PL" n="1045B"/>
+<div type="textpart" n="4">    
+<head>CAP. I. <hi>Tres sententiae de homine assumpto cum explanationibus horum verborum:</hi> Deus est homo, et homo est Deus, Deus factus est homo, et homo factus est Deus.</head>
+<div type="textpart" n="1">
+<head> <hi>Prima explanatio.</hi> </head>
+<p>Prima est illorum qui dicunt in ipsa Verbi incarnatione
+hominem quemdam ex anima rationali et
+humana carne constitutum, ex quibus duobus omnis
+verus homo constituitur; et ille homo coepit esse
+Deus, non quidem natura Dei, sed persona Verbi,
+et Deus coepit esse homo ille. Concedunt etiam
+hominem illum assumptum esse a Verbo et tantum
+esse Verbum. Et ea ratione tradunt dictum esse,
+Deum factum esse hominem vel esse hominem,
+quia Deus factus est vel coepit esse Deus, non tamen
+<pb ed="PL" n="1045C"/>
+ex migratione naturae in natura, sed utriusque
+naturae servata proprietate factum est, ut Deus esset
+illa substantia, et illa substantia esset Deus, unde
+vere dicitur: Deus factus est homo, et homo factus
+est Deus, et Filius Dei Filius hominis, et e converso.</p>
+</div>
+
+<div type="textpart" n="2">
+<head> <hi>Secunda explanatio.</hi> </head>
+
+<pb ed="PL" n="1046B"/>
+<p>Secunda vero illorum est, qui dicunt hominem
+illum non ex anima rationali et carne tantum, sed
+ex humana et divina natura, vel ex tribus substantiis,
+divinitate, carne et anima constare. Hinc
+Christum fatentur et unam tantummodo personam
+ante incarnationem, verum non solummodo simplicem,
+sed per incarnationem factam compositam
+ex divinitate et humanitate; nec est ideo alia persona
+quam prius, sed cum prius esset Dei tantum
+persona, in incarnatione facta est hominis persona,
+ut non duae essent personae, sed in una persona
+esset Dei et hominis. Persona ergo quae prius erat
+simplex et in una tantum natura existens, in duabus
+et ex duabus subsistit naturis, quia coepit esse
+<pb ed="PL" n="1046C"/>
+quaedam substantia ex anima rationali et humana
+carne subsistens, et illa substantia facta est persona
+quae tantum Deus erat. Facta est et verus homo
+subsistens non tantum ex anima et corpore, sed ex
+divinitate etiam. Nec tamen persona illa debet dici
+<pb ed="PL" n="1047A"/>
+facta persona hominis, sicut Verbum factum est,
+id est coepit esse Verbum humanum, non tamen
+factum est, vel coepit esse Verbum. Facta est igitur
+illa persona, ut quibusdam illorum placet, aliquis
+subsistens ex anima et carne; sed non est facta
+persona vel substantia, vel natura. Secundum istos
+cum dicitur Deus factus est homo, intelligitur coepisse
+esse subsistens ex duabus naturis et tribus
+substantiis; et e converso homo factus est Deus,
+quia subsistens in duabus naturis coepit esse Deus,
+vel post homo factus est Deus, et e converso dicitur;
+quia Deus assumpsit hominem, et homo assumptus
+est a Deo: unde Augustinus in libro <hi>De
+Trinitate:</hi> Talis fuit illa assumptio, quae hominem
+facit Deum, et Deum hominem.</p>
+</div>
+
+<div type="textpart" n="3">
+<head> <hi>Tertia sententia.</hi> </head>
+
+<pb ed="PL" n="1047B"/>
+<p>Tertia vero illorum est sententia, qui in incarnatione
+Verbi non solum personam ex naturis compositam
+negant, verum etiam hominem aliquem vel
+aliquam substantiam ibi ex anima et carne compositam
+vel factam diffidunt; sed sic illa duo, scilicet
+animam et carnem Verbi personae et naturae unitam
+esse aiunt, ut non ex illis duobus vel his tribus
+aliqua substantia vel persona fieret sive componeretur,
+sed illis duobus velut indumento illud Verbum
+Dei vestiretur, ut mortalium oculis congruenter
+appareret: Qui ideo dicitur factus verus homo,
+quia veritatem carnis et animae accepit: quae duo
+etiam in singularitatem vel unitatem suae personae
+<pb ed="PL" n="1047C"/>
+accepisse legitur, non quia illa duo vel aliqua res
+existens vel composita sit una persona cum Verbo,
+et sit Verbum, sed quia illis duobus accedentibus
+Verbo, non est personarum numerus auctus, ut
+fieret quaternitas in Trinitate, et quia ipsa persona
+Verbi quae erat prius sine indumento, assumptione
+indumenti non est divisa vel mutata, sed una et
+eadem immutata permansit; qui secundum habitum
+Deum hominem factum dicunt, accipiendo enim
+hominem, dicitur Deus esse verus homo, et propter
+assumentem hominem dicitur homo esse Deus.
+Nam si essentialiter, inquiunt illi, Deus esset homo,
+vel homo esse Deus intelligeretur; tunc si Deus
+hominem assumpsisset in sexu muliebri, etiam mulier
+essentialiter esset Deus, et e converso. At potuit
+<pb ed="PL" n="1047D"/>
+Deus assumpsisse hominem in sexu muliebri,
+potuit igitur Deus esse mulier et e converso. In hac
+igitur sententia sic dicitur factus homo, quia accepit
+hominem; et sic dicitur esse homo, quia hominem
+habet, vel quia est hominem habens; et
+homo factus est Deus, quia assumptus est a Deo;
+et homo est Deus, quia habens hominem est Deus.
+Cum ergo dicitur Deus est homo, vel habitus praedicatur,
+vel persona; sed quod humanata et quod
+persona humanata praedicetur, Cassiodorus ostendere
+videtur dicens:  « Factus est, ut ita dixerim,
+humanatus Deus, qui etiam in assumptione carnis
+Deus esse non desistit. » </p>
+</div>
+
+<div type="textpart" n="4">
+<head> <hi>Solutio.</hi> </head>
+<p>Illa autem istorum ratiocinatio: Nam si essentialiter
+<pb ed="PL" n="1048A"/>
+Deus esse homo vel homo esse Deus intelligeretur,
+etc., quid habeat falsitatis, quid etiam
+impietatis sequentia propalabunt. Falsitatem dixi,
+quia ex veris falsum concludit: impietatem addidi,
+quia piae fidei obstrepit, dum Christum cui solam
+hominis vestem donat, vera hominis essentia spoliare
+laborat. Nota etiam quod haec tertia sententia
+commune habet cum secunda, quia Christus non
+est aliqua substantia constans ex carne et anima,
+et quod Christus, secundum quod homo, non est
+aliquid. Hoc habet diversum, quod persona Christi
+non est ex duabus naturis sive tribus substantiis
+composita; unde primo inducendae sunt auctoritates
+utrique sententiae communes, ut solutionibus sive
+rationibus eisdem competenter subsecutis, eadem
+<pb ed="PL" n="1048B"/>
+falsitas utriusque reveletur. De illo vero de quo
+dissentiunt cum ad illam quaestionem ventum fuerit
+utrum Christus sit aliquod totum sive compositum
+suo loco disputabitur</p>
+</div>
+</div>
+<div type="textpart" n="5">
+<head>CAP. II.-- <hi>Auctoritates sanctorum quibus secunda et tertia sententia in eo quod conveniunt roborari videntur.</hi> </head>
+<div type="textpart" n="1">
+<p>Augustinus tractans illud verbum Apostoli: <hi>Habitu
+inventus ut homo <note>(Philip. II)</note></hi>, in libro LXXXIV <hi>Quaestionum,</hi> 
+ habitus in ea re dicitur, quae nobis ut
+habeatur accidit. « Verumtamen hoc interest, quia
+quaedam eorum quae accedunt ut habitum faciant,
+non mutantur, sed immutant ipsa inter se integra
+et inconcussa manentia, sicut sapientia accedens
+homini non ipsa mutatur, sed hominem mutat, quoniam
+<pb ed="PL" n="1048C"/>
+de stulto sapientem facit. Quaedam vero sic
+accedunt, ut mutent et mutentur, ut cibus qui amittens
+speciem suam in corpus vertitur, et nos cibo
+refecti atque ab exilitate atque languore in robur
+atque valentiam mutamur. Tertium genus est, cum
+ea quae accedunt nec mutant ea quibus accedunt,
+nec ab eis ipsa mutantur; sic annulus positus in
+digito, quod genus rarissime invenitur. Quartum
+genus est cum ea quae accedunt, non mutantur a
+sua natura, sed aliam speciem et formam accipiunt,
+ut est vestis quae dejecta atque deposita, non
+habet eam formam quam habet vel sumit induta.
+Induta enim membris accipit formam, quam non
+habebat exuta: quod genus congruit huic comparationi.
+<pb ed="PL" n="1048D"/>
+Dei enim Filius exinanivit seipsum formam
+servi accipiens, non suam formam mutans, sed nec
+conversus aut transmutatus in hominem, amissa
+stabilitate; sed <hi>in similitudinem hominum factus <note>(ibid.)</note></hi>,
+est ille susceptor, verum hominem suscipiendo,
+vel habitu inventus est ut homo, id est habendo
+hominem inventus est ut homo, non sibi,
+sed eis quibus in homine apparuit. Quod autem
+dicit ut homo, veritatem exprimit. Nomine ergo
+habitus satis significavit Apostolus qualiter dixit,
+in similitudinem hominum factus; quia non transfiguratione
+in hominem, sed habitu factus est, cum
+indutus est hominem, quem sibi uniens quodammodo
+atque conformans immortalitati aeternitatique
+sociaret. Non ergo oportet intelligi mutatum esse
+<pb ed="PL" n="1049A"/>
+Verbum susceptione hominis, sicut nec membra
+veste induta mutantur; quamvis illa susceptio ineffabiliter
+susceptum suscipienti copularet. » </p>
+<p>His verbis innuere videtur Augustinus Deum dici
+factum hominem secundum habitum; qui etiam ipsius
+incarnationis volens modum exprimere quaerentibus
+in quarto libro <hi>De Trinitate</hi> ait:  « Si quaeritur
+ipsa incarnatio quomodo facta sit, ipsum
+Verbum Dei dico carnem factum, id est hominem
+factum, non tamen in hoc quod factum est conversum
+atque mutatum, sed carne, ut carnalibus congruenter
+appareret indutum. Ita sane factum, ut
+ibi sit non tantum Verbum Dei et hominis caro,
+sed et rationalis hominis anima, atque hoc totum
+et Deus dicatur propter Deum, et homo propter
+<pb ed="PL" n="1049B"/>
+hominem; quod si difficile intelligitur, mens fide
+purgetur a peccatis abstinendo et bona operando.
+Difficilia enim sunt haec. Idem de fide ad Petrum:
+ « Dei Filius cum sit Deus aeternus et verus, pro
+nobis factus est homo verus et plenus. In eo verus,
+quia veram habet Deus ille humanam naturam. In
+eo vero plenus est, quia carnem humanam suscepit,
+et animam rationalem. »  Item:  « Non fuit aliud
+illa Dei summi exinanitio, nisi formae servilis, id
+est naturae humanae susceptio. Utraque ergo in
+Christo est forma, quia utraque natura et plena
+est in Christo substantia, divina scilicet et humana. » 
+Item in libro contra Maximinum:  « Cum
+esset per seipsum invisibilis, visibilis in homine
+apparuit quem de femina suscepit, de qua natus
+<pb ed="PL" n="1049C"/>
+est. »  Item in eodem:  « Nos Christum Deum verum
+hominem suscepisse credimus, et in ipso visibiliter
+invisibilem hominibus apparuisse, in ipso
+inter homines conversatum fuisse, in ipso ab hominibus
+humana pertulisse, in ipso homines docuisse. » 
+Hilarius quoque in libro <hi>De Trinitate</hi> ait:  « Quomodo
+Dei Filius natus ex Maria est, nisi quod
+Verbum caro est, scilicet quod Filius Dei, cum in
+forma Dei esset, formam servi accepit, unum tamen
+eumdem, non Dei defectione, sed hominis assumptione,
+profitemur et in forma Dei per naturam divinam,
+et in forma servi ex conceptione Spiritus
+sancti, secundum hominis habitum repertum fuisse.
+Non fuit habitus ille tamen hominis, sed ut hominis,
+<pb ed="PL" n="1049D"/>
+neque caro illa caro peccati, sed in similitudine
+carnis peccati. » 
+</p>
+</div>
+
+<div type="textpart" n="2">
+<head> <hi>De similitudine Christi cum verme.</hi> </head>
+<p>Hoc autem quod hic dicitur: <hi>Non hominis,</hi> ita accipiendum
+est <hi>non peccatoris,</hi> sicut ibi: <hi>Ego sum
+vermis et non homo <note>(Psal. XXI)</note></hi>. Vermis, quia sine
+virili semine natus de Virgine; et non homo, id est
+non peccator; unde etiam explanando dicitur neque
+caro illa caro peccati, sed in similitudinem carnis
+peccati <note>(Rom. VIII)</note>. Addant, si placet: <hi>In Idumaeam
+extendam calceamentum meum <note>(Psal. LIX)</note></hi>. Item:
+ « venit ad nos calceata divinitas. »  Item: <hi>Induebar
+cilicio <note>(Psal. XXXIV)</note></hi>.</p>
+<p>Hae et omnes auctoritates hujusmodi, ut asserunt,
+haec docent, quod Christus non sit aliquid
+<pb ed="PL" n="1050A"/>
+secundum quod homo, et quod assumens non sit
+aliquid quod assumptum est. Miror ante quod inter
+alia sanctorum testimonia quae pro illis praemissa
+sunt, penitus vel unum illud Augustini documentum
+totam falsitatem hanc penitus subvertere non intelligunt:
+ « Non ergo oportet intelligi mutatum esse
+Verbum susceptione hominis, sicut nec membra
+induta veste mutantur, quamvis illa susceptio ineffabiliter
+susceptum suscipienti copularet. » 
+</p>
+      </div>
+
+<div type="textpart" n="3">
+<head> <hi>De similitudine vestis.</hi> </head>
+<p>Si, quod de similitudine vestis dicitur, advertunt,
+cur ab eo quod de personali unione subditur faciem
+mentis avertunt? Quae est enim ista ineffabilis
+copulatio, nisi Dei assumentis et hominis assumpti
+personalis unio? quae unio nihil est, si homo non
+<pb ed="PL" n="1050B"/>
+est una persona cum Deo. Quod si homo factus est
+una persona cum Deo, quid factum est una persona
+cum Deo? Illud etiam Augustini,  « Difficilia sunt
+sunt haec, »  parum attendunt. Quae est enim haec
+difficultas intelligentiae, si nihil est aliud Deum
+esse hominem, quam habere humanae formae ac
+similitudis vestem? Et si hoc est Deum factum esse
+hominem, id est accepisse tantummodo hujusmodi
+indumentum, quid hic mirum, quid ineffabile dicendum?
+Nonne quaelibet persona, sive hominis sive
+angeli, quae suscepit indumentum, manet eadem
+persona quae prius erat. Hoc potius novum et mirum
+esset, si acceptio vel mutatio vestis personam
+mutaret. Quod, si diligentius quae scripta sunt de
+habitu hominis et hujusmodi aliis inspicere velint,
+<pb ed="PL" n="1050C"/>
+facile intelligent, nec per verba sanctorum, nec
+per explanationem verborum doceri, quod Christus
+secundum quod homo non sit aliquid, sed hoc potius
+quod divinitas in carne accepit. Est itaque
+Deus homo non modo vestimentaliter, sed essentialiter,
+quod in sequentibus suo loco demonstrabitur.
+Illud vero quod, velut firmissimo argumento probatum,
+putant, quod Deus non sit essentialiter homo
+potuit Deus assumpsisse hominem in sexu muliebri,
+potuit igitur mulier esse Deus et e converso; manifeste
+falsum est. Non enim si Deus potest aliquid
+facere, illud potest esse. Deus enim multa potest
+facere quae fieri non possunt, quia impossibilia
+sunt. Respondeant et ipsi an potuerit Deus humanam
+<pb ed="PL" n="1050D"/>
+naturam in sexu muliebri assumpsisse, quod
+negare non possunt, ergo ex eis concluditur quod
+potuit Deus esse mulier. Hi tamen secundum subtile
+illud judicium suum negare non debent, Deus
+potuit esse mulier; sed istud: Deus potuit esse
+aliqua mulier, sicut potuit esse homo, sed non
+potuit esse aliquis homo, magnorum etiam magistrorum
+nos mole premunt, quos laudare solent auctores.</p>
+</div>
+</div>
+
+<div type="textpart" n="6">
+<head>CAP. III. <hi>Auctoritates magistrorum qui pro illis facere videntur.</hi> </head>
+<div type="textpart" n="1">
+<p>Magister Gilbertus Porretanus, ut multi perbibent,
+ea docuit quae in secunda sententia praemissa
+sunt, scilicet quod Christus et sit et factus est persona
+composita ex duabus naturis, sive tribus substantiis;
+<pb ed="PL" n="1051A"/>
+et tamen non est factus aliqua persona,
+non factus aliqua substantia, non aliquid secundum
+quod homo. Sed quia super iis aliquod ejus scriptum
+non legi, et auditores sui etiam a se invicem
+dissentiunt, ad alios transeo, quorum scriptis falsitas
+eadem quam et ipse docuisse creditur, quod
+scilicet Christus secundum quod homo non sit aliquid,
+firmata et munita videtur.</p>
+<p>Magister Petrus Abaelardus in <hi>Theologia</hi> sua sic
+disserit:  « Quid est dicere Deum fieri hominem,
+nisi divinam substantiam quae spiritualis est, humanam
+quae corporea est, sibi unire in personam
+unam. Non enim quod spirituale est corporeum
+fieri potest, sed in illa unione personae Christi in
+qua simul divinitas Verbi et caro et anima conveniunt,
+<pb ed="PL" n="1051B"/>
+unaquaeque istarum substantiarum propriam
+retinet naturam, ut nulla illarum in aliam commutetur,
+ut nec caro, nec anima divinitas fiat, sicut
+nec caro unquam anima esse potest, quamvis in
+singulis hominibus una persona sit anima et caro. » 
+Et post pauca:  « Mutatio, inquit, in aliud esse non
+potest, nisi esse desinat quod prius erat. Spiritualis
+autem essentia nunc quoque sicut prius spiritualis
+permanet, nec corporea facta est. Cum igitur spiritus
+sit Deus, nec unquam quod spiritus est corporeum
+fiat, aut partes recipiat, quomodo proprie
+vel Verbum dicitur fieri caro, vel Deus homo? cum
+Verbum ipsum etiam nunc sit spiritus, quia est
+Deus, sicut et ante incarnationem fuerat. Homo
+<pb ed="PL" n="1051C"/>
+quippe corporea res est, et membris composita ac
+dissolubilis; Deus vero incorporea res est, nec
+partibus constat ut solvi possit. Deus igitur nec
+caro nec homo proprie dicendus est; alioquin et
+homo e converso Deus proprie dicendus esset unum
+aliquod creatum, vel quod non semper fuit concedi
+oporteret Deum esse, cum videlicet constet hominem
+creaturam esse atque initium habere. Absit
+autem ut aliquam rem Deum esse ponamus, quae
+non semper exstitit, aut non semper Deus fuerit!
+Hoc quippe est novum Deum recentemque confiteri.
+Sic igitur accipiendum est cum dicitur caro fieri
+vel esse homo, ut divina substantia humanaque in
+unam personam sociari intelligat. Alia quippe est
+substantia quae assumpta est, licet non sit alia persona.
+<pb ed="PL" n="1051D"/>
+Sicut enim in uno Deo tres sunt personae una
+substantia; ita e contrario in homine Christo duae
+substantiae sunt, sed in duabus substantiis vel naturis
+una persona. Non est autem Deus in aliud
+mutatus quam fuit, licet et aliud sibi in personalem
+unionem conjunxerit. Nam nec animae nostrae
+cum resumptis corporibus eis in unam personam
+sociabuntur, ideo aliud quam erant efficientur;
+quamvis corpus animando immutent, et de inanimato
+ad animationem promoveant, ut ex hoc potius
+corpus per animam, quam ipsam per corpus mutari
+dicendum sit. Corpus enim ex anima, non ipsa
+ex corpore in quemdam proficit statum, cum ipsa
+per se persistat immobilis. Multo minus igitur Deus
+homini unitus ob hoc aliud fieri dicendus est, cui
+<pb ed="PL" n="1052A"/>
+nihil conferre creatura potest; unde ab omni mutabilitate
+Deum penitus immunem profitemur. » 
+</p>
+      </div>
+
+<div type="textpart" n="2">
+<head> <hi>Quomodo sane haec possunt intelligi.</hi> </head>
+<p>Si quis autem disputationem istam diligentius
+inspiciat, reperiet illud primo loco improbari divinam
+substantiam factam esse humanam. Similiter
+de divina substantia dicit quod non possit fieri res
+composita, vel res corporea, vel aliqua creatura.
+Illud etiam quod ait:  « Absit quod aliquam rem
+Deum esse ponamus, quae non semper exstiterit, si
+Dei nomine non divina persona sed substantia intelligatur! » 
+sicut ipse ab initio quaestionis interpretatus
+fuit, nihil habet erroneum. Quod autem ante
+solutionem more disputantium vera et falsa permiscet,
+hoc lectorem perturbare non debet; quae
+<pb ed="PL" n="1052B"/>
+enim in ipsa solutione dicuntur, quae ibi incipit:
+ « Sic igitur accipiendum est, »  catholica sunt nobis,
+cum non contra nos faciunt usque ad illud:  « Multo
+minus igitur Deus homini unitus ob hoc aliud fieri
+dicendus est. »  Sed et illud etiam quod nobis adversari
+videtur, si de essentia intelligatur, nec
+ipsum est ideo nobis contrarium, vel forte aliud
+fieri intelligit ac si diceretur mutari; unde statim
+subdit:  « Ab omni mutabilitate Deum penitus immunem
+esse profitemur. »  Verum catholicum quemlibet
+movere potest quod ait:  « Cum ergo semper
+sit Deus, nec unquam quod spiritus est corporeum
+fiat, aut partes recipiat, quomodo proprie vel Verbum
+dicitur caro fieri, vel Deus homo, cum Verbum
+<pb ed="PL" n="1052C"/>
+etiam ipsum nunc sit spiritus, etc.? »  Videtur enim
+hoc sentire velle, quod Filius Dei non dicitur proprie,
+seu essentialiter homo, sed solo habitu; nisi
+quis dicat, quod non dicitur proprie Deus homo vel
+Verbum homo; quia plura nomina quibus de eo
+loquimur a creaturis ad Creatorem transumpta sunt.
+Sed non hic quaerebatur quid de eo proprie dicatur,
+vel non; sed quid hoc sit Deum fieri hominem.
+Hac etiam transumptionis ratione perspecta posset
+similiter dicere, quod nec Verbum proprie dicitur
+Verbum, nec Deus proprie dicitur Deus. Ecce si
+sana est magistri Petri Abaelardi doctrina, pravae
+assertioni patrocinari non praevalet; si prava est,
+catholicae professioni praejudicare non debet Quod
+vero a magistro Petro Abaelardo hanc opinionem
+<pb ed="PL" n="1052D"/>
+suam magister Petrus Lombardus accepit, eo magis
+suspicatus sum, quia librum illum frequenter prae
+manibus habebat, et forte minus diligenter singula
+perscrutans, ut, qui ex usu magis quam ex arte
+disputandi peritiam haberet, falli poterat. Opinionem
+suam dixi. Quod enim fuerit haec ejus opinio
+certum est. Quod vero non fuerit ejus assertio haec,
+ipse testatur in capitulo suo.</p>
+</div>
+
+<div type="textpart" n="3">
+<head> <hi>Unde praesumitur quod fuit assertio magistri Petri.</hi> </head>
+<p>Satis diligenter, juxta diversorum sententias,
+suprapositam, absque assertione et praejudicio,
+tractavimus quaestionem. Verumtamen nolumus in
+re tanta, tanquam ad cognoscendum difficili, putare
+lectorem istam sibi nostram sufficere debere disputationem;
+sed legat et alia melius forte considerata
+<pb ed="PL" n="1053A"/>
+atque tractata, et ea quae hic movere possunt, vigilantiore
+si potest mente discutiat; hoc firmiter
+tenens quod Deus hominem assumpsit, homo in
+Deum transivit, non naturae versibilitate, sed Dei
+dignatione, ut nec Deus mutaretur in humanam
+substantiam assumendo hominem, nec homo in
+divinam glorificatus in Deum; quae mutatio vel
+versibilitas naturae diminutionem et abolitionem
+substantiae facit.</p>
+</div>
+
+<div type="textpart" n="4">
+<head> <hi>Alia de eodem praesumptio.</hi> </head>
+<p>Praeterea, paulo antequam electus esset in episcopum
+Parisiensem, mihi et omnibus auditoribus
+suis, qui tunc aderant, protestatus est, quod haec
+non esset assertio sua, sed opinio sola quam a magistro
+<pb ed="PL" n="1053B"/>
+acceperat. Haec etiam verba subjecit:  « Nec
+unquam Deo volente, erit assertio mea, nisi quae
+fuerit fides catholica. »  Postea vero per quosdam
+homines loquaces magis, quam perspicaces, quae
+nec in cubiculis essent audienda, usque hodie praedicantur
+super tecta. Nunc igitur quia adversarii
+nostri de magistris gloriantur, et nos aliqua pro
+nobis magistrorum ducamus testimonia, ut fortissimis
+sanctorum cuneis etiam doctorum hujus temporis
+levior armatura praeludatur.</p>
+
+</div>
+</div>
+<div type="textpart" n="7">
+
+<head>CAP. IV. <hi>Auctoritates magistrorum contra illam sententiam.</hi> </head>
+<div type="textpart" n="1">
+<p>Magister Anselmus Cantuariensis in epistola ad
+Urbanum papam:  « Suscepit Deus hominem in
+<pb ed="PL" n="1053C"/>
+unitate personae, ut sint duae naturae, divina scilicet
+et humana, una persona. Dicunt quidam, quomodo
+dicimus in Christo non esse duas personas sicut
+duas naturas? Nam Deus et ante assumptionem
+hominis persona erat, nec postquam hominem assumpsit
+persona destitit esse; et homo assumptus
+persona est, quia omnis homo individuus persona
+esse cognoscitur. Quare est alia persona Dei quae
+fuit ante incarnationem, alia hominis assumpti?
+Sicut igitur Christus est Deus et homo: ita duae in
+illo videntur esse personae. Sed non ita est. Sicut
+enim in Deo una natura est, plures personae, et
+plures personae sunt una natura; ita in Christo una
+persona est plures naturae, et plures naturae sunt
+una persona. Non enim est alius Deus, alius homo
+<pb ed="PL" n="1053D"/>
+in Christo; quamvis aliud sit homo, aliud Deus.
+Sed idem ipse est Deus qui et homo. »  Et post
+pauca:  « In assumpto vero homine, vel in nomine
+Jesu, intelligitur cum natura, id est cum homine,
+collectio proprietatum quae est eadem assumpto homini
+et Verbo; unde eadem sunt persona. »  Ecce
+quod Christus est duae naturae sive substantiae, et
+quod aliud et aliud sunt, non alius et alius.</p>
+<p>Bernardus abbas Claraevallensis in libro <hi>De consideratione:</hi> 
+ « Decuit quippe familiarius similiusque
+cum hominis convenire constitutione, quod pro homine
+constitutum est sacramentum. Decuit et cum
+summa quae in Deo est et Deus est unitate congruere,
+<pb ed="PL" n="1054A"/>
+ut quomodo ibi tres personae essentia una,
+ita hic convenientissima quadam contrarietate tres
+essentiae sunt una persona.
+</p>
+      </div>
+
+<div type="textpart" n="2">
+<head> <hi>De tribus essentiis in Divinitate.</hi> </head>
+<p>Tres essentias dicit: Verbum, animam et carnem;
+et utique sicut intelligit divinitatem, ita in carne
+et in anima totum hominem intelligi voluit, Augustinum
+sequens, qui saepe pro toto homine carnem
+et animam ponere consuevit; magister Hugo de S.
+Victore:  « Verbum persona aeterna fuit, neque tunc
+persona esse coepit, quando animam et carnem in
+personam accepit; accepit animam et carnem, ut
+in se persona essent, non ut se personam faceret.
+Quia ergo caro et anima in eo persona esse acceperunt,
+<pb ed="PL" n="1054B"/>
+quando Verbi personae uniri coeperunt,
+semper quidem cum Verbo una et eadem persona
+permanserunt, quia nunquam postea a Verbo vel
+inter se divisa recesserunt. » </p>
+</div>
+
+<div type="textpart" n="3">
+<head> <hi>Quod per animam et carnem totum intelligit hominem.</hi> </head>
+<p>Hic nimirum per animam et carnem totum hominem
+intelligit, qui coepit esse illa persona, unde et
+post pauca subditur:  « Praeterea partes hominis duae
+sunt, quia in natura hominis duo sunt, scilicet
+anima et caro. Ubi haec duo sunt, totus homo est;
+ubi alterum horum, pars hominis est. Propter hoc
+igitur Verbum totum hominem assumpsit, quia totum
+quod hominis erat assumpsit, animam et carnem.
+<pb ed="PL" n="1054C"/>
+Si partes hominis Christi sint anima et caro,
+quomodo non est aliquod totum? et, si partes habet
+secundum humanitatem, qua ratione negari potest
+eum esse aliquid secundum humanitatem? Hae etiam
+partes anima et caro non possunt esse partes nisi
+alicujus substantiae, quare secundum humanitatem
+Christi est aliqua substantia. » </p>
+<p>Magister Achardus in libro suo <hi>De Trinitate.</hi> 
+ « In Christo duae naturae sunt quarum utraque persona
+dici potest per se; non tamen duae sunt personae,
+sed una in naturis duabus; in Deo assumente
+hominem, id est in Verbo ex ipsius natura: in homine
+assumpto et assumentis beneficio Verbi et
+gratia. » </p>
+<p>Item:  « Quamvis in Verbo assumente et homine
+<pb ed="PL" n="1054D"/>
+assumpto alterum sit ex altero, homo scilicet
+a Verbo, non tamen duas ibi esse personas,
+vel unam a seipsa consequens est; eo quod homo
+alterius naturae est a Verbo, secundum quam potest
+esse ab eo. Et ideo, propter pluralitatem naturarum
+jam non ibi exigitur pluralitas personarum. Si enim
+alterum non sit ab altero secundum personam alteram.
+Si vero ibi altera non esset natura, necessario,
+cum personalitatem ibi esse constet, et utramque
+personam dici per se, persona ibi esset altera,
+aut neutrum esset ab altero, aut persona una prius
+a se ipsa. » </p>
+</div>
+
+<div type="textpart" n="4">
+<head> <hi>Quid super his senserint magister Robertus Melidensis, et magister Mauricius.</hi> </head>
+
+<pb ed="PL" n="1055A"/>
+<p>Duos etiam venerabiles magistros, quos in theologia
+nihil haereticum docuisse certissimum est,
+Robertum scilicet Melidensem, et Mauricium hodie Parisiensem episcopum silentio praeterire
+non debeo. Eorum itaque super his disputationibus
+vel quaestionibus scripta non legi; sed multis eorum
+lectionibus et disputationibus interfui, in quibus
+et de homine assumpto et de aliis quibusdam
+magistri Petri Lombardi doctrinam falsitatis arguebant,
+ne dicam erroris. Mihi tamen non facile, nec
+cito potuerunt avellere quod diu tenueram, sed
+ex tunc meum coepit fluctuare judicium, usquequo
+per doctorum aliorum etiamque sanctorum testimonia
+<pb ed="PL" n="1055B"/>
+veritas ipsa de qua quaerebatur, velut per
+speculum et per aenigma, sese tandem intimaverit.</p>
+</div>
+
+<div type="textpart" n="5">
+<head> <hi>Assertio magistri Achardi.</hi> </head>
+<p>Haec disputatio magistri Achardi in principio sui
+asserit duas esse naturas in Christo, quarum utraque
+est persona et utique non alia quam Christus.
+Caetera vel modicam explanationem efflagitant, ut
+haec:  « Quarum utraque persona dici potest per se
+hoc modo, scilicet Verbum assumens est persona,
+homo assumptus est persona, unde videtur pluralitas
+esse personarum. In alio enim quolibet homine
+hae duae naturae, anima et caro, simul dicuntur
+unus homo, sive una persona, sed neutra per
+<pb ed="PL" n="1055C"/>
+se est homo vel persona, unde propter hujusmodi
+pluralitatem naturarum in quolibet homine nulla
+exigitur pluralitas personarum. In Christo vero
+secus est, quia sunt duae naturae quarum utraque
+est persona, unde videri posset quod sicut sunt duae
+naturae, ita etiam duae essent in eo personae, quod
+sic infringitur, nec tamen duae sunt personae, »  etc.
+Quod vero sequitur:  « In Verbo ex ipsius natura, » 
+etc., illi auctoritati innititur: Quod habet
+Filius Dei per naturam, hoc habet Filius hominis,
+per gratiam. Item:  « Quamvis in Verbo assumente,
+etc. »  Hic geminam expugnat falsitatem.
+Quia ergo Verbum assumens est persona, et homo
+assumptus est persona, et haec est a Verbo videtur,
+quod altera persona esset ab altera, vel eadem
+<pb ed="PL" n="1055D"/>
+a se ipsa. Sicut in Trinitate Pater est persona,
+Filius est persona, et Filius est a Patre, unde cum
+sint duae personae, altera est ab altera, et si una
+essent persona, eadem esset a se ipsa. Sed non
+est similis utrobique necessitas. In Christo enim
+sunt duae naturae, quarum altera est ab altera. In
+Patre et Filio eadem natura, sed personalitates
+una et altera. Et hoc est:  « Quamvis in Verbo assumente, » 
+etc. Quod ergo haec ejus disputatio ita intelligenda
+sit, ibi subtiliter et breviter innuit:
+ « Si vero ibi altera non esset in natura, »  etc., quia
+enim utraque per se dicitur persona, si non esset
+ibi natura altera, aut nec homo esset a Verbo, nec
+<pb ed="PL" n="1056A"/>
+Verbum ab homine, aut persona ibi esset altera ab
+altera, aut eadem a seipsa.</p>
+</div>
+
+<div type="textpart" n="6">
+<head> <hi>Epilogus praedictorum.</hi> </head>
+<p>Hic breviter discursis, quatenus dicendorum notitia
+plenior haberetur, restat ea quae in exordio
+demonstranda proposuimus, firmissimis sanctorum
+testimoniis et rationibus fidei consentaneis roborare,
+ut quasi post quaedam praeludia, jam nunc ad
+seria veniatur.</p>
+</div>
+</div>
+
+<div type="textpart" n="8">
+<head>CAP. V. <hi>Quod Christus est aliquis homo auctoritates.</hi> </head>
+<div type="textpart" n="1">
+<p>In Psalmis omnia haec leguntur de Christo: <hi>Beatus
+quem elegisti et assumpsisti <note>(Psal. LXIV)</note></hi>. Item: <hi>Quid est homo quod memor es ejus, aut Filius hominis? <note>(Psal. VIII)</note>
+            </hi>.
+Item: <hi>Dies super dies regis
+adjicies annos ejus <note>(Psal. LX)</note></hi>. Item: <hi>Fiat manus
+<pb ed="PL" n="1056B"/>
+tua super virum dexterae tuae, et super Filium hominis
+quem confirmasti tibi <note>(Psal. LXXIX)</note></hi>. Item: <hi>Iste pauper clamavit, et Dominus exaudivit eum <note>(Psal. XXXIII)</note>
+            </hi>.
+Item: <hi>Ego sum mendicus et pauper <note>(Psal. XXXIX)</note></hi>.
+Item: <hi>Tu es Sacerdos in aeternum <note>(Psal. CIX)</note></hi>.
+Item: <hi>Quis est homo qui vivet et non
+videbit mortem, eruet animam suam de manu inferi? <note>(Psal. LXXXIII)</note></hi>.</p>
+      </div>
+
+<div type="textpart" n="2">
+<head> <hi>Epilogatio proximorum.</hi> </head>
+<p>Si Christus non est aliquis homo, quis est iste
+beatus homo? quis est iste filius hominis? quis
+est iste beatus rex? quis est iste vir dexterae? quis
+est iste pauper? quis est iste sacerdos? quis est
+homo qui eruet animam suam de manu inferi?
+Utique nullus. Quod, si Christus est homo de quo
+<pb ed="PL" n="1056C"/>
+ista dicuntur, Christus est aliquis homo. Item super
+Psalmum legitur istud Cassiodori:  « Haec omnia
+non omni beato viro conveniunt, sed soli Christo. » 
+Potius dicendum erat, nulli beato viro conveniunt,
+nulli enim alii viro conveniunt. Et Christus cui
+soli conveniunt non est aliquis vir? Item ibi legitur:
+ « Haec est plena diffinitio beati viri, sed quomodo
+est diffinitio beati viri, quae nullo beato viro convenit? » 
+Nec Christus enim, nec aliquis alius est
+beatus vir cui conveniat ipsa. Item Apostolus: <hi>Si enim unius delicto multi mortui sunt, multo magis
+gratia et donum in gratia unius hominis Jesu Christi
+in plures abundavit 
+ <note>(Rom. V)</note></hi>.</p>
+<p>Item Augustinus in libro <hi>De Trinitate:  « Sicut
+<pb ed="PL" n="1056D"/>
+per unum hominem peccatum,</hi> etc. <note>(ibid.)</note> Apostolus
+de duobus hominibus prolixius disputat, uno eodemque
+primo Adam per cujus peccatum et mortem
+ejus posteri obligati sumus, alteri vero secundo
+Adam, qui non homo tantum, sed et Deus est. » 
+Item Augustinus super Joannem:  « Cecidit primus
+homo, et omnes qui ab eo nati sunt de illo traxerunt
+concupiscentiam carnis. Oportebat ut nasceretur
+alius homo, qui nullam traxit concupiscentiam,
+homo et homo, homo ad mortem, et homo
+ad vitam, sicut dicit Apostolus: <hi>Quoniam quidem
+per hominem mors et per hominem resurrectio <note>(I Cor.
+XV)</note></hi>. Per quem hominem mors, per quem resurrectio?
+<pb ed="PL" n="1057A"/> <hi>Sicut enim in Adam moriuntur, ita et in Christo
+omnes justificabuntur 
+ <note>(ibid.)</note></hi>. »  Item Augustinus
+in libro <hi>De praedestinatione sanctorum:</hi>  « Praeclarissimum
+lumen praedestinationis et gratiae ipse est
+mediator Dei et hominum homo Christus Jesus.
+Ille homo ut a Verbo Patri coaeterno in unitatem
+personae assumptus Filius Dei unicus esset, unde
+hoc meruit? quod ejus bonum qualecunque praecessit,
+ut ad hanc ineffabilem excellentiam perveniret,
+et faciente aut suscipiente Deo Verbo, ipse
+homo ex quo esse coepit, Filius Dei unicus esse
+coeperit? »  Item:  « Ita ab initio fidei suae homo
+quicunque gratia fit Christianus, sicut gratia homo
+ille ab initio factus est Christus. »  Item Augustinus <hi>De bono perseverantiae:</hi> 
+  « Qui fecit illum hominem
+<pb ed="PL" n="1057B"/>
+sine ullis praecedentibus ejus meritis, nullum quod
+ei dimitteretur vel originem trahere vel voluntate
+perpetrare peccatum; ipse nullis eorum meritis
+praecedentibus facit credentes in eum, quibus dimittat
+omnem peccatum. »  Item:  « Et illum ergo
+et quos praedestinavit, quia et in illo ut esset caput
+nostrum, et in nobis ut ejus corpus essemus, non
+praecessura merita nostra, sed opera sua futura
+praescivit. »  Item Augustinus <hi>De littera et spiritu:</hi> 
+ « Deus humilis descendit per misericordiam, et
+gratiam claram et manifestam, commendans in ipso
+homine quem tanta prae participibus suis charitate
+suscepit. Neque enim ipse Verbo Dei conjunctus,
+ut ipsa conjunctione unus Filius Dei et idem ipse
+<pb ed="PL" n="1057C"/>
+unus filius hominis fieret, praecedentibus suae voluntatis
+meritis, fecit. »  Item: <hi>Mons in quo beneplacitum
+est Deo,</hi> etc. <note>(Psal. LXVII.)</note> Augustinus:
+ « Verbum habitavit eum, scilicet hominem Christum
+usque in finem, quia personaliter unitus est
+ei in quo habitat omnis plenitudo divinitatis corporaliter.
+Sic erat itaque Verbum in carne, ut
+Verbum etiam earo factum solum diceretur, id
+est homo Verbo in unam Christi personam copularetur. » 
+Item Augustinus super Joannem:  « Primitiae
+homo et homo, homo ad vitam et homo
+ad mortem. Homo ille non Deus, iste Deus et
+homo. »  Item: <hi>Matri Sion dicit homo.</hi> Augustinus:
+ « Ecce est quidam homo, id est Christus, qui dicit:
+Sion, id est Synagoga, est mater mea secundum
+<pb ed="PL" n="1057D"/>
+carnem. Et quis est homo ille? homo qui in ea
+natus est, »  etc. Item Augustinus in <hi>homilia de
+Symbolo:</hi>  « Haec fuit natura hominis qui factus est
+ex Virgine, quae natura Virginis ex qua Christus
+formatus et natus est ejusdem est naturae cum
+Patre secundum divinitatem. » </p>
+<p>Item Haimo: <hi>Quia praedestinatus,</hi> etc. <note>(Rom. I.)</note> 
+ « Non de Verbo loquitur hic Apostolus, sed de homine,
+qui non erat antequam factus esset. »  Item
+Joannes Chrysostomus:  « Et adorent eum hominem
+qui passus est et mortuus. Non de Deo verba ista
+dicuntur, sed de homine suscepto: adorent, inquam,
+omnes angeli Dei <note>(Hebr. I)</note>. » </p>
+<p>Item in Evangelio Caiphas per Spiritum sanctum
+ait: <hi>Expedit ut unus homo moriatur pro populo, et
+<pb ed="PL" n="1058A"/>
+non tota gens pereat <note>(Joan. XI)</note></hi>. Item ministri Pharisaeis
+responderunt: <hi>Nunquam locutus est homo
+sicut hic homo <note>(Joan. VII)</note></hi>. Centurio etiam clamat: <hi>Vere hic homo Filius Dei erat 
+ <note>(Marc. XV)</note></hi>.</p>
+<p>Si Christus secundum Apostolum est unus
+homo; si, secundum Augustinum, est alter duorum
+hominum, de quibus disputat Apostolus; si est
+homo alius a primo Adam; si est quidam homo
+qui dicit, Sion est mater mea; si, ut legitur in
+Evangelio, est unus homo qui moriturus erat pro
+populo, patet quia Christus est aliquis homo.
+Item omnes illae auctoritates quibus de Christo legitur
+hic homo, iste homo, ille homo, vel aliquid
+hujusmodi, si Christus nec fuit, nec est, nec erat
+aliquis homo, incongruae sunt, et propter incompetentem
+<pb ed="PL" n="1058B"/>
+demonstrationem sive relationem, aut
+nullum, aut cassum faciunt intellectum, nisi forte
+dicant eo tropo dici de Christo, hic et ille homo,
+quo de idolo dicitur, hic et ille Deus; sed ibi non
+attenditur naturae participatio, sed nuncupatio sola.
+Sicut ergo idolum solo nomine est Deus, ita et
+Christus solo nomine est homo. Absit! Ecce his et
+aliis infinitis auctoritatibus edocemur, quod Christus
+est aliquis homo. Idem firmis probari potest rationibus.</p>
+</div>
+</div>
+
+<div type="textpart" n="9">
+<head>CAP. VI. <hi>Rationes quibus probatur quod Christus est aliquis homo.</hi> </head>
+<p>Hominum enim alius est Christus, alius non est
+Christus, ergo et quidam homo non est Christus.
+<pb ed="PL" n="1058C"/>
+Item, Christus est unas aliquorum hominum, ergo
+est homo. Item, unus solus homo est Christus, et
+multi homines sunt; ergo unus hominum est Christus,
+quare aliquis homo est Christus. Item, in his
+locutionibus omnes declinaverunt, omnes in Adam
+peccaverunt, omnis homo mendax; in his, inquam,
+et similibus omnes catholici expositores Christum
+excipiunt; quod, si natura alius homo quam
+Christus excipiendus est, et Christus non est aliquis
+homo qui excipi debeat, nullus homo excipiendus
+est. Quae ergo sic dicuntur sine omni exceptione
+vera sunt. Item, Christus est sanctissimus hominum,
+beatissimus hominum, haec et hujusmodi
+omnia falsa sunt, si Christus non est aliquis homo.
+Item, si quis est habens naturam humanam est
+<pb ed="PL" n="1058D"/>
+homo, et qui est aliquis habens naturam humanam
+est aliquis homo. Item, est aliquis animatus anima
+humana, ergo est aliquis homo. Item, aliquis est
+filius Abrahae, cui factae sunt repromissiones; Christus
+non est aliquis filius Abrahae; quare alii quam
+Christo factae sunt promissiones qui Christus non
+est. Item, nullus homo redemit nos, quia non
+alius redimere potuit, nec aliquis homo est vel fuit
+Christus qui nos redemit. Item, cum Christo crucifixi
+sunt duo latrones, sed duo illi homines cum
+Christo crucifixi sunt, et nullus alius homo tunc
+crucifixus est: ergo soli latrones tunc crucifixi
+sunt, absit! Quod si tunc alius homo crucifixus est,
+quis est iste alius homo, cum Christus non sit aliquis
+homo? Item, ubi duodecim apostoli erant
+<pb ed="PL" n="1059A"/>
+cum Domino, ibi erant duodecim homines, et non
+soli duodecim, quia Christus ibi erat; ergo si praeter
+duodecim aliquis homo ibi erat, et hic erat Christus,
+aliquis homo erat Christus. Quod si non erat ibi
+aliquis homo praeter duodecim, soli homines duodecim
+ibi erant. Item, Christus fuit aliquis vir, ergo
+fuit aliquis homo.</p>
+<p>Sed forte qua ratione asserunt eum non fuisse
+aliquem hominem, istud etiam fateri cognoscuntur
+ipsum non fuisse aliquem infantem, aliquem puerum,
+aliquem juvenem. Si enim, inquiunt, Christus
+fuit aliquis homo, cum nec ab aeterno fuerit homo,
+in tempore factus est aliquis homo; sed si in tempore
+factus est aliquis homo, in tempore factus est
+aliquid. Concedant igitur simili ratione quod non
+<pb ed="PL" n="1059B"/>
+fuerit aliquis infans, quia si ex tempore coepit esse
+aliquid, quod ipsi absurdum, dicunt et impossibile.
+Nunquid ergo non beata Virgo non peperit aliquem
+infantem? Nunquid Simeon justus Christum accipiens
+in ulnas suas non vidit, nec tenuit aliquem
+infantem? nunquid apostoli et alii videntes et audientes
+Christum non videbant, nec audiebant aliquem
+hominem? Miror autem quod non attendunt
+hujus phantasmatis assertores quam modicum distent
+a Manichaeis. Illi dogmatizaverunt: Christus
+videbatur homo et non erat homo. Isti hoc dogmatizant,
+unde necesse habent confiteri: Christus
+videbatur homo, et non erat aliquis homo. Nam
+si erat et videbatur homo, videbatur utique, sed
+<pb ed="PL" n="1059C"/>
+non erat aliquis homo; quare videbatur homo, et
+non erat aliquis homo. Similiter videbatur infans,
+et non erat aliquis infans; videbatur puer, et non
+erat aliquis puer; videbatur homo vivus, et non
+erat aliquis homo qui viveret; visus est homo moriens,
+et non erat aliquis homo qui moreretur;
+visus est postea homo resuscitatus a mortuis, et non
+erat aliquis homo resuscitatus a mortuis; visus est
+homo ille ascendere ad coelos, sed non erat aliquis
+homo qui in coelum ascenderet. Et quia in hujusmodi
+errores incidunt, et qui negant Christum secundum
+humanitatem aliquid fuisse, nos huic falsitati
+contrariam veritatem auctoritatibus et rationibus
+munitam esse demonstremus.</p>
+        </div>
+
+<div type="textpart" n="10">
+<head>CAP. VII. <hi>Quod Christus secundum quod homo est aliquid.</hi> </head>
+<div type="textpart" n="1">
+<pb ed="PL" n="1059D"/>
+<p>Augustinus <hi>De Trinitate:</hi>  « Caput Christi Deus,
+si Deus omnia simul tria haec intelliguntur, quomodo
+igitur caput est Deus, id est caput Christi est
+Trinitas, cum in Trinitate sit Christus? an quod
+Pater est cum Filio et Spiritu sancto, ei caput est
+quod solus est Filius? cum Patre enim et Spiritu
+sancto Filius est Deus, Filius autem solus est, homo
+factus est. »  Item Augustinus in Joannem:  « Ipse
+est homo qui Deus, quia Deus factus est homo; sed
+factus quod non erat, non amittens quod erat. » 
+Item:  « Creator hominis homo esse dignatus est,
+factus est quod fecerat, ne periret quem fecerat. » 
+Item:  « Angelus ad Mariam virginem: <hi>Quod nascetur
+ex te sanctum, vocabitur Filius Dei <note>(Luc. I)</note></hi> » 
+<pb ed="PL" n="1060A"/>
+Item, super illum locum in Evangelio Joannis: <hi>Nunc autem quaeritis me interficere hominem,</hi> 
+ etc. <note>(Joan. I)</note>,
+legitur illud Augustini:  « Non dicit ut
+poterat Dominum Abrahae, ne sit occasio calumniae,
+nec Filium Dei, sed quod vident, quem possunt accipere. » 
+Item Augustinus:  « Ne sileas a me, id est
+ne unitatem verbi tui separes ab eo, quod homo
+ego sum. »  Item Augustinus, super psalmum illum: <hi>Domine, refugium 
+ <note>(Psal. LXXXIX)</note></hi>:  « Incepit esse
+quod non erat; servata substantiarum proprietate,
+quod creabile mansit creabile, quod increabile, increabile. » 
+Item Augustinus <hi>De Trinitate: Nam
+si ego non abiero, advocatus non veniet ad vos <note>(Joan. XVI)</note></hi>.
+ « Oportebat ergo ut auferretur ab oculis
+forma servi, qua intuentes, hoc solum esse Christum
+<pb ed="PL" n="1060B"/>
+putabant quod videbant. »  Item Augustinus <hi>De Trinitate:</hi> 
+  « Et quid tam grate suscipi posset,
+quam caro sacrificii nostri corpus effectum sacerdotis
+nostri? quoniam quatuor considerant in omni
+sacrificio, pro quibus offeratur, cui offeratur, a quo
+offeratur, quid offeratur. Idem ipse unus verus mediator
+per sacrificium pacis reconciliavit nos Deo,
+unum maneret cum illo cui offerebatur, unum in
+se faceret pro quibus offerebat, vel ipse esset qui
+offerebat et quod offerebatur. »  Item Augustinus
+super Joannem: <hi>Noli me tangere <note>(Joan. XX)</note></hi>:  « Quid
+est hoc? hic solum me esse putas quod vides. Noli
+sic credere, id est noli me tangere. »  Item Ambrosius:
+ « Homo Christus quid est? id est quam magnum
+<pb ed="PL" n="1060C"/>
+quid et dignum. Per hoc quod memor es ejus,
+faciendo eum immunem a peccato, aut, id est et filius
+hominis, scilicet idem ipse Christus homo de
+homine, ut Deus de Deo. Quid est? scilicet quam
+excellentissimum quid per hoc quod visitas eum
+resuscitando. » </p>
+</div>
+<div type="textpart" n="2">
+<head> <hi>Epilogatio.</hi> </head>
+<p>Ecce secundum humanitatem Filius est aliquid
+quod non est Pater, nec Spiritus sanctus. Et est
+quod non erat, et factus est quod fecerat. Et secundum
+eamdem naturam est hoc quod ex Virgine natum
+est, et quod Judaei videbant et occidere poterant,
+et secundum quod homo erat, id est cui Verbum
+unitum erat. Et id quod creabile erat, et id
+quod offerebatur, id quod videbatur, et magis quid
+<pb ed="PL" n="1060D"/>
+et dignum et quoddam excellentissimum. Quomodo
+ergo secundum quod homo, non erat aliquid? Ex
+his et aliis infinitis auctoritatibus elucescit, quod
+Christus secundum quod homo erat, et est aliquid;
+quod ut firmius sit et rationibus comprobetur.</p>
+</div>
+<div type="textpart" n="3">
+<head> <hi>Item aliae rationes.</hi> </head>
+<p>Christus secundum quod homo habet humanitatem,
+ergo secundum quod homo habet aliquam substantialem
+qualitatem, ergo secundum quod homo
+est aliquid. Item, Christus secundum humanitatem
+est homo, sed esse hominem est esse aliquid. Item,
+Christus secundum duas naturas esse geminae substantiae,
+et secundum utramque naturam est alicujus
+substantiae; ergo secundum utramque naturam
+est aliquid. Item, Christus secundum quod homo
+<pb ed="PL" n="1061A"/>
+est homousios, id est consubstantialis matri; ergo
+secundum quod homo habet aliquid substantiale
+commune cum matre; quare secundum quod homo
+est aliquid. Item, Christus secundum humanitatem
+est homo vel aliud, ergo secundum humanitatem
+est aliquid. Item, secundum quod homo est caput
+nostrum, ergo secundum quod homo est aliquid
+quod supra nos est. Item, secundum quod homo
+est pretium quo redempti sumus, ergo secundum
+quod homo est aliquod pretium, quare secundum
+quod homo est aliquid. Item, secundum quod homo
+est sacrificium quo expiati sumus, ergo secundum
+quod homo est aliquod sacrificium, quare secundum
+quod homo est aliquid. Item, Christus, Enoc
+et Elias sunt tres homines; ergo sunt tria, ergo
+<pb ed="PL" n="1061B"/>
+secundum quod homo est unus illorum trium; ergo
+secundum quod homo est unum aliquid. Item, Christus
+aut solo nomine est homo, aut nomine et re;
+si solo nomine est homo, non vere est homo; si re
+et nomine est, homo est. Item alia ratio: Substantia
+data secundum hanc naturam quae omni
+homini convenit, illa convenit Christo; non autem
+illa est substantialis diffinitio quae convertitur cum
+definito, quod si secundum, quod homo suscepit
+aliquam substantialem diffinitionem, secundum quod
+homo habet aliqua substantialia; quare secundum
+quod homo est aliquid. Item, si humanitas convenit
+homini illi non substantialiter, nobis vero substantialiter,
+non propter humanitatem est ejusdem naturae
+<pb ed="PL" n="1061C"/>
+nobiscum vel ejusdem substantiae. Sicut enim
+ignis subtantialiter calidus et aqua accidentaliter
+calida, non sunt ejusdem naturae vel susbtantiae;
+ita nec nos qui substantialiter homines sumus, cum
+illo sumus unius naturae vel substantiae, qui non
+est substantialiter homo, sed vel accidentaliter, vel
+nec accidentaliter nec substantialiter. Quod si substantialiter
+est homo, et hoc praedicabile homo non
+in quale, sed in quid habeat praedicari; secundum
+quod homo est aliquid.</p>
+<p>Item, aliqua accidentia erant in homine Christo,
+ergo Christo erant aliqua in quibus erant illa accidentia;
+sed non erant aliqua in quibus essent,
+ergo aliquid in quo erant illa accidentia. Item, pueritia
+Christi fuit in aliquo subjecto, si ergo secundum
+<pb ed="PL" n="1061D"/>
+humanitatem fuit illud subjectum, Christus
+secundum humanitatem fuit aliquid; quod si corpus
+et anima fuit illud subjectum, corpus vel anima
+fuit puer vel puella; quare corpus vel anima fuit
+aliquis homo vel aliqua femina. Item, si Christus
+secundum quod homo non erat aliquid, crucifixio
+et tristitia Christi non fuit in aliquo subjecto; quare
+corpus tantum crucifigebatur, anima sola tristabatur;
+nec ex duobus illis aliquid constabat quod
+crucifigeretur et tristaretur, nec aliud aliquid ibi
+crucifigebatur et tristabatur; ergo nihil ibi tristabatur
+et crucifigebatur. Hac ratione Christo nihil
+fuit quod sederet, et aliquid sciret; nec fuit aliquid
+quod verba proferret, et ea intelligeret; nec fuit
+aliquid quod moreretur, et ideo frueretur; quare
+<pb ed="PL" n="1062A"/>
+sedere, proferre, mori, haec corporis sunt: scire,
+intelligere, frui, animae sunt; Christus vero nec
+illa duo, nec aliquod compositum ex illis erat, nec
+aliquid omnino cui illa convenirent. Rursum in hac
+assertione sua parum distant a Manichaeis. Illi dicebant:
+Christus videbatur homo et non erat homo;
+videbatur crucifigi, et non crucifigebatur; videbatur
+mori, et non moriebatur. Isti dicunt: Christus
+videbatur homo, et non erat aliquid quod videbatur,
+Christus loquebatur, et non erat aliquid quod loquebatur;
+crucifigebatur, et non erat aliquid quod
+crucifigebatur. Item, post resurrectionem apostoli
+viderunt Christum et non viderunt aliquid quod
+erat Christus; credebant se videre et audire Christum,
+sed non videbant, nec audiebant aliquid quod
+<pb ed="PL" n="1062B"/>
+esset Christus. Quando etiam videntibus apostolis
+Christus ascendit in altum, nihil quod esset Christus
+ascendit in altum. Divina enim substantia quae
+sola, ut asserunt, Christus est, localiter ascendere
+et descendere non potest. Quia vero condiscipuli
+mei et alii innumerabiles negant Christum essentialiter
+sive substantialiter esse hominem, illud hoc
+loco demonstretur. Et quae contra dici solent dissolvantur.
+</p>
+</div>
+</div>
+<div type="textpart" n="11">
+<head>CAP. VIII. <hi>Rationes quibus probatur quod Christus essentialiter et substantialiter est homo.</hi> </head>
+<p>Si Christus solo habitu est homo, id est quod
+habet hominem ut indumentum; et, si quia sit
+aliquid quod sit homo, non sunt haec vera, Deus
+<pb ed="PL" n="1062C"/>
+est homo, et homo Deus est; Deus factus est homo,
+et homo factus est Deus. Si enim Deus habet tantummodo
+hominem, et non est aliquid quod sit
+homo, Deus non est homo. Et si tantummodo
+habens hominem est Deus, et non aliquid quod
+essentialiter sit homo, est Deus; homo non est
+Deus. Item, si Deus factus est homo et homo factus
+est Deus, cum nec prius nec posterius factus sit,
+Deus homo, qua homo, factus est quando Deus
+factus est homo. Homo factus est Deus, sed hoc
+stare non potest, si vera sit traditio illorum contra
+quos sermo est. Non enim quando Deus factus est
+homo, id est habens naturam humanam, vel ipse,
+vel alius humanam naturam habens factus est Deus.
+Sicut enim homo hodie fit tunicatus, nec tamen tunicatus
+<pb ed="PL" n="1062D"/>
+fit homo; ita secundum quod illi sentiunt,
+dicendum esset, quod tunc Deus factus homo, sed
+non homo factus est Deus, id est proprie Deus habens
+humanam naturam factus est Deus ens homo.
+Quod si verum dicerent, in hujusmodi violentis et
+ridiculis expositionibus non laborarent. Item, si
+ideo dicitur Christus sive Deus assumpsisse hominem
+in unitate personae, quia manens una eademque
+persona quae prius fuerat, accepit sibi tanquam
+indumentum carnem et animam, quae prius non
+habuerat, ita tamen ut nec duo illa, nec aliquid
+fieret illa persona, eadem ratione dici potest quod
+sic assumpsit columbam in unitate personae; nam
+et ipse Spiritus sanctus, assumpta columba in qua
+appareret, mansit una et eadem persona quae prius
+<pb ed="PL" n="1063A"/>
+fuerat. Hac etiam ratione dicendum de angelis
+quoties apparuerint in corporibus undecunque assumptis,
+quia corpora illa assumpserunt in unitatem
+personae. Quod si dixerint naturam assumptam
+a Christo esse naturam Christi, sed naturam a Spiritu
+sancto, sive ab angelo non ita assumi, ut sit
+natura Dei assumentis vel angeli: sciant hoc ideo
+esse, quia homo assumptus cum Deo assumente
+una est persona, cujusmodi unio inter Spiritum
+sanctum et columbam fieri non posset, nisi Spiritus
+sanctus vere columba, et ipsa columba vere
+Spiritus sanctus fieret. Et similiter de angelo et de
+assumpta creatura sentiendum. Item, si corpus
+Christi sub specie panis essentialiter corpus Christi
+est, quanto fortius ipse Christus in propria specie
+<pb ed="PL" n="1063B"/>
+essentialiter homo est; et utique quia species illa
+in altari tantummodo ut velamen est, ideo non est
+species illius naturae cujus est ipsum corpus, nec
+corpus illius naturae cujus est illa species; quare
+similiter et Deus, si habet hominem tantummodo
+ut velamen, tamen ut homo est illius naturae cujus
+est Deus; nec e converso: quod, si Christus essentialiter
+est homo, cum omnis homo, qui vere et
+proprie dicitur homo, sit substantialiter homo, et
+Christus substantialiter est homo, aut non vere
+et proprie dicitur homo. Sed, ut dicunt, Christus
+non vere et proprie dicitur homo; solo enim habitu
+et non essentia dicitur homo, quod ut puro jam
+probatum est, et adhuc amplius per sequentia
+probabitur. Item, Christus secundum naturam humanam
+<pb ed="PL" n="1063C"/>
+substantialis est matri, et natura humana
+substantialiter matri convenit; ergo et Christo.
+Item, si Christus non habet humanitatem tanquam
+sibi substantialem, sicut habet beata Virgo, Christus
+secundum humanitatem cum beata Virgine
+non est ejusdem substantiae vel naturae. Ille enim
+habet solummodo tanquam vestimentum, illa habet
+tanquam substantialem formam sive naturam. Item,
+nihil est substantiale beatae Virgini quod sit substantiale
+Christo, ergo non est filius homousios
+matri, ergo filius et mater non sunt ejusdem naturae
+vel substantiae. Quod si auctores efflagitant,
+audiant illud Hieronymi in sermone <hi>Cogitis me:</hi> 
+ « Unus idemque manens Filius unigenitus inseparatus
+<pb ed="PL" n="1063D"/>
+in utrisque naturis conspicitur, et quae sunt
+utriusque substantiae naturaliter operabatur secundum
+unicuique insitam essentialem qualitatem. » 
+Si Christus habuerit essentialem qualitatem humanae
+substantiae vel naturae, generaliter fuit homo.
+Dionysius vera ad Timotheum episcopum de mytica
+theologia ait:  « Superessentialis Jesus humanis
+naturalibus veritatibus essentia factus. »  Augustinus
+in libro <hi>De fide</hi> ad Petrum:  « Qui essentialiter conceptus
+est natus de Virgine. »  Item, Graecum illud
+et authenticum nomen homousios manifeste declarat
+quod Christus essentialiter sit homo, cum dicitur
+a catholicis homousios, id est essentialis, sive unius
+substantiae, id est naturae cum matre. Quod si Christus
+non est essentialiter et substantialiter homo,
+<pb ed="PL" n="1064A"/>
+nec secundum quod homo est animal, nec corpus,
+nec substantia. Quod Christus secundum quod
+homo substantia sit, quod sit corpus, quod sit animal,
+sequentia declarabunt. Contra haec vero quod
+Christum essentialiter et substantialiter hominem
+dicimus, multifariam disputatur.</p>
+</div>
+
+<div type="textpart" n="12">
+<head>CAP. IX. <hi>Quae contra objici possunt et solent.</hi> </head>
+<div type="textpart" n="1">
+<p>Substantiale est Christo esse hominem; ergo
+destructo homine destruitur Christus. Quod, si a
+nobis simile expetitur, respondemus, natura humana
+natura est Christi, ergo et ea destructa destruitur
+Christus. Non sequitur. Solus enim Jesus
+est gigas geminae substantiae geminaeque naturae,
+et ideo sicut antequam mundus fieret et sine natura
+assumpta exstitit, ita etiam hodie sine ea existere
+<pb ed="PL" n="1064B"/>
+posset, ac non tota Trinitas destructa qualis creatura
+existeret. Similiter et in omnibus illis quae ei
+secundum quod homo substantialia sunt, destructis
+nihilominus existeret, aut non existentibus quibusdam
+creaturis Deus esse desineret. Hoc autem
+videtur dicere contra illud argumentum. Non videtur
+secundum quid genus participari, nam non est
+homo secundum quid animal, neque grammatica
+secundum quid est disciplina, et alibi secundum
+quid et non simpliciter inesse in solo accidente
+contigit: unde non videtur dicendum quod aliquid
+sit substantiale Christo secundum humanam naturam,
+nisi simpliciter sit substantiale. Sed si simpliciter
+est substantiale, destructum destruit.</p>
+<p>Ad quod dicimus quod stultam facit Deus sapientiam
+<pb ed="PL" n="1064C"/>
+hujus mundi <note>(I Cor. I)</note>. Haec enim omnia
+philosophica: Si Virgo est, nunquam peperit: si
+caecus semel factus est, nunquam postea videt; si
+Deus est, non est homo; si est visibilis, non est
+invisibilis: si est aeternus, non est temporalis, et
+hujusmodi infinita, quae philosophis videbantur
+verissima, catholicis omnibus constat esse falsissima.
+Habeant ergo philosophorum documenta locum
+suum in his quae secundum naturam se habent,
+non in his quae contra naturam mirabiliter fiunt et
+facta sunt.
+</p>
+        </div>
+<div type="textpart" n="2">
+<head> <hi>Aliae objectiones.</hi> </head>
+<p>Item objici potest: Haec species homo est substantialis
+Christo secundum quod homo, et non
+<pb ed="PL" n="1064D"/>
+sunt paria: ergo est aliquid quod est superius
+Christo. Sed si haec species sive aliquid aliud universale
+est superius Christo, aut non omnia universalia
+sunt creaturae, aut aliqua creatura est
+aliquid superius Christo. Item: Si aliquod praedicabile
+est superius Christo, aliquid quod non est
+Deus hoc Deo personaliter unitum est superius
+Christo. Simile: Haec praedicabilia anima et corpus
+sunt superiora anima et corpore Christi; ergo aut
+haec praedicabilia non sunt creaturae, aut aliquae
+creaturae sunt aliqua superiora anima et corpore
+Christi. Aliud simile: Si haec universalia sunt superiora
+corpore et anima Christi, aliqua quae non sunt
+Christus nec personaliter unita, sunt superiora
+anima et corpore Christi.</p>
+<p>
+          <pb ed="PL" n="1065A"/>Possem hic nominum distinguere aequivocationem.
+Dicitur enim superius vel inferius loco, ordine et
+dignitate, et forte aliis modis. Ordine quidem sive
+descendendi a generalissimis usque ad individua,
+sive ascendendi ab individuis ad generalissima.
+Superius est hoc praedicabile homo quolibet suo
+singulari, non loco, sed dignitate. Sed istud potius
+existimo et dico quoties de Christo vel de qualibet
+persona in Trinitate, sive de ipsa divina essentia,
+quoties etiam de sacramentis et de articulis fidei
+disputatur, his quae logicorum propria omnia sunt
+supersedendum; aut si aliquando, ne penitus absint,
+admittuntur, sicut perstrepere velint, statim eliminentur,
+tum quia regulariter majestatibus verba
+non competunt, quae naturale indumentum rationis
+<pb ed="PL" n="1065B"/>
+non transcendunt, tum etiam quia plerique logicae
+professores molesti sunt interpretes verborum et
+aucupes syllogismorum. Aquae vero Siloes fluunt
+cum silentio <note>(Isai. VIII)</note>, et in domo Domini non est
+auditus malleus, neque securis audita <note>(III Reg. VI)</note>.</p>
+<p>Praeterea illud objicitur Joannis Damasceni:
+ « Cum unam hominum naturam dicimus, sciendum
+est quod non considerantes ad animae et corporis
+rationem haec dicimus; impossibile enim est
+unius naturae dicere corpus et animam ad invicem
+corporata, sed quia plurimae personae hominum
+sunt, omnes autem eamdem suscipiunt rationem naturae,
+omnes enim ex anima et corpore compositi
+sunt, et omnes naturam animae participant et substantiam
+corporis possident, communem speciem
+<pb ed="PL" n="1065C"/>
+plurimarum et differentium personarum, unam
+naturam dicimus uniuscujusque scilicet personae
+duas naturas scilicet habentis, et in duabus perfecte
+naturis existentis, scilicet animae et corporis.
+In Domino autem Jesu Christo non est communem
+accipere speciem; non enim factus est, non est,
+nec aliquando fiet alius, sed Christus ex divinitate
+et humanitate, in deitate et humanitate Deus perfectus
+est, idem et homo perfectus. » </p>
+<p>Hic Joannem Damascenum idem dicere et sentire
+putant, quod Christo non convenit haec species
+homo: unde confidentius dicunt quod non erat substantialiter
+homo, non aliquid secundum quod
+homo. Sed si diligentius totam seriem auctoritatis
+<pb ed="PL" n="1065D"/>
+hujus inspicerent, hoc solum hic doceri liquido
+comperirent, quod sicut omnis species sive una
+natura est in omnibus et in singulis hominibus, eo
+quod homines etiam singuli in duabus perfecte naturis
+existunt, animae scilicet et corporis: non ita
+est in Christo communem speciem sive unam naturam
+accipere, sed quia ex divinitate consistit et
+humanitate; unde subdit, neque enim factus est,
+etc., quibus non bene ostendit quod Christus est
+Deus et homo, non esse commune ei cum aliis.
+Alioquin si hoc dicere et probare voluit quod haec
+species homo non convenit Christo, hac ratione
+qua illud probat, probari similiter posset quod
+divinitas non convenit Christo. Sicut enim non est
+tantum homo, ita nec est tantum Deus, sed perfectus
+<pb ed="PL" n="1066A"/>
+nomo et perfectus Deus. Videtur autem potius
+contra haereticos disputare, qui dicebant esse unam
+speciem sive naturam in Christo ex duabus composita.
+Unde idem Joannes:  « Inconverse et inalterabiliter
+unitae sunt ad invicem naturae, neque
+divina distante a propria simplicitate, neque humana,
+aut conversa in divinitatis naturam, aut in
+non existentiam divisa, neque ex duabus una facta
+composita natura. Composita enim natura neutri
+earum ex quibus componitur naturis homousia, id
+est consubstantialis esse potest, ex altero perficiens
+alterum, ut corpus ex quatuor elementis compositum
+non ignis nominatur, nec terra, nec aer, nec
+aqua, nec horum alicui homousion dicitur. Si ergo, secundum
+haereticos, Christus unius compositae naturae
+<pb ed="PL" n="1066B"/>
+post unionem exstitit, ex simplici natura conversus
+est in compositam, et neque Patri simplicis naturae
+existenti, neque matri est homousios, neque Deus,
+neque homo denominabitur, sed Christus solum;
+et erit haec natura scilicet Christus, non personae
+ipsius natura, sed unius secundum eos compositae
+naturae. Nos autem Christum non unius compositae
+naturae dogmatizamus, et haec natura, scilicet
+Christus, personae dicimus non monotropos, id est
+uno modo dictum, sed duarum naturarum esse
+significatum, scilicet deitatis et humanitatis. Ex
+deitate autem et humanitate Deum perfectum et
+hominem perfectum eumdem esse et dici ex duabus
+et in duabus naturis confitemur. »  Ecce hic plane
+ostendit, quod haec natura Christus non significat
+<pb ed="PL" n="1066C"/>
+unam compositam naturam, sed duas naturas et
+unam personam duarum naturarum.</p>
+<p>Unde supra dixit: In Domino Jesu Christo non
+est communem speciem accipere, scilicet unam
+compositam naturam ex deitate et humanitate. Aut
+forte ideo dixit: In Christo non est communem
+speciem accipere: species enim est totum esse individuorum
+et commune omnibus suis individuis.
+Haec vero species homo non est totum esse Christi,
+quia Deus est et homo, quod non est ei commune
+cum aliis. Non enim factus est, etc. Boetius vero
+contra Eutychen et Nestorium duas naturas in
+Christo, duas dicit esse specificas differentias, ac
+si diceret substantiales. Nec enim Deus species
+<pb ed="PL" n="1066D"/>
+est, nec divinitas specifica differentia, nec etiam
+propria differentia cum sit substantia. Humanitas
+vero multo rectius specifica differentia, sive substantialis
+qualitas, qua substantia dici potest. Quod
+tamen illi asserunt, qui humanitatem in Christo
+non naturam vel proprietatem quae sit ei communis
+cum aliis hominibus, sed vel animam, vel carnem,
+vel haec duo simul intelligunt. Sed de his suo loco
+disputabitur. Ecce Boetius specificam differentiam,
+scilicet divinitatem dicit convenire Christo; quod
+si specifica differentia ei convenit, et ipsa species
+eidem convenit. Quoniam itaque omnia quae propositae
+veritati repugnare videntur, facillime dissolvuntur,
+confidenter asserendum est quod Christus
+essentialiter et substantialiter est homo, sicut essentialiter
+<pb ed="PL" n="1067A"/>
+et substantialiter est Deus; et ita secundum
+quod Deus est aliquid, et secundum quod
+homo est aliquid. Quod autem secundum has duas
+naturas sit aliud et aliud, sacris auctoritatibus et
+solidissimis fundamentis innitur.</p>
+</div>
+</div>
+
+<div type="textpart" n="13">
+<head>CAP. X. <hi>Quod Christus est aliud et aliud.</hi> </head>
+<p>Augustinus super Joannem:  « Aliud est Verbum
+Dei, aliud homo; sed Verbum caro factum est, id
+est homo. Non itaque alia Verbi, alia hominis persona,
+quoniam uterque Christus et una persona. » 
+Idem ad Felicianum:  « Aliud Dei Filius, aliud
+hominis filius, sed non alius. »  Item:  « Dei Filius
+aliud de Patre, aliud de matre. »  Item Leo papa:
+ « Christus etsi unum manet ab aeternitate, aliud
+tamen coepit esse in tempore; quae tamen in unitate
+<pb ed="PL" n="1067B"/>
+conveniunt, nec separationem possunt habere,
+nec finem. »  Item Augustinus <hi>De Trinitate:</hi>  « Forma
+Dei accepit formam servi, uterque Deus, uterque
+homo; sed uterque Deus propter accipientem Deum,
+uterque homo propter acceptum hominem. »  Idem
+in libro <hi>De Trinitate:</hi>  « Cum legitur caro Verbum
+factum <note>(Joan. I)</note>, intelligo verum Dei Filium, in
+carne agnosco verum hominis filium, uterque simul
+unam personam Deum et hominem ineffabilis
+gratiae largitate conjunctam. »  Idem super Joannem:
+ « Utrumque novimus in Christo, et unde aequalis
+est Patri, et unde illo major est Pater. Illud Verbum
+est, illud caro; illud Deus est, illud homo; et
+unus est Christus Deus et homo. »  Idem super
+Joannem: <hi>Qui credit in me,</hi> etc. <note>(Joan. VI)</note>. « Quia
+<pb ed="PL" n="1067C"/>
+homo apparebat, Deus in homine latebat, ne putarent
+eum hoc tantum esse quod videbant. Vult
+se credi talem tantum, qualis et quantus est Pater. » 
+Idem super psalmum illum: <hi>Exaltabo te, Domine,
+quoniam suscepisti me <note>(Psal. XXIX)</note></hi>,  « Christus nec
+Deus tantum, nec homo est, sicut diversi haeretici
+dogmatizaverunt, sed verus Deus, et verus homo;
+non duo tamen, sed unus est Christus. »  Item Augustinus
+in <hi>Enchiridion:</hi>  « Christus Jesus Deus de
+Deo est, homo autem est natus de Spiritu sancto
+ex Maria Virgine; utraque substantia, divina scilicet
+et humana, Filius unicus Dei Patris omnipotentis,
+ex quo procedit uterque unus; sed aliud
+propter Verbum, aliud propter hominem, non duo
+<pb ed="PL" n="1067D"/>
+filii Deus et homo, sed unus Dei Filius, Deus sine
+initio, homo a certo initio. »  Idem super Joannem:
+ « Agnoscamus geminam substantiam Christi, divinam
+scilicet, qua aequalis est Patri, et humanam
+qua major est Pater; utrumque autem simul non
+duo, sed unus est Christus. »  Idem in libro <hi>De fide</hi> 
+ad Petrum:  « Firmissime tene et nullatenus dubites,
+Dei Verbum quod caro factum est, duas
+naturas inconfusibiliter permanere; unam divinam,
+quam habet cum Patre communem; alteram humanam
+secundum quam dicit: <hi>Pater major me est <note>(Joan. XIV)</note></hi>.
+»  Item in libro <hi>De Trinitate:</hi>  « Cum Filius
+sit Deus et homo, alia substantia Deus, alia
+homo. Idem super Joannem: Anima et corpus duae
+res sunt, sed unus est homo; Verbum et homo duae
+<pb ed="PL" n="1068A"/>
+res sunt, sed unus Christus. »  Item Boetius contra
+Eutychen et Nestorium:  « Si hominem Christum
+intelligas, idem est Deus atque homo, quoniam
+natura Deus est, homo assumptione, suntque in eo
+gemina natura, gemina substantia, quoniam homo
+et Deus una persona est, quoniam idem homo atque
+Deus. »  Sed hic insurgunt qui contra nos sunt, quia
+dicit Boetius:  « Deus est Deus natura, homo assumptione, » 
+ac si dictum sit, quod Christus sit natura
+Deus, homo vero non natura, sed assumptione,
+quod non est verum. Ideo ita distinxit Boetius
+quod Deus est natura, et non ex assumptione, homo
+vero ita est natura quod assumptione. Sicut dicitur
+Deus est Deus natura, Salvator est gratia, quia
+quod Deus est, hoc est solius naturae; quod Salvator,
+<pb ed="PL" n="1068B"/>
+hoc est naturae ita quod gratiae. Si respondeant
+ipsi: Quomodo homo Christus homo est ex natura,
+Deus est autem ex assumptione? Non homo Christus,
+id est Christus habens hominem est habens
+hominem ex natura et Deus ex assumptione; imo
+potius est Deus ex natura, homo ex assumptione.
+Quanto igitur verius est quod nos cum Boetio sentimus,
+quia homo ille homo est ex natura sua, sed
+Deus ex assumptione, id est quia a Deo in unitatem
+personae assumptus est, et idem ipse Deus est;
+Deus est ex propria natura, sed homo ex assumptione,
+id est quia hominem assumpsit. Assumptio
+autem non excludit naturam, sed modum insinuat
+habendi naturam; qui per naturam aeternam Deus
+est, per naturam ex tempore assumptam homo est.
+<pb ed="PL" n="1068C"/>
+Ex praemissis liquido demonstratur quod Christus
+est aliud et aliud, et quod alia est et alia substantia:
+unde patet quod secundum quod homo est aliquid,
+et secundum quod Deus est aliud. Similiter
+secundum quod homo est aliqua substantia, et secundum
+quod Deus est alia substantia. Alioquin si
+Christus non est aliud et aliud, Christus non est
+Deus et homo. Si enim Christus est Deus et non
+aliud, Christus est tantum Deus; item, si Christus
+est homo et non aliud, Christus est tantum homo;
+ergo si Christus est Deus et non aliud, vel homo et
+non aliud, Christus non est Deus et homo. Si Christus
+est Deus et homo, ergo Christus est Deus et
+aliud, et homo est et aliud; quare Christus est aliud
+<pb ed="PL" n="1068D"/>
+et aliud.</p>
+</div>
+
+<div type="textpart" n="14">
+<head>CAP. XI. <hi>Quaedam quae his videntur contraria.</hi> </head>
+<p>Augustinus in <hi>Enchiridion:</hi>  « Quae bona voluntas
+et quae bona opera praecesserunt, quibus mereretur
+ille homo fieri una persona cum Deo? Nunquid
+antea fuit homo, et hoc ei singulare beneficium
+praestitum est, ut singulariter promereretur Deum?
+Nempe ex quo homo esse coepit, non aliud coepit
+esse homo quam Dei Filius, et hoc unicus, et propterea
+Dei Verbum; quia ab illo suscepta caro
+facta est utique Deus, aut quemadmodum est una
+persona quilibet homo, anima scilicet rationalis et
+caro: ita sit Christus una persona Deus et homo? » 
+Item Hilarius in libro <hi>De Trinitate:</hi>  « Quaero an
+filius hominis idem sit et Filius Dei, et cur alius
+<pb ed="PL" n="1069A"/>
+non sit Filius hominis, et aliud Filius Dei, Verbum caro
+factum. Et eum qui Filius Dei est, ipse et hominis
+sit filius, requiro quis in hoc filio hominis, qui et
+Filius Dei est, glorificatus sit. »  Hoc autem absque
+privilegio ita solvi posse conjicimus, ut sicut Augustinus
+de personis dicit tria pro tres; ita et hic
+aliud ponatur pro alius, quod patet in prosecutione.
+Augustinus etiam ita concludit sententiam:  « Una
+persona Deus et homo, »  non dicit una substantia
+vel una natura. Similiter accipitur illud Hilarii, vel
+quia non dicit Hilarius simpliciter, cum aliud non
+sit filius hominis, neque aliud Filius Dei, sed mox
+addit:  « Verbum caro factum. »  Non negat quin
+aliud sit filius hominis, aliud sit Filius Dei, sed
+dicit quod non aliud homo Christus, aliud Deus
+<pb ed="PL" n="1069B"/>
+homo. Cum enim dicitur aliud Deus, aliud homo,
+differentia naturarum ostenditur, cum vero dicitur
+Deus homo, sive Verbum caro, ita personae unitas
+exprimitur, ut utraque natura designetur; unde non
+est dicendum aliud filius hominis, aliud Filius Dei
+Verbum caro, ne praeter divinam et humanam tertia
+natura intelligatur in Christo. Vel ideo dicitur,
+non est aliud Filius Dei, aliud Filius Dei hominis;
+quia nihil est Filius Dei quod non sit filius hominis;
+nec e converso, licet Filius Dei sit unum et
+aliud, et filius hominis sit unum et aliud. Sicut non
+est alterius naturae Filius Dei quam filius hominis;
+cum tamen et filius hominis et Filius Dei sit unius et
+alterius naturae. Quod vero dicitur alibi: Aliud est
+<pb ed="PL" n="1069C"/>
+Filius Dei, aliud filius hominis, ita accipiendum est:
+aliud Filius Dei secundum quod Filius Dei, aliud est
+filius hominis secundum quod filius hominis, non
+quod aliquid sit Filius Dei quod non sit filius hominis,
+vel e converso. Vel ita: Aliud est Filius Dei, aliud
+est filius hominis, id est alia est haec natura, alia est
+illa. Saepe enim essentialia pro personalibus et
+personalia pro essentialibus posita reperiuntur.</p>
+<p>Item Hieronymus in epistola illa: <hi>Cogitis me, o
+Paula et Eustochium,</hi> ait:  « Altitudinem tanti mysterii
+diligenter intelligere et videre non potuerunt,
+qui autem duos filios, certe aut aliud Christum
+quam Dei Filium aestimavere. »  Hic videtur
+Hieronymus cum illis sentire qui dixerunt, quod
+Christus nihil aliud est quam Deus, nihil aliud
+<pb ed="PL" n="1069D"/>
+quam Dei Filius, et ita non est Christus aliud et
+aliud. Possumus et hic dicere quod genus pro genere
+posuit; unde et quidam libri planius alium
+non aliud, vel quia haec auctoritas duas haereses
+percutit: unam illorum qui dicunt duas personas
+velut duas naturas esse in Christo, et ideo asserunt
+dios esse filios, alium Dei Filium, alium hominis
+filium, alteram illorum qui Christum tantum creaturam
+credunt esse. Illud sic intelligendum videtur.
+Alud Christum quam Dei Filium existimavere.
+Aliud omnino quam Dei Filium, id est disparatum,
+sed hoc solummodo quod non est Dei Filius; creaturam
+enim tantum et non Dei Filium putaverunt;
+contra quos illud pervulgatum est, Filius a Patre
+solo est, non factus, nec creatus, sed genitus. Item
+<pb ed="PL" n="1070A"/>
+in eadem epistola:  « Sitivit Deus ac potavit in
+utero Virginis sine sui corruptione misceri atque
+uniri, ut unus esset Christus Deus et homo; ut una;
+esset persona, unaque substantia; »  ubi notandum
+quod multi hodie corrupte legunt pro subsistentia
+substantia, cum ipse Hieronymus sic accipiat substantiam
+sicut Graeci hypostasim; substantiam vero
+sive essentiam, sicut illi usiam, quod ex ipsa lectione
+totius epistolae cuilibet legenti manifestum
+est. Verumtamen si quis librorum multitudini credendum
+existimat quod Hieronymus ita scripserit,
+una persona unaque substantia, substantiam pro
+subsistentia, id est pro persona, secundum Graeci
+sermonis idioma, incunctanter accipiat; unde Augustinus
+in quinto libro <hi>De Trinitate:</hi>  « Plerique
+<pb ed="PL" n="1070B"/>
+nostrorum, qui Graeco tractant eloquio, dicere consueverunt
+mian usian tres hypostases, quod est
+Latine <hi>unam essentiam tres substantias.</hi> Sed quia
+nostra loquendi consuetudo jam obtinuit, ut hoc
+intelligatur cum dicimus essentiam quod intelligitur
+cum dicimus substantiam, non audemus dicere
+unam essentiam et tres substantias, sed unam
+essentiam, vel substantiam, tres autem personas. » 
+Item in VII:  « Loquendi causa de ineffabilibus ut
+fari aliquo modo possemus, dictum est a Graecis
+una essentia et tres substantiae, id est una usia,
+tres hypostases. Aliter enim Graeci accipiunt substantiam
+quam Latini. A Latinis enim dictum est
+una essentia vel substantia, tres personae. Quia non
+<pb ed="PL" n="1070C"/>
+aliter in sermone nostro, id est Latino, essentia
+quam substantia solet intelligi. Quod si Hieronymus
+unam solam in Christo substantiam assereret, id
+est naturam sive essentiam, non modo aliis catholicis,
+sed et sibi contrarius esset. Ait enim in <hi>Expositione
+fidei Catholicae:</hi>  « Sic confitemur in Christo
+unam Filii esse personam, ut dicamus duas perfectas
+et integras esse substantias, id est Deitatis
+et humanitatis, quae ex anima continetur et corpore. » 
+Cui auctoritati miror magistrum Petrum
+Lombardum istud subscripsisse.</p>
+<p>Ecce hic aperte ostendit humanitatis nomine
+animam et corpus intelligi. Errant igitur qui nomine
+humanitatis non substantiam, sed proprietatem
+quamdam, a qua homo nominatur significari
+<pb ed="PL" n="1070D"/>
+contendunt. Hoc vero, si Hieronymus sentiret, non
+duas diceret, sed tres substantias. Humanitatis
+enim quam dixit ex anima contineri et corpore, si
+non esset aliqua natura, id est substantialis proprietas,
+sed substantia, vel corpus est, vel anima,
+cum ex his, ut aiunt, in Christo aliquid constare
+non possit, sed nec corpus, nec anima ex corpore
+continetur et anima; unde dicimus hanc auctoritatem
+potius intelligendam sic: Confitemur in Christo
+unam Filii esse personam, ut dicamus duas
+perfectas et integras esse substantias, id est deitatis
+et humanitatis, hoc est Dei et hominis, qui homo
+ex anima continetur et corpore. Vel aliter duas
+substantias, id est duas naturas, id est deitatis et
+humanitatis intransitive, id est quae sunt deitas et
+<pb ed="PL" n="1071A"/>
+humanitas: quae humanitas continetur ex anima
+et corpore, id est ex natura animae et ex natura
+corporis; humanitas enim est natura composita ex
+natura corporis et ex natura animae. Quae est autem
+illa substantia, quam magister Petrus dicit
+numanitatis nomine significari? qua enim ratione
+animam magis quam corpus, aut corpus magis
+quam animam significat? Quare humanitas Christi
+non est aliquid, sed aliqua? Item, cum dicitur,
+humanitas Christi est anima, humanitas Christi est
+corpus, humanitas Christi est corpus et anima:
+idem est corpus quod anima, et idem est corpus
+quod corpus et anima. Sed hae locutiones verae
+sunt, et in eis idem supponitur. Et idem est anima
+quod corpus et anima. Sed humanitas Christi est
+<pb ed="PL" n="1071B"/>
+unum numero; ergo, si ipsa est anima, non est
+corpus; et, si ipsa est corpus, non est anima. Item,
+humanitas Christi est sola una substantia, ergo ipsa
+non est anima et corpus; quod si aliud hic subditur,
+humanitas Christi est corpus, aliud hic humanitas
+Christi est anima, et non est una humanitas, nec
+unum aliquid quod sit corpus Christi et anima,
+vel ex illis constans, potius dicendum esset Christus
+trium naturarum quam duarum, tres enim
+sunt naturae: natura divina, natura animae, natura
+corporis, et dicendus esset trinae substantiae potius
+quam geminae. Errant ergo potius qui nomine humanitatis
+substantialem proprietatem a qua homo
+nominatur, significari negant; sed sicut praediximus,
+vel in scriptis suis vel in disputationibus
+<pb ed="PL" n="1071C"/>
+asseruisse magister Petrus credebatur, postea nobis
+non asserenda, sed studiosius disserenda reliquit
+vel discutienda. Est ergo Christus aliud et aliud,
+et alia et alia substantia, alioquin si tantum esset
+divina substantia, non esset animalis nec
+corpus.</p>
+</div>
+
+<div type="textpart" n="15">
+<head>CAP. XII. <hi>Auctoritates quibus probatur quod Christus est animal et corpus.</hi> </head>
+<p>Quod autem Christus sit animal dicit Beda super
+Marcum: <hi>Aliud non manufactum aedificabo <note>(Marc.
+XIV)</note></hi>. « Dominus dixit: Suscitabo vivum animal, significans et spirans templum. »  Item, quod sit
+corpus, id est corporea substantia, dicit Hieronymus
+super alium locum in Evangelio Matthaei: <hi>Et
+<pb ed="PL" n="1071D"/>
+descendens Petrus de navicula,</hi> etc. <note>(Matth. XIV)</note>.
+ « Ecce Petrus super aquas ambulat. Ne ergo dubites
+Christum unum corpus esse, etsi super aquas
+ambulat. »  Item, tristitiam sic assumpsit quomodo
+et carnem Christus voluntate non necessitate;
+fuit enim tristis, ut Evangelium dicit. Si enim tristis
+non fuit, cum Evangelium dicat: <hi>Tristis est anima
+usque ad mortem <note>(Matth. XXVI)</note></hi>; ergo quando dicit:
+Dormivit Jesus <note>(Matth. VIII)</note>, non dormivit; vel cum
+dicitur manducasse <note>(Marc. II)</note>, non manducavit. Et
+ita nihil sanum relinquitur, ut etiam dicatur quia
+corpus non erat Christus. Item super Lucam:
+Corpus Christi granum sinapis <note>(Luc. XVII)</note>, quia
+accipiens Joseph in horto sepelivit, quod postea in
+resurrectione et ascensione crevit, expandit ramos
+<pb ed="PL" n="1072A"/>
+praedicatores scilicet per totum mundum mittens
+Hic autem corpus Christi non videtur accipiendum
+de parte hominis, quae cum anima constituit hominem.
+Illa enim non misit praedicatores, sed illud
+totum, illa scilicet corporea substantia quae est
+quoddam totum suum compositum, quod est Christus.
+Nemo autem sanctis doctoribus insultet propter
+illud documentum Aristotelis: Latent autem
+quandoque totum in partes ponentes, ut animal
+corpus sensibile. Nullo enim modo pars de toto
+praedicatur; quare non erit corpus genus animalis,
+eo quod pars est. Hic enim garriunt multi quod
+nullus homo sit corpus, ac si melius ista intelligant
+quam Porphyrius et Boetius et alii omnes sive
+interpretes Aristotelis, sive expositores nec attendunt
+<pb ed="PL" n="1072B"/>
+quod corpus multipliciter accipitur. Aliquando
+enim significat quamdam continuam quantitatem,
+aliquando idem quod corporea substantia, aliquando
+partem animalis, quae cum anima constituit animal,
+aliquando cadaver, aliquando collectionem
+quamdam, ut, cum dicitur: populus est unum
+corpus. Contra illos loquitur Aristoteles qui partem
+animalis dicebant genus animalis. Fuerunt qui
+dicerent quod animal nihil aliud esset quam corpus
+animalis. Alii vero dicebant quod animal nihil
+aliud esset quam anima animalis; unde usquecunque
+non est quis, cui erat contraria sententia corpus
+cujusque hoc est . . . utique, sicut ab eruditis
+accepimus, apud Graecos manifestum est quod in
+illa definitione corpus sensibile, prout eam reprehendit
+<pb ed="PL" n="1072C"/>
+Aristoteles, in uno vocabulo non solum omnium
+corporum, sed pars animalis intelligenda sit.
+Quod vero Christus secundum humanitatem sit
+quoddam totum, tam auctoritatibus quam rationibus
+probatur.</p>
+</div>
+
+<div type="textpart" n="16">
+<head>CAP. XIII. <hi>Quod Christus sit aliquid totum sive compositum.</hi> </head>
+<p>Augustinus super Joannem:  « Dominus Jesus
+Christus totum quod videbatur, et tenebatur, et
+crucifigebatur. Num totum hoc ipse est? Ipse est
+quidem, sed non totus. Illud quod viderunt Judaei,
+non hoc totus Christus. Et quid est? In principio
+erat Verbum <note>(Joan. I)</note>. »  Idem in eodem:  « Quia
+homo constat ex carne et anima, totus autem homo
+<pb ed="PL" n="1072D"/>
+in Christo; non enim partem deteriorem suscepisset,
+et partem meliorem deseruisset. Pars quippe
+hominis melior est anima, quam corpus. Quia ergo
+totus homo in Christo, quid est Christus, inquam?
+Verbum et homo. Quid Verbum et homo? Verbum,
+anima et caro? »  Item, Joannes Chrysostomus:
+ « Quia ergo pueri communicaverunt carni et sanguini,
+et ipse similiter participavit eisdem, id est
+pueris, quia factus est puer constans ex carne et
+anima. »  Item Augustinus super Joannem:  « Verbum
+caro factum est, id est Deus homo factus est
+in anima rationali et carne. Usus namque Scriptura
+est aliquando per solam animam totum significare
+hominem, aliquando per solam carnem. Per solam
+animam, ut: <hi>Descendit Jacob in Aegyptum in</hi> LXX
+<pb ed="PL" n="1073A"/> <hi>animabus 
+ <note>(Gen. XLVI)</note></hi>, per solam carnem, ut Isaias <note>(cap. LII)</note>:
+ <hi>Et videbit caro salutare Dei.</hi> Sic ergo
+dictum est, Verbum caro factum est, quasi diceretur
+Deus homo factus est. »  Idem: Accedit homo
+ad Deum et fit una persona, ut non sit semideus,
+quasi ex parte Dei Deus, et ex parte hominis homo,
+sed totus Deus et totus homo. »  Item Hilarius:
+ « Homini acquirebatur ut Deus esset, nunquid divinitati
+ejus? nunquid animae vel carni? non utique,
+sed homini constanti ex utroque. »  Idem:
+ « Christum non ambigimus esse Deum Verbum,
+neque rursum filium hominis ex anima et corpore
+constitisse ignoramus. »  Hieronymus in <hi>Expositione
+catholicae fidei:</hi>  « Sed confitemur in Christo unam
+Filii esse personam, ut dicamus duas perfectas et
+<pb ed="PL" n="1073B"/>
+integras esse substantias, id est deitatis et humanitatis,
+quae ex anima continetur et corpore. » 
+Item Anastasius [ <hi>l.</hi> Athanasius]:  « Maledictus qui
+totum hominem quem assumpsit Dei Filius, denuo
+assumptum et liberatum tertia die a mortuis resurrexisse
+non confitetur. Fiat, fiat. »  Idem:  « Perfectus
+Deus, perfectus homo ex anima rationali et
+humana carne subsistens. » </p>
+</div>
+
+<div type="textpart" n="17">
+<head>CAP. XIV: <hi>Rationes quibus idem probatur.</hi> </head>
+<p>Christus habet corpus humanum, illud constat
+ex partibus suis; ergo illae partes sunt partes Christi,
+vel alicujus quod est Christus. Item, Christus
+habet membra humana, caput, brachia, etc.; illa
+sunt membra Christi, ergo sunt partes Christi.
+Item, cum Christus sit homo, aut est homo habens
+<pb ed="PL" n="1073C"/>
+partes, aut non habens; si nullas habet partes, cum
+naturale sit homini habere partes, Christus caret
+partibus; si caret omnibus partibus hominis, caret
+corpore et anima, quod absit! Item, aliqua est statura
+Christi, quae non est, nec esse potest rei simplicis;
+ergo Christus est aliqua res composita.
+Item, Christus major est secundum tres dimensiones
+corporis aliquo composito; ergo aut aliquod
+simplex secundum has tres dimensiones majus est
+aliquo composito, aut Christus est aliquod compositum.
+Item, si Christus sine incremento membrorum
+suorum non crevit, sine incremento partium
+suarum non crevit; ergo aliqua pars ejus crevit,
+ergo erat aliquod totum, sive aliquod compositum,
+<pb ed="PL" n="1073D"/>
+Mira autem hebetudo hominum qui non attendunt,
+quod non aliquis, non digitus hominis possit esse, quin
+sit aliquod compositum; quanto minus totus homo
+et integer potest esse, quin sit aliquod compositum:
+nec nos praeterit Christum aliter dici totum sive
+compositum.</p>
+</div>
+
+<div type="textpart" n="18">
+<head>CAP. XV. <hi>Rationes ad idem.</hi> </head>
+<div type="textpart" n="1">
+<p>Augustinus in libro <hi>Sententiarum</hi> Prosperi:
+ « Christi persona constat et conficitur ex Deo et homine,
+cum ipse Christus unus sit Deus et verus sit
+homo. »  Idem in libro <hi>De Trinitate:</hi>  « Ex utraque
+substantia divinitatis et humanitatis unus atque
+idem est Deus, Dei et hominis Filius Jesus Christus,
+ut Deus verus, ita et homo verus. »  Item:
+ « Sic Deo conjungi potuit humana natura, ut ex
+<pb ed="PL" n="1074A"/>
+duabus substantiis fieret una persona; atque per
+hoc constat ex tribus, Deo, anima et carne. »  Item
+Joannes Damascenus:  « In Domino nostro Jesu
+Christo duas naturas cognoscimus, unam autem
+hypostasim, ex utraque compositam. Incarnatus
+est ergo Christus ex Virgine assumens primitias
+nostrae massae, ut ipsa exstiterit carnis hypostasis
+quae Dei Verbi hypostasis, et composita facta fuerit,
+quae prius simplex Verbi hypostasis; composita vero
+ex duabus perfectis naturis, deitate et humanitate. » 
+Idem:  « Confitemur has duas naturas unitas invicem
+in unam hypostasim compositam Filii Dei. » 
+Idem:  « Ex deitate et humanitate Deum perfectum
+et hominem perfectum, eumdem et esse et dici ex
+duabus et in duabus naturis confitemur. »  Item
+<pb ed="PL" n="1074B"/>
+Augustinus:  « Sicut est Christus veritas, ut dum
+totum accipias, verum est Verbum, vera anima,
+vera caro, verus Deus, verus homo. »  Idem:  « Non
+tantum Verbum Dei et hominis caro, sed etiam
+rationalis hominis anima, atque hoc totum, et
+Deus propter Deum, et homo propter hominem. » 
+Item Boetius in libro contra Eutychen et Nestorium:
+ « Si Dei atque hominis diversa substantia
+est, unumque in utrisque Christi nomen, non diversarum
+conjunctio substantiarum unam credimur
+fecisse personam; aequivocum est nomen Christi,
+et nulla potest diffinitione concludi. Quibus autem
+Scripturis nunquam Christi nomen generatur?
+Quid novi per adventum Salvatoris effectum est?
+Nam catholicis et fidei veritas et raritas miraculi
+<pb ed="PL" n="1074C"/>
+constat; quam enim magnum est, quamque novum,
+quod semel, et nullo alio saeculo possit evenire,
+ut ea quae solus Deus est natura, cum humana,
+quae ab ea diversissima erat, conveniret, atque
+ita ex distantibus naturis una fieret copulatione
+persona. »  Secundum vero Nestorii sententiam
+quid contigit novi?  « Servat, inquit, proprias divinitas
+humanitasque personas; quando enim non
+fuit divinitatis propria humanitatisque persona?
+quando vero non erit? »  Et post pauca:  « Quod
+si nulla ex homine atque Deo una persona conjuncta
+est, ergo omnes sanctos, scilicet homines. » </p>
+</div>
+<div type="textpart" n="2">
+<head> <hi>Epilogatio praecedentium.</hi> </head>
+<p>
+          <pb ed="PL" n="1074D"/>In his, ut dixi, longe aliter accipitur totum, sive
+compositum quam supra. Ibi enim dicitur Christum
+esse totum, et constare et compositum esse, sicut
+ex partibus, et hoc secundum humanitatem solam;
+hic vero non sicut ex partibus, sed sicut ex naturis,
+quod non significat hic alicujus rei integralem constitutionem,
+sicut frequentius, sed diversarum naturarum
+personalem solummodo unionem. Quod
+Augustinus dedit intelligere in illa auctoritate:
+ « Christi persona constat et conficitur ex Deo et
+homine. »  Mox enim subjecit:  « Cum ipse Christus
+verus sit Deus et verus homo, »  ac si diceret, hoc
+ideo dicimus, quia una persona Christi est duarum
+naturarum. Nunc quia illi, adversus quos nobis est
+sermo, impium putant et haereticum, quicunque
+<pb ed="PL" n="1075A"/>
+qualibet ratione dixerit Christum factum esse vel
+creatum, vel creaturam aliquam; super his sanctorum
+patienter audiant testimonia, omni exceptione
+et contradictione majora.</p>
+</div>
+</div>
+<div type="textpart" n="19">
+<head>CAP. XVI. <hi>Auctoritates ad idem.</hi> </head>
+<p>Apostolus: <hi>Qui factus est ei ex semine David <note>(Rom. I)</note></hi>.
+Item: <hi>Factum ex muliere <note>(Gal. IV)</note></hi>. Item: <hi>Inducite novum hominem qui secundum Deum creatus
+est 
+ <note>(Eph. IV)</note></hi>, quod Haimo de Christo exponit.
+Item Haimo:  « Non de Verbo loquitur Apostolus,
+sed de homine qui non erat antequam esset factus. » 
+Leo in sermone illo <hi>Exsultemus in Domino:</hi>  « Nativitatem,
+inquit, pueri in salutem humani generis
+procreati. »  Augustinus contra Maximianum:
+ « Deus Domini nostri Jesu Christi Christus secundum
+<pb ed="PL" n="1075B"/>
+hominem de Virgine natus est, ut non solum
+illi Pater esset qui eum genuit, sed etiam ejus Deus
+esset quem de ventre matris hominem creavit. » 
+Idem super Joannem:  « Quomodo creavit Mariam
+et creatus est per Mariam; sic dedit baptismum
+Joanni, et post baptizatus est a Joanne. In eodem
+magna misericordia Domini nostri Jesu Christi
+factum eum esse in tempore propter nos, per quem
+facta sunt tempora, factum esse inter omnia per
+quem facta sunt omnia, factum eum esse quod fecit;
+factus est enim homo qui hominem fecerat, ne
+periret quod fecerat. »  Hieronymus super Jeremiam: <hi>Creavit Deus novum super terram 
+ <note>(Jer. XXXI)</note></hi>,
+Nota, inquit, quod nativitas Salvatoris et conceptio
+Dei dicitur creatio in libro Sapientiae. <hi>Primum omnium
+<pb ed="PL" n="1075C"/>
+creata est <note>(Eccli. I)</note></hi>, quod sic exponitur:
+creata secundum humanitatem in consilio Dei Patris,
+scilicet pro salute humani generis praedestinata
+est incarnari. »  Ubi mox subditur:  « Notandum
+autem quod propter unitatem personae aliquando
+Christus dicitur genitus, aliquando creatus. » 
+Augustinus <hi>De Trinitate:</hi>  « Est ergo Deus, id est
+divina essentia vel Trinitas caput Christi secundum
+quod homo; quia divinitas, utpote creatrix,
+caput est creaturae assumptae. Hac interpretatione
+non pietas Filii minuitur, sed misericordia praedicatur. » 
+Item super haec verba Apostoli: <hi>Attendite
+vobis ne quis seducat vos per philosophiam et inanem
+fallaciam <note>(Coloss. II)</note></hi>. Augustinus:  « Tradiderunt
+<pb ed="PL" n="1075D"/>
+namque philosophi Deum non posse fieri creaturam,
+hominem non posse nasci de Virgine, vel mortuum
+reviviscere. »  Leo in alia homilia:  « O mira et exquisita
+propago! O nova et incredita conjunctio!
+Deus qui est et qui erat creator, fit creatura, qui
+immensus est capitur, divites constituens pauper
+efficitur, in corpore vestitur. »  Item Augustinus in
+libro <hi>De Trinitate:</hi>  « Factum quippe creaturam per
+quem omnis creatura facta est, omnem creaturam
+testem habere oportebat. »  Item <hi>De Trinitate:</hi> 
+ « Pertinebat ad justitiam bonitatemque Creatoris, ut
+per eamdem creaturam rationalem superaretur diabolus,
+quam se superasse gaudebat, et de ipso genere
+venientem, quod genus origine vitiata per
+iram tenebat universum. »  Idem: <hi>In ipso habitat
+<pb ed="PL" n="1076A"/>
+omnis plenitudo divinitatis corporaliter <note>(Coloss. II)</note></hi>,
+ « omnis, id est omni modo habitandi, ut etiam personaliter
+sit unita, quod non est in alia creatura. » 
+Idem:  « <hi>Pater major me est <note>(Joan. XVI)</note></hi>. Non carni
+suae solum, sed etiam menti quam gerebat humanae
+Deum Patrem praeferebat; quae tota sine dubio
+agnoscitur forma servi, quoniam servit tota creatura
+Creatori. »  Idem in libro <hi>De Trinitate: Qui in
+me credit, non in me credit <note>(Joan. VI)</note></hi>. « Quomodo
+in ipsum? quomodo non in ipsum? quomodo tantum
+contrarium sibique adversum potest intelligi?
+Qui in me credit, non in hoc quod videt credit, ne
+sit spes nostra in creatura; sed in illo qui suscepit
+creaturam, in qua humanis oculis appareret. »  Hieronymus
+super Marcum:  « Mansit super eum Spiritus,
+<pb ed="PL" n="1076B"/>
+hoc est unctio Christi secundum carnem, de
+qua dicitur: <hi>Unxit te Deus, Deus tuus, oleo laetitiae,</hi> 
+etc. <note>(Psal. XLIV)</note>, oleum non potest esse sub
+aqua, nec creator sub creatura. »  Ecce comparat
+hic Hieronymus spiritum oleo, hominem Christum
+aquae; unde vult ostendere convenienter dictum,
+mansit super eum Spiritus, non sub ea; quia sicut
+non potest oleum esse sub aqua, ita nec Spiritus
+creator sub Christo creatura. Item Augustinus in
+Sermone <hi>De physicis:</hi>  « Non te offendat quod ait
+factum, cum confiteamur natum; factum enim non
+confitemur nisi hominem. Deus autem semper faciens
+est. Fieri nescit, ut sit, sed fit, ut aliquid
+alicui, sicut dicitur: <hi>Domine, refugium factus es
+nobis <note>(Psal. LXXXIX)</note></hi>. Quando factus est, qui nunquam
+<pb ed="PL" n="1076C"/>
+factus est? Dominus autem Jesus Christus
+factus est, ut esset homo; ut qui creator semper
+erat, creatura esset; manens Deus, factus est homo,
+ut fieret quod non erat, ut non periret quod erat.
+Factum ergo dicit propter susceptionem creaturae. » 
+Idem super Joannem:  « Cum tradiderit regnum
+Deo et Patri, Deo creatori suo in quantum est
+homo, et Patri suo in quantum est Deus. »  Item
+Isaias <note>(cap. XLV)</note>: <hi>Rorate, coeli, desuper,</hi> etc., usque <hi>Ego Dominus creavi eum.</hi> 
+ Item Augustinus: <hi>Unxit
+te Deus, Deus tuus <note>(Psal. XLIV)</note></hi>;  « ex Graeco patet et
+ita intelligendum. O Deus, Deus tuus, id est creator
+tuus. »  Idem:  « Et pro eis sanctifico meipsum <note>(Joan.
+XVI)</note>, id est ego me hominem sanctifico, in me Verbo
+<pb ed="PL" n="1076D"/>
+quod est ab initio creationis suae, quando Verbum
+caro factum est. » </p>
+</div>
+
+<div type="textpart" n="20">
+<head>CAP. XVII. <hi>Auctoritates quae videntur esse contrariae.</hi> </head>
+<p>Hae omnes auctoritates manifeste declarant quod
+Christus sit factus, sive creatus, sive creatura; licet
+aliqua Scripturarum testimonia, si facie tenus
+inspecta, contrarietatem quamdam praetendant.
+Augustinus:  « Non est creatura per quem facta est
+omnis creatura. »  Item:  « <hi>In principio erat Verbum <note>(Joan. I)</note></hi>,
+non in principio fecit Verbum quomodo
+coelum et terram. Ecce quia non est creatura. » 
+Item in primo libro <hi>De Trinitate: Omnia per
+ipsum facta sunt <note>(ibid.)</note></hi>. »  Liquido apparet ipsum
+factum non esse per quem facta sunt omnia; et, si
+<pb ed="PL" n="1077A"/>
+factus non est, creatura non est, »  etc. Idem:  « <hi>Non
+assumes nomen Dei tui in vanum. <note>(Exod. XX)</note></hi>. Nomen
+ejus non debet in vanum accipi, ut putemus
+eum factum, per quem omnia facta sunt. »  Item,
+Ambrosius in primo libro <hi>De Trinitate:</hi>  « Probemus,
+inquit, creatum esse Dei Filium. Ubi sunt qui
+creaturam Christum appellant? Nam si creatus esset,
+subditus esset vanitati. Non ergo Christus
+creatura est, quia, attestante Apostolo, omnis creatura
+subjecta est vanitati <note>(Rom. VIII)</note>. »  Item
+Anastasius [ <hi>l.</hi> Athanasius]:  « Non factus, non creatus,
+sed genitus. Hanc autem contrarietatem quae videtur,
+facile est solvere secundum regulam illam Augustini
+in libro <hi>De Trinitate.</hi> Quapropter, inquit,
+cognita ista regula intelligendarum Scripturarum
+<pb ed="PL" n="1077B"/>
+de Filio Dei, ut intelligamus quid in eis sonet secundum
+formam Dei, in qua aequalis est Patri, et
+quid secundum formam servi quam accepit, in qua
+minor est Patre. »  Non conturbamur tanquam contrariis
+ac repugnantibus inter se sanctorum librorum
+sententiis. Nam secundum formam Dei aequalis
+est Patri et Filius et Spiritus sanctus, quia neuter
+eorum est creatura; secundum autem formam servi
+minor est Patre; quia ipse dixit <hi>Pater major me est <note>(Joan. XIV)</note></hi>.
+Minor est seipso, quia <hi>seipsum exinanivit <note>(Matth. XII)</note></hi>;
+minor Spiritu sancto, quia ipse
+dixit: <hi>In Spiritu Dei ejicio daemonia <note>(Luc. III)</note></hi>. Et
+iterum: <hi>Spiritus Domini,</hi> inquit, <hi>super me <note>(ibid.)</note></hi>.
+Secundum formam Dei omnia per ipsum facta sunt,
+secundum formam servi ipse factus est ex muliere
+<pb ed="PL" n="1077C"/>
+factus sub lege, etc. Hanc itaque, . . . . tanquam utilem
+regulam sequentes dicimus quia omnes auctoritates,
+quibus affirmatur Christum creatum sive
+creaturam esse, ad humanitatem ejus referendae
+sunt; quibuscunque vero hujusmodi aliquid negatur,
+ad divinitatem ipsius referri non dubitetur.
+Unde ipse Augustinus in eodem:  « Quid vero de
+ipso propter quid, et quid secundum quid dicatur,
+adjuvante Domino, prudens et diligens et pius
+lector intelligat. »  Hinc etiam Gregorius <hi>Surrexit,
+non est hic <note>(Marc. XVI)</note></hi>:  « Non est hic, inquit, per
+praesentiam carnis, qui tamen nusquam deest per
+praesentiam majestatis. Ecce et ibi erat secundum
+divinitatem, et ibi non erat secundum humanitatem. » </p>
+<p>
+            <pb ed="PL" n="1077D"/>Si quis ergo hanc regulam diligenter inspiciat,
+videbit in talibus nullam esse contrarietatem sive
+contradictionem. Maxime autem et auctoritates et
+rationes quibus probant sancti auctores sive doctores,
+Christum sive Dei Filium non esse creaturam
+contra Arianos facerent, qui dicunt Christum
+Filium Dei esse adoptivum, non genitum, sed factum
+et creatum. Magister Hugo de S. Victore
+istam reddit rationem quare Christus non sit creatura:
+ « Hoc est, inquit, creaturam esse aliquid
+de nihilo esse, hoc est esse aliquid ex nihilo fuisse;
+non autem omnis qui aliquid incipit esse non incipit,
+quia incipit esse aliquid. Sicut qui aliquid esse
+desinit, non ideo desinit, quia aliquid esse desinit.
+<pb ed="PL" n="1078A"/>
+Non ita aliquid esse desinit ut nihil sit, sed solum
+ut id quod esse desinit, jam non sit. Sicut non semper,
+qui aliquid esse incipit, quasi esse incipiat,
+ut aliquid sit, sed ut aliquid quod prius non fuit
+esse incipiat ut jam sit. Ita Christus quando esse
+incoepit, nec tamen aliquid ita esse incoepit quasi
+prius aliquid non fuisset; quia priusquam hoc fuit
+quod aliquando esse incoepit, fuit aliquid quod
+semper fuit, et nunquam coepit. »  Et circa finem
+capituli subdit:  « Paulus, inquit Ambrosius in libro <hi>De Trinitate,</hi> 
+ prohibet me creaturae servire, et
+Christo admonet serviendum. Non enim Christus
+fuit creatura. »  Et post pauca:  « Vide ergo quomodo
+Christum et factum et creatum, secundum
+aliquid affirmat, quem tamen creaturam esse negat. » 
+<pb ed="PL" n="1078B"/>
+In hoc capitulo venerabilis ille magister
+testatur quod Christus in tempore esse coepit aliquid
+quod prius non fuit, et quod Christus sit factus et
+creatus. Aliam autem ab ea quam praemisimus
+assignat rationem, quare Christus non sit dicendus
+creatura. Sed quia idem ipse Ambrosius cujus
+auctoritate nititur, sicut supra in proximo ostensum
+est, alibi asserit Christum creatum esse, et Augustinus
+et alii quilibet sancti doctores in hac
+assertione conveniunt; prior illa solutio secundum
+Regulam Augustini praeferenda videtur.</p>
+<p>Sed adhuc objicitur: Si Christus est aliquid creatum,
+ergo est aliquid posterius et minus Patre;
+quod est contra illud:  « In Trinitate nihil prius
+aut posterius, nihil majus aut minus. »  Item, si
+<pb ed="PL" n="1078C"/>
+Christus est aliquid creatum, est aliquid differens
+a Patre; in Trinitate autem nulla est differentia,
+nulla diversitas, sed convenientia et prima unitas.
+Similiter, Christus est alicujus naturae creatae;
+ergo est posterioris et minoris naturae quam Pater.
+Item, est alicujus naturae creatae; ergo est alterius
+naturae quam Pater. Vel sic: Natura Filii est
+creata, quod non Patris, ergo natura Filii est differens
+a natura Patris. Haec omnia ergo et hujusmodi
+facile solvuntur secundum praedictam regulam
+Augustini: Quia enim Christus geminae naturae
+est, refert quid de Deo et secundum quid dicatur.
+Item Ambrosius: Si Christus fuit aliquid personaliter
+unitum, mortuo Christo illud fuit, aut non.
+<pb ed="PL" n="1078D"/>
+Si Christo mortuo fuit, cum illud non esset nisi
+quoddam totum anima et carne compositum, illud
+totum sive compositum tunc fuit. Quod si illud unicum
+tunc non fuit per fruitionem Dei et personalem
+unionem, quam habuerat, amisit. Haec autem
+bona sine peccato mereri non potuit; ergo aut illud
+unitum peccavit, aut Deus injuste tali et tanto bono
+ipsum privavit. Possem hic dicere quod illud totum
+mirabiliter fuit in partibus separatis, sicut etiam
+localiter separatis, singulis hominibus, nihilominus
+est unus populus; et disgregatis singulis capitibus,
+nihilominus est unus grex; sicut et panis incisus
+non perit, sed in partibus suis existit; vino etiam
+in diversis vasis transfuso, in diversa manet illud
+vinum quod prius. Quid autem mirum si Christus
+<pb ed="PL" n="1079A"/>
+divulsis partibus hominis, totus homo erat, quandoquidem
+et mortuus vivebat, et in morte, sicut
+ante, perfectus Deus et perfectus homo erat. Verisimilius
+est tamen quod secundum integritatem et
+totalitatem suam ad tempus esse desiit, sed in meliori
+statu tertia die resurrexit. Et hoc eadem
+justitia qua secundum bona merita nihilominus
+sancti, resolutis corporum et animarum vinculis,
+per multa etiam temporum curricula a gloria resurrectionis
+differuntur, quod autem totum aliquod
+ad tempus esse desierit, videtur Anastasius de Christo
+sensisse: Qui, ait, maledictus qui totum hominem
+quem assumpsit Dei Filius denuo assumptum
+quod in morte fuit depositus, vel assumptum ideo
+dicit in resurrectione; tunc enim quem assumpserat
+<pb ed="PL" n="1079B"/>
+in personam, assumpsit in gloriam; unde est
+illud pro assumptione matutina, id est pro resurrectione
+mane facta. Legitur etiam super illud in
+Evangelio Joannis <hi>
+              <note>(cap. X)</note> Ego pono animam,</hi> etc.
+illud Augustini:  « Verbum ex quo suscepit hominem,
+id est carnem et animam, nunquam deposuit
+animam, ut esset anima a Verbo separata, sed
+caro animam posuit quando exspiravit, qua redeunte,
+surrexit. Mors itaque ad tempus carnem
+et animam separavit, sed neutrum a Verbo Dei. » 
+Ideo forte cum dixisset  « suscepit hominem, »  ita
+exposuit, id est carnem et animam, sed separavit
+neutrum a Verbo Dei. Ideo forte cum dixisset
+ « suscepit hominem, »  statim subjecit, id est carnem
+<pb ed="PL" n="1079C"/>
+et animam, ne hoc quod sequitur, scilicet nunquam
+deposuit, de composito ex carne et anima
+intelligeretur, quod in triduo illo non fuit, nisi
+tropice dicatur fuisse in partibus, quia partes ejus
+etsi ab invicem separatae, in terra tamen fuerunt.
+Quid autem in talibus proprie, quid etiam tropice
+dici possit aut debeat, prudens et diligens lector
+intelligat. Potest etiam simplicius intelligi: Suscepit
+hominem, id est carnem et animam, ut hac
+expositione diversae haereses percellantur. Quidam
+enim dixerunt Deum tantum humanam animam
+accepisse, alii vero tantum humanam carnem, sed
+procul dubio, qui totum hominem fecit, ut totum
+reficeret, totum suscepit. Ideo cum dixisset Verbum
+suscepit hominem, ne quis nomine hominis audito,
+<pb ed="PL" n="1079D"/>
+partem tantum hominis acciperet, addit: id est carnem
+et animam, non carnem sine anima, nec animam sine
+carne; quia sicut ait Augustinus:  « Factus est pro
+nobis verus homo et plenus, in eo verus, quia veram
+habet humanam naturam; in eo vero plenus,
+quia carnem humanam suscepit et rationalem animam. » 
+Relinquitur ergo firmum illud etiam indissolubile
+Christum ex tempore factum et creatum
+esse, unde et legitur quod Christus sive homo ille
+non semper fuerit.</p>
+</div>
+
+<div type="textpart" n="21">
+<head>CAP. XVIII. <hi>Auctoritates quibus probatur quod Christus non fuit semper.</hi> </head>
+<p>Super illum psalmum <hi>Exaudiat te Deus <note>(Psal.
+XIX)</note></hi> »  legitur auctoritas illa:  « Dum ait laetabimur,
+<pb ed="PL" n="1080A"/>
+magnificabimur, ostendit Propheta se unum
+de Ecclesia tanto tempore ante Christum. »  Item
+Augustinus et alii sancti doctores unanimiter docent
+quod quaedam membra caput, id est Christum
+praecesserunt, quaedam secuta sunt, juxta illud: <hi>Et qui praeibant et qui sequebantur clamabant: Hosanna
+filio David 
+ <note>(Marc. XI)</note></hi>. Si antiqui justi tempore
+Christum praecesserunt, ante Christum fuerunt. » 
+Item Augustinus super Joannem: habuit
+aliquando Dei Filius . . . humanae. « Idem ipse
+hominis filius nondum erat homo, non semper
+fuit hominis filius, et postea coepit habere quod
+habuit Dei Filius, sed ex quo fuit, totum habuit
+quod Dei Filius, non semper habuit hominis filius
+quod fuit Dei Filius. »  Idem:  « Sic nos electi
+<pb ed="PL" n="1080B"/>
+quomodo ille clarificatus, quia priusquam mundus
+esset nec nos eramus, nec ipse mediator Dei et
+hominum homo Christus Jesus. »  Item Haimo:  « Pater
+et Filius et Spiritus sanctus unus est Deus et
+Rex omnium saeculorum, scilicet praeteritorum, praesentium
+et futurorum. Homo vero assumptus a
+Verbo ex eo tempore rex est futurorum ex quo
+assumptus est a Verbo. Nam praeteritorum saeculorum
+non fuit rex homo ille quando erat. »  Item Augustinus:
+ « Christus naturaliter etsi forte homo est,
+recens est, tamen est aeternus Deus, si est homo
+recens, est homo qui non semper fuit. »  Item Augustinus:
+ « Ex quo homo esse coepit, ex illo est
+Deus. »  Idem:  « Creavit Virginem creandus ex Virgine.
+<pb ed="PL" n="1080C"/>
+Si creavit, erat, si creandus, nondum erat. » 
+Idem:  « Ita ab initio fidei suae homo quicunque
+gratia fit Christianus, sicut gratia homo ille ab initio
+factus est Christus. Homo ille non ab initio
+temporis, non ab initio mundi, sed ab initio suo,
+hominis scilicet, factus est Christus. »  Ergo homo
+ille habuit initium terrae, quare homo ille non semper
+fuit.</p>
+</div>
+
+<div type="textpart" n="22">
+<head>CAP. XIX. <hi>Auctoritates quae videntur contrariae.</hi> </head>
+<div type="textpart" n="1">
+<p>Augustinus super Joannem:  « Quomodo de
+mundo per quem factus est mundus, Deus de mundo
+post mundum facti sunt quia prius mundus, et sic
+homo de mundo, prius autem Christus, deinde
+mundus, quoniam ante mundum Christus, ante
+Christum nihil, quia in principio erat Verbum. » 
+<pb ed="PL" n="1080D"/>
+Item Isidorus:  « Pauliani a Paulo Samosateno
+exorti sunt, qui dicunt non semper fuisse Christum,
+si a Maria sumpsisset exordium. »  Alibi etiam legitur:
+ « Puer ille creavit stellas. »  Et ipse Christus: <hi>Ego principium qui loquor vobis 
+ <note>(Joan. VIII)</note></hi>.</p>
+</div>
+<div type="textpart" n="2">
+<head> <hi>Solutiones.</hi> </head>
+<p>Harum contrarietatum similis est solutio ac praecedentium
+secundum regulam S. Augustini, ut auctoritates
+quae dicunt Christum sive hominem illum
+non semper fuisse, ad personam illam secundum
+humanitatem referantur; illae vero quae dicunt
+semper fuisse de eadem persona secundum divinitatem
+accipiantur. Potestque dici quod aliquando
+hoc nomen Christus sive per hunc sermonem homo
+<pb ed="PL" n="1081A"/>
+ille significatur persona, aliquando substantia sive
+natura ipsius personae. Quando ergo dicitur Christus
+sive homo ille non semper fuit, substantia illa
+sive natura supponitur, quando vero dicitur Christus
+sive homo ille semper fuit, non natura humana
+vel divina sed persona subditur. Ad explanationem
+etiam horum verborum Deus est homo et
+homo est Deus, Deus est Deus et homo, homo est
+homo et Deus, Deus factus est homo, et homo factus
+est Deus, hujusmodi consideratio non erit inutilis,
+utrumque enim illorum nominum Deus et homo
+aliquando personam, aliquando naturam sive substantiam
+significat. Cum ergo dicitur Deus est
+homo, hoc dicitur quod persona divina est substantia
+humana, e converso cum dicitur homo est Deus,
+<pb ed="PL" n="1081B"/>
+hoc dicitur quia substantia humana est persona
+divina. Cum vero dicitur Deus est Deus et homo,
+uni personae duae naturae attribuuntur. Similiter
+cum dicitur homo est homo et Deus, eidem personae
+eaedem duae naturae attribuuntur. Item, cum dicitur
+Deus factus est homo, hoc dicitur quod persona divina
+facta est substantia humana. Cum vero dicitur
+homo factus est Deus, hoc dicitur quod substantia
+humana facta sit persona divina. Non tamen nego
+frequenter his locutionibus unionem sive habitum,
+sive assumptionem figurate significari. Nunc vero
+sequestrata paulisper hujusmodi figura, proprios
+liceat distinguere intellectus; quando enim factus
+est homo aut substantia sive natura divina facta
+est substantia sive humana natura, aut persona
+<pb ed="PL" n="1081C"/>
+divina facta est persona quae ipsa prius non fuerat,
+aut natura sive substantia divina facta est
+persona humana quae non semper fuerat, aut persona
+divina facta est natura sive substantia humana.
+Similiter quando homo factus est Deus,
+aut quaedam persona humana facta est persona
+divina, aut natura sive substantia humana facta
+est substantia divina, aut natura sive substantia
+humana facta est persona divina. Cum ergo impossibile
+sit utramque istarum naturarum sive alteram
+factam esse aliam, hoc enim fieri non posset,
+sine conversione vel confusione substantiae, quod
+esset contra illud Athanasii:  « Unus autem non
+conversione divinitatis in carnem, sed assumptione
+<pb ed="PL" n="1081D"/>
+humanitatis in Deo, unus omnino non confusione
+substantiae, sed unitate personae. »  Cum etiam impossibile
+sit personam divinam et personam humanam
+vel alteram earum esse aliam, hoc enim
+nullatenus fieri posset, nisi permistione quadam
+utraque in alteram transiret, et altera pars
+esse desineret. Cum etiam haec impossibilia sint
+quod natura divina in Christo facta sit aliqua persona,
+et quod illa persona facta sit natura divina,
+hoc autem fieri non posset quin Christus unus et
+alius esset contra illud Athanasii: Cum sit Deus
+et homo, non duo tamen, sed unus est Christus.
+Cum haec, inquam, omnia impossibilia sint, haec
+duo verae et catholicae fidei relinquuntur, quod
+persona divina facta est natura humana, sive substantia
+<pb ed="PL" n="1082A"/>
+humana facta est persona divina, et sic
+una persona est duae substantiae, et duae substantiae
+sunt una persona; alioquin nec Deus factus
+est homo et homo Deus, nec unus Christus est
+Deus et homo; quod vero in hac disputatione naturam
+et substantiam indifferenter accipimus,
+quemquam movere non debet. Boetius enim contra
+Eutychen et Nestorium naturam quadrupliciter
+describit. Prima descriptio sic assignatur: Natura
+est earum rerum, quae cum sint, quoquo modo intellectu
+capi possunt, hanc ait omnes res includere
+quae sunt. Secunda sic: Natura est vel quod facere
+vel quod pati possit. Habes, inquit, diffinitionem
+ejus significationis naturae qua tantum substantiis
+copulatur. Qua in re substantiae quoque reddita est
+<pb ed="PL" n="1082B"/>
+diffinitio.</p>
+<p>Nam si nomen naturae substantiam monstrat,
+cum naturam descripsimus, substantiae quoque est
+assignata. Descriptio tertia proponitur hoc modo:
+Natura est motus principium secundum se, non per
+accidens. Hic vero, ut ipse ait, naturae nomen relictis
+incorporeis substantiis ad corporales usque
+contrahitur, ut corporeae tantum substantiae naturam
+habere videantur. Quarta etiam subditur: Natura
+est unamquamque rem informans specifica differentia.
+Cum tot modis dicatur et diffiniatur natura, tam
+Catholici quam Nestorius secundum ultimam diffinitionem
+duas in Christo naturas esse constituerunt.
+Neque enim easdem dicunt in Deum atque in hominem
+differentias convenire. Ecce, teste Boetio, aliquando
+<pb ed="PL" n="1082C"/>
+nomine naturae intelligitur substantia. Augustinus
+super illum locum psalmi: <hi>Infixus sum in
+limo profundi et non est substantia <note>(Psal. LXVIII)</note></hi>.
+Substantia intelligitur id quod sumus a Deo: naturae
+ipsae substantiae dicuntur, ut homo, pecus, terra,
+coelum, et hujusmodi omnia; unde et in libro <hi>De
+Trinitate</hi> formam, id est naturam humanam, dicit
+esse personam Filii:  « Forma, inquit, illa suscepti
+hominis Filii persona est, non etiam Patris. »  Quapropter
+Pater invisibilis una cum Filio secum invisibili,
+eumdem Filium visibilem faciendo, eum misisse
+dictus est. Ecce formam sine dubio ita accepit,
+ac si diceret naturam; unde idem in libro <hi>De
+fide</hi> ad Petrum:  « Cum de Christo audis quia in
+<pb ed="PL" n="1082D"/>
+forma Dei erat, oportet te agnoscere firmissimeque
+tenere in illo formae nomine naturalem plenitudinem
+debere intelligi. In forma igitur Dei erat, de quo
+natus erat. »  Idem, non aliud fuit illa Dei summi
+exinanitio, nisi formae servilis, id est naturae humanae
+susceptio. Utraque ergo in Christo est forma,
+quia utraque natura et plena est in Christo substantia
+divina et humana. Et hic pro eodem accepit
+formam et naturam sive substantiam. Hilarius quoque
+in libro <hi>De Trinitate</hi> ait:  « Vere in forma non
+alia intelligentia est quam in Dei munere natura.
+Quod autem Christus sit divina natura, nemo catholicus
+negat. »  Quod autem sit natura humana,
+praemissis et aliis auctoritatibus multis comprobatur;
+quare Christus est duae naturae, quia est duae
+<pb ed="PL" n="1083A"/>
+substantiae; et est duarum naturarum, quia duas
+habet, secundum Boetium, specificas sive substantiales
+differentias, divinitatem et humanitatem; et
+quae secundum naturam semper a se invicem longe
+differunt, et contra naturam in unitatem personae
+inseparabiliter conveniunt. Utrum autem proprie
+vel improprie Boetius specificas differentias dixerit
+supra diximus. Illud etiam quod ait Boetius, neque
+easdem in Deum et hominem differentias convenire,
+si utroque nomine Dei scilicet et hominis persona
+significetur, stare non potest. Omnia enim quae conveniunt
+Christo, conveniunt personae Dei et hominis.
+Una enim et eadem est persona Dei et hominis,
+quae a seipsa non differt; sed his nominibus
+duae substantiae hic significantur, quibus eaedem
+<pb ed="PL" n="1083B"/>
+differentiae non conveniunt. Alii vero, sicut jam
+diximus, et iterare non piget, utrumque nomen
+personam non naturam significat, ut cum dicitur
+Deus passus est et similia, nihil de divinitate dicitur,
+sed de divina persona. Et cum dicitur, homo
+seipsum suscitavit et similia, nihil humanitati attribuitur,
+sed personae hominis, scilicet Christi, quae
+non est alia persona quam Dei; una est enim persona
+Dei et hominis, licet una et alia natura. Si
+qui mirantur quod duplicem hujusmodi significationem
+in his nominibus habere contendimus, quid in
+his dicent: Deus genuit, Deus genitus est, Deus
+procedit, sive processit? Nonne in singulis de persona
+servi est? Nonne de substantia? Sed tamen
+<pb ed="PL" n="1083C"/>
+hae tres proprietates his tribus verbis personis tantum
+attribuuntur, ut quidam ex illa auctoritate
+Joannis Damasceni conjiciunt: Non differunt ab invicem
+hypostases secundum characteristica idiomata,
+id est determinativas proprietates. Characteristica
+vero, id est determinativa sunt, id est hypostases
+determinant. Hic tamen non dicitur quia
+hae proprietates divinae naturae non conveniant,
+sed hoc potius quod non naturam a seipsa, sed
+personas ab invicem distinguant; hanc autem quaestionem
+utrum una substantia sive natura genuit
+et genita sit et procedat, perplexam non credit
+quisquis existimat quod non unus et idem Deus
+genuit et genitus est et procedit; vel qui e contrario
+sentit quod una res et eadem et gignens est in Patre,
+<pb ed="PL" n="1083D"/>
+et genita in Filio, et procedens in Spiritu sancto.
+Sed de his alias disputabitur, nunc ad propositum
+revertamur. Quid etiam de eis dicent, Deus est
+unus, Deus est trinus, Deus est Trinitas, Deus est
+Pater et Filius et Spiritus sanctus? Nonne de substantia
+sermo est? Nonne de personis sive persona?
+Audiant etiam unde magis mirari possunt. Augustinus
+in <hi>Expositione symboli</hi> ait:  « Si quis dixerit
+atque crediderit hominem Jesum Christum a Filio
+Dei assumptum non fuisse, anathema sit. »  Hic sine
+dubio homo Jesus Christus non pro persona accipitur,
+sed pro substantia. Alibi vero personam
+potius significat, ut cum dicitur homo Jesus aequalis
+est Deo et coaeternus Patri, et creavit omnia, et
+similia. Haec de persona quam assumpsit, non de
+<pb ed="PL" n="1084A"/>
+natura vel substantia quae assumpta est intelligenda
+fore nemini sapientum ambigere licet.
+</p>
+      </div>
+
+<div type="textpart" n="3">
+<head> <hi>Opiniones haereticorum.</hi> </head>
+<p>Non timent condiscipuli mei, sed timeo ego ne
+anathema istud involvat:  « Si quis dixerit atque
+crediderit, »  etc., quia non dicunt nec credunt aliquem
+hominem a Filio Dei assumptum fuisse. Hanc
+vero distinctionem geminae significationis sive acceptionis
+utriusque horum nominum Deus et homo,
+haereticos omnes aut omnino latuisse aut in erroris
+sui periculo subterfugisse non dubito, qui vel duas
+personas vel unam solam substantiam sive naturam
+Christum esse dogmatizaverunt; ut Nestorius,
+qui Christum confitens Deum esse et hominem, his
+duobus nominibus duas in Christo personas intelligendas
+<pb ed="PL" n="1084B"/>
+esse putavit. Eutyches vero Deum factum
+hominem confitens, in una persona manere duas
+naturas non credidit, id falso arbitratus, quod si in
+Christo essent duae rationales naturae, duae necessario
+essent personae; quorum miseram stultitiam,
+stultum et miserum est tot greges scholarium, his
+temporibus, in hac tanta luce et gloria Christianae
+fidei, sive magistrorum amore, sive qualibet alia
+causa blandiente, pertinaciter imitari. Me vero non
+metuo vel ingratitudinis vel levitatis damnari, si quae
+junior accepi vel tradidi, nunc tamen senior et sanior
+graviori et saniori judicio immutaverim. Non
+est hoc culpa levitatis, nisi leves judicandi sunt
+omnes peccatores qui vel sero poenitent; non ingratitudinis,
+<pb ed="PL" n="1084C"/>
+nisi haec gratia debeatur magistris, ut
+eorum sequamur errores; cum unus sit magister
+noster qui in coelis est, contra quem quidquam sentire
+vel cuiquam consentire non licet.</p>
+</div>
+</div>
+
+<div type="textpart" n="23">
+<head>CAP. XX. <hi>Conclusio ex praemissis quae in exordio proposita sunt.</hi> </head>
+<div type="textpart" n="1">
+<p>Quoniam itaque quae in exordio proposuimus,
+prout capiebant brevitas operis et parvitas opificis,
+auctoritatibus et rationibus roborata sunt, sanctos
+Patres et institutos fidei sequens audeo dicere, credere
+et confiteri quod Christus est aliquis homo et
+utique sanctissimus et beatissimus hominum; et quod
+Christus secundum humanitatem est aliquid, et utique
+verus homo, animalis verum corpus, natura, substantia,
+unum totum. Et quod ipse secundum alteram naturam
+<pb ed="PL" n="1084D"/>
+increatus et creator; secundum alteram et creatus
+et creatura. Non tantum dico simpliciter Filius
+Dei est creatura, vel etiam Christus est creatura, sed
+hoc addito secundum humanitatem, sicut ait Apostolus: <hi>Qui factus est ex semine David secundum carnem <note>(Rom. I)</note></hi>,
+unde Augustinus:  « Hoc dicit Apostolus
+ne putetur homo tantum. Dicendo namque eum factum
+secundum carnem, innuit esse alteram naturam
+secundum quam est infactus, scilicet divinam. » 
+Ubi occurritur impietati haereticorum, qui obtuso
+corde hoc capitulum intelligentes, Christum tantum
+hominem esse accipiunt, divinitatem vero in eo
+non intelligunt. Addendo enim secundum carnem,
+servando divinitati suam dignitatem, qua Christus
+Verbum Dei Patris est, per quod facta sunt omnia;
+<pb ed="PL" n="1085A"/>
+non enim est factus secundum id quod Verbum Dei
+est. Ideoque Apostolus cum factum diceret Christum,
+addidit <hi>secundum carnem,</hi> ut secundum Verbum
+quod est Filius Dei non factum a Deo, sed natum
+esse monstraret.</p>
+      </div>
+<div type="textpart" n="2">
+<head> <hi>Cum de Christo agitur, distinguendum est quid de eo et secundum quid dicatur.</hi> </head>
+<p>Quoties autem verba sanctorum vel ipsius Domini
+hujusmodi determinationes non habent, ut est
+illud: <hi>Pater major me est <note>(Joan. XIV)</note></hi>. <hi>Spiritus Domini
+super me <note>(Luc. III)</note></hi>. <hi>Ab initio et ante saecula
+creata sum <note>(Eccli. XXIV)</note></hi>. <hi>Ego Deus creavi eum <note>(Isa.
+XLV)</note></hi>. <hi>Minuisti eum paulo minus ab angelis <note>(Psal.
+VIII)</note></hi>, et similia; tunc recurrendum est ad praemissam
+Augustini auctoritatem, qua monemur distinguere
+<pb ed="PL" n="1085B"/>
+cum de Christo agitur, quid de eo et secundum
+quid dicatur. Ut ergo sicut a principio, ita et in
+fine hujus Eulogii quod de pauperie mea gratiae
+vestrae destinavi, licet sim novissimus in Ecclesia,
+totius Ecclesiae principem sed Patrem, judicem sed
+pastorem alloquor. Hoc est desiderium meum, haec
+est petitio mea, ut, sicut Romani pontificatus apicem
+decet, generali decreto et in perpetuum valituro
+sublimitas vestra praecipiat omnes nos in unum
+de homine assumpto certa sapere. Et hoc amplius
+de assumptione hominis quam de assumptione vestis
+sentire: quod Deus qui assumpsit, est homo
+qui assumptus est, sicut Deus qui creavit est homo
+<pb ed="PL" n="1086A"/>
+qui creatus est, Deus qui suscitavit est homo qui
+suscitatus est, et clarificavit et clarificatus est.
+Eadem etiam auctoritate vestra, quam nulli hominum
+contemnere licet omnes inviolabilis praecepti
+necessitatem sive spontanei, sive inviti suscipiamus,
+ut simul et similiter confiteamur et contra Eutychem
+unam personam Christi duas esse substantias,
+et contra Nestorium duas substantias unam
+personam, et contra Appellem et Manichaeum Deum
+non in fantasia hominem apparuisse, sed vere et
+essentialiter hominem exstitisse, et contra Appollinarem
+non solum corpus, sed corpus et animam
+simul assumpsisse, in quibus et ex quibus perfectus
+homo dignoscitur, et contra Aligios Christum non
+modo hominem esse, sed hominem qui ex tempore
+<pb ed="PL" n="1086B"/>
+coepit, et Verbum quod erat in principio, et contra
+Paulinos Christum Dei Filium semper fuisse, non
+a Maria sumpsisse initium, quia idem ipse et secundum
+divinitatem creator fuit ante creandam
+Virginem. Haec et his consentanea quaelibet catholica
+sunt; et nisi credantur in Ecclesia, non moneri
+tantum, sed juberi etiam possunt. Credere namque
+necesse est quae nisi quisque fideliter firmiterque
+crediderit, salvus esse non poterit.</p>
+<p><emph> <hi>Haec conclusio est inserta petitioni, ex qua scribentis
+intentio plenius quam prooemio declaratur. Explicit
+feliciter.</hi> </emph>
+</p>
+      </div>
+  </div>
+</div></body></text></TEI>

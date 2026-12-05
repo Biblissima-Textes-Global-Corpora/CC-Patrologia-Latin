@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Confessio</title>
+      <author><persName>Bruno Carthusianorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Bruno Carthusianorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">153</biblScope>
+        <biblScope unit="column" from="571A" to="572B"/>
+        <idno type="mlat-text">10480</idno>
+        <idno type="mlat-source">BruCar.Confes8</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2035/5446/10480"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Confessio</head>
+<p>
+          <pb ed="PL" n="571A"/> <hi>Fidem magistri Brunonis, quam communiter fratribus
+suis protestatus est, cum horam sibi appropinquare
+sensisset, ut omnis carnis viam ingrederetur,
+scriptam servare curavimus, eo quod satis intime
+coram Deo nos illius fidei testes esse rogaret.</hi> </p>
+<p>Credo firmiter in Patrem, et Filium, et Spiritum
+sanctum, Patrem ingenitum, Filium unigenitum,
+Spiritum sanctum ex utroque procedentem, et has
+tres personas unum Deum. Credo quod idem Dei
+Filius conceptus sit de Spiritu sancto ex Maria Virgine.
+Credo quod virgo castissima fuerit ante partum,
+virgo in partu, et post partum virgo in aeternum
+permanserit. Credo quod idem Dei Filius conceptus
+sit inter homines, ut verus homo, sine
+peccato. Credo quod idem Dei Filius invidiose a
+perfidis Judaeis captus sit, injuriose tractatus, injuste
+<pb ed="PL" n="571B"/>
+ligatus, consputus, flagellatus, mortuus et sepultus.
+Descendit ad inferos, ut captivos suos inde
+liberaret, descendit propter redemptionem nostram,
+et resurrexit. Ascendit ad coelos, inde venturus est
+judicare vivos et mortuos. Credo sacramenta quae
+<pb ed="PL" n="572A"/>
+catholica credit et veneratur Ecclesia, et nominatim
+quod consecratur in altari, verum corpus esse,
+veram carnem, et verum sanguinem Domini nostri
+Jesu Christi, quem et nos accipimus in remissionem
+peccatorum nostrorum, in spem salutis aeternae.
+Credo carnis resurrectionem, vitam aeternam. Amen.
+Confiteor et credo sanctam atque ineffabilem Trinitatem,
+Patrem, et Filium, et Spiritum sanctum,
+unum Deum naturalem, unius substantiae, unius
+naturae, unius majestatis atque virtutis. Et Patrem
+quidem non genitum, non creatum, sed ingenitum
+profitemur. Ipse Pater a nullo originem ducit, ex
+quo Filius nativitatem, et Spiritus sanctus processionem
+accepit. Fons ipse igitur et origo est totius
+divinitatis: ipse quoque Pater essentia quidem ineffabilis,
+<pb ed="PL" n="572B"/>
+substantia sua Filium genuit ineffabiliter,
+nec tamen aliud quam quod ipse est. Genuit Deus
+Deum, lux lucem. Ab ipso ergo est omnis paternitas
+in coelo et in terra. Amen.
+
+</p>
+      </div>
+</div></body></text></TEI>

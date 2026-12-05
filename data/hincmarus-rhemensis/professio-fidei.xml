@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Professio fidei</title>
+      <author><persName>Hincmarus Rhemensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hincmarus Rhemensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">125</biblScope>
+        <biblScope unit="column" from="1199D" to="1200D"/>
+        <idno type="mlat-text">9248</idno>
+        <idno type="mlat-source">HinRhe.ProFid3</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1582/4222/9248"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Professio fidei</head>
+<p>
+          <pb ed="PL" n="1199D"/>Ego Hincmarus hujus sedis ordinandus archiepiscopus,
+et sacro ministerio vestro, sancti Patres,
+praedicationis officium suscepturus:</p>
+<p>Confiteor sanctam atque ineffabilem Trinitatem
+Patrem, et Filium, et Spiritum sanctum, unum
+Deum naturaliter esse, unius substantiae, unius naturae,
+unius majestatis, atque virtutis. Dominum
+quoque nostrum Jesum Christum de Deo Patre ante
+tempora genitum, eumdemque sub tempore de Spiritu
+sancto conceptum, et de Maria Virgine natum
+credo. Qui passus pro redemptione humani generis,
+ad inferna descendit, indeque victor resurgens, et
+in coelos ascendens, venturus est in fine saeculi, ut
+reddat singulis prout gesserunt in corpore positi,
+<pb ed="PL" n="1200D"/>
+sive bonum, sive malum. Praeterea constitutiones
+quatuor principalium conciliorum, Nicaeni, Constantinopolitani,
+Ephesini et Chalcedonensis: canones
+quoque synodorum, et decreta quae orthodoxa fides
+suscipit et complectitur, me suscipere, tenere et
+praedicare velle confiteor. Haereses vero et schismata,
+quae catholica Ecclesia anathematizat, et quidquid
+sanae fidei adversatur, condemno, respuo et anathematizo.
+Beato vero Petro et vicario ejus debitam
+subjectionem et obedientiam, suffraganeis vero nostris
+adjutorium me exhibiturum profiteor; et huic
+professioni meae coram Deo et angelis ejus, sub testimonio
+quoque praesentis Ecclesiae subscribo.
+
+</p>
+      </div>
+</div></body></text></TEI>

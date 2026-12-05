@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Praeludium</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">74</biblScope>
+        <biblScope unit="column" from="9A" to="10A"/>
+        <idno type="mlat-text">8031</idno>
+        <idno type="mlat-source">AucVar.Praelu7</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/3030/8031"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>
+<pb ed="PL" n="9A"/> <hi>Joannes Damascenus, orat. 3, de Imaginibus.</hi> 
+</head>
+<p> <emph>793</emph> <foreign xml:lang="greek">Ἐκ τῆς Φιλοθέου ἱστορίας Θεοδωρίτου ἐπισκόπου
+Κύρου, εἰς τὸν βίον τοῦ ἁγίου Συμεῶνος τοῦ κιονίτου·
+περὶ γὰρ Ἰταλίας περιττόν ἐστι καὶ λέγειν. Φασὶ γὰρ οὔτως
+ἐν Ῥώμῃ τῇ μεγίστῃ πολυθρύλλητον γένεσθαι τὸν ἄνδρα,
+ὡς ἐν ἅπασι τοῖς τῶν ἐργαστηρίων προπυλαίοις εἰκόνας
+αὐτῷ βραχείας ἀναστῆσαι, φυλακήν τινά σφισιν καὶ
+ἀσφάλειαν ἐντεῦθεν πορίζοντας</foreign>:  « Ex Philotheo Theodoreti
+episcopi Cyri, in sancti Simeonis in columna
+degentis Vitam; nam de Italia quid attinet loqui?
+Aiunt enim virum hunc in maxima urbe Romana usque
+adeo clarum ac celebrem exstitisse, ut etiam in
+omnibus officinarum vestibulis homines parvas imagines
+ipsi erigerent, hinc videlicet praesidium sibi
+ac securitatem quamdam comparantes. » </p>
+<p>
+            <emph>
+              <pb ed="PL" n="10A"/> <hi>Synodus VII generalis, quae est</hi> II <hi>Nicaena, oct.</hi> 4.</emph>
+          </p>
+        <p> <foreign xml:lang="greek">Θεοδωρίτου ἐπισκόπου Κύρου ἐκ τοῦ βίου Συμεὼν τοῦ
+Στυλίτου, οὗ ἡ ἀρχή· Συμεώνην τὸν πάνυ τὸ μέγα θαῦμα
+τῆς οἰκουμένης. Καὶ μεθ' ἕτερα· Φασὶ γὰρ οὕτως ἐν Ῥώμῃ
+τῇ μεγίστῃ πολυθρύλλητον γένεσθαι τὸν ἄνδρα, ὡς ἐν
+ἅπασι τοῖς τῶν ἐργαστηρίων προπυλαίοις εἰκὸνας αὐτῷ
+βραχείας ἀναστῆσαι, φυλακήν τινά σφισιν Καὶ ἀσφάλειαν
+ἐντεῦθεν πορίζοντας</foreign>:  « Theodoreti episcopi Cyri de
+Vita Simeonis Stylitae, cujus initium est: Simeon,
+qui valde magnum erat miraculum orbis. Et post
+alia: Aiunt enim hunc virum in maxima Roma famosissimum
+fuisse, et qui in omnibus ergasteriorum
+foribus iconas ipsi breves erigerent, custodiam quamdam
+sibi ex hoc et munimen acquirentes. » 
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Leges ecclesiasticae</title>
+      <author><persName>Maccabaeus Scotorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Maccabaeus Scotorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="1189A" to="1190A"/>
+        <idno type="mlat-text">10451</idno>
+        <idno type="mlat-source">MacSco.LegEcc9</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2025/5417/10451"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Leges ecclesiasticae</head>
+<p>
+          <pb ed="PL" n="1189A"/>Christo initiatum ad profanum judicem non vocato;
+vocatum comparentemve non judicato, sed ad sacros
+antistites remittito.</p>
+<p>Decimam partem terrae nascentium pastoribus
+ecclesiarum libere conferto, Deumque semper votis
+et oblationibus consuetis adorato.</p>
+<p>Qui pontificis auctoritatem annum totum exsecratum
+contempserit, neque se interim reconciliarit,
+<pb ed="PL" n="1190A"/>
+hostis reipublicae habetor; qui vero duos annos
+in ea contumacia perseveravit, fortunis omnibus
+multator.</p>
+<p>Si quis quempiam, cujus ipse sumptibus aut victu
+non alitur quotidiano, ad ecclesiam, seu ad publicum
+conventum, seu ad forum nundinasve comitatus
+ut assecla fuerit, capitis reus esto.
+
+</p>
+      </div>
+</div></body></text></TEI>

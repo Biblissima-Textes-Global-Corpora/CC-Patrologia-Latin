@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">72</biblScope>
+        <biblScope unit="column" from="894A" to="894A"/>
+        <idno type="mlat-text">7949</idno>
+        <idno type="mlat-source">AucInc.Epitap4</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/2671/7949"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium</head>
+
+<l>Crux haec alma gerit sanctorum corpora fratrum,</l>
+<l>Leandri Isidorique piorum ex ordine vatum.</l> 
+<l>Tertia Florentina soror devota perennis</l>
+<l>Et posita amborum consors sic digna quiescit.</l> 
+<l>Isidorus medio disjungit membra duorum.</l> 
+<l>Hi quales fuerint libris inquirito, lector,</l>
+<l>Et cognosce illos bene cuncta fuisse locutos,</l>
+<l>
+<pb ed="PL" n="894A"/>Dogmate sanctorum cernens crevisse fideles</l>
+<l>Aeterno Domino, quos impia jura tenebant.</l> 
+<l>Utque viros credas sublimes vivere semper</l>
+<l>Aspiciens sursum pictos contende videre.</l> 
+<p>
+          <emph> <hi>Obiit felicis memoriae Leander episcopus die III Kalend.
+Martias, aera DCXLI.</hi> </emph>
+
+</p>
+</div>
+</div></body></text></TEI>

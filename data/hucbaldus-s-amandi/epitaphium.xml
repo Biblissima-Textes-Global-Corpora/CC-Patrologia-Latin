@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium</title>
+      <author><persName>Hucbaldus S. Amandi</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hucbaldus S. Amandi</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">132</biblScope>
+        <biblScope unit="column" from="1049B" to="1050B"/>
+        <idno type="mlat-text">9375</idno>
+        <idno type="mlat-source">HuSAm.Epitap13</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1636/4346/9375"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I.</head>
+
+<pb ed="PL" n="1049B"/>
+<l rend="indent">Dormit in hac tumba simplex sine felle columba,</l>
+<l>Doctor, flos et honos tam cleri quam monachorum,</l>
+<l>Hucbaldus, famam cujus per climata mundi</l>
+<l>Edita sanctorum modulamina gestaque clamant.</l> 
+<l>Hic Cyrici membra pretiosa, reperta Nivernis,</l>
+<l>Nostris invexit oris, scripsitque triumphum.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>II.</head>
+<l rend="indent">Praecluis orator, sudans opobalsama cosmo,</l>
+<l>Archas mellifluus rhetor super aethera notus,</l>
+<l>En Hucbalde Pater, salve per saecla verenter.</l> 
+<l>
+<pb ed="PL" n="1050B"/>Tu lampas monachis, tu flos et doxa peritis:</l>
+<l>Te plebs aeternum lugens sibi deflet ademptum.</l> 
+<l>Vige juge, sophista, vale, theophile chare.</l> 
+<l>Ediderat stylo examussim certamen honesto</l>
+<l>Matris Julitae, Cyrici prolisque venustae,</l>
+<l>Ceu doctor celeber gnavus per cuncta magister.</l> 
+<l>Laudetur, vigeat, quod quaeso, legatur, ametur.</l> 
+<l>Haec quisquis legis, Requiem dic det Deus illi</l>
+<l>Palmam cum superis gestet super astra choreis,</l>
+<l>Gloria pauper haec peregit metra clienter,</l>
+
+</div>
+</div></body></text></TEI>

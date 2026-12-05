@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Glossa in Psalterium</title>
+      <author><persName>Herbertus de Boseham</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Herbertus de Boseham</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">190</biblScope>
+        <biblScope unit="column" from="1475A" to="1476A"/>
+        <idno type="mlat-text">11445</idno>
+        <idno type="mlat-source">HeDeBo.GlInPs</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2321/6397/11445"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>GLOSSA IN PSALTERII SECUNDAM ET TERTIAM PARTES.</head>
+        <head>PRAEFATIO HERBERTI AD WILLELMUM SENONENSEM ARCHIEPISCOPUM.</head>
+
+<pb ed="PL" n="1475A"/>
+<p>Cum liber Psalmorum unus sit et non plures, ipsum
+tamen praeter morem quidem sed non praeter
+causam, in duos secavimus tomos. Idipsum etiam
+et in libro fecimus epistolarum, quem, cum non
+nisi unus sit, partiti sumus in duos, hoc facientes
+in libris quod in oneribus fieri solet. Ad continendum
+quippe et contrectandum habiliora et aptiora
+fiunt singula, quam si simul omnia uno sint
+pressa volumine. Et etiam quia simul et saepe plus
+<pb ed="PL" n="1476A"/>
+plurium poterit lectioni prodesse hujuscemodi in
+libris partialis divisio. Tu igitur, beatissime praesul,
+sectiones has quatuor simul suscipe, divisim lege;
+et si forte ad transcribendas has librarii vestri apposuerint
+manum, ut concordantiae et notulae extravagantes
+suis decenter aptentur locis, curiose
+observetur: ne, ut saepe fit, per librariorum
+imperitiam seu negligentiam opus emendare quam
+scribere sit difficilius, praesertim cum novi corruptor
+operis non alius quam frater sit destructoris.
+</p>
+</div>
+</div></body></text></TEI>

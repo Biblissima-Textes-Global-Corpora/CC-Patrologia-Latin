@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Oratio contra insidias diaboli</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">83</biblScope>
+        <biblScope unit="column" from="1273D" to="1276A"/>
+        <idno type="mlat-text">8196</idno>
+        <idno type="mlat-source">AucInc.OrCoInD</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/3190/8196"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Oratio contra insidias diaboli</head>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="1273D"/>Tu, Domine, verus doctor et praestitor, qui
+creator es et redemptor, largitor et munitor, advocatus
+ac judex terribilis et clemens, qui caecis mentibus
+<pb ed="PL" n="1274D"/>
+donas aspectum, qui infirmis possibile esse
+facis quod praecipis; qui sic pius es, ut assidue rogari
+velis; sic munificus, ut neminem desperare
+<pb ed="PL" n="1275A"/>
+permittas; indulge mihi peccata omnia, ac universos
+errores, et tua gratuita bonitate, bone Jesu,
+perduc me ad illam contemplationem desiderabilem,
+ubi jam errare non possim. Per quanta enim vitia
+corrui, tu scis, qui occultorum es cognitor. Quam
+misera et prona est mea fragilitas, tu nosti, quali
+hoste incessanter affligar et premar agnoscis. Te,
+Christe Deus, bellator fortissime et triumphator
+semper victoriosissime, quaerit impar certamen, te
+<pb ed="PL" n="1276A"/>
+expetit mortalis infirmitas, majestatis enim tuae
+gloria est, si leo rugiens ab infirma ove superetur,
+si spiritus violentissimus a debilissima carne vincatur,
+et si saltem illius dominationem, permittente
+tuo justo judicio, ad tempus patimur, nequaquam <emph>374</emph> 
+ illius insatiabilibus faucibus sorbeamur. Fac illum,
+amator hominum, tristem de humana laetitia,
+qui de nostra offensione exsultat.
+</p>
+        </div>
+</div>
+</div></body></text></TEI>

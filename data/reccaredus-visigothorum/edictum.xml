@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Edictum</title>
+      <author><persName>Reccaredus Visigothorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Reccaredus Visigothorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">72</biblScope>
+        <biblScope unit="column" from="1121D" to="1124A"/>
+        <idno type="mlat-text">7986</idno>
+        <idno type="mlat-source">RecVis.Edictu</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1235/2986/7986"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Edictum</head>
+<p>
+          <pb ed="PL" n="1121D"/>Gloriosissimus et piissimus dominus noster Reccaredus
+rex.</p>
+<p>
+          <pb ed="PL" n="1122D"/>Universorum sub regni nostri potestate consistentium
+amatores nos suos divina faciens veritas,
+<pb ed="PL" n="1123A"/>
+nostris principaliter sensibus inspiravit, ut causa instaurandae
+fidei ac disciplinae ecclesiasticae, episcopos
+omnes Hispaniae nostro praesentandos culmini juberemus.
+Praecedenti autem diligenti et canta deliberatione,
+sive quae ad fidem conveniunt [pro fide vera
+faciunt], seu quae ad morum correctionem respiciunt;
+cum enim sensus maturitate et intelligentiae gravitate
+constant esse digesta, nostra proinde auctoritas
+id omnibus hominibus ad regnum nostrum pertinentibus
+jubet, ut si qua definita sunt in hoc sancto
+concilio, habito in urbe Toletana, anno regni nostri
+feliciter quarto, nulli contemnere liceat, nullus praeterire
+praesumat; capitula enim quae nostris sensibus
+placita et disciplinae congrua a praesenti conscripta
+sunt synodo, in omni auctoritate, sive clericorum,
+sive laicorum, sive quorumcunque omnium observentur
+<pb ed="PL" n="1124A"/>
+et maneant. Id est, primum, de observatione
+priorum canonum; alterum, de symbolo proferendo
+a populis in ecclesia <note>(Vid. Mansi Con. t. IX, col. 993)</note>.</p>
+<p>Has omnes constitutiones ecclesiasticas, quas summatim,
+breviterque perstrinximus (sicut plenius in
+canone continentur) manere perenni stabilitate sancimus.
+Si quis vero clericus, aut laicus harum sanctionum
+obediens esse noluerit [obediens observator
+esse noluerit, superba fronte majorum statutis repugnans];
+si episcopus, presbyter, diaconus, aut
+clericus fuerit, ab omni concilio excommunicationi
+subjaceat; si vero laicus fuerit, et honestioris loci
+persona est, medietatem facultatum suarum amittat,
+fisci juribus profuturam; si vero inferioris loci persona
+est, amissione rerum suarum multatus in exsilio
+deputetur. <hi>Sequuntur subscriptiones.</hi> 
+</p>
+</div>
+</div></body></text></TEI>

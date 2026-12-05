@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium Apollinaris</title>
+      <author><persName>Desiderius Casinensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Desiderius Casinensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">149</biblScope>
+        <biblScope unit="column" from="1017D" to="1018D"/>
+        <idno type="mlat-text">10295</idno>
+        <idno type="mlat-source">DesCas.EpiApo</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1960/5262/10295"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium Apollinaris</head>
+
+<l>
+<pb ed="PL" n="1017D"/>Appollinaris abba pater hic tumulatur.</l> 
+<l>Aliquid aliud scitur de eo dicatur M . . . . .</l> 
+<l>Tu juvenis mundum fugisti, non bone mundum</l>
+<l>Totus apostolicum cunctorum verus amicus;</l>
+<l>Fis abbas redolens toto conamine nolens.</l> 
+<l>Esse studes minimus, humilis, pius, almus et justus.</l> 
+<l>Siccis tu plantis Lirim de munere Patris</l>
+<l>Transisti, Petrum, Placidum quoque sic imitatus.</l> 
+<l>Tu trahis tumidum convertis fitque beatus.</l> 
+<l>
+<pb ed="PL" n="1018D"/>Pestis Agarena dum singula vastat amoena.</l> 
+<l>Deo jam defunctus carne legatus et altus.</l> 
+<l>Mitteris ex alto nuntius filiis suae gentis,</l>
+<l>Dicens: Casino monti Deus est miseratus</l>
+<l>Servi non ficti precibus patris Benedicti.</l> 
+<l>Hic quartus denus abbas hic mente serenus</l>
+<l>Annis undenis vixisti, non sine poenis.</l> 
+<l>Te Desiderius transfert, locat hic reverendus:</l>
+<l>Propitius nobis sis, o reverende colende.</l> 
+
+</div>
+</div></body></text></TEI>

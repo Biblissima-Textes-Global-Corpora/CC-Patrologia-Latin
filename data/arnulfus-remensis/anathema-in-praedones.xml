@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Anathema in praedones</title>
+      <author><persName>Arnulfus Remensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Arnulfus Remensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="1545B" to="1546B"/>
+        <idno type="mlat-text">9757</idno>
+        <idno type="mlat-source">ArnRem.AnInPr</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1758/4728/9757"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Anathema in praedones</head>
+<p>
+          <pb ed="PL" n="1545B"/>Auctoritate omnipotentis Dei Patris, et Filii, et
+Spiritus sancti, interveniente et adjuvante beata
+Maria semper Virgine, auctoritate quoque ac potestate
+apostolis tradita, nobisque relicta, excommunicamus,
+anathematizamus, maledicimus, damnamus
+et a liminibus sanctae matris Ecclesiae separamus
+vos, Remensium praedonum auctores, factores,
+cooperatores, fautores, et a propriis dominis rerum
+suarum sub nomine emptionis abalienatores; obtenebrescant
+oculi vestri qui concupierunt; arescant
+manus quae rapuerunt, debilitentur omnia membra
+quae adjuverunt; semper laboretis nec requiem
+inveniatis, fructuque laboris vestri privemini;
+<pb ed="PL" n="1546B"/>
+formidetis et paveatis a facie persequentis, et non
+persequentis hostis, ut tabescendo deficiatis; sit
+portio vestra cum Juda traditore Domini in terra
+mortis et tenebrarum, donec corda vestra ad satisfactionem
+plenam convertantur. Hic autem sit
+modus plenae satisfactionis: ut omnia injuste ablata
+praeter cibum et potum propriis dominis ex integro
+restituatis, coramque Remensi ecclesia poenitendo
+humiliemini, qui sanctam Remensem ecclesiam reveriti
+non estis: ne cessent a vobis hae maledictiones
+scelerum vestrorum persecutrices, quandiu
+permanebitis in peccato pervasionis. Amen, fiat,
+fiat.
+</p>
+</div>
+</div></body></text></TEI>

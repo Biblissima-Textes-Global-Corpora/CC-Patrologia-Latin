@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Carmina adversus Guibertum antipapam</title>
+      <author><persName>Willelmus Pictavensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Willelmus Pictavensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">150</biblScope>
+        <biblScope unit="column" from="1574" to="1574"/>
+        <idno type="mlat-text">10388</idno>
+        <idno type="mlat-source">WilPic.CaAdGuA</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1973/5354/10388"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Carmina adversus Guibertum antipapam</head>
+
+<l rend="indent">WILLELMUS, canonicorum beati Hilarii minimus,</l>
+<l>WIBERTO.</l> 
+<l>Ne metra contemnas tibi scripta videre Ravennas:</l>
+<l>Consilium sanum ne crede tibi fore vanum.</l> 
+<l>Ad cor mane cito ratione fruendo redito.</l> 
+<l>Si cor habes mundum, monstrabit te furibundum,</l>
+<l>Qui contra coelum jacis impenetrabile telum.</l> 
+<l>Te patet incautum, qui cornua ponis in altum,</l>
+<l>Eventu tristi regnum poscens tibi Christi.</l> 
+<l>In sanis penitus in ludibrium stabilitus;</l>
+<l>Qui sanctae sedis papam fore te male credis</l>
+<l>
+<pb ed="PL" n="1574"/>Quam factus praedo violasti corpore foedo.</l> 
+<l>Stat merito <hi>demens</hi> nomen tibi stat male <hi>Clemens,</hi> </l>
+<l>O caput erroris per multa fluente cruoris:</l>
+<l>Nunc manifestabit error tuus atque probabit,</l>
+<l>Quos velut argentum fidei probat experimentum:</l>
+<l>Ergo quam propere tua coepta caveto tenere:</l>
+<l>Et fastu spreto quid sis moriture videto.</l> 
+<l>Papae prostratus transactos ede reatus;</l>
+<l>Et veniam quaere, culpamque tuam profitere:</l>
+<l>Est prius indultor, tamen aeque criminis ultor.</l> 
+
+</div>
+</div></body></text></TEI>

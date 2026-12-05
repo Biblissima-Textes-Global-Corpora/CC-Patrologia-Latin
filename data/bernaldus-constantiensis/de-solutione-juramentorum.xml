@@ -1,0 +1,356 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De solutione juramentorum</title>
+      <author><persName>Bernaldus Constantiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Bernaldus Constantiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">148</biblScope>
+        <biblScope unit="column" from="1251" to="1256C"/>
+        <idno type="mlat-text">10253</idno>
+        <idno type="mlat-source">BerCon.DeSoJu</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1941/5220/10253"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p>Opusculum hoc in eodem tere argumento versatur quo superius col. 1219 exhibitum, in facto nempe Gregorii
+VII quo ann. 1076 Heinrico rege deposito subditos ejus a juramento fidelitatis absolvit, ac etiam Constantiensibus
+<pb ed="PL" n="1251"/>
+speciatim interdixit, ne Ottoni excommunicato suo episcopo obediant. Haud tamen integrum
+est, sed excisis in codice octo paginis in fine mutilum. Omnino autem post illud sequebatur aliud, cujus
+fragmentum ibi habetur, ejusdem argumenti cum praecedente XI de officio presbyterorum. Unde conjectare
+licet, hunc fuisse librum <hi>De confessione,</hi> quem Bernaldo tribuit Anonymus Mellicensis, quemve hoc fato intercidisse
+dolemus: uti et alterum <hi>De concordia officiorum,</hi> quem idem Anonymus libro <hi>De potestate presbyterorum</hi> 
+subjicit, qui forte in his ipsis rescissis octo foliis continebatur.</p>
+<p>
+            <pb ed="PL" n="1251A"/>Reverendissimo sacerdoti ac dilectissimo fratri
+WALTHERO evangelicae perfectionis et canonicae professionis
+ viro B. presbyter indignus, utinam
+solo corpore infirmus, post hujus vitae stadium
+aeternae beatitudinis bravium.
+
+          </p>
+          <div type="textpart" n="1">
+              <head>I.</head>
+            <p>
+ Multum vires nostrae imbecillitatis excedit,
+quod fraternitas vestra sibi a nobis scribendum deposcit.
+Sed charitas, quae non quaerit quae sua sunt <note>(I Cor. XIII)</note>,
+nos vestris votis annuere compellit,
+satius esse judicans, se ultra posse suum quodammodo
+in periculum mittere, quam vestrae dilectionis
+petitioni non obedire. Petitis enim a nobis ut
+cuidam vestro amico vice vestra respondeamus, qui <hi>nostrates</hi> 
+ perjuros esse improvide dogmatizat,
+eo quod depositis et excommunicatis juramentum
+<pb ed="PL" n="1251B"/>
+subjectionis servare non praesumant. Sed nos
+qualitatem illius vestri amici non bene cognoscimus,
+videlicet, si canonicae auctoritati quoquomodo assentiat,
+an haeretico more quibuslibet rationibus
+pertinaciter resistat. Quapropter non ad illum, sed
+ad vestram fraternitatem scribere decrevimus, vobisque
+rationes suggerere, quibus illum conveniatis,
+sicut ejus qualitati et correctioni magis competere
+videatis. Ita autem, Deo annuente, scribere tentabimus,
+ut ejus correctioni sufficere possit, si tamen
+nondum in haeretica pravitate pertinaciter obduruit,
+quam Paulus apostolus magis devitandam, quam
+saepius admonendam judicavit. Gratia Domini nostri
+Jesu Christi, et charitas Dei, et communicatio S.
+<pb ed="PL" n="1251C"/>
+Spiritus sit cum omnibus vobis <note>(II Cor. XIII)</note>, domini
+et fratres dilectissimi.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>II.</head>
+            <p>
+ Multi ex adversariis sanctae Ecclesiae Catholicos <hi>nostri temporis</hi> 
+ de perjurio notare solent, eo quod
+depositis et excommunicatis juramentum subjectionis
+servare nolint, a quo tamen Romanus eos pontifex
+synodali judicio absolvit. Sed illi eos
+nequaquam de perjurio inculpabunt, quicunque ecclesiasticam
+et apostolicam auctoritatem fideli consideratione
+perpenderint, quae tam efficaciter subjectos
+absolvere, quam praelatos eorum deponere hactenus
+consuevit. Hoc ergo ut evidentius fiat, paulo altius
+de eadem auctoritate nos fideliter considerare non
+<pb ed="PL" n="1252A"/>
+pigeat: nam haec bene considerata et <hi>nostrates</hi> de
+perjurio indubitanter expurgabit, et adversariorum
+nostrorum oblocutionem evidentissime confutabit.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>III.</head>
+            <p>
+ Dominus noster Jesus Christus in Evangelio
+hanc universalem et indubitanter efficacem B. Petro
+dedit potestatem, ut ligatum esset quidquid ipse ligasset,
+et solutum quidquid ipse solvisset <note>(Matth. XVI)</note>.
+Nec haec potestas in solo Petro remansit, sed et in
+alios apostolos, imo in omnes Ecclesiarum principes
+commeavit, beato Leone I attestante, qui ait <note>(serm. 3, in anniv. assumpt. suae)</note>:
+ « Quod dicitur
+B. Petro: <hi>Tibi dabo claves regni coelorum <note>(Ibid.)</note>
+            </hi>,
+et reliqua, transivit quidem etiam in alios apostolos
+jus potestatis illius, et ad omnes Ecclesiae principes
+decreti hujus constitutio commeavit; sed non frustra
+<pb ed="PL" n="1252B"/>
+uni commendatur, quod omnibus intimatur.
+Petro enim hoc ideo singulariter creditur, quia
+cunctis Ecclesiae rectoribus Petri forma proponitur. » 
+Hac igitur auctoritate praesules apostolici, videlicet
+successores S. Petri specialiter et principaliter sublimati,
+quoslibet in Ecclesia praelatos pro certis criminibus
+deponere consueverunt, et adhuc deponere
+possunt. Et hoc utique in canonicis et apostolicis
+sanctionibus tam usitatum invenitur, ut nulli erudito
+inde aliquid dubitandum videatur. Nempe S. Coelestinus
+papa in sacra synodo Ephesina <note>(LABB., t. III,
+p. 533)</note>, quae ex quatuor principalibus synodis est
+tertia, Nestorium patriarcham Constantinopolitanum:
+item Leo Magnus in sancto Chalcedonensi concilio
+<pb ed="PL" n="1252C"/> <note>(Id., t. IV, p. 417)</note>,
+ex quatuor principalibus ultimo,
+Dioscorum patriarcham Alexandrinum per legatos
+suos apostolica auctoritate damnaverunt. Item Felix
+papa Acacium patriarcham Constantinopolitanum in
+Romana synodo <note>(l. c., pag. 1095,)</note> absentem deposuit
+et anathematizavit, eo quod ipse communionem
+excommunicatorum declinare noluerit. Item et in
+nostro tempore venerabilis papa Alexander
+Petrum Florentinum deposuit, eique Reginherium
+venerabilem virum subrogavit. Sed incassum laborabimus,
+si singulas hujusmodi depositiones enumerare
+voluerimus; nam prius nobis diem, quam
+exempla de talibus deficere non dubitamus.
+<pb ed="PL" n="1253A"/>
+</p>
+          </div>
+<div type="textpart" n="4">
+            <head>IV. </head>
+            <p>
+Sicut autem Romani pontifices summos patriarchas
+deponere possunt, ita et inferiores, utpote
+mundi principes, quorum utique dignitas potius
+ex humana adinventione, quam ex divina institutione
+videtur processisse. Quid enim mirum,
+si apostolica auctoritas reges judicare posse
+creditur, quae juxta Apostolum et angelos judicatura
+non dubitatur: <hi>Nescitis, quoniam et angelos
+judicabimus, quanto magis saecularia? <note>(I Cor. VI.)</note>
+            </hi> 
+Nam reges sacerdotali potestati certum est subjacere,
+B. Gelasio papa ad Anastasium imperatorem
+ita protestante <note>(epist. 8, LABB., t. IV, pag. 1182)</note>: <hi>Duo,</hi> 
+ inquit, <hi>sunt, imperator Auguste, quibus principaliter
+hic mundus regitur, auctoritas sacrata pontificum,
+et regalis potestas; in quibus tanto gravius
+<pb ed="PL" n="1253B"/>
+est pondus sacerdotum, quanto etiam pro ipsis regibus
+hominum in divino reddituri sunt examine rationem.
+Nosti enim, fili clementissime, quoniam licet
+praesideas humano generi dignitate, tamen praesulibus
+divinarum rerum devotus colla submittis, atque ab
+eis causas tuae salutis exspectas</hi>, <hi>hincque te illis
+subdi debere cognoscis religionis ordine potius
+quam praeesse; inter haec ex illorum te pendere judicio,
+non illos ad tuam velle redigi voluntatem.</hi> Hinc
+S. Gregorius papa I saepenumero in privilegiis, quae
+fecit, legitur decrevisse, ut tam reges quam sacerdotes,
+vel quilibet saeculares, a suis dignitatibus caderent,
+si contra sedis apostolicae statuta venire
+tentarent. Eadem autem auctoritate B. Stephanus
+<pb ed="PL" n="1253C"/>
+papa hujus nominis secundus Hildericum
+regem Francorum pro ignavia sua deposuit, et depositum
+atque detonsum in monasterium misit, et
+Pippinum ei in regnum substituit. Nec mirandum,
+si Romani pontifices saecularibus saeculares
+dignitates possunt auferre, ne Christianis principentur,
+quos penitus a corpore detruncare possunt,
+ne vel ultimum locum inter Christianos habere videantur.
+Sic enim S. Innocentius papa Arcadium
+<pb ed="PL" n="1254A"/>
+imperatorem excommunicasse legitur, eo quod consenserit
+ut S. Joannes Chrysostomus a sede sua pelleretur.
+Item B. Nicolaus papa I Lotharium regem
+pro quadam concubina excommunicavit. Item B.
+Adrianus papa generaliter omnes reges anathematizavit,
+quicunque sedis apostolicae statuta violare
+praesumpserint.</p>
+          </div>
+<div type="textpart" n="5">
+            <head>V.</head>
+            <p>
+ Patet ergo satis aperte, quod praesules apostolici
+tam ecclesiasticos quam saeculares praelatos valeant
+deponere. Unde et necessario consequitur, ut
+et subjectos de manibus praelatorum possint emancipare;
+non enim rata posset esse praelatorum depositio,
+si subjectorum nulla posset fieri subtractio.
+Sed et hoc certum est omnibus Catholicis et
+eruditis, quod B. Petrus a Domino aeque generaliter
+<pb ed="PL" n="1254B"/>
+et efficaciter tam solvendi quam ligandi potestatem
+acceperit <note>(Matth. XVI)</note>. Unde et vicarii ipsius,
+qui ex apostolica auctoritate praelatos possunt ligare,
+ne subjectis praesideant, eadem auctoritate etiam
+subjectos absolvere, ne eisdem praelatis subjaceant.
+Sic utique S. Coelestinus papa in synodo Ephesina
+Constantinopolitanos in sua auctoritate de manibus
+Nestorii quondam episcopi emancipavit. Item
+S. Leo papa in Chalcedonensi synodo Alexandrinos
+in sua auctoritate a Dioscoro quondam episcopo synodali
+judicio liberavit, eisque, ut S. Proterium sibi
+eligerent in episcopum, concessit. Haec sane sacratissima
+concilia, in quibus hujusmodi emancipatiotiones
+sive solutiones factae leguntur, tantam reverentiam
+<pb ed="PL" n="1254C"/>
+ex apostolica auctoritate meruerunt, ut B.
+Gregorius papa eadem et Evangeliis comparet, et
+omnes ab eis dissentientes anathematizet, qui etiam
+de eisdem in synodica sua ad patriarchas <note>(lib. epist.)</note> 
+protestatur ita: <hi>Se,</hi> inquit, <hi>et non illa destruit,
+quisquis solvere praesumit quos ligant, vel ligare quos
+solvunt.</hi> Item B. Stephanus papa, de quo praediximus,
+omnes Francigenas a dominio et juramento
+subjectionis Hilderici regis penitus absolvisse legitur
+<pb ed="PL" n="1255A"/>.
+Item S. Joannes papa Ludovicum
+imperatorem a juramento, quo ipse Adalgiso tyranno
+repacificatus est, absolvit, eo quod cum salute reipublicae
+nequaquam posset observari.</p>
+          </div>
+<div type="textpart" n="6">
+            <head>VI.</head>
+            <p>
+ In nostris quoque temporibus sedes apostolica
+Babinbergenses ab Heremanno et Florentinos a
+Petro quondam episcopis absolvit, nec aliquos eis
+quasi episcopis subjacere permisit, etiamsi eisdem
+juramentum subjectionis fecissent. Sic utique semper
+apostolica auctoritas quoslibet Christianos sibi
+specialiter commissos de manibus depositorum et
+excommunicatorum absque omni nota perjurii absolvere
+consuevit, etiamsi eisdem praelatis subjectionem
+juramento promiserunt. Sanctus quoque Bonifacius
+<pb ed="PL" n="1255B"/>
+martyr et episcopus, qui juniori Gregorio papae omnimodam
+jurasse legitur obedientiam, eo de juramento,
+sed ab eodem apostolico, absolvi instantissime
+rogavit: quod utique tam sanctus vir
+et sapiens cur rogaret, si hujusmodi solutionem
+non valere, et ob hoc perjurium excusare non posse
+putaret?</p>
+          </div>
+<div type="textpart" n="7">
+            <head>VII.</head>
+            <p>
+ Praeterea si diligenter considerare volumus,
+juramentum subjectionis non solet exhiberi praelatis,
+nisi pro respectu praelationis, quod etsi in juramento
+verbis specialiter non exprimatur, in juratione
+tamen subintelligendum esse non dubitatur,
+videlicet, ut iste illi fideliter subjaceat, quandiu ille
+isti officio praelationis praesideat. Postquam autem
+<pb ed="PL" n="1255C"/>
+praelatus praelatione fuerit privatus, nequaquam ille
+qui subjectus ejus fuit juramentum subjectionis ipsi
+ulterius servare debebit, quod ei nonnisi ad officium
+praelationis juravit. Non enim pro perjuris damnandi
+esse videntur, quicunque privatis praelatione
+juramentum subjectionis servare nolunt, quod eisdem,
+dum praelati essent, pro officio praelationis
+quondam juraverunt. Nec utique multum esset necessarium,
+ut Ecclesia subjectos ab hujusmodi juraramento
+specialiter solveret, quorum praelatos canonice
+jam deposuisset, nisi propter quorumdam
+infirmorum dubitationem, qui in talibus causis nihil
+putant actum, nisi quod specialiter fuerit praenominatum.
+Est enim cuilibet erudito satis manifestum,
+<pb ed="PL" n="1256A"/>
+quod prorsus illi subesse non debemus, quem indubitanter
+depositum, ne nobis praeesse debeat, cognoscimus.
+Nam in ipsa canonica depositione praelatorum
+itidem et subjectorum absolutio continetur,
+quae semper ibi subintelligitur, etiamsi in sententia
+depositionis signanter non annumeretur. Sic quippe
+Felix beatus papa Acacium patriarcham Constantinopolitanum
+in Romana synodo <note>(LABB., t. IV, pag.
+1095)</note> deposuit, nec aliquam subjectorum absolutionem
+ibi specialiter commemoravit. Nec utique necesse
+fuit, nam nullatenus illi deinceps ut episcopo
+subjacere debuerant, cum nec subjecti ejus essent,
+quem ab episcopatu, etc.
+</p>
+            <p> <hi>Hic truncatus est codex integro quaternione octo
+paginarum exciso, ubi tam finis hujus tractatus,
+<pb ed="PL" n="1256B"/>
+quam alius novus continebantur; quae enim abhinc
+sequuntur, nonnisi fragmentum seu conclusio diversi
+ab hoc operis sunt et cum illo argumento conveniunt,
+quod superius</hi> col. 1243 de presbyterorum officio <hi>tractavit Bernaldus.</hi> 
+ Hujus quidem opusculi hoc
+modo deperditi jacturam dolemus, ob alterius vero
+codicis defectum restituere haud possumus. Forte
+feliciores erunt alii mei collegae, si sua scrinia curatius
+pervestigare voluerint.</p>
+<p>Observandum indubitanter praefixerunt. Hoc utique
+venerabilis papa Gregorius hujus nominis septimus
+in suo tempore fecit. Hunc B. Anselmus Lucensis
+episcopus in suo episcopatu imitari consuevit.
+Hoc etiam reverendissimus domnus noster papa
+Urbanus non dico Romanis, imo aliarum gentium
+<pb ed="PL" n="1256C"/>
+presbyteris, item et monachis concessit. Quamdam
+etiam congregationem presbyterorum tali concessione
+generaliter donasse asseritur. Hanc ergo concessionem
+et alii vacantes presbyteri ab episcopis
+accipere non negligant, antequam tale officium circa
+poenitentes exercere praesumant. Nihil enim religioni
+nocebit, si cum auctoritate episcopi etiam illa
+humiliter agere studeamus, quae nos absolute ex
+officio nostro habere non dubitamus: quanto magis
+illud, quod canones nos absque jussione episcopi
+exercere non permittunt? Nec de praesumptione nos
+excusare poterimus, si deinceps, quae prohibita sunt,
+scienter et inobedienter usurpare tentabimus.
+
+</p>
+          </div>
+        </div>
+      </div></body></text></TEI>

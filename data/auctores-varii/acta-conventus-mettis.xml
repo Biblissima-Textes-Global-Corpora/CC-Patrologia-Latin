@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Acta conventus Mettis</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="731B" to="732C"/>
+        <idno type="mlat-text">9656</idno>
+        <idno type="mlat-source">AucVar.AcCoMe</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/4627/9656"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p>
+            <pb ed="PL" n="731B"/> <hi>Anno incarnationis Dominicae 868, indictione prima,
+Mettis civitate apud sanctum Arnulfum, hae pactiones
+inter Hludowicum et Karolum gloriosos
+reges factae sunt, his praesentibus. Hincmaro archiepiscopo,
+Liutberto archiepiscopo, Altfrido
+episcopo, item Hincmaro episcopo</hi>, <hi>Witgario
+episcopo</hi>, <hi>Odone episcopo</hi>, <hi>regni Karoli
+gloriosi regis</hi> 29.</p>
+<p>Amodo et deinceps ad Dei voluntatem, et sanctae
+Ecclesiae restaurationem et honorem atque defensionem,
+et ad nostrum communem honorem et salvamentum
+atque profectum, et ad salvationem ac
+pacem Christiani populi nobis commissi, isti fratri
+meo Karolo et consilio et auxilio in vera fraternitate,
+quantum Deus mihi scire et posse dederit,
+fidelis adjutor ero. Et si Deus nobis amplius adhuc
+<pb ed="PL" n="731C"/>
+de regnis nepotum nostrorum donaverit, et in acquirendo
+<pb ed="PL" n="732B"/>
+ac in dividendo, sicuti plus aequaliter aut nos
+aut nostri communes fideles invenerint quos communi
+consensu elegerimus, et in ipsa divisione consentiendo,
+et in habendo, et in conservando atque
+defendendo, tam istud quod habemus quam et quod
+nobis de praefatis regnis Dominus concesserit, absque
+dolositate aut deceptione vel superabreptione illi
+sincerus auxiliator et cooperator ero, sicut verus
+frater vero fratri per rectum esse debet; in hoc, ut
+ipse similiter erga me conservet. Mundeburdem
+autem et defensionem sanctae Romanae ecclesiae pariter
+conservabimus; in hoc, ut Romani pontifices
+nobis debitum honorem conservent, sicut eorum antecessores
+nostris antecessoribus conservaverunt.
+Sic me Deus adjuvet et isti sancti.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="732C"/> <hi>Similiter et Karolus Hludowico promisit.</hi> </emph>
+</p>
+</div>
+      </div></body></text></TEI>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Appendix</title>
+      <author><persName>Grimoaldus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Grimoaldus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">87</biblScope>
+        <biblScope unit="column" from="325B" to="326D"/>
+        <idno type="mlat-text">8283</idno>
+        <idno type="mlat-source">Grimoa.Append18</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1349/3272/8283"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>
+<pb ed="PL" n="325B"/> <hi>Charta qua Grimoaldus donat monasteriis Stabulensi
+<pb ed="PL" n="325C"/>
+et Malmundariensi villam Germaniacum</hi> <note>( <hi>Ann.</hi> 650)</note>.
+<note>(Ex Brequigny Diplom., Chart., Leg.)</note>
+        </head>
+<p>Domino sancto et in Christo patri Remaclo episcopo,
+vel omni congregationi monasterio Malmundario
+[Malmuldario] seu Stabulau consistentium. Grimoaldus,
+recogitans molem peccaminum meorum,
+qualiter veniam obtinere [optinere] merear, dono
+vobis donatumque esse volo pro compendiis ipsorum
+servorum Dei qui in ipsa monasteria conversare videntur,
+loco cognominante Germiniaco, in pago Remensi,
+quem domnus gloriosus Sigebertus rex (rex
+nobilis) nobis concessit; ipsam villam Germiniaco,
+cum omni integritate sua, domos, aedificiis, mancipiis,
+acolabus, pecuniis, campis, aquis, cum omni soliditate,
+<pb ed="PL" n="325D"/>
+appendiciis, id est, duos molendinos in lupia,
+<pb ed="PL" n="326B"/>
+cum area et terra, vinea una in Boterio [Beterio], et
+<pb ed="PL" n="326C"/>
+alia appendicia, quae dicitur Terune, juxta fluviolum,
+Axina, quem de Godetrude dato pretio comparavi,
+domos mancipiis, campis, pratis, vineis, aquis,
+aquarumve decursibus, cum omni integritate ad se
+pertinente, concedo vobis, a die praesente, perpetualiter,
+ut ipsam villam Germiniaco, vel appendiciis
+suis superius cognominatis teneatis, possideatis, vel
+quidquid inde facere volueritis liberam et firmissimam
+habeatis potestatem. Et si sane, quod fieri non credo,
+aliquis de haeredibus meis, vel aliqua opposita persona,
+contra hanc firmationem de parva munuscula,
+quae in ara summi Dei omnipotentis offerre non dubito,
+venire tentaverit [vetare temptaverit], inferat
+in sacro fisco auri libram unam, argenti pondera
+quinque, et nihilominus facta mea irrumpere non
+<pb ed="PL" n="326D"/>
+valeat.
+</p>
+</div>
+</div></body></text></TEI>

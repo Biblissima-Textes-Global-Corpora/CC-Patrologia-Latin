@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum libri de orthographia</title>
+      <author><persName>Joannes de Garlandia</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Joannes de Garlandia</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">150</biblScope>
+        <biblScope unit="column" from="1591A" to="1592A"/>
+        <idno type="mlat-text">10361</idno>
+        <idno type="mlat-source">JoDeGa.FrLiDeO</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1993/5327/10361"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Fragmentum libri de orthographia</head>
+
+<l>
+<pb ed="PL" n="1591A"/>Si quis in ecclesia legis usquam verbula diva,</l>
+<l>Ut vites vitia, sis doctus in orthographia.</l> 
+<l>Inspice si prosum, me ne fac invidiosum</l>
+<l>Invidiae mete. Nec laudem quaero poetae,</l>
+<l>Quamvis sit rarus. Ne sit mihi sensus avarus.</l> 
+<l>
+<pb ed="PL" n="1592A"/>Non sic detenta mihi tradita quinque talenta.</l> 
+<l>In te spes Christe mea figitur, ut liber iste</l>
+<l>Per te completus sit, te fulsimine fretus,</l>
+<l>Cum sit scripturae fons omnis littera jure.</l> 
+<l>Principio quod sit de se tractatio possit, etc.</l> 
+
+</div>
+</div></body></text></TEI>

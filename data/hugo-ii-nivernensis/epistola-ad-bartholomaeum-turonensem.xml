@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Bartholomaeum Turonensem</title>
+      <author><persName>Hugo II Nivernensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hugo II Nivernensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">143</biblScope>
+        <biblScope unit="column" from="1367C" to="1368C"/>
+        <idno type="mlat-text">10010</idno>
+        <idno type="mlat-source">HuIiNi.EpAdBaT</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1872/4978/10010"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad Bartholomaeum Turonensem</head>
+<p>
+          <pb ed="PL" n="1367C"/>B. Turonensi archiepiscopo, E. Andegavensi episcopo,
+et comiti GAUFRIDO HUGO Nivernensis episcopus
+unicuique perpetuae felicitatis munus.</p>
+<p>Preterito anno dum Romae in sancta synodo essemus,
+dubitabilis querela ad aures papae N. venit de
+quadam ecclesia S. Clementis Credonensis, quam
+sanctae Trinitatis Vindocinensis ecclesiae fratres et
+S. Albini monachi invicem proponentibus nobis
+ostenderunt. Papa vero, pluribus intentus, hoc
+Metensi episcopo atque Trecassino, necnon et mihi
+<pb ed="PL" n="1368C"/>
+Nivernensi, et Cenomanensi, atque Aretensi et
+Liminensi seorsum euntibus indagari jussit, cui
+supradicta secundum jus concederetur ecclesia. Nos
+vero ut ab utrisque monachis audivimus, idipsum
+papae retulimus. Ipse vero in plenaria synodo supradictam
+ecclesiam S. Trinitatis coenobio vindicavit,
+quoniam hoc judicavimus quod nemo fevum
+quod tenet ab aliquo potest dimittere ecclesiae, nec
+alicui nisi per comeatum illius a quo descendit.
+Valete.
+
+</p>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Precatio</title>
+      <author><persName>Ado Viennensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Ado Viennensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">123</biblScope>
+        <biblScope unit="column" from="419A" to="420B"/>
+        <idno type="mlat-text">9189</idno>
+        <idno type="mlat-source">AdoVie.Precat2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1573/4165/9189"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Precatio</head>
+
+<l>
+<pb ed="PL" n="419A"/>Christe, precor, veniam segni des mitis alumno;</l>
+<l rend="indent">Tardus sum, tarde sed tibi nemo venit.</l> 
+<l>Longus praeteritis tenuit nos error in annis;</l>
+<l rend="indent">Sufficiat meritis haec, rogo, poena meis.</l> 
+<l>
+<pb ed="PL" n="419B"/>Vita brevis superest, in mortem et pronior aetas;</l>
+<l rend="indent">Jam peccare senex non queo, nolo tuus.</l> 
+<l>Sanctorum eximiis meritis precibusque beatis,</l>
+<l>
+<pb ed="PL" n="420A"/>Quorum perpetuos memorat liber iste triumphos,</l>
+<l>Da, Pater omnipotens, veniam, da, Christe, medelam</l>
+<l>His qui supplicibus votis ac mente fideli</l>
+<l>Committunt sese tantis per saecla patronis,</l>
+<l>
+<pb ed="PL" n="420B"/>Qui zabulo victo, rutilis super astra coronis</l>
+<l>Conspicui, de te, quidquid petiere, merentur.</l> 
+
+</div>
+</div></body></text></TEI>

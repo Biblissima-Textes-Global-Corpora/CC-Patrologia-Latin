@@ -1,0 +1,1322 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Panegyricus Berengarii</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="1285" to="1312B"/>
+        <idno type="mlat-text">10421</idno>
+        <idno type="mlat-source">AucInc.PanBer</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5387/10421"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>ADMONITIO PRAEVIA</head>
+<p>Berengarius I rex et imperator, genere Francus, natione Longobardus, fortasse a comite Unruocho,
+quem annis 802, 806, 811 Caroli Magni negotia gerentem conspicimus, descendit. Patrem habuit
+Eberhardum comitem, ducem Forojulianum; cui Gisla, filia Ludovici Pii et Judithae, Unruochum,
+Berengarium, Adalhardum et Rodulfum filios, filias Ingeltrudam, Juditham et Heilwigam peperit. Testamento
+<pb ed="PL" n="1285"/>
+instituto, Eberhardus filio natu majori res suas in Longobardia et Alemannia sitas, Berengario
+et reliquis liberis patrimonium in Ribuaria et Gallia Belgica dividendum reliquit. Gisla mater coenobium
+Cisonium in dioecesi Tornacensi construxit. Eberhardo anno 868 defuncto, Unruochus in ducatu Forojuliano
+suffectus, anno 887, quo Caroli III imperatoris propinquus laudatur, superfuit, et paulo post vita
+cessit. Successor in ducatu Berengarius, anno sequenti regnum Longobardorum et varios post casus, anno
+916, Romani etiam imperii coronam suscepit.</p>
+<p>Cujus in laudes carnem intra annos 916 et 924 compositum, auctorem habet Longobardum, qui aetate
+quidem provectus, sed amore Berengarii et exemplo Homeri, Statii et, cujus eclogas aeque ac Aeneidem
+legit, Virgilii incitatus, praeclara regis facta usque ad coronationem Romanam metro celebranda sibi proposuit.
+Qua in re vir Graecarum aeque atque Latinarum litterarum peritus, temporis ordinem in universum
+quidem secutus est; sed studio suo in regem satisfactum iri judicavit, si praecipuas tantum ejus expeditiones,
+omnibus quaecunque in laudem ejus minus cadere viderentur praetermissis, caneret. At in iis quoque,
+quibus auctorem interfuisse patet, diligentiam scribendi desideres, cum, communi cum Liudprando
+errore, duas Arnulfi expeditiones Italicas plus anno discretas pro una eademque habeat, et utrique Widonem
+superstitem scribat. Quae tamen non obstant quin, in tanta scriptorum saeculo decimo ineunte inopia,
+carmine res scitu dignissimas praebente, sermone vivido, imaginum magna quidem parte Virgilio, Statio et
+Juvenali depromptarum vi et versibus classicos Romanorum auctores imitantibus delecteris.</p>
+<p>Liber medio aevo in scriniis bibliothecarum Italarum delituisse videtur. Codex unicus qui supersit, manu
+saeculi undecimi in membrana exaratus, saeculo decimo septimo Patavii in bibliotheca S. Joannis in Viridario
+a Nicolao Heinsio repertus et ab eo in editione Claudiani anno 1650 laudatus, anno 1654 opera Lucae
+Langermanni Hamburgensis exscriptus et ab Adriano Valesio publici juris factus est. Valesii editio, adjuncto
+Adalberonis episcopi Laudunensis carmine ad Rotbertum regem, Parisiis, anno 1663, in-8º prodiit,
+praefatione et commentario amplo instructa. Valesii textum Leibnitius tomo I SS. Brunsvicensium
+insertum paucis adnotationibus ornavit. Utriusque Valesii et Leibnitii notas Muratorius Valesii textum
+secutus tomo II SS. Ital., p. 371 sqq., servavit. Denique Bouquetus carmen t. VIII, p. 106 sqq., collectionis
+suae recepit, partim Valesii, partim suis notis illustratum. Qua ratione cum errores complures primae editionis
+reliquas perrepsissent, saeculo XVIII exeunte Jacobus Morellius, bibliothecae Venetae D. Marci, cui
+codex Patavinus illatus fuerat, praefectus, librum a nepote suo, V. Cl. Bettio, jam Morellii successore,
+eum editis conferri curavit, et emendationes in Bibliotheca sua Manuscripta indicavit; glossas etiam nonnullas,
+tam interlineares quam marginales, quarum pars ipsi poetae tribuenda est, adjecit. Quo factum
+est ut nobis jam editionem anterioribus emendatiorem proponere concedatur.</p>
+</div>
+      <div type="textpart" n="2">
+        <head>INCIPIT LIBER PRIMUS</head>
+        <pb ed="PL" n="1285sq"/>
+        <head> <foreign xml:lang="greek">ΑΡΚΕΤΑΙ ΠΡΟΛΟΓΟϞ.</foreign>
+        </head>
+
+<pb ed="PL" n="1285A"/>
+<l rend="indent">Quae largita suis tempora prisca viris.</l> 
+<l>Contulit haec magno labyrinthea fabula Homero,</l>
+<l rend="indent">Aeneisque tibi, docte poeta Maro.</l> 
+<l n="5">Atria tunc divum resonabant carmine vatum;</l>
+<l rend="indent">Respuet en musam quaeque proseucha tuam.</l> 
+<l>Pierio flagrabat eis sed munere sanguis;</l>
+<l rend="indent">Prosequitur gressum nulia Thalia tuum.</l> 
+<l>Hinc metuo, rapidas ex te nigrescere flammas,</l>
+<l n="10" rend="indent-1">Auribus ut nitidis vilia verba dabis.</l> 
+<l> « Quid vanis totiens agitas haec tempora dictis,</l>
+<l rend="indent"> « Carmina quae profers si igne voranda times?</l> 
+<l>
+<pb ed="PL" n="1285B"/> « Desine; nunc etenim nullus tua carmina curat;</l>
+<l rend="indent"> « Haec faciunt ubi, haec quoque rure viri.</l> 
+<l n="15"> « Quid tibi praeterea duros tolerasse labores</l>
+<l rend="indent"> « Profuit, ac longas accelerasse vias?</l> 
+<l>
+<pb ed="PL" n="1286A"/> « Endromidos te cura magis victusque fatigat;</l>
+<l rend="indent"> « Hinc fugito nugas, quas memorare paras. » </l>
+<l>Irrita saepe mihi cumulas quae murmura, codex,</l>
+<l n="20" rend="indent-1">Non poterunt votis addere claustra meis.</l> 
+<l>Seria cuncta cadant, opto, et labor omnis abesto,</l>
+<l rend="indent">Dum capiti summo xenia parva dabo.</l> 
+<l>Nonne vides, tacitis habeant ut saecla triumphis,</l>
+<l rend="indent">Quos agitat toto orbe colendus homo?</l> 
+<l n="25">Tu licet exustus vacuas solvaris in auras,</l>
+<l rend="indent">Pars melior summi scribet amore viri.</l> 
+<l>Supplice sed voto Christum rogitemus ovantes,</l>
+<l rend="indent">Quo faveat coeptis Patris ab arce meis.</l> 
+<l>Haud moveor plausu populi vel munere circi;</l>
+<l n="30" rend="indent-1">
+<pb ed="PL" n="1286B"/>Sat mihi pauca viri ponere facta pii.</l> 
+<l>Christe, poli convexa pio qui numine torques,</l>
+<l rend="indent">Da, queat ut famulus farier apta tuus!</l> 
+<l>Non hederam sperare vales laurumve, libello,</l>
+</div>
+
+<div type="textpart" n="3">
+        <head> <foreign xml:lang="greek">ΑΡΚΕΤΑΙ ΤΟ ΠΑΝΗΓΥΡΙΚΟΝ ΒΕΡΕΝΓΑΡΙΟΥ ΤΟΥ ΑΝΙΚΗΤΟΥ ΚΑΙϞΑΡΟϞ</foreign>
+        </head>
+
+<pb ed="PL" n="1287A"/>
+<l rend="indent">Graecia quaesitis cecinit si regna loquelis,</l>
+<l>Moribus insulsos et religione tyrannos</l>
+<l>Tolleret ut quosdam immerito super astra beandos,</l>
+<l>Quos Lachesis nigro satius damnavit Averno;</l>
+<l n="5">Roma suos vario vexit si figmine post haec</l>
+<l>Augustos ad tecta poli radiata, perenni</l>
+<l>Vibratu simul hos Stygio sorbente barathro:</l>
+<l>Induperatorem pigeat laudare nitentem</l>
+<l>Christicolas quid enim, coelum reserantibus undis,</l>
+<l n="10">Quodque replet Domini mundum spiramine totum?</l> 
+<l>
+<pb ed="PL" n="1287B"/>Ergo Berengarium genesi factisque legendum</l>
+<l>Rite canam, frenare dedit cui celsa potestas</l>
+<l>Italiae populos bello glebaque superbos.</l> 
+<l>Stirpe recensita generis, quo stemmate pollet</l>
+<l n="15">Scire vacat; nam cuncta nequit mea ferre Thalia.</l> 
+<l>Francigenam fateor Karolum praenomine Magnum,</l>
+<l>Quem tellus axi tremuit subjecta rigenti,</l>
+<l>Quamque petens linquensque luit Sol aureus undas,</l>
+<l>Et quam torret equis totiens invectus anhelis,</l>
+<l n="20">Prodit avis atavisque illo de sanguine rector</l>
+<l>Ausoniae; Karoli sed enim nutritus alumni</l>
+<l>
+<pb ed="PL" n="1287C"/>Rite sub imperio, simili qui nomine Romam</l>
+<l>Postremus Francis regnando coegit habenis.</l> 
+<l>Ille virum cernens belli sub imagine laetum</l>
+<l n="25">Et ratione pium regnique beamine dignum,</l>
+<l>Egregii fidum lateris delegit amicum,</l>
+<l>Fascibus imperiique aptum si bella ministrum</l>
+<l>Forte ruunt. Italus princeps, exercitus armis,</l>
+<l>Praeduros Martis didicit sic ferre labores.</l> 
+<l n="30">Venerat ecce dies primi cum fata parentis</l>
+<l>Posceret atra lues regem, totosque per artus</l>
+<l>Febris iit. Moriens primos compellat amicos.</l> 
+<l>Ultima Brengario referunt dixisse propinquo:</l>
+<l> <hi>Subdere colla tibi merito deberet Eous</hi> </l>
+<l n="35"> <hi>Et licet occiduas cernit quos mersus in undas</hi> </l>
+<l>
+<pb ed="PL" n="1287D"/> <hi>Phoebus, uterque etiam mundi quos despicit axis;</hi> </l>
+<l> <hi>Attamen Hesperiae proceres pro viribus ardent</hi> </l>
+<l> <hi>Rite subesse tibi, tanto quia digna labore</hi> </l>
+<l> <hi>Cuncta geris. Penes imperii te gloria nostri,</hi> </l>
+<l n="40"> <hi>Atque tuis stabit Romana potentia fatis!</hi> </l>
+<l>Haec fans, aetherias ductor concessit in auras,</l>
+<l>Supremumque gemens regnorum liquit habenas.</l> 
+<l>Ille quidem sic astra subit; miseranda cupido</l>
+<l>Sed populos persuasit agens, qui limite lato</l>
+<l n="45">
+<pb ed="PL" n="1288A"/>Unius imperio soliti concurrere, plures</l>
+<l>Ut mirentur abhinc diversa per arva tyrannos,</l>
+<l>Et sibi quaeque legat proprium gens, omnibus idem</l>
+<l>Dum perstaret amor. Raperet ne gaudia Rhenus</l>
+<l>Aut Araris spectata diu, glomerantur in unum</l>
+<l n="50">Ausonii proceres, ac talia nuntia regi</l>
+<l>Ire jubent: <hi>Haec terra satis terraeque coloni</hi> </l>
+<l> <hi>Fluminaque antiquos subterlabentia muros</hi> </l>
+<l> <hi>Nota tibi. Nec te revocet fera Gallia, digno</hi> </l>
+<l> <hi>Quin potiare solo, trux aut Germania, quando</hi> </l>
+<l n="55"> <hi>Sceptrigeri hoc potius dudum coluere propinqui,</hi> </l>
+<l> <hi>Et genitor cunctis dilexit carius arvis.</hi> </l>
+<l>His motus, gressum precibus contendit ad urbem</l>
+<l>
+<pb ed="PL" n="1288B"/>Irriguam cursim Ticini abeuntibus undis.</l> 
+<l>Sustulit hic postquam regale insigne coronam,</l>
+<l n="60">Non alias raptim cupidus pervadere terras,</l>
+<l>Quod multos juvenum letho dimersit acerbo,</l>
+<l>Laetitia resonant, plausu et fora cuncta resultant,</l>
+<l>Templa sacrata virum trepidant matrumque choreis,</l>
+<l>Orgia et innuptae concinnant clara puellae,</l>
+<l n="65">Dantque choros molles; et tympana dextera pulsat,</l>
+<l>Atque lyrae graciles extenso pollice chordas</l>
+<l>Percurrit, septemque modos modulatur avenis.</l> 
+<l>Rura colunt alii, sulcant gravia arva juvenci,</l>
+<l>Tondent prata greges, pendentque in rupe capellae.</l> 
+<l n="70">
+<pb ed="PL" n="1288C"/>Omnibus una quies, et pax erat omnibus una.</l> 
+<l>Non secus ac longa ventorum pace solutum</l>
+<l>Aequor, et imbelli recubant ubi litora sumno,</l>
+<l>Silvarumque comas et abacto flamine nubes</l>
+<l>Mulcet iners aestas: tunc stagna lacusque sonori</l>
+<l n="75">Detumuere, tacent exhausti solibus amnes.</l> 
+<l>Invidia tumidus, nec passus talia, Wido</l>
+<l>Perfurit, ac nimios profundit pectore questus:</l>
+<l> <hi>Otia, quae Latium foveant, piget usque fateri!</hi> </l>
+<l> <hi>Nam video florere viros rebusque supinos</hi> </l>
+<l n="80"> <hi>Fertilibus, solioque ducem considere celso,</hi> </l>
+<l>
+<pb ed="PL" n="1288D"/> <hi>Quem legere sibi. Montes superare profundos</hi> </l>
+<l> <hi>Vis foret ulla mihi! Forsan perfringere foedus</hi> </l>
+<l> <hi>Et faciles juvenum possem subvertere mentes</hi> </l>
+<l> <hi>Praecipuum Tyrrhena colunt qui rura! Volentes</hi> </l>
+<l n="85"> <hi>Subicient mihi colla, reor. Minus aptus in armis?</hi> </l>
+<l> <hi>Quid? Potuit Paris egregias turbare Mycenas,</hi> </l>
+<l> <hi>Excire atque nefanda feros in praelia Atridas.</hi> </l>
+<l> <hi>Quid refert</hi>, <hi>quantus sedeat Rodulfus in aula,</hi> </l>
+<l>
+<pb ed="PL" n="1289A"/> <hi>An qualis referam Francis dominetur in arvis</hi> </l>
+<l n="90"> <hi>Oddo, mei similes dudum notique sodales?</hi> </l>
+<l> <hi>Solus egon'  donis saeclis privabor opimi</hi> </l>
+<l> <hi>Et taciti metam solus devolvar ad aevi?</hi> </l>
+<l> <hi>Non, donec puras animus depascitur auras,</hi> </l>
+<l> <hi>Vel si me rapidus Mavors perstrinxerit armis,</hi> </l>
+<l n="95"> <hi>Provolvens juvenum fusos in sanguine patres!</hi> </l>
+<l>Talibus irarum dictis fundebat habenas,</l>
+<l>Mente coquens bilem; jacto velut aspera saxo</l>
+<l>Cominus erigitur serpens, cui subter inanes</l>
+<l>Longa sitis latebras, totosque agitata per artus,</l>
+<l n="100">Convocat in fauces et squamea colla venenum.</l> 
+<l>Jamque legit socios aptos furialibus ausis.</l> 
+<l rend="indent">Fama volans regis nitidas cum perculit aures,</l>
+<l>
+<pb ed="PL" n="1289B"/>Conatus agitare satis Widonen iniquos,</l>
+<l>Fortuna servante modum, quatit ille tremendum</l>
+<l n="105">Regali de more caput, coelique tuetur</l>
+<l>Convexa, atque sacris ita fatibus ora resolvit:</l>
+<l> <hi>Tu coeli terraeque sator, qui fulmina torques,</hi> </l>
+<l> <hi>Annorumque vices dimensaque tempora noctis</hi> </l>
+<l> <hi>Quatuor et mundi partes, quantum arctus ab austro</hi> </l>
+<l n="110"> <hi>Et quantum occasus roseo consistat ab ortu,</hi> </l>
+<l> <hi>Metiris, subeat geminos ut phosphorus ortus,</hi> </l>
+<l> <hi>Praecedens nunc Solis equos pellensque tenebras,</hi> </l>
+<l> <hi>Noctis agat prae se gelidos aliquando jugales:</hi> </l>
+<l> <hi>Testis adesto pius, noxamque remitte cruoris,</hi> </l>
+<l n="115"> <hi>Si manus haec mortis tulerit dispendia Gallis,</hi> </l>
+<l> <hi>Debita jure mihi raptum ire volentibus arva</hi> </l>
+<l>
+<pb ed="PL" n="1289C"/> <hi>Infandum! Cui tanta viro concessa potestas,</hi> </l>
+<l> <hi>Me regnis privare? Sedet si, conditor orbis,</hi> </l>
+<l> <hi>Pro culpis abolere viros, nil vota retardent,</hi> </l>
+<l n="120"> <hi>Sed per cuncta ruant fastus discrimina, quando</hi> </l>
+<l> <hi>Ferrea jam scindit morituris stamina Clotho,</hi> </l>
+<l> <hi>Ac miseris diri capitis discriminat angues</hi> </l>
+<l> <hi>Alecto, <choice><sic>crudete</sic><corr>crudele</corr></choice> nefas! Acheronte sub imo.</hi> </l>
+<l rend="indent">Nox subit interea variis distincta figuris,</l>
+<l n="125">Cum pater egregius tecto sese intulit alto</l>
+<l>Post epulas, ubi membra toro laxavit honoro.</l> 
+<l rend="indent">Annua vix toto rutilarunt sidera mundo</l>
+<l>Pace sub hac. En fraudis agit tentamina praedo,</l>
+<l>Qua secuit quondam aerias rex Poenus aceto</l>
+<l n="130">
+<pb ed="PL" n="1289D"/>Imperii cupidus cautes. Ubi constitit oris</l>
+<l>Italiae, nunc ille minis, aliquando rogatu,</l>
+<l>Sollicitat juvenum hoc fluxas sermone catervas:</l>
+<l> <hi>Quisquis avet solidis protendere legimus aevum,</hi> </l>
+<l> <hi>Et fasces mutare ducis, quae tendimus ultro</hi> </l>
+<l n="135"> <hi>Rite fruens donis, nostros glomerare maniplos</hi> </l>
+<l> <hi>Ne cunctetur ovans. Cuiquam si forte videtur</hi> </l>
+<l> <hi>Futile quod ferimus, robur quia ponit in armis</hi> </l>
+<l> <hi>Brengarii, stimulis olim quia motus iniquis</hi> </l>
+<l> <hi>Finibus absentes Gallos quaesivit Etruscis:</hi> </l>
+<l n="140"> <hi>Quantus in arma feror, patriis vel quantus ab oris</hi> </l>
+<l>
+<pb ed="PL" n="1290A"/> <hi>Ausoniam subeo, liceat deferre tyranno,</hi> </l>
+<l> <hi>Atque una caris veniat fundendus in agris!</hi> </l>
+<l>Quis placuere vices, ac dulce movere potentes,</l>
+<l>Colla jugo posuere truci; male fida recessit</l>
+<l n="145">Sed penitus Tyrrhena manus, hostesque protervos</l>
+<l>Exultans in regna tulit. Proh saeva nocentum</l>
+<l>Consilia! Princeps aberat, pacemque parabat</l>
+<l>Imperio, Veronae Atesis qua culta salubris</l>
+<l>Irrigat. Ecce gradu celeri petit alta minister</l>
+<l n="150">Tecta ducis, sudore madens. <hi>Fortissime rector,</hi> </l>
+<l>Inquit, <hi>adesto tuis! Saltu super ardua montis</hi> </l>
+<l> <hi>Sese injecit ovans coetus sat in arma superbus,</hi> </l>
+<l> <hi>Cui nisi praeduros gladiis inferre maniplos</hi> </l>
+<l> <hi>Institeris, quid opus Latio quae dicere victo</hi> </l>
+<l n="155">
+<pb ed="PL" n="1290B"/> <hi>Damna ferent?</hi> Infensus ad haec ita reddidit olli</l>
+<l>Rex: <hi>Jubeo, juvenis, tantum desiste moveri!</hi> </l>
+<l> <hi>Non caput hoc dum vita regit diffusa per artus,</hi> </l>
+<l> <hi>Haec tellus cedet superata, pudetque fateri</hi> </l>
+<l> <hi>Res Latii victas!</hi> Ait, accirique sodales</l>
+<l n="160">Imperat. Excurrunt vastos excita per agros</l>
+<l>Agmina, amor quibus est pacis, quis gloria curae</l>
+<l>Natorum dulcisque domus, vitamque perosi</l>
+<l>Adveniunt placido glomerati pectora regi.</l> 
+<l>Exacuunt justas subitis rumoribus iras.</l> 
+<l n="165">Undique collecti postquam venere manipli,</l>
+<l>Ingenti fremitu pariter ducis ante tribunal</l>
+<l>Bella cient. Liquidas tandem se reddit ad auras</l>
+<l>
+<pb ed="PL" n="1290C"/>Terribilis ductor, quando latus omne sub armis</l>
+<l>Ferrea suta terunt, humeros et pectora late</l>
+<l n="170">Flammeus orbis habet, capiti tremit aerea cassis,</l>
+<l>Et gemino dextra rutilant hastilia ferro,</l>
+<l>Ensis in ore etiam praeclara refulget iaspis</l>
+<l> <hi>Pulcher honos regumque decus, fortissima pubes,</hi> </l>
+<l>In mediis orsus, <hi>rabidi commercia Martis</hi> </l>
+<l n="175"> <hi>Praesto. Manus capulo sit parta animusque labori,</hi> </l>
+<l> <hi>Ut decet egregios! Regnum quia tollere pessum</hi> </l>
+<l> <hi>Wido velit, certum est sociis atque arva vocatis</hi> </l>
+<l> <hi>Partiri, et gremiis juvenum subducere pactas.</hi> </l>
+<l> <hi>Si foret huic animus mecum confligere solo,</hi> </l>
+<l n="180"> <hi>Et partis differre nefas, quod fluctuat armis</hi> </l>
+<l> <hi>Mersurum populos!</hi> Ait, et spumantis habenas</l>
+<l>
+<pb ed="PL" n="1290D"/>Implet equi, praecepsque petit confinia belli,</l>
+<l>Qua manus hostilis Latium pessumdabat armis.</l> 
+<l>Hic coelo ut pepulit gelidas aurora tenebras</l>
+<l n="185">Rorantes excussa comas multumque sequenti</l>
+<l>Sole rubens, galeaque viri clusere minaci</l>
+<l>Ora, tubaeque sonant, vocisque resultat imago,</l>
+<l>Partitaeque vices tolluntur in aequora gentes.</l> 
+<l>Qualis ubi, audito venantum murmure, tigris</l>
+<l n="190">Horruit in maculas, somnosque excussit inertes,</l>
+<l>
+<pb ed="PL" n="1291A"/>Bella cupit, laxatque genas, et temperat ungues,</l>
+<l>Mox ruit in turmas, natisque alimenta cruentis</l>
+<l>Spirantem fert ore virum: sic excitus ira</l>
+<l>Ductor, in adversos inicit ferus arma maniplos.</l> 
+<l n="195">Undique consurgunt acies, et pulvere coelum</l>
+<l>Conditur, horrendisque sonat clamoribus aether.</l> 
+<l>Hic alius rapido dejectus in aequore cursu</l>
+<l>Proteritur, pedibusque simul calcatus equorum;</l>
+<l>Atque alius volucri trajectus tempora telo,</l>
+<l n="200">Cornipedis tergo pronus ruit; illius ense</l>
+<l>Dejectum longe caput a cervice cucurrit,</l>
+<l>Hic jacet exanimis, fuso super arma cerebro.</l> 
+<l>Ille manu caret, hic gressu; nec visibus iste</l>
+<l>Integer obruitur. Campi sudore madescunt,</l>
+<l n="205">
+<pb ed="PL" n="1291B"/>Sanguine manat humus. Crudescens undique campo</l>
+<l>Mars turmale furit, Wido si fulminis instar</l>
+<l>Labitur in turmas: Libycus velut agmina campis</l>
+<l>Laeta boum cum forte leo procul aggere cernit</l>
+<l>Attollens cervice jubas sitiensque cruoris,</l>
+<l n="210">In mediam erecto contendit pectore turbam.</l> 
+<l>Hinc fremit Ausoniae ductor, furit inde minister</l>
+<l>Wido necis, propria nimium virtute superbus.</l> 
+<l>Invicti valeat verum quis ferre tyranni</l>
+<l>Pondera virtutis? Demum dare terga coacti</l>
+<l n="215">Illius effugiunt comites. Clamoribus ultro</l>
+<l>Palantes sequitur: <hi>Quae vos dementia cepit</hi>,</l>
+<l> <hi>Montibus ut septi gladios vitare velitis,</hi> </l>
+<l>
+<pb ed="PL" n="1291C"/> <hi>O socii? Haud quondam haec patriis promissa dabatis</hi> </l>
+<l> <hi>Aedibus, Hesperiae quaevis praedulcia natis</hi> </l>
+<l n="220"> <hi>Spondentes. Revocate gradum! Quid dextera possit</hi> </l>
+<l> <hi>Haec, hodie cernetis, io! Ne fidite cursu,</hi> </l>
+<l> <hi>Lecta manus!</hi> Frustra sed enim compellat abactos</l>
+<l>Fulminei virtute ducis. Desertus amicis,</l>
+<l>Stat rationis inops, utrumne inglorius armis</l>
+<l n="225">Abscedat, redivivo animam servare duello,</l>
+<l>Redditus an pulcram properet per vulnera mortem</l>
+<l>Hostibus. Haec secum subito dum mente retractat,</l>
+<l>
+<pb ed="PL" n="1291D"/>Unus adest comitum ac rapidis calcaribus urgens</l>
+<l>Jam torpentis equi latera: <hi>Hospes inclite, Gallis,</hi> </l>
+<l n="230">Inquit, <hi>abi. Penitus nostri cessere manipli.</hi> </l>
+<l>
+<pb ed="PL" n="1292A"/> <hi>Nec mirum credas hominem saevire per agmen,</hi> </l>
+<l> <hi>Pulvereos Libyes potiusque haud monstra per agros.</hi> </l>
+<l> <hi>Vidi equidem, geminos uno cum sterneret ictu</hi> </l>
+<l> <hi>Ille viros. Pudet heu fari, quae funera victis</hi> </l>
+<l n="235"> <hi>Intulerit. Discede, precor, melioribus ausis</hi> </l>
+<l> <hi>Servandus!</hi> Tandem socium perculsus amore</l>
+<l>Discedit, seseque suis maerentibus addit.</l> 
+<l rend="indent">Nox ruit interea, curas hominumque labores</l>
+<l>Composuit, nigroque polos involvit amictu,</l>
+<l n="240">Omnibus illa quidem mitis, sed turbida pulso.</l> 
+<l>Volvitur irarum furiis actique laboris,</l>
+<l>Non tamen absque via mentisque vigore profundae.</l> 
+<l>
+<pb ed="PL" n="1292B"/>Namque sub occiduas versae jam noctis habenas</l>
+<l>Astrorumque abitus, ubi primum maxima Thetis</l>
+<l n="245">Impulit eoo cunctantem Hyperiona ponto,</l>
+<l>Doctiloquos agit ille viros ad limen ovantis</l>
+<l>Hesterna nece victoris, ne luce carentes</l>
+<l>Prohibeat mandare solo. Jam calle peracto</l>
+<l>Postquam introgressi, et coram data copia fandi,</l>
+<l n="250">Incipiunt: <hi>Suprema dedit superare potestas</hi> </l>
+<l> <hi>Cui, ductor, fera bella, animum submitte rogatu.</hi> </l>
+<l> <hi>Nam petimus<hi rend="superscript">3</hi> liceat socios mandare sepulcris</hi> </l>
+<l> <hi>Aethere privatos, malis ne membra ferinis</hi> </l>
+<l> <hi>Facta Deo pereant, campove relicta fatiscant.</hi> </l>
+<l n="255">
+<pb ed="PL" n="1292C"/> <hi>Hoc fortis Wido, hoc populus miseratus amicos.</hi> </l>
+<l> <hi>Nec adeo fractae vires animique labascunt,</hi> </l>
+<l> <hi>Praelia quin superent ac spes in nostra cadendi</hi> </l>
+<l> <hi>Jura solum.--Juvenes, vitio tabescitis omnes</hi> </l>
+<l> <hi>Gentis,</hi> ad haec victor, <hi>fandi quia copia vobis</hi> </l>
+<l n="260"> <hi>Semper, et ore magis robur quam pectore; verum</hi> </l>
+<l> <hi>Plus dixisse egisse</hi>, <hi>minus taxatur honestum</hi>.</l> 
+<l> <hi>Tollite membra tamen, mitto quia lumine cassis</hi> </l>
+<l> <hi>Quod restat potius. Miseret tot mille jacentum</hi> </l>
+<l> <hi>Unius ob noxam, luteo quis corpore mundi</hi> </l>
+<l n="265"> <hi>Arcana tribuit flatum ratione Creator.</hi> </l>
+<l> <hi>Illa quidem videat Deus. At vos, aethera testor!</hi> </l>
+<l> <hi>Aut Italis Galli celeres abscedite terris,</hi> </l>
+<l>
+<pb ed="PL" n="1292D"/> <hi>Aut bello fractas iterum densete catervas</hi>.</l> 
+<l>Haec ubi dicta, viri gressum vertere frequentes</l>
+<l n="270">Ad socios; tolluntque citi sua funera campo,</l>
+<l>Sandapilis, reditura tubis ut cuncta ciebit</l>
+<l>Nuntius aetheria praecurrens arce Tonantem.</l> 
+<p>
+          <emph>
+            <pb ed="PL" n="1291"/>EXPLICIT LIBER I</emph>
+</p>
+</div>
+
+<div type="textpart" n="4">
+        <head>INCIPIT LIBER SECUNDUS.</head>
+
+<pb ed="PL" n="1293"/>
+<l rend="indent">
+<pb ed="PL" n="1293A"/>Fluctuat interea Wido, crebroque retractat,</l>
+<l>Milite quo bellum moveat, quae pectora sollers</l>
+<l>Protendat ferro. Placuit sententia demum,</l>
+<l>Sollicitet patria populos tellure quietos,</l>
+<l n="5">Unanimes quo bella ferant viresque reducant</l>
+<l>Effaetas, paribusque solum potiantur habenis.</l> 
+<l>Summe Deus, qui cuncta foves, qui cuncta creasti,</l>
+<l>Qui regis imperio <choice><sic>eaelum</sic><corr>caelum</corr></choice>, mare, sidera, terras,</l>
+<l>Qui facis astra micent et signa micantia currant,</l>
+<l n="10">Te precor, intende, et mihimet succurre roganti</l>
+<l>Ac sensus infunde meos, commercia belli</l>
+<l>Illectosque duces vili subnectere chartae</l>
+<l>
+<pb ed="PL" n="1293B"/>Quo valeam! Prior arma rapit jam Gallicus heros</l>
+<l>Aerios ducibus montes superantibus auctus,</l>
+<l n="15">Anscherio cum fratre simul, qui jure protervo</l>
+<l>Quingentos acuunt propria de gente ministros,</l>
+<l>Instructos animo et gladiis, nec viribus infra.</l> 
+<l>Gauslinus ter centum equites fera bella volentes</l>
+<l>Praecelerare jubet; pariter contendit Ubertus</l>
+<l n="20">Bis centum pro laude viros; eadem omnibus arma</l>
+<l>Et cultus similis, patriaeque in pectore vires.</l> 
+<l>Arma legens inimica iterum Tyrrhena juventus,</l>
+<l>Inclyta gens dudum, terraeque marisque duello</l>
+<l>
+<pb ed="PL" n="1293C"/>Apta satis, modo sed malefida et degener, ultro</l>
+<l n="25">Bella cupit; pariterque cohors Camerina superbit</l>
+<l>Munere natorum, subigitque in bella sodales</l>
+<l>Mille. Sua virtute, magis sed prole supinus--</l>
+<l>Post monstrata fides--centeno milite laetus</l>
+<l>Pauper adhuc Albricus abit, jam jamque resultat</l>
+<l n="30">Spe Camerina. Utinam dives sine morte sodalis!</l> 
+<l>Quid, furibunde, ruis, sociis ad crimina lectis,</l>
+<l>Ragineri? Non consilio nec viribus ullis</l>
+<l>Vincitur, aethereo causas qui pensat Olympo</l>
+<l>
+<pb ed="PL" n="1293D"/>Quique Berengario Latium concessit avitum.</l> 
+<l n="35">
+<pb ed="PL" n="1294A"/>Collectos etiam ducit Wilelmus amicos</l>
+<l>Ter centum, lorica habiles galeaque minaces,</l>
+<l>Nec jaculo segnes. Totidem propellit Ubaldus</l>
+<l>Consimili fervore. Vacat non denique vulgus,</l>
+<l>Instabili motum studio modicisque magistris,</l>
+<l n="40">Profari, quandoque manent hi forte labores</l>
+<l>Doctiloquos; mihimet summam tetigisse duelli</l>
+<l>Sufficiat. Veniunt etiam, discrimina campo</l>
+<l>Qui nuper tulerant, numero ter mille, magistris</l>
+<l>Conserti pariter stupido restantibus arvo</l>
+<l n="45">Infandum. Foret his satius cecidisse duello,</l>
+<l>Quam miseros vidisse dies. Nam dispare fato</l>
+<l>Disperiere. Jubet tandem Lamberticus horror</l>
+<l>
+<pb ed="PL" n="1294B"/>Praecipuum truncare; siti perit alter in arvis;</l>
+<l>Ungrorum cupit infaustas differre sagittas</l>
+<l n="50">Tertius, alta poli scandit supremaque ponti</l>
+<l>Tristis, ut almificis sese sustollere sceptris</l>
+<l>Forte queat. Hominum pro mens ignara futuri!</l> 
+<l>Nunc acies glomerant, bellum numeroque minantur</l>
+<l>Laetantes, timidisque etiam brevis addita virtus</l>
+<l n="55">Per medios Wido incedens gratatur amicis,</l>
+<l>Exsultatque animis, et spe jam praecipit hostem:</l>
+<l>Qualis ubi abruptis fugit praesepia vinclis</l>
+<l>Tandem liber equus, campoque potitus aperto,</l>
+<l>
+<pb ed="PL" n="1294C"/>Aut ille in pastus armentaque tendit equarum,</l>
+<l n="60">Aut assuetus aquae perfundi flumine noto</l>
+<l>Emicat, arrectisque fremit cervicibus alte</l>
+<l>Luxurians, luduntque jubae per colla, per armos.</l> 
+<l rend="indent">Senserat horrisonos tandem saevire furores</l>
+<l>Armipotens Latii decus, et spes inclyta belli</l>
+<l n="65">Arma ciet, primisque virum regnique ministris,</l>
+<l>Ocius accitas cogant in praelia turmas,</l>
+<l>Imperat, ac latas vacuent habitantibus urbes.</l> 
+<l>Jussio torva means Italo jam perfurit arvo,</l>
+<l>Conveniant nocuo rursus decernere ferro,</l>
+<l n="70">Quis pia jura placent notas exinde per urbes</l>
+<l>Laeta novare, nefas ardet! Sic praepete motu</l>
+<l>Comit equos artusque terit thorace juventus.</l> 
+<l>
+<pb ed="PL" n="1295A"/>Nec mora, Walfredus ter mille resumit amicos.</l> 
+<l>His manus in capulo, primis ac fervor ab armis</l>
+<l n="75">Hostilem turbare globum; nec fortior alter,</l>
+<l>Hostica quem pubes bello vereatur euntem,</l>
+<l>Ausona cui faveat. Pariter tria fulmina belli</l>
+<l>Supponidae coeunt, regi sociabat amato</l>
+<l>Quos, tunc fida satis, conjunx, peritura venenis</l>
+<l n="80">Sed, postquam hausura est inimica hortamina Circes.</l> 
+<l>Hos mille et quingenti equites comitantur euntes,</l>
+<l>Obtecti Chalybum pectus de more metallo</l>
+<l>Gentis, et umbrati nitidis a vertice cristis</l>
+<l>Teutonico ritu sexcentos urguet ovantes</l>
+<l n="85">
+<pb ed="PL" n="1295B"/>Leuto viros; etiam simili strepit agmine frater</l>
+<l>Bernardus. Stimulant longis calcaribus armos</l>
+<l>Alipedum cuncti, et cludunt latera ardua parmis.</l> 
+<l>Germanus sic bella gerit. Nec segnis abibat</l>
+<l>Albricus, Tiberine, tuas non sanguine lymphas</l>
+<l n="90">Quis fraude infecit, quingentaque robora belli</l>
+<l>Educit patriis horrentia viribus, atque</l>
+<l>Francigenis olim duris exercita ludis.</l> 
+<l>Jamque morae impatiens glomerat Bonifacus amicos;</l>
+<l>Alter ab adverso ac paribus circumdatus armis</l>
+<l n="95">Berardus numero ter centum. Maxima vulgi</l>
+<l>Pars Italo vibrant omnes de more sarissas,</l>
+<l>Orbe latusque tegunt clypei pro Marte sinistrum.</l> 
+<l>
+<pb ed="PL" n="1295C"/>Advolat Azo ferox, subigens in bella sodales;</l>
+<l>Vicinoque suas cogens ab limite turmas</l>
+<l n="100">Olricus, Latium Hadriacis qua clauditur undis,</l>
+<l>Ac labor est saevis gladios praetendere Iberis.</l> 
+<l>Farier illectos studio Mavortis utrimque</l>
+<l>Pontifices vereor. Strictis ingentia dictis</l>
+<l>Praetereo, Rheni licitum nec foedera paucis</l>
+<l n="105">Effari; hinc alio libitum transmittere cursus.</l> 
+<l rend="indent">Ut tandem collecta bonus videt agmina ductor,</l>
+<l>Assilit in medium nitidis cernendus in armis,</l>
+<l>Talia dicta ferens: <hi>Nostri munimina regni,</hi> </l>
+<l> <hi>O proceres, prohibere minas Widonis iniquas</hi> </l>
+<l n="110">
+<pb ed="PL" n="1295D"/> <hi>Sitne pium, sapitis, dudum qui funera campo</hi> </l>
+<l> <hi>Experti. Mavul, igitur quia tendere fastus</hi> </l>
+<l> <hi>Nunc etiam, rebus finem quam ponere fessis,</hi> </l>
+<l>
+<pb ed="PL" n="1296A"/> <hi>Arma referte citi, et caram defendite terram,</hi> </l>
+<l> <hi>Me duce, quem dudum precibus sustollere fasces</hi> </l>
+<l n="115"> <hi>Hortati.</hi> Dixitque. Diu cessare duellum</l>
+<l>Turba fremens queritur, subito concussa tumultu,</l>
+<l>Vix labara opperiens. Ferus omni in pectore saevit</l>
+<l>Mortis amor caedisque. Nihil flagrantibus obstat.</l> 
+<l>Praecipitant redimuntque moras. Sic litora vento</l>
+<l n="120">Incipiente fremunt, fugitur cum portus; ubique</l>
+<l>Vela fluunt, laxi jactantur ubique rudentes,</l>
+<l>Jamque natant remi, natat omnis in aequore summo</l>
+<l>Anchora; jam dulcis medii de gurgite ponti</l>
+<l>
+<pb ed="PL" n="1296B"/>Respicitur tellus, comitesque a puppe relicti.</l> 
+<l n="125" rend="indent-1">Campus erat dudum studio damnatus iniquo;</l>
+<l>Huc ambae tendunt acies squalentibus armis.</l> 
+<l>Sed jam bella vocant. Alias nunc suggere vires,</l>
+<l>Qui pensas tacita mundum ratione Creator.</l> 
+<l>Fatalem populis ultro poscentibus horam</l>
+<l n="130">Admovet atra dies, Stygiisque emissa tenebris</l>
+<l>Mors fruitur caelo, bellatoremque volando</l>
+<l>Campum operit, nigroque viros invitat hiatu</l>
+<l>Arma ciens, aboletque domos, connubia, natos.</l> 
+<l>Pellitur et patriae et, qui mente novissimus exit,</l>
+<l n="135">Lucis amor, animusque ultra thoracas anhelus</l>
+<l>Conatur, galeaeque tremunt horrore comarum.</l> 
+<l>Quid mirum caluisse viros? Flammantur in hostem</l>
+<l>
+<pb ed="PL" n="1296C"/>Cornipedes, niveoque rigant sola pinguia nimbo.</l> 
+<l>Jamque ruunt, primusque virum concurrere pulvis</l>
+<l n="140">Incipit, ac spatiis utrimque aequalibus acti</l>
+<l>Adventant, mediumque vident decrescere campum.</l> 
+<l>Pulcher adhuc belli vultus: stant vertice coni,</l>
+<l>Plena armenta viris, nullus sine praeside vector.</l> 
+<l>At postquam rabies et vitae prodiga virtus</l>
+<l n="145">Emisere animos, sternuntque ruuntque vicissim</l>
+<l>Ictibus innumeris. Haud tanta cadentibus haedis</l>
+<l>Aeriam Rhodopen solida nive verberat arctos.</l> 
+<l>Interea Widonem adit Walfredus ovantem</l>
+<l>Caedibus, haud regem, sed enim qui nuper ab arvis</l>
+<l n="150">
+<pb ed="PL" n="1296D"/>Sequanicis illectus erat. Capit eminus ipsum</l>
+<l>Hasta viri valido nimium contorta lacerto,</l>
+<l>
+<pb ed="PL" n="1297A"/>Extremo galeae primoque in margine parmae</l>
+<l>Semita qua lucet; clauso spiraminis haustu</l>
+<l>Ilicet oppetiit. Moriens telluris alumnae</l>
+<l n="155">Infelix caraeque domus reminiscitur, atque</l>
+<l>Damna modo Latiis quia venit adeptus in arvis.</l> 
+<l>Hinc acies sequitur caeso ductore; furitque</l>
+<l>Ascherium sternens heros Atesinus et Othum;</l>
+<l>Comminus hunc stantem, metit hunc a poplite sectum</l>
+<l n="160">Cuspide transmissa. His socios demitteret umbris</l>
+<l>Innumeros, ni Rhodanicus succurrere ductor</l>
+<l>Admonitus, fessis subito adforet ultor amicis.</l> 
+<l>
+<pb ed="PL" n="1297B"/>Ut lupus in campis pecudes cum vidit apertis,</l>
+<l>Non ductor gregis ipse comes, non horrida terret</l>
+<l n="165">Turba canum; ruit, ac toto desaevit in arvo:</l>
+<l>Haud aliter dirum Wido se tollit in aequor.</l> 
+<l>Hic celsum quod cernit equo turbare sodales</l>
+<l>Erardum indignans, uno duo corpora ferro</l>
+<l>Cornipedemque equitemque fodit. Ruit ille ruentem</l>
+<l n="170">In dominum, lapsisque manu quaerentis habenis,</l>
+<l>In vultu galeam clypeumque in corpore calcat,</l>
+<l>Saucius extremo donec cum sanguine frenos</l>
+<l>Respuit, et juncta domino cervice recumbit.</l> 
+<l>
+<pb ed="PL" n="1297C"/>Otgarii, comites rabido clamore vocantis,</l>
+<l n="175">Ora ferit framea; pereunt conamina vocis</l>
+<l>Intercepta cruore. Milo verum arma cadenti</l>
+<l>Dum rapit, infelix Itala deprenditur hasta,</l>
+<l>Ac moriens linquit clypeum hostilemque suumque.</l> 
+<l>Auxilio collecta subit tandem Ausona pubes.</l> 
+<l n="180">Bellum ingens oritur. Multum hinc illincque cruoris</l>
+<l>Funditur, et totis sternuntur corpora campis.</l> 
+<l>Nam varium virtutis opus. Nunc turba recedit,</l>
+<l>Nunc premit, ac vicibus tellurem amittit et aufert.</l> 
+<l>Ut ventis nimbisque minax cum solvit habenas</l>
+<l n="185">
+<pb ed="PL" n="1297D"/>Aer, alterno profligens turbine mundum</l>
+<l>Stat caeli diversa acies: nunc fortior austri,</l>
+<l>Nunc aquilonis hiems, donec pugnante procella</l>
+<l>Aut nimiis hic vicit aquis, aut ille sereno.</l> 
+<l>Hic videt Anscherius fratrem quia vulnere labi</l>
+<l n="190">Albrici, ingemit, ac rapido conamine telum</l>
+<l>Contorquens, clamore gravi: <hi>Sator aetheris,</hi> inquit,</l>
+<l>
+<pb ed="PL" n="1298A"/> <hi>Sic genus omne tuum propriis discriminet arvis,</hi> </l>
+<l> <hi>Ut fratres Italo torvus discernis in agro!</hi> </l>
+<l>His dictis, volat ingenti stridore per auras</l>
+<l n="195">Cuspis in adversum; clypeo sed pulsa rigenti</l>
+<l>Alipedi vadit mortem latura superbo.</l> 
+<l>Hic mortem Albricus caperet, nisi proxima virtus</l>
+<l>Tolleret hunc juvenum sociis et redderet armis.</l> 
+<l>Milibus in mediis vadens: <hi>Quid inertia bello</hi> </l>
+<l n="200"> <hi>Pectora,</hi> Ubertus ait, <hi>duris praetenditis armis</hi> </l>
+<l> <hi>O Itali? Potius vobis sacra pocula cordi,</hi> </l>
+<l> <hi>Saepius et stomachum nitidis laxare saginis,</hi> </l>
+<l> <hi>Elatasque domos rutilo farcire metallo!</hi> </l>
+<l> <hi>Non eadem Gallos similis vel cura remordet,</hi> </l>
+<l n="205">
+<pb ed="PL" n="1298B"/> <hi>Vicinas quibus est studium devincere terras,</hi> </l>
+<l> <hi>Depressumque larem spoliis hinc inde coactis</hi> </l>
+<l> <hi>Sustentare!</hi> Miser voces dum tollit inertes,</l>
+<l>Hasta subit latebras animi scrutata superbi</l>
+<l>Wifredi librata manu super horrida fantis:</l>
+<l n="210"> <hi>Infelix Galle, Ausonios ne dicere pigros</hi> </l>
+<l> <hi>Fas tibi, ni fallor, digitis impacta monebit</hi> </l>
+<l> <hi>Hasta meis!</hi> Visu ille truci dum prospicit hostem,</l>
+<l>Labitur, et carpit moribundus dentibus herbas.</l> 
+<l rend="indent">Hae diversa in parte vices utrumque cadebant.</l> 
+<l n="215">Saevior at miseris instat regnator Etruscis</l>
+<l>Hesperiae, timidumque vocat Widona per agmen,</l>
+<l>Nil vulgare legens, sed quae dignissima vita</l>
+<l>
+<pb ed="PL" n="1298C"/>Funera, praecipuos annis animisque cruento</l>
+<l>Fert gladio: innumeris veluti leo forte potitus</l>
+<l n="220">Caedibus, imbelles vitulos mollesque juvencas</l>
+<l>Transmittit; magno furor est in sanguine mergi</l>
+<l>Nec nisi regnantis cervice recumbere tauri.</l> 
+<l>Wifredum sed enim sonipes male fidus in armis</l>
+<l>Rumpentem frenos diversa per agmina raptat</l>
+<l n="225">Jam liber, sic fessa manus. Venit hasta per armos</l>
+<l>Principis, et laevum juveni transverberat inguen,</l>
+<l>Labentemque affigit equo. Fugit ille perempto</l>
+<l>
+<pb ed="PL" n="1298D"/>Consertus domino, nec jam arma aut frena tenentem</l>
+<l>Portat adhuc equitem. Fratris jam membra regebat</l>
+<l n="230">Arduinus equo, laeva marcentia colla</l>
+<l>Sustentans dextraque latus. Singultibus artum</l>
+<l>Exhaurit thoraca dolor, nec vincla coercent</l>
+<l>Undantem fletu galeam; cum multa gementi</l>
+<l>
+<pb ed="PL" n="1299A"/>Valde gravis curvas perfringit lancea costas,</l>
+<l n="235">Exit et in fratrem, cognataque pectora telo</l>
+<l>Conserit. Ille oculos etiamnum in luce natantes</l>
+<l>Sistit, et adspecta germani morte, resolvit.</l> 
+<l>Procubuere pares fatis--miserabile votum</l>
+<l>Mortis--et alterna clauserunt lumina dextra.</l> 
+<l n="240">Ac velut Edoni boreae cum spiritus alto</l>
+<l>Insonat Aegaeo, sequiturque ad litora fluctus,</l>
+<l>Qua venti incubuere, fugam dant nubila caelo:</l>
+<l>Sic regi, quacumque viam secat, agmina cedunt,</l>
+<l>Conversaeque ruunt acies, cadit obvia pubes.</l> 
+<l n="245">Ut vidit socios regi dare terga sequaci</l>
+<l>Ildeprandus, abit clamans: <hi>Perstate sodales,</hi> </l>
+<l> <hi>Quid fugitis? Spectate, virum si pellere ferro</hi> </l>
+<l>
+<pb ed="PL" n="1299B"/> <hi>Forte queam! Similes artus natura creatrix</hi> </l>
+<l> <hi>Huic dedit, ac similis sustenta viscera sanguis.</hi> </l>
+<l n="250"> <hi>Num sacra riguit Styge? Num penetrabile plantis</hi> </l>
+<l> <hi>Hunc modo tergus obit? Mortali urgemur ab hoste</hi>,</l>
+<l> <hi>Haud legione, pium Domino quae servit ad usum.</hi> </l>
+<l>Sic ait, et toto connixus corpore telum</l>
+<l>Effundens, femur ingenti ferit eminus ictu</l>
+<l n="255">Ductoris Latii. Satis hoc; et tollere gressum</l>
+<l>Pone citus facti cogente timore parabat;</l>
+<l>Protinus intorquens jaculum sed ductor in hostis</l>
+<l>
+<pb ed="PL" n="1300A"/>Os, terebrat faciem, quartis sine lege labellis</l>
+<l>Increpitans: <hi>Secreta tibi committere nullus</hi> </l>
+<l n="260"> <hi>Audebit, Tyrrhene, dehinc, quod apertus abunde</hi> </l>
+<l> <hi>Hac illacque flues. Sint haec monumenta minorem</hi> </l>
+<l> <hi>Te frustra voluisse meis illudere telis!</hi> </l>
+<l>Ille quidem evasit socium circumdatus armis;</l>
+<l>Sed victor animi tota succensus in ira</l>
+<l n="265">Innumeram ferro plebem ceu letifer annus</l>
+<l>Aut jubar adversi grave sideris immolat: <hi>Ite,</hi> </l>
+<l>Vociferans, <hi>vestroque duci narrate, Latinos</hi> </l>
+<l> <hi>Dividat an recte vobis mea lancea campos!</hi> </l>
+<l>Tyrrheni proceres iterum hinc atque inde pudore</l>
+<l n="270">
+<pb ed="PL" n="1300B"/>Collecti statuunt gressum, firmantque vicissim</l>
+<l>Undique sese armis, oriturque miserrima caedes</l>
+<l>Amborum, et ferrum ferro sonat; undique mistis</l>
+<l>Inter se stridunt mucronibus. Instat utrimque</l>
+<l>Densa acies, rursusque novo respersa cruore</l>
+<l n="275">Arva madent, ruit Hesperias dum Phoebus in undas.</l> 
+<l>Quis modus ulterior, vel quae discretio belli,</l>
+<l>Ni finem daret aetherea sator orbis ab aula?</l> 
+<l>Nocte instante solo tandem spissisque tenebris</l>
+<l>Concedunt maesti et trucibus dirimuntur ab armis.</l> 
+<p>
+          <emph>EXPLICIT LIBER II.</emph>
+</p>
+</div>
+
+<div type="textpart" n="5">
+        <head>INCIPIT LIBER TERTIUS.</head>
+
+<pb ed="PL" n="1299"/>
+<l>
+<pb ed="PL" n="1299C"/>Tanta per Ausonios defervere proelia campos,</l>
+<l>Non modo finitimis, longe sed fama remotis</l>
+<l>Dum canit, Arnulfi Germanica jura prementis,</l>
+<l>Brengario sed enim regum per stemmata juncti,</l>
+<l n="5">Tendit ad imperium solito magis hispida plumis,</l>
+<l>Amplectens una populum saevumque tyrannum</l>
+<l>Gutture profuso. Coquit ille in pectore curas,</l>
+<l>Moxque vocans genitum: <hi>Duros, Sinbalde</hi>, <hi>maniplos,</hi> </l>
+<l n="10">Inquit, <hi>age, et rapidis Italos pete cursibus agros,</hi> </l>
+<l> <hi>Rex ubi Brengarius audentes ardua Gallos</hi> </l>
+<l> <hi>Insequitur bellis; tamen hos per vulnera dicas</hi> </l>
+<l>
+<pb ed="PL" n="1299D"/> <hi>Aut montis subito, mirum, succrescere partu,</hi> --</l>
+<l> <hi>Tot veniunt. Tantumne potis perferre dolorem,</hi> </l>
+<l> <hi>Nostra ut progenies propria vexetur in aula?</hi> </l>
+<l n="15"> <hi>Nec tibi bella dari vereor, si junctus amico</hi> </l>
+<l>
+<pb ed="PL" n="1300C"/> <hi>Iveris. At muris dicas servare superbos</hi> </l>
+<l> <hi>Forte animam, neque velle tuis famularier armis:</hi> </l>
+<l> <hi>Esto, vices mutabo dehinc, et moenia scindam</hi> </l>
+<l> <hi>Ausoniae, rutilam donec veniatur ad aulam</hi> </l>
+<l n="20"> <hi>Clavigeri</hi>, <hi>et totos Araris vacuabo furores.</hi> </l>
+<l>Paret ovans patri, simili succensus amore,</l>
+<l>Mox Sinbaldus, et electo comitante ministro,</l>
+<l>Ingrediens Latium, quosdam praemittit, amico</l>
+<l>Pacificum referant sese qui tollere gressum.</l> 
+<l n="25">Consimili fervore subit pater obvius olli</l>
+<l>Brengarius, celsas nimium qua tollit in arces</l>
+<l>Se regnum ac subitis Rhenos discriminat oris.</l> 
+<l>Hic ubi congressu dextras junxere decoro,</l>
+<l>
+<pb ed="PL" n="1300D"/>Rex inquit prior: <hi>O juvenum fortissime, nostros</hi> </l>
+<l n="30"> <hi>Cur velis penetrare locos, cunctatio nulla est.</hi> </l>
+<l> <hi>Nuntia vera satis. Solum rogitare necesse,</hi> </l>
+<l>
+<pb ed="PL" n="1301A"/> <hi>Incolumem quia te nostris conspectibus offers,</hi> </l>
+<l> <hi>Si fruitur pater optatis tuus optime rebus.</hi> </l>
+<l>Inquit at ille: <hi>Valet genitor, commune levamen,</hi> </l>
+<l n="35"> <hi>Teque valere cupit, pacatis foedere campis</hi> </l>
+<l> <hi>Mansuro Latii. Celeres idcirco subegit</hi> </l>
+<l> <hi>Nos petere Ausonias collecto milite terras.</hi> </l>
+<l>Interea loca tuta petit dux Gallicus, atqui</l>
+<l>Non geminis obstare sua virtute tyrannis</l>
+<l n="40">Posse videns. Illi fremitu, miserabile, clusos</l>
+<l>Irritant, hinc inde solum peragrando Latinum.</l> 
+<l>Verum ubi cuncta silere vident hostilibus ausis,</l>
+<l>It monitu regis patrias Sinbaldus ad oras.</l> 
+<l>Quod solus queat hostilem superare furorem.</l> 
+<l n="45" rend="indent-1">Tertia vix lunae se cornua luce replerant,</l>
+<l>Hic laetus patriam postquam concessit ad aulam,</l>
+<l>
+<pb ed="PL" n="1301B"/>En Wido agmen agens, iterum renovare furores</l>
+<l>Accelerat; contra ductor depellere pestem,</l>
+<l>Instruit arma pius, tantosque recidere fastus.</l> 
+<l n="50">Nec latet Arnulfum, rursus succrescere bellum</l>
+<l>Hesperia. Widonem etiamnum milite fretum</l>
+<l>Affore, cervicesque procaci adtollere fastu,</l>
+<l>Audiit; ac solio, quo forte sedebat, eburno</l>
+<l>Exsilit, ingentique domum clamore replevit:</l>
+<l n="55"> <hi>Fortia jussa cito scribae sulcate papyris,</hi> </l>
+<l> <hi>Actutum populos cogant quae adstare jubenti,</hi> </l>
+<l> <hi>Quam varios linguis, tam duros pectore et armis.</hi> </l>
+<l> <hi>Namque juvat Latio clarum me visere amicum,</hi> </l>
+<l> <hi>Quem totiens Rhodanus vexat properante Lemano</hi> </l>
+<l n="60"> <hi>Milite. Quo fugient ergo? Coelumne subibunt,</hi> </l>
+<l> <hi>An latebras terrae quaerent liquidive profundi?</hi> </l>
+<l>
+<pb ed="PL" n="1301C"/> <hi>Oderit Hesperiae, faxo, dux nomen amatae</hi> </l>
+<l> <hi>Improbus, extremis terrae vel postus in oris!</hi> </l>
+<l>Talibus infessus metuenda mole catervas</l>
+<l n="65">Praestruit, irarumque graves emittit habenas:</l>
+<l>Eridanus veluti, nivibus fervore solutis,</l>
+<l>Praeruptum exit in arva fluens, camposque per ommes</l>
+<l>Cum stabulis armenta ruit, radicitus alnos</l>
+<l>Litoreas fluctu undarum labente resorbens.</l> 
+<l n="70">Jamque solum tenet Ausonium dux ille verendus,</l>
+<l>Cum Widonis abit rancore soluta superbo</l>
+<l>Fama in castra rei. Sociiis extemplo vocatis,</l>
+<l>Tunc ait: <hi>O proceres, quid opus depromere verbis,</hi> </l>
+<l>
+<pb ed="PL" n="1301D"/> <hi>Quo res imperii vergantur pondere belli?</hi> </l>
+<l n="75"> <hi>Collectis quando Hister adest hinc inde fluentis</hi> </l>
+<l> <hi>Excidio nostri. Moneo, servate secundis</hi> </l>
+<l> <hi>Rebus eo vosmet, tantis ac parcite bellis,</hi> </l>
+<l> <hi>Abscedat donec proprios Arnulfus ad agros.</hi> </l>
+<l rend="indent">Pingue solum interea regum dum lustrat uterque,</l>
+<l n="80">Pergami adveniunt urbem, quam detinet ultro</l>
+<l>Munitam jaculis nimium sudibusque praeustis,</l>
+<l>
+<pb ed="PL" n="1302A"/>Natura tribuente locum satis arcibus aptum,</l>
+<l>Ambrosius, pesti miser heu! devotus iniquae.</l> 
+<l>Qui regum infelix postquam defertur ad aures,</l>
+<l n="85">Obsidione jubent densa circumdare muros,</l>
+<l>Ne capiat socium quemquam exteriusve remittat,</l>
+<l>Dispersi donec populi tot luce sequenti</l>
+<l>Conveniant, captumque locis emittere firmis</l>
+<l>Vi certent, ausit rursus ne talia quisquam.</l> 
+<l n="90">Postea cum primum stellas aurora fugaret,</l>
+<l>Urbis ad excidium properat Germana juventus,</l>
+<l>Undique luctifico sonitu complusa tubarum.</l> 
+<l>Hic fossas implent alii muroque propinquant,</l>
+<l>Pars scalis etiam tendunt conscendere turres.</l> 
+<l n="95">Urget enim utrorumque nimis praesentia regum,</l>
+<l>
+<pb ed="PL" n="1302B"/>Moenia quod retinent carum pro munere dantum</l>
+<l>Omne genus contra telorum effundere cives</l>
+<l>Praedurisque parant hostes detrudere contis,</l>
+<l>Nec possunt obstare tamen; tot milibus acti</l>
+<l n="100">Deficiunt. Verum cadit hic cum fragmine muri,</l>
+<l>Ille ruit fossus jaculo; sine viribus alter</l>
+<l>Stat rationis inops. Reclusis undique portis,</l>
+<l>Urbs patet, hostili jam jam confusa tumultu.</l> 
+<l>Ecce verenda prius nullo sub honore tenentur</l>
+<l n="105">Atria; nam scissis pereunt velamina vittis</l>
+<l>Virginis, impulsusque sacer fugit ipse minister,</l>
+<l>Quorumdam stringunt ambas quia vincula palmas,</l>
+<l>
+<pb ed="PL" n="1302C"/>Oscula quae solitae sacris sentire litatis.</l> 
+<l>Ambrosius, auctor sceleris fomesque malorum,</l>
+<l n="110">Ut tandem videt immites dominarier hostes</l>
+<l>Arcibus, adscensu celeri petit ardua turris,</l>
+<l>Nil sibi sub tanto fidens superesse periclo,</l>
+<l>Aedibus ingenuis quondam jam Marte refertis.</l> 
+<l>Pellitur inde tamen, victis accinctus et armis</l>
+<l n="115">Arnulfo manibus trahitur post terga revinctis.</l> 
+<l>Ille calens ira, testatur cuncta creantem,</l>
+<l>Arboris hunc ramis subito demittier altae.</l> 
+<l>Proh genus invisum leti, suspendere ventis</l>
+<l>Debita membra solo! Mortalibus altera rerum</l>
+<l n="120">Pars datur, ac membris prohibetur gleba caducis.</l> 
+<l>
+<pb ed="PL" n="1302D"/>Hinc igitur juvenum solvuntur frigore mentes;</l>
+<l>Urbibus excedunt, laxisque repagula portis</l>
+<l>Disscindunt, hostesque feros in moenia linquunt.</l> 
+<l>Sed quia non illis praedo tutacula terris</l>
+<l n="125">Obtinuit, subito Etruscas procinctus ad oras</l>
+<l>Vertit iter, regum imperio Romana petentum</l>
+<l>Atria; ne summa forsan quia mansit in aula,</l>
+<l>
+<pb ed="PL" n="1303A"/>Haud latuisse queat Gallus se dicere, postquam</l>
+<l>Fluctivagas Rheni Arnulfus remearit ad undas.</l> 
+<l n="130">Fugerat hic Romana vafer sed culmina tandem,</l>
+<l>Ne lepidos caperent liquid foedata tyrannos.</l> 
+<l>Hi tamen accitis hostilia crimina pandunt</l>
+<l>Signiferis, vexilla jubentque educere castris,</l>
+<l>Viribus ac totis clausas insistere portas,</l>
+<l n="135">Vi saltem reserantis adire ut limina caelum</l>
+<l>Principis ecclesiae liceat, ne frivola tantos</l>
+<l>Propellant figmenta viros et vota retardent</l>
+<l>Praesenti promissa loco templisque dicatis.</l> 
+<l>Talibus imperiis talique hortamine regum</l>
+<l n="140">Induvias rapiunt cuncti Mavortis anheli,</l>
+<l>Commissas avidi ferro proscindere portas.</l> 
+<l>
+<pb ed="PL" n="1303B"/>Jam quia parta sibi speculantur nigra Quirites,</l>
+<l>Undique dissutis reserant penetralibus Urbem,</l>
+<l>Admittuntque duces veneranda ad delubra mites.</l> 
+<l n="145">Hic ubi perfectis nituere altaria votis,</l>
+<l>Ardet inexpletum ductor proferre furorem</l>
+<l>Barbarus. Infrenes animos sic ira fatigat.</l> 
+<l>Quid faciat, quo se vertat, quae moenia visat,</l>
+<l>Ignorat rationis inops. Nam summa tenebat,</l>
+<l n="150">Spes ubi pestiferis restabat postera Gallis.</l> 
+<l>At ductor Latii socium sine more tyrannum</l>
+<l>Ut videt ingruere, placido sic pectore coepit:</l>
+<l> <hi>Desine, rex venerande; satis virtute peractum,</hi> </l>
+<l> <hi>Nec decet ulterius socios deducere Rhenos.</hi> </l>
+<l n="155"> <hi>Nam si itidem Wido victis spem ponit in armis,</hi> </l>
+<l> <hi>Adveniat tumidus, dextra hac, sine, posco domandus,</hi> </l>
+<l>
+<pb ed="PL" n="1303C"/> <hi>Te dominante viris antiquo foedere junctis.</hi> </l>
+<l>Mitior his dictis, patitur, repedare volentes</l>
+<l>Barbaricos proceres diverso ab limite lectos,</l>
+<l n="160">Germanae princeps metuendus et arbiter aulae.</l> 
+<l rend="indent">Vix proprios tetigit fines rex ille verendus:</l>
+<l>Legirupis en Wido tubis rediviva resumit</l>
+<l>Agmina, item vetitos cupiens pervadere campos.</l> 
+<l>Saevior ipse etiam regni pater hostibus arma</l>
+<l n="165">Molitur, tantos avidus finire labores.</l> 
+<l>Interea sors lecta Dei, circumdata saccis,</l>
+<l>Vota facit, vultum lacrimis altaria circum</l>
+<l>Suffusa, has imo referebat pectore voces:</l>
+<l> <hi>O rerum genitor, cunctis metuenda potestas,</hi> </l>
+<l n="170">
+<pb ed="PL" n="1303D"/> <hi>Imperio qui bella regis pacemque perenni,</hi> </l>
+<l> <hi>Da tantos cessare dolos; da criminis auctor</hi> </l>
+<l> <hi>Veloci pereat leto; da tempora nostro</hi> </l>
+<l> <hi>Longa duci, quando gemina fert laude coronam,</hi> </l>
+<l> <hi>Virtutis merito, et generis quod stemmate pollet.</hi> </l>
+<l n="175">Audiit ista sator, totum qui curvat Olympum;</l>
+<l>Mortis adesse diem cogit fera bella moventi,</l>
+<l>Sic tamen ut proprio componat lumina lecto.</l> 
+<l>Ultima lux instat, nec jam spes ulla diei,</l>
+<l>
+<pb ed="PL" n="1304A"/>Cum vocat hic natum tanto pro funere maestum,</l>
+<l n="180">Haec monita fractis promens memoranda loquelis:</l>
+<l> <hi>Nate, vides, quam dura premant dispendia vitam,</hi> </l>
+<l> <hi>Quae Pater ille hominum vetiti pro crimine pomi</hi> </l>
+<l> <hi>Intulit, et rupto macularit foedere massam.</hi> </l>
+<l> <hi>Nec ultra patriis poteris tutarier armis,</hi> </l>
+<l n="185"> <hi>Namque rapit natura diem somnumque reducit.</hi> </l>
+<l> <hi>Percipe verba tamen positi sub fine parentis,</hi> </l>
+<l> <hi>Et ratione vales quacunque, adsciscere forti</hi> </l>
+<l> <hi>Brengario. Hunc etenim fato meliore sequetur</hi> </l>
+<l> <hi>Hesperia, et nostris etiam dominabitur arvis.</hi> </l>
+<l n="190">Nec plura effatus, medio sermone resistit,</l>
+<l>
+<pb ed="PL" n="1304B"/>Et vitam pariter moriens et famina linquit</l>
+<l>Laetantur populi, mortis cecidisse ministrum,</l>
+<l>Et curis solvunt animos ac Marte lacertos:</l>
+<l>Ut cum sole malo tristique rosaria pallent.</l> 
+<l n="195">Usta noto; si clara dies zephyrique refecit</l>
+<l>Aura polum, redit omnis honos, emissaque lucent</l>
+<l>Germina, et informes ornat sua gloria virgas.</l> 
+<l rend="indent">Pars quoque magna virum properant, Widone sepulto,</l>
+<l>Orantes veniam Latii ductoris ad aulam,</l>
+<l n="200">Dum Widone satum, invalido comitante ministro,</l>
+<l>Deficiunt, duplici nimium discrimine maestum,</l>
+<l>Morte patris simul ac notis abeuntibus armis.</l> 
+<l>
+<pb ed="PL" n="1304C"/>At recolens praecepta patris, jubet ire sodalem,</l>
+<l>Qui pacem petat ac regem summissus adoret:</l>
+<l n="205">Ne memor esse velit genitoris bella gerentis,</l>
+<l>Sed legat in regnum sociali foedere amicum,</l>
+<l>Militiaeque etiam Mavors si quando ministrum</l>
+<l>Bella ciet. Dux interea venerabilis aevo</l>
+<l rend="indent">Fert pietatis opem venientibus ultro maniplis,</l>
+<l n="210">Nec Gallos abicit, nec crimina ponit Etruscis,</l>
+<l>Praetendit solito verum pia viscera cunctis.</l> 
+<l>Nuntius in medio demum ut Lamberticus adstat,</l>
+<l>Et quae sit fortuna viro pacisque voluntas</l>
+<l>Edocet, ipse pater mitis sic pectore reddit:</l>
+<l n="215"> <hi>Aequa referre malis nimium sacra jura recusant.</hi> </l>
+<l>
+<pb ed="PL" n="1304D"/> <hi>Namque poli sensum demissum traximus arce,</hi> </l>
+<l> <hi>Cujus egent prona et terram spectantia. Mundi</hi> </l>
+<l> <hi>Principio indulsit communis conditor illis</hi> </l>
+<l> <hi>Tantum animam, nobis animum quoque mutuus ut nos</hi> </l>
+<l n="220"> <hi>Affectus petere auxilium et praestare juberet.</hi> </l>
+<l> <hi>Nec genitus gignentis habet pro crimine noxam,</hi> </l>
+<l> <hi>Veridico cecinit quondam velut ore propheta <note>(Ezech. XVIII, 20)</note>
+          </hi>.</l> 
+<l>
+<pb ed="PL" n="1305A"/> <hi>Quapropter veniat, noster dicendus amicus</hi> </l>
+<l> <hi>Hac ratione, fide violet ne jura protervus,</hi> </l>
+<l n="225"> <hi>In levi cumulans genitoris pectore technam.</hi> </l>
+<l> <hi>Sin tenet ille donum juvenili mente resumtum,</hi> </l>
+<l> <hi>Colligat arma cito, patrique simillimus ultro</hi> </l>
+<l> <hi>Exercens studium, faxit per bella periclum.</hi> </l>
+<l>Percipit haec hilaris postquam juvenilis alumnus,</l>
+<l n="230">Procidit, et supplex regi, veneratur amorem,</l>
+<l>Quo tellus, pelagus servant atque astra tenorem,</l>
+<l>Ne pontus liquidis arvum subvertat habenis</l>
+<l>Aut ignita poli mergantur sidera lymphis.</l> 
+<l>Hinc remeans, juveni defert sua nuntia voti,</l>
+<l n="235">Ordine cuncta monens. Tandem rex optimus atque</l>
+<l>
+<pb ed="PL" n="1305B"/>Lambertus properant, ubi fertilis unda Ticini.</l> 
+<l>Alluit egregiam fluvii cognomine dictam</l>
+<l>Urbem, in qua soliti regem spectare Latini.</l> 
+<l>Mutua verba serunt, postquam promittit uterque</l>
+<l n="240">Mansurum foedus, roseis dum vecta quadrigis</l>
+<l>Fluctibus Oceani perfunditur orbita Phoebi,</l>
+<l>Aut tellus immota manet, nec pondere cedit,</l>
+<l>Undique pulcra tuens vertentem sidera mundum,</l>
+<l>Si tot vita virum posset durare per annos.</l> 
+<l n="245">O juvenale decus, si mens non laeva fuisset!</l> 
+<l>
+<pb ed="PL" n="1305C"/>Saepe datas volvit pacis rescindere dextras</l>
+<l>Fraudibus inventis. Sed enim ratione sagaci</l>
+<l>Deprendis, pater alme, dolos ac murmura temnis.</l> 
+<l rend="indent">Tertia mox tamen hunc Latio produxerat aestas</l>
+<l n="250">Ubere telluris potientem pace sequestra:</l>
+<l>Ecce dies instat juvenilibus aemula factis,</l>
+<l>Mortis acerba ferens. Studio jam vadit in altos</l>
+<l>Venandi lucos, cupiens sibi mittier aprum,</l>
+<l>Informem aut rapidis occurrere motibus ursum.</l> 
+<l n="255">Avia sed postquam nimio clamore fatigant</l>
+<l>Praecipites socii, ipse uno comitante ministro</l>
+<l>Dum sternacis equi foderet calcaribus armos,</l>
+<l>
+<pb ed="PL" n="1305D"/>Implicitus cecidit sibimet sub pectore collum,</l>
+<l>Abrumpens teneram colliso gutture vitam.</l> 
+<l n="260">
+<pb ed="PL" n="1306A"/>Bucina triste canens disjunctos usque sodales</l>
+<l>Convocat, ac domini letum crudele resignat.</l> 
+<l>Hoc sonitu nemus omne tremit, fugiuntque volucres</l>
+<l>Elapsae pennis, possessaque lustra relinquit</l>
+<l>Omne pecus. Tanto sonitu glomeratur utrimque</l>
+<l n="265">Lecta manus comitum, disrupto et gutture mutum</l>
+<l>Flebilibus juvenem vocitat clamoribus. Ille</l>
+<l>Nititur infelix fractas proferre loquelas;</l>
+<l>Succidit in mediis equidem conatibus aeger,</l>
+<l>Ulterius nec lingua valet, nec verba sequuntur.</l> 
+<l n="270">Haud segnes socii crates et molle feretrum</l>
+<l>
+<pb ed="PL" n="1306B"/>Arbuteis texunt virgis ac vimine querno,</l>
+<l>Exstructosque toros obtentu frondis inumbrant.</l> 
+<l>Hic juvenem agresti sublimem in stramine ponunt.</l> 
+<l>Qualem virgineo demessum pollice florem</l>
+<l n="275">Seu mollis violae seu languentis hyacinthi,</l>
+<l>Cui neque fulgor adhuc necdum sua forma recessit.</l> 
+<l>Non jam mater alit tellus viresque ministrat.</l> 
+<l>Talibus expostum studiis ad templa reportant,</l>
+<l>Ut condant digno juvenilia membra sepulcro.</l> 
+<l n="280">Hic ubi ductoris replevit nuntius auris</l>
+<l>Brengarii, Widone satum cecidisse coactum</l>
+<l>Cornipedis tergo, trahit has de pectore voces:</l>
+<l>
+<pb ed="PL" n="1306C"/> <hi>Heu mortis metuenda lues, quae dulcibus annis</hi> </l>
+<l> <hi>Inseritur, tristesque negat componere soles!</hi> </l>
+<l n="285"> <hi>Dignior hic genitore foret, compluribus ille</hi> </l>
+<l> <hi>Vixerit ac Latium quamvis turbaverit annis.</hi> </l>
+<l>Undique tota cohors regni concurrit in unum</l>
+<l>Vociferans: <hi>Pie rex, nostri miserere laboris,</hi> </l>
+<l> <hi>Ne geminis posthac cogamur adesse tyrannis,</hi> </l>
+<l n="290"> <hi>Cum solus placeas rebus superesse Latinis.</hi> </l>
+<l>Ut Phoebo roseis arvum laxante quadrigis</l>
+<l>Vere novo, gaudent pecudes foetuque gravantur,</l>
+<l>Humor adest herbis ac vastis semina sulcis,</l>
+<l>Gratus aer pennis, aequorque meabile nautis;</l>
+<l n="295">Cuncta nitent; succedit enim natura creatrix,</l>
+<l>Et rebus proprias certo dat tempore formas:</l>
+<l>Haud secus Italiae gestit sub principe tellus,</l>
+<l>
+<pb ed="PL" n="1306D"/>Impacatus ubi ab superis cum prole recessit</l>
+<l>Guido ferus, fastusque odii moriendo resolvit.</l> 
+<p>
+          <emph>EXPLICIT LIBER III.</emph>
+</p>
+</div>
+
+<div type="textpart" n="6">
+        <head>INCIPIT LIBER QUARTUS.</head>
+
+<pb ed="PL" n="1305"/>
+<l rend="indent">
+<pb ed="PL" n="1305Dsq"/>Quarta igitur Latio vixdum deferbuit aestas,</l>
+<l>Hac ratione iterum solito sublata veneno</l>
+<l>Bellua, Tyrrhenis fundens fera sibila ab oris,</l>
+<l>
+<pb ed="PL" n="1306Dsq"/>Sollicitat Rhodani gentem; cui moribus auctor</l>
+<l n="5">Temnendus Ludovicus erat, sed stirpe legendus,</l>
+<l>Brengario genesi conjunctus quippe superba.</l> 
+<l>
+<pb ed="PL" n="1307A"/>Hic dudum Ausonium cupidus regnasse per arvum;</l>
+<l>Sed vetuit fortuna. Modo quia nuntia votis</l>
+<l>Accipit, extemplo sociis ad tecta vocatis</l>
+<l n="10">Regia: <hi>Quae totiens,</hi> inquit, <hi>volvistis, amici,</hi> </l>
+<l> <hi>En volvenda dies ultro attulit! Este parati,</hi> </l>
+<l> <hi>Praedulcesque petamus agros! Nam rure vocamur</hi> </l>
+<l> <hi>Vicino Italiae. Vires huc forte superbas</hi> </l>
+<l> <hi>Dum tulero, propriis discedet ductor ab oris.</hi> </l>
+<l n="15">O miser inque dies miser, invictumne lacessas?</l> 
+<l>Num te fama ducis totum vulgata per orbem</l>
+<l>Praeterit? O Genitor rerum, compesce furores!</l> 
+<l>Nescio namque, mali quid mens praesagat eunti.</l> 
+<l>
+<pb ed="PL" n="1307B"/>Jamque valens modicum invalidos Provincia alumnos</l>
+<l n="20">Legat in Ausonios inimico nomine campos.</l> 
+<l>Nee victor decus et Latii, spes unica regni,</l>
+<l>Tunc Veneti servare solum de nomine dictum</l>
+<l>Quartanam patiens poterat, nec tendere bellum</l>
+<l>Hostibus, immodicas animo sed decoquit iras:</l>
+<l n="25">Ut caveis cum forte leo vinclisque tenetur,</l>
+<l>Non artus agitare valet, non promovere vires,</l>
+<l>At duro premitur tantum sub lege magistro;</l>
+<l>Forte aliqua partos valeat si rumpere nodos,</l>
+<l>Atque diu desueta cruor madefecerit ora,</l>
+<l n="30">Ipse lacer custos iras prior imbuet, inde</l>
+<l>
+<pb ed="PL" n="1307C"/>Obvia turba virum morsus satiabit amaros.</l> 
+<l rend="indent">Interea Ludovicus ovat, regnumque fatigat</l>
+<l>Fastibus, ac tantos sibimet blanditur honores,</l>
+<l>Hoste velut necto spoliis potiatur opimis.</l> 
+<l n="35">Infaustus Veronae etiam contendit ad arcem.</l> 
+<l>More pii regis tamen, ut subsedit apertis</l>
+<l>Moenibus, antiquos sociis disterminat agros,</l>
+<l>Nil veritus; metuenda nimis quia sustulit ipsum</l>
+<l>Fama, Berengarium leti dispendia passum</l>
+<l n="40">Ah Latium, quis te tantis defenderet armis?</l> 
+<l>Ergo pius Genitor rerum, servato magistrum,</l>
+<l>Ne pereant uno Latialia gaudia leto!</l> 
+<l>Convaluit quia regnator tamen, undique lecti</l>
+<l>Conveniunt proceres laeti, vexillaque castris</l>
+<l n="45">
+<pb ed="PL" n="1307D"/>Proripiunt, celeresque Atesis ad moenia tendunt,</l>
+<l>Haec obiter comi reserantes famina regi:</l>
+<l> <hi>Te petimus, pietatis honor, nec parva precatu</hi> </l>
+<l> <hi>Credimus haec; urbem propriis si ceperis armis,</hi> </l>
+<l> <hi>Membra viros sine curtari, qui foedera regni</hi> </l>
+<l n="50"> <hi>Proturbant totiens, damnum pietatis iniquae</hi> </l>
+<l> <hi>Ne patiamur!</hi> Ad haec: <hi>Animis advertite,</hi> ductor,</l>
+<l> <hi>O proceres,</hi> inquit monitus, <hi>et crimina capto</hi> </l>
+<l>
+<pb ed="PL" n="1308A"/> <hi>Ne conferte viro, generis quia sanguine pollet,</hi> </l>
+<l> <hi>Et forsan facinus maturis deseret annis.</hi> </l>
+<l n="55"> <hi>Testetur pia jura poli, et dimissus abito.</hi> </l>
+<l>Hoc satis. Hi contra celeres cum murmure gressus</l>
+<l>Intendunt, rabidas acuentes pectoris iras;</l>
+<l>Nil moti dictis, potius fera murmura rodunt,</l>
+<l>Non se posse malum posthac dimittere inultum.</l> 
+<l n="60">Talibus adveniunt urbem, muroque propinquant.</l> 
+<l>Ilicet admissi penetrant miserabile templum,</l>
+<l>Quo Ludovicus erat, subito rapiuntque ligantque,</l>
+<l>Et pulchros adimunt oculos. Securus in aula</l>
+<l>Forte sedebat enim, idcirco pia munera lucis</l>
+<l n="65">
+<pb ed="PL" n="1308B"/>Perdidit, <choice><sic>obssessus</sic><corr>obsessus</corr></choice> tenebris quoque solis in ortu.</l> 
+<l>Tu ponens etiam eurtum femorale Johannes,</l>
+<l>Alta tenes turris, si forte resumere vitam</l>
+<l>Sis potis; hinc traheris tamen ad discrimina mortis,</l>
+<l>Et miser in patria nudus truncaris arena.</l> 
+<l n="70">Nuntius at postquam sociorum allabitur aures,</l>
+<l>Praelatum juvenem communi lumine cassum,</l>
+<l>Consilii fugiunt inopes, passimque recedunt:</l>
+<l>Flante velut zephyro liquescunt aeros aurae</l>
+<l>Vere novo, gremium solvunt cum rura coactum</l>
+<l n="75">Frigore brumali crebris boreaeque pruinis.</l> 
+<l>Nec removere viros cessat de parte superbos</l>
+<l>Fortis Adalbertus juvenilibus obsitus annis,</l>
+<l>
+<pb ed="PL" n="1308C"/>Apenninicolas fausto qui nomine turmas</l>
+<l>Elicit, egregio cupidus servire magistro.</l> 
+<l n="80">Emicuit subito in mediis lux alma tenebris,</l>
+<l>Et rediit pax grata piis, procul agmine tristi</l>
+<l>Exempto, patriaeque duce ac genitore recepto.</l> 
+<l>Qui licet effusos toto egerit orbe triumphos,</l>
+<l>Cluserat imperii necdum diademate vultum,</l>
+<l n="85">Romana steterat rutilus nec vestibus aula</l>
+<l>Induperatorum solito de more parentum.</l> 
+<l>Cur? Nisi quod vicisse dolos virtute decebat,</l>
+<l>Ad summum transire gradum, nisi saepe vocatum?</l> 
+<l>Summus erat pastor tunc temporis Urbe Johannes,</l>
+<l n="90">
+<pb ed="PL" n="1308D"/>Officio affatim clarus sophiaque repletus,</l>
+<l>Atque diu talem merito servatus ad usum.</l> 
+<l>Quatenus huic prohibebat opes vicina Charybdis,</l>
+<l>Purpura quas dederat majorum sponte beato,</l>
+<l>Limina qui reserat castis rutilantia, Petro,</l>
+<l n="95">Dona duci mittit sacris advecta ministris,</l>
+<l>Quo memor extremi tribuat sua jura diei</l>
+<l>Romanis, fovet Ausonias quo numine terras,</l>
+<l>
+<pb ed="PL" n="1309A"/>Imperii sumpturus eo pro munere sertum,</l>
+<l>Solus et occiduo caesar vocitandus in orbe.</l> 
+<l n="100">Talibus evictus precibus, jubet agmina regni,</l>
+<l>Quiscum bella tulit, quiscum sacra munera pacis,</l>
+<l>Affore, quae tanti gressum comitentur honoris.</l> 
+<l>Jamque iter emensus postquam confinia Romae</l>
+<l>Attigit, ire jubet celeres ad templa sodales,</l>
+<l n="105">Vicinum qui se referant. Sonat ecce Sabura</l>
+<l>Vocibus elatis populi: <hi>Properate faventes!</hi> </l>
+<l> <hi>Rex venit, Ausoniis dudum exspectatus ab oris,</hi> </l>
+<l> <hi>Qui minuet solita nostros pietate labores!</hi> </l>
+<l>Fervere tunc videas Urbem et procedere portis,</l>
+<l n="110">Quot Roma gremio gentes circumdat avito.</l> 
+<l>
+<pb ed="PL" n="1309B"/>Interea princeps collem qui prominet Urbi</l>
+<l>Praeteriens, ubi se prato committit amoeno,</l>
+<l>Singula quaeque modis incendunt aethera miris</l>
+<l>Agmina. Namque prius patrio canit ore senatus,</l>
+<l n="115">Praefigens sudibus rictus sine carne ferarum,</l>
+<l>Indicio, devicta cadent temtamina posthac,</l>
+<l>Si qua hostes animo cupient agitare ferino.</l> 
+<l>Daedaleis Graius sequitur laudare loquellis;</l>
+<l>Stoicus hic noster cluibus quia pollet Athenis</l>
+<l n="120">Et sollers iter in Samia bene callet arena.</l> 
+<l>Cetera turba pium nativa voce tyrannum</l>
+<l>Prosequitur, totaque docet tellure magistrum.</l> 
+<l>Hic etiam juvenes nitida respergine creti--</l>
+<l>
+<pb ed="PL" n="1309C"/>Alter apostolici nam frater, consulis alter</l>
+<l n="125">Natus erat--pedibus defigunt oscula regis.</l> 
+<l>Hinc ubi praesul erat, gressum comitantur herilem</l>
+<l>Vestibuli ante fores, graduum qua pervius usus</l>
+<l>Advehit ornatam cupidos intrare per aulam.</l> 
+<l>Ille quidem sacro fulgens residebat amictu,</l>
+<l n="130">Altarisque subibat ovans hinc inde minister.</l> 
+<l>Quid referam populos istinc illincque coactos,</l>
+<l>Undantesque gradus. cum rex ad templa subiret,</l>
+<l>Evectus pastoris equo? Mox quippe sacerdos</l>
+<l>
+<pb ed="PL" n="1309D"/>Ipse futurus erat, titulo res digna perenni.</l> 
+<l n="135">Advenit ut tandem, lecto comitante ministro,</l>
+<l>
+<pb ed="PL" n="1310A"/>Atque pedes sensim gradibus conatur ab imis,</l>
+<l>Undique turba premit, cui vix obstare satelles</l>
+<l>Voce valet nutuque minans. Erat omnibus ardor</l>
+<l>Cernere praesentem, cupiunt quem saecula, regem.</l> 
+<l n="140">Ter quoque sacra pius gradibus vestigia fixit,</l>
+<l>Majestate manus cogens cessare tumultus</l>
+<l>Undantis populi. Postquam conscenderat omnem</l>
+<l>Adscensum, aureolo praesul surgens cliothedro</l>
+<l>Oscula figit ovans, dextramque receptat amicam.</l> 
+<l n="145">Hinc adeunt aulam, pariter tibi, Petre, dicatam,</l>
+<l>Janitor aetherei pandis qui limina templi.</l> 
+<l>Ante fores stant ambo domus, dum vota facessit</l>
+<l>
+<pb ed="PL" n="1310B"/>Rex, etenim se cuncta loco vovet ultro daturum,</l>
+<l>Quae prius almifici sacris cessere tyranni.</l> 
+<l n="150">Ilicet his verbis volvuntur cardine postes,</l>
+<l>Extollitque sacer laudes per templa minister.</l> 
+<l>Utpote Silvestrum videat properare magistrum,</l>
+<l>Constantinum etiam typico baptismate lautum.</l> 
+<l>Nec minus his decus orbis inest rerumque potestas,</l>
+<l n="155">Tempora ni pejora forent impulsaque cessim</l>
+<l>Jam tumulo piscatoris sacra purpura regis</l>
+<l>Sternitur, et Christus lacrimis pulsatur obortis.</l> 
+<l>Templa petit ductor posthaec, ubi fercula dono</l>
+<l>Pastoris digesta nitent. Setina propinant,</l>
+<l n="160">Ac, decet ut regem, variant tuceta ministri.</l> 
+<l>
+<pb ed="PL" n="1310C"/>Mox croceis mundum lampas phoebea quadrigis,</l>
+<l>Luce Deus qua factus homo processit ab antro</l>
+<l>Tumbali, perflat. Populus concurrit ab Urbe,</l>
+<l>Cernere vestitum trabea imperiique corona</l>
+<l n="165">Augustum. Replicata calent spectacula totis</l>
+<l>Aedibus, auratis splendent altaria pannis,</l>
+<l>Cum princeps nitidus Tyrio procedit in ostro,</l>
+<l>Tegmina vestitus crurum rutilante metallo,</l>
+<l>Quale decus terrae soliti gestare magistri.</l> 
+<l n="170">Advenit et Domini pastor praepostus ovili,</l>
+<l>Officio laetus, quamvis resonaret utrimque</l>
+<l>Clamor: <hi>Ades praesul! Totiens quid gaudia differs</hi> </l>
+<l>
+<pb ed="PL" n="1310D"/> <hi>Innumeris optata modis? Per vincla magistri</hi> </l>
+<l> <hi>Te petimus, depone moras, et suffice votis!</hi> </l>
+<l n="175">
+<pb ed="PL" n="1311A"/>Talibus arae adeunt gestis apsida sacratae</l>
+<l>Lumina terrarum. Modicum post en diadema</l>
+<l>Caesar habet capiti gemmis auroque levatum,</l>
+<l>Unguine nectarei simul est respersus olivi;</l>
+<l>Caelicolis qui mos olim succrevit Hebraeis,</l>
+<l n="180">Lege sacra solitis reges atque unguere vates,</l>
+<l>Venturus quod Christus erat dux atque sacerdos,</l>
+<l>Omnia quem propter caelo reparentur et arvo.</l> 
+<l>Jam sacrae resonant aedes fremituque resultant</l>
+<l>Clamantis populi: <hi>Valeat tuus aurea princeps</hi> </l>
+<l n="185"> <hi>Roma diu, imperiumque gravi sub pondere pressum</hi> </l>
+<l> <hi>Erigat, et supera sternat virtute rebelles!</hi> </l>
+<l>Perstrepuere nimis; sed facta silentia tandem.</l> 
+<l>
+<pb ed="PL" n="1311B"/>Lectitat augusti concessos munere pagos</l>
+<l>Praesulis obsequio gradibus stans lector in altis,</l>
+<l n="190">Caesare quo norint omnes data munera, praedo</l>
+<l>Ulterius paveat sacras sibi sumere terras.</l> 
+<l>
+<pb ed="PL" n="1312A"/>Dona tulit perpulcra pius tunc denique templo,</l>
+<l>Baltea lata ducum, gestamina cara parentum,</l>
+<l>Gemmis ac rutilo nimium pretiosa metallo,</l>
+<l n="195">Ac vestes etiam signis auroque rigentes,</l>
+<l>Distinctum variis simul ac diadema figuris.</l> 
+<l>Quid referam, quantis replerit moenia donis.</l> 
+<l>Nonne maris paucas videor contingere guttas,</l>
+<l>Syrtibus atque manu sumptas includere arenas,</l>
+<l n="200">Quando brevi tantos cludo sermone triumphos?</l> 
+<l>Doctiloquum, credo, labor iste gravaret Homerum,</l>
+<l>Officio et genuit tali quem Mantua dignum.</l> 
+<l>Nec temtabo meis ultra fastidia dictis,</l>
+<l>O juvenes, inferre, calet quis pectore sanguis,</l>
+<l n="205">Et plectro meliore movet praecordia Clio.</l> 
+<l>
+<pb ed="PL" n="1312B"/>Mille mihi satis est metris tetigisse labores;</l>
+<l>Maevius atque licet videar, vos este Marones,</l>
+<l>Et post imperii diadema resumite laudes!</l> 
+
+</div>
+</div></body></text></TEI>

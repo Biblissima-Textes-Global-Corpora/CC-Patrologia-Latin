@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum de S. Martiali</title>
+      <author><persName>Auctor incertus (Abbo Floriacensis?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Abbo Floriacensis?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="579A" to="580A"/>
+        <idno type="mlat-text">9762</idno>
+        <idno type="mlat-source">AuInAbF.FrDeSMa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1759/4733/9762"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>MONITUM.</hi> <note>( <hi>Histoire littéraire de la France,</hi> tom. VII, pag. 181.)</note>
+        </head>
+<p>L' auteur d' un sermon prêché à la dédicace de l' église de Saint-Pierre de Limoges, qu' on croit être
+Ademar de Chabanais, y copie un assez long passage d' un autre écrit d' Abbon. Ce passage roule sur le prétendu
+apostolat de saint Martial, et ne se lit dans aucun des ouvrages d' Abbon qui ont été imprimés. On
+ne voit point non plus qu' il ait pu trouver place dans les autres qui sont encore manuscrits. L' écrit où il se
+trouvait sera donc du nombre de ceux qui se sont perdus. Au reste, ce qu' Abbon dit dans ce passage, il
+l' avait pris des faux actes de saint Martial, comme il est aisé de s' en convaincre en conférant l' un à
+l' autre.</p>
+<p>
+          <pb ed="PL" n="579A"/>Summus pater iste Martialis in coena omnino sat
+mystica Christo conviva fuit, coelestis panis sumens
+reliquias; cumque discipulorum collegia postea surgens
+tersit, laetus ipse praebuit linteamina. Neque
+unquam refugit sacra contubernia, absque Thoma
+piorum ex timida caterva unus. Quin imo cum
+Christus peteret coelestia, benedici meruit inter
+astantium agmina. Nec choros laudantium sprevit,
+<pb ed="PL" n="580A"/>
+sed cum eisdem sancti Spiritus tunc suscepit charismata
+et linguas multifidas: quibus subnixus, tandem
+Petro comite pervenit Antiochiam, ac dehinc
+urbem Romae. Qua derelicta, pertransivit ad Galliam,
+cujus clara et nobilis est provincia Aquitania pars
+magna, ubi perveniens, totius provinciae fit apostolus
+per cuncta saecula.
+
+</p>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Gerhohum</title>
+      <author><persName>Bruno Argentinensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Bruno Argentinensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">166</biblScope>
+        <biblScope unit="column" from="1347C" to="1350A"/>
+        <idno type="mlat-text">10840</idno>
+        <idno type="mlat-source">BruArg.EpAdGe2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2177/5801/10840"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad Gerhohum</head>
+<p>
+          <pb ed="PL" n="1347C"/>Domino G. praeposito, viro religioso et erudito,
+B. peccator, edere de manna abscondito.</p>
+<p>Inter pressuras graves et varios tumultus mundi
+labentis et suos dilectores secum volventis, quantum
+licuit, scripta vestra aspexi; zelum vestrum, studia
+<pb ed="PL" n="1348C"/>
+vestra, agonem et eruditionem adverti, et quod regina
+Austri de rege Salomone dixit, de vobis veraciter
+et fiducialiter pronuntiandum judicavi. Videlicet,
+quod minor est fama quae de vestris laudibus
+loquitur, quam thesaurus sapientiae qui propius
+<pb ed="PL" n="1349A"/>
+accedenti et altius fodienti manifestatur. Joannes
+Baptista Agnum Dei secundum aliquid sciebat et
+demonstrabat; et secundum aliquid nesciebat quod
+per columbam descendentem et manentem super
+cum cogniturus erat. Utique mihi tale aliquid circa
+vos accidit, quia vos cognoscebam, sed nec talem,
+nec totum. Scriptis igitur vestris, quamvis raptim
+et in superficie gustatis, multo et ardenti desiderio
+<pb ed="PL" n="1350A"/>
+exopto scriptorum vestrorum mihi gratiam, pariter
+et vestram praesentiam dulcissimam exhiberi: ut,
+quae clausa sunt, vel quaestionem afferre videntur,
+mutua collatione et amica collocutione, quasi quibusdam
+clavibus aperiantur. Incolumitatem vestram
+et omnium vobiscum id Christo degentium, memorem
+nostri omnipotens Deus longo tueatur aevo.
+
+</p>
+      </div>
+</div></body></text></TEI>

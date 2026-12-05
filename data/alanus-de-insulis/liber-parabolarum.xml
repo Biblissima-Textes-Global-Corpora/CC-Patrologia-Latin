@@ -1,0 +1,793 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Liber parabolarum</title>
+      <author><persName>Alanus de Insulis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Alanus de Insulis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">210</biblScope>
+        <biblScope unit="column" from="581" to="594C"/>
+        <idno type="mlat-text">11763</idno>
+        <idno type="mlat-source">AlDeIn.LibPar2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2423/6714/11763"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>AD LECTOREM.</head>
+<p> <emph>421</emph> <hi>Libri hujus elegantiam, et utilitatem, sufficienter tibi, lector, probant multiplices ejus editiones et
+iluistrationes; nam, cum primo Daventriae, anno 1492, typis excusus, in lucem productus esset, tantam
+mox nominis claritatem consecutus est, ut eruditis commentariis Latinis, illustratus, anno 1501, Lugduni
+praeli beneficium obtinuerit, praefixo compendio Vitae auctoris, magistri Alani de Insulis, in parvo folio.
+Anno iterum 1516, Lipsiae impressus prodiit in quarto, sed sine commentariis. Denique, etiam in rhythmos
+Gallicos translatus, et commentariis moralibus ejusdem idiomatis honoratus, anno 1536, Parisiis excusus
+fuit, in 16, typis Dionysii Janot; idque in gratiam Caroli VIII Francorum regis, ut initio operis testatur
+ipsemet commentator: qui tamen nomen suum non exprimit, uti etiam nec commentator Latinus. Pro hac
+autem editione adornanda, omnium horum editionum exemplaria habui, praeterquam Lipsiensis. Quae, licet
+<pb ed="PL" n="581"/>
+negligentia typographorum, seu correctorum et scriptorum, variis essent respersa mendis, imo etiam,
+quorumdam temeritate aut ignorantia, hinc inde nonnihil alterata, tamen sedulo collata ad invicem, et ad
+antiquissimum ms. Bibliothecae Sancti Martini Tornaci <note>(quod perhumaniter mihi submisit R. dominus
+Aegidius du Quesne, ejusdem coenobii Bibliothecarius)</note> veram et genuinam lectionem subministrarunt, quam
+hic exhibeo: adnotata tamen in margine, lectionis varietate plurimorum verborum, et nonnullorum versuum,
+ubi praesertim utraque lectio perfectum aliquem sensum admittit</hi>.</p>
+<p>
+          <emph>F. CAROLUS DE VISCH <hi>Prior Dunensis.</hi> </emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>LIBER PARABOLARUM.</head>
+
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM.</head>
+
+<pb ed="PL" n="581A"/>
+<l>A Phoebo Phoebe lumen capit; a sapiente</l>
+<l rend="indent">Insipiens sensum, quo quasi luce micat.</l> 
+<l>Nil aliud nisi se valet ardens Aethna cremare;</l>
+<l rend="indent">Sic se, non alios, invidus igne coquit.</l> 
+<l>Sus de sorde levat, saltem dum colligit escas,</l>
+<l rend="indent">Cur nunquam surgit sorde volutus homo?</l> 
+<l>Utribus antiquis vinum committere noli,</l>
+<l rend="indent">Nec senibus sensum quem retinere velis.</l> 
+<l>Nititur in vetitum quod in agros defluat aequor:</l>
+<l rend="indent">Sic init illicitum, quam cito peccat homo.</l> 
+<l> <emph>422</emph> Stultior est stulto, qui mandat balsama cribro,</l>
+<l rend="indent">Et verbis pleno verba tacenda viro.</l> 
+<l>Saepe viatorem nova non vetus orbita fallit,</l>
+<l rend="indent">
+<pb ed="PL" n="581B"/>Sic socius socium, non vetus, imo novus.</l> 
+<l>Non est in speculo res quae speculatur in illo;</l>
+<l rend="indent">Eminet, et non est in muliere fides.</l> 
+<l>In sterili steriles aratrum facit aggere sulcos;</l>
+<l rend="indent">Et labor in miseris est sine fruge scholis.</l> 
+<l>De minimis granis fit grandis summa caballis:</l>
+<l rend="indent">De brevibus mendis, non veniale malum</l>
+<l>Non sibi sed reliquis aries sua vellera portat;</l>
+<l rend="indent">Sic aliis unit semper avarus opes.</l> 
+<l>Non velli leviter valet unco quod tenet ille;</l>
+<l rend="indent">Nec aes a loculo quem tenet arcta manus.</l> 
+<l>Mille viris pincerna potest praebere lyaeum;</l>
+<l rend="indent">Pocula doctrinae pluribus unus homo.</l> 
+<l>Accipit et nunquam reddit mare Scylla receptum;</l>
+<l rend="indent">Sic capit et retinet debitor aera malus.</l> 
+<l>
+<pb ed="PL" n="581C"/>Non leviter corio canis abstrahetur ab uncto:</l>
+<l rend="indent">Nec nebulo disco, dum satiatur eo.</l> 
+<l>Sub molli pastore cacat lanam lupus: et grex</l>
+<l rend="indent">Incustoditus dilaceratur eo.</l> 
+<l>Clarior est solito, post nubila plurima, Phoebus,</l>
+<l rend="indent">
+<pb ed="PL" n="582A"/>Post inimicitias, clarior est et amor.</l> 
+<l>Loricam duram possunt penetrare sagittae,</l>
+<l rend="indent">Et cor derisus et mala verba meum.</l> 
+<l>Firmiter in portu puppem tenet anchora morsu,</l>
+<l rend="indent">Sic in proposito spes rata corda tenet.</l> 
+<l>Subtrahe ligna foco, si vis exstinguere flammas;</l>
+<l rend="indent">Si carnis motus, otia, vina, dapes.</l> 
+<l>Ripa retentat aquas pelagi, ne migret in arva,</l>
+<l rend="indent">Et tenet irati frena modesta manus.</l> 
+<l>Saepe cicatrices in vulnera prisca resurgunt,</l>
+<l rend="indent">Ad mala facta sui gens male sana redit.</l> 
+<l>Fragrantes vicina rosas urtica perurit,</l>
+<l rend="indent">Sic justos semper turbat iniquus homo.</l> 
+<l>In palea dum grana jacent, immunda videntur,</l>
+<l rend="indent">Et similis pravis, qui manet inter eos.</l> 
+<l>
+<pb ed="PL" n="582B"/>Ictibus undarum rupes immota resistit,</l>
+<l rend="indent">Et bonus assiduis fluctibus orbis, homo.</l> 
+<l>Mobile cum vento folium volat arbore raptum;</l>
+<l rend="indent">Sic mens instabilis semper ut aura volat.</l> 
+<l>Stultus qui puppem sine remige ducit in altum;</l>
+<l rend="indent"> <emph>423</emph> Et sine subsidio qui grave sumit onus.</l> 
+<l>Per patulas rimas sol lucens intrat in aedem,</l>
+<l rend="indent">Corda per auriculas dogma docentis init.</l> 
+<l>Multoties captum trahit hamus ab aequore piscem;</l>
+<l rend="indent">Sed bona verba mali nullus ab ore trahit.</l> 
+<l>Pauperat et ditat talorum casibus ullum</l>
+<l rend="indent">Alea: sed multat ut mage fiat inops.</l> 
+<l>Exstincti cineres vivent si sulphure tangas</l>
+<l rend="indent">Sic vetus apposita mente calescit amor.</l> 
+<l>Dira Charybdis aquas bibit et vomit omnibus horis;</l>
+<l rend="indent">
+<pb ed="PL" n="582C"/>Sic dat, sic aufert sors sua dona viris.</l> 
+<l>Currere cogit equum sub milite calcar acutum,</l>
+<l rend="indent">Et puerum studio virga vacare suo.</l> 
+<l>Non semper perit ipse sua qui navigat aura,</l>
+<l rend="indent">Nec vir qui propria degere debet ope.</l> 
+<l>
+<pb ed="PL" n="583A"/>Tranquillum nequit esse fretum dum peste movetur;</l>
+<l rend="indent">Nec mansuetus homo, dum movet ira jecur.</l> 
+<l>Cur aperit portam, qui claudere non valet illam?</l> 
+<l rend="indent">Cur mihi rem spondet qui modo non dat eam?</l> 
+<l>Concipit ut pariat mulier dum venerit hora:</l>
+<l rend="indent">Tu quoque suscipiens des aliquando mihi.</l> 
+<l>Nulla quoque sedare sitim flagrantibus unda;</l>
+<l rend="indent">Copia nec cupidi cor satiare viri.</l> 
+<l>Vipera virus habet; quae dum calet, evomit illud,</l>
+<l rend="indent">Claude sinum; prohibe ne calefiat ibi.</l> 
+<l>Futile vas fundit, sincerum vina retentat,</l>
+<l rend="indent">Sic audita tenet mens bona, fundit hebes.</l> 
+<l>De nuce fit corylus: de glande fit ardua quercus;</l>
+<l rend="indent">De parvo puero saepe peritus homo.</l> 
+<l>
+<pb ed="PL" n="583B"/>In nihilum nix alta fluit, si desuper imber</l>
+<l rend="indent">Decidat; et vitio fama perempta perit.</l> 
+<l>Stratus humi palmes subeuntibus indiget ulmis;</l>
+<l rend="indent">Indiget auxilio divitis omnis inops.</l> 
+<l>Non possum prohibere canem quin latret ubique,</l>
+<l rend="indent">Nec queo mendaci claudere labra viro.</l> 
+<l>Fumum non ignem jaculatur ab aede caminus;</l>
+<l rend="indent">Colloquio non re, livor obesse potest.</l> 
+<l>Non domus, at dominus laudetur, si bonus is sit,</l>
+<l rend="indent">Sin autem: dominum spernimus atque domum.</l> 
+<l>Non ibis rostrum, non ardea deserit amnem,</l>
+<l rend="indent">Non leviter vitium quod facit illud homo.</l> 
+<l>Aufert saepe solo nigra nubes lumina solis,</l>
+<l rend="indent">Et patris auxilium saeva noverca mihi.</l> 
+<l> <emph>424</emph> Non semper moriuntur aves quibus insidiatur</l>
+<l rend="indent">
+<pb ed="PL" n="583C"/>Arcus: nec mihi sunt tela nec hasta minae.</l> 
+<l>Sidera splendorem non possunt addere soli,</l>
+<l rend="indent">Cum superet solis lumina cuncta jubar.</l> 
+<l>Si Cato sis, et vis in candida vertere nigra,</l>
+<l rend="indent">Curia sit curae: dives et esse potes.</l> 
+<l>In viscum volucres ducit cum cantibus auceps,</l>
+<l rend="indent">In fraudem gentes blanda loquela viri.</l> 
+<l>Impetus est fulvis et vasta leonibus ira,</l>
+<l rend="indent">Et tamen inter se jus sociale tenent.</l> 
+<l>Post noctem sperare diem, post nubila solem,</l>
+<l rend="indent">Post lacrymas risum, laetitiamque potes.</l> 
+<l>Omnia Caesar erat, sed gloria Caesaris esse</l>
+<l rend="indent">Desiit: et tumulus vix erat octo pedum.</l> 
+<l>Non ruit in rupes, nec in alta pericula navis</l>
+<l rend="indent">
+<pb ed="PL" n="583D"/>Quam maris in motus remige rector agit.</l> 
+</div>
+
+<div type="textpart" n="2">
+          <head>CAPUT II.</head>
+<l>Luctatur cum nocte dies, cum nube serenum,</l>
+<l rend="indent">Cum tenebris lumen: cum nece vita vigens</l>
+<l>Sic labor in nobis, nam spiritus et caro semper</l>
+<l rend="indent">Pugnant; et morimur si caro vincat eum.</l> 
+<l>Pondera portat equus, bos terram sulcat aratro,</l>
+<l rend="indent">Vestem tradit ovis; servat ovile canis.</l> 
+<l>Omnia quippe suae naturae debita solvunt</l>
+<l rend="indent">
+<pb ed="PL" n="584A"/>Praeter eum qui plus his rationis habet.</l> 
+<l>Aethereus motus movet omnia sidera praeter</l>
+<l rend="indent">Unum; sed semper permanet illud idem.</l> 
+<l>Sic constans et fidus homo sine fine tenebit</l>
+<l rend="indent">Hunc in amore modum, quem tenet ipse semel.</l> 
+<l>Phoebus ab occasu rursus raptatur ad ortum,</l>
+<l rend="indent">Quem prius huc illuc machina versa tulit:</l>
+<l>Sic in amicitia mundus stat, flagrat et alget</l>
+<l rend="indent">Corruit et surgit, quod magis odit, amat.</l> 
+<l>Tutior in terra locus est, quam turribus altis,</l>
+<l rend="indent">Qui jacet in terra, non habet unde cadat.</l> 
+<l>Impetus et venti, tonitrus et fulmina turres</l>
+<l rend="indent">Flatibus evertunt, stare sed ima sinunt.</l> 
+<l>Non possunt habitare simul, contraria cum sint</l>
+<l rend="indent">
+<pb ed="PL" n="584B"/>Mors et vita: procul dissidet haec ab ea:</l>
+<l>Sic duo sunt quae non possunt habitare cor unum,</l>
+<l rend="indent">Hujus amor mundi vanus; amorque Dei.</l> 
+<l>Stratus humi non surgit, item dum poplite flexo</l>
+<l rend="indent"> <emph>425</emph> Portat onus grave quo praecipitatur equus:</l>
+<l>Sic homo qui magna vitiorum mole gravatur,</l>
+<l rend="indent">Non nisi deposita mole levare potest.</l> 
+<l>Non quo nauta volet, sed quo vehit aura, vehetur</l>
+<l rend="indent">Puppis, cum tumidi venerit unda maris.</l> 
+<l>Non quo propositum, sed quo sors tendit eundum</l>
+<l rend="indent">Cuilibet est; omnes hac decet ire duce.</l> 
+<l>Apparet phantasma viris; sed rursus ab illis</l>
+<l rend="indent">Vertitur in nihilum, quod fuit ante nihil:</l>
+<l>
+<pb ed="PL" n="584C"/>Sic et adest, et abest fugitivi gloria mundi;</l>
+<l rend="indent">Non prius adventat, quam quasi somnus eat.</l> 
+<l>Dum calor est, et pulchra dies, formica laborat,</l>
+<l rend="indent">Ne pereat dum nix venerit alta, fame:</l>
+<l>Sic juvenis dum tempus habet sudoribus aptum</l>
+<l rend="indent">Quaerat quo possit lassa senecta frui.</l> 
+<l>Non adeo sublime levat levis ala volucrem,</l>
+<l rend="indent">Quin redeat rursus rura relicta petens.</l> 
+<l>Non ita subvectos rota surgens tollit in altum,</l>
+<l rend="indent">Quin vergens illos rursus ad ima ferat.</l> 
+<l>Ebrius ante bibit quam nauseat, ante ligurit</l>
+<l rend="indent">Quam vomat; ante levat quam pede firmus eat:</l>
+<l>Non sic in nobis, non est sic ordo retentus,</l>
+<l rend="indent">Ante docere modo quam didicisse juvat.</l> 
+<l>
+<pb ed="PL" n="584D"/>Non emitur care res legibus empta fororum;</l>
+<l rend="indent">Venditor et emptor sunt ibi merce pares:</l>
+<l>Sed nihil est quod sit sub coelo carius emptum,</l>
+<l rend="indent">Quam quod emunt longae fronte ruente preces.</l> 
+<l>Dentibus atritas bos rursus ruminat herbas,</l>
+<l rend="indent">Ut toties tritae, sint alimenta sibi:</l>
+<l>Sic documenta tui si vis retinere magistri,</l>
+<l rend="indent">Saepe recorderis quod semel aure capis.</l> 
+<l>Follibus inclusas faber improbus excitat auras,</l>
+<l rend="indent">
+<pb ed="PL" n="585A"/>Dum ferrum durum molliat ipse focus:</l>
+<l>Sic ortus furor intus agit praecordia stulti,</l>
+<l rend="indent">Dum molles reddit litis agone vires.</l> 
+<l>Voce molossorum latebris arcentur onagri,</l>
+<l rend="indent">Exit et ipse canum dente domandus aper;</l>
+<l>Sic et presbyteri vitiosos quaerere debent,</l>
+<l rend="indent">Et nisi poeniteant, ense ferire Dei.</l> 
+<l>Et miser et dives fuit olim rex Mida, dives</l>
+<l rend="indent"> <emph>426</emph> Auro; sed vitae conditione miser:</l>
+<l>Sic custos census, sic omnis vivit avarus,</l>
+<l rend="indent">Dum nihil et multum possidet ipse boni.</l> 
+<l>Hesperius astrorum se profert vespere primum,</l>
+<l rend="indent">Et facit immensum quo micat ipse jubar:</l>
+<l>Sic cito non tarde monstrat egentibus ille</l>
+<l rend="indent">Qui clarum gemini lumen amoris habet.</l> 
+<l>
+<pb ed="PL" n="585B"/>Aeolus ingentes ventorum temperat iras,</l>
+<l rend="indent">Et mare Neptunus saepe tridente domat:</l>
+<l>Sic sese dominus faciat feritate timeri,</l>
+<l rend="indent">Qui regimen magnae gentis habere cupit.</l> 
+<l>Bella movet citius cui desunt cornua taurus,</l>
+<l rend="indent">Quam qui cornuta fronte ferire potest:</l>
+<l>Saepius in vico pueros pugnare videmus,</l>
+<l rend="indent">Quam validos homines queis solet esse vigor.</l> 
+<l>Impatiens animi si bos jungatur aratro,</l>
+<l rend="indent">Tortam, non rectam carpit arando viam:</l>
+<l>Sic sunt qui retrahunt gradientes saepe retrorsum,</l>
+<l rend="indent">Cum videant illos carpere lucis iter.</l> 
+<l>Cum nive, cum pluvia, cum grandine vertere capras,</l>
+<l rend="indent">Ac niti contra fronte videmus oves:</l>
+<l>
+<pb ed="PL" n="585C"/>Injustos fraus, ira, nefas, injuria raptant,</l>
+<l rend="indent">Sed justus toto corde resistit eis.</l> 
+<l>Non potis est pelagus leviter transcurrere lembus</l>
+<l rend="indent">Ni sit qui remis currere cogat eum.</l> 
+<l>Non valet ad metam cursum perducere cursor</l>
+<l rend="indent">Ni sibi spes et pes auxilientur ei.</l> 
+<l>Longius ille videt qui multis spectat ocellis,</l>
+<l rend="indent">Quam cui dat visum solus ocellus, homo:</l>
+<l>Idcirco vaccam servandam tradidit Argo</l>
+<l rend="indent">Sponsa Jovis Juno, non, Polypheme, tibi.</l> 
+<l>Vim minus exercet qui late spargitur ignis,</l>
+<l rend="indent">Quam cui collectae vim tribuere faces</l>
+<l>Fortius invadit qui vires colligit hostem,</l>
+<l rend="indent">Quam qui dispersis viribus instat ei.</l> 
+<l>
+<pb ed="PL" n="585D"/>Pessimus est hostis qui cum bene feceris illi,</l>
+<l rend="indent">Fortius insurgit, bella movendo tibi:</l>
+<l>Sic carni fac velle suum si bella moveri</l>
+<l rend="indent">Vis tibi: si pacem, colla domato fame.</l> 
+</div>
+
+<div type="textpart" n="3">
+          <head>CAPUT III.</head>
+<l>Non teneas aurum totum quod splendet ut aurum,</l>
+<l rend="indent">
+<pb ed="PL" n="586A"/>Nec pulchrum pomum quodlibet esse bonum.</l> 
+<l> <emph>427</emph> Non est in multis virtus quibus esse videtur</l>
+<l rend="indent">Decipiunt factis lumina nostra suis.</l> 
+<l>Plus aloes quam mellis habent in pectore tales</l>
+<l rend="indent">Quos sanctis similes simplicitate putes.</l> 
+<l>Morsibus aggreditur lignum capra cui religatur</l>
+<l rend="indent">Cum sit nil aliud, quod sibi detur ibi.</l> 
+<l>Quamvis delicias cupiat sibi quisque; necesse est</l>
+<l rend="indent">Ut capiant omnes id quod habere queunt.</l> 
+<l>Nil prodest optare magis, vel quaerere nobis</l>
+<l rend="indent">Quam quod vel quantum vult Deus ipse dare.</l> 
+<l>Ad vada Neptuni fontes et flumina currunt,</l>
+<l rend="indent">Et quocunque potest currere currit aqua</l>
+<l>Per valles quas semper amat, dilabitur unda,</l>
+<l rend="indent">Et colles odio quos habet, illa fugit.</l> 
+<l>
+<pb ed="PL" n="586B"/>Queis satis est, his plura fluunt: his undique fertur,</l>
+<l rend="indent">His datur, his emitur: pauper ubique jacet.</l> 
+<l>In Boream Zephyrum converti saepe videmus,</l>
+<l rend="indent">Nomine mutato rursus et hunc in eum.</l> 
+<l>Non tamen admiror de tempore si varietur,</l>
+<l rend="indent">Cum sic cunctorum Conditor ipse velit:</l>
+<l>Sed miror miranda nimis, vaga corda virorum,</l>
+<l rend="indent">Cur toties mutent se, prohibente Deo.</l> 
+<l>Non aliam legem patitur fur quam latro captus,</l>
+<l rend="indent">Quamvis nocte latro, fur eat ipse die.</l> 
+<l>Non minus hic peccat qui censum condit in agro,</l>
+<l rend="indent">Quam qui doctrinam claudit in ore suam.</l> 
+<l>Absit commissum sine lucro ferre talentum,</l>
+<l rend="indent">Ne servos nequam nos vocet ira Dei.</l> 
+<l>Non opus est somno Syrenes ingredienti,</l>
+<l rend="indent">
+<pb ed="PL" n="586C"/>Nec sibi qui studio falsa cavere volet.</l> 
+<l>Saepe stylum vertit, qui versum vertere debet,</l>
+<l rend="indent">Dentibus est ungues, scalpit et ungue caput;</l>
+<l>Quaerit quae primum, quae postea ponere possit,</l>
+<l rend="indent">Non quaevis apte verba locare potest.</l> 
+<l>Thersites numerum non vires auxit Achivis,</l>
+<l rend="indent">Inops virtutis, garrulitate potens:</l>
+<l>Sic inter scacos alphinus inutilis exstat</l>
+<l rend="indent">Inter aves bubo, fucus et inter apes;</l>
+<l>Inter narrantes cifram, juvat esse figuras</l>
+<l rend="indent">Et vult multoties anticipare locum.</l> 
+<l>Separat instantes isthmus brevis insula fluctus,</l>
+<l rend="indent">Haec pacem gemini continet unda maris.</l> 
+<l>Non possunt tauri concurrere fronte minaci,</l>
+<l rend="indent">Dum baculum pastor sublevat inter eos.</l> 
+<l>
+<pb ed="PL" n="586D"/> <emph>428</emph> Apula gens et gens Lucania bella minantur,</l>
+<l rend="indent">Sed rabiem media gens Venusina vetat.</l> 
+<l>In cavea propria fit atrox et aspera vulpes,</l>
+<l rend="indent">Quae prius aufugeret si foret illa foris.</l> 
+<l>Improbus et mordax canis est in limine noto</l>
+<l rend="indent">
+<pb ed="PL" n="587A"/>Dum videt auxilium vim sibi ferre canum:</l>
+<l>Inter consortes audacior est homo nequam</l>
+<l rend="indent">Quam sit in externis hoste minante locis.</l> 
+<l>Inventum tarde leporem cito perdimus inter</l>
+<l rend="indent">Vepreculas, cum sit res fugitiva lepus.</l> 
+<l>Perdimus anguillam manibus dum stringimus illam,</l>
+<l rend="indent">Cujus labilitas fallit in amne manus;</l>
+<l>Sic abit inventus nisi conservetur amicus,</l>
+<l rend="indent">Et nisi libertas mutua servet eum.</l> 
+<l>Non bene firmus erat, digito qui solvitur uno</l>
+<l rend="indent">Nodus: nec fortis, tam cito fracta fides.</l> 
+<l>Nunquam fidus erit, qui desinit esse fidelis,</l>
+<l rend="indent">Nunquam qui non est fidus, amicus erit</l>
+<l>Ex quo conveniunt duo pectora pectus in unum;</l>
+<l rend="indent">Fas est ut maneant pectora pectus idem.</l> 
+<l>
+<pb ed="PL" n="587B"/>Mente minus sanus quam corpore creditur aeger,</l>
+<l rend="indent">Qui medicos ejus fuste vel ense ferit.</l> 
+<l>Quis magis insanus quam caecus in ardua ductus,</l>
+<l rend="indent">Si tunc contemnat felle tumente ducem?</l> 
+<l>Lippo, non lusco collyria nigra medentur,</l>
+<l rend="indent">Qui semel est luscus, non nisi luscus erit.</l> 
+<l>Nolumus in scirpo, quo non est, quaerere nodum,</l>
+<l rend="indent">Nec super infirmum ponere magna gradum:</l>
+<l>Pasce canem, pastus tuus illum leniet, et te</l>
+<l rend="indent">Quamvis caedatur, caesus amabit herum,</l>
+<l>Fac servo nequam bona, semper et omne quod illi</l>
+<l rend="indent">Praebueris perdes; cum sibi nullus amor.</l> 
+<l>Ridiculus mus est, qui muribus imperat: et qui</l>
+<l rend="indent">Tanquam rex horum sic dominatur eis;</l>
+<l>
+<pb ed="PL" n="587C"/>Non minor est risus de servo quando levatur</l>
+<l rend="indent">In dominum; quando voce manuque furit</l>
+<l>Asperius nil est humili cum surgit in altum;</l>
+<l rend="indent">Ringitur in celsa simia sede sedens.</l> 
+<l>Diversis diversa valent medicamina morbis,</l>
+<l rend="indent">Ut variant morbi, sic variantur ea.</l> 
+<l>Non uno doctrina modo se mentibus infert,</l>
+<l rend="indent">His timor, his monitus, his adhibetur amor.</l> 
+<l>Quadrupedes adaquare nequis dum percutis il os,</l>
+<l rend="indent"> <emph>429</emph> Nec cogit pueros virga studere rudes.</l> 
+<l>Parvula venalem comprendit mantica telam,</l>
+<l rend="indent">Et jacet exiguo multiplicata loco:</l>
+<l>Qui sic, quod cupidae menti non sufficit orbis?</l> 
+<l rend="indent">Praedia terrarum, gloria, census, honor?</l> 
+<l>Jus est, ut penitus terrae sit homunculus expers;</l>
+<l rend="indent">
+<pb ed="PL" n="587D"/>Qui totam terram solus habere cupit.</l> 
+<l>Faucibus innocuis deserta leunculus ambit,</l>
+<l rend="indent">Cum nihil inveniat quod lacerare queat;</l>
+<l>Non semper pungit serpens, nec fundit ubique</l>
+<l rend="indent">Virus, quod secum semper in ore gerit:</l>
+<l>Non equidem stimulo, nec parceret ille veneno,</l>
+<l rend="indent">Si quid adesset quod laedere posset eo.</l> 
+</div>
+
+<div type="textpart" n="4">
+          <head>CAPUT IV.</head>
+<l>Non bene de pedibus spinae tribulique trahuntur,</l>
+<l rend="indent">Dum brevis interius spina relicta jacet;</l>
+<l>Quo mora major erit, tanto mage vulnera putrent,</l>
+<l rend="indent">
+<pb ed="PL" n="588A"/>Et tunc non possunt absque dolore trahi.</l> 
+<l>Qui culpas de corde trahit, trahat usque recentes</l>
+<l rend="indent">Et cunctas pariter, ne ferat una necem</l>
+<l>Quid prodest medicum plagas sanasse ducentas,</l>
+<l rend="indent">Si maneat quaedam qua moriatur homo?</l> 
+<l>Arbor quae late ramat, nisi firma sit imo,</l>
+<l rend="indent">Cum ramis facili corruit icta Noto.</l> 
+<l>Sed quae radices habet in tellure profundas,</l>
+<l rend="indent">Obstat, et evelli peste furente nequit.</l> 
+<l>Qui ramos famae, non radices meritorum,</l>
+<l rend="indent">Extendit late, scito quod ipse cadet:</l>
+<l>Non solum coelo, qui talia vana profatur,</l>
+<l rend="indent">Ast etiam vitio displicet ille solo.</l> 
+<l>Non minus est dulcis parvo de fonte recepta</l>
+<l rend="indent">Quam quae de magno flumine fertur aqua.</l> 
+<l>
+<pb ed="PL" n="588B"/>Et cadus et dolium retinent quandoque Falernum,</l>
+<l rend="indent">Nec dolium melius quam brevis ipse cadus.</l> 
+<l>Nec magis egregio dulcescit potus in auro</l>
+<l rend="indent">Quam facit in vitro quod minus asse valet.</l> 
+<l>Quamvis quisque miser benedicat vel bona, nemo</l>
+<l rend="indent">Corpore pro misero vilia verba putet.</l> 
+<l>Visibus intentis scrutatur ab aethere terram</l>
+<l rend="indent">Milvus: et a longe frusta relicta videt:</l>
+<l>Non, licet esuriat, statim descendit ab alto,</l>
+<l rend="indent">Sed variis gyris circuit usque locum.</l> 
+<l>Sunt nam qui laqueos posita dape ponere callent,</l>
+<l rend="indent"> <emph>430</emph> Ut sic incautae decipiantur aves.</l> 
+<l>Denique percepto nihil aucupis artis adesse,</l>
+<l rend="indent">Unguibus accedit tutus et exta capit.</l> 
+<l>
+<pb ed="PL" n="588C"/>Nonnihil exempli vermes de carne creati</l>
+<l rend="indent">Demonstrant oculis mortificantis opus:</l>
+<l>Dentibus invadunt acceptam morsibus illam,</l>
+<l rend="indent">Non quaerunt aliam, dum sibi durat ea.</l> 
+<l>Consilii nihil est, nisi sal succurrere possit,</l>
+<l rend="indent">Sal positum large, mordet et arcet eos.</l> 
+<l>Vermibus hic mos est: nec solum linquitur illis,</l>
+<l rend="indent">Sunt in quos transit jam furor ille viri.</l> 
+<l>Non propter pennas laudat conviva volucrem,</l>
+<l rend="indent">Nec propter corium mango disertus equum;</l>
+<l>Non equidem, similis per singula cursitat usus,</l>
+<l rend="indent">Vestes non homines omnis honorat homo.</l> 
+<l>Hunc nova facta novum statuunt per saecula morem,</l>
+<l rend="indent">Quod nihil excepto paupere vile jacet.</l> 
+<l>
+<pb ed="PL" n="588D"/>Nil bene pauper agit: sed pro ratione tenetur</l>
+<l rend="indent">Quidquid agit dives, seu bene, sive male.</l> 
+<l>Sumpta quid esca valet quae quam cito sumitur exit,</l>
+<l rend="indent">Nausea cor vexat, viscera laxa dolent:</l>
+<l>Quando non patitur medicamina morbus in alvo,</l>
+<l rend="indent">Non signum vitae, sed necis esse puto.</l> 
+<l>Ut dape venter eget, sic spiritus indiget illa,</l>
+<l rend="indent">Non bene pascuntur, cum nihil alter habet.</l> 
+<l>Non discunt quicunque scholas ubicunque frequentant,</l>
+<l rend="indent">Nam plures veniunt ut videantur ibi.</l> 
+<l>
+<pb ed="PL" n="589A"/>Bos semel est vitulus, canis semel ipse catellus,</l>
+<l rend="indent">Cur homo bis puer est, quem semel esse licet?</l> 
+<l>De puero natura senem facit, ut petit ordo,</l>
+<l rend="indent">Sed vitium puerum de sene reddit item.</l> 
+<l>Non est barbati plaustrello jungere mures,</l>
+<l rend="indent">Nec casu tali multiplicare vices:</l>
+<l>Bis puer est homo, vir semel est, quem viribus una</l>
+<l rend="indent">Cum sensu lassis, alba senecta domat.</l> 
+<l>Saepe molossus ovem tollit de fauce luporum,</l>
+<l rend="indent">Ut raptam comedat, non ut abire sinat:</l>
+<l>Quid refert an ab hoste lupo comedatur an illo,</l>
+<l rend="indent">Cum dentes aeque sint utriusque graves!</l> 
+<l>In multis similes ratio considerat actus</l>
+<l rend="indent">De quibus expertus dicere verba potest.</l> 
+<l>
+<pb ed="PL" n="589B"/>Res hominum saevus defendit ab hostibus Alcon;</l>
+<l rend="indent">Ut sibi non aliis res tueatur eas.</l> 
+<l> <emph>431</emph> Simpliciter caecus prohibetur ducere caecum,</l>
+<l rend="indent">Ne caecus caecum ducat in antra suum;</l>
+<l>Sed tamen insanum prohibere nequimus Alanum</l>
+<l rend="indent">Quin dubio caecos ducere calle velit.</l> 
+<l>Non queritur quod turpe pedes offendat eundo,</l>
+<l rend="indent">Sed quod tam pauci nocte sequuntur eum.</l> 
+<l>Miror et admiror quod iter ducis arripit ille;</l>
+<l rend="indent">Quem constat nunquam scisse vel isse viam.</l> 
+<l>Ad bellum qui durus erat, migravit Achilles</l>
+<l rend="indent">Aegistho thalamos ingrediente domi.</l> 
+<l>Qui jacet in plumis, nil duri passus in illis,</l>
+<l rend="indent">Non valet ut suetus vir tolerare malum.</l> 
+<l>Imbribus et ventis mutat gena lassa colorem,</l>
+<l rend="indent">
+<pb ed="PL" n="589C"/>Uritur et leviter sole tenella cutis.</l> 
+<l>Mollibus assuetus clypeum bene non gerit armus,</l>
+<l rend="indent">Nec retinet gladium firmiter uncta manus.</l> 
+<l>Non omnis socius fidus est, non omne fidele</l>
+<l rend="indent">Pectus, non omni me sociare volo:</l>
+<l>Qui socius volet esse meus, non alter, at idem</l>
+<l rend="indent">Fiat ego: quia non est satis, alter ego.</l> 
+<l>An teneam socium qui scit quod nescio, vel qui</l>
+<l rend="indent">Id quod non habeo cum precor, illud habet</l>
+<l>Cum socio socius deliberat omnia doctus,</l>
+<l rend="indent">Cum sibi concordant consona corda duo.</l> 
+<l>Crastinus ingrato procrastinat omnia more,</l>
+<l rend="indent">Et de cras uno, cras mihi mille facit.</l> 
+<l>Cur hodie non multiplicat, qui multiplicat cras?</l> 
+<l rend="indent">Nonne dies solem signat uterque suum?</l> 
+<l>
+<pb ed="PL" n="589D"/>Post hodie cras esse solet, cum sole reductum,</l>
+<l rend="indent">Sed non cras illud quod mihi spondet habet:</l>
+<l>Cras illud nunquam, nec sol orietur in illo</l>
+<l rend="indent">Cum cras venturum sit sine fine suum.</l> 
+</div>
+
+<div type="textpart" n="5">
+          <head>CAPUT V.</head>
+<l>Non sunt digna coli quaecunque coluntur in orbe</l>
+<l rend="indent">Jugera, nec fodi vinea quaeque manu.</l> 
+<l>Quid prodest arare solum, vel fodere vitem,</l>
+<l rend="indent">Cum nihil hoc fructus nil ferat illa meri?</l> 
+<l>
+<pb ed="PL" n="590A"/>Incultus requiescat ager sterilis, requiescat</l>
+<l rend="indent">Et vitis, nunquam vindemianda mihi:</l>
+<l>A simili, cessare probo debere datorem,</l>
+<l rend="indent">Qui colit indignos, et sua tradit eis.</l> 
+<l>Qui sua dat dignis, serit et metit, unit et amplat,</l>
+<l rend="indent">Indignis vero res data tota perit.</l> 
+<l> <emph>432</emph> Nos asinus ridere facit, dum more leonis</l>
+<l rend="indent">Pingitur, et vulpes subdola cogit idem.</l> 
+<l>Exuat hic pellem qua se putat esse leonem,</l>
+<l rend="indent">Ut patiens oneris jussa sequatur heri.</l> 
+<l>Hortor et ut vulpes propria sub pelle quiescat</l>
+<l rend="indent">Ne moveat risum pelle leonis ovans</l>
+<l>Inflando se rana bovi par esse volebat,</l>
+<l rend="indent">Ulcisci pullos quos pede pressit aquis:</l>
+<l>Ast bos juravit ranunculus ante creparet</l>
+<l rend="indent">
+<pb ed="PL" n="590B"/>Per medium quam par efficeretur ei.</l> 
+<l>Surgentem Drusus festinat radere barbam,</l>
+<l rend="indent">Ne noceat lippae noctibus umbra genae:</l>
+<l>Apponit speculum, speculo monstrante relictos</l>
+<l rend="indent">Forficibus tollit, forpicibusque pilos;</l>
+<l>Et ne prurigo caput occupet, omnibus horis,</l>
+<l rend="indent">Lotricem promptam quae lavet illud habet</l>
+<l>Praeterea, faciebus aquam manibusque ministrat</l>
+<l rend="indent">Quotidie scopis, a scobe tecta piat.</l> 
+<l>Hoc facit exterius, sed sordes colligit intus,</l>
+<l rend="indent">Nec sibi crescentes radere curat eas.</l> 
+<l>Constat ut illa manus primo perpulchra lavetur,</l>
+<l rend="indent">Quae sibi praesumit vasa lavare Dei;</l>
+<l>Munda manus mundum vas quod lavat efficit illud:</l>
+<l rend="indent">Sordida, sordidius quam fuit ante facit.</l> 
+<l>
+<pb ed="PL" n="590C"/>Tacta luto subducta sibi trahit instita sordes,</l>
+<l rend="indent">Et nigra fit subito quae prius alba fuit.</l> 
+<l>Non me verrucas juste reprehendit habentem,</l>
+<l rend="indent">Qui sibi portanti tubera parcit homo:</l>
+<l>Ulceribus plenum primo se liberet ipsum,</l>
+<l rend="indent">Postea verrucas rideat ille meas.</l> 
+<l>Nemo potest pugilem nexu prosternere fortem,</l>
+<l rend="indent">Ni luctae patiens, aggrediatur eum.</l> 
+<l>Nunquam formosae cecidissent moenia Trojae</l>
+<l rend="indent">Ni coeptus fuerat quo cecidere labor.</l> 
+<l>Incipiat quicunque cupit bonus et pius esse;</l>
+<l rend="indent">Dimidium facti qui bene coepit habet.</l> 
+<l>Quomodo fiet opus, nisi primitus incipiatur?</l> 
+<l rend="indent">Omnia principium constat habere suum.</l> 
+<l>
+<pb ed="PL" n="590D"/>Audaces fortuna juvat, nil grande cor audax</l>
+<l rend="indent">Terret: nil animi quidquid abhorret habet.</l> 
+<l>Non potis est magnus, gibbo prohibente, camelus</l>
+<l rend="indent">Pertransire brevis leve foramen acus:</l>
+<l>Nec transire sinit locupletem janua coeli,</l>
+<l rend="indent">Dum cogit miserum sistere pondus opum.</l> 
+<l> <emph>433</emph> Cur animae mortem tam pravo corde requirit,</l>
+<l rend="indent">Cur sibi quod tollit vivere, captat homo?</l> 
+<l>
+<pb ed="PL" n="591A"/>Felix est pauper, quem pauperat ipsa voluntas:</l>
+<l rend="indent">Non est quod tergum, cum petit alta, gravet;</l>
+<l>Nec latro, nec praedo, nec fur vafer insidiatur,</l>
+<l rend="indent">Dum carpit sumptas absque timore vias.</l> 
+<l>Mille viae ducunt homines per saecula Romam,</l>
+<l rend="indent">Qui Dominum toto quaerere corde volunt:</l>
+<l>Est via quae ducit montes directa per altos,</l>
+<l rend="indent">Vepribus et spinis arduitate gravis:</l>
+<l>Est quoque nonnullus callis quem calculus asper</l>
+<l rend="indent">Asperat, et plantas quotidianus arat;</l>
+<l>Est via per pontum, via per deserta, per imas</l>
+<l rend="indent">Valles, per scopulos, per loca dura pedi:</l>
+<l>Per nemus et latebras, per lustra timenda ferarum,</l>
+<l rend="indent">Per spinas, tribulos, per lutulenta vada.</l> 
+<l>Semper hiat corvus, semperque cadavera captat</l>
+<l rend="indent">
+<pb ed="PL" n="591B"/>Semper amat mortem, mors quoque pascit eum.</l> 
+<l>Quem sua debilitas, et quem premit ipsa senectus,</l>
+<l rend="indent">Laetificant illum cum putat ipse mori.</l> 
+<l>Non solum corvus morituris insidiatur,</l>
+<l rend="indent">Maxima pars hominum jam facit illud idem.</l> 
+<l>Filius ante diem mortem patris optat, ut haeres</l>
+<l rend="indent">Fiat; et ut miseras lege capessat opes.</l> 
+<l>Proh dolor! in clerum transit dolor, et scelus illud;</l>
+<l rend="indent">Hic emit ecclesiam, dum tenet alter eam.</l> 
+<l>Bis bos percutitur, bis ferrum sentit acutum,</l>
+<l rend="indent">Si contra stimulum calcitret ipse suum:</l>
+<l>Efficit ex uno duo vulnera, vulnere ferrum,</l>
+<l rend="indent">Ulterior primo pejor et ictus erit.</l> 
+<l>Cur igitur domino servi parere creati</l>
+<l rend="indent">
+<pb ed="PL" n="591C"/>In dominum rabie pectoris arma levant?</l> 
+<l>Hic furor, haec rabies, haec indignatio risum</l>
+<l rend="indent">Praebet, et invisum quaerit habere malum.</l> 
+<l>Dum caput obstipum domino stomachante tenebat,</l>
+<l rend="indent">Graviter evasit vincula Davus heri.</l> 
+<l>In dementato non est modus immoderato,</l>
+<l rend="indent">Dum baratro donat quidquid habere potest.</l> 
+<l>Non minus excedit normam rationis avarus,</l>
+<l rend="indent">Dum nihil expendens, semper acervat opes.</l> 
+<l>Nemo sequatur eos, quoniam vitiosus uterque,</l>
+<l rend="indent">Est via quam virtus inter utrumque docet.</l> 
+<l> <emph>434</emph> Hic canis, ille lupus, cum carnem devoret alter,</l>
+<l rend="indent">Ut lupus occultet, seu canis alter opes.</l> 
+<l>Frontibus adversis pugnantia crimina secum</l>
+<l rend="indent">Vitet, qui vitae carpere curat iter.</l> 
+</div>
+
+<div type="textpart" n="6">
+          <head>CAPUT VI.</head>
+
+<pb ed="PL" n="591D"/>
+<l>Si quis arare sibi fructuosum curat agellum,</l>
+<l rend="indent">Et mandare suum postea semen ei,</l>
+<l>Primitus exstirpet spinas quae frugibus obsunt,</l>
+<l rend="indent">Et vepres si quae sint ibi, falce secet.</l> 
+<l>Obsunt et filices, filices delere nocivas</l>
+<l rend="indent">Studet qui segetes purificare volet.</l> 
+<l>Non seges quodcunque solum cum semine profert,</l>
+<l rend="indent">Emergunt sordes luxuriante fimo.</l> 
+<l>
+<pb ed="PL" n="592A"/>Cura vigil bene curat agros, incuria quippe</l>
+<l rend="indent">Reddit eos steriles; unde poeta refert:</l>
+<l> « Neglectis urende filix innascitur agris: » </l>
+<l rend="indent">Per filicem, vitium denotat ipse viri.</l> 
+<l>Nescit homo quid dulcis habet dulcedinis esca,</l>
+<l rend="indent">Qui nunquam didicit quid foret ipsa fames.</l> 
+<l>Post sitis ardorem, post esuriem, duo nobis,</l>
+<l rend="indent">Dulcia sunt valde, potus et ipse cibus.</l> 
+<l>Dulcius haerescunt humano mella palato,</l>
+<l rend="indent">Si malus hoc ipsum mordeat ante sapor.</l> 
+<l>Qui patitur frigus, calidos veneratur amictus,</l>
+<l rend="indent">Qui morbum magnum, sorte salutis ovat.</l> 
+<l>Qui bona falsa soli considerat, et bona coeli,</l>
+<l rend="indent">Falsa sinat penitus, et bona vera petat.</l> 
+<l>Pectus ab illicitis et casibus exuat orbis,</l>
+<l rend="indent">
+<pb ed="PL" n="592B"/>Qui volet in coelis anticipare locum.</l> 
+<l>Non bene vivit homo, quem rerum sollicitudo</l>
+<l rend="indent">Torquet: et exanimat nocte dieque metus.</l> 
+<l>Non bene securus dormit, qui perdere vitam</l>
+<l rend="indent">Una cum rebus quas habet ipse timet.</l> 
+<l>Unde per exemplum legimus monstrasse tyrannum,</l>
+<l rend="indent">Quod non (ut dixit verna) beatus erat:</l>
+<l>Ad mensam ducti supra caput ipsius ensem</l>
+<l rend="indent">Pendebat, tenui vix retinente filo;</l>
+<l>Hunc, dape conjuncta, vesci praecepit: ut ausus</l>
+<l rend="indent">Non erat is, quoniam vidit ubique necem;</l>
+<l> « Sic ait, est de me, lapsum casumque timente,</l>
+<l rend="indent">In, certo, propria morte vel hoste mori. » </l>
+<l>Ad mala facta malus socius socium trahit, et sic</l>
+<l rend="indent">
+<pb ed="PL" n="592C"/>Fit malus et nequam, qui fuit ante bonus.</l> 
+<l>Nec mirum, quoniam velocior ad mala spes est,</l>
+<l rend="indent">Quam sit ad illud opus quod Deus optat agi.</l> 
+<l> <emph>435</emph> Ima petit levius quam surgat in ardua pondus,</l>
+<l rend="indent">Quod vix de terra colla bovina trahunt,</l>
+<l>Nonne boves qui plaustra trahunt, quandoque trahuntur,</l>
+<l rend="indent">Dum rota declivo tramite mota ruit:</l>
+<l>Cum trahit hic sursum quantum valet, illa deorsum,</l>
+<l rend="indent">Impedit haec illum, retroque saepe cadit.</l> 
+<l>Nam magis est pronum celso de vertice sumptum,</l>
+<l rend="indent">Quam quod ab occidua valle resurgit iter.</l> 
+<l>Advena silvarum si bestia forte caninam</l>
+<l rend="indent">Indicat in turbam, nonne peribit ibi?</l> 
+<l>Nonne chelindrorum moriuntur morsibus illi,</l>
+<l rend="indent">
+<pb ed="PL" n="592D"/>Quos via vel casus protrahit inter eos?</l> 
+<l>Quis nisi sit serpens, serpentibus associatur,</l>
+<l rend="indent">Cum graviter pungant id quod adhaeret eis?</l> 
+<l>Marcescunt flores, et gramina mortificantur</l>
+<l rend="indent">Quae solo tactu fusa venena cremant.</l> 
+<l>Hos inter pueros dubios gens Marsia ponit,</l>
+<l rend="indent">Utrum se geniti sint ita scire volens:</l>
+<l>Illis nam solis parcunt, ut dicitur, angues,</l>
+<l rend="indent">Dum sibi blanditiis oris amicat eos.</l> 
+<l>
+<pb ed="PL" n="593A"/>Dum curvare potes, vel curvam tendere virgam,</l>
+<l rend="indent">Fac sit ut ad libitum plantula ducta tuum.</l> 
+<l>Cum vetus in magnum fuerit solidata vigorem</l>
+<l rend="indent">Non leviter flectes imperiale caput.</l> 
+<l>Rursus, si tortam patiaris surgere primum,</l>
+<l rend="indent">Semper ut est primo torta manebit ea.</l> 
+<l>Sic homo dum puer est, doceatur recta tenere,</l>
+<l rend="indent">Ne cor assuetis imbuat ille malis.</l> 
+<l>Argillam figulus quamvis mutaverit udam,</l>
+<l rend="indent">Sed siccae formam non adhibere potest.</l> 
+<l>Cervinam pellem latrat per tecta catellus</l>
+<l rend="indent">Primitus, ut silvas doctus inire queat.</l> 
+<l>Tres servos tribus usque modis servire videbis,</l>
+<l rend="indent">Non uni domino tres simul, imo tribus.</l> 
+<l>Est nam qui vitae fidens mercede futurae,</l>
+<l rend="indent">
+<pb ed="PL" n="593B"/>Subjacet imperiis, obsequiisque Dei:</l>
+<l>Hic servus non est, quoniam qui frena salubris</l>
+<l rend="indent">Justitiae patitur, liber et altus erit.</l> 
+<l>Est quoque qui misero subjectus paret homello,</l>
+<l rend="indent">Ut quondam primi constituere patres;</l>
+<l>Non tamen hunc totum sibi subjugat imperiosus,</l>
+<l rend="indent">Interior vinclis non retinetur homo.</l> 
+<l>Tertius est servus, vitio qui semper obedit,</l>
+<l rend="indent">Hic penitus servus vivit utroque modo.</l> 
+<l> <emph>436</emph> Ut perpendiculo paries aequetur, oportet</l>
+<l rend="indent">Ne domus hoc ipso deficiente ruat.</l> 
+<l>Quomodo stare potest titubantis machina muri,</l>
+<l rend="indent">Si fundamentum debile fallat onus?</l> 
+<l>A simili, si quis sublimes tendit ad artes,</l>
+<l rend="indent">Principio partes corde necesse sciat.</l> 
+<l>
+<pb ed="PL" n="593C"/>Artes post partes veteres didicere poetae,</l>
+<l rend="indent">Idcirco magnum promeruere decus.</l> 
+<l>
+<pb ed="PL" n="594A"/>Primo dictantes, et postea versificantes.</l> 
+<l rend="indent">Tendentes ferulae supposuere manus:</l>
+<l>Partibus imbutos, sapientia duxit Athenas.</l> 
+<l rend="indent">Quatrinum trivio continuando sibi.</l> 
+<l>Illicitos, miserande puer, compesce furores,</l>
+<l rend="indent">Scito quod ad mortem commovet hostis eos.</l> 
+<l>Aufer ab his mentem, miserosque videto dolores:</l>
+<l rend="indent">Altera plus istis sunt meditanda tibi.</l> 
+<l>Esto memor quod pulvis eris, quod vermibus esca,</l>
+<l rend="indent">In gelida putris quando jacebis humo.</l> 
+<l>Non erit in mundo qui te velit ultra videre,</l>
+<l rend="indent">Cum tua rancidior fit cane rupta caro.</l> 
+<l>Cur proprio caput ense secas, cur sponte catenas</l>
+<l rend="indent">Daemonis incurris? cur sua jussa facis;</l>
+<l>Motibus assidue surgentibus obvius obsta,</l>
+<l rend="indent">
+<pb ed="PL" n="594B"/>Nec superet qui te sic superare putat.</l> 
+<l>Heu! quid homo tantum quaerit dum transit ut umbra,</l>
+<l rend="indent">Qui nunc stare putat, nunc cadit ima petens.</l> 
+<l>Quid certum manet huic, nisi mors et mortis imago?</l> 
+<l rend="indent">Hunc semper sequitur; hunc tenet, huncque trahit.</l> 
+<l>Heu! cur gaudet homo, cur ille superbit; et ad quid?</l> 
+<l rend="indent">Cur ducit fastus, qui cinis est et erit?</l> 
+<l>Cur cupit, et metuit, et cur sibi subdere tentat</l>
+<l rend="indent">Omnia? cur semper vivere quaerit ibi?</l> 
+<l>Non sic, non; quoniam perit illa putatio jam jam,</l>
+<l rend="indent">Ros cadit, et vitae rursus ad ima ruit:</l>
+<l>
+<pb ed="PL" n="594C"/>Sic stat homo; vel dic quo facto caetera constant,</l>
+<l rend="indent">Quidplus sunt? vanum singula, quaeque nihil.</l> 
+
+</div>
+      </div>
+</div></body></text></TEI>

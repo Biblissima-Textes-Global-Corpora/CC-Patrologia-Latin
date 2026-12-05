@@ -1,0 +1,2131 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita Deoderici</title>
+      <author><persName>Sigebertus Gemblacensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Sigebertus Gemblacensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">160</biblScope>
+        <biblScope unit="column" from="691" to="726B"/>
+        <idno type="mlat-text">10713</idno>
+        <idno type="mlat-source">SigGem.VitDeo</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1360/5676/10713"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM</head>
+<p> <hi>Sigebertus, cum circa annos</hi> 1027-1030 <hi>natus monasterium Gemblacense sub abbate Olberto, doctrina
+et meritis insigni</hi>, <hi>intrasset</hi>, <hi>sub Macelino successore ejus paucos annos versatus, a Folcuino
+abbatis fratre, tunc monasterio Sancti Vincentii Mettensis praeposito, pueris instruendis Mettas arcessitus
+est; et in civitate amoenissima primam aetatem exegit. Ubi positus multa opuscula scripsit</hi>, <hi>et humanitate,
+sapientia et doctrina inclaruit. Erat, ut Anselmus tradit</hi>,  « <hi>sapientiae fons patens, non solum monachis
+sed et clericis ad se undique confluentibus, nec solum Christianis, sed et Judaeis in eadem urbe commanentibus
+erat charissimus, pro eo quod Hebraicam veritatem a caeteris editionibus secernere erat peritus, et
+<pb ed="PL" n="691"/>
+in his quae secundum Hebraicam veritatem dicebant, Judaeorum erat consentiens assertionibus. »  Vere jam
+primus, quem se edidisse profitetur, liber</hi>, <hi>Vita Deoderici episcopi, juvenem ostendit benevolum, pium,
+veri pulchrique amantem, et varia doctrinae specie insignem, diligentem sacrarum Scripturarum, auctorum
+classicorum</hi>, <hi>Patrum</hi>, <hi>et sui etiam temporis scriptorum</hi>, <hi>lectorem, sedulum antiquitatis patriae
+scrutatorem, scriptorem vividum, elegantem et paulo floridiorem. Delectatur enim versibus et vocibus
+poetarum decerptis et sententiis rhythmo et sono sibi respondentibus, ita ut vel hexametri pentametrique membra
+in easdem syllabas plerumque convertat. Vitam Deoderici scribendam suscepit precibus Ulrici et Ruodolfi
+fratrum et pietate ductus in conditorem monasterii, in quo ipse degebat</hi>, <hi>Sancti Vincentii: cui
+operae quaecunque conferre possent monimenta antiqua</hi>, <hi>chartas et privilegia imperatorum et pontificum</hi>,
+ <hi>historiam translationis reliquiarum a Deoderico in Italia collectarum a clerico ejus qui rebus
+interfuerat conscriptam</hi>, <hi>congesta in laudem episcopi et civitatis Mettensis concinnavit. At cum in Deoderico
+aliqua non levi vituperio digna haberentur, ea tamen Sigebertus, episcopum justo acrius in violatores
+bonorum S. Vincentii invectum dicere contentus, ne acu quidem tetigit. Quod utrum ignorantiae an dissimulandi
+animo tribuendum sit, non liquet, cum Sigebertus nec a Thietmaro</hi>, <hi>in opprobrium Deoderici
+prolata legerit, nec eum jam tum, quum vitam Deoderici ederet, ab Alperto circa exitum Deoderici
+tradita novisse constet.</hi> </p>
+<p> <hi>Scripsit tempore Folcuini abbatis cum consecratio ecclesiae S. Vincentii, a. 1030, celebrata, eorum qui
+interfuerunt quasi recenti in memoria haereret</hi>, <hi>igitur intra annos</hi> 1050-1060.</p>
+<p> <hi>Liber ipsius manu ut videtur correctus exstat in codice saeculi</hi> XI <hi>exeuntis, duabus columnis, littera minima
+exarato, fol. 1-5. Inde exscriptum Leibnitius tomo I SS. Brunsvicensium, p. 293-313, primus edidit, nosque
+correctiorem proponimus, indicata littera</hi> c.) <hi>lectione codicis, numero 1) manu scriptoris ipsius, 2) correctoris,
+et adjecta 3) varietate codicis regii Parisiensis n. 5294 signati, mbr. saec.</hi> XI, <hi>qui historiam translationis
+reliquiarum a Deoderico collectarum exhibet, a Dacherio in Spicil. V, p. 139, editam, in altera ejus
+operis editione t. II, p. 133, a Baluzio emendatam, Waitzii vero opera cum editis jam denuo collatam.</hi> </p>
+<p> <hi>Nonnulla ex Vita Deoderici decerpta Sigebertus ipse Chronico suo a. 964 et 969 inseruit: laudatque eam
+auctor Chronici episcoporum Mettensium apud Dacherium Spicil. II, 228. Epitaphium capiti 21 insertum,
+etiam in codice saec.</hi> XI, <hi>olim collegii Claromontani, postea Meermanni, jam viri clarissimi Sir Thomas
+Phillipps Middlehilli in Anglia, n. 1711 signato, habetur, unde olim ab Andrea Duchesne descriptum, Baluzius
+in Miscell. IV, 554, edidit, et Lappenbergius noster a. 1836 iterum exscripsit.</hi> </p>
+<p> <hi>Subjicimus rhythmos in honorem Deoderici a Sigeberto compositos, quos ex autographo ejus in monasterio
+S. Vincentii Mettensis servato Meurisse in Historia episcoporum Mettensium, p. 329, 330, edidit.</hi> </p>
+</div>
+      <div type="textpart" n="2">
+        <head>RHYTHMI IN HONOREM DEODERICI.</head>
+
+<pb ed="PL" n="691-2"/>
+<l>
+<pb ed="PL" n="691A"/>Vita Deodrici meritis et tempore primi</l>
+<l>Hoc descripta libro, memori recitabitur aevo.</l> 
+<l>Hanc vix compegi vilique caractere scripsi</l>
+<l>Christi pupillus Sigibertus, mente pusillus.</l> 
+<l>Hic tua, Vincenti levita, trophea relegi,</l>
+<l>Hic, Lucia, tui reliquorum suntque triumphi,</l>
+<l>Quorum sunt tituli seriatim praetitulati.</l> 
+<l>Quicquid peccavi, vobis debet reputari,</l>
+<l>O Ulrice, tuoque simul fratri Ruodulfo,</l>
+<l>Quos divinus amor, quos vestri praesulis ardor</l>
+<l>
+<pb ed="PL" n="692A"/>Perpulit invitum me cogere satque renisum,</l>
+<l>Hoc onus invalidis ut vellem tollere membris,</l>
+<l>Ut vobis laudem, mihi det mea culpa ruborem.</l> 
+<l>Quisnam ad mercedem vobis neget addere laudem,</l>
+<l>Qui talem librum divinis usibus aptum</l>
+<l>Sanctis donastis propriis propriumque dicastis?</l> 
+<l>Res minor affectu, major devotio censu.</l> 
+<l>Semine plura metes, in spe qui semina mittes.</l> 
+<l>Nil recipit gratis, qui dat, Deus, omnia gratis.</l> 
+<l>Laus danti, pax servanti, crux diripienti.</l> 
+</div>
+
+<div type="textpart" n="3">
+        <head>EPISTOLA DE VITA DOMNI DEODERICI PRIORIS METTENSIS EPISCOPI.</head>
+
+<pb ed="PL" n="691-3"/>
+<p>
+          <pb ed="PL" n="691B"/> <hi>Domno reverendo, patri venerando, domno abbati
+et abbatum speculo, F . . . . servorum Dei utinam ultimus
+servulus S. . . quae promisit Deus se diligentibus.
+De gestis domini et patroni nostri Deoderici quae veraci
+relatione agnoscere potui, fideliter, pro captu
+meo, annotare studui, ausu quidem temerario, affectu
+tamen voluntario. Non enim reor displicere animo
+fidelis echonomi, quicquid accedit laudibus sui domini.
+Monebat me animus hoc vestro nomini asscribere,
+<pb ed="PL" n="692B"/>
+set non fuit consilium, culpa mei tardi ingenti
+laudem vestram deterere, quem dignitate litteralis
+scientiae constat cunctis praecellere. Vos ergo, qui
+lectionis divinae assidua dulcedine consuestis delectari,
+patiamini, quaeso, gustu inculti sermonis os vestrum
+amaricari, ut magis vobis repetitus placeat dulcor,
+quem ad horam insuetus torserit amator; dum delitiosus
+plerumque stomacus rapula atque ascalias mavult imulas, necdum omnis abacta est pauperies
+<pb ed="PL" n="693A"/>
+epulis regum; nam vilibus ovis nigrisque est holeis hodie locus. Non attendatis, quis vel quali scripserim
+stilo, set quid et de quo: et adhibita paternae censurae
+ferula, si placet, acuto veru confodite superflua; si
+<pb ed="PL" n="694A"/>
+displicet, mortiferum praefigite theta. Loquatur muta
+pagina rerum seriem, nec perfundat rubore scriptoris
+faciem. Bene valete.</hi> </p>
+<p>
+          <emph>
+            <pb ed="PL" n="693"/>EXPLICIT EPISTOLA.</emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="4">
+        <head>ITEM PRAEFATIO SEQUENTIS OPERIS.</head>
+<p>
+          <pb ed="PL" n="693Asq"/>Laudemus, inquit Jesus filius Sirac, viros gloriosos
+et parentes nostros in generatione sua, qui in
+generationibus suis gloriam adepti sunt, et in diebus
+suis habentur cum laudibus. Qui de illis nati
+sunt, reliquerunt nomen narrandi laudes eorum, et
+sunt quorum non est memoria; perierunt quasi non
+fuerint, et nati sunt quasi non nati, et filii ipsorum
+cum illis. Set hi sunt viri misericordiae, quorum
+justiciae oblivionem non acceperunt <note>(Eccli. XLIV, 1,
+8-10)</note>. Ecce amator sapientiae piam patrum suorum
+amplexatus gloriam, merito illorum detestatur socordiam,
+qui oblivione vel incuria patiuntur oblitterari
+majorum suorum memoriam. Cum enim in
+memoria aeterna sit justus, et memoria justi semper
+<pb ed="PL" n="693B"/>
+sit cum laudibus, profecto, sicut bonis operibus paratur
+animae justi beata immortalitas, ita etiam per
+bonorum operum memoriam paranda est nomini
+ejus gloriae longaevitas. Si ergo his, qui dederit
+calicem aquae frigidae tantum in nomine justi, mercedem
+suam non perdet: et ille, credo, mercedem
+justi accipiet, qui laudes justi vetustate senescere vel
+oblivione sepeliri prohibet; quia procul dubio ad
+laudem Dei spectat, et mercedem justi accumulat
+quod integritas vitae eorum alios suo exemplo ad bonum
+<pb ed="PL" n="694Asq"/>
+invitat. Quocirca solent multum multi conqueri;
+alii, quod vitam praedecessorum suorum, alii,
+specialium patronorum suorum ita penitus aboleverit
+oblivio, ut praeter nomen, et praeterquam
+quod eos in diebus suis constat placuisse Deo, nulla
+rerum gestarum fiat mentio, ut per eos nomen Dei
+benedicatur, qui omnia in omnibus operatur. Haec
+eadem conquestio nos super domino et patrono
+nostro Deoderico magis magisque sollicitabat in
+dies; quia opera ejus multa et magna sic pene consumpserat
+oblivionis caries, ut lignum vermes, vel
+sicut tinea vestes. Quam sollicitudinem a majoribus
+relictam nobis, transmittere posteris nostris non
+debemus; set ea curiosis oculis inquirentes, praestante
+<pb ed="PL" n="694B"/>
+illo, qui linguas infantium facit disertas,
+stilo certitudinis enucleare temptabimus. Probemus
+ergo devotionem erga patronum nostrum; offeramus
+oblationem nostram ei, qui vere erat Dei templum;
+et si non habemus puritatis aurum, eloquii argentum,
+munditiae byssum, geminae dilectionis coccum
+his tinctum <note>(Exod. XXXV, 6)</note>, saltem de pilis caprarum
+texamus sagum cilicinum, vel ad operiendum
+corporis ejus tabernaculum, vel saltem ad
+tumuli ejus pulverem extergendum.</p>
+</div>
+
+<div type="textpart" n="5">
+        <head>INVOCATIO</head>
+
+<pb ed="PL" n="693-2"/>
+<p>
+          <pb ed="PL" n="693C"/>Ingressuri ergo viam, ut veniamus ad narrandam
+veraciter justi viri vitam, ejus, qui via, veritas et
+vita est, invocemus gratiam, ut qui lacte pascit
+edentulos, nos doctrinae suae pascat edulio, et sapientiae
+suae erudiat alloquio.
+<l> <hi>domine Christe deus omnipotens princeps sine principio</hi> </l>
+<l>Kyrie, Christe, theos, pantocraton, archos, anarchos,</l>
+<l rend="indent">Sis mihi principium, dux, via, praesidium,</l>
+<l>Ut valeam per te, condigne scribere de te.</l> 
+<l rend="indent">
+<pb ed="PL" n="694C"/>Pendet mens a te; quis quid erit sine te</l>
+<l>Laudatis sanctis, laudatus sanctificaris;</l>
+<l rend="indent">Et justi quid honor? justificantis amor.</l> 
+<l>Praedico sanctorum sanctum, cum praedico sanctum;</l>
+<l rend="indent">Pulcri laus operis, laus erit artificis.</l> 
+<l>Ecce repono tuum tibi justum Deodericum;</l>
+<l rend="indent">Adsis una Trias, animae trina monas.</l> 
+<l>Vix muttire queo, mutum precor os aperito</l>
+<l rend="indent">Ipse doces asinam, quae doceat Balaam.</l> 
+<l>Naturae tibi lex non obstat legifer exlex;</l>
+<l rend="indent">Nempe sequens nutum, nescit habere statum.</l> 
+<l>Tu linguans mutos, elinguans atque disertos,</l>
+<l rend="indent">Cordis tange petram, petra refundet aquam.</l>
+        </p>
+</div>
+
+<div type="textpart" n="6">
+        <head>INCIPIT VITA DOMNI DEODERICI EPISCOPI MAJORIS</head>
+
+<pb ed="PL" n="693-3"/>
+<p>
+          <pb ed="PL" n="693D"/>CAPITULUM 1. <hi>De nobilitate generis ipsius.</hi> Igitur virum
+ vitae memorabilis et memoriae venerabilis Deodericum,
+ex pago Saxoniae Hamalant oriundum,
+<pb ed="PL" n="694D"/>
+comite Everardo patre et Amalrada matre accepimus
+progenitum, orbis ad ornatum quem vere credimus
+ortum. Alius fretus ingenio ab ipsis ordiretur
+<pb ed="PL" n="695A"/>
+cunabulis narrationis telam; laudaret docitem puericiam,
+magnificaret mactae indolis adolescentiam;
+ubi ventum esset ad Pytagoricae litterae bivium,
+mundum cum blandiciis suis abigeret sinistrorsum;
+animum vero justi, tendentem ad propositum immortalitatis
+bravium, ageret angusto calle dextrorsum.
+Quid plura? per singulos gradus aetatum disponeret
+in corde ipsius ascensiones virtutum. Nos, quoniam
+viribus diffidimus, quoniam ad propria dicenda
+vix sufficimus, communia praetermittimus, et quoniam
+brevitati studemus, solam morum honestatem
+et natalium nobilitatem in eo praedicare contenti
+sumus. Et illam quidem nobilem morositatem multiplicabat
+ in dies divinae cooperationis praesentia;
+religiosam vero generositatem attollebat cognatorum
+<pb ed="PL" n="695B"/>
+et affinium ejus, primatum scilicet Galliae et Germaniae,
+eminentia, et insuper imperialis consanguinitatis
+cumulabat magnificentia. Matrem nempe ejus
+scimus Mathildis reginae fuisse sororem, quae ex
+Heinrico rege genuit Ottonem majorem et Heinricum
+ducem, eorumque fratrem multa laude dignum Brunonem,
+qui ita inter omnes temporis illius emicabat
+mortales, velud inter ignes luna minores <note>(HORAT.
+Od. I, 12)</note>. Hae vero erant filiae Thiadrici ducis,
+quarum fratres erant Windukin, Immed et Reinbern.
+Reinbern autem ipse erat, qui pugnavit contra
+Danos, multo tempore Saxoniam vastantes, vicitque
+eos liberans patriam ab illorum incursionibus; et
+hi erant stirpis magni ducis Windukindi, qui bellum
+potens gessit contra magnum Karolum triginta ferme
+<pb ed="PL" n="695C"/>
+annos. Porro Brunonem, quem supra nominavimus,
+tanta meritorum praerogativa divinitatis commendabat
+pietas, ut, quem Coloniensis archiepiscopatus
+illustrabat dignitas, etiam dominatus tocius Lotharingiae
+insigniret sublimitas.</p>
+<div type="textpart" n="1">
+          <head>2.</head>
+          <p>
+ <hi>Qualiter sub disciplina domni Brunonis profecerit.</hi> 
+Hujus ergo consobrinus, cui hoc opus cuditur,
+Deodericus in sanctae Halberstedensis ecclesiae
+gremio a primis annis maternae pietatis ubere
+ablactatus, et sublimiter ut competebat educatus,
+naturae et morum dulces et uberes repromittebat
+fructus. Verum ubi gemma episcoporum Bruno
+pontificale ascendit solium <note>( <hi>an.</hi> 953)</note>, hic assumpta
+forma discipuli se ejus individuum agebat socium.
+<pb ed="PL" n="695D"/>
+Et quia erat quondam in castris coelestis militiae
+civiliter militaturus, sub eo in sanctae Coloniensis
+ecclesiae gimnasio per diutina diludia liberali tyrocinio
+est exercitatus, et per diuturna proludia laudabiliter
+probatus. Discebat ibi humiliter subesse, qui
+debebat multis aliquando utiliter praeesse, et subjectis
+humili et discreta praelatione utillime prodesse. Erat
+in utroque, quod uterque in alterutro amplecteretur;
+<pb ed="PL" n="696A"/>
+et sicut ferrum ferro acuitur, sic alter alterius bona
+aemulatione aedificabatur. Primo quidem inter eos
+propinquitatis naturalis necessitudo pepererat amicitiam;
+deinde familiaritatis consuetudo aluerat
+benivolentiam; quae etsi ex propinquitate tolli potest,
+ex amicitia tamen non potest, quia propinquitas
+sine benivolentia inane nomen retinet, amicitia
+benivolentiae indiscissa cohaeret. Sic in consobrinis
+istis propinquitati respondebat amicitia; amicitiam
+mutua solidabat benivolentia. Nec in vanum cedere
+poterat, quod vir, qui in Christo et in aecclesia talis
+tantusque futurus erat, quem mater aecclesia ad
+ornamentum et firmamentum sui nutrierat, quem
+natura, immo ipsius auctor naturae, nativo ingenii
+bono ditabat, talis tantique magistri studio et doctrina
+<pb ed="PL" n="696B"/>
+institui et expoliri meruerat. Ut enim ait quidem <note>(HORAT. Od. IV, 4)</note>.
+</p>
+          <l> <hi>Doctrina vim promovet insitam,</hi> </l>
+<l> <hi>Rectique cultus pectora roborant</hi> </l>
+<l rend="indent"> <hi>Utcumque defecere mores,</hi> </l>
+<l rend="indent(1)"> <hi>Dedecorant bene nata culpae</hi> </l>
+        </div>
+<div type="textpart" n="2">
+          <head>3.</head>
+          <p>
+ <hi>De promotione ejus ad episcopatum.</hi> Ne ergo
+viro ad utilitatem multorum nato deesset materia
+virtutum, ne deesset tali opifici officina exercendorum
+operum bonorum, providit etiam super hoc
+superna dispensatio non solum ei, set et profectui
+plurimorum, ut cultor justiciae plantatus in domo
+Domini, in atriis Dei nostri ut palma altitudine meritorum
+floreret, ut cedrus Lybani multiplicatus incorruptibili
+exemplorum odore redoleret, sicut oliva
+<pb ed="PL" n="696C"/>
+pinguedinem laeticiae et benedictionis fructificaret.
+Anno siquidem nongentesimo sexagesimo secundo a
+dominici hominis incarnatione, viam universae carnis
+ingresso reparatore sanctae religionis primo
+Adelberone, vacabat cathedra sanctae Mettensis aecclesiae
+proprio viduatae pastore. Non defuit sibi sacrarium
+Spiritus sancti Bruno; non defuit, inquam,
+sibi vel tocius regni commodo; set, sicut in caeteris
+facere consueverat, sic et in hac re non quae sua
+erant, set quae Jesu Christi, quaerebat. Nam caeteris
+quibus pollebat artibus etiam hoc addiderat, quod
+principibus cujusque ordinis, in quibus columbae
+innocentiam, serpentis astuciam, et praecipuae tutae
+fidei simplicitatem vigere videbat, his adprime amicitiam
+<pb ed="PL" n="696D"/>
+suam accommodabat, his gratiam regis cumulatius
+conciliabat. Si quos talium privata adhuc
+vita oscurabat, hos oportune in loco defunctorum
+illustrium virorum sua opera suffectos, ad bene
+agendum accendebat. Omnia quippe omnibus factus
+erat, quia omnes lucrifacere volebat. Is denique
+videns oportunum locum et tempus occurrisse
+ sibi, ut ad firmamentum spiritualis fabricae
+<pb ed="PL" n="697A"/>
+columnam solidam et sua manu politam stabiliret
+in aecclesia Dei, utile duxit, consobrinum suum
+Deodericum, spectabilem genere et religione, illic
+incardinari. Aequa namque trutina consilii, locum,
+tempus, personam moderabatur, dignum scilicet judicans
+eum, qui urbi nobilissimae principaretur,
+nec indignum fore urbi tantae potentiae, quod viro
+tantae nobilitatis ancillaretur, praesertim cum tempus
+illud egeret, ut prudentis fortisque rectoris
+auxilio defensaretur. Nimis enim superioribus annis
+in eam incubuerant rei publicae incommoda,
+cum ab incentore omnium malorum Conone invasa
+ <note>( <hi>an.</hi> 954)</note>, pene direpta est et exterminata.
+Concordante itaque cleri tociusque plebis unanimi
+consensu, annitente etiam cuncto palatinorum senatu,
+<pb ed="PL" n="697B"/>
+intronizari eum fecit in augusta Mettensium
+sede, laeto omnium concentu, non sine magno coelestium
+virtutum applausu. Pontificali itaque petalo
+decoratus, et officiante magni meriti Heinrico
+Trevirorum metropolita, benedictionis oleo 3 Nonas
+Martii consecratus <note>( <hi>an.</hi> 965)</note>, satagebat nomen suscepti
+officii bonis implere operibus; malens scilicet haberi
+quam videri episcopus. Et primo a praedecessoris
+sui vestigiis non exorbitabat, set quem sibi nobilitatis
+excellentia aequiperabat, etiam morum probitate
+et religionis fervore imitari in voto habebat.
+Accendebatur enim ad bonum bono animi sui proposito,
+informabatur, ut diximus, praedecessoris sui
+recenti exemplo, nec exciderat animo sana boni institutoris
+eruditio, et quod omni praeminet magisterio,
+<pb ed="PL" n="697C"/>
+coelesti insuper animatus est oraculo.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>4.</head>
+          <p>
+ <hi>De primis litteris nominum per angelum datis.</hi> 
+Dicamus ergo rem relatu et scripto majorum compertam,
+pro sui novitate merito in thesauro memoriae
+recondendam. Sanctus Clemens, principis apostolorum
+Petri auditor, Mediomatricorum autem
+primus apostolus et praedicator, inter caetera quae ei
+ad roboranda nascentis aecclesiae rudimenta contulit
+pius salutis nostrae amator, hoc speciale coelitus
+emeruit donum, ut nomina futurorum in aecclesia
+Mettensi pontificum acciperet, missa sibi per angelum,
+annotatis tantum primis litteris nominis. Adeptus
+vir beatus de quo agimus aecclesiae suggestum,
+cum quadam die delectaretur jocunda et seria affabilitate
+<pb ed="PL" n="697D"/>
+familiarium ac sapientium--nam etiam in
+hoc fideli suo Dei consuluerat dispositio, ut ei sapientium
+et bonorum consiliariorum non deesset
+collatio,--illa angelicae scripturae monimenta jussit
+deferri in conspectu suo. Quas cum diligenter
+inspexisset, et alias quidem aurei, alias argentei,
+alias alius cujuslibet coloris varietate formatas stuperet,
+et altiori intellectu per colorum varietatem
+variam meritorum cujusque qualitatem signari perpenderet:
+<pb ed="PL" n="698A"/>
+inter alias sui nominis litteram argenteo
+colore albentem videt. Qui conversus ad semetipsum,
+et hinc profundum et immutabile divinae
+praescientiae demirans consilium, inde bonae voluntatis
+suae considerans propositum: <hi>Si,</hi> inquit, <hi>cooperator omnium bonorum Deus bono affectui meo
+optatum ministraverit effectum, tanta bona in episcopatu
+me confido facturum, ut argentea ista littera
+quandoque transformetur in aurum.</hi> 
+ Haec quidem vir
+bonus de bono thesauro proferens, bonum ex habundantia
+cordis locutus est, nec segnior fuit in
+exequendis bonis operibus quam pollicitus est. Quae
+licet nobis ex parte inviderit majorum nostrorum
+incuria, et somno socordiae suae consopiti eum secum
+putaverint consepeliendum, adhuc tamen ejus
+<pb ed="PL" n="698B"/>
+multa et mirifica opera extant, quae eum quodammodo
+nobis viventem repraesentant; ut liquido
+testificari possimus, quod in evangelio dicit Dominus: <hi>Si hi tacuerint, lapides clamabunt 
+ <note>(Luc.
+XIX, 40)</note>
+          </hi>. Quis enim nesciat, vivacitate ingenii ejus
+et sagacitate consilii vel prudentiae singularitate,
+qua apud regni primores magni pendebatur, melioratum
+rei publicae statum, et in melius augmentatum
+sanctae Mettensis aecclesiae, cui auctore Deo
+praesidebat, pontificatum?</p>
+        </div>
+<div type="textpart" n="4">
+          <head>5.</head>
+          <p>
+ <hi>De veteris aecclesiae dejectione et novae aedificatione.</hi> 
+Ut interim de monasterio gloriosi martyris
+Christi Vincentii sileamus, in quo construendo totos
+animi sui expendit affectus, primo ex subcisivis
+ ejus operibus industriam ejus comprobemus.
+<pb ed="PL" n="698C"/>
+In primis major aecclesia pretiosi prothomartyris
+Stephani magnificentiae ejus testis occurrit, quam
+vetustate sui ruinam periculosam minitantem
+decenter a fundamento reparavit. Stabat illo adhuc
+tempore illud antiquae reverentiae oratorium, servans
+thesaurum quod gemmas vincit et aurum, scilicet
+sanguinis prothomartyris pignus pretiosum. Quia
+non omnia nota sunt omnibus, de hoc oratorio paucis
+docebimus. Olim clamore Galliarum ante Deum
+multiplicato, et peccato malitiae earum nimis aggravato,
+purpuratae meretricis civitatibus propinavit
+calicem irae et indignationis justi judicis commotio,
+ad ultimum earum exterminium Hunis laxatis, velut
+rabidis canibus ad devorationem ferarum et bestiarum
+<pb ed="PL" n="698D"/>
+agri instigatis. Pastores quique pro ereptione
+ovium suarum justa sollicitudine omnimodis
+ambiebant; set adeo peccata populi invalescebant,
+ut quamvis sacerdotes digni auribus Domini judicarentur,
+illi tamen, pro quibus orabant, indigni essent,
+ut exaudirentur. De hoc porro oratorio
+aliquibus insinuatum est ex divina revelatione, et
+maxime sancto Servatio Tungrensi episcopo, Auctoris
+tunc temporis Mettensium praesulis familiarissimo,
+<pb ed="PL" n="699A"/>
+promissum est ex apostolica consolatione,
+hoc solum oratorium in Gallia Belgica interventu
+prothomartyris immune futurum a barbarica depopulatione.
+Jam urbem populosam et opulentam in
+favillas redactam doleres, cum tamen undique lambentibus
+flammis ab oratorio faces longius removeri
+gauderes, et barbaros percussos ea coecitate,
+quae graece dicitur aorasia, ab aditu aditi arceri
+stuperes, ut patesceret, quid posset fructuosa martyris
+fides. Stabat adhuc, ut dixi, quamvis longaeva
+vetustate convulsum, simile jam cadenti, immo pene
+jam lapsurum. Set quamvis ruina videbatur intentare
+periculum, tamen praesentia sui antiquum credebatur
+repraesentare praesidium. Caeterum praesul,
+qui ad restaurationem templi et ad omnia quae usus
+<pb ed="PL" n="699B"/>
+vel decus aecclesiae exigebat induxerat animum, credens
+quod non solum in manufactis habitaculis
+constet divinae venerationis cultus, quodque locus
+nullum commendat, set magis nos illum commendamus,
+bene vivere si satagamus, non timuit illud evertere
+funditus, quamvis animos et oculos offenderit plurium,
+quasi qui tulisset de medio evidens divinae propitiationis
+inditium, et praesens meritorum prothomartyris
+testimonium. Exaedificatam igitur aecclesiam liberaliter
+aecclesiasticis ornamentis honoravit, donariis
+insuper pretiosis locupletavit, partim a se ipso collatis,
+partim sui amoris gratia ab optimatibus regni
+aecclesiae Dei oblatis, et praecipue a munificentia gloriosi
+caesaris Ottonis ejusque conjugis Adheleidis,
+cujus vita nichil aliud fuit nisi exemplar pietatis et
+<pb ed="PL" n="699C"/>
+castitatis. Set et gloria posteritatis eorum, Otto junior,
+in hac largitate non fuit inferior. Quia enim
+fidelis paterfamilias thesaurizabat non sibi, set dominicae
+familiae commodo, ut daret illis tritici mensuram
+in tempore oportuno, collaborabat bonae ejus
+intentioni multa fidelium Christi devotio.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>6.</head>
+          <p>
+ <hi>De constructione Waltiodorensis coenobii</hi>.
+Ut de multis unum inseramus, fuit ea tempestate
+comes quidam nobilitatis gloria clarissimus, sanctitatis
+reverentia nominatissimus, eidem patri nostro
+genere propinquus; nomen erat ei Elbertus. Is, tactus
+instinctu coelestis desiderii, posthabere coepit
+omnia quae ei habundanter arridebant pellacis gaudia
+mundi, indignum ducens, pro ejus lucro animae
+suae detrimentum pati. Qui legationem salutis suae
+<pb ed="PL" n="699D"/>
+mittens ad regem cum duplo exercitu contra simplum
+nostrum venientem, idoneam inter se et Deum
+elegit mediatricem piissimam videlicet Mariam, ejus
+virginem genitricem; et cupiens non tantum sua set
+<pb ed="PL" n="700A"/>
+et ipsam vitam pro amore vitae aeternae pacisci, felici
+commertio sua omnia Deo dedidit ejusque genitrici,
+et in honore ejus monasterium construxit in villa
+Walciodoro, quam Mosa alluit in diocesi Leodicensi,
+ibique sub monasticae religionis habitu adunavit
+divino idoneos famulatui, qui sibi seminarent spiritualia,
+et illi sua meterent carnalia. Qui, quia praedidicti
+antistitis nostri gloriabatur consanguinitate,
+praesertim quia eum apud animum regis non parum
+valere videbat intima familiaritate, regisque regum
+gratiam promeruisse eum intellexerat ex mundi
+cordis sinceritate, nullum post Deum ejusque matrem
+quam eum sibi heredem subrogare maluit,
+idemque monasterium pro ejus amore juri sanctae
+Mettensis aecclesiae testamento delegavit, et imperiali
+<pb ed="PL" n="700B"/>
+decreto in perpetuum confirmavit. Ille vero,
+utpote vir non mediocris prudentiae, quia non
+ingratus erat, tanto gratis aecclesiae suae praestito
+beneficio, ne ei praeter aeternam remunerationem
+etiam in terrenis deesset digna vicissitudo, villam
+suae ditionis eidem contiguam loco, Hasteriam vocabulo,
+cum apenditiis suis eidem conjunxit coenobio.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>7.</head>
+          <p>
+ <hi>Qui viri ea tempestate claruerunt.</hi> Jure felicia
+dixerim Ottonis tempora, cum claris praesulibus et
+sapientibus viris res publica sit reformata, pax aecclesiarum
+restaurata, honestas religionis redintegrata.
+Erat videre et re ipsa probare, verum esse
+illud philosophi: fortunatam esse rem publicam, si
+vel reges saperent, vel regnarent sapientes. Praeerant
+<pb ed="PL" n="700C"/>
+enim populo regni non mercennarii, set pastores
+clarissimi. Inter quos merito sui lucidis comparandos
+syderibus, nominatus et saepe nominandus
+ille magnatum maximus, Bruno archidux et archiepiscopus,
+velut lucifer matutinus micabat rutilus.
+Post eum Deodericus noster, aecclesiae regimen,
+regni columen, virtutis specimen, passim nominis
+sui spargebat lumen. Treviris aurigabat currum Dei
+Heinricus, post eum Egbertus; qui cujus sanctitatis
+fuerint si quis ignorat, facile inveniet a quibus
+discat. Leucis praeerat Gerardus, Virduni antistabat
+Wicfridus; qui quales fuerint, vel hinc potest
+sciri, quia collegae fuerunt hujus nostri Deoderici,
+ex disciplina scilicet Brunonis incliti, cujus
+etiam judicio ad gradum pontificatus meruerunt
+<pb ed="PL" n="700D"/>
+provehi. Porro Wicfridus usus est in omnibus
+prompta opera praesulis Deoderici, et maxime in
+construendo coenobio sancti Pauli confessoris in
+suburbio Virdunensi, a quo etiam pretiosiora auro
+<pb ed="PL" n="701A"/>
+et topatio ossa sancti martyris Gregorii Spoletini
+impetravit, quae decenter, ut hodie est cernere, in
+aecclesia eadem reposuit. Possem recensere plures
+cujusque ordinis ea tempestate insignes, set nolo
+extaedientur aliorum mentes vel aures. Isti praeter
+eos quos fama obscura recondit, hujus patris nostri
+contemporales, aliqui etiam contubernales, aliqui
+contribules; hi inquam ejus in bonum cooperatores,
+hi in castris domini Sabaoth hujus egregii antesignani
+fuere commilitones, hi omnes succenturiati,
+in otio et in negotio causis regis aderant, ejusque
+nepotem Deodericum alii patris honore, alii fratris
+amore mirifice excolebant.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>8.</head>
+          <p>
+ <hi>De morte domni Brunonis.</hi> Postquam igitur
+venerabilis archiepiscopus Bruno totam composuerat
+<pb ed="PL" n="701B"/>
+Lothtaringiam, Compendium perrexit compositurus
+etiam Franciam, habens secum consobrinum
+suum Deodericum, in cunctis operibus bonis
+fidelissimum adjutorem. Eum quippe ab exordio
+incardinationis ejus in omnibus negotiis exibebat
+sibi cooperatorem, praesagiens eum operum suorum
+fore imitatorem, et gratiae virtutisque sibi caelitus
+concessae non longe post heredem. Vir ergo pacificus
+volens vocari Dei filius, dum operum suorum
+bonae consummationi esset intentus, decidit in lectum
+corporis gravedine detentus; et Remis usque
+regressus, ibidem invalescente aegritudine est retentus.
+Sentiens itaque finem suum a Deo sibi notificari,
+numerumque dierum suorum consummari,
+sciensque quid deesset sibi, deliberavit secum elemosinis
+<pb ed="PL" n="701C"/>
+peccata sua redimere et thesauros suos in
+gazophilatio coeli recondere, scilicet in usus pauperum
+et aecclesiarum Christi expendere; et vocans
+ad se refrigerium doloris sui et vitae mortisque solatium
+Deodericum, et Virdunensem--nam et is
+praesto erat--Wicfridum, coram eis dictavit et signavit
+testamentum suum, eosque sanctionis suae
+testes et testamenti sui statuit dissignatores. Jamque
+inpendente tremebunda dissolutionis suae hora,
+nisu quo poterat ad nepotem suum Deodericum se
+convertens, eique ex praecordiali affectu ultimum
+vale dicens: <hi>Domine,</hi> inquit, <hi>ora.</hi> Mox devote et
+confuse cantu et planctu personante omnium, anno
+Domini nongentesimo sexagesimo quinto, 5 Iduum
+<pb ed="PL" n="701D"/>
+Octobris, solvit naturae debitum, coelo mittens gaudium,
+mundo relinquens justicium. Deodericus cum
+coepiscopo corpus amici Coloniam reportavit, testamentum
+clero et civibus resignavit, fidem devotionemque,
+quam vivo monstravit, etiam defuncto
+non negavit. Dolens imperator se unico solatio viduatum,
+affectum quem habebat in fratrem transfudit
+in consobrinum. Dolens antistes se superstitem
+esse animae suae dimidio, ne impar aut indignus esset
+regis animo, fratrem ei repraesentabat fidelitate
+et obsequio, et sicut scriptum est: <hi>Requievit spiritus
+<pb ed="PL" n="702A"/>
+Helyae super Helyseum ad facienda signa et prodigia <note>(IV Reg. II, 15)</note>
+          </hi>,
+sic omne spiritualis gratiae
+donum, quo Brunonem Dei insigniverat gratia, mirareris
+in Deodericum transfusum ad disponenda
+regni negotia.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>9.</head>
+          <p>
+ <hi>De unanimi fraternitate cleri Mettensis et Halberstedensis.</hi> 
+Erat huic imperialis nobilitatis et episcopalis
+dignitatis viro jugis vigilantia super excubias
+sibi commissi gregis, erat propensior cura pro
+honore et profectu clericalis ordinis; ideo quicquid
+eorum saluti conducere videbat, diligenter procurabat.
+Unde inter caetera clerum Mettensem et Halberstedensem,
+qui utrique innituntur patrono, victorioso
+scilicet protomartyre Stephano, ita mutuae
+caritatis univit glutino, ut cor unum et animam
+<pb ed="PL" n="702B"/>
+unam eis infunderet in Domino, id est ut in corporalibus
+perpetua eis esset dilectionis communio, et
+in spiritualibus indivisa esset caritatis connexio.
+Quod sua initiatum diligentia, successoris et nepotis
+sui bonae memoriae Adelberonis supplevit industria.
+Quia enim Halberstedensis antistes in celebratione
+missarum sollempnibus diebus utebatur logio,
+id est rationali quod est indicium doctrinae et
+veritatis, praerogatum aecclesiae suae ex decreto papae
+Agapiti, suggessit per epistolam praedictus Adelbero
+Hilduardo episcopo Halberstedensi, ut quia erant in
+omnibus unum, communicaret etiam sibi illud unum,
+quod erat sibi solum. Respondit illi ille: Unum
+individuum esse, set quia unitatis caritas nihil patiebatur
+negare, misso simili illud se ei communicare,
+<pb ed="PL" n="702C"/>
+ea proposita conditione, ut neutri liceret ulterius
+jam ulli aecclesiae illud transfundere, set hae
+duae solae sorores uno patre, una matre, una germanitate,
+uno gaudentes protectore, oculis sponsi
+se aptarent pudice et honorifice, et si qua alteri inesset
+macula aut ruga, alterius tergeretur vel corrigeretur
+dextera. Expostulabat tamen pro hoc vicem
+laudandae remunerationis, dari scilicet aecclesiae suae
+partem vel minimam sanguinis prothomartyris, qui
+sanguis vera fide creditur pululare in aecclesia urbis
+Mettensis, et reliquias gloriosae Christi virginis Glodesindis.
+Unde, sicut per Salomonem dicitur: <hi>Funiculus triplex difficile rumpitur 
+ <note>(Eccle. IV, 12)</note>
+          </hi>,
+haec ipsa fraternitatis unanimitas usque in praesens
+<pb ed="PL" n="702D"/>
+inconvulsa utrimque firmissime servatur.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>10.</head>
+          <p>
+ <hi>De privato honore Mettensium pontificum.</hi> 
+Felicem matrem aecclesiam tam dulci affectu filiorum!
+felicem, inquam, Mettensem urbem tam jugi provectu
+episcoporum! Vix enim huic se praeferre
+audebunt aliquae Galliarum civitates, quod potiores
+a Deo acceperint sacerdotes, vel nobilitate clariores,
+vel sanctitate illustriores; unde et quidam Mettensium
+pontificum, honorati ultra privatum praesulum
+modum, plerumque a sede apostolica tale consecuti
+sunt privilegium, sive ob sanctitatis gratiam, sive ob
+<pb ed="PL" n="703A"/>
+nobilitatis gloriam, ut salva metropolitani subjectione,
+archiepiscopi fungerentur officio et honore. Ex quibus
+primus fuit antiquus ille Urbicius, et multo post
+tempore Pippini regis ex sorore nepos Crodegandus,
+et post eum Angelramnus, et alter ab illo Drogo
+Karoli Magni imperatoris filius; Walo etiam vir
+magnae in Christo reverentiae pallii usum meruit
+decreto Johannis papae; set et Rotbertus post eum
+archiepiscopi accepit insigne. Set omnes hi singulari
+suae dignitati, non in commune matris suae aecclesiae
+consulentes honori, in diebus tantum vitae suae singuli
+hoc privilegio potuerunt decorari. Hi vero
+nostri, id est Deodericus et Adelbero, hanc honoris
+praerogativam thesaurizaverunt non sibi dumtaxat
+in praesentiarum, set posteris et filiis matris suae in
+<pb ed="PL" n="703B"/>
+perpetuum; scilicet non temporaliter vel fastuosae
+eminentiae illius ambitum accipientes, set per hoc se
+suosque successores ammoneri volentes, ut quanto
+caeteris apparerent eminentiores, tanto ardentius
+instantes doctrinae et veritati, attenderent sibi et
+gregi. Nullus interpretetur sinistre, quod confirmatum
+est ab Adelberone, hoc nos nostro Deoderico
+ascribere; set adtendat in isto exordium causae, in
+illo effectum causae. His ex parte per prolemsim
+dictis, coepto accingamur operi.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>11.</head>
+          <p>
+ <hi>De immunitate aecclesiasticarum familiarum.</hi> 
+Pastor noster nuncupative bonus, imitatus vestigia
+illius pastoris qui essentialiter est bonus, non
+incubabat ovili ut mercennarius, qui fugiens dat
+locum invadendi oves insidiatoribus, set utrobique
+<pb ed="PL" n="703C"/>
+assistens suis propugnator indefessus, ab hostium
+visibilium et invisibilium eos tutabatur incursibus;
+ut cum princeps pastorum appareret, inmarcessibilem
+gloriae coronam acciperet. Timebat enim non
+surdus auditor vocem summi pastoris, iram judiciumque
+per Hiezechielem <note>(c. XXXIV, 4-6)</note> pastoribus
+intentantis his, qui semetipsos, non Domini gregem,
+pascunt, qui cum austeritate et potentia eis
+dominantur, qui fortunae pinguium abutuntur, imbecillitatem
+exilium aspernantur, qui gregem in dispersionem
+vel devorationem bestiarum agri neglegentia
+sua abire patiuntur. Quocirca incessabilis
+eum cura remordebat, etiam pro laicalibus familiis
+matris suae sanctae aecclesiae et contra superborum
+insolentiam vel pravorum injusticiam juste et
+<pb ed="PL" n="703D"/>
+potenter satagebat eas jugiter defensare, ne notaretur
+prophetica voce: <hi>Canes muti, non valentes
+latrare <note>(Isa. LVI, 10)</note>
+          </hi>. Nec sufficiebat bonae voluntati
+ejus suffragari eis tantum in praesentiarum, nisi
+etiam ipsis et posteris eorum consuleret in posterum.
+Siquidem ne deesset eis contra iniquitatem judicum
+auctorale aecclesiasticae libertatis suffragium, leges
+constitutas illis a prioribus regibus vel pontificibus
+diligenter exquisivit, exquisitas in praesentia imperatoris
+recitavit, recitatas edicto imperiali confirmari,
+<pb ed="PL" n="704A"/>
+scripto insuper et sigilli regalis impressione
+fecit corroborari.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>12.</head>
+          <p>
+ <hi>De Spinal castelli vel monasterii constructione.</hi> 
+Hic dominicus agricola non otiose sollicitus
+pro vinea, quam paterfamilias sibi locaverat,
+sedulo eam putabat, ligone excolebat, laetamine verbi
+impinguebat, postremo quicquid usus culturae exigebat,
+in tempore exibebat; expectans denarium,
+ex quo cum Domino convenerat. Et quia secundum
+Apostolum <note>(II Tim. II, 6)</note>, laborantem agricolam de
+fructibus primum percipere oportebat, et quia suppetunt
+multa sedulitatis ejus indicia, non videtur
+nobis numerandum esse inter postrema, quod in
+pago Calvomontense, diocesi Tullensi, in villa quae
+ex accidenti rusticorum lingua Spinal vocatur,
+<pb ed="PL" n="704B"/>
+castellum exstruxit, quod aedificiis et rebus necessariis
+opime honestavit, propugnaculis satis munivit,
+armis et armatis sufficienter replevit. Quia enim
+eadem regio infestabatur inprovisis et continuis
+incursionibus praedonum et intolerabilibus insidiis
+latronum, et praecipue calamitosa erat eis vicinitas
+Burgundionum, hoc eis opposuit quasi firmissimum
+repagulum et patriae inexpugnabile firmamentum.
+Set curam animarum non in secundis habuit. Nam
+videns locum usibus divini satellitii aptum, ad
+honorem summi Dei construxit etiam monasterium,
+delegatis ad sufficientiam praediis et quae expetebat
+necessitas inibi Deo famulantium. Inspirante etiam
+magni consilii angelo, corpus sanctissimi Goerici,
+confessoris Christi et Mettensis episcopi, levatum
+<pb ed="PL" n="704C"/>
+de aecclesia sancti Symphoriani, quae sita est in
+suburbio Mettensi, transtulit illuc cum maximo
+psallentio, cum digno cleri plebisque tripudio, ut
+advenae et indigenae fidelem protectorem haberent,
+cujus interventu vota precesque suas auribus Omnipotentis
+suggererent; et ut locus celebrior haberetur,
+et ut oppidanis vel indigenis commeatus undecumque
+suppeditarentur, percussuram monetae ibi
+fieri et mercatum publicum constituit caelebrari.
+Etiam hoc decreto et sigillo imperiali sancire non
+praetermisit. Sic locum illum, ut hodie est cernere,
+insignivit sollemniter. Unde usque in praesens
+patriotae illi, praesentia sancti confessoris suffragia
+experti in oportunitatibus, nomen Dei per eum benedicunt
+venerantius, et piam provisoris sui Deoderici
+<pb ed="PL" n="704D"/>
+industriam laudibus attollunt instantius.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>13.</head>
+          <p>
+ <hi>De jactis fundamentis basilicae sancti Vincentii.</hi> 
+Succedentibus ergo bonis et gratia Dei cumulante
+gaudia gaudiis, Otto imperator Italicam secundo
+repetens regionem, filium suum sibi cognominem,
+bona indole adolescentiae patriis virtutibus respondentem,
+jam dudum Aquisgrani unctum in regem,
+fecit sibi concreari imperatorem, ut, delegatis ei
+secundis imperii partibus, ipse indulgens senectui,
+quod supererat aevi ageret tranquillius. Quod gestum
+<pb ed="PL" n="705A"/>
+anno Domini 968 conjicimus <note>(967, <hi>Dec.</hi> 25)</note>, quo
+etiam anno jacta fundamenta aecclesiae sancti Vincentii,
+ex majorum scripto comperimus. Et ne quis
+verbis meis deroget, ipsa majorum quamvis paucissima
+verba hic inserere libet: <hi>Anno incarnationis
+dominicae 968 domno Deoderico pontifice sanctam
+hanc sedem, qua augustalis amplitudine sanguinis,
+qua animi virtute atque industria singulari in omni
+genere studiorum egregieque factorum divine atque
+humane, publice ac privatim, summa ope ac magnificentia
+feliciter exornante, eo interim Italico delectui
+sanctissimorum individuo comitatu augustorum, Ottonis
+ejusque gloriosissimi aequivoci, patriis digne
+virtutibus respondentis, ad hoc pulcherrimo decore
+imperii domnae Adeleidae augustae, fere per triennium
+<pb ed="PL" n="705B"/>
+militante, sumptibus se dignis et copiis tocius hujus
+sanctae fabricae ex novo jacta sunt fundamenta.</hi> </p>
+        </div>
+<div type="textpart" n="13">
+          <head>14.</head>
+          <p>
+ <hi>De immunitate loci ab apostolico impetrata.</hi> 
+Providens etiam augustus propagandae sanguinis sui
+successioni, desponsavit filio suo Theophanu filiam
+imperatoris Constantinopolitani, eique Romae nuptias
+celebravit magnificentia imperiali <note>( <hi>an. 972,
+April.</hi> 14)</note>. Huic delectui et his disponendis rerum
+gerendarum negotiis venerabilis praesul Deodericus,
+ut praescripsimus, inter primos praecipuus intererat,
+qui sicut genere, dignitate et gratia nulli cedebat,
+perinde quia consiliis non futilis auctor erat, ita
+apud imperatores et domnum apostolicum nulli
+inferiorem gradum tenebat. Qui, quamvis negotiis
+imperialibus et aecclesiasticis pro omnibus occupatus
+<pb ed="PL" n="705C"/>
+erat, tamen nocte dieque ad singulare suum desiderium,
+id est ad constructionem aecclesiae sancti
+Vincentii, animo recurrebat. Cujus construendae
+curam commiserat abbati Gorziensi Odilberto,
+viro sibi amicissimo et divina atque humana scientia
+in omnibus nominatissimo. Ipse interim ut apis
+prudentissima, pio exercitus labore undeunde congerebat,
+unde alvearia sua repleret, unde liquontia
+mella stiparet, unde cellas liquido nectare distenderet,
+in quibus spem sanctae gentis adultos foetus
+educaret; et ut ignavum pecus a praesepibus arceret,
+primo immunitatem ipsius loci a sedis apostolicae
+praesule Johanne impetravit <note>( <hi>an.</hi> 970)</note>, et locum illum
+et omnia quae ei contulerat sub apostolicae tuicionis
+sera commendavit, et clavi insolubilis anathematis
+<pb ed="PL" n="705D"/>
+ita signavit, ut si cujus callosum pectus obtutaret
+ obstinationis immanitas, ut eum a violentia vel
+injusticia sanctae aecclesiae nec ista apostolica refrenaret
+immunitas, omnis ei in reliquum negaretur
+impunitas. Ita vir Deo amabilis dum vult esse de
+suis securior, dum vult videri propositi sui victor,
+aliquantulum, quod pace ejus dixerim, visus est
+esse severior. Ponamus ergo prae oculis illud apostolicae
+auctoritatis privilegium, quod, sicut est rerum
+<pb ed="PL" n="706A"/>
+nostrarum munimentum, ita sit etiam verborum
+nostrorum probamentum.
+</p>
+          <p> <hi>Johannes episcopus, servus servorum Dei, dilectissimo
+Deoderico filio nostro sanctae Mettensis aecclesiae
+praesuli. Cum in exarandis Dei laudibus debita pastoralis
+compulit sollicitudinis cura, quaeque ad stabilitatem
+piorum dignoscuntur pertinere locorum ubertim
+promulgare, et apostolicae institutionis in privilegiis
+atque decretis censura confirmare: convenit
+nempe nos apostolico moderamine sancta venerabilia
+loca, quae dudum fuerant in ruinis magnaque inopia
+ac paupertate degentia, opportune ordinare, seu ad
+meliorem sine dubio statum perducere, praesertim ubi
+illa petuntur, quae non ad commodum temporale, sed
+ad perpetuam providentiam pertinent Deum servientium
+<pb ed="PL" n="706B"/>
+animarum, scilicet ut venerabilis locus, qui a
+Deoderico dilectissimo filio nostro in uno conglobatus
+atque annexus est, cum propriis congregationibus,
+quae regulariter in psalmis hymnis et orationibus Deo
+Salvatori nostro Jesu Christo pervigiles excubias
+exibent, ab insolentiis exterioribus circummunitae
+jugiter valeant pii famulatus officia in monasterio
+sancti Vincentii exhibere; et quoniam constat tuam
+religiositatem hujus privilegii apostolicam confirmationem
+postulare a nobis, propter immutationes temporalium
+rerum variosque hominum casus, munitionem
+sancti Vincentii Christi martyris cum omnibus
+ad idem monasterium pertinentibus, atque corroborationem
+tui tuaeque congregationis et successorum
+tuorum in perpetuum fieri censuimus; quatenus,
+<pb ed="PL" n="706C"/>
+nunc sicut a te disponuntur, ita in posterum usque
+in finem conserventur, et ut illa congregatio inconcussa
+in unum perseverans, sedulas laudes Deo
+persolvere valeat, et sicuti a Deo eorum studia
+imbuta sunt, jugiter perseverare liceat, atque sub
+uno abbate jam praedictus locus constitutus, in
+honore sancti Vincentii indivisus sit et indivisa congregatio.
+Nec cuiquam licentia praebeatur, ut refugiens
+rigorem studiosae sibi regulae, huc illucque
+vagetur, vel aliis se conferre conetur monasteriis;
+quod a nobis contra regulam sub anathematis vinculo
+prohibetur. Quapropter, statuentes atque promulgantes
+coram Deo et terribili ejus futuro examine per hujus
+nostri privilegii apostolici atque constituti paginam,
+sancimus, et beati Petri apostolorum principis auctoritate
+<pb ed="PL" n="706D"/>
+decernimus, atque obtestamur tam apostolicae
+sedis futuros pontifices quamque qui episcopalem
+administraverint actionem, vel etiam magna parvaque
+persona aut quispiam cujuscunque sit dignitatis
+praeditus potestate, ea quae a praedicto Deoderico
+dilecto filio nostro pie venerabili loco tradita
+atque concessa fuerint, quoquo modo a quoquam
+licentiam habeant, saepius nominatum locum sancti
+Vincentii in unum adunatum atque spiritaliter apostolicae
+<pb ed="PL" n="707A"/>
+exarationis stylo conjuncta disjungere vel
+aliquid exinde alienare. Et illud monasterium Sancti
+Vincentii respiciens sit ad sedem episcopalem prothomartyris
+Christi Stephani jubemus, atque abbas in
+potestate episcopi ipsius loci eligendus sit. Si vero
+episcopus defuerit, liceat abbati in festivis diebus ad
+sedem episcopalem accedere, ibique cum dalmatica et
+sandaliis, quas illi mittimus, missas celebrare. Si
+quis interea, quod non credimus, temerario ausu
+contra ea, quae ab hac nostra auctoritate pie et firmiter
+per hoc nostrum privilegium disposita sunt,
+contraire tentaverit, vel haec, quae a praedicto Theoderico
+dilecto filio nostro, Mettensium praesule, ad
+laudem Dei pro stabilitate jam dicti monasterii videlicet
+Sancti Vincentii statuta sunt, refragare, auferre
+<pb ed="PL" n="707B"/>
+vel alienare praesumpserit, sciat se auctoritate beati
+Petri apostolorum principis anathematis vinculo innodatum
+atque cum Juda, traditore Domini nostri
+Jesu Christi, aeterni incendii supplicio concremandum.
+Sic deputatus, nec unquam a praefati anathematis
+nexibus sit absolutus. At vero qui pio intuitu
+observator in omnibus exstiterit, gratiam benedictionis
+a misericordissimo domino Deo nostro multipliciter
+consequatur, et vitae aeternae particeps efficiatur,
+et haec catena beati Petri aperiat ei januam paradisi.
+Si vero aliquis episcopus inde aliquid minuere voluerit,
+haec, ut diximus, catena claudat ei polorum
+regna. Scriptum per manum Stephani notarii et
+regionarii sanctae Romanae Ecclesiae in mense Septembri,
+et indictione quarta decima. Bene valete.</hi> </p>
+<p>
+            <pb ed="PL" n="707C"/> <hi>Data</hi> III <hi>die Kalend. Octobris, per manum
+Widonis episcopi et bibliothecarii sanctae sedis
+apostolicae, anno pontificatus domni Joannis summi
+pontificis et universalis tertii decimi, praesidentis in sacratissima sede beati Petri apostoli, quinto,
+imperii domni Ottonis majoris nono, minoris vero
+tertio, anno denique ab Incarnatione Domini nostri
+Jesu Christi</hi> 
+ 970.</p>
+<p>Epistola ejusdem antistitis Deoderici de dandis
+decimis ad aecclesiam ejusdem sancti martyris. <hi>Servorum
+Christi famulus Deodericus episcopus officio
+ac nomine, quamvis indignus, cum universa familia
+sancti Vincentii, christicolis aecclesiarum nostrarum
+gaudia vitae praesentis et mansura praemia aeternitatis.
+<pb ed="PL" n="707D"/>
+Pauperibus ac ditioribus vel mediocribus, qui constitutas
+Deo rerum suarum decimas sine aliqua retractatione
+reddere secundum suum cujusque posse satagunt,
+scilicet de primitiis ovium, de lino et lana, de vino
+atque annona, sive de quibuscumque rebus hic non
+praetextis, his innotescimus esse gaudendum, atque
+illud se divinae gratiae muneris adepturos, quod
+Paulus apostolus spontaneos bonorum suorum dispensatores
+diligendos praedicat, dicens:  « Hilarem
+enim datorem diligit Deus <note>(II Cor. IX, 7.)</note>
+            </hi> »  <hi>Noverintque
+se in praesenti vita pro hoc ipso benedictionem copiamque
+<pb ed="PL" n="708A"/>
+bonorum temporalium adepturos, si tamen
+in hac benigna perstiterint voluntate, pacisque bono
+replebuntur, quam angeli, natum Dominum gregum
+pastoribus nuntiantes, solis bonae voluntatis hominibus
+assignarunt. Illi autem, qui decimas debitas Deo
+exsolvere retardantes, maligna obstinationis perfidia
+defraudare moliuntur, pertimescant judicium horrenaae
+dampnationis, quoa idem apostolus terribiliter
+his eorumque sequacibus comminatur, neque fures
+neque rapaces regnum Dei possessuros affirmans.</hi> </p>
+        </div>
+<div type="textpart" n="14">
+          <head>15.</head>
+          <p>
+ <hi>De nonis et decimis aecclesiae sancti Vincentii
+levitae et martyris.</hi> Inspecta hac rerum consequentia
+et scriptorum convenientia, intueatur quilibet diligentius
+et attendat, qualiter vir iste in se totus teres
+atque rotundus <note>(HOR. II, Serm. VII, 86)</note>, quaquaversum
+<pb ed="PL" n="708B"/>
+sedulitatis suae reliquerit monimenta laudanda in
+omnibus, et ex veteri et ex novella lege Deo Deique
+ministris deberi decimas rerum, easque synodali
+sanctione nuncupari Dei censum, nec simplicibus
+vel idiotis extat incognitum. Hic ergo, cui erat in
+votis, ut funes interminabilis hereditatis caderent
+sibi in praeclaris, in nullo volebat defraudari partes
+dominicae hereditatis. Quocirca decimas aecclesiarum
+suae dioceseos, a praedecessoribus suis stipendii vel
+beneficii loco deputatas personis laicalibus, synodali
+auctoritate et episcopali censura subtraxit illis,
+quamvis invitis et reclamantibus, et secundum quod
+scriptum est: <hi>Qui altario serviunt, de altario vivant,</hi> 
+aecclesiarum res aecclesiarum delegavit officialibus,
+quae Dei Deo, et quae caesaris erant caesari reddere
+<pb ed="PL" n="708C"/>
+catus. Hinc hodie sanctae Dei gaudent aecclesiae, illae
+maxime quibus instaurandis animum induxerat,
+scilicet sancti Vincentii martyris sanctique Goerici
+contessoris. Et quia hoc illi videbatur commune cum
+caeteris, cupiebat etiam aliquid supererogare, ut cum
+verus ille Samaritanus veniret, super duos geminae
+dilectionis denarios immarcessibilem gloriae coronam
+perciperet. Nonas omnium redituum episcopii, quae
+ad proprietatem dominici juris pertinebant, et in
+singulis cortibus mansum unum usibus suis subtraxit,
+atque aecclesiae pii patroni sui Vincentii superaddidit;
+et callens a successoribus plerumque
+alienum fundamentum aut subrui aut neglegi, ne
+quis successorum suorum hoc liberalitatis suae decretum
+<pb ed="PL" n="708D"/>
+irritum faceret, interdixit insolubili anathemate,
+addita imperiali sanctione et apostolicae insuper
+excommunicationis maledictione.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>16.</head>
+          <p>
+ <hi>De aviditate ejus in perquirendis reliquiis
+Sanctorum.</hi> Iste scriba doctus in regno coelorum, in
+sancta videlicet aecclesia, similis homini patrifamilias
+proferenti de thesauro suo nova et vetera,
+perpendens Deum non multum delectari manu factis
+habitaculis, set potius his quae spiritualiter geruntur
+in illis; sicut ait egregius praedicator veritatis: <hi>Scitis, fratres, quia templum Dei estis, et Spiritus
+<pb ed="PL" n="709A"/>
+sanctus habitat in vobis; si quis autem violaverit
+templum hoc, disperdet illum Dominus; templum
+enim Dei sanctum est, quod estis vos 
+ <note>(I Cor. III, 16-18)</note>
+          </hi>.
+Quid enim decor parietum, fulgor metallorum,
+splendor gemmarum, nitor pretiosarum significat
+vestium nisi diversarum allegorica ornamenta virtutum.
+Intellegens, inquam, vir Dei, magis expetendam
+interioris hominis puritatem, quam perfunctoriam
+exterioris pulchritudinis venustatem,
+etiam in hoc sategit opus suum perducere ad unguem.
+Quod facile quivis vel in hoc solo animadvertere
+poterit, si consideret, quantum ei de coadunandis
+sanctorum pignoribus in isto loco studium
+fuerit, quorum inibi habitantes et ad bene agendum
+accenderentur exemplis, et si quibus attererentur
+<pb ed="PL" n="709B"/>
+malis vel periculis, eorum praesentibus defensarentur
+patrociniis. In hac etiam re vix quisquam
+digne possit demirari ejus praedicabilem vitam; quia
+cum tantam coelitus meruerit gratiae praerogativam,
+ut si qui aliquo modo offenderant majestatem imperatoriam,
+eum solum expeterent interventorem,
+eum solum quaererent mediatorem ad placandam
+regiae censurae indignacionem ipse tamen nullam
+ab eis pro hoc temporalis emolumenti expectaret
+vicissitudinem. Eas solas undeunde avidissime
+expetebat divitias, undecumque posset sanctorum
+contraheret corpora vel reliquias; ea sola non vituperabilis
+animum ejus exedebat cupiditas. Jamjam
+ergo pagina illa proferatur in medium, ab his qui
+interfuerunt plenissime digesta de translatione
+<pb ed="PL" n="709C"/>
+sanctorum:
+</p>
+          <p> <hi>Anno dominicae incarnationis 970, magno et gloriosissimo
+caesare augusto Ottone cum aequivoco suo
+admirabilis indolis adolescente filio aeque augusto,
+simulque magnarum virtutum conjuge Adeleide qua nihil umquam justius, mansuetius, prudentius,
+nec magis pie quicquam potuit esse, Italiae sceptra
+pio justoque moderamine pacifice ac solide usque in
+fines Calabriae gubernantibus, domnus et venerabilis
+sanctae Mettensis episcopus Deodericus ipsi magnifico
+imperatori sanguine ac mira dilectione atque
+consanguinitate conjunctus, cujusque consultu pro
+mira sapientiae praerogativa cuncta palatina agebantur
+negotia, in eadem Italica expeditione constitutus,
+in qua triennium fere militavit, dum divino praecipue
+<pb ed="PL" n="709D"/>
+cultui deditus quaeque ad honorem, decorem seu munimentum suae sanctae sedis certatim exquireret,
+atque 
+ efficaciter votis ejus cuncta suppeterent,
+corporum sanctorum maximam copiam ex diversis
+Italiae locis, divina se gratia adjuvante, collectam.
+<pb ed="PL" n="710A"/>
+digno se cultu atque nonore alibi praestantius veneranda,
+eidem suae sedi sanctae Mettensi invehere
+studuit.</hi> </p>
+<p>De sancto Elpidio. <hi>Horum primum, sanctum
+et venerabilem Christi confessorem Elpidium ex Marsorum
+provintia sumpsit, concedente Albrico ipsius
+Marsiae episcopo, ex quadam aecclesia sedi episcopali
+proxima; quae sedes super lacum Fucinum sita
+quid olim fuerit, ruinae urbis et plurimarum circa
+aecclesiarum ac monasteriorum frequentia attestatur.
+Hunc nobis ipse episcopus caeterique incolae retulerunt
+fuisse ex coetu quorundam servorum Dei, qui tempore
+antiquiore ex partibus Graeciae, numero septuaginta,
+in eandem Marsorum provintiam adventantes,
+ac dirersis circumquaque locis vel civitatibus venerabilium
+<pb ed="PL" n="710B"/>
+signorum lumine refulgentes</hi>, <hi>ubicumque
+in sancta conversatione finis vitae advenerat, venerabili
+sepultura reconditi, multa vicinorum longe
+lateque reverentia pro assidua miraculorum jocunditate
+coluntur. Horum tres, quorum hic tercius fuit,
+in eodem cimiterio quiescebant, Calistratus, Euticius
+et hic Elpidius. Porro Euticium imperator Otto sustulerat. Et ne qua accipiendo posset adhiberi fallatia,
+sepulchro intacto satisque munito, nec a die
+repositionis ulla violationis signa monstrante, priusquam
+ab aliquo incolentium praesciretur, episcopo
+tantum Albrico et paucis ejus clericis assistentibus,
+presbyter noster Teudo 
+ cum presbytero imperatoris
+Heriwardo archam sancti, quod nisi altari desuper
+effracto nequiverant, aperiunt, ipsique per se sacra
+<pb ed="PL" n="710C"/>
+ossa miri candoris nec minus fragrantis odoris,
+omnia numero ac quantitate integra, excipiunt
+scrinioque recondunt. Hujus diem 16 Kal. Octobris
+celebrem habemus.</hi> </p>
+<p>De sanctis Eutice, Victorino et Marone. <hi>Venientes
+proxime abhinc in territorium Amiterninae urbis,
+quae et ipsa ruinas tantum ostendit, ab eodem Albrico
+episcopo de monasterio suae ditionis Reate subjecto
+pretiosum martyrem Euticen accepit. Cujus beati
+socii Victorini jam anno superiore reliquias emeruerat,
+simul et partem sancti Maronis pariter passi.
+Quorum et loca passionis aspeximus, et aquas Cotilas
+foedo odore spirantes, in quibus verso capite suspensus
+fuerat martyr. Passionem denique eorum
+<pb ed="PL" n="710D"/>
+scripta retinent sanctorum Nerei et Achillei. Hunc
+ipse domnus venerabilis Deodericus ibidem assistens,
+ex ipsa archa marmore fortiter munita, mira
+cum exultatione ac veneratione excepit, octavo Kal-Octobr.
+Hos duos delardus filius Gerardi in
+patriam asportavit.</hi> </p>
+<p>
+            <pb ed="PL" n="711A"/>De sancto Feliciano episcopo et martyre. <hi>Fulinias
+castrum non procul a Spoleto Felicianus, magno
+undecumque concursu hominum affluente, corpore
+sacro tuebatur; eum Benedictus ejus Fuliginiensis 
+ episcopus multo cum fletu largitus</hi>, <hi>per Bertraum
+diaconum et Heriwardum presbyterum 4 Nonarum
+Octobris ex ipso intimo antro sustollitur.
+Passio ejus descripta est.</hi> </p>
+<p>De sancto Asclepiotate martyre. <hi>In saltu qui
+Collis dicitur, qui Perusio adjacet civitati, ubi tunc
+imperator autumnali exercebatur venatu, monasterium
+erat antiquissimum super fluvium Tyberim, qui
+ibi mediocri vado praeterfluens, sui exinde usque ad
+urbem Romam pelagi profunditate augetur. Hoc pulcro
+quondam opere marmoreoque ornatu, ut videri dabatur,
+<pb ed="PL" n="711B"/>
+extructum, set tunc vetustate collapsum, martyris
+egregii Asclepiotati membra venerabiliter humata
+tenebat. Cujus tumbam, forti nimis saxorum ac terrae
+congerie obclusam, dum cum magna tandem difficultate
+Teudo</hi>, <hi>Bertraus et Rotardus et Heriwardus 
+ penetratam, marmore sancto corpori proximiore nudassent, inveniunt monumentum imo usque
+profundum dimissum, et per medium a capite
+usque ad pedes quodam limite ex ipso naturaliter saxo
+quasi divisum. Quod tamen diligentius inspectum,
+anum continuumque constabat. Beati vero corporis
+medium hinc, medium illinc, membris altrinsecus
+unum contra alterum oppositis, excepto capite solo,
+quod in unam integrum partem jacebat diligentissime
+collocatum. Hoc aedituus et reliqui dixerunt,
+<pb ed="PL" n="711C"/>
+inditio voluisse antiquitatem signare, quod et ipsi
+vere asseverabant, eundem martyrem crudeli genere
+passionis medio corpore vivum exsectum, eique attestandae 
+ ita in monumento dividuo positum. Hunc
+pariter digno, ut par fuerat, honore sublatum, 7
+Iduum Octobris venerabilis pontifex suscepit.
+Diem natalis ejus ab incolis 9 Kal. Novembris didicimus.
+Nam gesta ejus minime ab episcopo de
+Sisa</hi>, <hi>ad quem locus pertinebat, quivimus extorquere.</hi> </p>
+<p>De sancta Serena et Gregorio Spoletino. <hi>Sanctissima
+virgo Serena apud Spoletum in monasterio sancti
+Savini martyris foris muros urbis, ubi et pluribus
+miraculis choruscabat, quieverat; ad quam pene cottidie
+magnus populorum veniebat concursus, ita ut
+<pb ed="PL" n="711D"/>
+noctes quoque pervigiles turbae cum lucernis caeterisque
+donariis ibi peragerent. Hanc quoque cum integris
+toto corpore ossibus, misso illuc Rothardo diacono
+cum aliis sibi fidelibus viris, venerabilis pontifex est
+adeptus. Reliquias quoque beati martyris Gregorii
+Spoletini ibidem obtinuit. Cujus passio scripta est.
+Beatae Serenae, praeter quod in passione sancti Savini
+<pb ed="PL" n="712A"/>
+repperimus eam ipsum beatum martyrem tumulasse,
+nihil plus gestorum perquirere potuimus. Quae tamen
+tam assiduis se virtutum commendat insignibus, ut
+viva harum lectione oculis objecta, gestorum attestatione,
+quid fuerit in vita, non egeat. Dies ejus 10
+Kal. Decembris, eodem quo et sancti Savini martyris,
+celebratur.</hi> </p>
+<p>De catena sancti Petri apostoli. <hi>Inter haec Romam
+misso praedicto diacono Rothardo, dono domni papae
+Johannis, qui tercius decimus in eo nomine erat, partem
+non modicam catenae beati Petri, in basilica quae
+dicitur ad Vincula</hi>, <hi>eandem portionem execante,
+promeruit. Cum ea quoque privilegium monasterii
+sancti Vincentii cum dalmatica et sandaliis abbati ejusdem loci apostolica praerogativa concessis
+<pb ed="PL" n="712B"/>
+idem domnus papa direxit. Haec omnia Adelbertus
+clericus cum Conone comite transtulit.</hi> </p>
+<p>Qualiter autem occasio tam memorabilis donationis
+contigit, inserere lectioni non piguit. Quadam
+namque die dum Otto imperator Romae esset, accidit,
+ut quendam comitem ejus valde familiarem diabolus
+invaderet, et ante cunctorum oculos se ipsum
+miserabiliter, qui tenebatur, decerperet. Quod rex
+ut audivit, admodum moestus huic solo remedio incubuit,
+quatinus domno Johanni papae eo tempore
+apostolatu insignito duceretur, nam tunc forte imperator
+civili cura paulisper remotior tenebatur.
+Factum est autem, ut praesens adfuit demoniacus,
+Romani clerici, sicut semper mos illis est simplices
+quosque deludere de requisitione catenae, quandam
+<pb ed="PL" n="712C"/>
+ferri catenae partem offerunt furenti circumligandam.
+Non minus prohibente apostolico, ne luderetur
+domnus imperator, praebent aliam: donec tercia
+illusione domnus papa motus animo, veram sancti
+Petri jussit deferri cathenam. Ad hoc autem spectaculum
+a rege missi, inter caeteros venerabiles viros
+Mettensis praesul Deodericus et praedictus Rothardus
+erant praesentes, exitum rei praestolantes. Quae ubi
+contigit collum demoniaci, mox invasor spumans et
+multum clamans abcessit. Quod ut vidit domnus
+Deodericus Mettensis, arripuit cathenam, manuque
+involvit, dicens, nullo modo nisi manu abscisa dimittendam.
+Huic litigio accurrit domnus imperator,
+et quis tantus tumulus esset inhianter investigare
+coepit. Cui cum indicatum esset, et prioribus verbis
+<pb ed="PL" n="712D"/>
+episcopus responderet, conversus rex etiam ipse
+coepit petitor existere, et ut id fieret vehementer
+exposcere. Quod et papa libentissime annuit, licet
+plurimus ordo aecclesiae Romanae graviter reluctaverit,
+et serra deportata custos abscidit. Quam partem,
+interveniente causa alius negotii, papae, quoniam
+carissimus amorerat inter utrosque recommendavit.
+<pb ed="PL" n="713A"/>
+Set postea misso Rothardo diacono, eam ab aecclesia
+quae dicitur ad Vincula, ubi hoc factum fuerat,
+domno papa concedente, asportavit. Praeterea infirmantibus
+salubris provenit, si quis cum fide apud
+Sanctum Vincentium, ubi reposita veneratur a populis,
+eam tangere meruerit.</p>
+<p>De sancto Vincentio levita. <hi>Beatum martyrem et levitam Vincentium in civitate quadam antiquissima,
+quae ad solum usque jam longo tempore diruta fuerat,
+Corduno nomine</hi>,
+ <hi>quae ab Arethio duodecim
+milibus distat, ex monasterio proximo satis pulchro
+ornatu, quod multa itidem frequentia venerabatur,
+Bertraus diaconus, comitante secum quodam clerico
+episcopi Arietini, cui nomen Crisulfus, indice loci,
+cum magna licet difficultate, vitae quoque non minimo
+<pb ed="PL" n="713B"/>
+periculo, transtulit</hi>. <hi>Hunc ex Hispania in Italiam 
+ deportatum firmiter asseruerunt. Cujus modum
+translationis postea, domno praesule Beneventum
+veniente, dum nurui imperatoriae a Graecia venienti
+obviam missus esset, plenius cognovimus. Juxta Capuam
+siquidem monasterium jam pene dirutum nomine
+sancti Vincentii reperimus, quod grandi
+et miro opere quondam a fratribus tribus nobilibus
+constructum, veterani qui ibi tunc pauci visebantur
+monachi dixerunt, et corpus sancti Vincentii
+postea a duobus monachis ex Hispania ibi clam deportatum,
+atque deinceps multis temporibus maxima
+veneratione habitum, donec a paganis eodem monasterio
+vastato, corpus sanctum inde sublatum et ad
+praedictam Cordunensem civitatem esse translatum.
+<pb ed="PL" n="713C"/>
+Tunc etiam episcopus Ariethinus non modicam
+portionem sanguinis beatissimi prothomartyris
+Stephani in vase cristallino optime auro gemmisque
+composito, et de sanguine Innocentum in alia pixide,
+et de capillis sancti Petri, breviculis per singula appositis,
+quamvis invitus et summo in discrimine apud
+imperatorem sui suarumque rerum positus, dedit; et
+quia redemptionis suae facultas eum angustabat, precatorem
+suum nostrum venerabilem praesulem per
+hoc et per corpus sancti Vincentii paravit, atque sic
+in gratiam imperatoris, eo interveniente, vix rediit.
+De hoc ipso beato martyre plures Italorum episcopi
+jam ante saepe temptaverant ut id adquirere possent
+in quibus Ambrosius Bergamensis, pro eo quod sedes
+<pb ed="PL" n="713D"/>
+episcopatus sui in honore sancti Vincentii esset, et
+ante breve tempus, cum quibus potuerat, diem quod
+eum excepturus esset statuerat. Set Domino ordinante,
+ut in crastinum ille condixerat, nocte praecedenti
+a nostris praeoccupatum, est. Hoc clerici de
+monte Romarici tulerunt.</hi> </p>
+<p>
+            <pb ed="PL" n="714A"/>De sanctis Proto et Jacinto. <hi>In Sabinis regione non
+procul ab urbe Roma miliario fere quadragesimo sancti martyres Protus et Jacintus erant reconditi
+aliquanto neglegentiori custodia. Hos abbas quidam
+de monasterio sanctae Mariae quod dicitur Farfara</hi>,
+ <hi>venerabili pontifici nostro, dum de causa
+sua eum apud imperatorem sibi fieri intercessorem
+rogaret, quia nullo tantum munere eum cognoverat
+delectari, partem primo obtulit: set postea mira instantia
+domni praesulis, quicquid inde reperire potuit,
+adjecit; ipse cum suis monachis dans super sancta
+evangelia sacramentum, vere ea ossa sanctorum Proti
+et Jacinti existere. Hoc post natale Domini, dum
+Roma reverteremur, in vicinio Hortae civitatis est actum.</hi> </p>
+<p>
+            <pb ed="PL" n="714B"/>De sanctis Digna et Emerita. <hi>Set Romae nobis
+tunc constitutis, munere domni papae Johannis
+pignera sanctarum Dignae et Emeritae, quarum corpora
+in porticu aecclesiae beati Marcelli martyris sunt
+recondita, quae est ante sanctos apostolos, simul et
+alias sigillatim repositas, cum propriis annotationibus,
+diversorum sanctorum reliquias accepit; in
+quibus et sandalium sancti Stephani. Haec omnia
+per Willardum monachum Mauri monasterii missa sunt.</hi> </p>
+<p>De sancto Vincentio episcopo. <hi>Alterum sanctum
+Vincentium episcopum ex monasterio quodam in comitatu
+Urbini a Ravenna miliario fere quinquagesimo
+juxta Petram pertusam</hi>, <hi>ab abbate rebus necessariis
+nimis attrito, quia aliud quod daret pro
+<pb ed="PL" n="714C"/>
+relevatione loci non habuerat, partem primo offerente,
+set Bertrao illuc misso, multaque arte strenue agente percepit. Hujus passionem descripsimus.
+Hic per Immonem comitem missus est.</hi> </p>
+<p>De sanctis Leontio et Carpoforo. <hi>Civitas Vincentia
+est non longe a Venetia, ad quam olim Langobardi,
+dum Italiam invaderent, primam urbium
+venisse dicuntur. In ea martyr Leontius monasterio
+celebri venerabatur. Hujus episcopus loci reliquias
+nostro reverentissimo praesuli, si pro causa sua imperatoriam
+interpellasset majestatem, repromisit.
+Mox misso illuc Rothardo diacono, cum episcopus
+nimium se fecisset difficilem in dando, praeter quod
+dumtaxat promiserat, tandem continua exigentis
+<pb ed="PL" n="714D"/>
+victus instantia, praeter pauca sibi pigner aretenta, reliquum
+corporis totum largitus est. Hunc et beatum
+Carpoforum Romae passos, ab eadem civitate non longa
+ante tempora translatos, incolae asseverabant; ubi
+et nobile quondam monasterium sancti Felicis visebatur,
+ubi et primo reconditi ferebantur. Set eo ab
+<pb ed="PL" n="715A"/>
+Ungris, qui pene locorum ipsorum vicini sunt, exusto,
+atque assidua incursione eorum reparationem prohibente,
+ad sedem episcopalem infra urbem sub altare
+depositi sunt</hi>. <hi>Unde et praefatus Rothardus diaconus
+sanctum quidem Leontium totum, sancti vero Carpofori
+reliquias non modicas ab ipso quo claudebantur
+sumpsit, altari effracto, sepulchro. Passionem eorum
+incendio deperisse dixerunt. Natalis eorum 13 Kal.
+Augusti celebratur. Teudo detulit eos.</hi> </p>
+<p>De sancta Lucia virgine et martyre. <hi>Magna et
+universalis aecclesiae celebritate memorabilis virgo et
+martyr Lucia Syracusana, quo ordine ad nostri religiosissimi 
+ praesulis avidissimam devotionem pervenerit,
+Wigericus presbyter noster, tunc cantoris nunc custodis
+beati Stephani officium gerens, qui ea sacra ossa
+<pb ed="PL" n="715B"/>
+manibus ab ipsa, qua non levi munimine artabatur,
+extulit urna, quem satis tutae fidei constat, quibit
+exponere. Ea in Corfinio</hi>, <hi>quae vetus olim civitas
+fuerat, nunc tota diruta, quiescebat. Ad quem locum
+eam de Sicilia fuisse translatam a Faroaldo quodam,
+duce Spoletino, vere nobis assertum est. Hanc
+psam Syracusanam esse, de qua responsoria et antiphonae
+generaliter cum missa ubique canuntur,
+ipse episcopus loci manu sua sancto evangelio apposita
+confirmavit.</hi> </p>
+<p>De craticula sancti Laurentii. <hi>Cum jam Roma,
+regiis nubciis ibi ingenti gloria peractis reditum
+in patriam disponeremus, ultimo beneficio eoque pluribus
+copiosiore venerabilem praesulem domnus papa
+de quatuor portionibus craticulae sancti Laurentii locupletissime
+<pb ed="PL" n="715C"/>
+cumulavit. Eas Wigericus cum Johanne
+monacho ab ipsa sacra crate extuderunt. Haec vero
+fuerunt capita virgarum, quae per transversum jacuerant
+costis exterioribus infixa. Nam virgae omnes,
+quae sex in ea fuerant, jam inde a diversis apostolicis
+a vetusto tempore quibusque regibus erant dono collatae,
+e quibus una, quae adhuc ante paucos annos
+supererat, magno imperatori Ottoni ab Octaviano
+concessa est. Hae dum extunderentur</hi>, <hi>costas
+proprius, intrinsecus capita, quae infra fortiter tenebantur,
+remanserant. Quae tamen, ferro apposito
+manu percusso, licet laborioso conamine, sunt discussa.</hi> </p>
+<p>Hanc quidem de translatione sanctorum a majoribus
+<pb ed="PL" n="715D"/>
+accepimus relationem. Cur vero sancti Fortunati
+Tudertinae urbis episcopi, de quo Gregorius
+in dialogo suo memorabilem indidit narrationem,
+necnon et Miniatis martyris, nullam fecerunt mentionem,
+non parvam animis nostris ingerunt commotionem.
+Et horum quippe corpora ab Italia ad nos
+ab eo translata, fide vera credimus. Miniatem
+vero cum Proto et Jacinto et Vincentio episcopo ad
+nos delatum, 6 Nonas Julii legimus. Fidentii etiam
+<pb ed="PL" n="716A"/>
+et Terentii reliquias cum Vincentio martyre et levita,
+Feliciano, Eutice, Elpidio, Asclepiotate et cathena
+sancti Petri, 18 Kal. Maii nobis ab eo missas, ipsa
+rei indicat veritas. Horum et passiones descripsit et
+diem passionis vel depositionis annotavit; Fortunati
+scilicet 3 Kal. Julii, Miniatis, 8 Kal. Novembris,
+illorum vero 5 Kalendas Octobris. Pignera
+quoque Quintiani presbyteri et martyris de Altro
+ Campaniae civitate, et Florentii martyris
+de Tile castro sedulus sanctorum amator
+transtulit, gesta tamen passionis non attulit, diem
+tantum passionis retulit; Quintiani 3 Nonas Julii,
+alterius 6 Kal. Novembris.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>17.</head>
+          <p>
+ <hi>De laude urbis Mettensis.</hi> Gratias tibi
+sancta et individua Trinitas, quae inaestimabiles pietatis
+<pb ed="PL" n="716B"/>
+tuae ubique terrarum diffundens divitias, incomparabiles
+huic urbi copiosissime praeparasti delitias.
+Singulae civitates gaudent singulariter de collatis sibi
+divinitus salutis suae provisoribus, et quorum gloriosis
+se meminerunt illustratos confessionibus,
+eorum piis se credunt adjuvandos intercessionibus.
+Aliquas etiam martyrum gloriosa victoria exornat,
+set vox sanguinis eorum ibi pro testimonio veritatis
+effusi adhuc de terra ad Deum clamat, vindictam
+expostulat, et divini responsi promissione suspensi,
+fratrum suorum impleri numerum expectat. Excepit
+et haec civitas missos ad se prophetas, sapientes et
+scribas, et cito cognoscens tempus suae visitationis,
+et avide amplexa lumen novi splendoris, depulit a
+se tenebras inveterati erroris; et cum nullus justus
+<pb ed="PL" n="716C"/>
+sanguis super eam venturus sit, quippe quae nullius
+sanguini aliquando se vel filios suos devoverit: gloriosos
+tamen martyres praesentes habet, quibus se
+vel filios suos commendet. Cum nullius, inquam,
+sanguis a generatione ista requiratur, sanctorum
+martyrum corpora vel reliquias se reverenter servare
+gloriatur. Idcirco sanctam Mettensem aecclesiam
+dixerim vere felicem, quae sortita a Deo fidei
+arrabonem, gaudet sibi per fideles dispensatores
+centuplicari spiritualis dotis suae quantitatem.
+Proinde laetare fausta Mediomatricorum civitas!
+Etiam atque etiam meditare, quid tali viro, Deodericum
+dico, debeas, cujus pio studio tot sanctorum,
+praeter indigenarum patrocinia, suscepisti reliquias,
+<pb ed="PL" n="716D"/>
+et praeter nativae ubertatis, qua singulariter affluis,
+copias; ab eo augmentata, caput extulisti inter urbes
+alias. Ipsa quoque nominis tui, id est Mediomatricis,
+ethimologia non dissidet a tuae felicitatis gratia.
+Sicut enim matrix puerum amplectitur et fovet in
+matris utero, sic tu sita in meditullio, circumpositas
+regiones sustentans, mercimonio nativo vel advecto,
+eas quodammodo foves sinu materno.
+Porro quod Mettis vocaris, vulgo fertur te dominatam
+<pb ed="PL" n="717A"/>
+a Romanorum duce Metio Suffecto. Unde quidam
+ ait:
+</p>
+          <l> <hi>Alter at in sceptris austrum Sigibertus agevat,</hi> </l>
+<l> <hi>Suffectus dederat nomen cui Metius urbe.</hi> </l>
+          <p>
+Tradunt alii hoc disticon repertum in effossis terra
+lapidibus sic insculptum:
+</p>
+          <l> <hi>Tempore quo Caesar sua Gallis intulit arma,</hi> </l>
+<l> <hi>Tunc Mediomatricam superavit Metius urbem.</hi> </l>
+          <p>
+Nec sine quodam praesagio tibi accidisse credas,
+quod praeter haec usitata vocabula te Dividunum tradit
+vocitatam antiquitas. Gallica enim lingua montem
+vocari dunum, studiosis non est incognitum. Quidam
+de neutericis interpretatus, cur Hedua urbs
+vocetur Augustidunum, inter caetera sic ait:
+</p>
+          <l> <hi>Celtica Roma dehinc voluit cepitque vocari,</hi> </l>
+<l>
+<pb ed="PL" n="717B"/> <hi>Augustidunum demum concepta vocari,</hi> </l>
+<l> <hi>Augusti montem quod transfert Celtica lingua.</hi> </l>
+          <p>
+Sicut ergo Augustidunum Augusti-mons, sicut Viridunum
+Virorum-dunum nominatum est, ita Dividunum
+quasi Divorum-dunum vocabulum aucupata
+es; non solum propter emeritam incolarum gratiam,
+quos hoc nomine dignabatur gentilium supersticio,
+set etiam quia, ut diximus, tot sanctorum
+hospes futura quodam praesagiebaris oraculo. Nec
+abhorret a rectitudine fidei, divorum nomine sanctos
+signari, cum multa scriptura et imprimis Deus
+deorum in evangelio protestetur, eos ad quos sermo
+Dei factus est Deos vocari.
+</p>
+          <p>Nos controversiam de nomine aliis relinquamus;
+verum quia saepe medium urbis iter terimus, ingrati
+<pb ed="PL" n="717C"/>
+esse poterimus, si eam insalutatam relinquimus,
+ideoque parumper in ejus libeat immorari laudibus.
+<l>Praecluis urbs salve, tellus praenobilis ave,</l>
+<l>Urbs populosa nimis, tellus praefertilis agris.</l> 
+<l>Mel et lac manans, cum vino panis habundans,</l>
+<l>Mercibus exundans, auro gemmisque redundans,</l>
+<l>Cedit Pactolus fulvus, praedulcis Hymetus,</l>
+<l>Et Latialis humus, Triquetra, vel Affrica tellus.</l> 
+<l>Si circumspiciam, nil non laudabile cernam.</l> 
+<l>Laudo minas muri quadris exaedificati,</l>
+<l>Non facilis solvi, non expugnabilis hosti.</l> 
+<l>Nam clivus murum, tutantur flumina clivum.</l> 
+<l>Tutum sic extra, munit vis aggeris intra;</l>
+<l>Qua natura labat, vires manus arsque ministrat.</l> 
+<l>
+<pb ed="PL" n="717D"/>Mensurans latum, stupeas succrescere longum.</l> 
+<l>Suspiciens turres, Babylonis suspicor arces.</l> 
+<l>Has aries, testudo, falarica, vinea, falces</l>
+<l>Numquam vel frustra quatient, nec edet mala flamma.</l> 
+<l>Cumque domos cerno, Romana palatia credo.</l> 
+<l>Cumque peto teatrum, puto Dedaleum laberinthum.</l> 
+<l>Sique situs formam spectes, quid pulchrius usquam?</l> 
+<l>
+<pb ed="PL" n="718A"/>Juxta naturam metata suam posituram,</l>
+<l>Pulcra placet visu, naturae pulchrior usu.</l> 
+<l>Colle sedens modico, gemino munita fluento;</l>
+<l>Flumina dant murmur, dant propugnacula robur.</l> 
+<l>Quatuor, ecce, plagas per quatuor aspice portas;</l>
+<l>Scilicet anatolem, disin, mesenbrian, arcton</l>
+<l>Qui videt aecclesias, coelestes aestimat aulas.</l> 
+<l>Cum peto primatem Stephani prothomartyris aedem,</l>
+<l>Et video clerum, videor mihi scandere coelum,</l>
+<l>Coelestesque choros modulari dulciter ymnos.</l> 
+<l>Et tibi, Salvator, nova moenia surgere grator</l>
+<l>Quae patriae columen, vitae spectabile culmen,</l>
+<l>Struxit Adelbero pius, omne suo decus aevo.</l> 
+<l>Virginis agnus, ovis, et sponsus virginitatis,</l>
+<l>Virgineos thalamos in trino nomine trinos</l>
+<l>
+<pb ed="PL" n="718B"/>Collocat in mediis hujus sibi moenibus urbis.</l> 
+<l>Mater virgo Dei fit sedula pronuba nati,</l>
+<l>Claviger aethereus fit et ipse Dei paranimphus,</l>
+<l>Virgineo sponsi thalamo dignata superni</l>
+<l>Virgo Glodesindis canit epithalamia regis,</l>
+<l>Agna minans agnas ad ovile salutis agendas.</l> 
+<l>Urbis praeterea magnae pomoeria longa</l>
+<l>Tutatur Felix, actis et nomine felix,</l>
+<l>Cum Clemente pio, Mettensi praesule primo.</l> 
+<l>Cum quibus alme vices partiris Symphoriane.</l> 
+<l>Johannes alis sublatus virginitatis,</l>
+<l>Arnulfum gremio sanctum complexus amico,</l>
+<l>Inter eos medius stat clarus ab urbe videri,</l>
+<l>Atque volans alto post se trahit agmen ab imo,</l>
+<l>Insula, Vincenti, tibi cessit munere Christi;</l>
+<l>
+<pb ed="PL" n="718C"/>Eminet alta tibi domus hic studio Deoderici.</l> 
+<l>Set nec Martini custodia defuit urbi</l>
+<l>Longius astantis, set de prope cuncta tuentis.</l> 
+<l>Dedecet hic breviter te dicere, Gorzia mater.</l> 
+<l>Miror aquae ductus sex milibus isse per arcus;</l>
+<l>Invisit matrem cum filia Gorzia Mettim;</l>
+<l>Non alti montes, non imae denique valles,</l>
+<l>Intercurrentis non impetus ipse Mosellae</l>
+<l>Praepediere viam; quid vidi operosius umquam?</l> 
+<l>Ars mittebat aquas, quas tu natura negabas,</l>
+<l>Donec sola vias rupit longaeva vetustas.</l> 
+<l>Laudem structurae retinent hodieque ruinae.</l> 
+<l>Plurima praetereo; quae sunt longinqua, relinquo.</l> 
+<l>Quis describat aquas? quis fontes, quisve salinas?</l> 
+<l>
+<pb ed="PL" n="718D"/>Num sileam Saliam? Moneor memorare Mosellam</l>
+<l>Fontibus a variis regionibus atque remotis</l>
+<l>Longos per tractus tibi currunt edere fructus,</l>
+<l>Amplexaeque tuos alterno littore muros,</l>
+<l>Et tandem junctis miscentes oscula labris,</l>
+<l>Dant decus et fructum, praestant munimen et usum.</l> 
+<l>Usus alit ventrem, species mentem, sonus aurem.</l> 
+<l>Quaenam tam suavem modulentur hydraulia vocem?</l> 
+<l>
+<pb ed="PL" n="719A"/>Circumter visum, quantum concedit orizon;</l>
+<l>Nil non jocundum, nil aspicies nisi gratum.</l> 
+<l>Quis quit mirari montem, qui pluribus urbi</l>
+<l>Imminet? Est oculis gratissimus, ubere pinguis;</l>
+<l>Hunc natura suo lactavit ab ubere pleno.</l> 
+<l>Montibus est raris naturae gratia talis.</l> 
+<l>Assurgunt omnes acclivi vertice montes.</l> 
+<l>Vite vides colles redimitos, mergite valles.</l> 
+<l>Prata virent, silvae frondescunt, fluctuat ager.</l> 
+<l>Pascua si quaeres, campos spatiare per omnes.</l> 
+<l>Quam varie recinunt volucres, examina ludunt;</l>
+<l>Coeli temperiem rarus sentit meliorem.</l> 
+<l>Quem non tantarum delectet gratia rerum?</l> 
+<l>Ipsos ruricolas pascit tam grata voluptas,</l>
+<l>Dumque fides ruris votis respondet avaris,</l>
+<l>
+<pb ed="PL" n="719B"/>Exosi requiem solantur amore laborem.</l> 
+<l>Vites iste putat, alter fodit, ille maritat,</l>
+<l>Umbrat et hic fontes, hic conserit arbore montes.</l> 
+<l>Deviat hic rivos, hic ditat semine campos;</l>
+<l>Hamis piscor ego, tu vimine, retibus ille.</l> 
+<l>Quisnam tantarum replicet spectacula rerum?</l> 
+<l>Esset ad haec mutus et Homerus, et alter Homerus.</l> 
+<l>Multae sunt urbes fortunae munere dites,</l>
+<l>Te pleno cornu naturae copia ditat.</l> 
+<l>Praeter fortunae merces, quas praestat abunde,</l>
+<l>Urbes vicinae tibi cedunt matris honore,</l>
+<l>Vangiones, Leuci, Virdunum, Leggia, Remi,</l>
+<l>Treveris et mater assurgere gaudet amanter;</l>
+<l>Te salvet semper regnans super omnia semper.</l>
+          </p>
+<pb ed="PL" n="719C"/>
+</div>
+<div type="textpart" n="17">
+          <head>18. </head>
+          <p>
+ <hi>De dedicatione duarum ararum.</hi> Fervente igitur
+studio coeptae fabricae et a longo postliminio
+sanctae memoriae praesule, Christo propitio, reduce,
+arae duae in eadem aecclesia sibi contiguae dedicatae
+sunt, praesentibus et cooperantibus reverentissimis
+Wigfrido Virdunensi, Gerhardo Tullensi pontificibus
+anno 972; haec quidem in magnae et toti
+orbi vulgatae martyris sanctae Luciae Syracusanae,
+illa autem in sanctorum aeque mundo pervagatorum
+Proti et Jacinti martyrum praesentia et honore. Quorum
+corpora sacrosancta vera, utut fides Christi est,
+et non alia, ope ipsorum augustorum et domni tunc
+temporis papae Johannis auctoritate in ipsis partibus
+Italiae adeptus, cum aliis pluribus sanctorum
+<pb ed="PL" n="719D"/>
+martyrum corporibus huc felici omine Domino transtulit
+auspicante. Et sunt ipsae dedicationis
+kalendae 8 Iduum Augusti, anno pontificatus ejus
+nono.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>19.</head>
+          <p>
+ <hi>De morte Everardi fratruelis sui.</hi> Set quia varia
+rerum mutatio non patitur esse diutinam laeticiam
+umbratilis prosperitatis, ei tam dedolenti non multo
+post renovatum est vulnus acerbi doloris. Erat
+nempe ei fratruelis, dulcedo sui animi et imago pietatis;
+<pb ed="PL" n="720A"/>
+Everardus erat nomen illi; quem ipso paterno
+affectu educandum ab ipsis susceperat cunabulis,
+ad propagandam spem suae posteritatis, ad dilatandam
+gloriam suae nobilitatis. Heu incerta spes futurorum!
+Heu male fida sors rerum humanarum!
+Vix de infantia in pueritiam repserat, vix avitam
+bonae indolis gratiam ostentare incipiebat, vix quantum
+instar in illo futurum esse apparebat, et ecce
+ceu primo vere tenelius flosculus subito venti turbine
+dilapsus, sic iste, o dolor! immatura morte
+mundo praereptus, non mediocrem luctum infudit
+omnibus. Cui patruus, ad miseri solatia luctus, exequias
+non tam funebres quam celebres edidit, et
+corpus cum honore decenti ad monasterium sancti
+Vincentii deferri fecit, et ante altare Christi virginis
+<pb ed="PL" n="720B"/>
+Luciae tumulavit. Utque pro innocentis vitae puritate
+perciperet aurea praemia perhennitatis, contulit
+eidem loco pro salute animae ejus calicem
+aureum maximi ponderis et mirifici operis, suam
+ipsiusque memoriam in eodem opere his intexens
+litterulis: <hi>Deodericus hujus divae aedis constructor ac
+curator</hi>, <hi>Everardi, vita juxta cari, pro anima.</hi> Et
+cujus nomen in albo vitae credebat aureis insertum
+ literis, hujus tumulo epitaphium superaddidit,
+aureis in hunc modum exaratum titulis:
+</p>
+          <p> <hi>Anno dominicae incarnationis 978 Deodericus humilis
+praesul</hi>, <hi>ab ipsis parietinis hujus loci constructor,
+pio studio Everardum fratruelem sibi, quoad
+vivere datum est unicum amorem, orthodoxis regiique
+<pb ed="PL" n="720C"/>
+sanguinis parentibus clarum, ipsosque egregia
+indole puerilis gratiae repromittentem, ac semet genti
+patriaeque suae in spem maximam ab ipsis cunis dulci
+affectu educatum, inmatura falce mortis vixdum decennem
+abscisum, luctu plebis patrumque inmodico
+carum pignus silici sub humana sorte</hi> 4 <hi>Non.
+Septembris mandavit.</hi> </p>
+<p>
+            <emph>ITEM EPITAPHIUM.</emph>
+<l> <hi>Non est dampnosa mors justi, set preciosa,</hi> </l>
+<l rend="indent"> <hi>Ante Dei faciem semper habendo diem.</hi> </l>
+<l> <hi>Ipse dies plenus, lucenti sole serenus,</hi> </l>
+<l rend="indent"> <hi>Est sine nocte dies et sine fine quies</hi> </l>
+<l> <hi>Hac requie laetus, lucisque levamine fretus,</hi> </l>
+<l rend="indent"> <hi>Evrardus maneat, cernere quo valeat</hi> </l>
+<l> <hi>Regem regnantem, regnantum regna regentem,</hi> </l>
+<l rend="indent">
+<pb ed="PL" n="720D"/> <hi>Christum, quem coluit, vivere dum potuit.</hi> </l>
+<l> <hi>Is puer insignis viventem flore decennis,</hi> </l>
+<l rend="indent"> <hi>Ornans mundicia quaeque sui studia,</hi> </l>
+<l> <hi>Transiit e mundo Septembris sole secundo.</hi> </l>
+<l rend="indent"> <hi>Lector dic tandem: Pace quiescat! amen.</hi> </l>
+          </p>
+<p>
+            <emph>ITEM EPITAPHIUM EJUSDEM COMITIS EVERARDI.</emph>
+<l> <hi>Clauditur hac tumba pridem sine felle columba,</hi> </l>
+<l rend="indent"> <hi>Infans Evrardus, nobilis atque pius,</hi> </l>
+<l> <hi>Sanguine magnifici generosus Deoderici</hi> </l>
+<l rend="indent">
+<pb ed="PL" n="721A"/> <hi>Praesulis, ex cujus fratre fuit genitus.</hi> </l>
+<l> <hi>Crastina Septembris lux his fuit ultima membris.</hi> </l>
+<l rend="indent"> <hi>Christe tuam requiem da sibi teque diem!</hi> </l>
+          </p>
+        </div>
+<div type="textpart" n="19">
+          <head>20.</head>
+          <p>
+ <hi>Deiterata immunitate aecclesiae sancti Vincentii.</hi> 
+Otto imperator sedatis cunctis motibus per Galliam,
+Italiam versus arripuit viam <note>( <hi>an.</hi> 980)</note>. Nec aberat
+a latere ipsius conscius omnium consiliorum et
+particeps omnium negotiorum, episcoporum honor,
+Deodericus episcopus, quem utriusque dignitatis reverentia
+majorem aut aequalem reddebat omnibus.
+Set nulla terrarum longinquitas eum tam longe disparabat,
+nulla viarum prolixitas adeo gravabat,
+nulla occupationum multiplicitas eum in tantum
+angebat, quin jugiter bene et honeste consummando
+coenobio sancti Vincentii animum suum praesentaret,
+<pb ed="PL" n="721B"/>
+et ut nulla alia cura acrior hac ipsum sollicitaret.
+Quapropter ei ad bonum semper intenta non
+sufficiebat, quod locum illum et omnia illi delegata
+auctoritate et benedictione Johannis papae olim firmiter
+et legaliter munierat, set adhuc obviam ire
+injusticiae pravorum, bona aliorum perperam usurpantium,
+omnimodis insistebat. Unde modo adductus
+loci et temporis oportunitate <note>( <hi>an.</hi> 981)</note>, illud
+ipsum privilegium olim scriptum et signatum a papa
+Johanne operae pretium duxit iterandum, Benedicti
+eo tempore apostolicas vices agentis auctoritate
+scriptum per manum Bonigonis notarii atque regionarii
+sanctae Romanae aecclesiae, in mense Aprili
+indictione octava.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>21.</head>
+          <p>
+ <hi>De roborata immunitate actorum ejus.</hi> Ita Domini
+<pb ed="PL" n="721C"/>
+servus fidelis et prudens ante et retro oculatus,
+ne aliquo tempore fascinatio nugacitatis obscuraret
+bona illius, praesago futurorum spiritu ducebatur,
+ut quamdiu vita et oportunitas patiebatur,
+apostolico et imperiali suffragio domesticos fidei tutaretur,
+ad quos maxime bonum pro remedio animae
+suae operabatur. Nec solam quaesivit immunitatem
+hujus loci, set et alia acta sua volens in perpetuum
+rata fieri, non distulit ea legali scripto confirmare,
+edicto imperiali corroborare et anuli ejus impressione
+consignare. Non pigeat igitur ipsam hinc inserere
+cartam, operum pontificis nostri et verborum nostrorum
+testem idoneam.
+</p>
+          <p>Decretum Ottonis secundi. <hi>In nomine sanctae
+<pb ed="PL" n="721D"/>
+et individuae Trinitatis Otto divina favente clementia
+imperator augustus. Omnium fidelium nostrorum,
+praesentium scilicet atque futurorum, pateat industriae,
+quomodo fidelis noster Deodericus Mettensis
+aecclesiae venerabilis episcopus a nostra celsitudine
+suppliciter petiit, ut monasterium sancti Vincentii
+foras muros civitatis suae, Metis vocatae</hi>, <hi>constructum,
+quod ipse cum licentia et consensu beatae memoriae
+<pb ed="PL" n="722A"/>
+genitoris nostri, Ottonis videlicet augustissimi
+imperatoris, primum aedificare coepit, et mercatum,
+quem nostro licitu in loco qui Spinal dicitur primus
+elevavit, imperiali nostrae praeceptionis donatione et
+potentia confirmaremus, et ut familiis ecclesiae sancti
+Stephani prothomartyris Christi, cui ipse praesidet,
+legem a praedecessoribus nostris, regibus scilicet et
+imperatoribus, illis concessam, auctoritate nostrae
+donationis noviter eis concederemus atque confortaremus.
+Cujus peticionem pro divino amore benigne
+suscipientes, praefatum monasterium in honore sancti
+Vincentii martyris consecratum sub nostrae tuitionis
+emunitatem suscepimus, et omnia illuc ab eo vel ab
+illis tradita, et adhuc ab aliquibus tradenda, regia
+et imperiali munificentia ac magnificentia confirmamus;
+<pb ed="PL" n="722B"/>
+et mercatus in praedicto loco elevatus ut deinceps
+absque hominum omnium controversia firmiter
+stet atque maneat, imperiali potestate praecipimus;
+familiarumque praefatae aecclesiae legem, quam praescriptus
+Deodericus episcopus eis concedendam a nobis
+petivit, imperiali dono et munimine illis dehinc
+tenendam concedimus atque confortamus</hi>. <hi>Et ut
+haec nostrae donationis concessio per futura temporum
+curricula a cunctis fidelibus firmior habeatur, hoc
+nostrae celsitudinis praeceptum inde conscriptum sigilli
+nostri impressione signare jussimus, manuque propria
+corroboravimus.</hi> </p>
+<p> <hi>Signum domni Ottonis invictissimi imperatoris augusti.</hi> <note>(L. M.)</note> <hi>Hildiboldus episcopus cancellarius vice
+Willigisi archicapellani recognovi. Data 12 Kalend.
+<pb ed="PL" n="722C"/>
+Julii, anno dominicae incarnationis 983, indictione
+11, anno regni invictissimi Ottonis</hi> 25 <hi>imperii
+autem 15. Actum Mantuae feliciter amen.</hi> </p>
+        </div>
+<div type="textpart" n="21">
+          <head>22.</head>
+          <p>
+ <hi>De bona consummatione operum domini Deoderici,
+et obitu ejus.</hi> Vir itaque Domini Deodericus,
+bonorum operum studiis adprime intentus et de talento
+sibi credito pervigili cura sollicitus, coram
+Domino suo multiplicata pietatis opera reportare
+studebat, et familiae sibi commissae cybum salutarem,
+ut fidelis servus, suppeditare procurabat.
+</p>
+          <l>Praesul enim factus conplevit praesulis actus,</l>
+<l rend="indent">Profuit ac ovibus, praefuit ipse quibus.</l>
+          <p> 
+Diligebat namque eos, quos in aecclesiasticis actionibus
+ferventes esse cernebat, et ut studium perseverandi
+<pb ed="PL" n="722D"/>
+non postponerent, fructificanti doctrina
+ammonebat. Neglegentiores autem, qui minus quam
+debebant evangelicae actioni inhaerebant, juxta praeceptum
+doctoris gentium arguebat, obsecrabat,
+increpabat, ac ne morsibus invisibilium luporum
+laederentur, muro spiritalis defensionis munire non
+desistebat. In hoc vero perfectio actuum ejus laudabilis
+extitit, quia, guod sagacitate et affluentia
+<pb ed="PL" n="723A"/>
+doctrinae edocuit, exemplis et honestate morum demonstravit.
+Egentibus et orphanis misericordiae viscera
+aperuit, tribulatis consolationis dulcedinem
+exibuit, hospitibus piae humanitatis beneficia non
+denegavit. Numquam eum ab jure ad injusticiam
+quisquam detraxit; set provincialium substantias
+aliquando privatis rapinis, aliquando publicis vectigalibus
+pessundari, non aliter, quam qui patiebantur,
+indoluit. Principibus veritatis verba non tacuit,
+pupillo et viduae justiciae censuram non
+abscondit. In corde illius humilitas, in ore perfecta
+sagacitas, in vultu morigerata hylaritas, in opere
+praecipua erat caritas. Portus et ara suis, totus incumbebat
+aecclesiasticis incrementis. Denique ut
+memoria ejus aeterna esset, et studium vitae ejus
+<pb ed="PL" n="723B"/>
+in domo Domini ut palma florescens, sicut cedrus
+de Lybano, multiplicaretur, aecclesiarum sedulus
+constructor extitit, et ut superioris stili narrat hystoria,
+temporalibus bonis et sanctorum reliquiis,
+sicut hodie est cernere, perornator earum indefessus
+enituit. O virum merito memorabilem, qui
+humanum favorem velut umbram pretereuntem
+floccipendens, postposuit amicitias filiorum hominum
+et sibi vendicavit gratiam supernorum civium!
+Revera cum inter aulicos et imperii consiliarios
+primus haberetur, et negotia regni sapientiae
+ac dispositioni ejus crederentur, nolebat tamen secularibus
+se inplicare negotiis sicut fecerat eatenus,
+ut posset Deo militare liberius; set solus habitans
+<pb ed="PL" n="723C"/>
+secum exercebatur et scobebat spiritum suum.
+Evomens ergo ab animo omnem curialis anxietatis
+nauseam, in qua multiplex molestia omnem aliquando
+excludit modestiam, in qua quisque potest
+illam volubilem fortunae inspicere rotam, totum se
+ab activa ad vitam transtulit contemplativam. Et
+monitus divina inspiratione, imminere sibi diem
+sui obitus, agebat pro omnibus vitae excessibus dignos
+poenitentiae fructus, festinans ascribi coelestis
+curiae dignitatibus. Ponebat siquidem ante oculos
+mentis id quod in exordio inthronizationis ejus descripsimus,
+litteram videlicet sui nominis inter nomina
+Mettensium pontificum argenteo colore coelitus
+praetitulatam, pro qua promiserat se tanta bona in
+episcopatu facturum, quod ipsa argentea littera,
+<pb ed="PL" n="723D"/>
+Deo favente, transformaretur in aurum. Nec fefellit
+eum animus. Nam bonae voluntati bonorum operum
+addens incrementum, memorabili justoque fine bonae
+vitae confirmavit initium.
+</p>
+          <l>Sic bonus athleta Domini super atria laeta</l>
+<l>Florens perfecte, dum curat vivere recte,</l>
+<l>Cursum complevit, post haec in pace quievit.</l>
+          <p> 
+Qui subtractus ab hac instabili vita <note>( <hi>an. 984, Sept.</hi> 
+7)</note>, et ut credimus susceptus in coelesti curia, quam
+carus fuerit civitati, inaestimabili moerore funeris potuit
+aestimari. Delatus ergo ad sancti Vincentii coenobium,
+<pb ed="PL" n="724A"/>
+scilicet ad praeclarum devotionis suae testimonium,
+sepultus est ibi cum honore, qualis decebat
+tanti nominis pontificem. Opus autem ipsum
+imperfectum reliquit, sumptus tamen et impensas
+ad ejus consummationem sufficienter delegare non
+praetermisit. Transiit autem anno Domini 983,
+indictione 11, epacta 15, concurrente 7, 7 Idus
+Septembris, 6 feria, anno 1 regni Ottonis tercii.
+Quo etiam mensis die recolebatur anniversarius depositionis
+matris ipsius Amalradae. Pater vero
+ipsius Everardus Kalendis Maii a seculo excessit.
+</p>
+          <p>
+            <emph>EPITAPHIUM.</emph>
+<l> <hi>Hic Deodericus, generoso sanguine natus</hi> </l>
+<l rend="indent"> <hi>Regum progenie, nomen habens celebre,</hi> </l>
+<l> <hi>Caesaris Ottonis tetigit quem linea carnis,</hi> </l>
+<l rend="indent"> <hi>
+<pb ed="PL" n="724B"/>Cujus consiliis jura dedit populis.</hi> </l>
+<l> <hi>Luxit enim mundo, ceu sydus lumine pleno,</hi> </l>
+<l rend="indent"> <hi>Actibus eximiis, moribus egregiis.</hi> </l>
+<l> <hi>Unde Mettensem meruit conscendere sedem,</hi> </l>
+<l rend="indent"> <hi>Quam rexit digno praesulis officio.</hi> </l>
+<l> <hi>Aulam hanc coelesti struxit pro munere regi,</hi> </l>
+<l rend="indent"> <hi>Rebus quam miris compsit et innumeris.</hi> </l>
+<l> <hi>Idibus ebdenis Septembris jam revolutis</hi> </l>
+<l rend="indent"> <hi>Decessus sorte, clauditur hac silice.</hi> </l>
+          </p>
+        </div>
+<div type="textpart" n="22">
+          <head>23.</head>
+          <p>
+ <hi>De dedicatione ecclesiae sancti Vincentii.</hi> 
+Jam vero quia de vita excellentissimi praesulis relationem
+explevimus, operam dare curamus ut
+diem dedicationis ecclesiae sancti Vincentii ante
+posterum oculos relinquamus. Post decessum denique
+<pb ed="PL" n="724C"/>
+ipsius pontificis, per successiones plurimorum
+abbatum eidem loco praesidentium, opus, quod
+remanserat imperfectum, tandem tempore domni
+Heriberti venerabilis vitae abbatis est consummatum
+<note>( <hi>an.</hi> 1030)</note>. Qui inter caetera quae studiose et religiose
+effecit, aecclesiam ipsam a domno Deoderico
+juniore dedicari constituit. Quam liberali omnium
+rerum apparatu, quam pio devotionis affectu, quam
+frequenti omnium concursu, quanto studio celebrata
+sit hujus dedicationis laeticia, adhuc quasi recenti
+eorum qui interfuerunt haeret in memoria. Consecratum
+est igitur primum et principale altare in honore
+sancti Vincentii martyris et levitae; secundum
+in honore sancti Benedicti abbatis, Fortunati et Elpidii
+episcoporum et confessorum, Gregorii papae et
+<pb ed="PL" n="724D"/>
+confessoris; tercium in honore gloriosissimae et victoriosissimae
+crucis domini nostri Jesu Christi, et
+Johannis baptistae, Quintiani presbyteri et martyris,
+Remigii episcopi et confessoris. Celebrata est haec
+dedicatio 2 Idus Maii, anno millesimo trigesimo dominicae
+incarnationis, indictione 13, epacta 14, anno
+7 imperii Conradi, pontificatus vero domni Deoderici
+junioris 25. Porro altare sancti Petri, ut traditum
+est nobis a majoribus, dedicatum est ab Egberto archiepiscopo
+Treverensi in honore ejusdem sancti
+Petri apostoli, et Feliciani episcopi et martyris 3
+<pb ed="PL" n="725A"/>
+Non Februarii. Haec de dedicatione ista dixisse sufficiant;
+verum fidelis lector finem lectionis hac
+prece concludat, ut dominus Deus istum locum visitet
+et benedicat, fratres in eo commorantes ab
+<pb ed="PL" n="726A"/>
+omni malo defendat, ac preces omnium fidelium
+semper exaudiat, qui per secula cuncta vivit et regnat.
+Amen.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="7">
+        <head>RHYTHMI IN HONOREM DEODERICI EPISCOPI</head>
+
+<pb ed="PL" n="725"/>
+<p>
+          <l>
+<pb ed="PL" n="725Asq"/>Deodericus sanguine, moribus</l>
+<l>Claris profecto clarior omnibus,</l>
+<l rend="indent">A rege clarebat secundus,</l>
+<l rend="indent(1)">Vix alicui sub eo secundus.</l>
+        </p>
+<p>
+          <l>Hic consobrinus caesaris inclity</l>
+<l>Haerebat illi militiae et domi,</l>
+<l rend="indent">Regni ferens partes secundas,</l>
+<l rend="indent(1)">Caesaris alleviansque curas.</l>
+        </p>
+<p>
+          <l>Regni per illum cuncta negotia,</l>
+<l>Et jura stabant ecclesiastica.</l> 
+<l rend="indent">Miles, senatus, regis aula</l>
+<l rend="indent(1)">Suspiciebat ad ejus ora.</l>
+        </p>
+<p>
+          <l>Rex Ottho clavo dum moderaminis</l>
+<l>Res fluctuantes Italiae nimis</l>
+<l rend="indent">
+<pb ed="PL" n="725B"/>Per jura tranquillare pacis</l>
+<l rend="indent(1)">Temptat ubique, malis remotis,</l>
+        </p>
+<p>
+          <l>Et hic erat, hic multus et intimus,</l>
+<l>Ad os, ad aures, cor quoque caesaris;</l>
+<l rend="indent">
+<pb ed="PL" n="726Asq"/>Per hunc placebat qui placebat;</l>
+<l rend="indent(1)">Hoc sine vix aliquis valebat.</l>
+        </p>
+<p>
+          <l>Hac praeminentem magnificentia,</l>
+<l>Omnes honorant munificentia,</l>
+<l rend="indent">Facti per illum gratiosi,</l>
+<l rend="indent(1)">Ut sua vota queant mereri.</l>
+        </p>
+<p>
+          <l>Qui non avare sed cupidus pie</l>
+<l>Hoc exigebat quod foret utile,</l>
+<l rend="indent">Notaque culpae quod careret,</l>
+<l rend="indent(1)">Quod sibi spem veniae pararet.</l>
+        </p>
+<p>
+          <l>Nam vestra sancti corpora martyres</l>
+<l>Quaerebat hujus sancta viri fides,</l>
+<l rend="indent">Translata qualicumque cura,</l>
+<l rend="indent(1)">Ut reverenter haberet illa.</l>
+        </p>
+<p>
+          <pb ed="PL" n="726B"/>
+<l>Gaudebat hoc urbs Metis episcopo,</l>
+<l>Fidens in ejus praesidio duplo,</l>
+<l rend="indent">Pollens per ejus sanctitatem,</l>
+<l rend="indent(1)">Tutaque per generositatem.</l> 
+</p>
+</div>
+</div></body></text></TEI>

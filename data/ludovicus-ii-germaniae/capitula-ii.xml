@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Capitula II</title>
+      <author><persName>Ludovicus II Germaniae</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Ludovicus II Germaniae</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="761A" to="762A"/>
+        <idno type="mlat-text">9718</idno>
+        <idno type="mlat-source">LuIiGe.CapIi</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1743/4689/9718"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Capitula II</head>
+<p>
+          <pb ed="PL" n="761A"/>De judicio autem judicis ideo tam frequenter
+rememoramus, quia omnino consuetudinem judicandi
+injuste judicibus auferre volumus. Sed tantum
+secundum scripturam judicent, ut nullatenus audeant
+secundum arbitrium suum judicare; sed discant
+<pb ed="PL" n="762A"/>
+pleniter legem scriptam. De quo autem non est scripta,
+hoc nostro consilio offeratur.</p>
+<div type="textpart" n="1">
+          <head>2.</head>
+          <p>
+ De conjunctionibus quae secundum canones
+aut aedictum copulatae esse non possunt, placuit nobis
+ut separentur ab invicem.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

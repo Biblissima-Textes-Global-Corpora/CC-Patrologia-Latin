@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Annales Augienses brevissimi</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">142</biblScope>
+        <biblScope unit="column" from="1213B" to="1214B"/>
+        <idno type="mlat-text">9916</idno>
+        <idno type="mlat-source">AucInc.AnAuBr</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/4884/9916"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p>Proponimus eos ex codice bibliothecae Carlsruhanae olim Augiensi n. 167, fol. 14, 15, ubi in margine
+cyclorum Dionysii, qui ab a. 532-1063 porriguntur, manu saeculi IX Scotica scripti sunt. Parvum
+eorum pretium jam agnovit V. cl. Franciscus Mone, primus eorum editor in <hi>Anzeiger für Kunde der
+teutschen Vorzeit</hi> IV, 16, 17; nam ante a. 814 vix una notitia anno suo vero ascripta est. Ut tamen antiquarum
+hujusmodi notitiarum, quantum fieri potest, nihil in opere nostro desideretur, has pariter ac
+notitias codicis Augiensis n. 254, fol. 1, a V. cl. Molter, bibliothecae Carlsruhanae praefecto, iterum
+benignissime exscriptas, hoc loco sistimus.
+<list>
+<item>
+<pb ed="PL" n="1213B"/>Ab initio mundi usque ad nativitatem Christi
+anni 5199. Ab adam usque ad passionem Christi
+anni 5227.</item>
+<item>541. Tiberius annis 23.</item>
+<item>550. Primus Dionisii circulus a Justino principis
+anno 6, qui regnavit annis 25.</item>
+<item>De hoc pariter Victor Capuanus scripsit.</item>
+<item>688. Pipinus primus regnare coepit.</item>
+<item>712. Pipinus moritur.</item>
+<item>717. Leo imperator factus est.</item>
+<item>726. Karolus, filius Pipini, regnum coepit.</item>
+<item>730. Karolus pugnavit contra Saracenos in Pictavis.</item>
+            </list>
+
+<pb ed="PL" n="1214B"/>
+<list>
+<item>739. Karlus moritur Idibus Octobris.</item>
+<item>741. Karlomannus et Pipinus regnum coeperunt.</item>
+<item>746. Karlomannus Romam perrexit.</item>
+<item>Pipinus rex benedictionem regalem accepit.</item>
+<item>750. Leo imperator defecit. Constantinus filius
+ejus regnare coepit.</item>
+<item>766. Pipinus moritur.</item>
+<item>767. Karolus et Karolomannus eriguntur in regnum.</item>
+<item>769. Karolomannus moritur.</item>
+<item>771. Karolus in Italiam perrexit.</item>
+<item>800. 6000 ab initio mundi.</item>
+<item>814. Karolus imperator obiit.</item>
+<item>817. Aed rex Hiberniae moritur.</item>
+            </list>
+</p>
+</div>
+      </div></body></text></TEI>

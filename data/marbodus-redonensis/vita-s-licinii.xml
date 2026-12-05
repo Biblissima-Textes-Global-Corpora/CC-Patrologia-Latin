@@ -1,0 +1,759 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita S. Licinii</title>
+      <author><persName>Marbodus Redonensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Marbodus Redonensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">171</biblScope>
+        <biblScope unit="column" from="1493B" to="1504C"/>
+        <idno type="mlat-text">10965</idno>
+        <idno type="mlat-source">MarRed.ViSLi2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2206/5926/10965"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart3" delim="."/></citeStructure></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>PROLOGUS AUCTORIS.</head>
+
+<pb ed="PL" n="1493B"/>
+<div type="textpart" n="1">
+          <head>1.</head>
+          <p>
+ Vitam et actus beati Licinii episcopi et confessoris
+explicare cupientes, Dominum Deum, a quo omnis
+sapientia est, voluimus invocare; ut eodem sancto intercedente,
+ostium nobis sermonis aperiat, quatenus
+et vera, et non superfluat, et auditoribus profutura
+dicamus. Quod ita demum fieri posse putamus, si
+nihil gestorum praetermittentes, sicut ea ex priori
+editione collegimus, diversas adjectiones et replicationes,
+quae vel prolongationis vel ostentationis notam
+habent, magisque lectori taedium, quam lectioni
+ornatum afferunt, ex toto recidamus. Haec enim vel
+maxime causa exstitit, quae fratres nostros ad injungedum
+nobis praesens opus impelleret, quoniam
+<pb ed="PL" n="1494B"/>
+in priori opere superfluae orationis importuna loquacitas
+minuere videbatur materiae dignitatem. Significat
+enim quodammodo dicendorum defectum, frequens
+circa idem verborum revolutio. Neque vero
+nos aut animi levitate, aut vanitate aliqua ducti
+sumus, ut quasi alieni operis correctores, studii nostri
+ostentatione vellemus vulgares rumusculos aucupari, <emph>1419 1420</emph> 
+ sed aeternae potius mercedis intuitu,
+probabiliumque personarum precibus victi sumus,
+ut majorem viribus non recusaremus laborem. Non
+enim de nobis, sed de auxilio divino praesumimus.
+Referemus ergo, quantum poterimus, sub ope Christi,
+quae dicenda sunt, salva rerum fide, ad praedicti
+sancti laudem, et gloriam Dei-non solum nostram,
+<pb ed="PL" n="1495A"/>
+sed et omnium legentium utilitatem consequi cupientes.
+Magnum enim studii sui fructum capit, qui
+ea scribens, quibus aedificentur legentes, multorum
+profectibus famulatur. Dabimus igitur operam oratione
+uti mediocri et temperata, quatenus nec
+gravitas obscuritatem, nec humilitas utilitatem, nec
+taedium prolixitas operetur. Lectoris autem partes
+erunt, attente et fideliter haec accipere; ne sibi,
+quod ad salutem comparatum est, in perniciem
+vertat, dum negligit. Sed jam narrationis initium
+faciamus.
+</p>
+        </div>
+
+<div type="textpart" n="2">
+          <head>CAPUT PRIMUM. <hi>Sancti Licinii studia, officia palatina, sanctioris vitae professio.</hi> </head>
+<div type="textpart" n="1">
+            <head>2.</head>
+            <p>
+ Igitur Licinius clarissimo genere ortus (reges
+<pb ed="PL" n="1495B"/>
+enim Francorum in suis majoribus numeravit), bonis
+omnibus animae et corporis a natura ditatus, felicitatem
+suam virtutis studio cumulavit. Cujus jam
+inde a pueritia talis exstitit conversatio, ut in eo
+futurae cujusdam perfectionis, et inusitati exempli
+species praeluceret. Nam praeter exterioris formae
+bonitatem, et vultus modestiam, qua spectantium
+mentes occulto quodam munere permulcebat; illud
+in puero cernebatur egregium quod ea vitia, quae
+novellae aetati videntur ingenita, et quasi jure naturae
+omnibus dominantur, jam tunc Dei gratia praeventus
+aspernabatur. Neque enim vel ad ludendum
+nimius, vel ad edendum importunus, vel ad loquendum
+garrulus erat. Non iram temere colligebat, nec
+inter coaevos superbula violentia grassabatur; non
+<pb ed="PL" n="1495C"/>
+animi levitate, ut est puerilis mobilitas, ad diversa
+protinus raptabatur, ut cupide quid incoeptum repente
+contemneret. Prorsus in puero virilis constantiae
+plurima videbantur.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>3.</head>
+            <p>
+ Cum ergo post prima elementa, sicut liberi nobilium
+solent, in disciplinam litterariam datus esset,
+ibi vero generosae naturae benignitas et ingenium
+capax enituit. Audita a magistris facile capiebat et
+retinebat memoria. Nec ejus attentionem, sicut plerumque
+solet, timor verberum extorquebat, sed
+amor scientiae accendebat. Doctoribus reverentiam,
+paedagogis obedientiam, condiscipulis benevolentiam,
+omnibus humilitatem noverat exhibere. Nec aliena
+tarditate offensus, nec de suo est acumine gloriatus.
+<pb ed="PL" n="1495D"/>
+Non operum tantum, sed et verborum turpitudinem
+sic horrebat, ut eam nec in aliis irreprehensam
+pateretur. Jam plane puer censorius a contubernalibus
+timebatur, si quid auderent illicitum. Aemulorum
+inimicitias tolerabat aequanimiter, finiebat
+velociter. Iram patientia, superbiam humilitate vincebat;
+detractionibus sociorum nec aurem nec linguam
+adhibuit; contumelias in se jactatas dissimulavit,
+in alios mitigavit. Prorsus in professione discipuli
+morum magister factus erat.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>4.</head>
+            <p>
+ Decursis ergo in hoc studio pueritiae annis,
+cum sibi ad magistrorum scientiam in sacris et saecularibus
+litteris propria industria non modicum
+adjecisset, ad imperium patris, qui primum post
+regem in palatio locum tenebat, compulsus est philosophiae
+<pb ed="PL" n="1496A"/>
+renuntiare, et ab otio ad negotia, a studio
+ad militiam, a scholasticis ad palatina munera translatus
+est. Quem rex Clotarius, cum propter sanguinis
+propinquitatem, tum propter egregiae formae
+dignitatem ac morum elegantiam quae in adolescente
+eminebant, libens suscepit, brevique post tempore
+cingulo militiae honoratum, inter amicos habere
+coepit, dignum plane cognitum, cum quo de magnis
+rebus, et regni administratione tractaret. Non enim
+illi deerat, vel ad consulendum prudentia, vel ad tegendum
+fides, vel strenuitas ad exsequendum. Nec
+expedita facundia carebat, nec amore justitiae:
+unde et actioni causarum et jurisdictioni perutilis
+videbatur.</p>
+          </div>
+<div type="textpart" n="4">
+            <head>5.</head>
+            <p>
+ Praeterea perpetuae castitatis custos et cultor,
+<pb ed="PL" n="1496B"/>
+de sua familiaritate regis apud omnes judicium decorabat.
+Erga commilitones suos ita se gessit, ut
+singulorum gratiam aliquo studeret obsequio demereri.
+Omnibus affabilem se praebebat; omnium
+necessitatibus, si ope non posset, occurrebat <emph>1421</emph> 
+consilio; in omnium contristabatur adversis; in suis
+lucris omnium prospera numerabat. Apud regem
+proderat quibus posset, poterat autem omnibus quibus
+vellet. Sic nullus relinquebatur, ad quem non
+ejus aliquod beneficium perveniret. Praedicabat
+facta fortia singulorum, cum de ipsius virtute
+praeter ipsum nullus sileret. Prorsus in aulae satellitio
+procuratoris partibus fungebatur. Unde factum
+est, ut a rege, flagitantibus cunctis, tribunus militum
+crearetur, qui nunc more nostro comes Stabuli
+<pb ed="PL" n="1496C"/>
+nuncupatur. Quod officium sic transegit, ut ampliori
+dignissimus haberetur. Animus tamen ejus inter
+haec semper vigilabat ad Deum, cui sine intermissione
+puras fundebat preces, ut se de praesenti saeculo
+nequam incorruptum eriperet. Sacrae lectioni quoties
+posset operam dabat; cujus assiduitate desiderium
+suum ad superna magis accenderet. Juventutis ardorem
+crebris jejuniis non tam exstinguebat quam
+anticipabat, ne per luxum et licentiam humanus
+animus posset insolescere. In pauperes et afflictos
+usque adeo misericordiae visceribus abundabat, ut
+nullum in his juvandis loci per temporis praetermitteret
+occasionem. Plane in milite monachum, in
+activo contemplativum gerebat, utrumque sic implebat
+<pb ed="PL" n="1496D"/>
+ut alterum, et a neutro ad alterum tardabatur.</p>
+          </div>
+<div type="textpart" n="5">
+            <head>6.</head>
+            <p>
+ Interea succedentibus sibi prosperis, cum et
+patria bona jam ad eum jure haereditario devenissent,
+et ex regali munificentia amplissimis polleret
+honoribus (nam et comes Andegavensium factus
+erat), cogentibus amicis et ipso rege, de clarissima
+familia sibi virginem desponsavit, contra animi sui
+votum, quo caelibem vitam ducere, et abdicatis honoribus
+jamdudum Deo vacare decreverat. Quam
+cum traducere jam pararet (mirum dictu!) in solemni
+conventu lepra percussam deprehendit. Sic a
+nuptiarum necessitate, quam sibi amicorum consilia
+importabant, optato infortunio solutus est.</p>
+          </div>
+<div type="textpart" n="6">
+            <head>7.</head>
+            <p>
+ Neque vero ruborem suum, festinato alio matrimonio
+<pb ed="PL" n="1497A"/>
+studuit abolere; sed potius Dei providentiam
+votis suis concordare intelligens, vertit casum
+in occasionem, ne tentare iterum cogeretur, quod
+prius tentatum secus cessisset. Itaque, confirmato
+animo, ne quod olim volvebat ultra differret, petita
+protinus missione, cingulum militiae deposuit, et caducis
+renuntiavit honoribus, totumque se in Dei servitium
+tradens, tonsuram clericalem cum professione
+suscepit. O quantum <emph>1422</emph> gaudium de se fratribus
+dedit, quibus Dei laudibus ora omnium adimplevit!
+Quam multorum corda in compunctionem oculos
+laxavit in lacrymas, cum viderent illam nobilissimae
+stirpis indolem fascibus et divitiis sublimatam, forma
+praecipuam, gloria perpollentem, contemptis omnibus,
+Christi jugo generosas inclinare cervices, et
+<pb ed="PL" n="1497B"/>
+de divite pauperem, de potente infirmum, servum
+de domino spontanea commutatione fieri! Rarum
+hoc quidem et magnis laudibus prosequendum, ea,
+cum adsint, sine difficultate contemnere, quorum
+spem solam vix ullus etiam inter adversa dimittit.
+Sed Dei servus futuram gloriam cogitabat, cujus
+pulchritudini comparatum terrenum omne sordescit.
+Bonum ei erat Deo adhaerere, et non in incerto divitiarum,
+sed in Domino Deo spem suam ponere.</p>
+          </div>
+<div type="textpart" n="7">
+            <head>8.</head>
+            <p>
+ Jam vero in clericatu quantum promoverit,
+ex antecedentibus possumus aestimare. Totam industriam,
+quam saeculi functionibus prius impenderat,
+ad animae suae et fratrum, cum quibus vivebat, utilitatem
+convertit; et qui ad utrumque divisa intentione
+suffecerat, collectis viribus maxime suffecit ad
+<pb ed="PL" n="1497C"/>
+alterum. Nunquam illum alti sanguinis gloria titillavit,
+quominus vilissimorum obsequiis subderetur;
+nec ejus eruditio indoctorum aliquando simplicitatem
+irrisit, jejunans aliorum prandiis non detraxit,
+dormientes excubans non despexit, dissidentes revocare
+festinavit ad pacem, indisciplinatos ad ordinem;
+bona sibi omnium ad imitationem, mala vero
+proposuit ad cautelam. Et cum ab omnibus amaretur
+ut pater, omnes venerabatur ut dominos.
+</p>
+          </div>
+        </div>
+
+<div type="textpart" n="3">
+          <head>CAPUT II. <hi>Sancti Licinii functiones episcopales.</hi> </head>
+<div type="textpart" n="1">
+            <head>9.</head>
+            <p>
+ Secundum Christi praeceptum, ad Ecclesiae
+convivium invitatus, in novissimo loco recubuerat.
+Cum ergo jam tempus esset ut ei a Domino diceretur:
+<pb ed="PL" n="1497D"/>
+ « Amice, ascende superius <note>(Luc. XIV, 10)</note>, » 
+dictum est et Andegavensis sedis episcopo, pulsante
+corpus aegritudine:  « Da huic locum <note>(ibid., 9)</note>. » 
+Defuncto igitur Audoino, qui prius Andegavensem
+Ecclesiam regere videbatur, cum jam sancti
+viri longe lateque percrebuisset opinio, utriusque
+ordinis acclamatione, cum promptissimo regis assensu,
+petitur, rapitur, ordinatur; et qui in domo
+Dei abjectus esse elegerat, invitus et lacrymans <emph>1423</emph> 
+ praeesse compellitur. Dignissime plane, ut
+bona quae diu per otium in se convexerat, tandem
+per dispensationem in multorum utilitatem refunderet.
+<pb ed="PL" n="1498A"/>
+</p>
+          </div>
+<div type="textpart" n="2">
+            <head>10. </head>
+            <p>
+Suscepto ergo regimine, non tam sibi honorem
+quam onus judicans accrevisse, quasi nihil
+hactenus promovisset quod consummaverat, tunc
+incoepit, et qui sanctitate vitae jamdudum caeteros
+cunctos praeibat, quod solum restabat, vincere seipsum
+instituit. Sed cui nulla probaretur deesse virtutum,
+quo cresceret non habebat, nisi quod numero
+non poterat, adderet quantitati. Extendit ergo vigilias,
+ampliavit orationes, protraxit jejunia, trivit
+carnem cilicio, corpus frigore cruciavit; et qui de
+se quod lueret non habebat, exemplo Christi, commissorum
+sibi peccata in se transtulit et languores.
+Eleemosynarum largitionem sic profudit, ut de remotis
+quoque provinciis ad eum fama exciti greges
+pauperum properarent: quippe qui nullam praetermitteret
+<pb ed="PL" n="1498B"/>
+munificentiae portionem. Operiebat nudos,
+famelicos reficiebat, procurabat languidis medicinam,
+mortuis sepulturam; peregrinis dabat hospitium,
+moestis impendebat solatium, captivis redemptionem,
+pupillis tuitionem, viduis patrocinium exhibebat;
+abluebat manibus pauperum pedes, flebat
+oculis, ore osculabatur, capillis tergebat. Postremo,
+tot exercebat misericordias, quot patitur humana
+vita miserias. Nec solum in pauperes, sed in omnes
+quoque ordines, in quosdam etiam episcopos sese
+liberalitas ejus extendit.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>11.</head>
+            <p>
+ Nec minus interea suscepto fungebatur officio,
+singulis quibusque diebus sacramentorum mysteria
+celebrans, et publice praedicans verbum Dei,
+<pb ed="PL" n="1498C"/>
+intentans peccatoribus terrores poenarum, proponens
+gementibus gaudia praemiorum. Misericordiam
+et judicium cantabat tibi, Domine, judicium in rebelles,
+in supplices misericordiam. Tanta in labiis
+ejus gratia diffusa erat, ut quae dicebat nemini displicerent.
+Notabat latenter vitia singulorum, culpam
+corripiens, non personam; et cum in ejus dictis
+se quisque recognosceret, nihil in se injuriose
+dictum poterat recognoscere. Neque vero aliquando
+illum in docendo materia destituebat, cum vita sua
+pro libro uteretur. Quoties illi quaerendum erat
+quid diceret, in promptu sibi erat meminisse quid
+faceret.</p>
+          </div>
+<div type="textpart" n="4">
+            <head>12.</head>
+            <p>
+ Quantum ad districtionem, culpas persequebatur,
+naturae parcebat: vitia odiens, homines diligebat.
+<pb ed="PL" n="1498D"/>
+Arguebat in justitia delinquentes, suscipiebat
+in mansuetudine poenitentes, sic zelum indulgentia,
+et zelo indulgentiam temperabat, ut nec ista
+corrumperet, nec illa vulneraret. <emph>1424</emph> In synodali
+tractatu de misericordia plurimum disputabat,
+et in reorum defensionem, quantum ratio pateretur,
+mentem exercebat et linguam, sacerdotes accusatos
+maxime tuebatur. In personarum acceptionibus
+non honores attendebat, sed mores; ut tanto cuique
+plus deferret, quanto plus quemque Deum diligere
+perspexisset. Circuibat ecclesias; monasteria visitabat;
+quocunque se verteret, spiritalis laetitia nascebatur;
+animas verbo, corpora cibo reficiebat;
+<pb ed="PL" n="1499A"/>
+circumquaque vitiis exstirpatis inserebat virtutes,
+et expulsis languoribus sanitates restituebat. Imo
+vultu et eodem animo fortunam utramque spectavit,
+ut nec prospera extolleretur, nec frangeretur adversa.
+In habitu et incessu mediocritatem servavit,
+in famulorum numero necessitatem, in qualitate honestatem
+quaesivit. Prorsus sic publica ministravit,
+quasi privata contemneret; sic privata curavit,
+quasi publica non curaret; nec, sicut plerique solent,
+a fulgore ad fumum recidit, sed a splendore ad
+splendorem, a minori virtute transiit ad majorem.</p>
+          </div>
+<div type="textpart" n="5">
+            <head>13.</head>
+            <p>
+ Jam totam Galliam splendor ejus irradiaverat,
+et ad solam ejus famam non pauci nobilium, spretis
+divitiis, Christum pauperes sequebantur. Unde aestimandum
+est quantum praesens Domino lucraretur,
+<pb ed="PL" n="1499B"/>
+qui et ubi non erat plurimos convertebat. Jam regis
+Francorum et optimatum spes opesque de ipsius
+potissimum auctoritate pendebant; jam et ipsis
+episcopis magnus quidam et mirabilis habebatur.
+Omnes ad eum, velut ad fontem sitientes, in suis
+necessitatibus recurrebant. Omnes ex eo quod quisque
+cuperet hauriebant. Jam plane omnibus quidam
+humanus angelus, vel potius homo angelicus
+videbatur. Nam praeter incomparabilem sanctitatem,
+qua mensuram hominis excedebat, tanta miraculorum
+potentia coruscabat, ut ei apostolicam inesse
+gratiam nullus ambigeret. De miraculis aliqua recensebimus,
+ex quibus caetera fides lectoris poterit
+aestimare. Nam et ex paucis multa, et majora ex
+minoribus, et ex manifestis occulta colligi solent.
+</p>
+          </div>
+        </div>
+
+<div type="textpart" n="4">
+          <head>CAPUT III. <hi>Sancti Licinii aedificia, quietis studium, miracula.</hi> </head>
+<div type="textpart" n="1">
+            <head>14.</head>
+            <p>
+ Cum in solemni jejunio frequens populus ad
+<pb ed="PL" n="1499C"/>ecclesiam convenisset, quo, scilicet secundum pastoris
+sui institutum, devotissime recurrebat, ecce
+mulier, quae a daemonio tenebatur, cum vocibus <emph>1425</emph> 
+ furibundis et gestu vesano coetum irrupit,
+coepitque per ecclesiam discurrendo mimos theatricos
+exercere, et verbis erraticis, qualia proferre
+solent ebrii, risum populi commovere. Intellexit vir
+sanctus conatum diaboli, cujus studium est semper,
+quantum potest, Dei servitium impedire. Imperato
+ergo silentio, cum populum de instanti materia pro
+tempore breviter monuisset, daemoniacam illam sibi
+<pb ed="PL" n="1499D"/>
+jussit adduci; et fusa super eam oratione, spectante
+populo, et rei exitum suspensis mentibus exspectante,
+virtute crucis et sacris adjurationibus statim
+expulit inimicum. Recepta mente, femina grates
+egit, et publica oris sui confessione, grande apud
+omnes miraculum ampliavit. Nam se testata est
+septem prius habuisse daemonia. Neminem ibi laudes
+Dei crediderim siluisse, nullum tacuisse putaverim
+merita sacerdotis. Vere enim forma capitis relucet
+in membro, et simul virtutis imagine magistrum
+discipulus repraesentat. De Maria Christus septem
+ejecit daemonia; de hac femina totidem, Christo
+praestante, Licinius. Quamvis etenim non possit servus
+Domino comparari, in hoc tamen miraculo qualitas
+<pb ed="PL" n="1500A"/>
+qualitati, sexus sexui, et numerus numero respondet.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>15.</head>
+            <p>
+ Rursum dum inter missarum solemnia die
+Dominica more suo populum hortaretur, caecus
+quidam, Ghiso nomine, in parte consistens, levata
+voce rupit silentium, implorans episcopum, ut qui
+verbo doctrinae suae mentium tenebras effugabat,
+ab ejus oculis, suis sanctis precibus, pelleret caecitatem.
+Cui cum respondisset vir sanctus non esse
+hic locum interpellandi, et ne intempestive obstreperet,
+quoniam populi turbaretur intentio: Non
+hoc, inquit, praesul sanctissime, importunitati ascribas,
+sed fidei: non enim dubito me lumen protinus
+tuis meritis recepturum. Nam nocte praeterita per
+visionem mihi revelatum est hanc tibi gratiam reservari.
+<pb ed="PL" n="1500B"/>
+Unde et ad te properare sum jussus, ut
+mihi quod desidero largiaris. Haec cum audisset
+episcopus, et de promissae virtutis effectu nullatenus
+dubitaret, malens tamen hoc totius Ecclesiae
+precibus, quam suis meritis reputari, communem
+pro caeco poni jussit orationem; sicque finito missarum
+officio, populum dimisit, non quod ei futuri
+miraculi gratiam invideret, sed ut ipse popularem
+gloriam declinaret: deinde secreto caecum assumens,
+cum ejus oculos sacro oleo circumlivisset,
+videntem et laetum remisit ad propria.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>16.</head>
+            <p>
+ Cum ad B. Licinii virtutum famam infirmorum
+turbae confluerent, et de vulgari frequentia
+contemplationi mens dedita <emph>1426</emph> molestiam pateretur,
+timens Dei servus ne forte de miraculorum
+<pb ed="PL" n="1500C"/>
+magnitudine favor suam apud Deum mercedem minueret,
+statuit non ultra se turbis praebere concurrentium,
+sed intra secretam cellulam clausus, quietem
+coepit angelicam meditari, uno tantum clerico
+contentus et duobus ministris. Sed, cum nec sic
+pulsantium tumultus posset excludere, quippe qui
+ostio tenebantur, vocibus irrumpebant, et improbitate
+sua plerique desideratum extorquebant suffragium,
+necessitate coactus, locum dimisit, coepitque
+ex illo flagitare a rege et comprovincialibus episcopis
+missionem, quatenus in locum suum alio subrogato,
+ipse ad eremum properaret. Cui petitioni cunctis
+reclamantibus (quis enim dubitaret destitutum pastoris
+absentia Christi gregem, lupis rapacibus
+<pb ed="PL" n="1500D"/>
+praedam futurum), cum ei plus in hac parte detrimenti,
+quam in altera lucri fore objicerent; praeterea
+privatum commodum publicis utilitatibus anteferre,
+contra legem esse contenderent charitatis,
+non quaerentis quae sua sunt, sed quae multorum, ut
+salvi fiant; victus tandem precibus et ratione confratrum,
+solitudinis intentionem deposuit, totusque
+quasi de integro ad exsequendam sibi creditam
+dispensationem conversus, familiae Christi coepit
+necessaria providere, intermissae contemplationis
+jacturam fructuosae actionis compendiis supplere
+festinans. Unde factum est ut ampliorem a Deo gratiam
+mereretur, qui totum se utilitatibus devoverat
+proximorum. Quod ut et mundo evidens esset, miraculis
+cum Dominus exinde majoribus et frequentioribus
+<pb ed="PL" n="1501A"/>
+decoravit. Ex quibus nonnulla recitanda
+sunt, quorum tamen paucitas pro sua magnitudine
+multorum possit numero coaequari.</p>
+          </div>
+<div type="textpart" n="4">
+            <head>17.</head>
+            <p>
+ Coeperat vir sanctus aedificare monasterium
+extra civitatem, non longe a muris, quod postmodum
+rebus et possessionibus copiose dotatum, in
+honorem S. Joannis Baptistae, sicut optaverat, dedicavit.
+Ad quos opus visendum aliquando dum
+pergeret, uno tantum familiarissimo sibi discipulo
+comitatus, obviam habuit pauperum turbam, qui ab
+eo coeperunt vocibus importunis eleemosynae subsidia
+postulare; inter quos erant duodecim, quos caecos
+partim, partim claudos fuisse accepimus: quibus
+cum nihil responderet episcopus, quippe cujus
+mentem assiduae orationis, etiam inter eundum rapiebat
+<pb ed="PL" n="1501B"/>
+intentio, iteratis eum pulsare clamoribus,
+et nullam permittere dissimulandi licentiam. Commotus
+ergo paulisper, gradum fixit, et velut ad sui
+defensionem, elevata contra eos dextra, signum
+crucis objecit instantibus. Protinus ad sancti zelum
+debilitas <emph>1427</emph> expavit et caecitas, et fugata omni
+aegritudine, virtus crucis intulit sanitatem. Sanati
+ergo medicum, qui jam discesserat, sequebantur,
+ut ei grates agerent quas debebant. Respexit prior,
+agnovitque miraculum Magnobodus (hoc nomen discipulo)
+et praeeuntem magistrum territus exclamavit.
+Qui et ipse respiciens vidensque gratiam quam
+meruisset ignarus, pro multiplici dono multam dedit
+gloriam Creatori, statimque accersitis per eumdem
+<pb ed="PL" n="1501C"/>
+discipulum opificibus, quos visebat, locum ex
+quo signaverat requisivit, sibique in honorem et
+memoriam sanctae crucis fundari jussit Ecclesiam,
+quae usque hodie permanens, antiquum credentibus
+miraculum repraesentat.
+</p>
+          </div>
+        </div>
+
+<div type="textpart" n="5">
+          <head>CAPUT IV. <hi>Alia sancti Licinii miracula, morbus, mors, sepultura.</hi> </head>
+<div type="textpart" n="1">
+            <head>18.</head>
+            <p>
+ Mos erat, ut dictum est, sancto pontifici episcopatus
+sui per semetipsum visitare dioeceses, et
+pia sollicitudine singularum non solum regionum,
+verum etiam personarum necessitates inquirere, ne
+qua forte vel sua, vel sacerdotum negligentia, grex
+sibi commissus periclitaretur. Spargebat ubique
+semina verbi Dei, et confirmationibus et benedictionibus
+<pb ed="PL" n="1501D"/>
+populum roborabat. Super haec de facultatibus
+suis indigentium supplebat inopiam, et cum
+hospitibus habebat omni tempore mensam communem.
+Contigit ergo ut inter alios pauperes hospitio
+leprosum reciperet, cujus statura corporis egregia,
+et membrorum elegans compositio majorem infelici
+morbo faciebat invidiam. Quem sanctus cum cibo
+proprio refecisset, in oratorium se recepit, et noctem
+quae instabat, eodem assistente, duxit insomnem,
+dum precibus indefessus misericordem Dominum
+interpellat pro misero. Jam mane facto, exorcizatis
+aquis lavat infirmum, et ad sacrarum manuum
+<pb ed="PL" n="1502A"/>
+tactum dicto citius lepra disparuit. O virum
+propheticae dignitatis! O novum antiquae virtutis
+exemplum! Non glorietur in miraculis populus
+prior, ut legem veterem Novo praeferat Testamento.
+Unus Dominus utriusque, cujus est aequa in utroque
+potentia. Habemus aquam, habemus prophetam,
+habemus leprosum: praesto sunt et nobis Naaman,
+Eliseus, Jordanis. Sed in hoc melior noster mundatus,
+quod ad priorem conversationem <emph>1428</emph> non
+est ultra reversus, nec a suo recedere sustinuit Eliseo,
+a quo litteris instructus divinis et Christianae
+disciplinae moribus institutus, mutato habitu comam
+deposuit: sicque per minores gradus probatus
+ex tempore, ad dignitatem sacerdotii tandem meruit
+pervenire: cujus vita laudabilis, et a magistri vestigiis
+<pb ed="PL" n="1502B"/>
+non recedens, multis postmodum bene vivendi
+formam praebuit et exemplum.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>19.</head>
+            <p>
+ Praetereunte praesule juxta portam civitatis,
+rei qui portae juncto carcere tenebantur, cognito
+quod transiret, lacrymosis eum vocibus inclamabant.
+Super quorum motus angustia, statuit a loco
+non recedere, nisi prius miseros liberaret; nimirum
+in illis se vinctum reputans, quorum in se per compassionem
+transferebat catenas. Missis ergo nuntiis,
+interpellat custodem, offerens pro captivis redemptionis
+pecuniam. Sed cum illius pertinacia nec
+precibus flecti posset, nec pretio, vertit se fides vindicis
+quo solebat, ut quod ab hominis nequitia non
+poterat impetrare, ab insensibili materia mirabilius
+<pb ed="PL" n="1502C"/>
+obtineret. Jecit in ostio carceris crucis signum; et
+statim, mirum dictu! ferrea serarum compago dissiluit,
+nec potuit solitam catenarum natura servare
+duritiam, ubi fortior incubuit fides. Solutis ergo
+vinculis, omnes prosiliunt; et a sancto sacerdote
+verbis et sumptibus confortati, cum gaudio revertuntur
+ad sua. Sunt et alia ejus multa non minus digna
+memoratu; sed propter compendium ista sufficiant.
+Nam fidelis quidem animus nihil ultra desiderat,
+infidelis autem nec plura reciperet. Nunc ad ejus
+transitum properemus.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>20.</head>
+            <p>
+ Jam Dei servus bonum certamen certaverat,
+cursum consummaverat, fidemque servaverat; restabat
+illi a justo judice merces, victoriae corona, vel
+bravium. Debebatur militi jam emerito bonus ager,
+<pb ed="PL" n="1502D"/>
+terra viventium; debebatur operario, qui pondus
+diei et aestus portaverat, aeternae quietis denarius.
+Correptus ergo mense Augusto vehementibus acutae
+febris ardoribus, in spem adductus quasi jam dissolveretur,
+exitum suum laetissimus exspectabat. Sed cum
+post tempus refrixisset incendium, intelligens chronicam
+passionem, dilatum se et velut a vicino jam
+portu repulsum moestus ingemuit; quippe qui praesentem
+vitam naufragium judicans, futuram patriam
+totus viribus inquirebat. Crevit ex dilatione desiderium,
+nec quidquam sibi propter recurrentis saepe
+febris molestiam de prioris abstinentiae consuetudine
+<pb ed="PL" n="1503A"/>
+relaxavit. Non idcirco mollioribus stratis <emph>1429</emph> 
+incubuit, nec cibi aut potus qualitatem mutavit in
+melius. Imo vero multo nunc magis sollicitus ad
+Domini jam pulsantis ingressum, quantum temporis
+supervixit, mentem semper reduxit a corpore, sola
+cogitans ad quae ibat, oblitus omnium quae linquebat.</p>
+          </div>
+<div type="textpart" n="4">
+            <head>21.</head>
+            <p>
+ Aderat mensis jam quartus, et aurum Christi
+purissimum tribulationis caminus satis probaverat.
+Dignus ergo per omnia in aeternos. Domini thesauros
+reponi, Kalendis Novembris praesul sanctissimus
+migravit a corpore, sepultusque est magnifice, cum
+multa ordinum frequentia, in monasterio S. Joannis
+Baptistae, quod ipse a fundamentis construxerat,
+ibique ad Deo serviendum assidue collegium instituerat
+monachorum. In cujus exsequiis angelos
+<pb ed="PL" n="1503B"/>
+astitisse quicunque aderant persenserunt, tam insueta
+repente perfusi fragrantia, ut ei nullam prorsus
+terrenam gratiam compararent. Sed et ibidem
+signorum ostensa consolatio, cunctorum qui de Pastoris
+sui dolebant absentia, tersit moerorem. Nam
+sanati sunt ipsa die ad ejus tumulum caeci duo, aegri
+complures. Nec sequentibus quidem usque ad aetatem
+nostram temporibus in ipso loco divina munera
+cessavere, ad animarum et corporum pertinentia
+sanitatem. Datur hic fideliter petentibus remissio
+peccatorum, datur languentibus optatum remedium,
+datur egentibus praesentis vitae subsidium.</p>
+          </div>
+<div type="textpart" n="5">
+            <head>22.</head>
+            <p>
+ Hic ostensum est per praesentis patroni merita
+tam grande miraculum, ut merito plus quam miraculum
+nominetur. Nam, si est miraculum exstinctum
+<pb ed="PL" n="1503C"/>
+lumen oculorum reparari, plus esse patet miraculo,
+ubi nunquam fuerunt, oculos ipsos creari;
+et si est caecus qui habens oculos caret visu, qui
+ipsis caret oculis, plus est quam caecus. Homo igitur
+plus quam caecus, sed fide illuminatus praeclara,
+ut rei exitus approbavit, ad sancti sepulcrum multo
+tempore, precibus assiduis et devotis supplicationibus
+incumbebat, in quo tanta naturae novitas apparebat,
+ut nec orbes haberet, nec locum, sed quod
+<pb ed="PL" n="1504A"/>
+monstro <emph>1430</emph> simile videatur, a superciliis facies
+plana descenderet. Undique multi ad hoc spectaculum
+confluebant, ut tanto latius manaret postmodum
+inauditae fama virtutis, quanto prius ubique
+tanti monstri novitas neminem latuisset. Hic ergo
+dum incessanter precibus pulsat sanctum, ante
+ipsius corpus repente oculos invenit et visum; et
+quod illi abstulerat naturae defectus, divinae gratiae,
+per sancti merita, reparavit effectus</p>
+          </div>
+<div type="textpart" n="6">
+            <head>23.</head>
+            <p>
+ Hoc potissimum in fine operis velut epilogum
+idcirco posuimus, ut quia ultimum recitatur, primum
+occurrat memoriae, cum nulla superjectae narrationis
+mole sit obrutum. Ex quo utique vel solo
+constat id, ad quod scilicet tota hujus laboris nostri
+spectat intentio, quam bene summo Domino serviatur,
+<pb ed="PL" n="1504B"/>
+et quam nihil sit desperandum fideli, quandoquidem
+divinae gratiae etiam naturae impossibilitas
+non obsistit, per Christum Dominum nostrum; qui
+cum, etc.</p>
+          </div>
+<div type="textpart" n="7">
+            <head>24.</head>
+            <p>
+ Ego Marbodus indignus archidiaconus Andegavensis
+Ecclesiae, Vitam B. Licinii episcopi descripsi
+et recognovi, rogatu canonicorum ejusdem
+Ecclesiae. Unde mihi illi pro laboris mei mercede
+promiserunt et dederunt partem, et communionem
+orationum et benefactorum, quaecunque in ipsa Ecclesia
+fient omni tempore et singulis diebus, dum
+vixero, unam Collectam in missa matutinali, <hi>Deus
+qui justificas impium;</hi> post obitum vero meum,
+totum servitium quod fit pro uno canonicorum in
+<pb ed="PL" n="1504C"/>
+orationibus et missis, et per singulos annos commemorationem
+anniversarii mei facere, sicut unius
+canonici. Insuper omnibus et singulis diebus, praeter
+festos dies, usque ad finem saeculi, cantare mihi
+post Primam, dum vadent in capitulum, psalmum <hi>De profundis,</hi> 
+ cum capitulo, <hi>Requiem aeternam,</hi> et
+Collecta, <hi>Absolve, Domine.</hi> Hujus conventionis inter
+me et canonicos, sit dominus meus S. Licinius mediator
+et testis, et sponsor. Amen.
+
+</p>
+          </div>
+        </div>
+      </div>
+</div></body></text></TEI>

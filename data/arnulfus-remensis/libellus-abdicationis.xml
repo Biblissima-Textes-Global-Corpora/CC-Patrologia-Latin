@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Libellus abdicationis</title>
+      <author><persName>Arnulfus Remensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Arnulfus Remensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="1545D" to="1546D"/>
+        <idno type="mlat-text">9760</idno>
+        <idno type="mlat-source">ArnRem.LibAbd</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1758/4731/9760"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Libellus abdicationis</head>
+<p>
+          <pb ed="PL" n="1545D"/>Ego Arnulfus, quondam Remorum archiepiscopus,
+recognoscens fragilitatem meam et pondera peccatorum
+meorum, testes confessores meos, Siguinum
+archiepiscopum, Dalbertum archiepisc., Arnulfum
+episcopum, Gotesmannum episcopum, Herveum
+episcopum, Ratbodum episcopum, Gualterium episcopum,
+Brunonem episcopum, Milonem episcopum,
+Adalberonem episcopum, Odonem episcopum, Guidonem
+episcopum, Heribertum episcopum, constitui
+mihi judices delictorum meorum, et puram ipsis
+confessionem dedi, quaerens remedium poenitendi,
+et salutem animae meae, ut recederem ab officio et
+<pb ed="PL" n="1546D"/>
+ministerio pontificali, quo me recognosco esse indignum,
+et alienum me reddens pro reatibus meis, in
+quibus peccasse me secreto ipsis confessus sum, et
+de quibus publice arguebar: eo scilicet modo, ut
+illi sint testes alii succedendi et consecrandi in loco
+meo, qui digne praeesse et prodesse possit Ecclesiae
+cui hactenus indignus <choice><sic>praeful</sic><corr>praesul</corr></choice>; et ut inde ultra nullam
+repetitionem aut interpellationem auctoritate
+canonica facere valeam, manu propria subscribens
+firmavi. Quo perlecto, ita subscripsit. Ego Arnulfus
+quondam archiepiscopus subscripsi.
+</p>
+</div>
+</div></body></text></TEI>

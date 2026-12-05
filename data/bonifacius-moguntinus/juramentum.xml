@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Juramentum</title>
+      <author><persName>Bonifacius Moguntinus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Bonifacius Moguntinus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">89</biblScope>
+        <biblScope unit="column" from="803B" to="804C"/>
+        <idno type="mlat-text">8368</idno>
+        <idno type="mlat-source">BonMog.Jurame</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1329/3352/8368"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Juramentum</head>
+<p>
+          <pb ed="PL" n="803B"/>In nomine Domini Dei Salvatoris nostri Jesu Christi,
+imperante domino Leone Magno imperatore, anno
+7 post consulatum ejus, sed et Constantini Magni
+imperatoris ejus filii anno 4, indictione 6. Promitto
+ego Bonifacius, Dei gratia episcopus, tibi, beate Petre
+<pb ed="PL" n="803C"/>
+apostolorum princeps, vicarioque tuo beato Gregorio
+papae, et successoribus ejus, per Patrem et
+Filium, et Spiritum sanctum, Trinitatem inseparabilem,
+et hoc sacratissimum corpus tuum, me omnem
+fidem et puritatem sanctae fidei catholicae exhibere,
+et in unitate ejusdem fidei, Deo operante, persistere
+in quo omnis Christianorum salus esse sine
+dubio comprobatur, nullo modo me contra unitatem
+communis et universalis Ecclesiae, suadente quopiam,
+consentire, sed, ut dixi, fidem et puritatem
+meam atque concursum, tibi et utilitatibus tuae Ecclesiae,
+cui a Domino Deo <hi>potestas ligandi solvendique
+<pb ed="PL" n="804B"/>
+data est,</hi> et praedicto vicario tuo atque successoribus
+ejus, per omnia exhibere. Sed et si cognovero
+antistites contra instituta antiqua sanctorum Patrum
+conversari, cum eis nullam habere communionem
+aut conjunctionem; sed magis, si valuero prohibere,
+<pb ed="PL" n="804C"/>
+prohibeam; si minus, hoc fideliter statim Domino
+meo apostolico renuntiabo. Quod si, quod absit, contra
+hujus professionis meae seriem aliquid facere
+quolibet modo, seu ingenio, vel occasione, tentavero,
+reus inveniar in aeterno judicio, ultionem Ananiae
+et Saphirae incurram, qui vobis etiam de rebus
+propriis fraudem facere praesumpsit: hoc autem
+indiculum sacramenti ego Bonifacius exiguus episcopus
+manu propria scripsi, atque ponens supra sacratissimum
+corpus sancti Petri, ita ut praescriptum,
+Deo teste et judice, feci sacramentum, quod et conservare
+ promitto.
+</p>
+</div>
+</div></body></text></TEI>

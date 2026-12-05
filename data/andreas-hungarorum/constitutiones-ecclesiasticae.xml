@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Constitutiones ecclesiasticae</title>
+      <author><persName>Andreas Hungarorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Andreas Hungarorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="1257A" to="1258A"/>
+        <idno type="mlat-text">10394</idno>
+        <idno type="mlat-source">AndHun.ConEcc</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2008/5360/10394"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Constitutiones ecclesiasticae</head>
+<div type="textpart" n="1">
+          <head>I. </head>
+<p>
+            <pb ed="PL" n="1257A"/>Ut quicunque Ungarus, seu peregrinus in Ungaria
+deposito Scythico gentili et ethnico ritu, ad
+veram Jesu Christi fidem illico non rediret, ac sacram
+legem a divo rege Stephano traditam non
+reciperet, capite et bonis multaretur. Civitates,
+oppida, villae, templa demolita dirutaque reficerentur.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>II.</head>
+          <p>
+ Pontifices, et collegia sacerdotum pristino more
+observarentur, et illis parerent.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>III.</head>
+          <p>
+ Ritus omnes Christiani revocarentur.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+          <p>
+ Profanas et Scythicas caeremonias falsosque
+deos abrogarent, et simulacra demolirentur.
+<pb ed="PL" n="1258A"/>
+</p>
+        </div>
+<div type="textpart" n="5">
+          <head>V. </head>
+          <p>
+Si quis Deo, sanctisque ejus, et sacerdotibus
+malediceret, aut in eos mali quid patraret, Dei primum,
+tum vindictam suam incursurum se sciret.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+          <p>
+ Quicunque sacris addictum, aut etiam profanum
+hominem occidisset, peccatum more veteri expiaret,
+omnes demum a caedibus, latrociniis, ac caeteris
+injuriis, et vi abstinerent.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+          <p>
+ Qui vero constitutionem hanc contemneret,
+et ei animo reluctaretur, capitis et omnium rerum
+reus esset, edixit.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

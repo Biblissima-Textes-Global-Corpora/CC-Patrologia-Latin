@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De peccatis capitalibus</title>
+      <author><persName>Fulbertus Carnotensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Fulbertus Carnotensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">141</biblScope>
+        <biblScope unit="column" from="339A" to="340B"/>
+        <idno type="mlat-text">9876</idno>
+        <idno type="mlat-source">FulCar.DePeCa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1811/4844/9876"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. <hi>De poenitentia laicorum</hi> </head>
+
+<pb ed="PL" n="339A"/>
+<p>Si quis hominem occiderit sponte, septem annis
+poeniteat. Si immeritum, decem annis poeniteat. Si
+diaconum, quatuordecim annis poeniteat. Si presbyterum,
+viginti et uno anno poeniteat. Si quis hominem
+non sponte occiderit, tribus annis poeniteat. Si publico
+bello, uno anno poeniteat. Si quis hominem debilitaverit,
+tribus quadragenis poeniteat. Si quis membrum
+principale alicui tulerit, tribus annis et dimidio
+poeniteat. Si quis sodomiticus vel cum pecude semel,
+septem annis poeniteat. Si consueverit, quatuordecim
+annis poeniteat. Si quis fornicatur inter femora
+semel, quatuor quadragenis poeniteat. Si consueverit,
+tribus annis; si parvulus oppressus hoc patitur, una
+<pb ed="PL" n="339B"/>
+quadragena poeniteat. Si per se ipsum, duabus quadragenis
+poeniteat. Si consueverit, uno anno poeniteat.
+Si quis adulterat simpliciter, quinque annis poeniteat.
+Si dupliciter, decem annis poeniteat. Si quis
+raptum fecerit, tribus annis, uno de his foris ecclesia
+poeniteat. Si quis nonnam corruperit, septem
+annis poeniteat. Si quis consanguineam, quinque
+annis poeniteat. Si quis divinos consulit, tribus
+annis poeniteat. Si quis sacrilegus vel perjurus
+<pb ed="PL" n="340A"/>
+exstiterit, septem annis poeniteat. Si quis jurat
+contra pacem, uno anno poeniteat cum eleemosynis,
+et redeat. Si quis pertinaciter odit, excommunicetur.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>II. <hi>De poenitentia mulierum.</hi> </head>
+<p>Si qua mulier duobus fratribus nupserit, quinque
+annis poeniteat. Si qua partum necat, aut excitat
+sponte: si jam vivit, duodecim annis; si non vivit
+adhuc, sex annis post poeniteat; et semper sexta
+feria jejunet. Si mater dormiens filium vel filiam
+oppresserit, tribus annis poeniteat. Si infans alicubi
+ceciderit, et obierit, parens uno anno poeniteat. Si
+infans mortuus fuerit per negligentiam sine baptismo,
+tribus annis poeniteat; uno ex his foris, et
+<pb ed="PL" n="340B"/>
+semper sexta feria jejunet. Fidelis bene vivens
+securus hinc exit. Baptizatus ad horam agens poenitentiam
+dum sanus est et reconciliatus, et postea
+bene vivit securus. Qui, positus in ultima necessitate,
+poenitentiam accipit et exit, fateor, non illi
+negamus quod petit, sed non praesumo dicere quia
+bene exit. Do ergo consilium: dimitte incertum, et
+tene certum, ut dum sanus es agas poenitentiam, ut
+mortuus habeas securitatem.
+</p>
+</div>
+</div></body></text></TEI>

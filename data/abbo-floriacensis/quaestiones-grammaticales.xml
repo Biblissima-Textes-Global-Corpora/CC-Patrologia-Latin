@@ -1,0 +1,934 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Quaestiones grammaticales</title>
+      <author><persName>Abbo Floriacensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Abbo Floriacensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="521" to="534D"/>
+        <idno type="mlat-text">9747</idno>
+        <idno type="mlat-source">AbbFlo.QuaGra</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1753/4718/9747"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p> <hi>Prodit hoc opusculum ex codice regio Vaticano cujus aetas ipsi auctori suppar videtur. Profecto
+hujus opusculi perbrevem partem vulgavit Mabillonius in Annalibus Bened., tom. IV,
+append., p. 631; sed quia pars multo maxima hactenus erat inedita, eam hic trado.</hi> </p>
+<div type="textpart" n="1">
+            <head>1. </head>
+<p>
+              <pb ed="PL" n="521"/>Dilectissimis in Christo Angligenis fratribus,
+maximeque in monasterio sancti Patris Benedicti
+sub schola virtutum regulariter vitam degentibus,
+<pb ed="PL" n="522"/>
+ex Floriacensi coenobio ejusdem Patris vernula ABBO,
+genere Francus, professione monachus, officio diaconus,
+in essentialiter bono salutis perpetuae munus.</p>
+          </div>
+<p>
+            <pb ed="PL" n="523A"/>Omnipotentia divinae majestatis, quae tempora
+mutat et ordinat, me ab ineunti aetate, prout voluit,
+multifariam et multis modis tentari permisit, quoad
+juvenilis aetatis robur adversitatibus assuesceret, cui
+ad cumulum virtutis tandem succresceret infortunium
+oblatae peregrinationis. Quam etsi inter tot religiosae
+vitae viros, Deo auctore, perfero, qui me
+quasi seipsos diligunt, ut ipsa re conjicio; non tamen
+voti impos, sine dolore recordari valeo, quod
+illius mei spiritalis alumni in praesentiarum corporali
+praesentia minime perfruor, quae aliquando perfruenti
+erat vita ipsa dulcior. Nunc quia ita contigit
+per obedientiam, quae melior est victimis, non solum
+fratrum cum quibus moror imperiis deservire
+gestio, verum etiam quibusque hujus insulae juxta
+<pb ed="PL" n="523B"/>
+modulum meae parvitatis desidero prodesse, quoniam
+non sine divino constat moderamine gestum
+quod, sedatis fluctibus marinae tempestatis, ad id
+deveni exsilii cum mira tranquillitate tam vasti
+aequoris; ubi dum quibusdam studiorum occupationibus
+detineor, levior sit calamitatis miseria
+quam tolero, quandoquidem benevolentia eorum
+cum quibus habito ad id me compellit ut non solum
+pro posse velim fraternis necessitatibus succurrere,
+sed etiam ultra vires velle. Quocirca omnium apud
+Anglos, ubi ubi positorum objectis respondere decrevi,
+quatenus habeatis, charissimi, aliqua monimenta
+vestri exsulis, quibus valeatis intendere acumen
+exercitatae mentis. Nec fraudabor vos quaestionibus
+expeditis, quas vel tentando vel dicendo objiciunt
+<pb ed="PL" n="523C"/>
+quique studiosi. Cui etsi ab aliquo opponatur aemulo,
+in silvam ne ligna feras, certum tamen habeo quod
+vestri ingenii sterilitas vel inopia mei non sit indigna
+convivii copia, quae hoc modo se habeat.</p>
+<div type="textpart" n="2">
+            <head>2.</head>
+            <p>
+ In quaestione prima quaesitum est <hi>salubris</hi> penultima
+correpta, an producta dici debeat vel conveniat.
+Quibus ego proposui quae in antiquis Latinae
+linguae auctoribus me legisse pro certo habui,
+et ne vestra memoria laberentur, etiam litteris
+digessi. In primis Donatus dicit quod si in trissyllabis
+et tetrasyllabis et deinceps, si penultima
+positione longa fuerit, ipsa acuetur, et antepenultima
+gravi accentu pronuntiabitur, ut <hi>Catellus, Metellus:</hi> 
+ita tamen si positione longa, non ex muta et liquida
+fuerit; nam mutabit accentum, ut <hi>latebrae, tenebrae.</hi> 
+</p>
+            <p>
+              <pb ed="PL" n="523D"/>Quo loco inoluit quia si cujuslibet partis penultima
+syllaba desinat in correpta vocali, quae excipiatur a
+duobus consonantibus, quarum sit prior muta et sequens
+liquida sit, nunquam illa pars trisyllaba vel
+tetrasyllaba acuetur in penultima, sed mutato accentu
+potius in antepenultima, licet in medio utrumque
+fieri liceat, prout fuerit poetae voluntas. Nam si
+sint verbalia feminini generis, vel alia quaeque naturaliter
+producta, propter mutam et liquidam breviari
+non possunt ullo modo; hoc enim significat conditio
+apposita, si talis syllaba positione longa sit, accentum
+in antepenultima mutari.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>3.</head>
+            <p>
+ Sed natura exemplorum penultimae longae sunt,
+<pb ed="PL" n="524A"/>
+sicut quidam volunt, qui putant ea derivari a verbis
+secundae conjugationis, a secunda scilicet persona
+imperativi modi quae est producta, ut <hi>teneo, tenes,
+tene, tenebrae; lateo, lates, late, latebrae.</hi> Accentus
+igitur ante penultimam non mutatur. Sic etiam a
+verbis primae conjugationis aestimant fieri, <hi>lavo, lavas,
+lava, lavacrum, aratrum, ventilabrum;</hi> et a tertia
+conjugatione <hi>terebrum,</hi> et si qua sunt similia: quae
+etiam absque ulla regula, seu Graeca sint seu Latina,
+eodem modo pronuntiant, ut <hi>theatrum, feretrum,
+pharetra, cathedra.</hi> Quorum omnium nominum et
+reliquorum similium, si penultimae natura longae
+sunt, nec etiam in metro breviari possunt. Sed teste
+Donato falsum est quod praecedit; falsum ergo est
+et quod sequitur. Illa vero his similia quae per syncopam
+<pb ed="PL" n="524B"/>
+perdunt unam litteram, semper servant, teste
+Martiano, in eadem syllaba accentum quem prius
+habuerant, ut <hi>manipulus, maniplus, venabulum,
+venablum.</hi> Denique de his quae a nominibus fiunt,
+auctor est Priscianus quod nominativo primitivi
+aliquando ultima subtrahitur, et additur <hi>bris,</hi> ut
+possit esse <hi>mulier, muliebris,</hi> et <hi>salus, salubris,</hi> quod
+etiam nominativum <hi>saluber</hi> protulisse veteres ostenditur
+hoc versu:
+</p>
+            <l>Phoebe saluber ades.</l>
+            <p> 
+Unde conjicitur quod satis regulariter ejus penultima
+producitur, dum de nominativo producto ipsum solum
+habetur. Nam syllabam naturaliter productam
+nusquam in metro correptam me legisse memini,
+<pb ed="PL" n="524C"/>
+nisi per figuram systolen; excepto quoties vocalis
+ante vocalem producitur, ut <hi>illius, unius, diei, speciei;</hi> 
+siquidem verbalia feminini generis producta, ut supra
+dixi, nullo modo invenietis corripi eorum extrema
+syllaba, quoniam <hi>t</hi> habent ante <hi>rix</hi> praeteriti
+participii desinentis in <hi>tus.</hi> </p>
+          </div>
+<div type="textpart" n="4">
+            <head>4.</head>
+            <p>
+ A quibus oriuntur ista verbalia, ostendam vobis
+regulas. Exceptis quatuor participiis, quae sunt <hi>satus, ratus, status, datus,</hi> 
+ reliqua omnia habentia <hi>a</hi> 
+ante <hi>tus</hi> in praeterito producuntur, ut <hi>amatus,</hi> unde <hi>amator, amatrix.</hi> 
+</p>
+            <p>Inveniuntur producta participia, quae habent <hi>e</hi> 
+ante <hi>tus,</hi> ut <hi>recensetus.</hi> Unde Prudentius in passione
+Hypoliti martyris:</p>
+<p>
+              <emph> <hi>Cumque recensetis constaret partibus ille.</hi> </emph>
+            </p>
+<p>
+              <pb ed="PL" n="524D"/>Si vero <hi>i</hi> ante <hi>tus</hi> habuerit, ubique penultima corripitur,
+nisi veniat a verbis quartae conjugationis, ut <hi>domo, domas, domitus; moneo, mones, monitus;
+audio, audis, auditus; condo, condis, conditus:</hi> 
+unde masculina <hi>domitor, monitor, auditor, conditor.</hi> 
+Ex his feminina <hi>domitrix, monitrix, auditrix, conditrix.</hi> 
+Producuntur in tertia conjugatione <hi>oblitus, quaesitus,
+tritus, petitus</hi> et <hi>cupitus,</hi> et quae ex his componuntur.
+Notandum tamen quod <hi>oblitus,</hi> si a verbo
+componitur quod est <hi>lino,</hi> corripitur. Et in quarta
+tantum corripiuntur duo, <hi>queo</hi> simul et <hi>eo,</hi> et quae
+ex his componuntur, ut <hi>eo, itus; exeo, exitus,</hi> ex
+quibus verbalia non legi. Denique si <hi>u</hi> ante <hi>tus</hi> habuerit
+idem praeteritum, tunc ejusdem praeteriti
+<pb ed="PL" n="525A"/>
+penultima fit brevis, si a verbo <hi>ruo</hi> compositum fuerit;
+ut <hi>eruo, erutus; obruo, obrutus.</hi> In reliquis
+producitur, ut <hi>induo, indutus; exuo, exutus;
+adjuvo, adjutus,</hi> unde <hi>adjutor</hi> et <hi>adjutrix.</hi> Quod si <hi>o</hi> 
+ante <hi>tus</hi> exstiterit, semper erit longa, ut <hi>moveo, motus;
+foveo, fotus; lavo, lotus,</hi> quod et <hi>lautus</hi> facit.
+Tandem ex hujusmodi regulis scire potestis quod
+naturaliter productas syllabas penultimas propter
+mutam et liquidam nulla necessitas metri corripit,
+cum omnes tales naturaliter correptae produci possint.
+Quapropter Donati vel Prisciani potius regulis
+dare operam suadeo, quam audacibus juniorum inventis
+ex improviso, et dicere in prosa penultima
+correpta, <hi>candelabrum, delubrum, aratrum, lavacrum</hi> 
+et si qua sunt similia, praeter illa quae excepta
+<pb ed="PL" n="525B"/>
+sunt, et unum nomen <hi>october,</hi> ut post modum
+queatis producere metri necessitate.</p>
+          </div>
+<div type="textpart" n="5">
+            <head>5.</head>
+            <p>
+ De nomine quod est <hi>mulier</hi> requisistis quo accentu
+ejus genitivus debeat pronuntiari. De quo sciendum
+est quia, quamvis ejus penultima brevis sit, euphoniae
+causa solet acui, sicut et verba <hi>calefacio, calefacis.</hi> 
+Cum enim omne nomen dissyllabum et deinceps
+in <hi>er</hi> desinens brevietur, si genitivus ejus supra
+duas syllabas excreverit, semper penultimam
+corripit, nisi positio adsit, aut penultima nominativi
+naturaliter producta sit, ut <hi>October, saluber, equester.</hi> 
+</p>
+            <p>De pronomine quoque, ut quibusdam placet, quod
+est <hi>alter, alterius,</hi> cum sequatur regulam pronominum
+in <hi>ius</hi> desinentium, quae in prosa penultimam
+<pb ed="PL" n="525C"/>
+producunt, hoc solum excipitur, propterea quod
+solum duas syllabas plus habet in genitivo quam in
+nominativo. In quinta quoque declinatione unius
+genitivi trisyllabi penultimam corripi in prosa sciatis,
+ut <hi>fides, fidei;</hi> quia non habet <hi>i</hi> ante <hi>e,</hi> sicut habent
+reliqua trisyllaba genitivorum declinationis quintae.</p>
+          </div>
+<div type="textpart" n="6">
+            <head>6.</head>
+            <p>
+ Verba quoque proposita, quae sunt <hi>irrito, assevero,
+persevero, radico,</hi> et ex eo compositum <hi>eradico;
+relego</hi> et <hi>allego, instigo</hi> et <hi>subrepo,</hi> notate semper
+penultimis productis. De eo quidem quod est <hi>irrito</hi> 
+Virgilius sic ait in X:
+</p>
+            <l>Irritatque virum telis et voce lacessit.</l>
+            <p> 
+licet quidam vitiose scriptum legant <hi>irritat atque
+virum telis,</hi> quod nullo modo posse fieri, ordo praepositivae
+<pb ed="PL" n="525D"/>
+conjunctionis ostendit. Et idem Virgilius
+in IV:
+</p>
+            <l>Illam terra parens ira irritata deorum.</l>
+            <p> 
+Nec vos turbet quod <hi>irritus, irrita, irritum</hi> penultima
+correpta dicimus, ut idem Virgilius in V:
+</p>
+            <l>Ante locum et variis assultibus irritus urget.</l>
+            <p> 
+Idem in X:
+</p>
+            <l>Irrita deflexit partim stringentia corpus.</l>
+            <p> 
+Quod <hi>assevero</hi> ditrochaeus sit, sicut et <hi>persevero,</hi> ex
+nomine agnoscitur, quod est <hi>severus,</hi> ex quo tractum
+videtur. Est enim <hi>severus</hi> amphibrachys, teste Prudentio
+in Psychomachia:
+</p>
+            <l>Fronte severus adhuc, et multo funere anbelus.</l>
+            <p> 
+
+<pb ed="PL" n="526A"/>
+De eo quod est <hi>radico,</hi> sciendum est quod sicut
+fiunt verba ex obliquo casu nominis neutri generis,
+ut <hi>munus, muneris, munero, muneras,</hi> et <hi>decus,
+decoris, decoro, decoras;</hi> unde Flaccus:
+</p>
+            <l>Ac bene nummatum decorat suadela Venusque.</l>
+            <p> 
+sic etiam <hi>index, indicis; indico, indicas; fornix, fornicis;
+fornico, fornicar; cornix, cornicis; cornico, cornicar;</hi> 
+unde Persius:
+</p>
+            <l>Nescio quid tecum grave cornicaris inepte;</l>
+            <p>
+et <hi>radix, radicis; radico, radicas:</hi> unde est illud:
+</p>
+            <l>Radicet altis sensibus.</l>
+            <p> 
+Est enim dimeter iambicus, qui in Ambrosianis
+primo loco semper iambo vel spondaeo est contentus.
+Ut vero penultima corripi putetur, Phocae auctoritas
+<pb ed="PL" n="526B"/>
+compulit, qui ipsum nomen inter correpta excipit,
+licet producta ubique inveniri possit, ut Virgilius:
+</p>
+            <l>Aut Ida in magna radicibus eruta pinus.</l>
+            <p> 
+Horum namque quatuor quae protuli, duo penultima
+genitivam corripiunt, id est <hi>index</hi> et <hi>fornix;</hi> duo
+producunt, id est <hi>cornix</hi> et <hi>radix. Relego</hi> et <hi>allego,</hi> 
+notate quod si a verbo primae conjugationis ponantur,
+semper penultima producitur; sin a tertia conjugatione
+gaudet correptione unde est, <hi>culpam releget
+lubricam.</hi> Est quoque hic dimeter iambicus,
+cujus secundum locum semper sibi vindicat iambus.
+Nam <hi>lego, legas,</hi> quod est legatione fungor; unde legatus,
+missus, longam habet <hi>le, lego</hi> vero, <hi>legis,</hi> in
+quacunque alia significatione correptam, sicut et
+<pb ed="PL" n="526C"/> <hi>ligo, ligas,</hi> 
+ unde <hi>religatus,</hi> id est iterum vinctus.
+Quomodo pronuntiandum sit <hi>instigo,</hi> Virgilius ostendit
+in V:
+</p>
+            <l>Instigant studiis, resonat clamoribus aether.</l>
+            <p> 
+Eodem modo <hi>investigo, castigo, inspico. Snbrepo</hi> quoque,
+si a verbo quod est <hi>repo</hi> componitur, productione
+laetatur, sin a <hi>rapio,</hi> corripitur; et illud praeteritum <hi>subrepsi,</hi> 
+ istud facit <hi>subripui.</hi> </p>
+          </div>
+<div type="textpart" n="7">
+            <head>7.</head>
+            <p>
+ <hi>Exaro, denoto,</hi> penultimas corripiunt, ut Virgilius
+in primo Georgicon:
+</p>
+            <l>Nudus ara, sere nudus,</l>
+            <p>
+Et Horatius:
+</p>
+            <l>Paterna rura bobus exarat suis;</l>
+            <p>
+qui versus trimeter est iambicus totus solis iambis
+compositus. <hi>Demeto, demoror,</hi> penultimis correptis.
+<pb ed="PL" n="526D"/>
+Horatius:
+</p>
+            <l>Accidit ut quidam testes caudamque salacem.</l> 
+<l rend="indent">Demeteret ferro.</l>
+            <p> 
+Virgilius in X:
+</p>
+            <l>Turne sed infelix Teucros quid demoror armis,</l>
+            <p>
+De eo quod est <hi>exhalo</hi> Lucanus in quarto:
+</p>
+            <l>Exhalat nebulas quidquid concrescere primus.</l>
+            <p> 
+Et de eo quod est <hi>mano</hi> Virgilius in III:
+</p>
+            <l>Tum gelidus toto manabat corpore sudor.</l>
+            <p> 
+De eo etiam quod est <hi>infidus</hi> et <hi>getulus,</hi> Lucanus
+in IV:
+</p>
+            <l>Infidusque novis ducibus dubiusque priori,</l>
+            <p>
+
+<pb ed="PL" n="527A"/>
+Et:
+</p>
+            <l>Inculto Getulus equus.</l>
+            <p> 
+ <hi>Diffidit, discidit,</hi> 
+ si a <hi>findo</hi> vel <hi>scindo</hi> composita sunt,
+penultimam corripiunt. Horatius:
+</p>
+            <l>Diffidit urbium</l>
+<l>Portas vir Macedo, et subruit aemulos.</l>
+            <p> 
+Est enim <hi>diffidit urbium</hi> choriambus cum pyrrhichio;
+deinde sequitur versus asclepiadeus. Idem Horatius
+glyconico versu:
+</p>
+            <l>Nequidquam Deus abscidit.</l> </div>
+<div type="textpart" n="8">
+            <head>8.</head>
+            <p>
+ Nec vos latet quod omnia praeterita participii
+desinentia in <hi>sus</hi> penultimam producunt, ac a verbis
+secundae et tertiae conjugationis veniunt; ex quorum
+secunda persona praesentis temporis agnosci poterit
+ejusdem participii penultima natura an positione sit
+<pb ed="PL" n="527B"/>
+longa, quoniam nisi in illius secundae personae penultima
+positio sit, in praefäto participio nunquam
+erit; exceptis <hi>sedeo, fodio, quatio, patior, pateo, careo,
+maneo</hi> et <hi>cedo,</hi> quod est locum <hi>do,</hi> et quae ex
+his componuntur. Et positione producuntur <hi>mordeo,
+morsus, findo, fissus;</hi> natura vero, <hi>caedo, caesus, fido,
+fisus,</hi> et alia plurima, quae idcirco proposui ut non
+solum scripto, sed etiam sono distinguatis, <hi>fisum</hi> et <hi>fissum, caesum</hi> 
+ et <hi>cessum, ferum</hi> et <hi>ferrum, pyrum</hi> et <hi>Pyrrhum,</hi> 
+ et si qua sunt similia; quia fortius sonat
+omnis consonans in medio unius partis repetita,
+quam cum est sola. <hi>S</hi> autem quae in media parte
+simplici nunquam finit syllabam consonante sequente
+(sicut nec <hi>c</hi> nec <hi>p,</hi> nisi cum ipsae se praecedunt,) tam levi
+<pb ed="PL" n="527C"/>
+sono ubique sola exprimitur ut apud Graecos, auctore
+Prisciano, pro ea aspiratio nonnunquam scribatur, <foreign xml:lang="greek">ἥμισυ</foreign>
+ pro <hi>semis,</hi> <foreign xml:lang="greek">ἓξ</foreign> pro <hi>sex,</hi> <foreign xml:lang="greek">ἑπτὰ</foreign> pro <hi>septem.</hi> 
+Inter duas etiam partes cum <hi>s</hi> praecedit, ut <hi>Deus
+summus,</hi> ne nimius sibilus sit, prior <hi>s</hi> sonum perdit,
+quae et eo loci sequente vocali interdum synaloepham
+facit. Virgilius in XII:
+</p>
+            <l>Inter se coiisse viros, et decernere ferro.</l>
+            <p> 
+E contra illa canina littera <hi>r</hi> semper aspere sonat,
+nisi cum in media parte orationis post vocalem inchoat
+syllabam.</p>
+          </div>
+<div type="textpart" n="9">
+            <head>9.</head>
+            <p>
+ De mutis, quae quamlibet syllabam vel partem
+cujusque linguae possunt terminare, dicendum est
+in commune quod satis juste agunt qui ipsis eumdem
+sonum in fine partium tribuunt, quem dum semetipsas
+<pb ed="PL" n="527D"/>
+praecedunt, primae habere possunt, ut <hi>Obbaob,
+Job, occidit, haec, illac, addo, ad, illud, agger, Agag,
+merop, attinet, amat, docet.</hi> Sed <hi>t</hi> in eadem syllaba,
+praecedente consonante, sonat expresse ut <hi>fest, est,</hi> 
+et nonunquam sine consonante causa differentiae,
+maxime dum sequitur vocalis in altera parte orationis.
+Nos quia humanus spiritus tres earum sine aspiratione
+leves, cum aspiratione asperas facit, id est <hi>c, p, t,</hi> 
+ quarum medium obtinent tres reliquae ipsarum
+mediarum voces in dictionibus positarum, exprimimus
+sono levium, dum in finibus partium sunt
+Nec mirum, cum inter has et illas tanta sit vicinitas,
+ut ad sonum <hi>c</hi> et <hi>g</hi> prope eodem modo collidatur
+palato plectrum linguae, ad sonum <hi>p, b</hi> vix distinguatur
+<pb ed="PL" n="528A"/>
+pulsus in labrorum agitatione, a sonum <hi>t</hi> et <hi>d</hi> 
+ satis parvam differentiam faciat, dum resilit a
+dentibus summitas linguae; sicque fit ut etiam per
+se positae inveniri possint, quandoquidem dicimus <hi>quingenti</hi> 
+ pro <hi>quincenti,</hi> et <hi>actus</hi> pro <hi>agtus,</hi> et <hi>scriptus</hi> 
+pro <hi>scribtus,</hi> et <hi>attinet</hi> pro <hi>adtinet,</hi> et id genus plurima.</p>
+          </div>
+<div type="textpart" n="10">
+            <head>10.</head>
+            <p>
+ Constat igitur ex his quae dicta sunt <hi>c</hi> et <hi>g</hi> 
+pene aequaliter pronuntiari, sequente qualibet vocali.
+Sed tribus vocalibus, id est <hi>a, o, u,</hi> eas sequentibus,
+omnibus ferme notum est quod sonant in faucibus.
+Cum vero <hi>c</hi> litteram sequuntur in eadem syllaba <hi>e</hi> 
+vel <hi>i,</hi> trifariam solet pronuntiari, et nunc quidem ut
+fere videatur sonare <hi>g,</hi> maxime <hi>s</hi> praecedente, ut <hi>suscipio,
+suscepi, suscepit;</hi> nunc autem cum quodam
+<pb ed="PL" n="528B"/>
+sibilo, ac si <hi>s</hi> illi haereat, ut <hi>cujus, coepit:</hi> quod magis
+solet fieri ubi <hi>t</hi> profertur sono <hi>z</hi> in principio syllabae,
+ut <hi>laetitia, justitia.</hi> Denique qui tertium modum
+addunt sono quae vel qui, easdem syllabas
+pronuntiari decernunt, et <hi>susquipio</hi> pro <hi>suscipio,</hi> et <hi>susquepit</hi> 
+ pro <hi>suscepit,</hi> et <hi>quivis</hi> pro <hi>civis;</hi> quod
+quam frivolum constet, omnibus vera sapientibus
+liquet. Cur enim scriptitant Latini <hi>sequor, sequeris</hi> 
+vel <hi>sequere, sequitur;</hi> et non <hi>secor, seceris,</hi> vel <hi>secere,
+secitur,</hi> cum ab eo sit <hi>secutus?</hi> et <hi>qui, cujus,</hi> vel <hi>quae, cujus,</hi> 
+ mutatis primis litteris nominativi et genitivi,
+si, ut isti garriunt, <hi>ce</hi> et <hi>ci</hi> sonum habent <hi>que</hi> 
+et <hi>qui,</hi> maxime cum eidem litterae simillima <hi>g</hi> distinguatur
+vocalium mutatione? Siquidem <hi>vinco,
+vinci, vince, vincam,</hi> mutato cum vocalibus sono dicimus,
+<pb ed="PL" n="528C"/>
+quemadmodum et <hi>lego, legi, lege, legam.</hi> 
+Quod si post <hi>g</hi> idem quis fecerit, proponimus unde
+sit imperitia notabilis; et stultum est dicere <hi>pingue</hi> 
+pro <hi>pinge,</hi> et <hi>lingue</hi> pro <hi>linge,</hi> et ut Servio placet in
+IX Aeneidos, <hi>ungue pro unge,</hi> unde et <hi>ungentum</hi> sine <hi>u</hi> 
+ dicit esse cum <hi>g;</hi> sicut et <hi>q</hi> tunc tantum pinguem
+sonum habeat, si ei <hi>v</hi> ante alteram vocalem adhaereat,
+qua amissa, <hi>g</hi> quidem permanet, sed <hi>q</hi> manere non
+valet; quin in <hi>c</hi> transit, statim ut <hi>u</hi> ante alteram
+vocalem perdiderit, ut <hi>sequor, secutus.</hi> </p>
+          </div>
+<div type="textpart" n="11">
+            <head>11.</head>
+            <p>
+ Denique quoniam omnes consonantes, et praecipue
+mutae, velut exanime corpus jacent, quousque
+illas singulae vocalium pro suo nutu animando movent,
+certum est quod nonnunquam Romani superfluas
+litteras judicent, quae hoc motu carent, ut <hi>h,
+<pb ed="PL" n="528D"/>
+k, q.</hi> Sed <hi>k</hi> et <hi>q</hi> figura et nomine a <hi>c</hi> discrepant,
+cum sono vocis per <hi>a</hi> et <hi>u</hi> conveniant; <hi>h</hi> vero tantum
+metro utilis, semper absque ullo sono vocalibus
+praeponimus, ubi ascribenda videtur; et consonantibus,
+quibus apponenda est, postponitur, ut ab interiore
+spiritu pinguior proficiscatur. Est autem una
+semivocalis <hi>r;</hi> mutae tres, quibus aspiratur, ut dictum
+est; de quarum omnium sono nemo dubitat,
+nisi fortassis tunc quando inter <hi>c</hi> et <hi>e,</hi> vel <hi>i,</hi> interponitur
+nota aspirationis, ut <hi>Chereas</hi> et <hi>parrochia.</hi> 
+De qua re sciendum quia ut in Latinis exemplaribus
+discimus, nostri interpretes si qua Graeca Latinis
+admiscuerunt, quae per <hi>k</hi> Graece scripta sua littera <hi>c</hi> 
+exprimerent, cum scriptura sonum mutavere, juxta
+<pb ed="PL" n="529A"/>
+proprietatem utriusque linguae, ut <foreign xml:lang="greek">Κύρος,</foreign> <hi>Cyrus,</hi> <foreign xml:lang="greek">κοινὸν,</foreign> <hi>coena,</hi> 
+ <foreign xml:lang="greek">κῆρας,</foreign> unde <hi>primicerius.</hi> Nec mirum, cum
+mutetur <foreign xml:lang="greek">Θεὸς</foreign> et dicatur <hi>Deus.</hi> Similiter <foreign xml:lang="greek">πορφύριος,</foreign> <hi>purpureus.</hi> 
+ Quando vero <hi>ch</hi> pro <foreign xml:lang="greek">χ,</foreign> sicut et <hi>ph</hi> pro <foreign xml:lang="greek">φ,</foreign>
+et <hi>th</hi> pro <foreign xml:lang="greek">θ</foreign> in aliquibus dictionibus scribunt nostri,
+certum est quod illae dictiones Latinae non sint, et
+idcirco illas proferimus Graecarum litterarum sonis,
+licet quidam figurarum similitudine decepti pronuntient
+X pro <foreign xml:lang="greek">χ,</foreign> et dicant <hi>arxe</hi> pro eo quod est <foreign xml:lang="greek">ἄρχη,</foreign>
+et <hi>maxaera</hi> pro <foreign xml:lang="greek">μαχαίρα.</foreign> Quapropter cum Graece scribitur <foreign xml:lang="greek">Χηρηας,</foreign>
+ ita profertur ac si scriberetur <hi>Kereas</hi> 
+et <foreign xml:lang="greek">παροιχία</foreign> quasi <hi>parroechia;</hi> quem tamen sonum
+mutat sigma, si pro illa sit <foreign xml:lang="greek">χ</foreign> posita ut <foreign xml:lang="greek">σχημα</foreign>; quam
+vim et apud Latinos servat <hi>s,</hi> apud quos <hi>ti</hi> semper
+enuntiatur sono <hi>ci,</hi> si post illam in altera syllaba
+<pb ed="PL" n="529B"/>
+sequatur vocalis, nisi ipsa <hi>s</hi> praecesserit, ut <hi>lectio,
+quaestio, testium, legentium;</hi> quam etiam <hi>s</hi> duplicabant
+antiqui pro littera <hi>z,</hi> quae ubicunque in extrema
+syllaba dictionis ponitur, ejus penultima in prosa
+producitur, cum in metro communis habeatur.</p>
+          </div>
+<div type="textpart" n="12">
+            <head>12.</head>
+            <p>
+ De littera <hi>g</hi> scitote quia si non sequatur <hi>u,</hi> 
+propter diphthongum non impinguatur, ut <hi>lagoena,
+tragoedia.</hi> Sed aspirationes bene vos, Angli, pervidere
+potestis; habent sonum vestrae litterae, et qui pro <foreign xml:lang="greek">θ</foreign>
+ frequentius <hi>b</hi> scribitis, sicut pro digammate effertis <hi>l.</hi> 
+ Ante consonantem quoque in eadem syllaba <hi>par sest,</hi> 
+ pro <hi>pars est,</hi> et <hi>feli xes</hi> pro <hi>felix es. Pupugit</hi> 
+et <hi>tutudit</hi> in penultimis corripi non ignoretis. A <hi>tundo, tunsus</hi> 
+ in compositione perdit <hi>n, obtusus</hi> et <hi>retusus,</hi> 
+sicut et <hi>nanciscor, nactus: dissero</hi> quoque perdit
+<pb ed="PL" n="529C"/> <hi>s</hi> 
+ in praeterito, <hi>disertus.</hi> Horatius:
+</p>
+            <l>Fecundi calices quem non facere disertum,</l>
+            <p>
+Quod a <hi>cedo</hi> ita scribatur praeteritum, quomodo et
+a <hi>cado,</hi> videlicet <hi>cecidi,</hi> auctor est Priscianus, qui
+docet quod omnia verba quae crescunt in praeteritis,
+semper repetunt non solum primam consonantem,
+sed etiam primam vocalem primae syllabae.</p>
+          </div>
+<div type="textpart" n="13">
+            <head>13.</head>
+            <p>
+ Tandem dicendum est quod vitando cavenda
+est collisio quae solet fieri vel pronuntiatione vel
+scripto ut ve. . . <hi>t</hi> rex, pro eo quod est <hi>venit</hi> 
+praesentis temporis tam in prima quam in secunda
+syllaba praeteriti, nisi illa prima vocalis praesentis
+temporis sit <hi>a,</hi> ut <hi>tendo, tetendi; posco, poposci,
+tundo, tutundi;</hi> exceptis <hi>pello, pepuli; spondeo,
+spopondi;</hi> nam si littera <hi>a</hi> sit in praesenti, semper
+<pb ed="PL" n="529D"/>
+prima syllaba praeteriti in <hi>c</hi> desinit; secunda vero
+modo in <hi>e</hi> productam, modo in <hi>i</hi> correptam, ut <hi>fallo, fefelli; parco, peperci; tango, tetigi; cano,
+cecini.</hi> 
+ Secundum analogiam <hi>cedo cecedi</hi> facere debuit,
+sed majorum auctoritate tantum penultima
+diphthongus mutatur in productam <hi>i,</hi> manente priore
+syllaba correpta, quae antecrevit, sicut in omnibus
+ejusmodi praeteritis; de quibus in commune speculandum
+est, quod si componantur pro voluntate
+scriptorum, inveniuntur eadem antecrescentem syllabam
+<pb ed="PL" n="530A"/>
+servare vel perdere; nos tamen quid magis
+in usu sit debemus perspicere. Horatius:
+</p>
+            <l>Spectatum meritis diram qui contudit hydram.</l> </div>
+<div type="textpart" n="14">
+            <head>14.</head>
+            <p>
+ Quia de verbis requisistis, quae sunt <hi>fulgeo,
+mulceo, ferveo, strideo, oleo, tueor, coniveo, sedeo,
+pendeo, cieo, frendeo, degeo, excelleo, tergeo,</hi> cum
+apud poetas secundae et tertiae conjugationis legantur,
+quam earum conjugationum in prosa magis tenere
+conveniat; vos scire volo quia VIII, prius proposita
+conjugationis secundae regulam servant in praesenti,
+reliqua deinde conjugationis tertiae, exceptis <hi>cieo</hi> 
+ et <hi>pendeo,</hi> quorum primum, vel simplex vel
+compositum, nuñc est conjugationis secundae, nunc
+quartae, quod ostendunt passivi praeterita, quorum
+<pb ed="PL" n="530B"/>
+penultima est correpta vel producta. <hi>Pendeo</hi> vero
+simplex a <hi>suspendendo,</hi> est secundae, et a <hi>solvendo,</hi> 
+tertiae: quamvis compositum in prosa nunquam dicatur
+secundae, sicut nec a <hi>sedeo</hi> tertiae, nisi tantum <hi>consido.</hi> 
+ Et notandum quod <hi>sedeo,</hi> vel simplex vel
+compositum, sub tertia conjugatione gaudet penultima
+in <hi>s</hi> desinente producta, ut <hi>sido.</hi> </p>
+          </div>
+<div type="textpart" n="15">
+            <head>15.</head>
+            <p>
+ De prima quoque et secunda persona plurali
+praeteriti perfecti, et futuri conjunctivi modi, quas
+si bene memini semel tantum in metro, et hoc in
+Virgilio legi, hanc regulam esse sciatis quod, excepto
+tempore praesenti indicativi modi quartae conjugationis,
+et secunda persona plurali praeteriti ejusdem
+modi, in omni modo vel conjugatione <hi>i</hi> ante
+extremam litteram in secunda persona singulari, et
+ante novissimam syllabam primae vel secundae personae
+<pb ed="PL" n="530C"/>
+pluralis, ubique brevis sit, nisi tantum <hi>sis, simus,
+sitis, velis, velimus, velitis.</hi> Nec mirum, cum
+omnia verba in eisdem locis <hi>a</hi> vel <hi>e</hi> habentia longa
+sint, praeter unum quod, sive simplex sive compositum
+sit, <hi>da</hi> ante penultimam ubique corripit, ut <hi>damus, circumdamus;</hi> 
+ et aliud quod est <hi>es,</hi> et ex eo
+composita, in secunda persona breve est. Nos tamen
+regulam ob id in praefatis temporibus conjunctivi
+floccipendimus, quia in metro semel inventam
+Servius per systolam tradit legendam. Meam
+denique reprehensionem non pudet vobis exponere,
+qui cum aliquando cuidam fratrum vestrati, proferenti
+ex libris moralibus <hi>myrmicoleonta,</hi> assensum
+praebuissem, sannam passus reticui. Sed tamen ille
+<pb ed="PL" n="530D"/>
+si animadvertisset in eodem libro genitivum <hi>myrmicoleontis,</hi> 
+non negaret nomen appellativum desinere
+in <hi>on,</hi> cujus genitivus etiam simplicis more Graeco <hi>t</hi> 
+assumit, ut <hi>leon, leontis.</hi> </p>
+          </div>
+<div type="textpart" n="16">
+            <head>16.</head>
+            <p>
+ Haec in <hi>on</hi> terminantia Graeca, quae apud illos
+penultimam genitivi producunt et corripiunt, aliquando
+more Latinorum nominum apud nos in <hi>o</hi> desinunt;
+et tunc eamdem litteram servando, in obliquis
+casibus producunt; quam, nisi sequeretur <hi>et</hi> 
+corriperent, si a nominativo in <hi>on</hi> terminante venirent,
+<pb ed="PL" n="531A"/>
+ut <hi>Simon</hi> et <hi>Simo, Sidon</hi> et <hi>Sido.</hi> Virgilius in
+primo:
+</p>
+            <l>Sidoniam puer ire parat mea maxima cura.</l>
+            <p> 
+Idem in IX:
+</p>
+            <l>Cratera antiquum quem dat Sidonia Dido.</l>
+            <p> 
+ <hi>Cratera, statera, panthera,</hi> 
+ seu Graece seu Latine
+declinentur, penultimas productas invenio, veluti
+in superiore versu Virgilii. Accusativus Graecus
+tertiae declinationis frequenter desinit in <hi>a: aera,
+aethera.</hi> Similiter, auctore Prisciano, omnia Graeca
+in <hi>a</hi> desinentia, et diphthongo antecedente, si ad
+Latinam declinationem inflectantur, mittunt eamdem
+diphthongum et in <hi>ei</hi> vel in <hi>i</hi> productas, <hi>Calliopeia,
+Calliopea; comoedeia, comoedia.</hi> Sed cum in
+metro <hi>i</hi> corripiatur, in prosa tamen naturalem servat
+<pb ed="PL" n="531B"/>
+accentum, excepto uno nomine <hi>Alexandria,</hi> quod
+et <hi>Alexandrea</hi> facit, unde producta penultima dicimus <hi>psalmodia, melodia,</hi> 
+ ut saltem ex hoc Graeca
+esse intelligantur. Metri causa tamen brevia sunt,
+Horatius in poetica:
+</p>
+            <l>Effutire leves indigna tragoedia versus,</l>
+            <p>
+Eadem dicta sint de his et similibus, <hi>spondaeus,
+Matthaeus, platea, Nicaea,</hi> quae non esse Latina
+monstrat pronuntiatio ipsa. Extra hanc regulam
+sunt <hi>ecclesia, neomenia,</hi> et si qua sunt similia. Simili
+modo <hi>Heliodorus, Polydorus.</hi> Virgilius in III:
+</p>
+            <l>Fas omne abrupit, Polydorum obtruncat et auro,</l>
+            <p>
+Juvenalis:
+</p>
+            <l>Tonsoris Licini damno rapit Heliodorus,</l>
+            <p>
+Sic et reliqua <hi>Pandorus, Gassiodorus.</hi> In <hi>or</hi> vero
+<pb ed="PL" n="531C"/>
+propriam penultimam genitivi habent correptam,
+ut <hi>Castor, Castoris, Nicanor, Nicanorus.</hi> </p>
+          </div>
+<div type="textpart" n="17">
+            <head>17.</head>
+            <p>
+ De eo quod est <hi>bos,</hi> scitote quod dativus et
+ablativus plurales tertiae declinationis formantur a
+genitivo suo singulari, interposita <hi>bu,</hi> ut <hi>pater, patribus;</hi> 
+similiter, <hi>bos, bovis, bovibus,</hi> cujus prima
+syllaba brevis dum syncopam patitur, prolongatur.
+Virgilius:
+</p>
+            <l>Ille meas errare boves.</l>
+            <p> 
+Horatius Saphico versu, cujus secundo loco est
+spondaeus:
+</p>
+            <l>Quaeque vos bobus veneratur albis.</l>
+            <p> 
+Putatur tamen mutare <hi>o</hi> in <hi>u,</hi> dum producitur, et
+hinc <hi>buculam</hi> et <hi>bucolica</hi> carmina per <hi>u</hi> productam
+<pb ed="PL" n="531D"/>
+scribenda. <hi>Os, ossis,</hi> et <hi>ossum, ossi,</hi> declinaverunt
+antiqui, et ideo ut sit differentia singularis et pluralis
+numeri, per duo <hi>u</hi> scribunt moderni. Nec
+mirum cum Virgilius sola causa metri dixerit in
+VIII:
+</p>
+            <l>Alituum pecudumque genus sopor altus habebat.</l>
+            <p> 
+Nec hoc recedat a vestra memoria quod nomina
+trisyllaba et deinceps, quorum extremae syllabae
+incipiunt ab <hi>n,</hi> penultimam habeant longam <hi>a,</hi> vel <hi>e,</hi> 
+vel <hi>u,</hi> terminatam, ut <hi>Garganus, tribunus, terrenus.</hi> 
+Excipiuntur tantum <hi>sagana, lagana, orphanus, Satamon.</hi> 
+<pb ed="PL" n="532A"/>
+</p>
+          </div>
+<div type="textpart" n="18">
+            <head>18. </head>
+            <p>
+Solet quaestio fieri in libro Machabaeorum
+quae constructio sit, <hi>et meminerit testamenti sui quod
+locutus est ad Abraham, Isaac, et Jacob servorum
+suorum fidelium;</hi> quasi dicere debuisset, <hi>ad Abraham
+et caeteros suos fideles servos.</hi> Sed dicimus quod
+zeugma est, ut sit, <hi>meminerit testamenti sui quod
+locutus est,</hi> et caetera; et, <hi>meminerit servorum suorum
+fidelium.</hi> Illa etiam constructio <hi>et sermonem
+quem auditis non est meus,</hi> similis est, <hi>urbem quam
+statuo vestra est; lectionemque quam audistis vobis
+prodest.</hi> Quae licet soloecismo sit notabilis, hypallagem
+tamen figuram exigit; ut illud:
+</p>
+            <l>Caesarie caput ille niger, Pie, talia dicta,</l>
+<l>Cui relegendo placent quos facit ille modos.</l>
+          </div>
+<div type="textpart" n="19">
+            <head>19.</head>
+            <p>
+ Comparationum gradum dicunt grammatici
+<pb ed="PL" n="532B"/>
+servire semper ablativo casui; sed in opusculis Augustini
+legi quod si rebus propositis eumdem casum
+comparativus junxerit, extra ipsas res erit quod
+idem gradus intulerit, ut puta sint tres docti: si
+requiris quis eis doctior sit, quartum procul dubio
+tibi reddi cupis; sin per genitivum quis eorum sit
+doctior investigas, unum ex his tribus doctiorem
+scire desideras. Quocirca, ut idem doctor ait, cum
+nominentur tres virtutes, fides, spes, charitas, melius
+est dicere neutraliter, <hi>major horum</hi> quam <hi>major
+his est charitas,</hi> ut non quartum aliquid introducas,
+sed in rebus propositis quid majus sit secernas.
+Unde Martianus in Philologiae Nuptiis, <hi>major filiorum
+Prognaes,</hi> inquit.
+</p>
+            <p>IN DEI PALINODIA, quam composuit Hilarius Pictavensis
+<pb ed="PL" n="532C"/>
+episcopus, non juxta quorumdam imperitorum
+errorem <hi>suscepistis,</hi> sed potius <hi>suscepturus</hi> legendum
+est: <hi>Tu ad liberandum suscepturus hominem.
+Futurus</hi> enim participii activi, cum ejusdem significationis
+verbo junctus, suggerit consequentiam cujusdam
+competetentis ordinis conditionaliter, ut
+vix possibile sit alterum fieri, nisi alterum praecesserit.
+Ut, <hi>Visitaturus fratres Anglicos, Os., archiepiscopum,
+non horrui maris periculum,</hi> etc.</p>
+          </div>
+<div type="textpart" n="20">
+            <head>20.</head>
+            <p>
+ Sicut lustrum dicebatur spatium quinque
+annorum, quo lustrabatur urbs, et ab omnibus
+gentibus solvebatur tributum, ita etiam olympias
+dicitur spatium quatuor annorum, quod inventum
+temporibus Oziae sacerdotis exigebat, ut hoc spatio
+peracto solverent ludos Jovi olympico. Unde et
+<pb ed="PL" n="532D"/>
+Dominus fertur centesima nonagesima tertia olympiade
+natus; et in libro De laude virginum ducentesima
+sexagesima septima olympiade fuisse Diocletianum
+novimus persecutorem Christianorum. A
+prima enim olympiade quidquid factum dicitur per
+quaternarium multiplicata, numeri summa manifestatur,
+sicut in chronicis dicitur.</p>
+          </div>
+<div type="textpart" n="21">
+            <head>21.</head>
+            <p>
+ In fide quoque catholica quam assertor veritatis
+edidit Athanasius, post multas persecutiones
+repertus per omnia orthodoxus, unus versiculus ita
+legendus est: <hi>Spiritus sanctus a Patre et Filio non
+factus, nec creatus, nec genitus, sed procedens,</hi> 
+<pb ed="PL" n="533A"/>
+licet multi pro simplicitate intellectus sui conentur
+abradere id quod est <hi>nec genitus,</hi> propterea quod
+apud alios catholicos saepe legitur <hi>Spiritus sanctus
+nec genitus, sed procedens,</hi> licet multi <hi>nec ingenitus,
+sed tantum procedens.</hi> Qui correctores si recurrerent
+ad interiorem logicae considerationem, profecto
+perviderent in utraque assertione stabilem fidei firmitatem.
+Habet sane eadem fides in divinitate Trinitatis
+quod alia sit persona Patris, alia Filii, alia
+Spiritus sancti, quas proprietatibus informant catholici,
+non diversas temporibus aut locis. Nam quod
+Pater non est factus nec creatus, commune est ei
+cum Filio et Spiritu sancto; quod vero non est genitus,
+commune est cum Spiritu sancto, sed non cum
+Filio; quod autem Filius est genitus, differt ab eo
+<pb ed="PL" n="533B"/>
+Pater et Spiritus. Cum ergo Pater sit ingenitus,
+Filius genitus, Spiritus vero sanctus nec genitus nec
+ingenitus, constat quia nec Pater, nec Filius qui
+neutram earum personarum differentiam sortitur.
+Sed si Spiritus sanctus non est genitus, ait aliquis,
+procul dubio est ingenitus. Quod non ita esse, cum
+Aristotelis sententia reclamat locutio consueta, qua
+nos patimur etiam ab inimicis, levius non esse sapientes,
+quam insipientes, dici; et non esse justos potius
+quam injustos, cum palam omnibus causa humilitatis
+id ipsum profiteatur. Quis enim aegrotus, cum
+sciat se non esse sanum, patienter audiat se esse
+insanum? Sic fit ut quaedam absque privatione negata,
+vera sint, quae privatorie affirmata, vera esse non
+possint; quibus tamen privatoriis si hyperbatice
+<pb ed="PL" n="533C"/>
+superveniat negatio, restituit ea veritati aliquando.
+Nam dum dicitur de quolibet, Non est sanus, addubitat
+aliquis utrum insanus velit intelligi; id enim
+possibile est consequi, et idcirco, a dicente necessario
+subjungitur quia nec sanus est nec insanus. Similiter
+ergo dum dico Spiritum sanctum non esse genitum,
+quantum ad veritatem sufficit; sed ad ansam calumniae
+solvendam proficit, si nec genitum, nec ingenitum
+esse tractatus patefecerit: siquidem privatio
+exigit negationem; negatio vero privationem necessario
+nomine, quia non omne quod non videt caecum
+est, cum omne quod caecum est non videat: et non
+omne quod justum non est injustum est, cum omne
+quod injustum est, necessario constet quod justum
+non est.
+<pb ed="PL" n="533D"/>
+</p>
+          </div>
+<div type="textpart" n="22">
+            <head>22. </head>
+            <p>
+Denique cum talia plurima suppetant argumenta,
+satis sit ostendisse in numeris, quorum
+doctrinalis sententia multipliciter suggerit rationes
+physicas. Constat nimirum quia numero Deus impare
+<pb ed="PL" n="534A"/>
+gaudet; qui Trinitatis suae assertor exstitit, dum
+omnia in numero, mensura et pondere constituit.
+Et ideo Trinitatis quodam modo differentiam per
+trium imparium se, paribus intermissis, sequentium
+censeo naturam discutiendam; quorum primus
+sit quinarius, secundus septenarius, tertius novenarius,
+inter quos duo intermissi signant duplicem
+naturam unius Jesu Christi, quoniam ille VI ex
+primo impari duplicato perfectus existit: hic IX
+vero ex primo pari quadruplicato diminutionem
+recipit sub ostensione cubicae quantitatis, ut perfectum
+Deum innuant paulo minus minoratum ab
+angelis sub forma servi. Cum itaque infra denarium,
+excepto septenario, omnes numeri aut gignant, aut
+gignantur, horum praescriptornm imparium primus
+<pb ed="PL" n="534B"/>
+gignit, sed non gignitur; secundus nec gignit, nec gignitur;
+tertius autem gignitur, sed non gignit: quorum singuli
+quibus conveniant personis nemo dubitat fidelis,
+maxime cum gentium philosophi propter supradictam
+causam septenarium Minervae attribuerint, et
+nos illi sapientiae, quam numerando constat, nunquam
+simplicem non esse.</p>
+          </div>
+<div type="textpart" n="23">
+            <head>23.</head>
+            <p>
+ Sed quia de his, ut mihi visum est, satis
+disserui in libellulo quem precibus fratrum coactus
+De numero, mensura et pondere, olim edidi super
+calculum Victorii, idcirco hic plura dicere supersedi,
+ne prolixitas charitativae epistolae fastidium
+ingereret lectoris ignaviae.
+</p>
+            <p>Unde quodam compendio evisceratis objectarum
+quaestionum intimis, quas vestra fraternitas perlegendo
+<pb ed="PL" n="534C"/>
+discutiat, discutiendo perlegat, terminum his
+imponerere decrevi, maxime quia disputando perveni
+ad eum qui est initium et finis. Valete.</p>
+</div>
+        </div>
+      <div type="textpart" n="2">
+        <head> <hi>Addit Mabillonius.</hi> </head>
+<l>O Ramesiga cohors, amplis quae claudere stagnis,</l>
+<l rend="indent">Purior obryzo niteris esse Deo.</l> 
+<l>Vasta palus, piscosa nimis, sua dyndima pandit,</l>
+<l rend="indent">Ut nova sint eremi claustra reperta tibi.</l> 
+<l>Nam qua corviferae consurgit proditor hydrae,</l>
+<l rend="indent">Insula silvoso gurgite pulchra nitet.</l> 
+<l>Et qua splendentis se mergunt lora bootis,</l>
+<l rend="indent">Pons est inde suis pervius Angligenis.</l> 
+<l>Qua Cynosura poli fixum regit undique gyrum,</l>
+<l rend="indent">Anguillosa palus nescit habere modum.</l> 
+<l>
+<pb ed="PL" n="534D"/>Unde refert umbras vaga lux Phoebea sinistras</l>
+<l rend="indent">Terra patet, nullo continuata vado.</l> 
+<l>Huc me forte dedi ignotis ignotus alumnis,</l>
+<l rend="indent">Quos, Benedicte Pater, jure tuere paras.</l> 
+
+</div>
+</div></body></text></TEI>

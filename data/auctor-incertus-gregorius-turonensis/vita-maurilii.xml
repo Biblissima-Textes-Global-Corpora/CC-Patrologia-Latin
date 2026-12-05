@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita Maurilii</title>
+      <author><persName>Auctor incertus (Gregorius Turonensis?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Gregorius Turonensis?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">71</biblScope>
+        <biblScope unit="column" from="1117" to="1118C"/>
+        <idno type="mlat-text">7929</idno>
+        <idno type="mlat-source">AuInGrT.VitMau</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1207/2931/7929"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Vita Maurilii</head>
+
+<pb ed="PL" n="1117"/>
+<p>Sanctissimo sanctae Parisiorum matris Ecclesiae praesulum domino Germano, Gregorius Turonicae metropolis
+humilis episcopus, salutem. Petisti sane uti Vitas et miracula quae Dominus per beatum Maurilium atque
+Albinum Andecavorum antistites operari dignatus est, quas Fortunatus presbyter luculento sermone
+descripserat, scriptorum vitiis jam pene depravatas, nostrae auctoritatis peritia corrigeremus, vestraeque
+Devotioni, qui priorum exemplis proficere cupitis, misissemus. Sed nos recolentes, si id egerimus, perfidorum
+nos latratibus atque morsibus, qui doctrinam quaerere nesciunt sed invidere, dilaniari; duplicis taedii
+moerore concutimur, dum et vestris non parere jussionibus, ipsisque displicere metuimus. Fisi tamen Omnipotentis
+promissionibus, qui per prophetam suum loquens innotuit, quia <hi>qui seminant in lacrymis metent in
+gaudiis <note>(Ps. CXXV, 6)</note>
+          </hi>, vestrae satisfaciam voluntati. Scimus namque quia si quae digna sunt imitari, et alteri
+possunt saeculo prodesse, sanctissimorum Christi confessorum Vitas atque virtutes stylo quis digesserit, correxeritque
+vel rustico, et sibi mercedem, et imitari volentibus conferet adusque salutem. Permaximas igitur
+pretiosissimorum Christi confessorum Maurilii atque Albini virtutes non loqui, sive corrigere, quia memoria
+dignae sunt, crimen ducentes, plebeio, ut postulastis, utentes calamo, quo potius vulgaribus prosint, de plurimis
+pauca, sed tamen, Deo teste, verissima corrigemus, omittentes plurima a Fortunato edita, quae fortassis
+infidelibus incredibilia viderentur. Quae vero a nobis correcta sunt vestrae Sanctitudinis petitioni dignius
+offerenda putavimus, ut qui illos imitari gaudetis, illorum proficiatis virtutibus informati.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>INCIPIT VITA SANCTI MAURILII.</head>
+
+<pb ed="PL" n="1117sq"/>
+<p>
+          <pb ed="PL" n="1117C"/>Igitur Maurilius Mediolanensis oppidi indigena exstitit
+parentibus splendidissimis, etc. ( <hi>In Codice Patriciacensi,</hi> 
+de Percy, <hi>in Burgundia, ab annis circiter
+octingentis scripto, post Vitam sancti Albini, quae Fortunato
+<pb ed="PL" n="1118C"/>
+tribui solet, habetur haec clausula:</hi> Explicit Vita
+beati Albini composita a beato Gregorio Turonicae
+urbis episcopo.)
+</p>
+</div>
+</div></body></text></TEI>

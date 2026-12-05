@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Electio regis Odonis</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="797B" to="798C"/>
+        <idno type="mlat-text">9608</idno>
+        <idno type="mlat-source">AucInc.ElReOd</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/4579/9608"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Electio regis Odonis</head>
+<p>
+          <pb ed="PL" n="797B"/>Promitto et perdone unicuique vestrum et ecclesiis
+vobis commissis, quia canonicum privilegium et
+debitam legem atque justitiam conservabo, et contra
+depraedatores et oppressores ecclesiarum vestrarum
+<pb ed="PL" n="797C"/>
+et rerum ad easdem pertinentium defensionem secundum
+ministerium meum, quantum mihi posse Deus
+dederit, exhibebo; et jus ecclesiasticum et legem
+canonicam vobis ita conservabo, et res ecclesiarum
+vestrarum, tam a regibus, vel imperatoribus, quam
+a reliquis Dei fidelibus collatas, sub integritate et
+immunitate absque aliqua inhonoratione permanere
+concedam, quas modo juste et legaliter vestrae retinent
+ecclesiae; et eas augmentare et exaltare secundum
+<pb ed="PL" n="798B"/>
+debitum uniuscujusque servitium, prout scire
+et posse mihi Deus rationabiliter dederit et tempus
+ditaverit, studebo, sicut mei antecessores, qui hoc
+bene et rationabiliter observaverunt, vestris praedecessoribus;
+<pb ed="PL" n="798C"/>
+in hoc, ut vos mihi secundum Deum et
+secundum seculum sic fideles adjutores et consilio
+et auxilio sitis, sicut vestri antecessores boni meis
+melioribus praedecessoribus extiterunt, secundum
+scire et posse. Et quae retro malo sunt ingenio depravata,
+in meliorem et pristinum gradum, adjuvante
+me divina clementia, reformabo cum vestro
+et aliorum nostrorum fidelium concilio et auxilio. <hi>Confirmatio Odonis regis.</hi> 
+</p>
+</div>
+</div></body></text></TEI>

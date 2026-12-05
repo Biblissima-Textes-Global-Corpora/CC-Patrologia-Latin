@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Ceolfridum</title>
+      <author><persName>Sergius I</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Sergius I</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">89</biblScope>
+        <biblScope unit="column" from="33C" to="34C"/>
+        <idno type="mlat-text">8393</idno>
+        <idno type="mlat-source">SerI.EpAdCe</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1390/3377/8393"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad Ceolfridum</head>
+<p>
+          <pb ed="PL" n="33C"/>Sergius episcopus servus servorum Dei Ceolfrido
+religioso abbati salutem.</p>
+<p>Quibus verbis ac modis clementiam Dei nostri
+atque inenarrabilem providentiam possumus effari,
+et dignas gratiarum actiones pro immensis circa nos
+ejus beneficiis persolvere, qui in tenebris et umbra
+mortis positos ad lumen scientiae producit? <hi>Et infra.</hi> 
+Benedictionis interea gratiam, quam nobis per
+praesentem portitorem tua misit devota religio, libenter
+et hilari animo, sicuti ab ea directa est, nos
+suscepisse cognosce. Opportunis ergo ac dignis amplectendae
+tuae sollicitudinis petitionibus arctissima
+devotione faventes, hortamur Deo dilectam tuae religiositatis
+bonitatem, ut quia exortis quibusdam ecclesiasticarum
+causarum capitulis non sine examinatione
+longius innotescendis, opus nobis sunt ad conferendum
+<pb ed="PL" n="34C"/>
+arte litteraturae imbuti, sicut decet Deo
+devotum auxiliatorem sanctae matris universalis Ecclesiae,
+obedientem devotionem huic nostrae hortationi
+non desistas accommodare, sed absque aliqua
+remoratione religiosum Dei famulum Bedam, venerabilis
+monasterii tui presbyterum, ad limina apostolorum
+principum dominorum meorum Petri et Pauli
+amatorum tuorum ac protectorum, ad nostrae mediocritatis
+conspectum non moreris dirigere, quem,
+favente Deo, sanctis tuis precibus non diffidas prospere
+ad te redire, peracta praemissorum capitulorum
+cum auxilio Dei desiderata solemnitate; erit
+enim, ut confidimus, etiam cunctis tibi creditis profuturum
+quidquid Ecclesiae generali claruerit per ejus
+praestantiam impertitum.
+
+</p>
+      </div>
+</div></body></text></TEI>

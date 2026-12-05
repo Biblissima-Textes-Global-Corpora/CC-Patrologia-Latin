@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Statuta ejusdem</title>
+      <author><persName>Hugo Cluniacensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hugo Cluniacensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">159</biblScope>
+        <biblScope unit="column" from="945D" to="948A"/>
+        <idno type="mlat-text">10675</idno>
+        <idno type="mlat-source">HugClu.StaEju</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2112/5638/10675"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Statuta ejusdem</head>
+
+<pb ed="PL" n="945D"/>
+<p>HUGO, divina gratia Cluniacensis coenobii abbas,
+cunctis fratribus ac filiis nostris, tam praesentibus
+<pb ed="PL" n="946D"/>
+quam futuris, post sanctae conversationis insignia,
+beatae vitae gaudia.
+<pb ed="PL" n="947A"/>
+        </p>
+<p>Noverit charitas vestra, dilectissimi filii, quod
+domnus Lambertus abbas S. Bertini veniens ante
+praesentiam humilitatis nostrae, inter alia magnae
+suae devotionis munera, quod etiam commissam sibi
+abbatiam non dubitavit relinquere, nobisque ad
+ordinandam offerre, noster quoque monachus ac
+professus existere. Cum ad ea quae devote postulabat
+nostrae voluntatis assensum nullo pacto cerneret
+inclinari, rogatus a nobis propriam compulsus est
+<pb ed="PL" n="948A"/>
+repetere abbatiam, ea scilicet intentione ut in nostra
+obedientia, quandiu vixerit, devote permaneat, et
+ut monachus noster ac professus ab omni congregatione
+ametur et excolatur. Cum vero expleto hujus
+vitae curriculo debitum cunctis mortalibus exsolverit
+finem, tricenarius in hoc loco pro illo celebretur,
+ejusque anniversaria dies annuatim celebriter
+agatur.
+
+</p>
+      </div>
+</div></body></text></TEI>

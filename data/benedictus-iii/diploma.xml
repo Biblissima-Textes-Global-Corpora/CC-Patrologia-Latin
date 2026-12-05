@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Diploma</title>
+      <author><persName>Benedictus III</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Benedictus III</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">115</biblScope>
+        <biblScope unit="column" from="701D" to="704B"/>
+        <idno type="mlat-text">9039</idno>
+        <idno type="mlat-source">BenIii.Diplom7</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1533/4016/9039"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Diploma</head>
+<p>
+          <pb ed="PL" n="701D"/>BENEDICTUS episcopus, servus servorum Dei, THEOTORI,
+religioso abbati venerabilis monasterii Domini
+Salvatoris, et per te in eodem venerabili monasterio
+successoribus abbatibus in perpetuum.</p>
+<p>Quoniam semper sunt concedenda quae rationalibus
+<pb ed="PL" n="702D"/>
+congruunt desideriis, oportet ut devotioni conditoris
+piae constructionis auctoritas in privilegiis praestandis
+minime denegetur. Igitur quia postulasti a
+nobis quatenus monasterium Salvatoris, a sancto
+Bonifacio archiepiscopo constructum in loco qui vocatur
+<pb ed="PL" n="703A"/>
+Boconia erga ripam fluminis Voldaha, privilegii
+sedis apostolicae adminiculis decoretur, ut sub jurisdictione
+sanctae nostrae, cui Deo auctore deservimus,
+Ecclesiae constitutum, nullius alterius Ecclesiae jurisdictionibus
+submittatur: pro qua re piis desideriis
+faventes, hac nostra auctoritate id quod exposcitur
+effectu mancipamus: et ideo omnem cujuslibet Ecclesiae
+sacerdotem in praefato monasterio ditionem
+quamlibet habere aut auctoritatem praeter sedem
+apostolicam: ita, ut nisi ab abbate monasterii fuerit
+invitatus, nec missarum ibidem solemnitatem quispiam
+praesumat omnino celebrare, ut profecto juxta
+id quod subjectum apostolicae sedi firmitate privilegii
+consistit, inconcusse dotatum permaneat locis et rebus,
+tam eis quas moderno tempore tenet vel possidet,
+<pb ed="PL" n="703B"/>
+quam quae futuris temporibus in jure ipsius
+monasterii divina pietas voluerit augere ex donis et
+oblationibus decimisque fidelium absque ullius personae
+<pb ed="PL" n="704A"/>
+contradictione, firmitate perpetua perfruamur.
+Constituimus quoque per hujus decreti nostri paginam
+ut quicunque cujuslibet Ecclesiae praesul, vel
+quacunque dignitate praedita persona hanc nostram
+privilegii chartam, quam auctoritate principis apostolorum
+firmamus, temerare tentaverit, anathema
+sit, et iram Dei incurrens a coetu omnium sanctorum
+extorris existat, et nihilominus praefati monasterii
+dignitas a nobis indulta perpetualiter inviolata permaneat
+apostolica auctoritate subnixa.</p>
+<p>Scriptum per manum Zachariae notarii et scriniarii
+sanctae Romanae Ecclesiae in mense Octobris, indictione
+quinta.</p>
+<p>Actum X Kal. Novembrias per manum Theotfilacti,
+secundicerii sanctae sedis apostolicae, imperante
+<pb ed="PL" n="704B"/>
+domno piissimo perpetuum Augusto Ludovico a Deo
+coronato, magno, pacifico imperatore, indictione
+quinta.
+
+</p>
+      </div>
+</div></body></text></TEI>

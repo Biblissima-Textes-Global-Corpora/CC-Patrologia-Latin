@@ -1,0 +1,870 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Monumenta de treuga Domini</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="739" to="752C"/>
+        <idno type="mlat-text">10418</idno>
+        <idno type="mlat-source">AucInc.MoDeTrD</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5384/10418"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM</head>
+<p>Inducias illas quae vulgo <hi>Treuga</hi> et <hi>Pax</hi> dicebantur ubique decretas fuisse, non solum ab episcopis, sed
+etiam a proceribus cujusque regionis, adnotavit vir illustrissimus <hi>[De Marca, lib. IV, cap. 14, De conc. sac.
+et imp.]</hi> afferens etiam Barcinonensium exemplum. Nos vero in prima quam procuravimus istarum dissertationum
+editione nonnulla illorum temporum monumenta, quae docerent in eadem ora maritima Hispaniae
+Tarraconensis et Galliae Narbonensis sancitam fuisse treugam et pacem ab episcopis et proceribus, in
+publicum emisimus, concilium videlicet Tulugiense apud Ruscinones, synodum Helenensem sub Oliba
+episcopo Ausonensi gerente vices Berengarii episcopi Helenensis tunc temporis in partibus transmarimis
+peregrini, concilium Narbonense habitum anno 1054. Excerpta concilii apud Sanctum Aegidium in prima
+Narbonensi habiti anno 1056 et concilium Trojae in Apulia celebratum ab Urbano II, anno 1093. Sed quonam
+demum anno habitum fuerit istud concilium Tulugiense non adeo exploratum habetur. Animus olim
+fuerat eam synodum revocare ad annum 1045 quod viderem eo anno Guifredum archiepiscopum Narbonensem
+et Olibam episcopum Ausonensem peregisse consecrationem ecclesiae Sancti Michaelis Flavianensis
+apud Emporitanos, huicque consecrationi adfuisse Poncium comitem Emporitanum. Videbam praeterea
+Gauzfredum comitem Ruscinonensem, qui ea omnino aetate vivebat, subscripsisse actis illius dedicationis
+a Guifredo et Oliba confectis. Atque ut etiamnum in ea sententia perstem istud facit quod Oliba episcopus
+Ausonensis, cujus decretum in synodo Helenensi editum confirmat ea quae ab episcopis in prato Tulugiensi
+congregatis statuta fuerant de treuga et pace, mortuus est anno 1047, ut fidem facit vetus auctor ms. <hi>De
+gestis comitum Barcinonensium.</hi> Praeterea Guillelmus, comes Bisuldunensis, qui Tulugiensi concilio interfuit,
+obiit anno 1052, ut fidem facit idem vetus auctor. Demum acta concilii apud Narbonem habiti anno 1054
+loqui videntur de institutionibus concilii Tulugiensis. Haec, inquam, suadent Tulugiense concilium fuisse
+habitum anno 1045, uti dicebamus. Sed ne ita sentiamus faciunt multa. Primum Raymundus nondum
+erat Helenensis episcopus, utpote qui circa annum tantum 1064 ad eam cathedram pervenit. Nam certissimis
+testimoniis compertum habeo Berengarium fuisse episcopum Helenensem ab anno saltem 1032 usque
+ad annum millesimum quinquagesimum tertium, huic successisse Arnaldum, qui anno 1056 interfuit concilio
+Tolosano et dedicationi ecclesiae Barcinonensis anno 1058, XIV Kal. Decembris. Arnaldo successit
+Berengarius, quem Helenae sedisse reperio anno 1058, IV Idus Decembris. Post Berengarium denique video
+Raymundum Helenensem episcopum fuisse annis 1064 et 1084, XIV Kal. Junii. Istis argumentis probari
+puto concilium Tulugiense non fuisse celebratum anno 1045, quandoquidem Raymundus, qui synodo interfuit,
+<pb ed="PL" n="739"/>
+vicesimo tantum circiter post anno ad Helenensem cathedram pervenit. Praeterea Berengarius
+episcopus Gerundensis, qui concilio item Tulugiensi interfuit, anno tantum 1050 factus est episcopus (ut
+adnotavit Franciscus Didacus in catalogo episcoporum Gerundensium) adeoque anno 1045 interesse non
+potuit huic concilio Tulugiensi ut episcopus Gerundensis. Sed si ita stat sententia, quid faciemus decreto
+Olibae episcopi Ausonensis, qui in actis synodi Helenensis disertam mentionem facit eorum quae de treuga
+et pace statuta fuerant ab episcopis qui convenerunt <hi>in comitatu Rossilionense in prato Tulujes?</hi> An dicemus
+Olibam loqui de superiore quodam concilio Tulugiensi, in quo actum fuerit de treuga et pace? An vero
+decretum illud Olibae dicemus esse falsum ac supposititium? Prorsus difficilem esse rem video, et cui
+explicandae opportunior alibi fortassis erit locus. Superest igitur ut eadem vetera monumenta, quae, uti
+dicebamus, in prima editione istarum dissertationum emisimus in publicum, hic quoque rursum edamus; si
+prius monuero lectorem Tulujas oppidum esse agri Ruscinonensis, haud procul Perpiniano, tertio videlicet
+ab ea urbe milliario, quod circa annum 880 vocatur <hi>villa Tulujes,</hi> et <hi>de Tulugiis, in comitatu Russilionensi,</hi> 
+ut fidem faciunt acta vetera quae exstant in chartulario ecclesiae Helenensis. Hodie vocatur <hi>Tulujas</hi> ab incolis
+illarum partium.</p>
+<p>De concilio porro Trojano, quod hic quoque edi voluimus, admonendum putavi descriptum illud fuisse
+in registro Urbani II, ut testantur Ivo parte IX, cap. 53 et duae vetustae canonum collectiones, quarum una
+fuit illustrissimi viri Petri de Marca archiepiscopi Parisiensis, alia clarissimi viri Claudii Puteani. Quae
+postrema collectio exstat hodie in Bibliotheca Regia. Celebratum autem fuit hoc concilium anno 1093,
+mense Martio, ut constat ex his quae nunc edimus, et ex bulla quadam Urbani, quae exstat in archivo
+archiepiscopi Narbonensis, data Trojae XIV Kal. Aprilis, anno 1093. Frustra porro sunt qui duo concilia
+Trojana ab Urbano II celebrata fuisse existimant. Codex enim Anianensis, qui nunc exstat in bibliotheca
+Colbertina, canones Trojanos uni synodo ascribit. Quod verum esse subodoratus est illustrissimus cardinalis
+Baronius. Gerardum autem episcopum Trojanum fuisse per illas tempestates patet ex Chronico
+Cavensi quod Ferdinandus Ughellus edidit in catalogo archiepiscoporum Salernitanorum, itemque ex subscriptionibus
+privilegii monasterii Cavensis apud Baronium ad annum 1092.
+</p>
+        </div>
+      <div type="textpart" n="2">
+        <head>I. <hi>Concilium Tulugiense habitum sub Guifredo archiepiscopo Narbonensi.</hi> </head>
+
+<pb ed="PL" n="739A"/>
+<p>Haec est treuga et pax confirmata ab archiepiscopo
+Narbonensi domno Guifredo, et a Berengario
+Gerundensi episcopo, et a domno Raymundo Helenensi
+episcopo, et a comitibus Russilionensium,
+domno scilicet Gauzfredo et Guilaberto filio ejus,
+et a domno Poncio Impuritanensi comite, et a domno
+Guillelmo Bisul lunensium comite, et a domno Raymundo
+Cerritanensium comite, et a domno Gauzberto
+vicecomite de Castronovo, cum caeteris magnatibus
+Helenensis episcopatus, in Tulugiensi prato,
+quod est in comitatu Rossilionis. Constituerunt
+namque praedicti pontifices, cum consensu caeterorum
+<pb ed="PL" n="739B"/>
+nobilium, ut in comitatu Russilionensi, vel
+Confluentano, vel Vallispiriensi, ullus homo ecclesiam
+non infringat, neque coemeteria vel sacraria
+XXX passuum ecclesiasticorum in circuitu uniuscujusque
+ecclesiae, nisi episcopus propter hominem
+excommunicatum, aut propter suum censum. Si
+vero aliquis homo aliter infregerit ecclesiam vel
+spatium XXX passuum ipsius ecclesiae in praedicto
+episcopatu Helenensi, quidquid ei commiserit emendet
+ut justum fuerit ipsi homini cui injuriam fecerit,
+et ecclesiae in qua fecerit satisfaciat legaliter, et
+insuper compositionem sacrilegii Helenensi componat
+episcopo. Ecclesias vero illas ubi castra fuerint
+constructa, sive ubi fures vel rapaces congregaverint
+furta vel praedam vel malefacta, tandiu posuerunt
+eas jamdicti episcopi in defensione praescriptae
+pacis quousque querimonia praedictarum ecclesiarum
+deferatur Helenensi episcopo, et ejus judicio
+aut juste emendetur quod in ipsis ecclesiis commissum
+fuerit, aut ab eodem episcopo ipsae ecclesiae a
+defensione praelibatae pacis separentur.</p>
+<p>Iidem episcopi praefati constituerunt ut in jam
+<pb ed="PL" n="740A"/>
+dicto episcopatu Helenensi nullus violenter infringat
+dominicaturas canonicorum vel monasteriorum,
+neque aliquid rapiat inde. Clericum vero arma non
+ferentem, vel monachum, vel sanctimonialem, sive
+viduam, nemo apprehendat, nec illis aliquid injuriae
+inferat. Villanum neque villanam nemo apprehendat
+nisi propter culpam quam ipse villanus vel villana
+fecerint. Et si eos apprehenderit, non distringat nisi
+per directum. Et ut praedam nemo faciat in jam dicto
+episcopatu de equabus vel pullis sive mulis earum
+aetatis unius anni, neque de bobus, neque de vaccis,
+sive vitulis earum, neque de asinis vel asinabus sive
+pullis earum, neque de ovibus, arietibus, hircis,
+capris, sive earum fetibus. Mansiones villanorum
+nemo incendat, neque evertat. Terras in contentione
+<pb ed="PL" n="740B"/>
+positas nullus villanus laboret postquam commonitus
+fuerit ab eo in quo justitia placiti non remanserit.
+Si vero ter commonitus, postea ibi laboraverit, et
+propterea damnum acceperit, non requiratur pro
+pace fracta. Si quis autem fidejussor exstiterit, si
+fidem non portaverit, de suo proprio pignoretur, nec
+pro pace fracta habeatur. Si quis autem praedictam
+trevam et pacem infregerit, simpla tantum compositione
+emendet illi cui infregerit infra primos XV
+dies. Si vero infra primos XV dies simpliciter non
+emendaverit, compositionem mali quod intulit in
+duplo componat, ita ut medietatem istius duplae
+compositionis habeat querelator, et alteram medietatem
+habeat episcopus et ipse comes qui adjutor
+fuerit eidem episcopo ad hanc justitiam faciendam.
+Si quis autem praedictam pacem vel trevam [fregerit],
+et inde justitiam facere noluerit, infra XV dies
+quod querelator suam querelam praesentaverit ante
+episcopum et ejusdem clericos ac comitem ipse
+malefactor et consiliatores et adjutores ejus emendare
+noluerint, egrediantur a treva et pace, et malum
+quod propter hoc illatum fuerit, eis non requiratur
+<pb ed="PL" n="741A"/>
+pro pace vel treva fracta. Et si malefactor et
+adjutores ejus postea jamdicto querelanti ullum
+malum fecerint intra trevam, emendet pro treva et
+pace fracta. Item praedicti episcopi firmaverunt trevam
+Domini. Videlicet ut omni tempore teneatur ab
+omnibus Christianis ab occasu solis quartae feriae,
+id est Merchoris die, usque ad ortum solis secundae
+feriae, id est Lunis die. Item continuatim teneatur a
+prima die Adventus Domini usque ad octavas Epiphaniae
+Domini, quando festivitas sancti Hilarii
+agitur. Item similiter continuatim teneatur a die
+Lunis quae antecedit caput jejunii usque ad diem
+Lunis qui est primus post diem Dominicam octavarum
+Pentecosten. Et tres festivitates sanctae Mariae
+cum suis vigiliis. Et nativitatem sancti Joannis cum
+<pb ed="PL" n="741B"/>
+sua vigilia, et festivitatem sanctorum Justi et Pastoris,
+et Abdon et Sennen, et sancti Felicis, et sancti
+Genesii, et sancti Nazarii, et sancti Laurentii, et
+sancti Michaelis, et festivitatem Omnium Sanctorum,
+et sancti Martini, et duae festivitates sanctae
+Crucis, et Cathedra sancti Petri, et festivitatem
+sancti Ennesii, quae est XII Kal. Septembris, et
+Decollationem sancti Joannis Baptistae, cum vigiliis
+et cum omnibus noctibus jam dictarum festivitatum.
+Et omnes dies et noctes Quatuor temporum. Si
+quis autem infra hanc praedictam trevam Domini
+aliquod malum alicui fecerit, in duplum ei componat,
+et postea per judicium aquae frigidae trevam
+Domini in sede sanctae Eulaliae emendet. Si quis
+autem infra hanc trevam hominem occiderit sine
+<pb ed="PL" n="741C"/>
+aliquo casu, ex consensu omnium Christianorum
+diffinitum est ut omnibus diebus vitae suae exsilio
+damnetur. Si autem cum casu hoc fecerit, egrediatur
+tamen a terra usque ad triennium quem episcopus
+vel canonici existimaverint esse imponendum.
+Si quis vero infra hanc trevam se miserit in aguit,
+vel ipsum aguet stabiliter pro morte vel apprehensione
+alicujus hominis, aut pro apprehensione alterius
+castelli, et tamen si hoc agere non potuerit,
+similiter emendet ad judicium episcopi et canonicorum
+ejus ipsam trevam Domini, sicut faceret si
+fecisset quod agere tentavit. Item prohibuerunt ne
+in terminibus his continuatis trevis, videlicet tempore
+Adventus Domini, seu Quadragesimae, nullus
+castrum vel munitionem aedificare praesumat nisi XV
+<pb ed="PL" n="741D"/>
+diebus ante continuatas praedictas trevas hoc inchoaverit.
+De praedicta autem treva vel pace querela ad
+episcopum vel ad ejus canonicos seu fatigatio omni
+tempore fiat; et sicut superius scriptum est in pace
+de ecclesiis, ita fiat. Et ipsi in quibus episcopus vel
+canonici praedicti se fatigaverint de direptione praefatae
+pacis vel trevae Domini, sive fidejussores, vel
+hostatici pro pace vel treva Domini, et malam fidem
+inde portantes episcopo vel canonicis ejusdem sedis,
+excommunicentur ab episcopo vel a canonicis ejusdem
+sedis cum protectoribus et adjuvantibus se
+quandiu se contenderint sicut infractores pacis vel
+<pb ed="PL" n="742A"/>
+trevae Domini, ipsi et res eorum non habeantur in
+pace et treva Domini.</p>
+<p>Ego Gauzfredus comes juro tibi Petro Helenensi
+episcopo et facio tibi hostaticum ut per duo tempora
+anni, scilicet ad dedicationem B. Eulaliae, id est
+VIII Idus Octobris, et ad caput jejuniorum, per unumquemque
+annum, quandiu vixeris, revertar ad hanc
+sedem B. Eulaliae; et non separabo hinc me sine
+licentia tua vel ipsorum clericorum quibus tu commiseris,
+si aes non habuero; et si aes habuero, eo
+transito infra VIII dies revertar, et non separabo
+hinc me sine licentia tua vel ipsorum clericorum
+quibus tu commiseris, per Deum et haec sancta.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>II. <hi>Synodus Helenensis sub Oliba episcopo Ausonensi.</hi> </head>
+<p>
+          <pb ed="PL" n="742B"/>Anno Dominicae Incarnationis XXVII post millesimum,
+XVII Kal. Junii, convenit Oliba pontifex Ausonensis
+ad vicem Berengarii Elenensis episcopi
+tunc temporis in transmarinis partibus peregrini una
+cum Udalchero sanctae Elenensis Ecclesiae archipresbytero,
+et Gancelino archidiacono, et Ellemaro
+sacriscrinio et Coraule, Gauzberto, et caeteris praefatae
+sedis canonicis, coetumque sacrorum ducum,
+catervam quoque fidelium, non solum virorum, sed
+etiam feminarum. Convenerunt autem in comitatu
+Rassilionense, in prato Tulujes. Quo cum convenissent,
+primo rogantes Domini misericordiam ut corda
+fidelium suorum ad se converteret, mentes quoque
+et actus dirigeret, dein requisierunt si quae hactenus
+a praefatis episcopis statuta fuerant observarentur.
+<pb ed="PL" n="742C"/>
+Sed cum pene omnia invenissent nisi solum pedibus
+conculcata, sed etiam oblivioni dedita, iterum
+reparare studuerunt eodem tenore quo fuerant hactenus
+condita. Constituerunt itaque praefati episcopi
+simul cum omni clero et fideli populo ut nemo
+in toto supradicto comitatu vel episcopatu habitans
+assaliret aliquem suum inimicum ab hora sabbati
+nona usque in die Lunis hora prima, ut omnis homo
+persolvat debitum honorem diei dominico, neque
+ullo modo aliquis assaliret monachum cum clericum
+sine armis incedentem, neque aliquem hominem ad
+ecclesiam cum concilia euntem vel redeuntem, neque
+aliquem hominem cum sportella proficiscentem,
+neque aliquem hominem cum feminis euntem, neque
+aliquis auderet ecclesiam vel domos in circuitu
+<pb ed="PL" n="742D"/>
+positas a XXX passibus violare aut assallire. Hoc autem
+pactum sive treguam ideo constituerunt, quoniam
+divina lex et pene omnis Christiana religio ad
+nihilum deducta, ut legitur, abundabat iniquitas, et
+refrigescebat caritas. Et ideo praecipimus nos supradicti
+episcopus, clerus simul, et omnis ordo serviens
+divinis cultibus, et coram Deo interdicimus ut nullus
+homo vel femina de suprascriptis aliquid voluntarie
+temerare vel infringere praesumat, nec invadat res
+sanctae matris ecclesiae Elenensis sive caeteris ecclesiis
+vel monasteriis debitas. Neque aliquis, se
+sciente, in incestu usque ad sextum gradum permaneat.
+<pb ed="PL" n="743A"/>
+Neque aliquis uxorem propriam dimittat, nec
+alteram feminam habeat. Quod si quis fecit, sive
+inantea fecerit, nisi resipuerit et pro posse emendaverit
+et ad plenam satisfactionem sanctae matris
+Ecclesiae coram supradictis canonicis infra mensium
+trium spatium venerit, a liminibus sanctae catholicae
+Ecclesiae et omnium Christianorum coetu excommunicatus
+permaneat. Et ut noveritis omnes quale
+peccatum sit jungi excommunicatis, nullus Christianus
+debet manducare cum eis, vel bibere, neque
+osculum eis porrigere, neque cum eis loqui nisi de
+satisfactione; neque si excommunicati defuncti
+fuerint, debentur ad ecclesias sepeliri; neque aliquis
+clericus vel fidelis debet pro eis orare. Si vero
+pro nihilo duxerint excommunicationem, transactis
+<pb ed="PL" n="743B"/>
+tribus mensibus, anathematis vinculo, id est, ut
+perditi sicut Judas proditor, damnentur. Et si, quod
+Deus avertat, in hac perfidia obierint, corpora illorum
+cum psalmis et hymnis vel spiritalibus canticis
+non ducantur ad sepulturam, nec inter fideles mortuos
+eorum nomina ad sacrum altare recitentur.
+Et quia peccatum perpetraverunt ad mortem, nisi
+poenituerint, sine fine damnentur in aeternam damnationem.
+Omnibus canonicis suprascriptae sedis
+interdicimus coram Deo et sanctis ejus ut nullus eorum
+de his aliquid solvere audeat sine consensu
+praefati archipresbyteri vel archidiaconorum sive
+sacriscrinii et caputscholaris vel caeterorum fratrum
+canonicorum. Ministeria autem divina sine intermissione
+fiant pro excommunicatis per spatium trium
+<pb ed="PL" n="743C"/>
+mensium, ut det illis Deus poenitentiam, et resipiscant
+a laqueis diaboli, a quibus capti tenentur ad
+ipsius voluntatem. Quod qui noluerit perficere, noverit
+se multandum, nisi resipuerit, suprascripta
+excommunicatione. Omnibus autem supradicta observantibus
+pax et misericordia concedatur a Domino
+Jesu Christo hic et in perpetuum. Amen.</p>
+</div>
+
+<div type="textpart" n="4">
+        <head>III. <hi>Concilium Narbonense habitum anno</hi> 1054.</head>
+<p>Anno Dominicae Incarnationis millesimo quinquagesimo
+quarto, indictione septima, epacta nona,
+concurrente V, octavo Kal. Septembris, conventus
+erat apud urbem Narbonam decem venerabilium
+episcoporum, Bernardi scilicet Biterrensis, et Gonterii
+Agathensis, et Rostagni Luctevensis, et Arnaldi
+<pb ed="PL" n="743D"/>
+Magalonensis, Froterii quoque Nemausensis, Guifredi
+vero Carcasensis, imo Berengarii Gerundensis,
+Guifredi Barchinonensis, nec non et Guillelmi Albiensis;
+inter quos fuere legati domni Guillelmi
+Urgellensis videlicet Berengarii, et Ugonis Uzetensis.
+Praesidente domno Guifredo, praedictae urbis
+archipraesule, cujus industria praedicta synodus,
+opitulante Petro Ramundi comite, atque Berengario
+vicecomite, una cum abbatum et clericorum ac quorumdam
+nobilium et ignobilium non minima multitudine,
+ad confirmandam pariter et custodiendam
+tregam et pacem et dilectionem quam universalis
+Ecclesia unanimiter instituit, et reformandum ejusdem
+statum, qui a pravis conculcabatur hominibus,
+<pb ed="PL" n="744A"/>
+Dominicis obtemperantes jussibus pro temporalibus
+commodis commissae sibi plebi impensis, a summo
+omnium pastore, ut aeterna praemia mereantur adipisci
+in saecula. Primo ergo omnium institutionum
+nostrarum, quae in hoc tomo scribenda sunt, monemus
+et mandamus secundum praeceptum Dei et
+nostrum ut nullus Christianorum alium quemlibet
+Christianum occidat, quia qui Christianum occidit,
+sine dubio Christi sanguinem fundit. Si quis vero,
+quod non optamus, injuste hominem occiderit, per
+legem eum emendet.</p>
+<p>Iterum mandamus atque confirmamus ipsam tregam
+Dei quae a nobis dudum constituta fuerat, et nunc
+a pravis hominibus disrupta esse videtur, ut firmiter
+deinceps ab omnibus teneatur. Igitur obsecramus
+<pb ed="PL" n="744B"/>
+per Deum et monemus ut nemo Christianorum quemlibet
+Christianum requirat ad malefaciendum ab
+occasu solis quartae feriae usque secundae feriae illucescente
+sole. Praecepimus etiam ut a prima Dominica
+adventus Domini usque octavas transactas
+Epiphaniae, sive a prima Dominica quae est ante
+caput jejuniorum usque transactas octavas Paschae,
+sive a Dominica ante Ascensionem Domini usque
+octavas Pentecosten expletas, vel de festivitatibus
+sanctae Mariae, et in vigiliis ejusdem, et in vigilia
+sancti Joannis Baptistae, vel in festivitate ejusdem,
+atque in vigiliis apostolorum, et in festivitatibus
+eorumdem, et in vigilia Vinculae sancti Petri, et in
+festivitate ejusdem, et in vigilia sanctorum Justi et
+Pastoris, et solemnitate eorumdem, et in vigilia sancti
+<pb ed="PL" n="744C"/>
+Laurentii, ejusdemque festivitate, et in festivitate
+sancti Michaelis, et in vigilia omnium sanctorum, et
+in festivitate eorumdem, et in festivitate sancti Martini,
+et in jejuniis quatuor tempora, in praescriptis
+jejuniis, sive festivitatibus, atque vigiliis, nemo
+Christianorum quemlibet alium Christianum laedat,
+neque dehonestare aut depraedare de suis rebus praesumat.
+Hanc tregam Domini firmiter custodiri praecipimus;
+et omnes qui eam tenuerint, et fideliter
+observarint, benedictionem sempiternam ab ipso
+Jesu Christo Domino et Salvatore nostro percipiant,
+et haereditatem aeternae vitae sine fine possideant. Illi
+autem qui rebelles exstiterint vel transgressores,
+sive qui auxilium eis in aliquo praebuerint, tamdiu
+anathematis vinculo subjaceant quousque digne arbitrio
+<pb ed="PL" n="744D"/>
+proprii episcopi satisfaciant. Si quis autem voluntarie
+vel scienter hominem occiderit in hac treuga
+aut apprehenderit, aut castrum cujuslibet tulerit aut
+destruxerit, aut in . . . . . indictam treugam insidiando
+aut aguitando facere volens comprobatus fuerit, ab
+omni coetu Christianorum definitum est ut in omni
+vitae suae perpetuo damnetur exsilio. Si quis autem
+aliter alicui aliquam injuriam fecerit aut damnum,
+in judicio proprii episcopi aut clericorum ejusdem,
+quibus idem episcopus commiserit, secundum modum
+culpae directionem faciat per judicium aquae
+frigidae, aut per exsilium, sicut statutum est. Quicunque
+vero appropinquante Quadragesimae tempore,
+sive Ascensionis Domini, vel Pentecostes,
+<pb ed="PL" n="745A"/>
+necnon et Adventus Domini, qui est per tregam Domini.
+castrum vel munitionem construere voluerit,
+non illi facere hoc liceat, nisi duas hebdomadas
+cunctis scientibus ante praedictum tempus incipiant.
+De debitoribus vero et fidejussoribus praecipimus ut
+si contendunt ea quae debent, projiciantur ab Ecclesia,
+et in illorum parochias nemo faciat sacrum ministerium
+usque praescripti debitores reddant debita.
+Oliveta namque, cujus pignoribus in ipso aquarum
+diluvio pacem legimus terris redditam, et de cujus
+liquore sanctum chrisma conficitur, necnon et altaria
+sancta illuminantur, sub tam firmam pacem
+statuimus ut nemo Christianorum eam praecidere
+audeat, vel ad deformitatem truncare, neque
+earumdem fructus rapere. Quod qui fecerit, juxta
+<pb ed="PL" n="745B"/>
+quod definitum de caeteris, per tregam Dei ea emendet.
+Oves ergo et earum pastores eas custodientes
+similiter in tregam Dei permaneant cunctis diebus
+in cunctis locis, ita ut nullus Christianus eas depraedare
+praesumat, neque illas neque illarum pastores
+laedere vel invadere. Quod qui fecerit, per Dei
+tregam hoc totum emendet.</p>
+<p>
+          <emph>DE PACE.</emph>
+        </p>
+<p>Pacem autem a nobis sive a principibus olim
+constitutam mandamus sive firmamus ut ab hodierna
+die et deinceps ecclesiam nullus hominum
+infringat, neque mansiones quae in circuitu ecclesiarum
+sunt et erunt, neque aliquid ex omnibus
+quae infra XXX passus sunt ecclesiae et erunt, violenter
+<pb ed="PL" n="745C"/>
+auferre audeat, aut praesumere (nisi episcopus,
+aut cui ipse jusserit, propter suum censum,
+aut propter hominem excommunicatum, excepta
+munitione quae infra praedictos passus XXX ecclesiae
+sita fuerit) ad concitandum bella et contentiones.
+Censemus iterum ut ne quis hominum terras vel
+res cujuscunque ecclesiae vindicare praesumat sine
+dono et permissione illius cujus eadem ecclesia
+fuerit. Redditus vero synodales nemo laicorum in
+opus suum retineat praeter consensum episcoporum
+vel clericorum, sed quibus jure debentur omnino
+restituat. Monemus iterum ut nullus laicorum in
+opus suum retineat primitias, neque oblationes,
+neque coemeteriorum pretia, neque ova, aut ea quae
+ad eos dantur per aspersionem salis et aquae in
+<pb ed="PL" n="745D"/>
+Coena Domini, neque trigintarios ( <hi>les trentenaires</hi> )
+qui recte debentur a clericis recipi pro fidelium
+defunctorum orationibus, sed clericis qui eisdem
+ecclesiis praesunt utendos relinquat; nec quidquam
+ex fevo quod pro eadem ecclesia tenet minuere
+praesumat. Clericis quoque, monachis, atque sanctimonialibus
+feminis, et comitibus eorum militaria
+arma non portantibus, ut aliquid ex bonis eorum
+nemo apprehendat, nec rapiendo auferat. Eas vero
+res, et terras, ac vineas, et caetera quae in jus proprium
+ac dominium canonici, et monachi, sanctimoniales
+feminae habent et habere noscuntur, nullus
+hominum vel feminarum invadere, rapere aut tollere
+<pb ed="PL" n="746A"/>
+praesumat, nec aliquid inde usurpare; neque
+per vim, neque per vicariam, neque per districtionem
+ibi ullam hospitalitatem accipiat, nisi per
+missionem vel donum episcoporum vel canonicorum
+et abbatum, ad quos proprie eadem res pertinuerit,
+acquirere potuerint. Insuper eas villas et
+mansos, terras et vineas, sive ecclesias, quae a fidelibus
+Dei collatae esse videntur in opus canonicorum,
+ut commune inde viverent, quae veraciter sciri
+potest in hoc opus data esse noscuntur, nullius
+persona hominum ausus sit habere vel retinere,
+neque per vicariam, neque per fevum, neque per
+bajuliam, neque per ullam vocem, sine propria
+voluntate episcopi et canonicorum, vel abbatum,
+canonicorum, aut quos eas res pertinere noscuntur,
+<pb ed="PL" n="746B"/>
+cum voluntate canonicorum suorum, nisi quantum
+praescripti canonici cum praescriptis senioribus communiter
+voluerint.</p>
+<p>Statuimus autem inter vos de contentionibus terrarum,
+et de debitoribus et fidejussoribus, Dei auctoritate
+et nostra, ut nemo ex eis vindictam sumat
+donec ante sui proprii episcopi et potestatis cujus
+ditionis fuerit praesentiam veniens, causam suam
+exponat, ut alicujus eorum judicio terminetur atque
+definiatur. Episcopus autem et princeps regionis
+ipsius, quibus eadem res pertinuerit ad distringendum,
+noceat resistenti, et adjuvet obedientem.
+Nullus etiam Christianorum ullam substantiam villani
+non apprehendat, nisi tantum corpus suum
+<pb ed="PL" n="746C"/>
+per forfacturam quam ipse per se faciat, et non
+distringat eum nisi per directum. Caballarium autem
+nemo apprehendat, ut redut faciat neque
+faciat, neque substantiam ejus tollat, nisi tantum
+per directum. Rapinas et praedas ex quibuslibet
+Christianorum nemo virorum aut mulierum faciat.
+Praecipimus etiam ut equas nemo rapiat, nisi homo
+desuper inventus fuerit armatus. Aleses vero nemo
+incendat. Furi praenotato et publico, latronique
+atque praedoni in Christianis nemo auxilium praebeat,
+neque ad illud agendum eum conducat, se
+sciente, usque ad satisfactionem veniant. Negotiatores
+et oratores qui ferunt sportas, nemo substantiam
+eorum apprehendat.</p>
+<p>Hanc autem institutionem praedictam monemus
+<pb ed="PL" n="746D"/>
+pariter et obsecramus ut omnes homines et feminae
+in praedictis comitatibus sive episcopatibus degentes
+firmiter teneant atque intente custodiant secundum
+suum posse. Quod si quis eorumdem hominum vel
+feminarum praedictam pacem ac institutionem praesumptuose
+infregerit, et infra XI dies non emendaverit,
+noverit se tandiu extraneum a Christianorum
+consortio et a liminibus sanctae Dei Ecclesiae segregatum
+donec ei cui damnum pertulerit duplum restituat,
+et potestati illius terrae in qua illud actum
+fuerit XL solidos emendet; et episcopo ejusdem
+terrae emendet, manu propria jurando super altare
+sedis, aut super quo liberavit, quo episcopus jusserit,
+quia amplius emendare non debeat pro transgressione
+<pb ed="PL" n="747A"/>
+excommunicationis; aut emendet ei XL
+solidos sine sacramento. Dicimus iterum ut haec
+institutio ab omnibus firmiter teneatur sicut superius
+scriptum est, praeter eos qui de suo alode vel
+fevo sive bajulia institutores exstiterint. Quam institutionem
+quicunque transgressus fuerit, obedire
+nolens supradictis institutionibus, presbyter ei missam
+non cantet, neque ullum sacrum officium, neque
+communicet eum, vel sepeliat, se sciente. Si
+autem quislibet hominum vel feminarum ab hac die
+et deinceps ausu temerario hujus nostrae institutionis
+violator exstiterit, anathematis vinculo feriatur,
+et a sancta Dei Ecclesia procul pellatur, et
+ab omnium coetu Christianorum tandiu separetur
+donec ad satisfactionem indubitanter veniat.
+</p>
+      </div>
+
+<div type="textpart" n="5">
+        <head>IV. <hi>Excerpta concilii apud sanctum Aegidium habiti anno</hi> 1056.</head>
+
+<pb ed="PL" n="747B"/>
+<p>Ex concilio apud sanctum Aegidium peracto, ubi
+facta est synodalis collatio Patrum, episcoporum
+videlicet Gallicanorum XXII; quorum unanimiter
+consensus et par votum hoc definivit
+quod
+hic titulatum memorandum mandamus, cum personis
+suppositis. Hi sunt: Raimbaldus Arelatensis,
+Laudegarius Viennensis, cum legatis Narbonensis
+primae praesulis vice fungentibus, Froterius Nemausensis,
+Ugo Uceticensis, Wilelmus Albiensis, Bernardus
+Lutevensis, Geraldus Vivariensis, Petrus
+Vasensis, Udalricus Tricastrinensis, Franco Vendacensis,
+<pb ed="PL" n="747C"/>
+Clemens Cavillonensis, Petrus Aquensis,
+Pontius Massiliensis, Deodatus Telonensis, Gaucelinus
+Forojuliensis, Andreas Nicensis, Durandus
+Vincensis, Bertrandus Regensis, Ugo Senaciensis,
+Pontius Glandensis, Ugo Dignensis. Hi omnes
+collecti in unum tale sancitum dederunt decretum.
+
+        </p>
+        <div type="textpart" n="1">
+            <head>1.</head>
+          <p>
+ Canonicam promulgantes sententiam, ut loca
+canonicorum, ac monachorum coenobia, vel villas
+sacris ordinibus ecclesiarum designatas nullius conditionis
+persona invadere tentet ab hodie usque in
+perpetuum nec hospitalitatis causa, nec ingenio
+malae insitae consuetudinis, nisi cum necessitas
+coegerit, quantum ad usum naturae pertinuerit, sine
+destructione loci.</p>
+        </div>
+<pb ed="PL" n="747D"/>
+
+<div type="textpart" n="2">
+          <head>2. </head>
+          <p>
+Ecclesias autem quae intra castellum aut civitatem
+fundatae fuerint, aut in villis vel in agris, illae
+videlicet in quibus aedificium ad debellandum non
+habetur, vel cum quibus seditio non exercetur, nec
+malefactorum excursus ad reparanda damna civilia
+vel communia fieri comprobatur, hanc pari consensu
+volunt et definiunt habere potestatem ut nemo
+infra terminum XXX dextrorum circa ecclesias positum
+quidquam rapere praesumat, nec ulli personae
+<pb ed="PL" n="748A"/>
+nocenti aut innocenti malum ingerat, nisi cum ipso
+termino malefactor damnum intulerit. Hoc excommunicant
+sub anathemate in perpetuum.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ Militibus autem majoribus vel minoribus hoc
+praecipiunt, ut ab hodie usque in nativitatem sancti
+Joannis nullus arma ferre praesumat quacunque de
+causa, nisi sui solutione episcopi.
+</p>
+          <p>Data pridie Non. Septembris.</p>
+</div>
+      </div>
+
+<div type="textpart" n="6">
+        <head>V. <hi>Concilium Trojanum habitum ab Urbano II anno</hi> 1093.</head>
+<p>Anno Dominicae Incarnationis 1023, indictione I,
+hebdomada Quadragesimae prima, VI Idus Martii,
+convenit Trojae in Apulia concilium episcoporum
+fere LXXV, abbatum XII. Secundo itaque die, cum
+<pb ed="PL" n="748B"/>
+de quibusdam infra consanguinitatis lineam copulatis
+actum fuisset, tandem consentientibus omnibus
+hoc super eis capitulum promulgatum est.
+
+        </p>
+        <div type="textpart" n="1">
+            <head>1.</head>
+          <p>
+ Episcopi quorum dioecesani sunt eos usque
+in Pentecosten trina advocatione conveniant. Tunc
+si duo viri, vel tres, consanguinitatem jurejurando
+firmaverint, vel ipsimet forte confessi fuerint,
+conjugia dissolvantur. Si vero neutrum contigerit,
+episcopi eos per baptismum Christi, per fidem
+Christi, per Christi judicium, in vera obedientia
+obtestentur quatenus palam faciant utrum se, sicut
+fama est, consanguineos recognoscant. Si negaverint,
+sibi ipsis relinquendi sunt, ita tamen ut si
+aliud in conscientia habeant, se a liminibus Ecclesiae,
+a corpore et sanguine Domini, a fidelium communione
+<pb ed="PL" n="748C"/>
+neverint segregatos, atque infames effectos,
+donec ab incesti facinore desinant. Si se judicio
+episcoporum segregaverint, si juvenes sunt,
+alia matrimonia contrahere non prohibeantur.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ Si quis treviam Dei fregerit, usque tertio
+ad satisfactionem ab episcopo moneatur. Quod
+si nec tertio satisfacere consenserit, episcopus,
+vel cum metropolitani consilio, aut cum duobus
+aut uno vicinorum episcoporum, in rebellem
+anathematis sententiam dicat, et per scripturam
+episcopis circumquaque denuntiet. Sic excommunicatum
+episcoporum nullus in communionem
+suscipiat; imo, scriptura suscepta, sententiam
+quisque confirmet. Si quis aliter praesumpserit,
+ordinis sui periculo subjacebit. Responsum est ab
+<pb ed="PL" n="748D"/>
+omnibus: Fiat.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="7">
+        <head>VI. <hi>Synodale decretum de pace, quae vulgo</hi> TREVIA DEI <hi>dicitur</hi> , <hi>constitutum a Willelmo seniore, rege Anglorum ac duce Northmannorum, et episcopis Northmanniae, apud Cadomum an.</hi> 1042. <note>(MANSI Concil. t. XIX, col. 597 ex BESSIN., Concil. prov. Rothom.)</note> </head>
+<p>Fratres in Domino charissimi, in pace quae vulgo
+dicitur trevia Dei, et quae die Mercurii sole occidente
+<pb ed="PL" n="749A"/>
+incipit, et die Lunae sole nascente finit, haec
+quae dicam vobis promptissima mente dehinc in antea
+debetis observare. Nullus homo, nec femina hominem
+aut feminam unquam assaliat, nec vulneret,
+nec occidat, nec castellum, nec burgum, nec villam
+in hoc spatio quater dierum et quinque noctium
+assaliat, nec depraedetur, nec capiat, nec ardeat ullo
+ingenio, aut violentia, aut aliqua fraude. Quod si
+aliquis, quod absit, illam non tenendo quae praecipimus
+infregerit: si non XXX annorum poenitentiam
+in exsilio fecerit, et antequam ab episcopatu nostro
+exeat, quidquid fecit contra pacem, emendaverit, a
+Domino Deo sit excommunicatus, et a tota Christianitate
+sit separatus. Quicunque vero illi aliqua in re
+communicaverit, aut consilium sive adjutorium dederit,
+<pb ed="PL" n="749B"/>
+aut ullum colloquium, nisi ut ad poenitentiam
+veniat, et ut dictum est, ab hoc episcopatu exeat
+habuerit, similiter sit excommunicatus, donec ad
+emendationem venerit. Quod si ille sanctae pacis
+violator miserrimus, priusquam accepta poenitentia
+XXX annorum exsul moriatur, nullus Christianorum
+praesumat illum visitare, aut corpus a loco in quo
+jacuerit tollere, nec quidquam ex substantiae suae
+bonis accipere.</p>
+<p>Praeterea, fratres, hanc pacem et treviam Dei,
+de terris ac de bestiis, insuper de rebus omnibus
+quae haberi possunt, tenebitis inter vos. Quod si
+quis aut aliquam bestiam, aut etiam obolum sive
+vestimentum in ista pace tulerit alieni, sit excommunicatus
+donec ad emendationem veniat. Quod si
+<pb ed="PL" n="749C"/>
+ad emendationem voluerit venire, primum reddat
+quod rapuit, aut tantum quanti erat pretii quod
+abstulit. Dehinc VII annis poeniteat infra episcopatum.
+Si autem moriatur priusquam satisfaciat et
+poenitentiam sumat, non sepeliatur, nec a loco quo
+obiit moveatur, nisi pro illo parentes ejus satisfecerint
+ei, cui injuriam fecit. Caeterum in hac pace
+nullus nisi rex aut comes hujus patriae caballicationem
+aut hostilitatem faciat: et quicunque in
+caballicatione aut hostilitate regis fuerit, in hoc
+<pb ed="PL" n="750A"/>
+episcopatu nihil plus quam sibi ac suis equis necessaria
+ad victum accipiant. Mercatores autem, et
+omnes homines qui ab aliis regionibus per vos transierint,
+pacem habeant a vobis.</p>
+<p>Hanc etiam Dei treviam ab initio Adventus Dominici
+usque ad octavas Epiphaniae, et a Capite Jejunii
+usque ad octavas Paschae, et a diebus Rogationum
+inchoantibus usque ad octavas Pentecostes per
+omnes dies tenebitis. Presbyteris autem praecipitur
+ut in festivitatibus ac diebus Dominicis omnes illos
+qui hanc pacem observaverint, pro illis preces
+agendo, benedicant; illos vero qui infregerint, aut
+qui infractoribus consenserint, maledicant. Si quis
+autem se pacem nescienter dixerit infregisse prius sacramentum
+faciat, calidumque judicii ferrum portet.</p>
+</div>
+
+<div type="textpart" n="8">
+        <head>VII. <hi>Germanicum incerti loci concilium quo Trevae Dei pia et sancta institutio stabilita est, anno circiter 1041 celebratum. <note>(MANSI, Concil. t. XIX, col. 593, ex ms. Talverae.)</note>
+          </hi> </head>
+
+<pb ed="PL" n="750B"/>
+<p>In nomine Dei Patris omnipotentis, et Filii, et
+Spiritus sancti. Raginbaldus Arelatensis archiepiscopus,
+cum Benedicto Avenionensi, et Nitardo
+Nicensi episcopis, necnon et venerabili abbate
+domno Odilone una cum omnibus episcopis, et
+abbatibus, et cuncto clero per universam Galliam
+habitantibus, omnibus archiepiscopis, episcopis,
+presbyteris, et cuncto clero per totam Italiam commorantibus,
+gratia vobis et pax a Deo Patre omnipotente,
+<pb ed="PL" n="750C"/>
+qui est, et qui erat, et qui venturus est.</p>
+<p>Rogamus vos, et obsecramus omnes, qui timetis
+Deum, et creditis in eum, et ipsius sanguine redempti
+estis, ut caveatis et provideatis vos ad salutem animarum
+et corporum, et sequamini vestigia Dei,
+pacem habentes ad invicem, ut cum ipso mereamini
+pacem, et tranquillitatem perpetuam possidere. Recipite
+ergo, et tenete pacem, et illam trevam Dei,
+quam et nos, divina inspirante misericordia de coelo
+nobis transmissam jam accepimus et firmiter tenemus,
+ita constitutam, et dispositam, videlicet ut ab
+<pb ed="PL" n="751A"/>
+hora vespertina diei Mercurii inter omnes Christianos
+amicos et inimicos, vicinos et extraneos, sit firma
+pax et stabilis treuva usque in secundam feriam, id
+est die Lunae ad ortum solis, ut istis quatuor diebus
+ac noctibus omni hora securi sint, et faciant quidquid
+erit opportunum ab omni timore inimicorum
+absoluti, et in tranquillitate pacis, et istius treuvae
+confirmati. Quicunque hanc pacem, et treuvam Dei
+observaverint, ac firmiter tenuerint, sint absoluti a
+Deo Patre omnipotente, et Filio ejus Jesu Christo,
+et Spiritu sancto, de sancta Maria cum choris virginum,
+et de S. Michaele cum choris angelorum, et
+de S. Petro principe apostolorum cum omnibus
+sanctis, et fidelibus cunctis nunc et semper, et per
+omnia saecula saeculorum. Qui vero treuvam promissam
+<pb ed="PL" n="751B"/>
+habuerint, et se sciente infringere voluerint,
+sint excommunicati a Deo Patre omnipotente, et
+Filio ejus Jesu Christo, et Spiritu sancto, et de omnibus
+sanctis Dei, sint excommunicati, maledicti, et
+detestati hic et in perpetuum, et sint damnati sicut
+Dathan, et Abiron, et sicut Judas, qui tradidit Dominum,
+et sint dimersi in profundum inferni, sicut
+Pharao in medio maris, si ad emendationem non
+venerint, sicut constitutum est. Videlicet si quis in
+ipsis diebus treuvae Dei, homicidium fecerit, exsul
+factus, atque a propria patria ejectus Jerusalem
+tendens, longinquum illic patiatur exsilium. Si vero
+in aliis quibuslibet rebus supradictam treuvam Dei
+et pacem fregerit, examinatus per decreta legum
+saecularium, juxta modum culparum cogatur persolvere,
+<pb ed="PL" n="751C"/>
+et per sanctorum canonum regulas duplicata
+poenitentia judicabitur. Quod ideo dignum ducimus,
+ut si promissionem illic factam in aliquo
+corrumpere praesumpserimus, mundano, et spiritali
+judicio dupliciter condemnemur. Credimus namque
+istam causam a Deo nobis coelitus inspiratam divina
+<pb ed="PL" n="752A"/>
+opitulatione, quia apud nos, ut credimus, nihil boni
+agebatur, quando a Deo populo suo transmissa est.
+Dominica certa dies non celebrabatur, sed cuncta
+servilia opera in ea fiebant. Promisimus itaque Deo
+ac devovimus quatriduum, ut supra diximus, ut
+feria V propter ascensionem, feria VI propter Christi
+passionem, sabbatum pro veneratione sepulturae, et
+ut Dominica resurrectio inviolabiliter celebraretur,
+ab omnibus rurale opus in ea omnino non fieret,
+inimicus inimicum non formidaret, secundum auctoritatem
+a Deo collatam, et ab apostolis traditam.
+Omnes, qui hanc pacem, et Dei treuvam amaverint,
+benedicimus, et absolvimus, sicut superius dictum
+est. Illos autem, qui contradicunt, excommunicamus,
+maledicimus, et anathematizamus, et a liminibus
+<pb ed="PL" n="752B"/>
+sanctae matris Ecclesiae eliminamus. Cum autem
+evenerit cuiquam vindicare in eos qui hanc chartam
+et Dei treuvam irrumpere praesumpserint, vindicantes
+nulli culpae habeantur obnoxii, sed sicut
+cultores causae Dei ab omnibus christianis exeant,
+et redeant benedicti. Si vero residuis diebus aliquid
+sublatum fuerit, et in diebus treuvae obviaverit,
+omnino non teneatur, ne occasio inimico data videatur.
+Praeterea rogamus vos, fratres, ut in quacunque
+die apud vos praedicta pax et treuva constituta
+fuerit, ipsum diem devote recolatis in nomine
+sanctae Trinitatis. Latrones quoscunque de vestra
+regione ejiciatis, et abominemini, maledicatis, et
+excommunicetis ex parte omnium sanctorum qui
+supra scripti sunt. Decimas vero vestras et primitias
+<pb ed="PL" n="752C"/>
+de laboribus vestris Deo offeratis. De bonis vestris
+ad ecclesias deportetis pro salute vivorum et defunctorum,
+ut Deus vos liberet ab omnibus malis in
+hac vita, et post hanc vitam perducat vos ad regna
+coelorum, qui cum Deo Patre, et Spiritu sancto vivit
+et regnat Deus in saecula saeculorum. Amen.
+
+</p>
+      </div>
+</div></body></text></TEI>

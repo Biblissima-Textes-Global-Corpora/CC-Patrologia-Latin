@@ -1,0 +1,1710 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>In Cantica canticorum</title>
+      <author><persName>Alcuinus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Alcuinus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">100</biblScope>
+        <biblScope unit="column" from="639A" to="666D"/>
+        <idno type="mlat-text">21413</idno>
+        <idno type="mlat-source">Alcuin.InCaCa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1047/21528/21413"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM PRAEVIUM.</head>
+
+<pb ed="PL" n="639A"/>
+<p>Scripsisse beatum Alcuinum brevem in Cantica canticorum
+commentarium ipse ejus Vitae scriptor disertis
+verbis testatur:  « In Proverbiis, inquiens, Salomonis,
+et Ecclesiaste, in Canticisque canticorum (scripsit) luculenta
+sub brevitate. »  Idipsum confirmant aliquot
+mss. codices, in quibus similem commentarium sub
+nomine Alcuini contineri industrii quidam bibliothecarii
+fidem faciunt. Sic in catal. mss. collectionis Harleianae,
+vol. I, notatur cod. 212 membr. in 4<hi rend="superscript">o</hi>, continens
+n. 2 Commentarium Alcuini in Cantica cant.,
+qui fol. 100 <hi rend="italic">b,</hi> ab his verbis initium capit: <hi rend="italic">Incipit
+liber Cantici canticorum, i. e. meliora meliorantium,
+sicut Sancti sanctorum.</hi> Similiter in catal. mss. Angliae
+et Hiberniae, edit. Oxonii 1679 fol. inter codd.
+mss. bibliothecae Jacobaeae n. 8676 recensetur, <hi rend="italic">Albini
+Commentarius in Cantica canticorum.</hi> In bibliotheca
+San-Laurentiana Leodii ord. S. Bened. exstat: <hi rend="italic">Alcuinus
+seu Albinus super Ecclesiasten et Cantica canticorum.</hi> 
+<pb ed="PL" n="639B"/>
+Clarissimus pariter ac celeberrimus Montefauconius,
+tom. I et II Bibl. bibliothecarum, plures
+codices, eumdem commentarium continentes, summa
+fide recenset, tom. I, pag. 628, scribit:  « In bibliotheca
+regis Angliae: <hi rend="italic">Alcuini in Cantica.</hi> »  Tom. II,
+pag. 1202: In bibl. Gemmeticensi: <hi rend="italic">Alcuini Expositio
+in Cantica canticorum.</hi> »  Pag. 1222. « In bibl. S.
+Albini Andegavensi: <hi rend="italic">Expositio Alcuini in Cantica canticorum.</hi> » 
+Pag. 1239:  « In bibl. Monast. S. Audonei Rothom.: <hi rend="italic">Alcuinus in Cantica canticorum.</hi> 
+ »  Pag. 1253:
+ « In bibl. monast.  B. V. de Becco: <hi rend="italic">Brevis Expositio
+in Cantica canticorum, nomine Ecclesiae et Synagogae.
+Est Alcuini abbatis,</hi> ut ibidem notatur. »  Pag. 1284:
+ « In bibl. Divio-Benigniana: <hi rend="italic">Albini Expositio Cantici
+<pb ed="PL" n="640A"/>
+canticorum.</hi> »  Pag. 1342:  « In bibl. abbatiae Savinianensis
+ord. Cisterc.: <hi rend="italic">Alcuinus in Cantica canticorum.</hi> » 
+Pap. 1361:  « In bibl. monast. S. Michaelis in periculo
+maris: <hi rend="italic">Expositio Alcuini super Genesin, in Cantica
+canticorum.</hi> »  Demum in Ecloga Oxonio-Cantabrigiensi,
+seu catalogo mss. Angliae, Alcuino tribuitur <hi rend="italic">Compendium super Cantica canticorum,</hi> 
+ quod fortassis
+idem est cum Compendio a cl. Patritio Junio edito,
+quod hic exhibemus.</p>
+<p>Huic mss. codicum fidei pondus addunt celeberrimi
+scriptores, Helinandus apud Vincent. Bellov., lib.
+XXIII Spec. Histor., cap 173; Trithemius, lib. de
+Script. eccl. et lib. II de Viris illustr.  O. S. B., cap.
+26; Joan. Baleus, centur. II Script. Britan.; Conrad.
+Licostenes in Epitome Bibl. Conradi Gesneri; Possevinus
+in Apparat. sacro, tom I.</p>
+<p>Mirum eruditos Hist. Litt. Franciae scriptores haec,
+quae praemisimus, testimonia insuper habuisse ac negasse
+ quod e penna Alcuini integer aliquis commentarius
+in Cantica canticorum fluxerit, et quod
+<pb ed="PL" n="640B"/>
+omnis ejus labor in praedictum librum intra expositionem
+unius versiculi 6 capitis VI in epist. ad Daphnin
+suum discipulum, in fine hujus opusculi exhibenda,
+contentam, constiterit. Hanc enim interpretationem
+adducta testimonia, quae non de expositione
+unius tantum particulae seu versiculi Cantici canticorum,
+sed de commentario in Cantica canticorum, hoc
+est, integrum hunc librum loquuntur, minime admittunt.
+Magis falluntur iidem viri, alias doctissimi, dum
+admodum confidenter asseverant, loc. cit. pag. 336,
+Compendium illud in Cantica cant., quod anno 1638
+Londini cum commentariis Gilberti Foliot, a Patricio
+Junio editum est, nihil aliud esse quam eamdem ad
+Daphnin epistolam. Praeceps enim hoc judicium solo
+<pb ed="PL" n="641A"/>
+ejus editionis, cujus quidem praefatis viris alias sane
+egregiis copia non fuit, intuitu refellitur.</p>
+<p>Certum igitur, fide saltem historica, esse debet,
+Alcuinum nostrum non tantum aliquam particulam,
+sed integrum librum Cantici canticorum brevi stylo,
+seu, ut Vitae ejus scriptor loquitur, <hi rend="italic">luculenta sub brevitate</hi> 
+exposuisse. Nunc inquirendum restat, utrum
+Compendium hocce, quod ex editione Londinensi, a
+Patricio Junio curata, exhibemus, sit ille ipse labor
+quem Alcuinus in illo libro exponendo posuit? Pro
+Alcuino pugnat auctoritas viri cl. Patricii Junii bibliothecarii
+regii, et veterum monumentorum scrutatoris
+seduli, qui illud Compendium sub nomine Alcuini,
+absque haesitatione, e bibliotheca regia, primo
+in publicum protulit; quod eum haud facturum
+fuisse merito praesumitur, nisi fide cujusdam <hi rend="bold">392</hi> 
+codicis ms., omni novitatis aut corruptionis suspicione
+carentis, fuisset suffultus. Huic auctoritati robur
+addit codex ms. 69 bibliothecae regiae Vaticanae,
+in-8<hi rend="superscript">o</hi>, saec. X exaratus, cujus mihi copia facta est ab
+<pb ed="PL" n="641B"/>
+em. D. cardinali Passioneo, tunc illius bibl. praefecto,
+etiam post fata in republica litteraria summis laudibus
+celebrando: in quo codice idem Compendium,
+paucis, quae notamus, mutatis, non quidem praefixo
+nomine, inter epistolas tamen Alcuini comprehenditur.
+Stylus denique quo iste commentarius exaratus
+est a stylo Alcuini minime abhorret, quamvis idem
+in suis commentationibus, ubi plerumque, more illius
+aevi, priorum Patrum sententiae deflorantur, constantem
+characterem, ut in epistolis e proprio genio, scriptis,
+non servet.</p>
+<p>Et haec quidem fundamenta sat firma esse nemini
+non videbuntur, ut hoc expositionis Cantici canticorum
+Compendium Alcuino, tanquam vero auctori,
+attribui absque allucinationis periculo possit. Fateor
+equidem, mihi de vero hujus commentationis auctore
+quoddam dubium injectum fuisse, dum Angelomi abbatis
+Luxoviensis Stromata in Cantica canticorum,
+tom. XV Bibl. SS. PP. edit. Lugdunensis, pag. 415 et
+<pb ed="PL" n="641C"/>
+seqq., pervolvendo reperissem, ibidem hanc nostram
+Expositionem, maximam partem, quoad sententias et
+ipsa etiam verba contineri. Animadvertens tamen
+Angelomum omnia pene quae seu in libros Regum, seu
+in Cantica canticorum, commentatus est, <hi rend="italic">ex aliorum
+doctorum et expositorum dictis</hi> mutuasse, atque <hi rend="italic">a disertissimo
+magistro</hi> (ipso Alcuino fortassis) <hi rend="italic">aure accommodante,
+didicisse,</hi> prout ipse in praefatione apologetica
+in libros Regum profitetur; perpendens praeterea,
+Angelomum initium quoque sui in Cantica
+canticorum commentarii ab illis verbis: <hi rend="italic">Tribus nominibus
+vocatum fuisse Salomonem Scripturae manifestissime
+docent,</hi> etc., ex initio commentarii Alcuini
+in Ecclesiasten accepisse, facile conceptum antea dubium
+excussi; ut jam minime dubitem quin ea quae
+in commentario Angelomi cum hocce Compendio
+concordant, ab eodem quoque mutuata sint; et nihil
+me moretur quominus Alcuinum verum hujus in
+Canticum canticorum Compendii auctorem censeam;
+<pb ed="PL" n="641D"/>
+fretus nimirum scriptorum superius citatorum testimonio,
+et fide plurium codicum mss., praeprimis Vaticani,
+quo hic utor; et Anglici, quo usus est celeberrimus
+D. Patritius Junius.</p>
+</div>
+      <div type="textpart" n="2">
+        <head>CARMEN <hi rend="italic">In Codice Vaticano praefixum sequenti commentariolo.</hi> </head>
+<l>Hunc cecinit Salomon mira dulcedine librum,</l>
+<l>
+<pb ed="PL" n="642A"/>Qui tenet egregias Sponsi Sponsaeque camenas,</l>
+<l>Ecclesiae et Christi laudes hinc inde canentes;</l>
+<l>Et thalami memorat socios sociasque fideles.</l> 
+<l>Has rogo menti tuae, juvenis, mandare memento,</l>
+<l>Cantica sunt nimium falsi haec meliora Maronis.</l> 
+<l>Haec tibi vera canunt vitae praecepta perennis;</l>
+<l>Auribus ille tuis male frivola, salsa [ <hi rend="italic">F.,</hi> falsa] sonabit.</l> 
+
+
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM.</head>
+<p>VERS. 1.-- <hi rend="italic">Osculetur me osculo oris sui.</hi> Synagoga
+Deum incarnari desiderat, ac venienti devota charitate
+occurrit. Hujus vox prima sonat in Cantico amoris;
+cui cum prophetae sancti viam vivendi crebro
+demonstrarent, ejusque adventum, qui <hi rend="italic">tanquam Sponsus
+procedens e thalamo</hi> mundum nova benedictione
+<pb ed="PL" n="642B"/>
+ditaret, ostenderent; vocibus praeconum transitis,
+ipsius regis ac Salvatoris coepit desiderare praesentiam,
+dicens: <hi rend="italic">Osculetur me osculo oris sui,</hi> quod est;
+non semper ad me erudiendam angelos, non prophetas
+destinet; veniat ipse aliquando, qui tam diu promissus
+est, praesentiae suae me luce illustret, ac velut
+osculum inferens, proprio alloquens ore me confortet,
+id est, me interrogantem de via salutis erudire
+non spernat. Quod esse impletum legitur in Evangelio: <hi rend="italic">Sedente Jesu in monte accesserunt ad eum discipuli
+ejus. Et aperiens os suum docebat eos dicens:
+Beati pauperes spiritu, quoniam ipsorum est regnum
+coelorum 
+ <note>(Matth. V, 1)</note>
+            </hi>. Dicit ergo: <hi rend="italic">Osculetur me
+osculo oris sui.</hi> Id est, tangat me dulcedine praesentiae
+suae, quam saepius a prophetis promissam audivi.</p>
+<p>
+            <pb ed="PL" n="642C"/> <hi rend="bold">393</hi> <hi rend="italic">Quia meliora sunt ubera tua vino.</hi> Dulcedo
+evangelicae doctrinae austeritate legali melior est.
+ <hi rend="italic">Vinum</hi> fervorem scientiae legalis; <hi rend="italic">Lac</hi> dicit rudimenta
+fidei evangelicae. Unde Paulus: <hi rend="italic">Lac vobis potum
+dedi <note>(I Cor. III, 2)</note>
+            </hi>, id est, escam. Meliora sunt
+ubera sponsi vino, quia quoscunque rudimenta fidei
+ex aqua et spiritu regenerant, vitae coelestis introitu
+aperto educant, quod longa legis observatio facere
+non valebat, Apostolo teste, quia ait: <hi rend="italic">Nihil ad perfectionem
+duxit lex <note>(Hebr. VII, 19)</note>
+            </hi>. Per ubera doctores
+intelliguntur, qui nos potant lacte scientiae.</p>
+<p>VERS. 2.-- <hi rend="italic">Fragrantia unguentis optimis</hi>. Ideo
+Spiritus sanctus unguentis comparatur, quia sicut
+unguentum sanat vulnus, ita Spiritus sanctus fugat
+<pb ed="PL" n="642D"/>
+vitia, animas fovet et sanat. Bona erant unguenta
+quibus prophetae et sacerdotes ungebantur in lege,
+sed meliora, quibus apostoli et successores eorum
+invisibiliter sunt uncti; de quibus Paulus: <hi rend="italic">Et qui nos
+unxit Deus, et qui signavit nos Deus <note>(II Cor. I, 21)</note>
+            </hi>.
+Et Joannes: <hi rend="italic">Unctionem, quam accepistis ab eo, in
+vobis maneat <note>(I Joan. II, 27)</note>
+            </hi>. <hi rend="italic">Oleum effusum nomen
+<pb ed="PL" n="643A"/>
+tuum</hi>. Redditio causae est; non enim mirum est,
+si membra illius unguentis redoleant, cum ipse ab
+unguento nomen acceperit. A chrismate Christus, id
+est, ab unctione unctus, quod nomen cum gratia
+Spiritus sancti in baptismate funditur in cunctos
+fideles. Unde Petrus: <hi rend="italic">Quomodo unxit eum Deus Spiritu
+sancto et virtute <note>(Act. X, 38)</note>
+            </hi>. Et in Psalmis: <hi rend="italic">Unxit te Deus oleo gaudii prae consortibus tuis 
+ <note>(Psal.
+XLV, 7)</note>
+            </hi>. Oleum dicit: non stillatum, sed <hi rend="italic">effusum;</hi> 
+non enim dat ei Deus ad mensuram spiritum, quia
+ipse est plenus Spiritu sancto. <hi rend="italic">Ideo adolescentulae
+dilexerunt te.</hi> Id est, electorum animae gratia baptismatis
+renovatae.</p>
+<p>VERS. 3.-- <hi rend="italic">Trahe me post te</hi>. Synagoga prius
+Deum venire, et osculum pacis sibi offerre postulabat;
+<pb ed="PL" n="643B"/>
+nunc Ecclesia jam venisse, jam ad coelos sciens
+rediisse, ut illum possit sequi, desiderat. Quod quia
+per se ipsam implere non potest, ejus, ad quem
+venire cupit, ductum implorat. <hi rend="italic">Trahe me post te.</hi> 
+Id est, quia sine te nihil possumus facere, precamur,
+nos ad te currentes tuae protectionis dextra sustentes.
+Currere enim vel cursum consummare non
+possumus, nisi te duce et adjutore curramus. Unde
+Paulus: <hi rend="italic">Plus illis omnibus laboravi, non tamen ego,
+sed gratia Christi <note>(I Cor. XV, 10)</note>
+            </hi>. <hi rend="italic">Curremus simul in
+odorem unguentorum tuorum.</hi> Id est incremento
+donorum Spiritus sancti bene operando tecum, ad
+consortium coelestis Jerusalem festinemus, ut te
+ascendentem in coelum sequamur. <hi rend="italic">Introduxit me rex
+in cellaria sua.</hi> Id est, in gaudia coelestis patriae
+<pb ed="PL" n="643C"/>
+aeterna. Cellaria regis aeterni gaudia sunt coelestis
+patriae, in quae nunc Ecclesia introducta est per fidem,
+introducenda plenius per rem. <hi rend="italic">Exsultabimus et
+laetabimur in te, memores uberum tuorum super vinum.</hi> 
+In te, non in nobis, memores per omnia fidei
+gratiam super legis doctrinam, quod est dicere:
+nequaquam nos de perceptis extollimus, sed in
+omni, quod bene vivimus, de tua misericordia
+exsultabimus, memores, quanta pietate nos recreare,
+qualiter austeritatem legis, gratia evangelicae fidei
+dignatus es mitigare. <hi rend="italic">Recti diligunt te.</hi> Nullus te
+diligit nisi rectus; et nullus est rectus nisi qui te
+diligit.</p>
+<p>VERS. 4.-- <hi rend="italic">Nigra sum, sed formosa, filiae Jerusalem.</hi> 
+<pb ed="PL" n="643D"/>
+Nigra sum in pressuris persecutionum, sed
+formosa in decore virtutum. Quod est, nigra quidem
+in oculis persequentium appareo, sed ante
+Deum ornata decore virtutum refulgeo. <hi rend="italic">Sicut tabernacula
+Kedar</hi> [Cod. Vat., <hi rend="italic">Cedar], sicut pellis Salomonis.</hi> 
+Kedar filius Ismaelis, quod <hi rend="bold">394</hi> interpretatur
+<pb ed="PL" n="644A"/> <hi rend="italic">tenebrae.</hi> 
+ Dicit sancta Ecclesia se nigram ut Kedar,
+quia afflictionibus infidelium ita est obscurata,
+quasi totius mundi fieret inimica. Salomon et nomine,
+et vita pacificus erat, qui sibi tentoria de
+mortuorum animalium pellibus faciebat; ita Dominus
+Ecclesiam de illis animalibus sibi creat quae desideria
+carnis in se mortificant; ergo est Ecclesia
+similis pellis Salomonis.</p>
+<p>VERS. 5.-- <hi rend="italic">Nolite me considerare, quod fusca sim,
+quia decoloravit me sol.</hi> Id est, nolite mirari si hominibus
+despecta sim, quia aestus nimiae persecutionis,
+vel amor Christi me decoloravit. <hi rend="italic">Filii matris
+meae pugnaverunt contra me: posuerunt me custodem
+in vineis; vineam meam non custodivi</hi> Acerbitas
+persecutionis filiorum Synagogae me fecit vineam
+<pb ed="PL" n="644B"/>
+Hierosolymis non custodire, sed multarum [esse]
+vinearum, id est Ecclesiarum, per orbem custodem.
+Mater primitivae Ecclesiae Synagoga est, cui
+per prophetam dicitur: <hi rend="italic">Zion, tu vocaberis civitas, et
+mater civitatum <note>(Zach. VIII, 3)</note>
+            </hi>.</p>
+<p>VERS. 6.-- <hi rend="italic">Indica mihi, quem diligit anima mea,
+ubi pascas, ubi cubes in meridie, ne vagari incipiam
+post greges sodalium tuorum.</hi> Indica mihi pastorem
+meum, quem tota anima diligo, et in quibus pascua
+[ <hi rend="italic">Cod. Vat.,</hi> pascuam] et requiem habeat, ne aestu
+tentationum turbata, post <hi rend="italic">sodalium,</hi> id est haereticorum
+conventicula, eum quaerere incipiam.</p>
+<p>VERS. 7.-- <hi rend="italic">Si ignoras te, o pulcherrima</hi> [Cod.
+Vat., <hi rend="italic">pulchra] inter mulieres, egredere et abi post
+<pb ed="PL" n="644C"/>
+vestigia gregum.</hi> Si ignoras te sub hujusmodi tentationis
+ditione [ <hi rend="italic">F.,</hi> conditione] mini esse sponsatam,
+egredere a meo consortio, et varios errantium actus
+sequere. <hi rend="italic">Et pasce haedos meos juxta tabernacula pastorum.</hi> 
+Id est, perditos nutri auditores, qui secuti
+insipientium doctrinas magistrorum, a sinistris staturi
+sunt.</p>
+<p>VERS. 8.-- <hi rend="italic">Equitatui meo in curribus Pharaonis
+assimilavi te, amica mea.</hi> Sicut priorem populum
+de Aegyptio liberavi timore; sic te, sponsa mea!
+de persequentium, si in me confideris, liberabo manibus.</p>
+<p>VERS. 9.-- <hi rend="italic">Pulchrae sunt genae tuae sicut turturis</hi> 
+[Cod. Vat., <hi rend="italic">turris</hi> ]. Tanta te verecundiae salutaris
+virtute decoravi, ut castitatem promissae mihi fidei,
+<pb ed="PL" n="644D"/>
+nulla pravorum doctorum seductione corrumpas. <hi rend="italic">Collum tuum sicut monilia.</hi> 
+ In <hi rend="italic">collo</hi> sancti praedicatores,
+qui, quod verbo docent, operibus ostendunt,
+designantur: in <hi rend="italic">monilibus</hi> operis eorum perfectio
+exprimitur.</p>
+<p>VERS. 10.-- <hi rend="italic">Muraenulas aureas faciamus tibi vermiculatas
+<pb ed="PL" n="645A"/>
+argento.</hi> In muraenulis Scriptura sancta
+ostenditur, quae auro spiritualium sensuum fulget
+interius, et argento coelestis eloquii nitet.</p>
+<p>VERS. 11.-- <hi rend="italic">Dum esset rex in accubitu suo, nardus
+mea dedit odorem suum.</hi> Rege Christo in beatitudine
+coelestis secreti quiescente [ <hi rend="italic">Cod. Vat.,</hi> Regi . . . quiescenti]
+sanctorum virtus in Ecclesia magnae nobis
+gratiam suavitatis administrat.</p>
+<p>VERS. 12.-- <hi rend="italic">Fasciculus myrrhae dilectus meus mihi,
+inter ubera mea commorabitur.</hi> Mors dilecti mei,
+quam pro mea salute subiit, semper in mea memoria
+commorabitur.</p>
+<p>VERS. 13.-- <hi rend="italic">Botrus Cypri dilectus meus mihi, in
+vineis Engaddi.</hi> Qui [ <hi rend="italic">Edit.,</hi> quid] fuit fasciculus myrrhae
+in amaritudine passionis, ipse est botrus Cypri in
+<pb ed="PL" n="645B"/>
+dulcedine resurrectionis. Myrrha tristificat, vinum
+laetificat. <hi rend="italic">In vineis Engaddi,</hi> propter charismata divina,
+quae post resurrectionem largitus est in baptismo suis
+participibus. <hi rend="italic">Engaddi,</hi> fons haedi, baptismum significat.</p>
+<p>VERS. 14.-- <hi rend="italic">Ecce tu pulchra es, amica mea, ecce tu
+pulchra es.</hi> Pulchra es operibus mundis, quibus sobrie
+in hoc saeculo conversaris. Pulchra es in simplicitate
+cordis, quia pro sola aeternitatis intentione
+bonis actibus insistis. <hi rend="italic">Oculi tui</hi> <hi rend="bold">395</hi> <hi rend="italic">columbarum.</hi> 
+Oculi cordis tui mundi ac simplices, et ab omni
+duplicitate fallendi immunes; vel, sensus tui spirituali
+sunt intellectu praediti.</p>
+<p>VERS. 15.-- <hi rend="italic">Ecce tu pulcher es, dilecte mihi</hi> [Cod.
+Vat., <hi rend="italic">mi] et decorus</hi>. Audiens sancta Ecclesia geminam
+<pb ed="PL" n="645C"/>
+sibi a Domino pulchritudinem, operis videlicet
+et intentionis, cum simplicitate puri cordis, esse
+attributam, devota voce respondet: Ego quidem
+quidquid pulchritudinis, gratiae, simplicitatis, spei
+habeo, te largiente percepi; tu autem veraciter
+et sine comparatione pulcher es, et decorus divinae
+perpetuitate naturae, et assumptae humanitatis mirabili
+dignitate. <hi rend="italic">Lectulus noster floridus.</hi> Requiescit
+sponsa cum sponso in lectulo, cum tempore pacis
+florido, pax sanctae Ecclesiae, et virtutibus sanctis
+florescit, et spirituali prole multiplicatur.</p>
+<p>VERS. 16.-- <hi rend="italic">Tigna domorum nostrarum cedrina,
+laquearia nostra cypressina.</hi> Tigna et laquearia doctores
+sanctae Ecclesiae, propter munimen [ <hi rend="italic">Cod. Vat.,</hi> 
+munimentum] et decorem; cedrina et cypressina
+<pb ed="PL" n="645D"/>
+propter eximias eorum virtutes, et odorem bonae vitae
+signant. Quorum verbo et exemplo Ecclesia sustentatur,
+ne haeretica pravitate discutiatur. Odor cedri
+serpentes fugat, quod convenit illis qui in virtute
+verbi coelestis venenata haereticorum dogmata solent
+exstirpare. Cypressus, quae suae venustatem comae
+nullo ventorum impulsu deponit, constantiam eorum
+exprimit qui sanctam Ecclesiam altioribus virtutum
+ornamentis, ut laquearia, decorant.</p>
+</div>
+
+<div type="textpart" n="2">
+          <head>CAPUT II.</head>
+
+<pb ed="PL" n="646A"/>
+<p>VERS. 1.-- <hi rend="italic">Ego flos campi et lilium convallium.</hi> 
+Ego decus mundi, et lilium convallium. [ <hi rend="italic">Cod. Vat.,</hi> 
+Ego decus mundi et gloria humilium.]</p>
+<p>VERS. 2.-- <hi rend="italic">Sicut lilium inter spinas, sic amica mea
+inter filias.</hi> Tu requiem quaeris et laudes lectuli. Recordare
+quod candidior tribulationum aculeis efficieris;
+et major est fructus praedicationis [ <hi rend="italic">F.,</hi> persecutionis]
+quam quietis.</p>
+<p>VERS. 3.-- <hi rend="italic">Sicut malus inter ligna silvarum, sic
+dilectus meus inter filios.</hi> Sicut malus visu, odore et
+gustu antecedit ligna silvestria, sic Christus antecellit
+omnes sanctos [ <hi rend="italic">Cod. Vat.,</hi> omnibus sanctis] qui filii
+Dei dicuntur ex [ <hi rend="italic">Cod. Vat.,</hi> sed] gratia, ille solus
+natura. <hi rend="italic">Sub umbra illius, quem desideraveram, sedi.</hi> 
+<pb ed="PL" n="646B"/>
+Eodem protegente, quem semper adesse quaesivi,
+quiesco, et secura permaneo. <hi rend="italic">Et fructus ejus dulcis
+gutturi meo.</hi> Quia gratiae suae coelesti dulcedine me
+reficit [ <hi rend="italic">Cod. Vat.,</hi> refecit].</p>
+<p>VERS. 4.-- <hi rend="italic">Introduxit me rex in cellam vinariam.</hi> 
+Cella vinaria Ecclesia debet intelligi, in cujus unitate
+solummodo Spiritus sanctus dari solet et accipi,
+cujus gratia hoc loco vini nomine designatur. <hi rend="italic">Ordinavit
+in me charitatem</hi>, in qua cella ordinata charitas
+est, ut quisque Deum toto corde, plus quam
+seipsum; proximum tanquam seipsum diligat.</p>
+<p>VERS. 5.-- <hi rend="italic">Fulcite me floribus, stipate me malis,
+quia amore langueo.</hi> Consolamini me exemplis seu
+incipientium, seu terminantium. Viam salutis mihi
+ostendite, dum adhuc in hujus peregrinationis taedio
+<pb ed="PL" n="646C"/>
+amore supernae visionis languesco.</p>
+<p>VERS. 6.-- <hi rend="italic">Laeva ejus sub capite meo, et dextera
+illius amplexabitur me.</hi> In laeva Christi temporalia
+ejus dona, in dextra perpetuae vitae beatitudo signatur,
+quia hic per spem mentem roborat, et illic per remunerationem
+glorificat.</p>
+<p>VERS. 7.-- <hi rend="italic">Adjuro vos, filiae Jerusalem, per capreas
+cervosque camporum, ne suscitetis, neque evigilare
+faciatis dilectam, quoadusque ipsa velit.</hi> Contestor
+pacificas fidelium animas per suas quamque
+[ <hi rend="italic">Cod. Vat.,</hi> quasque] virtutes, quae per munda et
+ruminantia <hi rend="bold">396</hi> animalia signatae sunt, ne pia fratrum
+studia aliqua importunitate impediant; sed sic
+quisque de proximorum profectu quasi de suo gaudeat.
+Per capreas et cervos virtutum opera signantur,
+<pb ed="PL" n="646D"/>
+quae quantum munditia praeeminent, tantum
+violentas antiqui hostis insidias contemnere,
+imo disperdere consueverunt. Caprea montem ascendit,
+acumen visus habet, meliora pascua eligit.</p>
+<p>VERS. 8.-- <hi rend="italic">Vox dilecti mei.</hi> Subauditur, haec est,
+quam audivi adjurantem filias Jerusalem, ne me
+in ejus amplexu quiescentem suscitarent. <hi rend="italic">Ecce iste
+venit saliens in montibus, transiliens colles.</hi> Tales
+enim saltus fecit dilectus meus; de coelo venit in uterum,
+<pb ed="PL" n="647A"/>
+de utero in praesepe, de praesepi in crucem,
+de cruce in sepulcrum, de sepulcro rediit in coelum.
+Ipse est qui elevatus est super omnes montes et colles,
+id est, sanctorum altitudines.</p>
+<p>VERS. 9.-- <hi rend="italic">Similis [est] dilectus meus capreae hinnuloque
+cervorum.</hi> In assumptione carnis, et humilitate
+[ <hi rend="italic">Cod. Vat.,</hi> humanitate] capreae; in varietate
+virtutum, et innocentia hinnulo cervorum Christus
+comparatur, id est patriarcharum. <hi rend="italic">En ipse stat post
+parietem nostrum, respiciens per fenestras, prospiciens
+per cancellos.</hi> Indutus pariete nostrae mortalitatis
+latuit; sed prospiciens ad nos per cancellos et fenestras,
+dum miracula fecit, vel [ <hi rend="italic">Cod. Vat.,</hi> ut] ex miraculis
+appareret, qui ex passionibus latuit.</p>
+<p>VERS. 10.-- <hi rend="italic">Et dilectus meus loquitur mihi.</hi> Ad
+<pb ed="PL" n="647B"/>
+praedicandum me hortatur, dicens: <hi rend="italic">Surge, propera,
+amica mea [columba mea] formosa mea, et veni.</hi> 
+Surge de strato quietis, in quo tuimet solius curam
+agere quaeris. Propera et veni ad implendam etiam
+proximis curam salutis per studium sedulae praedicationis.</p>
+<p>VERS. 11.-- <hi rend="italic">Jam enim hiems transiit, imber abiit
+et recessit.</hi> Jam frigus infidelitatis, et imber iniquitatis
+recesserunt, quae totum orbem usque ad tempus
+Dominicae incarnationis tegebant.</p>
+<p>VERS. 12.-- <hi rend="italic">Flores apparuerunt in terra.</hi> Id est,
+initia fidei et justitiae floruerunt in mundo, crescente
+Ecclesia. <hi rend="italic">Tempus putationis advenit.</hi> Id est, amputatis
+inutilibus vanae religionis sarmentis futuro fidei
+fructui praeparantur [ <hi rend="italic">C. V.,</hi> praeparentur] corda hominum.
+<pb ed="PL" n="647C"/> <hi rend="italic">Vox turturis audita est in terra nostra,</hi> 
+ id
+est, Christi Salvatoris nostri dicentis: <hi rend="italic">Poenitentiam
+agite, appropinquavit enim regnum coelorum <note>(Matth.
+III, 2)</note>
+            </hi>.</p>
+<p>VERS. 13.-- <hi rend="italic">Ficus protulit grossos suos.</hi> Veteris
+legis praecepta ceciderunt. <hi rend="italic">Vineae florentes odorem
+dederunt,</hi> id est, evangelicus populus seu vites florentes
+sanctae conversationis odorem longe lateque
+dederunt. <hi rend="italic">Surge, amica mea, speciosa mea</hi>, <hi rend="italic">et veni.</hi> 
+O sponsa et amica mea, cui tanta obtuli bona, surge
+et veni, et accinge te ad certamen, unde aeternam
+quietem accipias.</p>
+<p>VERS. 14.-- <hi rend="italic">Columba mea;</hi> per infusionem Spiritus
+sancti. <hi rend="italic">In foraminibus petrae, in cavernis maceriae.</hi> 
+Id est, vulneribus, quae pro salute sponsae Sponsus
+<pb ed="PL" n="647D"/>
+accepit; et caverna maceriae, id est, custodia
+virtutum coelestium. In foraminibus petrae columba
+sedens nidificat, cum in passione Dominica
+spem suae salutis ponit Ecclesia, cum in Sacramento
+mortis ejus, ab insidiis hostis antiqui, quasi a raptu
+accipitris, sese tutari confidit, et in eodem spiritualium
+filiorum, id est virtutum, sobolem creare satagit.
+Unde Jeremias in persona Moab haereticos ad
+unitatem invitans ait: <hi rend="italic">Relinquite civitates et habitate
+in petra habitatores Moab; estote quasi columba nidificans
+in summo ore foraminis <note>(Jer. XLVIII, 28)</note>
+            </hi>. Maceria
+<pb ed="PL" n="648A"/>
+valet ad munitionem vineae, et de lapidibus
+hic exponitur, unde Isaias: <hi rend="italic">Vinea facta est dilecto in
+cornu, in loco uberi, et maceria circumdedit <note>(Isai.
+V, 1, 2)</note>
+            </hi>. Quae maceria custodiam significat, quia
+Dominus circumdat Ecclesiam, ne immundorum spirituum
+incursu vastari possit. <hi rend="italic">Ostende mihi faciem
+tuam.</hi> Quae in abdito secretae quietis, quasi columba,
+delitescere cupis, precor in publicas actiones procede,
+et ex operibus ostende faciem [ <hi rend="italic">Cod. Vat.,</hi> fidem]
+tuam. <hi rend="italic">Sonet vox tua in auribus meis.</hi> Vox videlicet
+laudis, et praedicationis. <hi rend="italic">Vox enim tua dulcis,
+et facies tua</hi> <hi rend="bold">397</hi> <hi rend="italic">decora.</hi> Illius namque vox Domino
+dulcis est, cui dulce est verba Domini proximis
+enuntiare, vel ipsi Domino laudes resonare; et illa
+fides decora est quae, operibus ornata, adversa pati
+<pb ed="PL" n="648B"/>
+non metuit [ <hi rend="italic">Cod. Vat.,</hi> non timet].</p>
+<p>VERS. 15.-- <hi rend="italic">Capite nobis vulpes parvulas, quae demoliuntur
+vineas.</hi> Id est, vincite haereticos et schismaticos,
+parvulos [ <hi rend="italic">Cod. Vat.,</hi> pravos] fide, et dolosos
+verbo, qui dente pravae doctrinae rudes fidelium
+mentes lacerare solent. <hi rend="italic">Nam vinea nostra floruit.</hi> Id
+est, late electorum plebes germinant.</p>
+<p>VERS. 16.-- <hi rend="italic">Dilectus meus mihi.</hi> Id est, solus mihi
+dilectus, et solus mihi adjutor est. <hi rend="italic">Et ego illi.</hi> Sola
+sum dilecta, quia nulla alia [ <hi rend="italic">Cod. Vat.,</hi> nullus alius]
+recte diligit Christum, nisi unica Ecclesia, et nulla
+alia ab eo diligitur. <hi rend="italic">Qui pascitur inter lilia.</hi> Id est,
+munditia fidei et candore virtutum.</p>
+<p>VERS. 17.-- <hi rend="italic">Donec aspiret dies, et inclinentur umbrae.</hi> 
+Donec venturi saeculi lux oriatur aeterna, et
+<pb ed="PL" n="648C"/>
+umbrae, id est errores praesentis vitae, transeant. <hi rend="italic">Revertere,
+similis esto, dilecte mi, capreae aut hinnulo
+cervorum super montes Bethel.</hi> Obsecro, dilecte mi,
+ut saepius dulcedine tuae visitationis revertaris ad me,
+quia cum carne, quam de patriarcharum origine
+sumpsisti, super altitudinem omnem coelestium montium,
+ascendisti, ut laborem peregrinationis meae
+speculatione aeternae patriae releves [ <hi rend="italic">Cod. Vat.,</hi> reveles].</p>
+</div>
+
+<div type="textpart" n="3">
+          <head>CAPUT III.</head>
+<p>VERS. 1.-- <hi rend="italic">In lectulo meo per noctes</hi> [Cod. Vat., <hi rend="italic">noctem] quaesivi, quem diligit anima mea; quaesivi et
+non inveni illum</hi> 
+ [Cod. Vat., <hi rend="italic">quaesivi illum et non inveni</hi> ].
+Jam dudum, inquit, multo studio quaesivi Dominum,
+sed quae [ <hi rend="italic">Cod. Vat.,</hi> quia] adhuc illecebris
+<pb ed="PL" n="648D"/>
+carnis meae subdita fui, et tenebris profundae ignorantiae
+obcaecata, non inveni lumen veritatis, id est
+Dominum.</p>
+<p>VERS. 2.-- <hi rend="italic">Surgam et circuibo civitatem, per vicos et
+plateas quaeram, quem diligit anima mea. Quaesivi
+illum, et non inveni.</hi> Proposui animo meo, de lectulo
+carnalium voluptatum surgere, terras ac maria circuire,
+et philosophorum adire magisteria [ <hi rend="italic">Cod. Vat.,</hi> 
+ministeria]; sed nec sic inveni illum.</p>
+<p>VERS. 3.-- <hi rend="italic">Invenerunt me custodes</hi> [Cod. Vat., <hi rend="italic">vigiles]
+qui custodiunt civitatem. Num quem dilexit anima
+<pb ed="PL" n="649A"/>
+mea vidistis?</hi> Vigiles sunt, qui custodiunt Ecclesiam,
+apostoli et doctores, qui gentilitatem veritatis
+indagine sollicitam ( <hi rend="italic">Cod. Vat.,</hi> sollicitantem] invenerunt.</p>
+<p>VERS. 4.-- <hi rend="italic">Paululum cum pertransissem eos, inveni
+quem diligit anima mea.</hi> Dum me illorum magisterio
+tradidi, mox lumen veritatis, quod diu quaesiveram
+[ <hi rend="italic">Cod. Vat.,</hi> quod quaesivi], inveni. <hi rend="italic">Tenui eum,
+nec dimittam, donec introducam illum in domum matris
+meae et in cubiculum genitricis meae.</hi> Tenui [ <hi rend="italic">Cod.
+Vat.,</hi> teneo donec . . . ] illum firma fide et tenebo, donec
+in fine saeculi per officium praedicationis introducam
+illum in domum, et cubile Synagogae, quae
+me genuit in Domino, et fiet unum ovile et unus
+pastor.</p>
+<p>
+            <pb ed="PL" n="649B"/>VERS. 5.-- <hi rend="italic">Adjuro vos, filiae Jerusalem, per capreas
+cervosque camporum, ne suscitetis neque evigilare faciatis
+dilectam, donec ipsa velit.</hi> In superioribus sponsam
+non invenimus ad quietem somno pervenisse;
+sed potius de lectulo exsilientem, labore maximo ad
+inventionem dilecti sui properasse; et quomodo dilectus,
+ne eam exagitent, adjurat filias Jerusalem.
+Sed forte anima illa felici sopita sopore, quae in divino
+amore novit quiescere, claudit oculum in exterioribus
+cordis, et aperit in interioribus. Merito ergo
+adjurantur filiae Jerusalem, ne suscitent dilectam,
+id est, ne mentem Deo devotam ab intentione desiderii
+coelestis importuna irruptione praepediant.
+Repetitur hic locus in Cantico amoris, ut non minorem
+se Dominus curam Ecclesiae de gentibus gerere
+<pb ed="PL" n="649C"/>
+designet, quam Ecclesiae collectae de Judaeis. Quod
+enim adjurat filias, ne suscitent dilectam, ita potest
+accipi, quod praecipiat eis, qui de Judaeis in fidem
+praecesserunt, ne inquietent eos; neque quieti eorum
+contradicant, qui de gentilitatis errore ad fidem pervenerunt.</p>
+<p> <hi rend="bold">398</hi> VERS. 6.-- <hi rend="italic">Quae est ista quae ascendit per
+desertum?</hi> Miratur Synagoga quomodo gentium populus,
+nullo circumcisionis ministerio emundatus,
+nulla prophetarum admonitione eruditus, subito ab
+infimis voluptatibus per desertum gentilitatis, et idololatriae
+ad alta virtutum culmina et Sponsi amplexus
+ascendisset. Cujus fides eo majoris est miraculi,
+quo hanc superne susceptam invincibiliter servat,
+<pb ed="PL" n="649D"/>
+testante Joanne, qui ait: <hi rend="italic">Scio ubi habitas; ubi sedes
+est Satanae, et tenes nomen meum, et non negasti fidem
+meam <note>(Apoc. II, 13)</note>
+            </hi>. Per desertum etiam signari
+potest ea conversatio quae, a mundi illecebris separata,
+Dei tantum legi scrutandae et coelestium praeceptorum
+observationi dedita est. <hi rend="italic">Sicut virgula fumi
+ex aromatibus.</hi> Igne amoris accensa omni nisu virtutum
+ad coelestia tendit. Fumus eodem tempore
+partim solet oriri, partim ad sublimia ductus disparere.
+Sic et Ecclesia in membris quibusdam suis per
+<pb ed="PL" n="650A"/>
+gratiam sancti Spiritus nova nascitur; in quibusdam,
+ut in ante natis, ad coelestia colligitur. Non fumo,
+sed virgulae fumi assimilatur, ut unitas fidei Ecclesiae
+significetur. <hi rend="italic">Myrrhae et thuris, et universi pulveris
+pigmentarii.</hi> Ex mortificatione carnalium voluptatum,
+et puritate orationum, et omnium virtutum odore.</p>
+<p>VERS. 7.-- <hi rend="italic">En lectulum Salomonis sexaginta fortes
+ambiunt ex fortissimis Israel.</hi> Lectulus Salomonis
+est conversatio quieta sanctorum. Sexaginta fortes
+sunt sancti praedicatores et fortissimi bellatores, qui
+mundo corde digni sunt Deum videre.</p>
+<p>VERS. 8.-- <hi rend="italic">Omnes tenentes gladios, et ad bella
+doctissimi.</hi> Tenent enim gladium spiritus, quod est
+verbum Dei, qui, quod [ <hi rend="italic">Cod. Vat.,</hi> quidquid] ore
+docent, opere complent. <hi rend="italic">Uniuscujusque ensis super
+<pb ed="PL" n="650B"/>
+femur suum propter timores nocturnos.</hi> Nocturni timores
+sunt insidiae tentationis occultae. Ensis autem
+est custodia vigilans, carnis concupiscentias premens,
+ne verbum praedicationis immunditia vitae maculet.</p>
+<p>VERS. 9.-- <hi rend="italic">Ferculum fecit sibi Salomon rex de lignis
+Libani.</hi> Ferculum Salomonis est sancta Ecclesia,
+quae credentes ad aeternae beatitudinis epulas
+levat, quae de fortibus animo, quasi lignis imputribilibus,
+constructa est.</p>
+<p>VERS. 10.-- <hi rend="italic">Columnas ejus fecit argenteas.</hi> Columnae
+argenteae sunt doctores eloquii luce fulgentes. <hi rend="italic">Reclinatorium aureum.</hi> 
+ Reclinatorium aureum est
+spes perpetuae quietis fidelibus promissae [ <hi rend="italic">Cod. Vat.,</hi> 
+perpetua . . . promissa]. <hi rend="italic">Ascensum purpureum.</hi> Ascensus
+purpureus quid aliud est, nisi martyrum sanguis,
+<pb ed="PL" n="650C"/>
+et passio Redemptoris nostri? Quia non ascenditur
+ad epulas vitae, nisi per mysterium passionis Christi. <hi rend="italic">Media charitate constravit propter filias Jerusalem.</hi> 
+Omnis enim qui charitatem habet Dei et proximi,
+ad hanc requiem, ad has epulas laetus perveniet.
+Haec omnia ornamenta Ecclesiae praestitit Christus ob
+nimiam charitatem qua dilexit nos et tradidit seipsum
+pro nobis.</p>
+<p>VERS. 11.-- <hi rend="italic">Egredimini et videte, filiae Sion, regem
+Salomonem.</hi> Egredimini mente et actu de turbulenta
+mundi conversatione, ut Regem pacis valeatis videre. <hi rend="italic">In diademate, quo coronavit eum mater sua.</hi> 
+ Videte
+Dominum Christum in humanitate, quam de virgine
+matre susceptam in majestatis paternae dextra collocavit.
+<pb ed="PL" n="650D"/> <hi rend="italic">In die dispensationis</hi> 
+ [Cod. Vat., <hi rend="italic">disponsationis]
+illius.</hi> In tempore incarnationis illius, quo ad copulandam
+sibi Ecclesiam sponsam ex virginali utero
+processit. <hi rend="italic">Et in die laetitiae cordis ejus.</hi> Id est, redemptionis
+humani generis, quae fuit dies laetitiae
+Christo.</p>
+</div>
+
+<div type="textpart" n="4">
+          <head>CAPUT IV.</head>
+<p>VERS. 1.-- <hi rend="italic">Quam pulchra es, amica mea, quam
+pulchra es!</hi> Pulchram dicit Ecclesiam; et pulchram
+repetit, quia hanc et actione et praedicatione vidit
+<pb ed="PL" n="651A"/>
+esse laudabilem; actione videlicet, quia <hi rend="italic">sicut fumi
+virgula ex aromatibus</hi> ascendit: et praedicatione, quia
+ad suum consortium etiam proximas venire satagit
+dicens: <hi rend="italic">Egredimini et videte. Oculi tui columbarum.</hi> 
+Sensus tui spiritualium rerum <hi rend="bold">399</hi> contemplatione
+sunt excellentes, et verecundi [ <hi rend="italic">Al.,</hi> venerandi], quibus
+mea dona, quae nuper exposuisti; meum diadema,
+quod nuper praedicasti, videre et cognoscere meruisti. <hi rend="italic">Absque eo quod intrinsecus latet.</hi> 
+ Magna est
+quippe gloria aperti operis, sed longe incomparabilior
+merces aeternae retributionis, quae, dum in terris
+peregrinamur, videri non potest [ <hi rend="italic">Cod. Vat.,</hi> quae necdum
+videri potest]. <hi rend="italic">Capilli tui sicut greges caprarum.</hi> 
+Possunt in capillis populi fideles accipi, qui maximum
+decus sua numerositate praebent Ecclesiae. <hi rend="italic">Quae
+<pb ed="PL" n="651B"/>
+ascenderunt de monte Galaad.</hi> Galaad acervus testimonii
+interpretatur, qui bene convenit adunatae multitudini
+sanctorum.</p>
+<p>VERS. 2.-- <hi rend="italic">Dentes tui sicut greges tonsarum.</hi> In
+capillis fragiliores, in dentibus vero perfectiores quique,
+et ad regendam Ecclesiam apti designantur. <hi rend="italic">Quae ascenderunt de lavacro.</hi> 
+ Id est, fonte sacri baptismatis,
+qui et tonsi et loti sunt, hoc est, nudati
+renuntiando [ <hi rend="italic">Cod. Vat.,</hi> renuntiantes] saeculo, et vitae
+lavacro mundati. <hi rend="italic">Omnes gemellis fetibus.</hi> Id est, gemina
+charitate fecundi. <hi rend="italic">Et sterilis non est inter eas.</hi> 
+Non est, qui fetus boni operis non agat.</p>
+<p>VERS. 3.-- <hi rend="italic">Sicut vitta coccinea</hi> [Cod. Vat., <hi rend="italic">cocunea]
+labia tua, et eloquium tuum dulce.</hi> Vitta coccinea
+<pb ed="PL" n="651C"/>
+doctrina veritatis intelligitur. Labia sponsae cocco assimilantur,
+quia Dominici sanguinis, quo redempta
+est, pretium praedicare non cessat Ecclesia; vel quia
+praedicatio sancta charitatis ardore flammescit. <hi rend="italic">Sicut
+fragmen mali punici, ita genae tuae, absque eo quod
+intrinsecus latet.</hi> In genis verecundia, in malo punico
+passio Christi exprimitur. Habet ergo ruborem in genis
+sponsa mali punici, cum sacramentum Dominicae
+passionis verbis fatetur et factis probat.</p>
+<p>VERS. 4.-- <hi rend="italic">Sicut turris David collum tuum.</hi> Turris
+David Ecclesia est, collum praedicatores, quorum fide
+et constantia in eadem civitate firma est, et undique
+inexpugnabilis. <hi rend="italic">Quae aedificata est cum propugnaculis.</hi> 
+Propugnacula autem ejusdem civitatis, Scripturarum
+sanctarum munimina sunt, vel Patrum praecedentium
+<pb ed="PL" n="651D"/>
+exempla. <hi rend="italic">Mille clypei pendent ex ea.</hi> Quia quot
+in divinis libris praecepta sunt, tot sunt nostri pectoris
+munimina, quibus contra omnes insidias defendimur. <hi rend="italic">Omnis armatura fortium.</hi> 
+ Omnis instructio
+est vel operationis, vel doctrinae coelestis, per quam
+non solum evadimus, sed et superamus.</p>
+<p>VERS. 5.-- <hi rend="italic">Duo ubera tua sunt duo hinnuli caprae</hi> 
+[Cod. Vat., <hi rend="italic">capreae] gemelli, qui pascuntur in liliis.</hi> </p>
+<p>VERS. 6.-- <hi rend="italic">Donec aspiret dies et inclinentur umbrae.</hi> 
+Duo ubera duo sunt sunt populi ex circumcisione
+venientes et gentilitate, qui per humilitatem quidem
+parvos se intelligunt et peccatores; sed charitate
+<pb ed="PL" n="652A"/>
+currentes omnia obstacula mundi transeunt. Qui pascuntur
+[ <hi rend="italic">Cod. Vat.,</hi> pascunt] in liliis, hoc est, candidissimis
+sanctorum Patrum exemplis, donec praesentis
+[ <hi rend="italic">Cod. Vat.,</hi> praesentes] mortalitatis umbras,
+aeterno die aspirante, transeamus. <hi rend="italic">Vadam ad montem
+myrrhae et ad collem thuris.</hi> In myrrha mortificatio
+carnis; in thure devotio orationis exprimitur. Quasi
+diceret Sponsus: Frequentabo eos, et pia propitius
+illustratione glorificabo, quos in passionis, sive orationis
+virtute sublimes esse suspicio.</p>
+<p>VERS. 7.-- <hi rend="italic">Tota pulchra es, amica mea, macula
+non est in te.</hi> In omnibus, scilicet, Deum timentibus,
+pusillis et magnis.</p>
+<p>VERS. 8.-- <hi rend="italic">Veni de Libano, sponsa mea, veni de
+Libano, veni.</hi> Libanus candor interpretatur, id est,
+<pb ed="PL" n="652B"/>
+anima bonis actibus candidata, quam tertio hortatur
+Sponsus, ut veniat: primo, viventem [ <hi rend="italic">Cod. Vat.,</hi> 
+viventes] in carne per bona opera. Secundo, absoluta
+carne ad percipiendam vitam beatam. Tertio,
+recepto corpore ad fruenda post resurrectionem gaudia
+perfecta. <hi rend="italic">Coronaberis de capite Aman</hi> [Cod. Vat., <hi rend="italic">Amana], de vertice [Sanir] et Hermon, de cubilibus
+leonum, de montibus pardorum.</hi> 
+ Leones propter superbiam,
+pardi propter crudelitatem maligni sunt
+spiritus. Montium vero nomine superba infidelium
+corda, ubi immundi spiritus sedem habent, designantur.
+Dum sancti praedicatores tales ad viam salutis
+convertunt, coronantur de capite et vertice
+montium, id est, principibus iniquorum, quia de labore
+<pb ed="PL" n="652C"/>
+certaminis crescit corona gloriae.</p>
+<p>VERS. 9.-- <hi rend="italic">Vulnerasti cor meum, soror mea, sponsa
+mea, vulnerasti cor meum.</hi> In vulneratione cordis
+magnitudo amoris Christi in Ecclesiam intelligitur. <hi rend="italic">In uno</hi> 
+ <hi rend="bold">400</hi> <hi rend="italic">oculorum tuorum, et in uno crine colli
+tui.</hi> In unitate sancta doctorum, id est oculorum;
+et in unitate pia subjectae plebis, id est crinium.</p>
+<p>VERS. 10.-- <hi rend="italic">Quam pulchrae sunt mammae tuae, soror
+mea sponsa.</hi> Item mammae nomine sancti doctores
+propter consolationem infirmorum, et parvulorum
+sustentationem, quae lacte fit, exprimuntur. <hi rend="italic">Pulchriora
+ubera tua vino.</hi> Suavitas gratiae pulchrior est
+austeritate legis. <hi rend="italic">Et odor unguentorum tuorum super
+omnia aromata.</hi> Fama suavissima diffusa [ <hi rend="italic">Cod. Vat.,</hi> 
+<pb ed="PL" n="652D"/>
+diffusae] per orbem totum fidei, latior est quam veteris
+legis et Patrum [in ea], quae in sola Judaea
+coangustatur.</p>
+<p>VERS. 11.-- <hi rend="italic">Favus distillans labia tua, sponsa.</hi> 
+Favus mel in cera est: mel autem in cera spiritualis
+est divinorum eloquiorum sensus in littera. Mel stillans,
+quia multiplices sensus pene singulae sententiae
+habent. Labia sponsae sunt doctores, qui multifarios
+sensus sacris litteris inesse pandunt. <hi rend="italic">Mel et lac sub
+lingua tua.</hi> In lacte eruditio parvulorum, in melle
+fortior doctrina perfectorum signatur Sub lingua,
+id est, in meditatione cordis. <hi rend="italic">Et odor vestimentorum
+<pb ed="PL" n="653A"/>
+tuorum, sicut odor thuris.</hi> Vestimenta Ecclesiae
+opera sunt ejus, quae odori thuris comparantur,
+quia cuncta quae sancta pro Domino agit Ecclesia,
+orationum per ea vicem reddunt.</p>
+<p>VERS. 12.-- <hi rend="italic">Hortus conclusus soror mea, sponsa,
+hortus conclusus, fons signatus.</hi> Hortus conclusus
+Ecclesia est, quae multifaria spiritualium <choice><sic>eperum</sic><corr>operum</corr></choice>
+germina gignit. Fons est, quia doctrina salutari redundat;
+conclusus, quia Domini protectione munita
+persistit; signatus, sermone fidei.</p>
+<p>VERS. 13.-- <hi rend="italic">Emissiones tuae paradisus malorum
+punicorum cum pomorum fructibus.</hi> Per irrigationem
+sacri baptismatis sancta Ecclesia paradisum ex se
+emittit malorum punicorum, id est, sanctorum martyrum.
+Cum pomorum fructibus, id est, sanctarum
+<pb ed="PL" n="653B"/>
+virtutum fructu.</p>
+<p>VERS. 14.-- <hi rend="italic">Cypri cum nardo, nardus et crocus.</hi> 
+Cyprus arbor aromatica est, significans coelestis gratiae
+benedictionem. Nardus Dominicae passionis typum,
+crocus charitatis fervorem exprimit. Conjungitur
+cyprus nardo, cum divina gratia confortat nos
+pro Christo pati. Item nardus croco jungitur, cum
+charitate Christi mortem libenter suscipimus. <hi rend="italic">Fistula
+et cinnamomum.</hi> Fistula, quae et cassia [ <hi rend="italic">Cod.
+Vat.,</hi> casia] arbor aromatica [est], sed modica, et
+ideo humiles spiritu designat. Item cinnamomum,
+qui se ipsos despiciunt, signat, quae et ipsa est brevis
+arbor, sed odorifera et dulcis; sed humilitas magnam
+habet laudem et dulcedinem apud Deum. <hi rend="italic">Cum
+<pb ed="PL" n="653C"/>
+universis lignis Libani.</hi> Sicut fistula et cinnamomum
+humiles sanctorum cogitationes, sic et ligna Libani
+sublimes eorum actiones demonstrant. <hi rend="italic">Myrrha et
+aloe,</hi> arbores sunt aromaticae, quae continentiam
+carnis exprimunt. <hi rend="italic">Cum omnibus primis unguentis.</hi> 
+Id est, charismatibus virtutum excellentioribus. Et
+pulchra est conjunctio harum arborum cum unguentis,
+quia dum carnem a lascivia refrenamus, consequens
+est ut majora spiritus dona percipiamus.</p>
+<p>VERS. 15.-- <hi rend="italic">Fons hortorum, puteus aquarum viventium,
+quae fluunt impetu.</hi> Utrumque Ecclesia est,
+et fons hortorum, quia spirituales gignit fructus; et
+puteus aquarum viventium, propter occulta mysteria,
+quae sanctis per revelationem sancti Spiritus [solis]
+panduntur. Aquarum viventium propter eloquia divina,
+<pb ed="PL" n="653D"/>
+quae de invisibilibus divinae gratiae thesauris
+procedunt. <hi rend="italic">De Libano.</hi> De ipsa Ecclesia dicit, quae et
+candida est per munditiam fidei, et alta per virtutum
+gloriam.</p>
+<p>VERS. 16.-- <hi rend="italic">Surge, Aquilo, et veni, Auster, et perfla
+hortum meum.</hi> In Aquilone adversa mundi, in Austro
+blandimenta designantur, quia gemina expugnatione
+probatur Ecclesia. <hi rend="italic">Surge,</hi> permittentis vox, non
+imperantis est. <hi rend="italic">Et fluant aromata illius.</hi> Id est, virtutum
+constantia miros odores dispergat. <hi rend="italic">Veniat dilectus
+meus in hortum suum.</hi> Veniat Dominus in Ecclesiam
+suam, ac eam ipse conservet ubique immaculatam,
+et fidei fruge fecundet [ <hi rend="italic">Cod. Vat.,</hi> fecundam]. <hi rend="italic">Et comedat fructum pomorum suorum.</hi> 
+ Et libenter
+<pb ed="PL" n="654A"/>
+inspiciat gratanterque accipiat opera sanctorum
+suorum.
+<hi rend="bold">401</hi> </p>
+        </div>
+
+<div type="textpart" n="5">
+          <head>CAPUT V.</head>
+<p>VERS. 1.-- <hi rend="italic">Veni in hortum meum, soror mea, sponsa.</hi> 
+Veni, inquit, saepissime in Ecclesiam meam: et venio
+ut corrigam, adjuvem, confirmem. <hi rend="italic">Messui myrrham
+meam cum aromatibus meis.</hi> Per myrrham
+passio vel mortificatio, per aromata omnes virtutes
+exprimuntur. Metit myrrham cum aromatibus, quando
+martyres cum caeteris electis ad maturitatem praemiorum
+perducit. <hi rend="italic">Comedi favum cum melle meo, bibi vinum
+meum cum lacte meo.</hi> In favo et vino praedicatores,
+in melle et lacte auditores intelliguntur; et utrosque
+internus Judex approbat et remunerat. <hi rend="italic">Comedite,
+amici, bibite et inebriamini, charissimi. Amici,</hi> faciendo
+<pb ed="PL" n="654B"/>
+quae praecipio; <hi rend="italic">charissimi,</hi> me integra charitate
+amplectendo. Obsecro, ita factis sanctorum, quasi
+epulis praecipuis, praecordia vestra replete.</p>
+<p>VERS. 2.-- <hi rend="italic">Ego dormio.</hi> Donante gratia Dei, in pace
+praesentis vitae [ <hi rend="italic">Al.,</hi> Ecclesiae] eum colo. <hi rend="italic">Et cor meum
+vigilat.</hi> Quo tranquillius ab incursibus externis vaco,
+eo altius internis visibus video [ <hi rend="italic">Cod. Vat.,</hi> eo altius
+intus video], quam bonus est Deus. <hi rend="italic">Vox dilecti mei
+pulsantis.</hi> Pulsat ostium cordis, cum Dominus nos
+ad profectum virtutum excitat. <hi rend="italic">Aperi mihi, soror
+mea, amica mea, columba mea, immaculata mea.</hi> Id
+est, pande cor mihi. <hi rend="italic">Soror mea,</hi> quia cohaeres mea. <hi rend="italic">Amica mea,</hi> 
+ quia arcanorum meorum [ <hi rend="italic">Cod. Vat.,</hi> 
+arcanis meis] conscia. <hi rend="italic">Columba mea,</hi> quia spiritus
+mei dono illustrata. <hi rend="italic">Immaculata mea,</hi> quia sola aspectu
+<pb ed="PL" n="654C"/>
+meo digna. <hi rend="italic">Quia caput meum plenum est rore et
+cincinni mei guttis noctium.</hi> Caput Christi Deus;
+cincinni sunt fidelium collectiones. In rore et guttis
+noctium, frigens charitas in multis ostenditur, quam
+in Deum et proximum habere debuerunt. Ideo necessario
+excitat Dominus fideles quosque ad praedicationis
+studium [ <hi rend="italic">Al.,</hi> officium]. Cui, provocata ad
+laborem docendi, respondet Ecclesia:</p>
+<p>VERS. 3.-- <hi rend="italic">Exspoliavi me tunica, quomodo induar
+illa?</hi> Ac si aperte dicat, deserui negotia saecularia tui
+causa, quomodo repetam illa? <hi rend="italic">Lavi pedes meos, quomodo
+inquinabo illos?</hi> Jam secretae compunctionis
+fletibus ablui cogitationes terrenas, quomodo mundi
+[ <hi rend="italic">Al.,</hi> immundis] sordibus iterum polluar? quia praedicationis
+officium sine occupatione [ <hi rend="italic">Al.,</hi> praeoccupatione]
+<pb ed="PL" n="654D"/>
+saeculari vix esse potest.</p>
+<p>VERS. 4.-- <hi rend="italic">Dilectus meus misit manum suam per
+foramen.</hi> Manum quippe suam dilectus per foramen
+misit, cum nos Dominus occulta invisibiliter compunctione
+ad opus virtutum accendit, nobisque in
+memoriam revocat quomodo et quanta de sinu Patris
+descendens pro nobis esset passus. <hi rend="italic">Et venter
+meus intremuit ad tactum ejus.</hi> Haec recolens intima
+conscientia sponsa, tota expavescit, pigritiam quietis
+accusans, ad laborem praedicationis festinans.</p>
+<p>VERS. 5.-- <hi rend="italic">Surrexi, ut aperirem dilecto meo.</hi> Id
+est, verbum Domini praedicare. <hi rend="italic">Manus meae distillaverunt
+myrrham; digiti mei pleni myrrha [probatissima</hi> ].
+In manibus enim opera, in digitis discretio
+<pb ed="PL" n="655A"/>
+designatur; in myrrha continentia et passiones; quae
+tunc probatissima est, cum solummodo pro charitate
+Dei et proximi, vel continentia [fit], vel passiones
+fiunt.</p>
+<p>VERS. 6.-- <hi rend="italic">Pessulum ostii mei aperui dilecto meo.</hi> 
+Pessulum sponso aperit, qui templum sui pectoris
+divina [inspiratione adveniente pandit, id est],
+visitatione et inhabitatione dignum fecerit. <hi rend="italic">At ille
+inclinaverat atque transierat.</hi> Quia nulli in hac vita
+plena visio Dei, sicut in futura, conceditur, ideo
+transire dicitur dilectus, id est, in futurum se videndum
+et perfruendum plenius ostendit. <hi rend="italic">Anima mea
+liquefacta est, ut locutus est.</hi> Quanto suavius, inquit,
+vocem atque viciniam dilecti mei accepi, tanto sublimius,
+quidquid in me erat frigidum, charitate incaluit
+<pb ed="PL" n="655B"/>
+[et liquefactum est ( <hi rend="italic">Cod. Vat.</hi> et quidquid
+rigidum liquefuit)]. <hi rend="italic">Quaesivi et non inveni illum;
+vocavi et non respondit mihi.</hi> Quia donum compunctionis
+et dulcedinis intimae non in arbitrio est volentis,
+sed in miseratione dantis; ideo non semper habent
+illud aequaliter, quia non ita se offert Deus in
+exsilio laborantibus, quomodo in patria regnantibus.</p>
+<p>VERS. 7.-- <hi rend="italic">Invenerunt me custodes, qui circuierunt
+civitatem, percusserunt me, et vulneraverunt
+me, tulerunt pallium meum mihi custodes murorum.</hi> 
+Custodes civitatis, id est Ecclesiae, sancti [sunt] doctores,
+qui sedula praedicatione circumeunt <hi rend="bold">402</hi> 
+corda singulorum, et spiculis amoris coelestis vulnerant,
+et ut magis ardeant, inflammescunt, et vetustae
+<pb ed="PL" n="655C"/>
+conversationis tegmen eis subtrahunt.</p>
+<p>VERS. 8.-- <hi rend="italic">Adjuro vos, filiae Jerusalem, si inveneritis
+dilectum meum</hi> [Cod. Vat. om. <hi rend="italic">meum], ut nuntietis
+ei quod</hi> [Cod. Vat. <hi rend="italic">quia] amore langueo.</hi> Merito
+languet sponsa, cum gladio verbi Dei percussa terrenum
+exuit amictum; et filias Jerusalem, id est, Deo
+dignas adjurat animas, ut sui amoris magnitudinem
+ad Deum referant, et pro ejus videnda gloria supernum
+sibi poscant auxilium.</p>
+<p>VERS. 9.-- <hi rend="italic">Qualis est dilectus tuus ex dilecto, o
+pulcherrima mulierum, qualis est dilectus tuus ex dilecto,
+quia sic adjurasti nos?</hi> Obsecro te, quia sic adjurasti
+me, ut amore, quo te languescere dicis, me
+quoque per verbum praedicationis facias ardescere;
+<pb ed="PL" n="655D"/>
+et mihi ostendas qualis sit dilectus tuus ex ea parte
+qua possit diligi, non timeri, quia <hi rend="italic">perfecta charitas
+foras mittit timorem <note>(I Joan. IV, 18)</note>
+            </hi>.</p>
+<p>VERS. 10.-- <hi rend="italic">Dilectus meus candidus et rubicundus,
+electus ex millibus.</hi> Candidus, quia sine peccato;
+rubicundus sanguine passionis; electus ex millibus,
+quia solus mediator Dei et hominum.</p>
+<p>VERS. 11.-- <hi rend="italic">Caput ejus aurum optimum.</hi> Caput
+Christi Deus, qui solus bonus et optimus. <hi rend="italic">Comae
+ejus sicut elatae palmarum, nigrae quasi corvus.</hi> Comae
+catervae sunt sanctorum, quae Deo fideli famulatu
+adhaerent. Elatae palmae, propter eminentiam [ <hi rend="italic">Cod.
+Vat. om.</hi> eminentiam] apud Deum. Nigrae, propter
+<pb ed="PL" n="656A"/>
+despectionem apud homines. Vel, elatae ob
+victoriam; nigrae ob pressuras.</p>
+<p>VERS. 12.-- <hi rend="italic">Oculi ejus sicut columbae super rivulos
+aquarum,</hi> sancti doctores sunt, per quos Ecclesia
+videt quae recta sunt; qui bene columbae, propter
+innocentiam [ <hi rend="italic">Cod. Vat. om.</hi> innocentiam] et simplicitatem;
+et rivulis aquarum propter charismata divina
+comparantur. <hi rend="italic">Quae lacte sunt lotae, et resident
+juxta fluenta plenissima.</hi> Lacte lotas dicit, id est,
+gratia dulcissima mundatas. Et resident juxta fluenta
+plenissima, id est, omnium donorum spiritualium
+abundantiam. Potest in rivulis veteris legis eruditio;
+et in fluentis plenissimis perfectio evangelicae doctrinae
+designari, quia praedicatores de thesauris suis
+proferunt vetera et nova <hi rend="italic">
+              <note>(Matth. XIII, 52)</note>
+            </hi>.</p>
+<p>
+            <pb ed="PL" n="656B"/>VERS. 13.-- <hi rend="italic">Genae illius sicut areolae aromatum.</hi> 
+In genis Salvatoris nostri ejus modestia [ <hi rend="italic">Cod. Vat.,</hi> 
+modesta pietas] simul et severitas exprimitur. In
+areolis aromatum virtutes, et dulcedo, et fama gloriae
+ejus designantur. <hi rend="italic">Consitae a pigmentariis: labia ejus
+lilia distillantia myrrham primam.</hi> Prophetis et
+apostolis; hi futurae [ <hi rend="italic">Cod. Vat.,</hi> futura] incarnationis
+ejus arcana; illi facta narrantes. Labia illius
+verba sunt doctrinae ejus; lilia, quia charitatem
+coelestis regni promittunt; <hi rend="italic">distillantia myrrham primam,</hi> 
+quia per contemptum voluptatum praesentium
+ad hanc perveniendum esse praedicant.</p>
+<p>VERS. 14.-- <hi rend="italic">Manus illius tornatiles aureae.</hi> Manus,
+id est opera; quia quae verbis docuit, factis implevit. <hi rend="italic">Tornatiles,</hi> 
+ quia in se omnem regulam justitiae
+<pb ed="PL" n="656C"/>
+tenent, ut dicitur: <hi rend="italic">Oportet me omnem justitiam implere <note>(Matth. IV, 15)</note>
+            </hi>.
+Sunt et manus aureae, quia
+omnia quae in homine gessit, divinitatis gloria perfecit. <hi rend="italic">Plenae hyacinthis.</hi> 
+ Quae ad spem nos coelestium
+atque amorem excitant; quia hyacinthus [ <hi rend="italic">Cod. Vat.,</hi> 
+in hyacintis] aerii coloris gemma est. <hi rend="italic">Venter ejus
+eburneus distinctus sapphyris.</hi> Venter ergo dilecti fragilitatem
+humanitatis ejus designat; ebur decorem
+castitatis; sapphyrus sublimitatem coelestium virtutum. <hi rend="italic">Distinctus sapphyris,</hi> 
+ quia partim humana fragilitas
+esurie, tentatione, fatigatione, morte; partim
+divina celsitudo, miraculis, resurrectione et ascensionis
+gloria intelligitur.</p>
+<p>VERS. 15.-- <hi rend="italic">Crura illius columnae marmoreae.</hi> 
+Crurum vocabulo itinera [ <hi rend="italic">Al.,</hi> munera] incarnationis
+<pb ed="PL" n="656D"/>
+Christi insinuantur, quae columnis marmoreis propter
+firmitatem et rectitudinem comparantur. <hi rend="italic">Quae
+fundatae sunt super bases aureas.</hi> Quia quidquid
+per eum vel de eo gestum est, omnia divinae praevisionis
+[ <hi rend="italic">Cod. Vat.,</hi> provisionis; <hi rend="italic">al.,</hi> promissionis]
+consilio ante tempora saecularia disposita sunt. <hi rend="italic">Species
+ejus, ut Libani; electus, ut cedri</hi> Ut Libanus
+celsitudine et gratia arborum alios montes, sic Dominus
+Christus omnes sanctos meritorum celsitudine
+et gratia virtutum antecellit. Electus ut edri. Sicut
+alias arbores quae in Libano nascuntur, superat dignitate
+sua, ita Christus omnes qui in Ecclesia ad
+vitam nascuntur, sua transcendit gloria.</p>
+<p>
+            <pb ed="PL" n="657A"/>VERS. 16.-- <hi rend="italic">Guttur illius suavissimum.</hi> In gutture
+interna dulcedo verborum illius memoratur, quam
+qui sapit, non esurit. <hi rend="italic">Et totus desiderabilis.</hi> Quid
+amplius <hi rend="bold">403</hi> quaeris? Totus desiderabilis est, quia
+totus Deus et totus homo, in quem desiderant et angeli
+prospicere. Deus in majestate Patris; homo in
+virginitate matris; in illo Creator, in hac Salvator. <hi rend="italic">Talis est dilectus meus, et talis est amicus meus, filiae
+Jerusalem.</hi> 
+ Quanto devotius quisque diligit Deum,
+tanto familiarius habet amicum Deum; et talem necesse
+[est] ut intelligas eum, si vis eum habere
+amicum.
+</p>
+        </div>
+
+<div type="textpart" n="6">
+          <head>CAPUT VI.</head>
+<p>VERS. 1.-- <hi rend="italic">Quo abiit dilectus tuus, o pulcherrima
+mulierum!</hi> Pro decore enim carminis [ <hi rend="italic">Cod. Vat.,</hi> carnis]
+<pb ed="PL" n="657B"/>
+variantur personae loquentium; sed tamen Christi
+Ecclesiam, quae sponsae vocabulo exprimitur, designant. <hi rend="italic">Pulcherrima mulierum.</hi> 
+ Pulchrae sunt singulae
+sanctorum Ecclesiae, sed pulcherrima universitas
+totius sanctae Ecclesiae per totum orbem. <hi rend="italic">Quo declinavit
+dilectus tuus, et quaeremus eum.</hi> Qui aliquando
+in terra corporali specie versatus est, dic quo declinarit
+ille, ut illum sequamur [ <hi rend="italic">Al.,</hi> quaeramus] tecum.</p>
+<p>VERS. 2.-- <hi rend="italic">Dilectus meus descendit in hortum suum
+ad areolam aromatis.</hi> Quasi dixisset, illuc ascendit,
+unde descendit. In hortum, id est in Ecclesiam suam,
+ut eam fonte gratiae suae, quasi areolam aromatum
+irrigaret, ut virtutum floribus germinaret. <hi rend="italic">Ut pascatur
+in hortis, et lilia colligat.</hi> Pascitur in hortis, dum
+piis sanctorum laboribus delectatur; et lilium colligit,
+<pb ed="PL" n="657C"/>
+dum ad perfectum [ <hi rend="italic">Cod. Vat.,</hi> perfectorum] meritorum
+candorem pervenientes ad coelestia regna
+perducit.</p>
+<p>VERS. 3.-- <hi rend="italic">Ego dilecto meo, et dilectus meus mihi,
+qui pascitur inter lilia.</hi> Ego dilecto meo locum habitationis
+praeparo in me; et ipse mihi apud se, qui
+semper inter sancta desideria mentium castarum pascitur.
+Hactenus sanctae Ecclesiae vox est, laudantis
+ac quaerentis sponsum; nunc quid quaesitus respondeat,
+subinfertur.</p>
+<p>VERS. 4.-- <hi rend="italic">Pulchra es, [amica] mea, suavis et decora
+sicut Jerusalem.</hi> Sancta Ecclesia suavis et decora
+ut Jerusalem dicitur, quia ejus vitae desiderium
+visioni jam pacis intimae assimilatur. <hi rend="italic">Terribilis ut
+castrorum acies ordinata.</hi> Id est, charitate unita [ <hi rend="italic">Al.,</hi> 
+<pb ed="PL" n="657D"/>
+juncta] et compacta, ut nullus locus hosti per malum
+discordiae aperiatur, quia solummodo in unitate pacis
+terribiles sumus hosti.</p>
+<p>VERS. 5.-- <hi rend="italic">Averte oculos tuos a me, quia ipsi me avolare
+fecerunt.</hi> Id est, oculos mentis tuae. Noli quaerere
+in tuae peregrinationis itinere perfecte me cognoscere,
+quod fieri non potest; quia quo intentius me
+agnoscere quaeris, eo certius me incomprehensibilem
+esse intelliges; et non quaeras in via praemium, quod
+tibi in patria reservatur. <hi rend="italic">Capilli tui sicut grex caprarum,
+quae apparuerunt de Galaad.</hi> </p>
+<p>VERS. 6.-- <hi rend="italic">Dentes tui sicut greges ovium, quae ascenderunt
+de lavacro, omnes gemellis fetibus et sterilis non
+est in eis.</hi> Hi versiculi prius expositi sunt, sed repetitio
+<pb ed="PL" n="658A"/>
+firmitatis est indicium. In capillis populi, in
+dentibus doctores, in gemellis fetibus duo praecepta
+charitatis intelliguntur.</p>
+<p>VERS. 7.-- <hi rend="italic">Sicut cortex mali punici genae tuae absque
+oculis tuis.</hi> Genae sanctae Ecclesiae spirituales
+sunt Patres, qui virtutibus sunt mirabiles, et moribus
+venerabiles, et in Christi cruce gloriari non erubescentes.
+Et haec magna sunt valde quae videntur in
+ea, sed multo majora quae non videntur et in futurum
+reservantur.</p>
+<p>VERS. 8.-- <hi rend="italic">Sexaginta sunt reginae, et octoginta
+concubinae, et adolescentularum non est numerus.</hi> 
+Reginae sunt, quae amore sponsi et coelestis praemii
+intuitu per praedicationem veritatis et fidei, et sacri
+baptismatis fontem, sobolem aeterno Regi [spiritalem]
+<pb ed="PL" n="658B"/>
+generant. Concubinae sunt, quae carnalibus solummodo
+[ <hi rend="italic">Cod. Vat.,</hi> quae carnali solummodo commodo]
+Christum praedicando vel baptizando docent. Et
+ideo illae perfectione senarii numeri, per decalogum
+[ <hi rend="italic">Al.,</hi> denarium] multiplicatae; hae octonarii imperfectione
+non sinceriter decalogum servantes designantur.
+Adolescentulae sunt animae nuper Christi
+gratia renatae, quarum summa, propter multitudinem
+[ <hi rend="italic">Cod. Vat.,</hi> prae multitudine] civium coelestium numerum
+transcendit.</p>
+<p> <hi rend="bold">404</hi> VERS. 9.-- <hi rend="italic">Una es</hi> [Cod. Vat., <hi rend="italic">est], columba
+mea, perfecta mea.</hi> Sancta videlicet et universalis per
+totum orbem Ecclesia. <hi rend="italic">Una est matri meae, electa genitrici</hi> 
+[Cod. Vat., <hi rend="italic">matris . . . genitricis] suae.</hi> Id est, coelesti
+Jerusalem, quae est mater omnium nostrum, unde
+<pb ed="PL" n="658C"/>
+ad nos gratia sancti Spiritus descendit, per quam
+renascimur Deo. <hi rend="italic">Viderunt eam filiae Sion et beatissimam
+praedicaverunt: reginae et concubinae laudaverunt
+eam.</hi> Quas prius dixit adolescentulas, nunc filias nominat.
+Reginae et concubinae idem sunt quae ante,
+quae omnes catholicam laudant Ecclesiam.</p>
+<p>VERS. 10.-- <hi rend="italic">Quae est ista quae progreditur quasi
+aurora consurgens?</hi> Progreditur Ecclesia <hi rend="italic">quasi aurora,</hi> 
+quia jam veri luminis in ea sol ortus, mundo post
+tenebras longae ignorantiae monstratur. <hi rend="italic">Pulchra ut
+luna;</hi> quia sole justitiae illustrata noctem mundi illuminat.
+[ <hi rend="italic">Electa ut sol</hi> ], quia imaginem sui conditoris
+in omni justitia, sanctitate et pietate [ <hi rend="italic">Cod. Vat.,</hi> veritate]
+portat. <hi rend="italic">Terribilis ut castrorum acies ordinata.</hi> 
+<pb ed="PL" n="658D"/>
+Terribilis aeris [ <hi rend="italic">Cod. Vat.,</hi> aereis] potestatibus in
+unitate charitatis, fidei et spei.</p>
+<p>VERS. 11.-- <hi rend="italic">Descendi ad hortum nucum, ut viderem
+poma convallis.</hi> Hortus etenim nucum est Ecclesia
+praesentis saeculi [ <hi rend="italic">Cod. Vat.,</hi> Ecclesia praesens],
+ubi nostras conscientias alterutrum minime videmus,
+sed fracta per tentationem testa corporis, apparebit
+internae dulcedinis gustus. Poma convallis fructus est
+humilitatis. Descendit sancta Ecclesia per doctores
+sanctos, qui proficiunt ad fructus bonos, quive adhuc
+indigent doctrinae irrigatione. <hi rend="italic">Ut inspicerem si floruisset
+vinea.</hi> Inspicerem si virtutum studia floruissent. <hi rend="italic">Et germinassent mala punica.</hi> 
+ Si qui ad exemplum
+Dominicae passionis praeparati essent suum
+fundere sanguinem.</p>
+<p>
+            <pb ed="PL" n="659A"/>VERS. 12.-- <hi rend="italic">Nescivi, anima mea conturbavit me
+propter quadrigas Aminadab.</hi> Nescivi dona gratiae
+spiritualis in te esse, sponsa, sed anima mea conturbavit
+me propter introductionem [ <hi rend="italic">Cod. Vat.,</hi> inductionem]
+Novi Testamenti, et evangelicae quadrigae,
+qua [ <hi rend="italic">Cod. Vat.,</hi> quia] Aminadab (qui interpretatur, <hi rend="italic">populi mei spontaneus</hi> 
+) id est, Christus, per
+totum vehitur mundum; cui Ecclesia consolando
+mox respondet.</p>
+<p>VERS. 13.-- <hi rend="italic">Revertere, revertere, Sunamitis, revertere,
+revertere, ut intueamur te.</hi> Noli turbata esse,
+sed revertere ad agnitionem tui Redemptoris, qui
+tibi toties in prophetis et lege promissus est. Revertere
+puritate fidei, operum perfectione. O Sunamitis,
+id est, captiva, jam vinculo infidelitatis penitus abraso
+<pb ed="PL" n="659B"/>
+[ <hi rend="italic">Verba</hi> penitus abraso <hi rend="italic">omissa in Cod. Vat.</hi> ],
+revertere ad tuum Redemptorem, ut salveris.</p>
+</div>
+
+<div type="textpart" n="7">
+          <head>CAPUT VII.</head>
+<p>VERS. 1.-- <hi rend="italic">Quid videbis in Sunamite, nisi choros
+castrorum?</hi> Tu doles Synagogam obduratam; prope
+est tempus quo choros bellantium adversus malignos
+spiritus, et laudantium Deum videbis in ea. <hi rend="italic">Quam
+pulchri sunt gressus tui in calceamentis, filia principis!</hi> 
+Nunc laudes Ecclesiae ab ipso Sponso proferuntur:
+et primo operum constantia, et mortificatio voluptatum
+laudantur in ea, quam et filiam principis, id est
+Christi, ob gratiam baptismatis et nobilitatem virtutum
+nominat. <hi rend="italic">Juncturae feminum tuorum sicut monilia,
+quae fabricata sunt per manum artificis.</hi> Duorum
+concordia populorum spirituali prole fecundantium
+<pb ed="PL" n="659C"/>
+in junctura feminum designatur; quae sicut monilia
+fabricata sunt manu artificis, id est, ineffabili largitate
+Conditoris nostri firmata: in monilibus bona
+opera exprimuntur.</p>
+<p>VERS. 2.-- <hi rend="italic">Umbilicus tuus crater tornatilis, nunquam
+indigens poculis.</hi> Umbilicus, id est, fragilitas
+infirmitatis nostrae contra fidem [ <hi rend="italic">Cod. Vat., om.
+verba:</hi> contra fidem]. Crater fit tornatilis, cum conscientia
+mortalitatis, atque infirmitatis nostrae admoniti
+calicem verbi salutaris proximis prompta mente
+propinare satagimus. <hi rend="italic">Venter tuus sicut acervus tritici
+vallatus liliis.</hi> Acervus tritici vallatus liliis est, cum
+abundantia boni operis sola spe perpetuae lucis colligitur.
+In ventre, memoria; in tritico, multiplicatio
+boni operis; in liliis, castitas spei exprimitur. Item
+<pb ed="PL" n="659D"/>
+in tritico, panis; et in cratere potus, qui <choice><sic>pauperihus</sic><corr>pauperibus</corr></choice>
+datur, exprimitur.</p>
+<p>VERS. 3.-- <hi rend="italic">Duo ubera tua sicut duo hinnuli gemelli
+capreae.</hi> De hoc versu superius dictum est. Duo ubera
+doctores sunt utriusque populi; hinnuli gemelli
+duo testamenta sunt invicem concordantia.</p>
+<p> <hi rend="bold">405</hi> VERS. 4.-- <hi rend="italic">Collum tuum sicut turris eburnea
+[Cod. Vat.,</hi> eburneae]. In collo item doctores designati
+sunt, qui turri eburneae pro firmitate [ <hi rend="italic">Cod.
+Vat.,</hi> propter firmitatem] et pulchritudine comparantur,
+quia civitati Dei et robur praestant et decus. <hi rend="italic">Oculi tui sicut piscinae in Hesebon, quae sunt in porta
+filiae multitudinis.</hi> 
+ Item oculi Ecclesiae doctores sunt
+<pb ed="PL" n="660A"/>
+propter providentiam, sicut collum propter nutrimentum.
+Et recte piscinae comparantur, quia fluenta doctrinae
+suis auditoribus praebere non cessant. <hi rend="italic">Esebon</hi> 
+cingulum moeroris interpretatur, quia sancti pro vana
+laetitia carnis cingulo abstinentiae constringuntur. Et
+bene in portis filiae multitudinis, ob abundantiam populorum
+concurrentium per portam fidei in Ecclesiam. <hi rend="italic">Nasus tuus sicut turris Libani.</hi> 
+ Item in naso
+verbi Dei dispensatores, causa discretionis, designantur. <hi rend="italic">Turris,</hi> 
+ quia eminentissimum locum tenent
+in Ecclesia. <hi rend="italic">Quae respicit contra Damascum.</hi> Id est,
+sanguinarios et impios; quia Damascus <hi rend="italic">sanguinem
+bibens</hi> interpretatur. Significat carnales et crudeles,
+contra quos sancti doctores in turre Libani, id est,
+firmitate Ecclesiae, semper vigilant.</p>
+<p>
+            <pb ed="PL" n="660B"/>VERS. 5.-- <hi rend="italic">Caput tuum ut Carmelus, et coma capitis
+tui [sicut] purpura regis vincta canalibus.</hi> In capite
+mens designatur; in comis cogitationes; et sicut
+capite membra, ita mente cogitationes reguntur, ut
+in Carmelo (qui interpretatur <hi rend="italic">conscientia circumcisionis</hi> 
+[conclusa semicirculis <hi rend="italic">omissa in Cod. Vat.</hi> ]). Id
+est, sublimibus, et passione, quae nomine purpurae
+exprimitur, versentur. Canales praecordia sunt sanctorum,
+in quibus alligantur tales cogitationes.</p>
+<p>VERS. 6.-- <hi rend="italic">Quam pulchra es et quam decora, charissima
+in deliciis.</hi> Pulchra fide et opere decora.
+Charissima in deliciis, id est, spiritualibus virtutibus.</p>
+<p>VERS. 7.-- <hi rend="italic">Statura tua assimilata est palmae.</hi> Id
+est, rectitudo operationis bonae semper ad victoriam
+<pb ed="PL" n="660C"/>
+tendit. <hi rend="italic">Et ubera tua botris.</hi> Uberibus doctores Ecclesiae
+propter lac primae eruditionis comparantur, et
+botris aequantur propter mysteria dulcissimae [ <hi rend="italic">Cod.
+Vat.,</hi> dulcissima] aeternitatis.</p>
+<p>VERS. 8.-- <hi rend="italic">Dixi, ascendam in palma, apprehendam
+fructus ejus, et erunt ubera tua sicut botri vineae.</hi> Apte
+quidem crux victrix [ <hi rend="italic">Cod. Vat.,</hi> victoriosissima crux]
+palmae comparatur, in quam Christus ascendens apprehendit
+fructus ejus, id est, dona quae largitus est
+sanctae Ecclesiae, quae ex illo tempore botros vineae
+germinavit, id est, sanctos doctores, qui majore
+scientia et gratia, post crucem et resurrectionem Salvatoris,
+abundabant. <hi rend="italic">Et odor oris tui [Cod. Vat.,</hi> et
+odores tui] <hi rend="italic">sicut malorum.</hi> </p>
+<p>VERS. 9.-- <hi rend="italic">Guttur tuum sicut vinum optimum ad
+<pb ed="PL" n="660D"/>
+potandum.</hi> In gutture vox praesentis doctrinae; in
+odore fama absentis designatur: et ideo vino illa
+propter fragrantiam virtutum, haec malis ob suavitatem
+absentis famae comparatur. <hi rend="italic">Dignum dilecto
+meo.</hi> Rapuit enim sponsa verbum ex ore sponsi, quia
+ille vino optimo eam comparavit et subjecit; <hi rend="italic">Dignum
+dilecto meo,</hi> id est, tanta sublimitas est evangelicae
+praedicationis, ut ipse dilectus primus, per hanc in
+carne apparens, mundo iter coeleste aperuerit. <hi rend="italic">Labiisque
+et dentibus illius ruminandum.</hi> Id est, apostolis
+praedicatoribusque maxime [ <hi rend="italic">Cod. Vat.,</hi> maximis]
+dedit ad meditandum.</p>
+<p>VERS. 10.--[ <hi rend="italic">Ego dilecto meo,</hi> et non alteri, cui
+<pb ed="PL" n="661A"/>
+totam curam servitutis et dilectionis impendo]. <hi rend="italic">Et
+ad me conversio ejus.</hi> Me solam diligit, et adjuvat, ne
+deficiam in via.</p>
+<p>VERS. 11, 12.-- <hi rend="italic">Veni, dilecte mi, egrediamur in
+agrum, commoremur in villis. Mane surgamus ad
+vineas, videamus si floruit vinea, si fructus parturiunt,
+si floruerunt mala punica.</hi> Quia nullatenus sancta
+Ecclesia, vel ad bene operandum egrediendo procedere,
+vel in exercitio bonae operationis persistendo
+commorari, vel saltem ad propositum bene agendi
+assurgere, vel animos auditorum suorum, quantum
+profecerint, discernere sufficit, nisi Dei gratia adjuta,
+qui dixit: <hi rend="italic">Ecce ego vobiscum sum omnibus diebus,
+usque ad consummationem saeculi <note>(Matth. XXVIII, 20)</note>
+            </hi>.
+Item in agro Christiani, in villis pagani, in vineis
+<pb ed="PL" n="661B"/>
+Ecclesiae, in floribus fides, in fructibus virtutes, in
+malis punicis martyrium designatur. In his enim singulis
+sponsa dilecti sui praesentiam quaerit. <hi rend="italic">Ibi dabo
+tibi ubera mea.</hi> Id est, parvulorum meorum paedagogos,
+quia in his omnibus proficiunt doctores
+sancti.</p>
+<p>VERS. 13.-- <hi rend="italic">Mandragorae dederunt oaorem in portis
+nostris.</hi> Mandragora, propter multimoda medicaminum
+genera, sanctorum virtutibus comparatur.
+Portae Ecclesiae <hi rend="bold">406</hi> doctores sunt sancti. In hujusmodi
+portis mandragorae dant odorem, cum spirituales
+quique ex se virtutum famam [ <hi rend="italic">Cod. Vat.,</hi> 
+palmam] longe lateque spargunt. <hi rend="italic">Omnia poma nova
+et vetera, dilecte mi, servavi tibi.</hi> Poma nova et vetera,
+praecepta sive promissa sunt novi et veteris
+<pb ed="PL" n="661C"/>
+testamenti, quae omnia ad ejus gratiam refert Ecclesia.
+</p>
+        </div>
+
+<div type="textpart" n="8">
+          <head>CAPUT VIII.</head>
+<p>VERS. 1.-- <hi rend="italic">Quis mihi det te fratrem meum, sugentem
+ubera matris meae.</hi> Vox ista est antiquorum justorum,
+optantium adventum Christi in carne. <hi rend="italic">Sugentem
+ubera matris meae,</hi> id est, in synagoga nasci ac nutriri,
+juxta humanae conditionis naturam. <hi rend="italic">Ut inveniam
+te foris.</hi> Intus erat dilectus, dum in principio
+erat Verbum; foris, dum Verbum caro factum est. <hi rend="italic">Et deosculer te.</hi> 
+ Id est, facie ad faciem videam, et
+ore ad os loquar. <hi rend="italic">Et jam me nemo despiciat.</hi> Ante adventum
+Christi intra angustias Judaeae tantum fuit
+Ecclesia; post ascensionem, in toto mundo dilatata
+fuit et venerabilis.</p>
+<p>
+            <pb ed="PL" n="661D"/>VERS. 2.-- <hi rend="italic">Apprehendam te.</hi> Prompta ac fideli
+devotione venientem excipiam. <hi rend="italic">Et ducam te ad domum
+matris meae.</hi> Peracta carnis dispensatione redeuntem,
+laetis ducam luminibus in domum matris,
+ubi coelestis Jerusalem mater est nostra. <hi rend="italic">Ibi me docebis.</hi> 
+Facies me potiora sperare dona, quam in lege
+habuissem. <hi rend="italic">Et dabo tibi poculum ex vino condito.</hi> Id
+est, ferventem amorem, variis virtutum pigmentis
+ornatum. <hi rend="italic">Et mustum</hi> [Cod. Vat., <hi rend="italic">mistum] malorum
+granatorum meorum.</hi> Id est, gloriosum sanctorum
+martyrum triumphum, qui ferventissima charitate
+per ferrum flammasque ad te transire non dubitant.</p>
+<p>
+            <pb ed="PL" n="662A"/>VERS. 3.-- <hi rend="italic">Laeva ejus sub capite meo, et dextera
+illius amplexabitur me.</hi> Laeva incarnationis Christi
+dona designat; et dextera futura sanctorum cum
+Christo gaudia exprimit.</p>
+<p>VERS. 4, 5.-- <hi rend="italic">Adjuro vos, filiae Jerusalem, ne
+suscitetis, neque evigilare faciatis [dilectam], donec
+ipsa velit. Quae est ista, quae ascendit de deserto,
+deliciis affluens?</hi> Vox Synagogae mirantis, quomodo
+Ecclesia de deserto gentilitatis in sponsi subito amplexus
+ascendisset. <hi rend="italic">Deliciis affluens,</hi> id est, omnium
+donorum pulchritudine. <hi rend="italic">Innixa super dilectum suum.</hi> 
+Omnia quae habet, ad gratiam dilecti, illi soli innitendo,
+referens. <hi rend="italic">Sub arbore malo suscitavi te.</hi> Respondit
+pro sponsa Synagogae ipse sponsus. <hi rend="italic">Sub arbore
+malo excitavi te,</hi> id est, sub arbore crucis a perpetua
+<pb ed="PL" n="662B"/>
+morte revocavi [ <hi rend="italic">Cod. Vat.,</hi> renovavi] te, ut apostolos
+et caeteros electos ex Judaea. <hi rend="italic">Ibi corrupta est mater
+tua; ibi violata est genitrix tua.</hi> Id est, major pars
+plebis Christum negando, et Barabbam eligendo, ad
+crucem reprobata est.</p>
+<p>VERS. 6.-- <hi rend="italic">Pone me, ut signaculum super cor tuum,
+ut signaculum super brachium tuum.</hi> Signaculum brachio
+vel digito ob memoriam cujuslibet rei ligamus.
+Per cor cogitatio, et per brachium designatur operatio.
+Si me velis habere sponsum, intus sit charitas
+in fide non ficta, et foris operatio devota. <hi rend="italic">Quia fortis
+ut mors dilectio, dura sicut infernus aemulatio.</hi> Fortis
+est usque ad mortem mea dilectio in te, o Synagoga!
+sed tua aemulatio dura in me fuit, sicut infernus. Sed
+<pb ed="PL" n="662C"/>
+verte aemulationem in dilectionem, et eris mihi sponsa
+et soror et amica. <hi rend="italic">Lampades ejus lampades ignis
+atque flammarum.</hi> Dilectionis lampades corda sunt
+fidelium. <hi rend="italic">Ignis,</hi> propter fervorem cordis; <hi rend="italic">flammarum,</hi> 
+propter operationis [ <hi rend="italic">Cod. Vat.,</hi> orationis] efficaciam.</p>
+<p>VERS. 7.-- <hi rend="italic">Aquae multae non potuerunt exstinguere
+charitatem, nec flumina obruent illam.</hi> Aquas multas
+et flumina, tentationum dicit incursus, quae visibiliter
+vel invisibiliter animas fidelium impugnare non
+desinunt, quibus charitas non cedit. <hi rend="italic">Si dederit homo
+omnem substantiam domus suae pro charitate</hi> [Cod.
+Vat., <hi rend="italic">dilectione], quasi nihil despiciet eum.</hi> Sancti
+vero totius mundi substantiam pro dilectionis magnitudine
+relinquentes, nisi etiam se ipsos abjiciant,
+<pb ed="PL" n="662D"/>
+nihil proficiunt.</p>
+<p>VERS. 8.-- <hi rend="italic">Soror nostra parva, et ubera non habet,
+quid faciemus sorori nostrae in die, quando alloquenda
+est?</hi> Prima nascentis Ecclesiae de gentibus tempora
+significat [ <hi rend="italic">Cod. Vat. et al.,</hi> designat], quando adhuc
+et parva fuit numero, et minus idonea praedicare
+verbum <hi rend="bold">407</hi> quasi Sponsus Synagogae dixisset de
+ea: <hi rend="italic">Quid faciemus sorori nostrae in die, quando alloquenda
+est?</hi> ac si aperte dicat, parva quidem numero
+est Ecclesia gentium, et necdum [ <hi rend="italic">Al. add</hi> ad] verbi
+mysterium [ <hi rend="italic">Cod. Vat.,</hi> ministerium] subire sufficit;
+quid ergo tibi videtur, o Synagoga, de sorore faciendum
+nostra, quando alloquenda est, id est, per verbi
+<pb ed="PL" n="663A"/>
+ministerium ducenda in fidem? Synagogae tacenti
+ipse Sponsus, quid fieri debeat, respondit:</p>
+<p>VERS. 9.-- <hi rend="italic">Si murus est, aedificemus super eum
+propugnacula argentea.</hi> Ac si diceret, si aliquos habet
+in se fortes in fide, vel claros ingenio, vel philosophia
+instructos, addemus illis propugnacula argentea, id
+est, scientiam divinarum Scripturarum, ut eo facilius
+possint tutari infirmos atque indoctos. <hi rend="italic">Si ostium est,
+compingamus illud tabulis cedrinis.</hi> Si sint simplices,
+tamen docendi studio inhiantes, proponamus illis
+priorum exempla justorum, quo certius et efficacius
+docendi opus implere possint. Cedri, virtutes sanctorum,
+et tabulae latitudinem charitatis designant. Ad
+haec ipsa respondet Ecclesia.</p>
+<p>VERS. 10.-- <hi rend="italic">Ego murus.</hi> Ego de vivis compacta
+<pb ed="PL" n="663B"/>
+sum lapidibus, et glutino charitatis adunata, et super
+fundamentum immobile aedificata. <hi rend="italic">Et ubera mea
+sicut turris, ex quo facta sum coram eo,</hi> id est, doctores
+habens fortissimos ceu turris, qui et parvulos
+nutrire sciunt et omnia maligni jacula expellere. Et
+hoc mihi accidit ex eo tempore, quo Christus me
+reconciliavit, [et pacem per eum reperi]. <hi rend="italic">Quasi pacem
+reperiens.</hi> Quia ipse est pax vera, faciens utraque
+unum.</p>
+<p>VERS. 11.-- <hi rend="italic">Vinea fuit pacifico in ea, quae habet
+populos.</hi> Vinea, id est, catholica Ecclesia fructu abundans
+fidei, fuit pacifico, id est Christo, qui omnia
+pacificavit in coelis et in terris in ea congregatione,
+quae multos populos possedit ex toto orbe, non in
+Judaea solum. <hi rend="italic">Tradidit eam custodibus,</hi> prophetis et
+<pb ed="PL" n="663C"/>
+apostolis, vel angelicis dignitatibus. <hi rend="italic">Vir affert pro
+fructu ejus mille argenteos.</hi> Id est, pro retributione
+aeterna hujus vineae, affert mille argenteos; id est,
+pro acquisitione regni coelestis, qui est fructus vineae,
+cuncta, quae mundi sunt, reliquit. Millenarius numerus
+pro perfectione ponitur, id est [ <hi rend="italic">F.,</hi> illius], qui
+<pb ed="PL" n="664A"/>
+omnia reliquit. Argentei pro omni pecunia accipiuntur.</p>
+<p>VERS. 12.-- <hi rend="italic">Vinea mea coram me est.</hi> Et haec vox
+Sponsi est. Verum etsi te aliis commendem custodibus,
+tamen te semper in mea habeo praesentia, videns
+et remunerans laboris tui devotionem in omnibus. <hi rend="italic">Mille tui pacifici.</hi> 
+ Mille tui, subauditur, argentei;
+quasi dixisset, qui pro amore meo cuncta sua dimittunt,
+in pace habent reservata, significans simpliciores
+in Ecclesia, qui omnem substantiam suam,
+millenario numero designatam, pro charitate Dei
+amittunt. <hi rend="italic">Et ducenti his, qui custodiunt fructus ejus.</hi> 
+Id est, argentei his, qui custodiunt fructus ejus; qui
+sunt doctores sancti, qui omnia mundi dimittunt, et
+in verbo praedicationis laborare non cessant. Hi duplici
+<pb ed="PL" n="664B"/>
+remuneratione, quae ducentario designatur, donantur
+apud me.</p>
+<p>VERS. 13.-- <hi rend="italic">Qui habitas in hortis, amici auscultant.</hi> 
+Quia locutio nostra finienda est, hoc ultimum
+vale a me audito. Semper habitat [ <hi rend="italic">Cod. Vat.,</hi> habita]
+in hortis virtutum, et scito quod amici, id est
+angelici spiritus et animae sanctorum, semper te considerant
+et tuo gaudent profectu. <hi rend="italic">Fac me audire
+vocem tuam.</hi> Id est, vox praedicationis, quantum vales,
+semper audiatur a me. Ad haec sponsa respondit:</p>
+<p>VERS. 14.-- <hi rend="italic">Fuge, dilecte mi, et assimilare capreae
+hinnuloque cervorum super montes aromatum.</hi> Ac si
+aperte dicat quoniam in carne apparens praecepta ac
+dona vitae mihi tulisti, nunc his peractis revertere in
+<pb ed="PL" n="664C"/>
+sinum Patris [ <hi rend="italic">o mi dilecte, assimilare capreae hinnuloque
+cervorum super montes aromatum</hi> ]. Et hoc mihi
+sit solatium, quod cum continua visione non queam
+[ <hi rend="italic">Cod. Vat.,</hi> nequeo] te cernere, saltem crebra visitatione
+me consolari dignari velis [ <hi rend="italic">Cod. Vat.,</hi> saltim
+crebra visione me consolari memento].</p>
+</div>
+      </div>
+
+<div type="textpart" n="3">
+        <head> <hi rend="bold">408</hi> EPISTOLA AD DAPHNIN. De illo Cantico canticorum loco: <hi rend="italic">Sexaginta sunt reginae et octoginta concubinae <note>(Cant. VI, 7)</note>
+          </hi>.</head>
+<pb ed="PL" n="663"/>
+
+
+<ab><note>
+          <div2>
+            <head>MONITUM PRAEVIUM.</head>
+
+<pb ed="PL" n="663Csq"/>
+<p>Praesentem epistolam, seu commentatiunculam citati
+ex Canticis loci, primo Canisium tom. VI Lect.
+Antiq., pag. 366-368, seu tom. II edit. Basnagii,
+part. I, pag. 540, ex bibliotheca celeberrimi monasterii
+S. Galli, edidisse creditur; quamvis Antonius Possevinus,
+tom. I Apparat. Sacri, pag. 35, antiquiorem
+editionem, factam anno 1568, una cum commentario
+in Psalmos, recenseat. Cl. Quercetanus editionem
+Canisii secutus est, illamque inter Opera B. Fl. Alcuini
+recensuit pag. 306. Quam editionem nos quoque
+sequimur, collatam cum veteri codice ms. Salisburgensi,
+unde quasdam differentes lectiones adnotavimus. <hi rend="italic">Juvenis, ni fallor,</hi> 
+ ait Basnagius loc. cit., <hi rend="italic">erat adhuc, cum hanc epistolam scripsit Alcuinus;
+quippe</hi> 
+ inter familiares latitare <hi rend="italic">cupiebat, doctorum judicia
+reformidans, nec eorum conspectui</hi> sese praesentare
+audebat. Parvi quoque momenti esse hanc epistolam
+<pb ed="PL" n="664Csq"/>
+censent scriptores Hist. litt. Franciae, tom.
+IV, pag. 305, n. 6.</p>
+<p>De Daphni seu Daphini omnia nobis ignota, nisi
+quod Alcuini fuerit discipulus, cui suum dolorem de
+perversa vivendi ratione, cui alter discipulus, Cuculus
+nomine, se dederat, significavit, quem plangit
+singulari carmine, suo quoque loco ex Analectis Cl.
+Mabillonii exhibendo.</p>
+</div2>
+        </note>
+</ab><div type="textpart" n="1">
+          <head>EPISTOLA AD DAPHNIN</head>
+<p>Dilectissimo filio meo Daphini [ <hi rend="italic">Ms.,</hi> Daphni], Albinus
+Pater salutem.</p>
+<p>Quia pridem de numerorum ratione mecum egisti,
+interrogans quomodo in excellentissimo Cantico Salomonis
+sexagenarius numerus reginis conveniret, et
+octogenarius concubinis, et cur adolescentulae sine
+numero essent: igitur et si noverim te plenam [ <hi rend="italic">Ms.,</hi> 
+plenariam] hujus rationem in sanctorum Patrum tractatibus
+legisse, tamen ne tuam contristem sollicitudinem,
+<pb ed="PL" n="665A"/>
+dicam quod meae videtur imperitiae posse
+convenire, et quod tantum inter familiares aures latitare
+velim, quia me publice [ <hi rend="italic">Ms.,</hi> publico] magnorum
+doctorum judicio praesentare non audeo.</p>
+<p>Legimus enim in numerorum subtilissima ratione,
+alios numeros esse pares, alios impares; et item parium
+numerorum alios esse perfectos, alios esse imperfectos:
+item et imperfectorum alios esse superfluos,
+alios exiguos. Pares autem numeri sunt, qui
+in duo aequalia dividi possunt: ut octo in bis quatuor,
+et quatuor in bis duo. Impares sunt, qui in duo
+aequalia dividi non possunt, ut septem vel novem;
+quos si dividas, duas aequales in eis [partes] invenire
+non poteris: item ipsorum parium numerorum alii
+sunt perfecti, alii imperfecti. Perfectus numerus est
+<pb ed="PL" n="665B"/>
+qui partibus suis impletur, nec diminutione frangitur,
+nec multiplicatione partium superabundat, ut
+senarius numerus. Habet enim senarius numerus
+dimidiam sui partem tres, et tertiam duo, et sextam
+unam, qui simul juncti eumdem implent senarium;
+nam unum, duo, tres, faciunt [sex] qui partibus suis
+impletur. Nec diminutione frangitur, nec abundantia
+supercrescit; idcirco perfectissimus Creator, qui universa
+valde bona creavit, in eo numero originalis
+mundi creaturas condidit, ut ostenderet, omnia in
+suo genere esse perfecta, quae condidit.</p>
+<p>Item octonarius [ <hi rend="italic">Edit.,</hi> octogenarius] numerus, si
+eum in partes a se ipso nominatas dividas, minor se
+ipso ipse invenitur, habet enim dimidiam sui partem
+quatuor, et quartam duas, et octavam unam: quae
+<pb ed="PL" n="665C"/>
+simul ducta octonarium non implent, sed septenarium;
+unum, duo et quatuor septem efficiunt, non
+octo: et <hi rend="bold">409</hi> idcirco secunda hujus generis [ <hi rend="italic">F.,</hi> humani
+generis] origo ab octonario numero crescere coepit.
+Videlicet octo animas in arca esse legimus, a quibus
+totius humani generis multitudo pullulavit, ut ostenderetur,
+secunda origo esse imperfectior, quam prima,
+quae senario numero creata est. Inde et Redemptor
+noster et Reparator primae perfectionis,
+sicut Adam sexta die ex virgine terra creatus est, ita
+ille sexta aetate ex virgine Maria factus est homo,
+ut senarii numeri perfectionem suo dicaret adventu,
+quam in primi hominis monstravit conditione.</p>
+<p>Item progressionem numerorum articulis, quasi
+<pb ed="PL" n="665D"/>
+quibusdam unitatibus, ad infinita crescere per quasdam
+finitas formas videmus. Nam prima progressio
+numerorum est ab uno usque ad decem. Secunda a
+<pb ed="PL" n="666A"/>
+decem usque ad centum. Tertia a centenario usque ad
+millenarium. Et eamdem regulam perfectionis [vel
+imperfectionis], quae [ <hi rend="italic">Leg.</hi> quam] prima unitas in suis
+numeris pro [ <hi rend="italic">Ms.,</hi> sub] denario servat, eamdem et
+secundam in suis denariis sub centenario servare
+necesse est. Nam sicut senarius numerus in suis partibus
+per unitatem positus [ <hi rend="italic">Ms.,</hi> positis] perfectus est
+in seipso, ita et sexagenarius partibus suis positis
+per denarium perfectus esse noscitur, ita ut semper
+in sexagenario denarius locum obtineat unitatis in
+senario, et sit illius divisio per partes suas ejusmodi:
+medietas sexagenarii est tricenarius, sicut ternarius
+senarii; et est tertia pars vicenarius, sicut binarius
+in senario; et denarius in eo locum teneat unitatis;
+quae summa si colligitur eumdem implet sexagenarium.
+<pb ed="PL" n="666B"/>
+Decem itaque, et viginti, et triginta, sexaginta
+sunt, sicut et tres, et duo, et unum, sex.</p>
+<p>Poteris et per te ipsum, juxta eamdem regulam,
+octogenarii explorare diminutionem. Nam octogenarii
+quadragenarius medietas est, et viginti quarta pars,
+et denarius octava: quae simul ducta septuaginta
+faciunt non octoginta, nam decem, viginti, quadraginta,
+septuaginta sunt [ <hi rend="italic">Ms.,</hi> faciunt].</p>
+<p>Sexaginta vero reginae et octoginta concubinae rectores
+sunt sanctae Ecclesiae. Sed alii ex illis propter
+solam Christi charitatem docent; alii, terrena sequentes
+commoda, laborant in Ecclesia, non coelestis patriae
+labore [ <hi rend="italic">Ms.,</hi> ardore], sed terreni lucri gratia
+desudant in docendo. Hi sua in perfectione [ <hi rend="italic">F.,</hi> imperfectione]
+octogenario numero comparantur: illi
+<pb ed="PL" n="666C"/>
+perfecta beatitudine sexagenario designantur, ut reginarum
+nomine digni efficiantur, quia spiritualem
+sobolem propter amorem solummodo Sponsi, et
+multiplicandis filiis in coelestem patriam, felicem
+prolem baptizando, seu praedicando generare non desistunt.
+Illi vero concubinarum nomine denotantur,
+quia saeculi ambitione, vel temporalis honoris gratia,
+praedicando seu baptizando nobiles quidem generant
+saepe filios, sed illi ignobiles in semetipsis permanent.
+Quorum contubernium, fili charissime, fuge,
+obsecro, et si te quandocunque Dei misericordia doctorem
+dignetur efficere, tu pro ejus amore laborare
+non cesses, qui pro tua salute sanguinem suum fundere
+non dubitavit, ut tibi sint mercis [ <hi rend="italic">Ms.,</hi> sit merces]
+non periturae divitiae, sed perpetua gloria in
+<pb ed="PL" n="666D"/>
+coelesti thalamo Domini [nostri] Jesu Christi, cui
+laus et gloria in omnes aeternitates. Amen.
+</p>
+</div>
+</div>
+</div></body></text></TEI>

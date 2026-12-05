@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad monachos S. Orientii Auxitanensis</title>
+      <author><persName>Albericus Ostiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Albericus Ostiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">155</biblScope>
+        <biblScope unit="column" from="1631B" to="1632B"/>
+        <idno type="mlat-text">10509</idno>
+        <idno type="mlat-source">AlbOst.EpAdMoS2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2052/5474/10509"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad monachos S. Orientii Auxitanensis</head>
+<p>
+          <pb ed="PL" n="1631B"/>ALBERICUS, Dei gratia Ostiensis episcopus, apostolicae
+sedis legatus, fratribus monasterii S. Orientii
+Auxitanensis salutem et gratam concordiam maxima
+ex parte inter reverendissimum dominum archiepiscopum
+Auxitanum, et priorem vestrum; secundum
+gratiam et benevolentiam suam reddidit
+vobis ipse, et se de caetero monasterium S. Orientii
+velle diligere, honorare, et sustentare, praesentibus
+episcopis et abbatibus, in praesentia nostra apud
+Senonicas repromisit; ad reparationem quoque
+monasterii vestri usque ad decem annos populorum
+<pb ed="PL" n="1632B"/>
+conventum in unoquoque anno congregabit: ex
+actiones omnes tam in praesbyteros quam in caeteros
+clericos omnino remisit: quod si comes de omnibus
+vestris aliquam novam consuetudinem exegerit,
+dominus archiepiscopus cum eo minime
+participabit; sed et de ipso comite sicut et de aliis
+querimoniis vestris faciet quod justitia dictaverit.
+Hoc autem fecimus, salvo in omnibus jure caemeterii
+vestri, et caeteris querelis vestris, donec Hugo
+abbas hanc concordiam stare concesserit.
+</p>
+</div>
+</div></body></text></TEI>

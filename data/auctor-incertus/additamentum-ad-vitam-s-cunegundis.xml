@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Additamentum ad vitam S. Cunegundis</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">140</biblScope>
+        <biblScope unit="column" from="223A" to="224B"/>
+        <idno type="mlat-text">9827</idno>
+        <idno type="mlat-source">AucInc.AdAdViS2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/4798/9827"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>Monumenta Germaniae historica,</hi> Script. tom. IV, pag. 791.-- « In codice Monacensi inter Ranshofenses
+n. 40, membr., saec. XIII, sequentia de Cunegunde, quae Ranshofen praedium possederat, ejusque familia,
+leguntur, quae a viro cl. Föringer exscripta, multa continent nova et notatu valde digna. » --Haec D. G.
+Waitz in prolegomenis ad S. Henricum.</head>
+<p>
+          <pb ed="PL" n="223A"/>XVI Kal. Martii ordinatio Heinrici imperatoris et
+Chunigundis imperatricis.</p>
+<p>XV Kal. Martii Gisila imperatrix, mater sancti
+Heinrici imperatoris, obiit.</p>
+<p>VI Kal. Martii adventus sanctae crucis in Confungen.</p>
+<p>III Kal. Martii Heinricus dux, frater Chunigundis
+imperatricis, obiit.</p>
+<p>Anno Dominicae incarnationis 1033, indictione
+tertia, V Non. Martii, domina Chunigunda imperatrix
+Augusta dignae memoriae obiit.</p>
+<p>VI Nonas Maii Theodericus Metensis episcopus,
+frater Chunigundis imperatricis, obiit.</p>
+<p>VI Nonas Maii Ermindrut abbatissa, soror ejus,
+obiit.</p>
+<p>
+          <pb ed="PL" n="223B"/>XV Kal. Junii Gisilbertus. frater Chunigundis imperatricis,
+Papiae occisus obiit.</p>
+<p>II Nonas Julii Chuonradus imperator Augustus,
+pater Heinrici imperatoris, obiit.</p>
+<p>
+          <pb ed="PL" n="224A"/>III Idus Maii liukart comitissa, soror Chunigundis
+imperatricis, obiit.</p>
+<p>Anno Dominicae incarnationis 1024, indictione
+septima, III Idus Julii, transitus ad translationem
+sancti Heinrici imperatoris. Eodem die dedicatio
+Confungensis ecclesiae, quando velata est domina
+Chunigundis imperatrix Augusta.</p>
+<p>IV Kal. Aprilis Dietmarus, pater abbatissae Uotae,
+obiit.</p>
+<p>XIII Kal. Octobris abbatissa Uota, filia sororis
+Chunigundis imperatricis, obiit.</p>
+<p>II Idus Octobris Heinricus, filius fratris Chunigundis
+imperatricis, obiit.</p>
+<p>V Kal. Novembris Sigefridus Kunuz comes, pater
+Chunigundis imperatricis, obiit.</p>
+<p>
+          <pb ed="PL" n="224B"/>Idus Decembris domina Hedwich comitissa, mater
+Chunigundis imperatricis, obiit.</p>
+<p>Eodem die Agnes imperatrix, ejus consanguinea,
+obiit.
+</p>
+</div>
+</div></body></text></TEI>

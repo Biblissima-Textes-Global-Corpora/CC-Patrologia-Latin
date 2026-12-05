@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Constitutio Francofurtana</title>
+      <author><persName>Otto I</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Otto I</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="831D" to="834A"/>
+        <idno type="mlat-text">9733</idno>
+        <idno type="mlat-source">OttI.ConFra</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1696/4704/9733"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Constitutio Francofurtana</head>
+<p>
+          <pb ed="PL" n="831D"/>Anno incarnationis Domini 951, indict. 9 constitutum
+est in Franconofurt a rege gloriosissimo
+Ottone, anno illius 15, consentientibus episcopis,
+<pb ed="PL" n="832D"/>
+comitibus, aliisque fidelibus compluribus, canonum
+sanctorumque patrum auctoritate, nec non capitularium
+praecedentium regum institutis coram positis,
+<pb ed="PL" n="833A"/>
+ne oppressio virginum aut viduarum, vel raptus, ab
+ullis hominibus fiat; et ut qui rapiunt eas sub nomine
+simul habitandi, cooperantes et conniventes
+raptoribus, siquidem clerici sunt, decidant a gradu
+proprio; si vero laici, anathematizentur; et raptores
+sine spe conjugii perpetuo maneant. Quod si post
+haec jungere se praesumpserint, utrique anathematizentur.</p>
+<div type="textpart" n="1">
+          <head>2. </head>
+<p>
+            <pb ed="PL" n="834A"/>Inventum est etiam a praefato rege, ut nulla
+abbatia quae per se electionem habet, ad monasterium
+nec alicui in proprium dari possit; illae vero
+quae electione carent, regis donatione et privilegio
+ad aliud monasterium quod sub ejus mundiburdio
+consistit subrogari possint
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

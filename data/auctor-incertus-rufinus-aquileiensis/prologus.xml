@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Prologus</title>
+      <author><persName>Auctor incertus (Rufinus Aquileiensis?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Rufinus Aquileiensis?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">73</biblScope>
+        <biblScope unit="column" from="739" to="739"/>
+        <idno type="mlat-text">7997</idno>
+        <idno type="mlat-source">AuInRuA.Prolog2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/997/2997/7997"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Prologus</head>
+<p>
+          <pb ed="PL" n="739"/> <emph>492</emph> Vere mundum quis dubitet meritis stare sanctorum, horum, scilicet, quorum in hoc volumine
+vita praefulget, qui omnem luxuriae notam tota mente fugerunt, mundoque relicto, eremi vasta secreta
+rimantur, ibique per terribiles rupes, formidolosis antris excubantes, non esuriunt neque sitiunt, quia dextera
+Dei sustentat et pascit eos. Horum meritis subleveris; horum supplicationibus peccatorum veniam merearis,
+mi domine Fidose. Non ergo spernas simplicitatem et impolitos sermones; nec enim mei operis est
+divinae doctrinae scripturaeque sophistice et eloquenter signare sermones, sed suadere mentes hominum, in
+fide et operibus veritatis. Patrum denique, sanctorum patriarcharum, et prophetarum, id est Abraham,
+Isaac, et Jacob, Moysi, et Aeliae, et Joannis ideo descripta est fides et conversatio, non tantum ut illos
+glorificaremus quos certe Deus glorificaverat, et in regno suo gloriosos habebat; sed ut legentibus posteris
+conferrent veritatis doctrinam et exempla salutis.
+</p>
+</div>
+</div></body></text></TEI>

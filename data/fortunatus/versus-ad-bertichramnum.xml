@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Versus ad Bertichramnum</title>
+      <author><persName>Fortunatus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Fortunatus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">80</biblScope>
+        <biblScope unit="column" from="387B" to="388C"/>
+        <idno type="mlat-text">8148</idno>
+        <idno type="mlat-source">Fortun.VeAdBe</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1299/3145/8148"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. <hi>Ad Bertichramnum episcopum, cum elevaretur in currum.</hi> </head>
+
+<pb ed="PL" n="387B"/>
+<l>Curriculi genus est, memorat quod Gallia rhedam,</l>
+<l rend="indent">Molliter incedens orbita sulcat humum.</l> 
+<l>Exsiliens duplici bijugo volat axe citato,</l>
+<l rend="indent">Atque movet rapidas juncta quadriga rotas.</l> 
+<l>Huc ego dum famulans comitatu jungor eodem,</l>
+<l rend="indent">Et mea membra cito dum veherentur equo,</l>
+<l>Pontificisque sacri Bertichramni actus honore,</l>
+<l rend="indent">Comprehendente manu raptus in axe levor.</l> 
+<l>Qualiter implumes fetus pia mater hirundo</l>
+<l rend="indent">Confovet, et placide pennula tensa regit;</l>
+<l>Sic bonitate potens, affectu dives opimo,</l>
+<l rend="indent">In proprium pastor molle sedile locat.</l> 
+<l>
+<pb ed="PL" n="387C"/>Nec solum amplectens pia mens, sed diligit omnes,</l>
+<l rend="indent">Unde magis populis unicus exstet amor.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>II. <hi>Ad eumdem de opusculis suis (ejus</hi> ).</head>
+<l>Ardua suscepi missis epigrammata chartis,</l>
+<l rend="indent">
+<pb ed="PL" n="388B"/>Atque cothurnato verba rotata Sapho.</l> 
+<l>Percurrens tumido spumantia carmina versu,</l>
+<l rend="indent">Credidi in undoso me dare vela freto.</l> 
+<l>Plana procellosos ructavit pagina fluctus,</l>
+<l rend="indent">Et velut Oceanus ( <hi>Oceanas</hi> ) fonte refudit aquas.</l> 
+<l>Vix modo tam nitido pomposa poemata cultu,</l>
+<l rend="indent">Audit Trajano Roma verenda foro.</l> 
+<l>Quid si tale decus recitasset in aure senatus?</l> 
+<l rend="indent">Stravissent blandis aurea fila tuis.</l> 
+<l>Per loca, per populos, per compita cuncta videres</l>
+<l rend="indent">Currere versiculos, plebe favente, tuos.</l> 
+<l>Sed tamen in vestro quaedam sermone notavi,</l>
+<l rend="indent">Carmine de veteri furta novella loqui.</l> 
+<l>Ex quibus in paucis superaddita syllaba fregit,</l>
+<l rend="indent">Ex pede laesa suo musica clauda jacet.</l> 
+<l>
+<pb ed="PL" n="388C"/>Nunc, venerande Pater, prece, voto, voce saluto,</l>
+<l rend="indent">Commendans animum supplice corde meum.</l> 
+<l>Sit tua vita diu, cujus modulante camaena,</l>
+<l rend="indent">Cogimur optatis reddere verba jocis.</l> 
+
+</div>
+</div></body></text></TEI>

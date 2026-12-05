@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta renuntiationis</title>
+      <author><persName>Alphanus Beneventanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Alphanus Beneventanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">80</biblScope>
+        <biblScope unit="column" from="325C" to="328A"/>
+        <idno type="mlat-text">8110</idno>
+        <idno type="mlat-source">AlpBen.ChaRen</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1282/3107/8110"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta renuntiationis</head>
+<p>
+          <pb ed="PL" n="325C"/>In nomine Domini nostri Jesu Christi, ejusque
+sanctissimae Genitricis.</p>
+<p>Temporibus domini viri gloriosissimi Arichis summi
+ducis gentis Longobardorum, anno vigesimo
+quarto gloriosissimi ducatus, qui mense Martio, indictione
+quarta firmatus.</p>
+<p>Nos dominus vir beatissimus hujus sanctissimae
+sedis Beneventanae Alphanus reverendissimus episcopus,
+ob solutionem ecclesiae sancti Martini, tibi
+Trasemundo Schuldachis, qualiter tu nominate Trasimunde
+ipsam saepius dictam ecclesiam a novo fundamine,
+usque ad culmen consecrationis perducere
+visus es in tuo proprio territorio, loco qui vocatur
+Monsbonionis, qui esse videtur in Buente loco, canonica
+ratione absolvimus eam praedictam ecclesiam,
+<pb ed="PL" n="326C"/>
+ut non presbyter, diaconus, vel subdiaconus
+habeat potestatem eam dandam in plebutea parte
+esse voluerunt, aut subtrahendam, per quemlibet
+titulum, excepto presbytero, quem tu, nominate
+Trasimunde, vel tui haeredes per tempora, ordinare
+solveris, ipsa jam facta ecclesia, nobis, vel nostris
+successoribus in nominatam sanctam sedem nostram
+pervenit consecrandus, secundum canonicam sanctionem:
+nam aliam nullam rerum habeat potestatem
+dandi ea, neque a me Alphano Domini gratia episcopo,
+neque in posteris meis nunquam habeas aliquando
+aliquam requisitionem, aut reprehensionem
+de hac mea absolutione; sed ex nunc, et usque in
+perpetuis temporibus, qualiter superius legitur, in
+ipsa ratione permanere valeat ipsa nominata ecclesia.
+<pb ed="PL" n="327A"/>
+Quod monumentum absolutionis tibi Nicolao notario
+nostro, ut scriberes praecipimus; et ut robur habeat,
+effigiem sanctae crucis affiximus. Actum Beneventi in
+episcopio, mense et indictione nominata feliciter.</p>
+<p>
+          <pb ed="PL" n="328A"/>Ego Majorachi presbyt. me testem scripsi, astantibus
+sacerdotibus nostris, vel cuncto clero.</p>
+<p>Ego Aripaldus scribere me jussi et testes ascribere.
+</p>
+</div>
+</div></body></text></TEI>

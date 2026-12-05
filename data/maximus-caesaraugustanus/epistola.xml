@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola</title>
+      <author><persName>Maximus Caesaraugustanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Maximus Caesaraugustanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">80</biblScope>
+        <biblScope unit="column" from="617D" to="620A"/>
+        <idno type="mlat-text">8156</idno>
+        <idno type="mlat-source">MaxCae.Episto108</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1307/3153/8156"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola</head>
+<p>
+          <pb ed="PL" n="617D"/>Sancto et venerabili fratri episcopo Argebato Maximus.</p>
+<p>Cum essemus in urbe regia ad concilium vocati
+a domino nostro gloriosissimo rege Gundemaro saepe
+<pb ed="PL" n="618D"/>
+inter nos convenimus, cum et sermo multus esset de
+historiis regum Gothorum, quas non multo ante in
+lucem edideram, efflagitasti a me satis verecunde ut
+tibi continuarem Chronicon illud quod nomine
+<pb ed="PL" n="619A"/>
+Dextri Barchinonensis circumfertur. Et cum tu pro
+tua in me benevolentia, et mea in te observantia,
+jubere potuisses, maluit sanctitas tua a me precibus
+contendere quod quasi pro jure suo bene poterat
+jubere vel exigere. Feci quod jussisti, connectens
+seriem temporum more nostro per aeras et
+annos Christi, praetermisique computandi rationem
+quam per annos Urbis et Augustorum Dexter sequitur.
+<pb ed="PL" n="620A"/>
+Utinam tam diligenter fec rim imperata tua,
+beatissime Pater, quam conatus sum facere libenter!
+Perduxi namque rerum narrationem ab aera 469
+(hoc est post annum Christi 431) ubi finem facit
+Dexter, produxitque ad aeram 644, hoc est usque ad
+mortem regis Gundemari. Tu me, Pater, in orationibus
+tuis Christo commenda. Vale.
+
+</p>
+      </div>
+</div></body></text></TEI>

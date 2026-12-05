@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Leges et constitutiones</title>
+      <author><persName>Henricus II imperator</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Henricus II imperator</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">140</biblScope>
+        <biblScope unit="column" from="223C" to="226B"/>
+        <idno type="mlat-text">9835</idno>
+        <idno type="mlat-source">HeIiIm.LeEtCo</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1793/4806/9835"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Leges et constitutiones</head>
+<p>
+          <pb ed="PL" n="223C"/>Heinricus Dei gratia miserationis Romanorum
+imperator Augustus. Omnibus nostris fidelibus praesentibus
+etiam et futuris notum fieri volumus, quod
+semper rei publicae providentes, quae digna sunt,
+probabilium personarum nostri imperii fidelium
+acceptione disponimus. Cum tempore auctumni
+in parte Elisantiae, nostri regni pro utilitate multimoda,
+moraremur in civitate Argentina, quae
+<pb ed="PL" n="224C"/>
+vulgari nomine Strasburge vocatur, multorum perlatum
+ est ad nos relatione, quod plurimi tunc
+erant, qui sub occasione his periculis laborabant.
+Unde etiam digna provisione omnibus succurrentes,
+adtestatione laudis quam plurium nobis adstantium
+fidelium, archiepiscoporum Mediolanensis videlicet
+et Ravennensis, episcoporum quoque Strasburgensis,
+Placentini, Cumani, Vercellensis, Parmensis,
+<pb ed="PL" n="225A"/>
+Aquensis, Januensis, lunensis, Vulterensis,
+marchionum quoque et comitum Italiensium,
+nobilium vero multorum, vassallorum, sapientium
+et judicum, inter multa quae rei publicae
+congruebant, tria capitula inseruimus; quae ut
+ab omnibus nostro subjectis imperio observentur
+stabilique observatione teneantur, amodo et
+deinceps statuimus, jubemus et firmiter praecipimus.
+Haec sunt quae inviolabiliter observari jubemus.</p>
+<p>Cap. 1. Quicumque ex quacumque natione legitimam
+uxorem accepit, vel acceperit, si eam
+mori contigerit sine filiis eorum amborum, vir
+suae uxori succedat et omnia bona ejus percipiat.</p>
+<div type="textpart" n="1">
+          <head>2. </head>
+<p>
+            <pb ed="PL" n="225B"/>Quicumque propter cupiditatem rerum patrem
+<pb ed="PL" n="226A"/>
+aut matrem aut fratrem aut sororem vel nepotem,
+vel aliquem suum propinquum, per se aut per
+alium interfecerit, hereditas interfecti ad alios suos
+legitimos heredes perveniat. Interfectoris vero hereditas
+in fisco redigatur. Ipse vero ordinante episcopo
+publica poenitentia subdetur. Quod si ille
+qui crimine arguitur, negare voluerit, per se pugnam
+faciat; nec liceat ei campionem pro se dare,
+nisi decrepita aetas aut juvenilis, aut infirmitas,
+pugnare prohibuerit.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>3.</head>
+          <p>
+ Qui vero infra treuvam vel datum pacis
+osculum aliquem hominem interfecerit et negare
+voluerit, pugnam per se faciat; nec campionem
+pro se dabit, nisi sit ut dictum est supra. Si
+vero convictus fuerit, manum qua homicidium fecit
+<pb ed="PL" n="226B"/>
+amittat.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

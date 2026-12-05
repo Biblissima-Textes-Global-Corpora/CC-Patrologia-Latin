@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Expositio versus Genesis</title>
+      <author><persName>Auctor incertus (Beda?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Beda?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">93</biblScope>
+        <biblScope unit="column" from="1129A" to="1130A"/>
+        <idno type="mlat-text">8478</idno>
+        <idno type="mlat-source">AuInBe.ExVeGe</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1395/3461/8478"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Expositio versus Genesis</head>
+<p>
+          <pb ed="PL" n="1129A"/>Quod ostium Loth obcluserunt angeli, ne vel ipsum,
+vel aliquem de domo ipsius possent ad perdendum rapere
+Sodomitae, patenter insinuat, quia nullum de electis Dei
+perditura est impietas et persecutio reproborum, dicente
+Domino de ovibus suis: <hi>Et ego vitam aeternam do eis, et
+non peribunt in aeternum, et non rapiet eas quisquam de
+manu mea <note>(Joan. X, 23)</note>
+          </hi>. Quod item Loth, facultate ab angelis
+data, nullum de civibus perfidis, ne de suis quidem
+cognatis, sive amicis, tamen etsi multum conatus, potuit
+ad salutem revocare, significat quod nullius labor hominis
+ad numerum praedestinatorum, qui ante constitutionem
+<pb ed="PL" n="1130A"/>
+mundi electi sunt a Domino, vel unam possit animam adjicere.
+Novit enim Deus qui sunt ejus <note>(II Tim. II, 19)</note>. Verum,
+etsi nostram fragilitatem qui ad electorum sortem
+pertinent latet, non tamen ab agenda cura nostrae salutis
+cessandum, nec ab instruendis proximis lingua est continenda:
+sed ad exemplum beati Loth, et nobis caste vivendum,
+et errantium quoque correctioni officium pietatis
+impendendum. Constat enim quod etsi praedestinatos ad
+interitum salvare nequimus, nostrae tamen benignitatis,
+quam erga illorum salutem impendimus, mercedem non
+perdimus.
+</p>
+</div>
+</div></body></text></TEI>

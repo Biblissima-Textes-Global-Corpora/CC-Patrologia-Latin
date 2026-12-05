@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Acta</title>
+      <author><persName>Concilium Remense</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Concilium Remense</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">132</biblScope>
+        <biblScope unit="column" from="1063C" to="1064C"/>
+        <idno type="mlat-text">9361</idno>
+        <idno type="mlat-source">ConRem.Acta8</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1632/4332/9361"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Acta</head>
+<p>
+          <pb ed="PL" n="1063C"/>Anno Dominicae incarnationis 923, episcopatus autem
+domini Seulfi secundo, convenientes sancti Patres,
+Seulfus scilicet Rhemorum archiepiscopus, Abbo
+Suessionicae urbis episcopus, Adelelmus Laudunensis,
+Stephanus Cameracensis, item Adelelmus
+Silvanectensis, Airardus tunc inibi ordinatus Noviomagensis,
+cum caeterorum ejusdem Rhemensis
+dioeceseos episcoporum legatis, decreverunt hanc
+poenitentiam his qui bello Suessionis inter Robertum
+ac Carolum acto interfuerant injungendam: videlicet,
+ut tribus quadragesimis per tres annos agant
+<pb ed="PL" n="1064C"/>
+poenitentiam, ita ut prima quadragesima sint extra
+ecclesiam, et Coena Domini reconcilientur. Omnibus
+vero his tribus quadragesimis, secunda, quarta et
+sexta feria, in pane, sale et aqua abstineant, aut
+redimant. Similiter quindecim diebus ante nativitatem
+sancti Joannis Baptistae, et quindecim
+diebus ante nativitatem Domini Salvatoris, omni
+quoque sexta feria per totum annum, nisi redemerint,
+aut festivitas celebris ipsa die acciderit,
+vel eum infirmitate sive militia detentum esse contigerit.
+</p>
+</div>
+</div></body></text></TEI>

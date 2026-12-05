@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistolae</title>
+      <author><persName>Evax</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Evax</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">171</biblScope>
+        <biblScope unit="column" from="1777C" to="1778C"/>
+        <idno type="mlat-text">10914</idno>
+        <idno type="mlat-source">Evax.Episto288</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2205/5875/10914"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>Salutem dicit Tiberio Evax.</hi> </head>
+
+<pb ed="PL" n="1777C"/>
+<p>Desideranti tibi scribi a me mysteria omnium Lapidum
+quae generi humano ea sapienti prodesse videantur,
+negandum tibi non fuit. Tu itaque custodit
+summa diligentia mysterium summi altissimique
+Dei. Hoc enim mysterium caeteris gentibus incognitum,
+Aegyptis vero cognitum, neque <foreign xml:lang="greek">αλλοφύλοὶς</foreign>
+neque aliis hostibus tradideris, ne unquam ad sterilitatem
+hujus scientiae deveniat Aegyptus, et ne
+eadem per aliquem concremata, incendio conflagretur,
+aut immissis in Aegyptum regibus servos efficiat
+omnes Aegyptiis dominantes. Hic enim aliis traditurus
+non est, et ne alii sua potestate detineant, perpetua
+custodia habeatur. Juro autem tibi per summum
+<pb ed="PL" n="1778C"/>
+Deum quod parem melioremve librum Aegyptus
+non habet. Cujus jurationis testis est summus
+Deus. Mittam enim libri bonum scilicet nomen, per
+quod genus noscetur. Igitur perpetualiter custodiatur
+in nobis. Praestat enim multum in omnibus actionibus
+per singulas hierarchias quas Graeci vocant omnium
+lapidum. Vale.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head> <hi>Evax Tiberio imperatori salutem.</hi> </head>
+<p>Magnifica tua dona accepi per centurionem Lucinium
+Frontonem nomine, quem dignatus es mittere
+ad me. Et ego tibi invicem misi quodcunque
+charius per terram in Orientis partibus de omnibus
+lapidibus remediorum nomen existit. Vale.
+</p>
+</div>
+</div></body></text></TEI>

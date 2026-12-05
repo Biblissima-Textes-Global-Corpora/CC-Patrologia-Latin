@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Benedictio episcopalis in Sabbato sancto</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">147</biblScope>
+        <biblScope unit="column" from="153C" to="154C"/>
+        <idno type="mlat-text">10174</idno>
+        <idno type="mlat-source">AucInc.BeEpInS</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5142/10174"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Benedictio episcopalis in Sabbato sancto</head>
+<p>
+          <pb ed="PL" n="153C"/>Deus, qui mortem nostram ingressus inferni tarta
+a in hac nocte devicisti virtute divina, suscipe
+propitius familiae tuae preces humillimas voto sincerae
+mentis oblatas. Amen.</p>
+<p>Et quos veteribus maculis baptismatis emundavit
+unda sacrata, per lavacrum tuae protectionis auxilio
+purgati, tales ante te praesententur in judicium,
+quales nunc processerunt ex baptismo. Amen.</p>
+<p>Et qui te miserante revocati sunt in paradiso pereunte
+<pb ed="PL" n="154C"/>
+peccato, non patiaris exsules fieri renascente
+commisso. Amen.</p>
+<p>Et qui te semel agnoverunt [ <hi>ms.</hi> agnovit] Principem
+universitatis et Dominum, nunquam invasis
+sensibus in se tyrannizantem sentiant inimicum.
+Amen.</p>
+<p>Quod ipse praestare dignetur.</p>
+<p>Benedictio Dei Patris et Filii.
+
+</p>
+      </div>
+</div></body></text></TEI>

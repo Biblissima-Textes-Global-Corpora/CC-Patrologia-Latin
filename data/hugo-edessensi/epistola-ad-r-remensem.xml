@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad R. Remensem</title>
+      <author><persName>Hugo Edessensi</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hugo Edessensi</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">155</biblScope>
+        <biblScope unit="column" from="477D" to="480A"/>
+        <idno type="mlat-text">10541</idno>
+        <idno type="mlat-source">HugEde.EpAdRRe</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2064/5505/10541"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad R. Remensem</head>
+<p>
+          <pb ed="PL" n="477D"/>R . . . . . . . . Dei gratia venerabili Remensi archiepiscopo
+et canonicis SS. apostolorum et beati Symphoriani,
+HUGO, eadem gratia Edessenae urbis archiepiscopus,
+salutem et fraternam in Christo dilectionem.</p>
+<p>E . . . . . . . . . regis Hierosolymorum et vester capellanus,
+post captionem comitis Jozelini cum praedicto
+rege ad Edessam urbem veniens et quosdam amicos
+suos de partibus vestris, honestos valde viros in
+<pb ed="PL" n="478D"/>
+Ecclesia vestra reperiens, consilio cum illis habito
+super ecclesia Apostolorum et beati Symphoriani,
+in qua eum praefecistis, quae etiam antiquitus sedes
+exstitit episcopalis, et quod nullum corpus nominati
+sancti in ea jaceret illis intimavit, et quod petere
+vellet innotuit, et quod devote petiit re vera assecutus
+est. Tandem itaque Deo volente, et rege coadjutore,
+sed et nostra permissione ab Ecclesia nostra
+thesaurum recepit pretiosissimum, videlicet reliquias
+<pb ed="PL" n="479A"/>
+de sancto Thaddaeo apostolo et sancto Abagaro
+rege et confessore, quot ut verum esse credatis,
+testimonio nostro et personarum Ecclesiae
+<pb ed="PL" n="480A"/>
+nostrae, Gerardi archidiaconi, Stephani decani, atque
+Thesonis thesaurarii confirmamus et sigilli nostri
+impressione signamus. Valete.
+
+</p>
+      </div>
+</div></body></text></TEI>

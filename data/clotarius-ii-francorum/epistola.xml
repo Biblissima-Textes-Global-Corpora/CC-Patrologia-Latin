@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola</title>
+      <author><persName>Clotarius II Francorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Clotarius II Francorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">80</biblScope>
+        <biblScope unit="column" from="455A" to="456A"/>
+        <idno type="mlat-text">8127</idno>
+        <idno type="mlat-source">ClIiFr.Episto104</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1290/3124/8127"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola</head>
+
+<p> <hi>Arnulphus, cujus vitam legere est apud Bollandos, die Julii octavo decimo, et de quo consulendus est Mabillonius
+infra laudatus, intentissime a Chlotario rege flagitabat ut successorem sibi daret, mittensque epistolas per
+internuntios, sese indignum episcopali munere asserebat, deprecans ut sui loco pontifex eligeretur qui praedicationis
+verbum seminaret in populo.</hi> </p>
+<p> <hi>Argumento litterarum cognito, angoribus Chlotarius exagitatus fuit, ab omni se auxilio destitutum asserens si
+a frequentia palatii Arnulphus discederet. Itaque ad eum scripsit epistolam qua praesulem hortabatur ut officio
+fungi pergeret. Nec dies, nec annus constant. Mabillonius, ubi infra, annum</hi> DCXL <hi>indicare videtur, quod epistolae
+ipse adversatur, quippe ad Chlotarium directa est, qui vita excessit anno 528; Goldast. ann</hi> DCXV, <hi>perperam,
+Chlotarius enim, cum anno 622 filium suum Dagobertum Austrasiae regem instituisset, Arnulfo regnum ad gubernandum
+Dagobertumque ad erudiendum tradiderat; D. Bouquet, Rerum Gall. et Franc. scriptores, tom. III;
+pag. 508, annum</hi> DCXXV <hi>notavit, cujus sententiam secutus sum.</hi> </p>
+<p>
+          <pb ed="PL" n="455A"/>
+. . . . . . . . . . . . Domne et Pater, quae scripsistis
+per vestram epistolam, ut in vestro loco
+alium deberemus eligere successorem, istud nostra
+praesumptio facere nulla ratione praesumit. <hi>Hinc interim
+inter reliqua ait:</hi> Quantum de devotione vestra,
+quam ex admonitione divina esse confidimus,
+<pb ed="PL" n="456A"/>
+gavisi sumus, tantum iterum dolentes tractavimus,
+quod non optavimus de vestro conspectu esse absentes.
+Imo, Domne et Pater, si qualibet devotione
+compulsus pro bono operis actu alicubi deliberatis
+proficisci, petimus ut nos sine pace vestra vel communione
+pro amore divino nullatenus relinquatis.
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad episcopum Ebroicensem</title>
+      <author><persName>Joannes Fiscamnensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Joannes Fiscamnensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">143</biblScope>
+        <biblScope unit="column" from="1389" to="1389"/>
+        <idno type="mlat-text">10025</idno>
+        <idno type="mlat-source">MaRoJoF.EpAdEpE</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1874/4993/10025"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad episcopum Ebroicensem</head>
+
+<p>Sanctae matris Ebrocacensis Ecclesiae reverendissimo episcopo M. Rothomagensis Ecclesiae humilis archiepiscopus,
+abbas quoque JOANNES Fiscamnensium servulus, recte offerre et dividere rectius.</p>
+<p>
+          <pb ed="PL" n="1389"/>Audivimus vestram fraternitatem quemdam monachum exterminio damnavisse, eo quod treviam Decomperiebatur
+infregisse; quod bene vos fecisse laudamus, sed incaute illud inspexisse judicamus. Nec
+enim S. Benedicti institutio ullius legis praescribitur judicio. Propterea, frater charissime, recte offerre, et
+rectius praecipimur dividere. Auream ergo virtutem sequamur, discretionem scilicet, quae omnium virtutum
+dicitur mater. Quando enim abbati cura animarum imponitur ab episcopo, pastoralitas ovium Christi
+sibi traditarum ei commendatur omnimodo. Nisi enim ab abbate episcopus invitetur pro qualicunque negotio,
+nullum jus episcopus habere decernitur in ejus monasterio; si autem contra haec quae dicimus aliquis
+repugnare tentaverit, regulam Sancti Benedicti sibi proponimus.
+
+</p>
+      </div>
+</div></body></text></TEI>

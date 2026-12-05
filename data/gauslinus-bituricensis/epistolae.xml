@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistolae</title>
+      <author><persName>Gauslinus Bituricensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Gauslinus Bituricensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">141</biblScope>
+        <biblScope unit="column" from="765C" to="766D"/>
+        <idno type="mlat-text">9886</idno>
+        <idno type="mlat-source">GauBit.Episto226</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1813/4854/9886"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>EPISTOLA PRIMA. AD ROBERTUM REGEM <hi>De causis pluviae sanguinis.</hi> </head>
+
+<pb ed="PL" n="765C"/>
+<p>
+          <note>(Vide infra in Roberto rege.)</note>
+        </p>
+</div>
+
+<div type="textpart" n="2">
+        <head>EPISTOLA II. AD OLIBAM AUSONENSEM EPISCOPUM <hi>De morte Bernardi, comitis Bisuldunensis, Olibae fratris.</hi> [FLOBEZ, <hi>Espana sagrada</hi> XXVIII, 274.]</head>
+<p>Omnipotenti Dei clementia G., archiepiscopus et
+abbas ejusdem honoris gratia sublimato domno O.
+plurimum salutis munus.</p>
+<p>Vestrae praeconium sanctitatis spiritalium odore
+refertum aromatum, quotidie in majus majusque
+<pb ed="PL" n="765D"/>
+excrescere audientes, Deum laetabundis laudum vocibus
+efferimus, orantes ut vos diutius in hac vita
+suae regat propitius virtutis dextera. Sed dum a
+<pb ed="PL" n="766C"/>
+vestrae societatis amore semper cupimus prospera
+et laeta cordis aure audire, versa vice talia discimus
+quae animi mentem inficiant et sinistro afficiant
+nuntio. Dolemus enim multum, dum fratrem vestra
+bonitatis B., lumen patriae, levamen miserorum
+diem obiisse cognovimus; magisque dolemus, dum
+vos casu ejus nimio moerore periclitari sentimus
+Mandamus ergo in commune ut nostra legatis scripta
+et solatii portum quaeratis, ut inveniatis. Nec vos
+fratris moestificet resolutio, cum sciatis mortalibus
+hanc esse positam irrevocabilem horam. Notum
+autem facimus vestrae paternitati pro ejus anima
+jam nos preces Deo obtulisse, veluti fratri nostro et
+amico vestro. Consolationem ex benedictione S. Benedicti
+vestrae mittimus beatitudini; quam ea charitate
+<pb ed="PL" n="766D"/>
+qua mittitur suscipite. Fratrem quoque ejus
+Wifridum, uxorem ejus cum filio et amicis, nostra
+blandiens consoletur fusa oratio.
+
+</p>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Commonitorium</title>
+      <author><persName>Herardus Turonensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Herardus Turonensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">121</biblScope>
+        <biblScope unit="column" from="773C" to="776A"/>
+        <idno type="mlat-text">9143</idno>
+        <idno type="mlat-source">HerTur.Common4</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1560/4120/9143"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Commonitorium</head>
+<p>
+          <pb ed="PL" n="773C"/>Venerabili Veniloni, Senonum archiepiscopo, HERARDUS
+gratia divinae pietatis Turonensis metropolis,
+immerito licet, episcopus, salutem in Domino, et
+perpetuam pacem.</p>
+<p>Certum habeat vestrae sagacitatis dilectio, legationem
+totius synodi, quae in vicinia confluxit Tullensium,
+nosmet ad vestram paternitatem communi
+decreto suscepisse. Litteras etiam ex synodica vocatione
+vobis perferendas more ecclesiastico ab eadem
+synodo nos percepisse. Deinceps vero nostram
+parvitatem gravi scitote gravatam incommodo. Et
+quoniam praefatae synodi institutis pro voto parere
+non posse nunc nostram constat inertiam, fratrem et
+consacerdotem nostrum, nostrae sedi officii honore
+attiguum, Rotbertum, Cenomanorum episcopum,
+<pb ed="PL" n="773D"/>
+nostra vice super injuncta nobis legatione fraterno
+more remandavimus pariter et postulavimus ad vos
+pergere: qui omnia nobis sancta synodo reverenter
+injuncta intrepide juxta divinitus sibi collatam
+<pb ed="PL" n="774C"/>
+industriam ad vos exsequi procurabit. Et hoc ipsum
+apud memoratam obtinui synodum, ut si quolibet, ut
+se humana fragilitas habet, languore, sicut et accidit,
+detinerer, eumdem nostra vice, accepta ab eadem
+synodo auctoritate omnium et jussione, vobis
+dirigerem. Rogamus ergo, et ut patrem charissimum
+fratremque familiarissimum monere praesumimus, ut
+diligenti cautaque sollicitudine, cunctis quae ad vos
+deferuntur perspectis, vobis ipsi consulere non detrectetis.
+Sano quoque et sapienti consilio procuretis,
+ne vobis, et omni nostro ordini, infantiae notam
+praetendatis. Et si quid in his quae vobis objiciuntur,
+conscientia teste reprehensibile, aut forte damnabile
+judicatur, praevenire modis omnibus, et opportune
+detergere studeatis. Et quoniam omnis gradus pontificalis
+<pb ed="PL" n="774D"/>
+ordinis, totius quam praemisimus synodi, ex
+impacta vobis hujusmodi calumnia scandalizatur,
+compatitur, tristatur, et congemiscit: vos, quem
+causam hujusce laesionis esse comperimus, et quem
+<pb ed="PL" n="775A"/>
+oportuerat, secundum Apostolum, testimonium habere
+ab his etiam qui foris sunt, hortamur, fideliterque
+suggerimus, ut aut uni episcopo pro omnibus,
+aut pluribus pro cunctis, satisfacere pro tempore non
+gravemini vestris apicibus sacris: simulque quo
+regiam dignationem vobis acceptabilem, sicut vobis
+et omni vestro expedit gregi, satisfaciendo, humiliterque
+ipsius hilaritatis clementiam impetrando acquirere
+<pb ed="PL" n="776A"/>
+procuretis, obnixe flagitamus, et in charitate
+sincera compatiendo precamur. Valere vestram paternitatem
+votis omnibus postulamus, et ut nostram
+petitionem efficaciter suscipiatis oramus; utque nostram
+unanimitatem ex vestri causa ad aliquantulam,
+quin potius ad integram, perducere certetis
+laetitiam, supplici postulatione monemus, pater
+beatissime.
+
+</p>
+      </div>
+</div></body></text></TEI>

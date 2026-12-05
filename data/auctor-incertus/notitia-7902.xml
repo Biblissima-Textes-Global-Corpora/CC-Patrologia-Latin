@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Notitia</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1848">1848</date>
+        <biblScope unit="volume">69</biblScope>
+        <biblScope unit="column" from="391C" to="394A"/>
+        <idno type="mlat-text">7902</idno>
+        <idno type="mlat-source">AucInc.Notiti63</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/2732/7902"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Notitia</head>
+<p>
+          <pb ed="PL" n="391C"/>Pelagius natione Romanus, ex patre Joanne Vicariano,
+sedit annos undecim, menses decem, dies
+octodecim. Et dum non essent episcopi qui cum
+ordinarent, inventi sunt duo episcopi, Joannes de
+Perusio, et Bonus de Ferentino, et Andreas presbyter
+de Ostia; et ordinaverunt eum pontificem. Tunc
+enim non erant in clero, qui eum possent promovere.
+<pb ed="PL" n="392C"/>
+Et multitudo religiosorum, sapientium et
+nobilium, subduxerant se a communione ejus, dicentes,
+quia in morte Vigilii papae se immiscuit, ut tantis
+poenis affligeretur. Eodem tempore Narses et Pelagius
+papa, consilio inito, data litania a sancto Pancratio
+ cum hymnis et canticis spiritalibus, venerunt
+ad sanctum Petrum apostolum. Qui Pelagius
+<pb ed="PL" n="393A"/>
+tenens Evangelia et crucem Dommi super caput
+suum, in ambonem ascendit. Et sic satisfecit cuncto
+populo et plebi, quia nullum malum peregisset
+contra Vigilium.</p>
+<p>Item adjecit Pelagius papa, et dixit: Peto ut petitionem
+meam confirmetis, ut si quis ille est qui
+promovendus est in sancta Ecclesia, ab ostiario usque
+ad gradum episcopatus, neque per aurum, neque
+per aliquas promissiones proficiat (vos enim omnes
+scitis quia hoc simoniacum est): sed si quis ille est
+doctus in opere Dei, bonam vitam habens, non per
+dationem, sed per bonam conversationem, jubemus
+<pb ed="PL" n="394A"/>
+eum usque ad primum gradum venire. Eodem
+tempore ecclesiae rebus praefecit Valentinum
+notarium suum timentem Deum, et restitui fecit omnia
+vasa aurea et argentea, et pallia per omnes ecclesias.
+Eodem tempore initiata est basilica apostolorum
+Philippi et Jacobi. Quae dum initiaretur fabricari,
+mortuus est, et sepultus in basilica beati Petri
+apostoli sexto nonas Martias. Hic fecit ordinationes
+duas per mensem Decembrium, presbyteros
+viginti sex, diacones novem, episcopos per diversa
+loca numero quadraginta novem. Et cessavit episcopatus
+menses tres dies viginti quinque.
+
+</p>
+      </div>
+</div></body></text></TEI>

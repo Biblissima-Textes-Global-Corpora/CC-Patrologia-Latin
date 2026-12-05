@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Capitulum</title>
+      <author><persName>Ludovicus II Italiae</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Ludovicus II Italiae</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="545C" to="546C"/>
+        <idno type="mlat-text">9724</idno>
+        <idno type="mlat-source">LuIiIt.Capitu16</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1744/4695/9724"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>Item capitula domno Loudowigi regi.</hi> </head>
+
+<pb ed="PL" n="545C"/>
+<p>De his quidem personis qui res suas ideo in
+alteram personam delegant, ut ad placitum venire
+non conpellantur, ut mala quae facta habent non
+<pb ed="PL" n="546C"/>
+emendent; quod si paruerit ideo eas delegasse ne
+justitiam facerent, volumus, ut ipsi res in bannum
+mittantur, quousque illi qui eas habent auctorem
+ad placitum adducant, et isdem malefactor justitiam
+faciat.
+</p>
+</div>
+</div></body></text></TEI>

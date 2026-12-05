@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita Sancti Hilarii</title>
+      <author><persName>Hieronymus Stridonensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hieronymus Stridonensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1844">1844</date>
+        <biblScope unit="volume">9</biblScope>
+        <biblScope unit="column" from="184C" to="184D"/>
+        <idno type="mlat-text">6862</idno>
+        <idno type="mlat-source">HieStr.ViSaHi2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/879/307/6862"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Vita Sancti Hilarii</head>
+
+<p>Hilarius urbis Pictavorum Aquitaniae episcopus,
+factione Saturnini Arelatensis episcopi, de synodo
+Biterrensi Phrygiam relegatus, duodecim adversus
+Arianos confecit libros: et alium librum de synodis,
+quem ad Galliarum episcopos scripsit: et in Psalmos
+commentarios, primum videlicet et secundum, et a
+quinquagesimo primo usque ad sexagesimum secundum,
+<pb ed="PL" n="184C"/>
+et a centesimo decimo octavo usque ad extremum:
+in quo opere imitatus Origenem, nonnulla
+etiam de suo addidit. Est ejus et ad Constantium
+libellus, quem viventi Constantinopoli porrexerat: et
+alius in Constantium, quem post mortem ejus scripsit:
+et liber adversus Valentem et Ursacium, historiam
+Ariminensis et Seleuciensis synodi continens:
+et ad praefectum Sallustium, sive contra Dioscorum:
+et liber hymnorum, et mysteriorum alius: et commentarii
+in Matthaeum; et Tractatus in Job, quos de
+graeco Origenis ad sensum transtulit: et alius elegans
+libellus contra Auxentium: et nonnullae ad diversos
+epistolae. Aiunt quidam, scripsisse eum et in Cantica
+canticorum; sed a nobis hoc opus ignoratur. Mortuus
+<pb ed="PL" n="184D"/>
+est Pictavis, Valentiniano et Valente regnantibus.
+</p>
+</div>
+</div></body></text></TEI>

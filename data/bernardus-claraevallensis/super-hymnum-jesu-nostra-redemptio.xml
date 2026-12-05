@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Super hymnum Jesu nostra redemptio</title>
+      <author><persName>Bernardus Claraevallensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Bernardus Claraevallensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">182</biblScope>
+        <biblScope unit="column" from="1134" to="1134"/>
+        <idno type="mlat-text">11203</idno>
+        <idno type="mlat-source">BerCla.SuHyJeN</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2268/6162/11203"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM IN OPUSCULUM SEQUENS.</head>
+<p>Sitne haec commentatiuncula revera S. Bernardi, utique Clarae-Vallensis, nec ne, non ausim affirmate
+pronuntiare. Ita tamen nos sentire jubet codex Mellic. E. 42, licet non antiquior saeculo XV, in quo illa <hi>Stimulo amoris Eckeberti</hi> 
+ illico subjicitur. Certe in ea nihil admodum Bernardo indignum reperias.</p>
+</div>
+      <div type="textpart" n="2">
+        <head>S. BERNARDUS. Super hymnum: <hi>Jesu, nostra redemptio</hi> <note>(R. P. Bernardi PEZII <hi>Bibliotheca ascetica antiquo-nova,</hi> tom. VI, Ratisbonne 1725, in-12.)</note>
+        </head>
+
+<pb ed="PL" n="1134"/>
+<p> <hi>Tantus fuit amor!</hi> Si Christus Filius Dei vivi tot membra habuisset, quot sunt stellae in firmamento
+coeli, et unumquodque membrum suum corpus habuisset, omnia ad passionem Christus exposuisset,
+antequam unam animam in faucibus diaboli non redemptam reliquisset. O qualis et quanta est clementia
+Domini!</p>
+<p> <hi>Quae vicit clementia</hi> mei Jesu Christi, qui non minus diligit peccatorem conversum, quam eum qui peccati
+maculam nunquam contraxit.</p>
+<p> <hi>Verbi gratia.</hi> Conversio peccatoris cibus et potus est Salvatoris.</p>
+<p> <hi>Inferni claustra penetrans.</hi> Homo audacter dic: Peccavi! Non te terreat ira Principis, nec timor Diaboli,
+nec poena infernalis, nec desperatio peccati enormis. Magis enim Judam desperatio quam peccatum quod
+commisit, damnavit.</p>
+<p> <hi>Ipsa te cogat pietas.</hi> Peccavimus, et pepercit: offendimus, et adhuc placatus existit.</p>
+<p> <hi>Tu nostrum gaudium.</hi> O bone Jesu, duo in me ignosce: naturam, quam fecisti, et peccatum, quod ego
+adjeci. Fateor quod per culpam deformavi naturam. Memento quod sum spiritus vadens et non rediens.
+Per me ivi in peccatum, per me redire non possum. Eia, benignissime Jesu! tolle a me quod feci, ut remaneat
+quod tu fecisti, ne pereat quod pretioso sanguine in tua cruce redemisti. Amen.
+
+</p>
+      </div>
+</div></body></text></TEI>

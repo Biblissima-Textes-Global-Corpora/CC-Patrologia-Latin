@@ -1,0 +1,322 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Miracula Benedicti ex Andreae monachi historia</title>
+      <author><persName>Andreas Fontis Ebraldi</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Andreas Fontis Ebraldi</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">160</biblScope>
+        <biblScope unit="column" from="1237" to="1244A"/>
+        <idno type="mlat-text">10689</idno>
+        <idno type="mlat-source">AnFoEb.MiBeExA</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2118/5652/10689"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM</head>
+<p>
+            <pb ed="PL" n="1237"/>Sequentem Miraculorum librum appellat Boscus  « anonymi veteris, auctoris eruditi, monachi Floriacensis; » 
+quem librum sine auctoris nomine in vetustissimo codice membraneo coenobii Floriacensis invenit:
+addit tamen ad caput 22 libri II aliquos conjicere Aimoinum esse etiam ejusdem libri auctorem: quod nullo
+modo potest subsistere, quia num. 22 dicti libri IV refertur expeditio Hierosolymitana comitis Pictaviensium,
+facta anno 1101, et num. 27 narratur Floriacense incendium anni 1095, cum jam septuaginta aut
+octoginta annis e vivis excessisset Aimoinus. At libri hujus auctorem se prodit Rodulphus Tortarius Floriacensis
+monachus in poemate De miraculis S. Benedicti, ubi eadem omnia habet cum hoc prooemio:
+<l> <hi>Quae nuper prosa, digero carmine gesta,</hi> </l>
+<l rend="indent"> <hi>Claruerit noster quae faciendo Pater.</hi> </l>
+          </p>
+<p>Reperimus hoc poema aliaque ejus opera varia in codice pervetusto reginae Sueciae, numero 1640 signato.
+Proponebantur libri novem de mirabilibus, aliquot millibus distichorum conscripti de regnis, bellis, triumphis,
+de exemplis virtutum ac vitiorum, de prudenter dictis et factis ac similibus, quorum omnium prologum
+damus:
+<l> <hi>Dum vacat, et curis mens non agitatur avaris,</hi> </l>
+<l rend="indent"> <hi>Dum lentis animus fluctibus abstrahitur,</hi> </l>
+<l>
+<pb ed="PL" n="1239"/> <hi>Flores de vernis metrico decerpere pratis,</hi> </l>
+<l rend="indent"> <hi>Pollice decrevi, noster amice tibi.</hi> </l>
+<l> <hi>Hic portenta tibi, miracula, somnia scripsi,</hi> </l>
+<l rend="indent"> <hi>Scripsi de rebus hic memorabilibus.</hi> </l>
+<l> <hi>Recte, perverse, versute dicta vel acta</hi> </l>
+<l rend="indent"> <hi>Dixi, quae facto contigerint vario.</hi> </l>
+<l> <hi>Urges ad famam, Clio, quae prima poetam,</hi> </l>
+<l rend="indent"> <hi>Adsis principiis ex Helicone meis.</hi> </l>
+          </p>
+<p>Sequebantur epistolae undecim ad varios, quorum prima ad Guarnerium Burdonem sic incipit:
+<l> <hi>Accipe descriptam, Guarneri Burdo, salutem,</hi> </l>
+<l rend="indent"> <hi>Dirigit a torta quam tibi nomen habens.</hi> </l>
+Secunda est ad Bernardum hoc exordio:
+<l> <hi>Pro meritis, Bernarde, tuis tibi verba salutis</hi> </l>
+<l rend="indent"> <hi>Paucula Rodulphus adnotat ipse tuus.</hi> </l>
+Tertio loco legebantur acta vitae et martyris S. Mauri Africani, quorum ultimam partem de translatione
+corporis ad coenobium Floriacense edidit Boscus a pagina 349 cum hac clausula annum 1117, quo scripta
+haec sint, significante:
+<l> <hi>Maure sacer, meritis exaudi vota precantis,</hi> </l>
+<l> <hi>Quod dedit exiguus Tortarius accipe munus,</hi> </l>
+<l> <hi>Mille sui versus, sua demant crimina mille:</hi> </l>
+<l> <hi>Septies et deni cum centum caetera tergant.</hi> </l>
+          </p>
+<p>Addebatur hymnus saphico carmine de eodem sancto Mauro quem in codice Floriacensi pro membranarum
+tenuitate et vetustate se non potuisse legere fatetur Boscus pag. 355, ubi auctorem hymni facit
+Rodulphum Floriacensem: a quo perperam diversum arbitratus est a Torta, sive Tortario, sub cujus nomine
+edidit jam dictam S. Mauri translationem. Ultimo denique loco habebantur acta, translatio et miracula
+S. Benedicti, quorum moles nimia impedit, quo minus hic demus. Horum prologus ita incipit:
+<l> <hi>Accipe, mi Fulco, tibi quae tetrasticha mitto;</hi> </l>
+<l rend="indent"> <hi>Legislatoris perlege gesta Patris.</hi> </l>
+<l> <hi>Haec tibi jucundo scripsi Rodulphus amico.</hi> </l>
+<l rend="indent"> <hi>Ut tua sit nostris mentio facta libris.</hi> </l>
+          </p>
+<p>Ex hoc poemate damus librum quartum miraculorum XLVI, quae antea Andreas monachus soluto sermone
+composuerat; et hactenus nusquam reperimus. Mentionem hujus Andreae facit Rodulphus Tortarius lib. V,
+cap. 35, his verbis:  « In castellionis Patris ipsius non exigua portione, ubi beatus confessor Possennus
+(de quo et Andreas plurima in suis retulit dictis) multa . . . . . Omnipotentis clemquia demonstrat miracula.
+Succedit deinde quintus liber miraculorum, ab eodem Rodulpho conscriptus. » </p>
+</div>
+      <div type="textpart" n="2">
+        <head>MIRACULA S. BENEDICTI</head>
+
+<pb ed="PL" n="1239sq"/>
+<l>
+<pb ed="PL" n="1239A"/>Quae tibi de gestis scripsisse stupenda paternis</l>
+<l rend="indent">Dicitur Andreas, fistula nostra notat.</l> 
+<l>At Lemovix populus feriente Deo pateretur</l>
+<l rend="indent">Ignem dum sacrum, dat sibi consilium,</l>
+<l>Patris reliquias urbi gestare verendas;</l>
+<l rend="indent">Quod postquam fecit, pestis iniqua perit.</l> 
+<l>Vidit dum feretrum ferri muliercula sacrum,</l>
+<l rend="indent">Quae contracta pedes ire nequibat iter,</l>
+<l>Infit: Sancte Pater, si possem, te comitarer,</l>
+<l rend="indent">Et quod deposcit prorsus id obtinuit.</l> 
+<l>Mentis eques pravae zeli succenditur igne:</l>
+<l rend="indent">Namque suum fratrum per sata laxat equum:</l>
+<l>Dumque secus stagnum properat, submersus in unum,</l>
+<l rend="indent">Vix eques evasit, at sonipes periit.</l> 
+<l>Quaedam spiritui fuerat concessa procaci,</l>
+<l rend="indent">
+<pb ed="PL" n="1239B"/>Illatis patri perfurit ille probris.</l> 
+<l>Dejerat, obsessa se non exire puella,</l>
+<l rend="indent">Sed fugiendo gemit, atque gemendo fugit.</l> 
+<l>Ranulphus crebras inhiabat prendere praedas,</l>
+<l rend="indent">Quodam die vero fecit ut assidue:</l>
+<l>Prandia de lacrymis viduarum larga paravit,</l>
+<l rend="indent">Prima sibi fauces obstruit offa truces.</l> 
+<l>Praedia, Gauteri, quia tollis, daemonis atri</l>
+<l rend="indent">Turbas exsequiis cernis adesse tuis.</l> 
+<l>Monachus es factus, dudum cognomine dictus,</l>
+<l rend="indent">
+<pb ed="PL" n="1240A"/>Et vitae finem consequeris celerem.</l> 
+<l>Cur, Giralde, patris hostes per lucra tueris?</l> 
+<l rend="indent">Est conspecta tibi virgo Dei genitrix:</l>
+<l>Arguit ipsa, suos tuearis cur inimicos,</l>
+<l rend="indent">Uxor cum natis occidit Eva tuis.</l> 
+<l>Est domus ampla patri sita pago Barcinonensi,</l>
+<l rend="indent">Saepe vocatus ubi plura stupenda facit.</l> 
+<l>In qua turma Deo famulatur sedula Christo,</l>
+<l rend="indent">Gaudet praesidio tua, patrone, tuo;</l>
+<l>Huc oraturus successit miles amicus,</l>
+<l rend="indent">Extra dimissis, donec abiret, equis.</l> 
+<l>Fur rapit hos avide: vicino mergitur amne;</l>
+<l rend="indent">Perdere quos timuit, miles equos recipit.</l> 
+<l>Classibus advecti properant illuc Agareni,</l>
+<l rend="indent">Quatenus igne crement, rebus et exspolient:</l>
+<l>
+<pb ed="PL" n="1240B"/>Fundere vina volunt, glacies quasi dura rigescunt.</l> 
+<l rend="indent">Ignis et injectus sponte sua moritur.</l> 
+<l>Indicat hos molles et mittit tres truciores,</l>
+<l rend="indent">Miratur quare fiat et his simile:</l>
+<l>Unus qui sacram demoliri cupit aram,</l>
+<l rend="indent">Ictum dum librat, se feriendo necat.</l> 
+<l>Clericus erectus sua domi prava precatur,</l>
+<l rend="indent">Dum super hunc volitat passer, in ore cacat.</l> 
+<l>Jurat hic iratum se patri, sitit inultum:</l>
+<l rend="indent">Visceribus multis, mox avis illa ruit.</l> 
+<l>
+<pb ed="PL" n="1241A"/>In te veridicum completur, Alarice, scriptum,</l>
+<l rend="indent">Non impunitus testis erit reprobus.</l> 
+<l>Dum te teste suam comes affirmat fore silvam</l>
+<l rend="indent">Effossum querno fles oculum scopulo.</l> 
+<l>Corpore, Constanti, de sacro prode Posenni;</l>
+<l rend="indent">Bis monitus, flagris tertio corriperis.</l> 
+<l>Visio quod docuit, compulsus pandere pandis,</l>
+<l rend="indent">Inventum sacro conditur in tumulo.</l> 
+<l>Pulvis te tumuli donat, Tetberga, saluti;</l>
+<l rend="indent">Urgebat duris spiritus hanc stimulis.</l> 
+<l>Pulvis, ut est bibitus, detruditur hospes iniquus,</l>
+<l rend="indent">Sanctus habet proprium Spiritus hospitium.</l> 
+<l>Templi pro foribus jacuit per non breve tempus,</l>
+<l rend="indent">Altera contractis prona cubans genibus:</l>
+<l>Dum missam caneret, fratres orare moneret,</l>
+<l rend="indent">
+<pb ed="PL" n="1241B"/>Presbyter, hac hora sana fit absque mora.</l> 
+<l>Causatur sanctos miles fore somniculosos,</l>
+<l rend="indent">His sine jactura se rapuisse sua:</l>
+<l>Traditur hic Satanae, fit servus liber ab hoste;</l>
+<l rend="indent">Stertere credebat, quos vigilare probat.</l> 
+<l>Dum te mancipium non esse fateris avitum,</l>
+<l rend="indent">Alberice, minis coelitus argueris.</l> 
+<l>Inque volam digitis cum dextro pollice fixis,</l>
+<l rend="indent">Placas offensam jure professus herum.</l> 
+<l>Cuncta vorante foco, Christi genitricis imago,</l>
+<l rend="indent">Ligno sculpta licet, intemerata manet.</l> 
+<l>Qui sacra sustollunt, se passos frigora plangunt,</l>
+<l rend="indent">Peplis illaesis cultibus et variis.</l> 
+<l>Rustice, dum plaustrum foeno deducis onustum,</l>
+<l rend="indent">Pro nihilo celebrem patris habendo diem,</l>
+<l>
+<pb ed="PL" n="1241C"/>Ignis in exiguas redigit tua plaustra favillas,</l>
+<l rend="indent">Amittisque pedes, tuque tuique boves.</l> 
+<l>Non opus ignito verum discernere ferro,</l>
+<l rend="indent">Constanti, falsus testis ades penitus:</l>
+<l>Vesicae strepitus disploso ventre pudendus,</l>
+<l rend="indent">Testificatur cam legiferi decimam.</l> 
+<l>Dum votum rumpis, iterato lumina perdis,</l>
+<l rend="indent">Vovisti servam quae fore perpetuam:</l>
+<l>Denuo sed recipis, nec postea lumina perdis.</l> 
+<l rend="indent">Conservans votum, serva manendo tuum.</l> 
+<l>Imminet a tergo Landricus in agmine magno</l>
+<l rend="indent">Intrat pro castro rura patris Geilo:</l>
+<l>Mandat ut in signum reboet miles Benedictum,</l>
+<l rend="indent">Cepit Landricum, perdidit et cuneum.</l> 
+<l>
+<pb ed="PL" n="1241D"/>Gallaici neptis sacra praeripit atria patris,</l>
+<l rend="indent">Quae famulando suus obtinuit patruus:</l>
+<l>Unde die certa fuit altercatio multa,</l>
+<l rend="indent">Paralysi sub qua percutitur misera.</l> 
+<l>Ingenuum clamat se, servitiumque recusat,</l>
+<l rend="indent">Stabilis hoc scuto prodere cum baculo,</l>
+<l>In manicis obolum religat, capitis quasi censum:</l>
+<l rend="indent">Excidit enormis instar habens clypei.</l> 
+<l>Daemon suffocat, primo, Rotberte, replerat;</l>
+<l rend="indent">Te tellus abicit et ter idem peragit.</l> 
+<l>Floriaco missae patuit virtus ibi chartae,</l>
+<l rend="indent">Continuit tellus te super hac posita.</l> 
+<l>Abstrahis ecclesia Benedicti nomine sacra</l>
+<l rend="indent">Hostem, Gauteri, daemonioque daris.</l> 
+<l>Denuo purgaris de crimine, dum resipiscis:</l>
+<l rend="indent">
+<pb ed="PL" n="1242A"/>Nam laxas captum, das quoque praediolum.</l> 
+<l>Mergetibus carrum ducit Guisbertus onustum,</l>
+<l rend="indent">Raptis a terra, dux, Benedicte, tua.</l> 
+<l>Non sentit stimulos, non verbera, non sonitus bos:</l>
+<l rend="indent">Ante nequit, retro cedit, onus revehit.</l> 
+<l>Presbyter ecclesiae bijugum ducit memoratae:</l>
+<l rend="indent">Adsunt cum plaustris et juvenes tumidi;</l>
+<l>Proturbant bijugum: sacer exorat Benedictum.</l> 
+<l rend="indent">Horum mox plaustrum stat quasi mons rigidum</l>
+<l>Dum, scribis, eorum deles ut vile paternum,</l>
+<l rend="indent">Littus in adversum te tremis expositum.</l> 
+<l>Daemonicis flagris torqueris traditus illis,</l>
+<l rend="indent">Nunquam curaris mentis inops, sed obis.</l> 
+<l>Incurris morbum, Gauteri, perniciosum,</l>
+<l rend="indent">Audes commissas dum dare relliquias;</l>
+<l>
+<pb ed="PL" n="1242B"/>Fassus delictum sanaris, non tamen annum</l>
+<l rend="indent">Ipsum pertransis; ast in eo moreris.</l> 
+<l>Patrem subsannas, messem resecare, laboras:</l>
+<l rend="indent">Caedis per medium, rustice, falce manum.</l> 
+<l>Aiunt illapsum cunctos, animalia, plaustrum,</l>
+<l rend="indent">Consumpsisse focum, caetera, necne domum;</l>
+<l>At nec dissimilis Gauterus habetur in istis:</l>
+<l rend="indent">Visio quem monuit linquere, quae peragit,</l>
+<l>Vapulat immensis, non sentit quia, flagris;</l>
+<l rend="indent">Vicini proprio quem referunt ab agro.</l> 
+<l>Oras dum stagni videt armiger ansere pasci,</l>
+<l rend="indent">Accelerat frustra; stimulante gula,</l>
+<l>Urget cornipedem praeceps calcaribus acrem,</l>
+<l rend="indent">Et submersus aquis intumulatur eis.</l> 
+<l>Subtrahis oblatum furtim, dum, monache lychnum,</l>
+<l rend="indent">
+<pb ed="PL" n="1242C"/>In somnis monitus, restituis trepidus.</l> 
+<l>Porro dies per tres pateris pro crimine febres,</l>
+<l rend="indent">Committas sane ne postea simile.</l> 
+<l>Dum residet mensis, inopum lacrymis sibi partis,</l>
+<l rend="indent">Excitur resonae voce repente tubae.</l> 
+<l>Accurrit raptis celer Archembaldus in armis,</l>
+<l rend="indent">Percutitur telo tempora mortifero.</l> 
+<l>Res nova: percrebris terebrato vase cavernis,</l>
+<l rend="indent">Nil vini manat, frigore seu rigeat,</l>
+<l>Ardet et ignitis verubus forat impius hostis,</l>
+<l rend="indent">Quod quamvis egit, nil tamen <choice><sic>clicuit</sic><corr>licuit</corr></choice>.</l> 
+<l>Visa puer retulit, genitores credere poscit,</l>
+<l rend="indent">Illum subsannant, somnia falsa putant.</l> 
+<l>At puer assuetis pronus reptando scamellis,</l>
+<l rend="indent">
+<pb ed="PL" n="1242D"/>Floriacum petiit, sospes et hinc rediit.</l> 
+<l>Alter adest: agilis poscens modulamina vocis,</l>
+<l rend="indent">Qui fuerat mutus, matris ab uberibus:</l>
+<l>Aspicit hic niveam se compellare columbam;</l>
+<l rend="indent">Quid velit ille loqui, dicit et emeruit.</l> 
+<l>Tertius audivit dum pusio, quod duo gessit</l>
+<l rend="indent">Mira pater, pueros salvificando duos,</l>
+<l>Parvulus hic ejus vernaculus ut sibi gressus</l>
+<l rend="indent">Reddatur, poscit, mox et id obtinuit.</l> 
+<l>Disesia genitum monuit vox nocte Radulphum,</l>
+<l rend="indent">Ut sanus fieret, Floriacum peteret.</l> 
+<l>Credulus hic dictis, sese trahit ille genuclis:</l>
+<l rend="indent">Qua Christus scandit luce, pedes recipit.</l> 
+<l>Dum figulus palmas Guillelmus porrigit ambas,</l>
+<l rend="indent">Jurans patronum, quassa loquendo, pium.</l> 
+<l>
+<pb ed="PL" n="1243A"/>Arent momento cubitusque manusque sub uno,</l>
+<l rend="indent">At prodest lignum pro cubito positum.</l> 
+<l>Daemone possessus vesano Britto Roaldus,</l>
+<l rend="indent">Flumina cum stagnis, confraga cum patulis,</l>
+<l>Vastaque cum cultis, transit celeri pede pernix,</l>
+<l rend="indent">Quem simulando canem liquit atrox hominem;</l>
+<l>Sed natale solum dum vult invisere densum,</l>
+<l rend="indent">Ingreditur notum pestifer hospitium,</l>
+<l>Instar avis nigrae subit os, misero trepidante:</l>
+<l rend="indent">Inde per urinam digeritur nimiam;</l>
+<l>Condolet expelli, nam sumpta voce coracis,</l>
+<l rend="indent">Deterret si quos inveniat timidos;</l>
+<l>Aggreditur fratrem, qui conjurarat Odonem,</l>
+<l rend="indent">Audito patris nomine, conticuit.</l> 
+<l>Captus ab hoste suo religatur carceris antro:</l>
+<l rend="indent">
+<pb ed="PL" n="1244A"/>Arctatur vinclis, compedibus manicis;</l>
+<l>Nequiquam multos implorat voce patronos,</l>
+<l rend="indent">Eripit hunc noster, quem vocat ille, pater.</l> 
+<l>Poscit ab ancilla mulier velamina prima,</l>
+<l rend="indent">Ut properet magnam cultior, ecclesiam:</l>
+<l>Quae non reperiens, formidine pressa fit amens.</l> 
+<l rend="indent">Haec recipit sensum, sed patris ad tumulum.</l> 
+<l>Aeditui faciles contra fas nocte loquaces,</l>
+<l rend="indent">Infringunt normae jura statuta sacrae.</l> 
+<l>Verber divinum primum castigat eorum,</l>
+<l rend="indent">Erudit in sanctis cautius esse locis.</l> 
+<l>Surgat ut e stratis, monet unum visio noctis,</l>
+<l rend="indent">Spernit visa, latus gyrat iners aliud;</l>
+<l>Illa super pigrum lecti dejecit operclum,</l>
+<l rend="indent">Mox laquear cecidit, nihil sed ei nocuit.</l> 
+
+</div>
+</div></body></text></TEI>

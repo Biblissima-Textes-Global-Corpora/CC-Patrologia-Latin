@@ -1,0 +1,2666 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Paraphrasis metrica in librum Tobiae</title>
+      <author><persName>Matthaeus Vindocinensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Matthaeus Vindocinensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">205</biblScope>
+        <biblScope unit="column" from="929" to="979"/>
+        <idno type="mlat-text">11694</idno>
+        <idno type="mlat-source">MatVin.PaMeInL</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2400/6645/11694"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>EPISTOLA DEDICATORIA.</head>
+<p>In archi-et episcopatibus Bremensi ac Verdensi proxime vicinis capitulorum, monasteriorumque diversorum,
+reverendis, perreverendis, nobilissimis, clarissimis, venerabilibus atque doctissimis dominis,
+summis praepositis, decanis, archidiaconis, canonicis, abbatibus, praepositis, prioribus, etc,. dominis,
+fautoribus et amicis quondam ac etiamnum suis devote officioseque colendis hanc historiam sacram L. M. Q.
+dat, dicat, dedicat Joh. HERINGIUS JC. et syndicus.</p>
+<p>Anni quindecim ac novem sunt elapsi, postquam distincto tempore ac de singularibus argumentis et
+diversimode a me composita, certisque personis inscripta opuscula, publicam in lucem emisi, ac praemisi,
+nec interea animum deposui, quamvis inter varios temporum hodiernorum casus constitutus, et ad
+diversos officiorum labores vocatus et in iis adhibitus distractusque, plura conquirere et exponere; nisi quod
+elaborationi atque editioni remorae quaedam subinde fuerint injectae. Pleraque tamen ea, quae sub nomine <hi>Observationum theoretico-practicarum</hi> 
+ tam ex jure publico et privato, quam diversarum gentium antiquitatibus
+historico-politicis adnotationibus novissimis depromptarum promisi, et quaedam alia, (tam
+discursus quam tractatus) prope adjecta habeo, atque indies ulterius colligo.</p>
+<p>Haec dum ad finem et limam revocantur, nec non typographos, maecenatesque inveniunt, post propria
+etiam aliena sive adoptiva scripta novo-antiqua ad bonum commune typis committere placuit, et desideratus
+disertissimusque ille Desiderius Erasmus Roterodamus hoc studium fere praetulit, idemque
+argumentum nostri ordinis vir ac veterum librorum diligens scrutator et cultor Joan. Alex. Brassicanus
+ pluribus illustravit. Occurrunt mihi jam duo pervetusti, iique membranacei et manu exarati
+codices; nempe ad minimum a nato Christo anno 1315; sicque ante trecentos et viginti sex annos con
+vel descripti quorum auctor, natione Gallus, inter tam multos neque a Trithemio abbate in libro <hi>De
+scriptoribus ecclesiasticis,</hi> neque a theo et philologo Gesnero in <hi>Bibliotheca</hi> collocatus; nisi quod inter
+recentiores a polyhistore Casparo Barthio in <hi>Adversariis locupletissimis</hi> vocetur Matthaeus Vindocinensis
+<note>(cujus patriae etiam celeberrimus historicus Jac. Aug. Thuanus aliquoties meminit)</note>, ut cum ipso existimo,
+et tam ipsius prologus atque epilogus indicant; licet in calce alterius a me adhibiti exemplaris exstent
+haec verba:  « Explicit liber magistri Conradi; »  fortassis alicujus possessoris, descriptoris aut praelectoris,
+ante quem alter ille vixit ac floruit, cujusque particulam iste Barthius saltem edidit, nempe praefationem
+et caput primum vix usque ad secundum.</p>
+<p>Paraphrasis est metrica et satis tersa, pro saeculi istius ratione ac aliorum comparatione, in Tobiae
+historiolam sacram, ante natum Christum, juxta quosdam chronologos, anno 740 contigentem; cujus
+occasione inter Patres ecclesiasticos, alio tamen dicendi genere ac scopo thema suum theologico-juridice
+exposuit B. Ambrosius episcopus Mediolanensis; nec non in Anglia venerabilis presbyter Beda in Tobiae
+libellum allegoricam explicationem composuit, tomo IV operum insertam; posteaque Helmboldus monosticha
+et Golthus jambos rythmicos posteritati reliquerunt jam simul adjunctos. Antiquiores et breviores
+nondum inveni, nec de proximi ac hodierni saeculi recentioribus auctoribus, a me partim visis,
+partim ab aliis citatis (utriusque autem generis, qui in librum Tobiae scripserunt, sanctos commentatores
+idem Barthius vocat) audiv, praeterquam de auctore <hi>Glossae ordinariae</hi> Nicolao Lyrano, Hugone
+cardinale, Dionysio Carthusiano, Petro Comestore, Sebastiano Munstero, Paulo Fagio, Friderico Nausea,
+Joanne Benedictino, Conrado Pellicano Rubeaquensi, Joanne Matthesio, Victorino Stringelio, N. Serario,
+Michaele Saxone, Andrea Schoppio et Adamo Kolbio; quod explicationes, translationes, adnotationes,
+commentaria, conciones et scholia divulgarint in istam saepius laudatam Tobiae historiam biblicam
+quae varia oeconomiae bona et mala subministrat ad exemplum vel incitationis sive imitationis vel emendationis;
+haud secus ac libellus supplementumque Estheris de Mardochaeo et Hamane exhibent, quid tam
+in Ecclesia quam republica et speciatim aula facere soleant, valeantque bene ac male meriti vir
+feminaeque. Hac igitur vice, et, ut nunc loqui consuevimus, respective in lucem primum revoco, pristinoque 
+nitori restituo duos istos auctores priscos, nempe rhetorem ac poetam sacro-profanos.
+Nec puto, utrumque mea tam proquam confessione, nec ab ultimi aevi statu alienum esse. Quis
+<pb ed="PL" n="929"/>
+enim nescit quae primus legislator et oceanus theologiae Moses dixerit ac scripserit? Imo num pro Christiano
+habendus, qui sacrae Scripturae libros canonicos et apocryphos tam docendo quam discendo non
+legit, et vivendo exprimit?</p>
+<p>Nec vitio hactenus versum fuit isti Ambrosio, quod ex oratore et praeside vel judice factus est episcopus,
+idemque suae enarrationi sacrae et jam recusae multa saecularia et quidem juridica immiscuit.
+Ac sane ipsemet libellus Tobiae varia continet monita et exempla. Habet ibi theologus multa de religione
+persecutione et sepultura piorum, deque vero matrimonio, item custodia angelorum, malitia diabolorum,
+procreatione et educatione liberorum, diuturna vita, arte moriendi, providentia Dei, efficacia precum et
+similibus. Spatiosum quoque campum jurisperitus ibi reperit, quoad mandata principum, confiscationem
+et recuperationem bonorum, nec non mutus credita et usuras (quae duo episcopus ille Mediolanensis potissimum
+illustravit), itemque chrirographa, nuptias, pacta dotalia, res proprias et furtivas, convivia
+nuptialia et alia, captivitatem, itinera, haereditates, migrationes, bonorum divisiones, legitimos acquirendi
+modos, etc. Quaedam etiam ibidem invenit physico-medicus de aquis, piscibus oculis, caecitate,
+physiognomia, fumigationibus, cura aegrotorum et acide rerum ad medicinam in primis utilium. Nec
+deest!materia pro ethico, politico et aliis philosophis de hospitalitate, patientia, constantia, castitate,
+munificentia, reverentia ac obedientia inter principes ac subditos, parentes et liberos, tum de parcimonia,
+paupertate, divitiis, morum dissimilitudine, condolentia vel sympathia, mercede ac salario, praemioque
+ministrorum. Ut sic quilibet ultro meritoque concedat utriusque Testamenti libros esse regulam vitae,
+studiorum summam et mundi universi compendium, taleque donum quo nihil admirabilius, majus, et salubrius
+datum homini, quod qui habet felix; qui legit, felicior; qui ediscit, felicissimus; qui intelligit,
+Deo simillimus evadit, ut ex jureconsultis dixit Tobias Hessius, re nomineque Tobiam nostrum in
+eo exprimens. Imo vel sola descriptio jurisprudentiae quod sit rerum divinarum atque humanarum scientia,
+satis indicat, hujus ordinis viros talia quoque tractare solere ac debere. Et forte paradoxum
+quis diceret, quod S. Chrysostomus ausus fuit affirmare: Laicis sive saecularibus magis quam ipsis clericis
+ac sacerdotibus necessariam esse sacrarum litterarum lectionem et meditationem; addita hac ratione,
+quia quo plures delinquendi occasiones offerantur laicis in tractatione rerum humanarum, eo pluribus
+etiam indigeant antidotis peccatorum, quae ex divino codice sint petenda.</p>
+<p>Hinc factum puto quod in specie et priori nostroque saeculo Novi Testamenti Syriaca versio
+per legatos in Europam pervenerit, et hi Theseum Ambrosium Albonesi regulum jurisconsultum
+litteras Syriacas docuerint, necnon Albertus Wicmanstadius jurisconsultus et provinciarum Austriae
+orientalium cancellarius tempore Caroli V, et Ferdinandi I imperatorum, ea in sacri negotii promotione
+multa bona exhibuerit; tum praecipue Joannes Reuchlinus, vulgo Capnion dictus librum <hi>De verbo
+mirifico</hi> ediderit, aliaque circa linguam Hebraicam praestiterit hic jurisconsultus, in sacris apprime
+versatus et ab Eberhardo, cognomento Probo, principe Wurtembergensi ad Caesarem Fridericum III
+constitutus legatus, cujus comites splendide instructos, equos vel aureas phialas et alia donaria eum
+acciperent, ille tamen antiquissima quaedam et bene descripta biblia Hebraica, loco immensi auri
+ponderis ab imperatore data secum reportare maluit; hincque praeterea evenisse existimo, quod
+non modo in controversiis juris divini, naturalis, gentium, canonici et civilis, litiumque forensium ac
+politicarum decisionibus publicis et privatis, dicta tam Veteris quam Novi Testamenti allegare, commodeque
+applicare sit licitum, juxta Josephi Mascardi, Tiberii Deciani, Joannis Althusii, Henrici Velstenii,
+et Jonae Fulevii, aliorumque opinionem et exempla laudabilia; sed etiam quod ex diversarum
+nationum et officiorum jureconsultis Augustinus Callia <hi>Opus mysteriorum Jehovae;</hi> Franciscus Galetius,
+Jacobus de Graffiis, Melchior Zambramus, Ludovicus Lopezius, aliique tractatus <hi>De casibus conscientiae;</hi> 
+Nicolaus Mangeorgius codicem <hi>De Mosaico et veteri jure</hi> enucleando, Thomas Galletus <hi>Jurisconsultum
+religiosum;</hi> Horacius Lucius et Innocentius Gentiletus in <hi>Concilii Tridentini traditiones;</hi> Conradus
+Brunus <hi>De caeremoniis ecclesiasticis;</hi> Henricus Bottaeus <hi>De synodis episcopalibus;</hi> Joannes Franciscus
+Pavus <hi>De visitatione ecclesiarum;</hi> Franciscus Duarenus <hi>De sacris Ecclesiae ministeriis ac beneficiis tractatus;</hi> 
+Joannes Corasius <hi>Paraphrasin in tractatum sacerdotiorum;</hi> Udalricus Zazius <hi>De Judaeorum infantibus
+baptizandis,</hi> contra Stellam, et <hi>An fides hosti servanda?</hi> contra Eckium theologum defensionem
+apologeticam; Scipio Gentilis <hi>In S. Pauli epistolam ad Philemonem;</hi> ejusque frater Albericus Gentilis <hi>In librum Machabaeorum</hi> 
+ et <hi>De latina bibliorum versione dissertationes;</hi> Georgius Ederus, <hi>Oeconomiam bibliorum;</hi> 
+Joannes Baptista Ficklerus <hi>Theologiam juridicam;</hi> Sylvius Tintus librum <hi>De ordinatione clericorum;</hi> 
+Martinus Antonius Genuensis <hi>Manuale pastorum</hi> et <hi>De Ecclesia;</hi> Sebastianus Medices <hi>Homilias Dominicales:</hi> Marcus
+Antonius Natta <hi>De passione Christi;</hi> Isidorus Masconius <hi>De majestate Ecclesiae militantis opuscula;</hi> Petrus
+Asylus, Joachimus Hopperus et Conradus Heresbachius <hi>Paraphrases Davidicorum psalmorum;</hi> Tobias Hessius <hi>Thecam gladii spiritualis;</hi> 
+ Joachimus a Beust <hi>Orthodoxas enarrationes et simul versiculos latinos in
+Evangelia;</hi> Joachimus Mynsingerus, Petrus Heigius et Rutgerus Rulandus (qui etiam <hi>Postillam jurisconsultorum
+et politicorum</hi> promisit) varias <hi>Precationes et meditationes sacras;</hi> Eberhardus a Welhe <hi>Verisimilia
+<pb ed="PL" n="931"/>
+theologico-jurisdico politica in caput Samuelis De jure regio;</hi> Joannes Alexander Brassicanus et Cunradus
+Rittershusius in Salviani episcopi Massiliensis <hi>De gubernatione seu providentia Dei et alia opuscula,</hi> 
+praefationem atque commentarium; Georgius Remus <hi>In Salomonis Proverbia et Ecclesiasten spicilegia;</hi> 
+Andreas Alciatus, Antonius Faber, Ernestus Cothmanus, Justus Mejerus et alii ad codicis titulos <hi>De
+summa Trinitate et fide catholica, deque SS. Ecclesiis, episcopis et clericis, deque haereticis lectiones;</hi> 
+Thomas Lansius <hi>De cura religionis et anno jubilaeo Lutheri</hi> <note>(qui magnus theologus initio juris studio
+fuit deditus, teste Wolffg. Crugero in <hi>Catal. mille viror.</hi> p. 191)</note> <hi>orationes;</hi> Christophorus Besoldus <hi>Axiomata philosopho theologica deque conversione Judaeorum, et jure regio Samuelis dissertationes;</hi> 
+ Henricus
+Cranius, Justus Springerus et professores Dillingenses <hi>De pace religionis inter Catholicos et Evangelicos;</hi> 
+Henricus Gebhardus alias Wesenerus <hi>De potestate ecclesiastica, religione ac ministeriis ordinibusque
+sacris, tractatus;</hi> Jonas Fulevius Churiolandus (qui spem fecit de integro systemate theologico-juridico) <hi>De sacra Scriptura</hi> 
+ dissertationem juridicam; Ambrosius Lobwasser <hi>Psalterium Davidis per
+rythmos Theutonicus in cantiones redactum;</hi> imo inter populares et respective collegas quondam meos
+Gerhardus Gisekenius <hi>De veritate corporis Christi in coena;</hi> et Joannes Tilingius <hi>Enchiridion disceptationum
+theologicarum,</hi> aliique ex numero jurisconsultorum alios ac integros olim noviterque conscripserint et
+publici juris fecerint libros, quibus nuperrime accesserint Christophorus Schvanmannus suis cum <hi>Epigrammatibus
+Latino-Germanicis in Evangelia et Epistolas Dominicales, itemque precibus jaculatoriis,
+suspiriis sacris et hymnis rythmicis,</hi> nec non Henricus Besselius cum <hi>Tuba poenitentiae,</hi> et antea ego editione
+discursuum meorum <hi>De appellatione ad judicium Dei in valle Josaphat,</hi> ac <hi>De homicidio doloso
+ex dicti Mosis Genesi de Caino fratricida,</hi> passimque in tractatu <hi>De jure molendinorum,</hi> ejusque mantissa <hi>De burgis sive castris, caminis, dardanariis, fame et aeruscatoribus.</hi> </p>
+<p>Spero igitur me nunc eo magis excusatum fore, qui non modo praeeuntium istorum virorum clarissimorum
+vestigia longinquo secutus, et ejusmodi scripta propria confeci, et nunc aliena fideliter in lucem
+produxi, ante hac nondum visa, hisque varias lectiones, notas et observationes adjunxi, suo quo que
+tempore singularem de dubiis libello Tobiaco circa linguae Hebraicae fontem, Graeco-Latinam versionem,
+historiam, seu chronologiam et fidei analogiam, indeque canonis totalem denegationem additurus dissertationem
+; sed etiam quia avum habui theologum, nec non ejusdem facultatis agnatos, affines et fratrem,
+qui tamen, eheu! praeterito anno mortuus; tum pater itidem egit theologum, jurisconsultum, historicum
+et antiquarium; quorum ego, ut bonorum, sanguinum et conjunctionum, ita et studiorum, laborum ac
+officiorum haeres, imitator, consors et successor, apud illustrem dominum comitem patriaeque patrem in
+cognati quoque locum substitutus, pro viribus a Deo concessis, per septennium tam in consilio et judicio,
+quam consistorio, simulque ecclesiarum et scholarum visitationibus ibi adhibitus, iterumque in horum
+archi-et episcopatuum vicinorum capitulis sive collegiis ecclesiasticis syndici munera successive sustinens
+<note>(cujusmodi transmutationes aut repetitiones officiorum vir clar. Joannes Dauthius satis defendit)</note>
+talia saepius argumenta tractavi; denique in praesenti militiae ac malitiae pleno saeculo postquam per tot
+annos vixi, in quo animum firmare decet constantibus exemplis, non tam profanis, ut tacitus dixit,
+quam potius sacris; quo fine Lutherus hujus quasi redivivi Tobiae libellum commendavit, et alius eos
+qui pluris humanum quam divinam historiam faciunt, pseudopoliticos nuper vocavit. Ex quibus simul
+et in specie eo magis elucescit, reverendissimi, perreverendi, nobilissimi, clarissimi, venerabiles ac doctissimi
+viri, cur vobis hasce lucubrationes sacroprofanas dicare et dedicare proposuerim? Inter vos
+namque similium dignitatum personae existunt, quibus noster Vindocinensis opus culum suum inscripsit.
+Vos habiti pro successoribus, quorum majores et adhuc quidam ex iis, qui quaeve fidei vestrae committuntur,
+prisco ex instituto, sacrarum litterarum praelectionem quoque inter edendum ac bibendum miscent,
+referentibus Alberto Trotio et Jona Fulevio: vos maxime decet ex canone vel regula ista divina
+vivere, seu spirituales aut saeculares quis vocaverit, juxta Albertum Krantzium; sicque vos estis, ad
+quos eo magis pertinet tractatio <hi>De libris sacrae Scripturae canonicis et ecclesiasticis;</hi> quive appellati non
+tam a regione quam religione, et potius juxta canonem vitae, quam pensitationem annuam vulgo canonem
+dictam, recensentibus Francisco Duareno et Matthia Martinio: Vos saepe majores ac minores
+collegiorum, personarum, rerum et bonorum ecclesiasticorum causas examinatis; vos religionis in Romano-Germanico
+imperio admissae, imo divinitus mandatae, in his regionibus conservatores ac propagatores
+hactenus, pro nosse atque posse exstitistis strenui; vos bibliothecarum et antiquitatum cultores laude
+digni; vos inter belli sacro profani turbas hasce diuturnas tam circa publica quam privata, mecum varia
+estis perpessi; vos iterum me ad honesta recepistis officia et honorifico salario, speque praemiorum ulteriore
+excitastis; inter vos ego constantes dominos, fautores et amicos hucusque sum expertus; apud vos denique
+hic foetus ingenii denuo natus ac productus alios vicissim aut reciproce patronos non admittit.</p>
+<p>Suscipite igitur hoc, quidquid est laboris, hilari fronte et oculis perlustrate, manibusque terite hos
+nov-antiquos libellos; donec majora, si non meliora, dederit tempus magis opportunum et otium aderit
+suavius, mecumque diu salvete ac vivite in Domino.</p>
+<p>Dabam ex musaeo, quod jam est Verdae, in die S. Michaelis archangeli, anno 1641.</p>
+<p>
+          <emph>VVis rev. Dominat. nobil. clar. et vener. dignit.</emph>
+        </p>
+<p>
+          <emph>Omni fide et officio addictissimus</emph>
+        </p>
+<p>
+          <emph>Joan. HERINGIUS J C. et syndicus.</emph>
+
+</p>
+      </div>
+
+
+<div type="textpart" n="2">
+        <head>MATHAEI VINDOCINENSIS IN TOBIAM PARAPHRASIS METRICA.</head>
+        <pb ed="PL" n="933"/>
+        <head>PRAEFATIO Ad Bartholomaeum N. ejusque fratrem N. respective episc. et dec. Turonenses.</head>
+<l>
+<pb ed="PL" n="933A"/>Ex agro veteri virtutum semina morum,</l>
+<l rend="indent">Plantula justitia pullulat ampla seges.</l> 
+<l>Loth decus hospitii, patientia Job, Salomonem</l>
+<l rend="indent">Dogma, fides Abraham, spes Simeona probat.</l> 
+<l>Intitulant reliquos praeconia singula, solus</l>
+<l rend="indent">Omnia Tobias praetitulatus habet.</l> 
+<l>Tobiam decorat elemosyna, latria firma</l>
+<l rend="indent">Spes, illaesa-fides, exsequialis honor.</l> 
+<l>Ut sacra Hieronymi tradit translatio prosam</l>
+<l rend="indent">Qualicunque metro Vindocinensis arat.</l> 
+<l>Ecclesiae Turonensis apex, ovium speculator</l>
+<l rend="indent">Et speculatum praesul Bartholomaee, fave.</l> 
+<l>Nobilibus trabeatus avis, decus orbis, honestus</l>
+<l rend="indent">Forma, sacerdotum gemma, lucerna gregis</l>
+<l>Sol cujus radios, urbis Martinopolis orbi</l>
+<l rend="indent">
+<pb ed="PL" n="933B"/>Commodat et totum, partis honorat honor.</l> 
+<l>Cleri praesidium, via pacis cujus honore,</l>
+<l rend="indent">Cujus luce dies, ingeminata stupet</l>
+<l>Es solis radius, in quo consistit honesto</l>
+<l rend="indent">Forma pudicitiae rara, sed apta comes.</l> 
+<l>Es solis radius cui praesul avunculus agnus</l>
+<l rend="indent">In pastore fuit, in dominante minor.</l> 
+<l>Es solis radius, quo festinatur alumnis</l>
+<l rend="indent">Vindocinum, Turonis praesule cive polus,</l>
+<l>Hunc rea mors rapuit cujus dignissimus haeres</l>
+<l rend="indent">Tractas emerita sceptra paterna manu.</l> 
+<l>Te Deus elegit, ut ovilia dogmate pascas,</l>
+<l rend="indent">
+<pb ed="PL" n="934A"/>Exemplo foveas, commoditate juves:</l>
+<l>Te Deus elegit ut dispensare talenta</l>
+<l rend="indent">Credita multiplici sedulitate velis:</l>
+<l>Te Deus elegit, vas nobile, vas in honorem,</l>
+<l rend="indent">Vas speciale sibi, vas generale suis.</l> 
+<l>Vive, vale decus Ecclesiae, dispone precanti</l>
+<l rend="indent">Portum naufragium pelle, medere rati,</l>
+<l>Suscipe Tobiae titulos cum fratre decano,</l>
+<l rend="indent">Ut timidum duplex stella serenet iter.</l> 
+<l>Gaudeo luce nova vos praelucescere, quippe</l>
+<l rend="indent">Sol nitet in geminis caetera signa vacant.</l> 
+<l>Sol nitet in geminis, quia veri gratia Solis</l>
+<l rend="indent">Lampade virtutum vos beat, auget, alit</l>
+<l>Vivite felices fratres quos corpore solo</l>
+<l rend="indent">Esse duos, eadem mens probat; una fides.</l> 
+<l>
+<pb ed="PL" n="934B"/>Vos duo, vos unum; miror duo corpora mente,</l>
+<l rend="indent">Unum, dividuum corpore, mente coit.</l> 
+<l>Vos, vos vestra precor plantatio, vester Amiclas</l>
+<l rend="indent">Poscit me timidum confoveatis iter.</l> 
+<l>Aspicite stylo nostro mendica phaselus.</l> 
+<l rend="indent">Freta favore, freti scandula nulla timet,</l>
+<l>Porcorum siliquis pudor est inhiare favillis</l>
+<l rend="indent">Pieriis pudor est inservisse stylum</l>
+<l>Sumitur haec veteri novitas ex lege legenda</l>
+<l rend="indent">Ut Patrum veterum testificatur opus.</l> 
+<l>Transfert Hieronymus, exponit Beda, Matthaeus</l>
+<l rend="indent">Metrificat, reprobat livor, amicus habet.</l> 
+</div>
+
+<div type="textpart" n="3">
+        <head>TEXTUS CUM PARAPHRASI METRICA.</head>
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM.</head>
+<pb ed="PL" n="933C"/>
+<l>Tobiae natale solum Galilaea, voluntas</l>
+<l rend="indent">Sacra, timor Domini, religionis amor.</l> 
+<l>
+<pb ed="PL" n="934C"/>Militat in puero gravitas matura, stupescit</l>
+<l rend="indent">Pauca dies tenerum corpore, mente senem.</l> 
+<l>Neptalici puer urbe, tribu; maturis in annis</l>
+<l rend="indent">
+<pb ed="PL" n="935A"/>Prae teneris redolet sobrietate virum.</l> 
+<l>Gente sua minor est annis: sed major honesto</l>
+<l rend="indent">Proposito merita simplicitate praeit.</l> 
+<l>Plantula fructificat, tenera canescit in herba</l>
+<l rend="indent">Messis adulta praesit tempora cana fides.</l> 
+<l>Alea fortunae fortes examinat, aurum</l>
+<l rend="indent">In fornace nitet anxietate fides.</l> 
+<l>Tempore Salmanasar regis captivus, honesta</l>
+<l rend="indent">Mente Deum recolit, spe comitate timet</l>
+<l>Ridet in adversis virtus, non frangit honestum</l>
+<l rend="indent">Propositum mersae prosperitatis hiems,</l>
+<l>Nomine passa Dei redolet tribulatio, pascit</l>
+<l rend="indent">Passio, delectat laesio, poena sapit.</l> 
+<l>
+<pb ed="PL" n="935B"/>Captivis partitur opes, premitur generali</l>
+<l rend="indent">Damno, nec propria perditione dolet.</l> 
+<l>Visitat infirmos, tristes solatur, egenis</l>
+<l rend="indent">Condolet et membris gaudet amare caput,</l>
+<l>Triplice compatitur ope, rebus, dogmate, corde:</l>
+<l rend="indent">Corde gemit, format dogmate, rebus alit.</l> 
+<l>Et fidei cultor, quam circumcisio nostri</l>
+<l rend="indent">Praevia baptismi concelebrare studet.</l> 
+<l>Jerusalem maturat iter gentilia spernit</l>
+<l rend="indent">Sacra, Deo sese sacrificare studet</l>
+<l>Ad vitulos, quos Jeroboam rex fecerat, ire</l>
+<l rend="indent">Horret, apostaticos increpat, arcet iter.</l> 
+<l>Fictilibus latriam praefert, idololatra sordet,</l>
+<l rend="indent">Sordet, ut auctori praeficiatur opus.</l> 
+<l>Plures esse deos negat, unum praedicat, unum</l>
+<l rend="indent">
+<pb ed="PL" n="935C"/>Laudat, ut unius omnia laude metat,</l>
+<l>Odit, amat, reprobat, probat, exsecratur, adorat,</l>
+<l rend="indent">Crimina, jura, nefas, fas, simulacra, Deum,</l>
+<l>Fas, simulacra, Deum, probat, exsecratur, adorat,</l>
+<l rend="indent">Odit, amat, reprobat, crimina, jura, nefas.</l> 
+<l>Seminat, auget, alit, exterminat, arguit, arcet,</l>
+<l rend="indent">Dogmata, jura, decus, seminat, auget, alit .</l> 
+<l>Ne lateat jubar in tenebris, geminata lucerna</l>
+<l rend="indent">Tobiae titulo spraeradiare facit.</l> 
+<l>Prima lucerna patet sermone, secunda coruscat</l>
+<l rend="indent">Exemplo, quod agit lingua, fatetur opus.</l> 
+<l>Exemplo legitur doctrina, quod edocet, actu</l>
+<l rend="indent">Consolidat mentis expositiva manus.</l> 
+<l>Hoc doctore Deum recolit Judaea, deorum</l>
+<l rend="indent">
+<pb ed="PL" n="936A"/>Cultus abest, rectum militat, error abit.</l> 
+<l>Deum redit annorum ternarius, erogat omnis</l>
+<l rend="indent">Primitias, decimas compatiente manu.</l> 
+<l>Proselytos, alienigenas sustentat, ad horam</l>
+<l rend="indent">Seminat et spargit, ut sine fine metat.</l> 
+<l>Condolet afflictis, miseris, blanditur, egenis</l>
+<l rend="indent">Quas largitur opes, multiplicare ratus.</l> 
+<l>Jamque pupillaris aetas suspirat honestas</l>
+<l rend="indent">Crescit, et in messe surgit adulta seges</l>
+<l>Primaevis tunicis rosa dedignata teneri,</l>
+<l rend="indent">Exit florigero cortice, spirat odor.</l> 
+<l>Rubigo primaeva perit, maturior aetas</l>
+<l rend="indent">Emicat et fructum dissimulare negat</l>
+<l>Est adolescentis aetas suspectior, aetas</l>
+<l rend="indent">
+<pb ed="PL" n="936B"/>Lubrica, deliciis ebria, legis egens.</l> 
+<l>Ne plures habeat velut emissarius, Annam</l>
+<l rend="indent">Tobias sociam destinat esse tori,</l>
+<l>Non incentivo Veneris, sed prolis amore</l>
+<l rend="indent">Uxoratur, amat fructificare Deo.</l> 
+<l>Est adolescentis frenata licentia, sponso</l>
+<l rend="indent">Sponsa datur, justo sobria parque pari.</l> 
+<l>Nubere virtuti virtus laetatur, honestas</l>
+<l rend="indent">Gaudet honestatis, comparat esse comes,</l>
+<l>Consonat et redolet melius junctura bonorum,</l>
+<l rend="indent">Gratior est flos cum flore, nitore nitor.</l> 
+<l>Ergo relativo consensu cella pudoris</l>
+<l rend="indent">Concipit, emeritum carcere prodit onus</l>
+<l>
+<pb ed="PL" n="936C"/>Agricolam locupletat ager, fecunda maritum</l>
+<l rend="indent">Conjux progenie floridiore beat.</l> 
+<l>Solvitur in puerum partus, patris aequiparatur</l>
+<l rend="indent">Nomine progenies sedulitate Patris.</l> 
+<l>Sole novus radius prodit, lux lumine, dignus</l>
+<l rend="indent">Sol radio, radius sole, nitore nitor.</l> 
+<l>Vernat prole pater dignus, proles patre dignum,</l>
+<l rend="indent">Vas figulo, figulus vase, parente puer.</l> 
+<l>Edocet hunc patris tutela tenere tenorem</l>
+<l rend="indent">Legis, in excessum luxuriare vetat.</l> 
+<l>Ut timeat Dominum, primula dogmata, certus</l>
+<l rend="indent">Quod Domini timor est initiale bonum.</l> 
+<l>Inde venit Niniven, genitorem prole maritum</l>
+<l rend="indent">Conjuge, cognatum concomitante tribu.</l> 
+<l>
+<pb ed="PL" n="937A"/>Sacrilegos refugit, convictus, devovet escas</l>
+<l rend="indent">Gentiles, negat his commaculare fidem.</l> 
+<l>Non conventiculis horum communicat, imo</l>
+<l rend="indent">Horret, quos idolis thurificare videt;</l>
+<l>Sed quia corde Deum vir justus honorat, honorem</l>
+<l rend="indent">Pensat honore patris primipotentis apex.</l> 
+<l>Salmanasar dat ei divino munere solus</l>
+<l rend="indent">Ut queat arbitrio liberiore frui.</l> 
+<l>Regis in aspectu placet huic, ostendit habenas,</l>
+<l rend="indent">Non reliquis, regis gratia, regis honor</l>
+<l>Cognatis dispergit opes, praecepta salutis</l>
+<l rend="indent">Praedicat, et geminat proximitatis opem,</l>
+<l>Est linguae cognata manus, documenta maritat,</l>
+<l rend="indent">Rebus, honestati conjugat oris onus.</l> 
+<l>
+<pb ed="PL" n="937B"/>Sic mentes recreat et corpora; dogmate mentes,</l>
+<l rend="indent">Corpora subsidio, pascit utroque Deum.</l> 
+<l>Defunctos sepelit, vivos sustentat, et omni</l>
+<l rend="indent">Obsequio pietas officiosa viget</l>
+<l>Quadrata pietate juvat, vivos ope, bustis</l>
+<l rend="indent">Defunctos, animas dogmate, membra cibis</l>
+<l>Tobiae titulos virtutum quatuor auget</l>
+<l rend="indent">Gratia, plus sapiunt lilia mista rosis:</l>
+<l>Tobias rigidus, sapiens, consultus, honestus</l>
+<l rend="indent">Est animo forti, dogmate, jura modo.</l> 
+<l>Justum jura, modus moderatum, dogmata doctum</l>
+<l rend="indent">Efficiunt, fortem contribulata caro.</l> 
+<l>Quadrata pietate ratus templum Salomonis</l>
+<l rend="indent">Quadratus poterit, aedificare lapis,</l>
+<l>
+<pb ed="PL" n="937C"/>Inde Rages urbem Medorum tendit eunti</l>
+<l rend="indent">Assistente viro, conjuge, prole, tribu.</l> 
+<l>Tobiam monet hic cognati visa Gabeli</l>
+<l rend="indent">Pauperies, misero condolet alma fides.</l> 
+<l>Naturae fortuna potens praeponderat, horret;</l>
+<l rend="indent">Naturam sequitur lucra, sophista, favor.</l> 
+<l>Fluctuat ad censum venalis amicus egenum:</l>
+<l rend="indent">Sed refovet verus, nec fabricatus amor.</l> 
+<l>Tobiae pietas nescit fluitare, Gabelo</l>
+<l rend="indent">Condolet et non vult dissimulare fidem;</l>
+<l>Argenti sub chirographo bis quinque talenta</l>
+<l rend="indent">Tradit, amicitiam testificatur opus.</l> 
+<l>Regis amicitia Tobiae regis amici</l>
+<l rend="indent">Haec dederant, domini vernat amore cliens</l>
+<l>Hausto curriculo prolixi temporis instat</l>
+<l rend="indent">
+<pb ed="PL" n="937D"/>Salmanasar mortis hora, tributa petens.</l> 
+<l>De medio sublatus obit rex, pessima proles</l>
+<l rend="indent">Sennacherib regnum dilapidare studet.</l> 
+<l>
+<pb ed="PL" n="938A"/>Radicis vitio sordet ramunculus, haeres</l>
+<l rend="indent">Improbus excedit noxietate patrem.</l> 
+<l>Gaudet in afflictis saevire noverca potestas</l>
+<l rend="indent">Justitiae sceleris via ministra riget;</l>
+<l>Hoc regnante, jacet virtus, praescribit honesto</l>
+<l rend="indent">Impietas, ratio desipit, alget honor:</l>
+<l>Justos, innocuos, functos premit, enecat, arcet</l>
+<l rend="indent">Pravus, iniquus, iners, carcere, caede, rogis</l>
+<l>Tobias fovet afflictos, pietatis ad usum</l>
+<l rend="indent">Dispensare studet mentis et oris opes.</l> 
+<l>Patrat amore Patris superi, quae dictat honestas</l>
+<l rend="indent">Legis, se Domino sacrat, agenda replet.</l> 
+<l>Replet agenda, sacrat Domino se, legis honestas</l>
+<l rend="indent">Dictat quae, superi Patris amore patrat</l>
+<l>Judaea rex regrediens percussus acerbo</l>
+<l rend="indent">
+<pb ed="PL" n="938B"/>Vulnere, membrorum sanguinis imbre manat:</l>
+<l>Israel in populum saevit, sepelire peremptos</l>
+<l rend="indent">Tobiae satagit officiosa manus.</l> 
+<l>Tobiam rex Sennacherib sepelire peremptos</l>
+<l rend="indent">Percipit, ira fremit, pessima poena placet.</l> 
+<l>Tobiam jubet interimi, pro munere damnat.</l> 
+<l rend="indent">Pro merito cruciat, pro pietate premit.</l> 
+<l>Confiscantur opes Tobiae, quas generales,</l>
+<l rend="indent">Non proprias sensit advena, sentit inops.</l> 
+<l>Nescit abesse Deus justus, servatur ab hoste</l>
+<l rend="indent">Tobias, soboles unica, sponsa, tribus.</l> 
+<l>Mortis ad antidotum fugiunt, utuntur amico</l>
+<l rend="indent">Praesidio, tegit hos proximitatis honor.</l> 
+<l>Tobias latitat nudus, poscensque timoris</l>
+<l rend="indent">
+<pb ed="PL" n="938C"/>Antidotum, Domino subveniente, latet.</l> 
+<l>Post lamenta redit lyra, juridictio regis</l>
+<l rend="indent">Exspirat, remeant gaudia, moeror obit.</l> 
+<l>Opprimitur, novies exhaustis quinque diebus,</l>
+<l rend="indent">Rex perimit figulum vas, genitura patrem.</l> 
+<l>Tobias redit in lucem, latitare coactus</l>
+<l rend="indent">Emergit, domino restituuntur opes.</l> </div>
+<div type="textpart" n="2">
+          <head>CAPUT II.</head>
+<l>Instat festa dies, Tobias sudat in usum</l>
+<l rend="indent">Laetitiae, ridet exhilarata domus.</l> 
+<l>Ad conviviolum cognatos convocat, escis</l>
+<l rend="indent">Dispositis, natum convocat, ista monet:</l>
+<l>Vade, voca quoscunque bonos commendat origo</l>
+<l rend="indent">Nostra, timoratos elige; jussus abit.</l> 
+<l>Dum puer accelerat, patri parere paratus,</l>
+<l rend="indent">
+<pb ed="PL" n="938D"/>Nudus ei caesus Israelita patet.</l> 
+<l>Condolet occiso patrem pietate monetans,</l>
+<l rend="indent">Patrissare studet, degenerare negat.</l> 
+<l>
+<pb ed="PL" n="939A"/>Ad patrem reditum maturat, singula narrat</l>
+<l rend="indent">Visa; madet fletu sollicitudo patris:</l>
+<l>Surgit ab accubitu, jejunus abit, pietatem</l>
+<l rend="indent">Invitat, corpus intumulare sitit.</l> 
+<l>Tollit et occultat corpus, quia laesus abhorre</l>
+<l rend="indent">Insidias; quod agit, notificare timet.</l> 
+<l>Noctis ad adventum suspirat, tempus opacum</l>
+<l rend="indent">Eligit et timidus noctis amicat opem:</l>
+<l>Gentiles timet insidias insistere, quippe</l>
+<l rend="indent">Exscaturizantes laesus abhorret aquas.</l> 
+<l>Dum corpus sepelit compassio mentis honorat</l>
+<l rend="indent">Facta, sacrum gemitu conjuge vernat opus</l>
+<l>Fletibus ora rigans; non ignorans, quia quisquis</l>
+<l rend="indent">Seminat in lacrymis prosperitate metet.</l> 
+<l>Inde domum repetit, satagit memorare, quod Amos</l>
+<l rend="indent">
+<pb ed="PL" n="939B"/>Ore prophetali concinit, imo Deus:</l>
+<l>In lamenta dies festi vertuntur, in actis</l>
+<l rend="indent">Verba prophetiae notificata patent.</l> 
+<l>Invida Tobiam reprobat vicinia, damnat</l>
+<l rend="indent">Obsequium, meritum garrulitate premit.</l> 
+<l>Mentis inops audes sepelire cadavera, nunquid</l>
+<l rend="indent">Sennacherib gladios commemorare potes?</l> 
+<l>Justo proposito Tobias constat in actu</l>
+<l rend="indent">Justitiae stabilis fructificare studet.</l> 
+<l>Ante bonus melior fit et optimus, ardet honestas</l>
+<l rend="indent">Uberior plebis asperiore sono.</l> 
+<l>Quippe timor Domini probris praeponderat, horret</l>
+<l rend="indent">Murmure plebeio depretiare fidem.</l> 
+<l>Defesso sudore viro gratissimus hospes</l>
+<l rend="indent">
+<pb ed="PL" n="939C"/>Est sopor, invitat languida membra quies.</l> 
+<l>Vir, fracto torpore, toro sua membra reponit,</l>
+<l rend="indent">Fessus hirundo domum circinat, ova fovet:</l>
+<l>Proximus est paries, ubi sunt cunabula prolis</l>
+<l rend="indent">Ut natura jubet, deliciosa luto;</l>
+<l>Faex oculos caecat, dum solvit hirundo tributum</l>
+<l rend="indent">Ventris hirundineo stercore visus obit.</l> 
+<l>Sic tentat famulos ut patientia praestat</l>
+<l rend="indent">Exemplum, quasi sol collaterale jubar.</l> 
+<l>A granis paleas discriminat area summi</l>
+<l rend="indent">Judicis, elimat membra, flagellat amans.</l> 
+<l>Quod fornax auro, quod ferro lima, flagellum</l>
+<l rend="indent">Messibus est justis asperitatis onus.</l> 
+<l>Vir grates caecatus ait, non murmurat ira,</l>
+<l rend="indent">
+<pb ed="PL" n="939D"/>Nec strepitu satagit magnificare Deum.</l> 
+<l>Aspera mellificat patientia, quidquid amarum</l>
+<l rend="indent">Instat, Elisaei dulce farina facit,</l>
+<l>Suadet Elisaeus ut agrestes conterat herbas</l>
+<l rend="indent">Israelitarum concio jussa facit.</l> 
+<l>Conterit accretas ollis, conservat ad usum</l>
+<l rend="indent">Victus et inde tamen pacificare studet.</l> 
+<l>
+<pb ed="PL" n="940A"/>Dum gustant praeamara stupent, clamatur: In olla</l>
+<l rend="indent">Mors, pater, est; adhibet mella farina patris.</l> 
+<l>Aspice quid lateat, nucleus latet in nuce, granum,</l>
+<l rend="indent">Si placeat, stipulis eliciatur, adest.</l> 
+<l>Concio claustralis tibi sit, plebs Israel, herbae</l>
+<l rend="indent">Disciplina, rigor olla, propheta Deus.</l> 
+<l>Verus Elisaeus dulcorat amara, cicutam</l>
+<l rend="indent">Mellificat, fragiles roborat, addit opem:</l>
+<l>Grata farina datur humilis patientia, morum</l>
+<l rend="indent">Nutrix egregii pectoris alma comes.</l> 
+<l>Si quid amarescit tibi, si riget ira, farinam</l>
+<l rend="indent">Hanc adhibe; ridet rixa, cicuta sapit.</l> 
+<l>Chamo vel freno rigido compescere belles</l>
+<l rend="indent">
+<pb ed="PL" n="940B"/>Maxillas asinae discutientis onus.</l> 
+<l>Est onus ordo gravis, sed honor, maxilla libido,</l>
+<l rend="indent">Frena rigor, torpor chamus, asella caro.</l> 
+<l>Tobiae tribus insultat: Tibi pessime caeco,</l>
+<l rend="indent">Pro mercede datur poena, cicuta favo;</l>
+<l>Hos tibi dat fructus elemosyna plurima, crebri</l>
+<l rend="indent">Funeris obsequium continuata fides.</l> 
+<l>Increpat hos vir, mente ratus, mansuetus abhorret,</l>
+<l rend="indent">Probris probra malis aequiparare malum:</l>
+<l>Ad petram satagens primos elicere motus,</l>
+<l rend="indent">Irae primitias luxuriare vetat.</l> 
+<l>In Dominicum gaudens Domino moerore sepulto</l>
+<l rend="indent">Laudat, cujus onus est leve, suave jugum.</l> 
+<l>Immotus patiens probris responsa propinat</l>
+<l rend="indent">
+<pb ed="PL" n="940C"/>Paucula quae pietas officiosa jubet;</l>
+<l>In Dominum nolite loqui perversa, molestum</l>
+<l rend="indent">Nil puto quod faciat Primipotentis apex.</l> 
+<l>Exspectare decet nos vitam gaudia cujus</l>
+<l rend="indent">Sumit quisquis amat continuare fidem.</l> 
+<l>Haec est vita brevis, tenebrosa, sophistica; vita</l>
+<l rend="indent">Est ventura manens, lucida, vera fides.</l> 
+<l>Quidquid agat Dominus, regnat benedictus in omni</l>
+<l rend="indent">Tempore, laus ejus semper in ore meo.</l> 
+<l>Sic non praevaluit tentatio vincere justum</l>
+<l rend="indent">Job, stabilem casu consolidante virum.</l> 
+<l>Non quantum natura jubet perversa, sed ultra</l>
+<l rend="indent">Femineos mores condolet Hanna viro,</l>
+<l>Naturae fragilis morum medicina, grabatum</l>
+<l rend="indent">
+<pb ed="PL" n="940D"/>Visitat et nuclei testa sapore sapit.</l> 
+<l>Mentiri natura stupet, dum sponsa marito</l>
+<l rend="indent">Exhibet irata prosperitate fidem.</l> 
+<l>Integra jura tori servare studet, licet ista</l>
+<l rend="indent">Rara sit agricola deficiente seges.</l> 
+<l>Sponso compatitur, sociali mente maritum</l>
+<l rend="indent">
+<pb ed="PL" n="941A"/>Sustinet, obsequitur, mulcet, honorat, amat:</l>
+<l>Militat ad victum, quae dat textura propinat</l>
+<l rend="indent">Paucula multiplici sedulitate viro,</l>
+<l>Tobiae manibus quaesita viatica defert</l>
+<l rend="indent">Vitae, mens redimit, quod minus actus habet,</l>
+<l>Dum Phaebo redit emerito, quem sedula defert</l>
+<l rend="indent">Haedulus audito percipiente viro;</l>
+<l>Quod neque invitus denuntiat auris, et alter</l>
+<l rend="indent">Sensus, ab alternis proditione viget:</l>
+<l>Reddite, Tobias clamat, furtiva videte</l>
+<l rend="indent">Ne sit praeda, vivant propria, furta premunt.</l> 
+<l>Hanna dolet, natura redit, se voce fatetur</l>
+<l rend="indent">Sexus, et objurgat asperiore sono:</l>
+<l>Irrita deperiit tua spes, elemosyna vana</l>
+<l rend="indent">Quid valeat, visus perditione patet.</l> </div>
+<div type="textpart" n="3">
+          <head>CAPUT III.</head>
+
+<pb ed="PL" n="941B"/>
+<l>Tobias geminat gemitus, ancilla doloris</l>
+<l rend="indent">Fletus unda rigat imbre madente genas.</l> 
+<l>Plasma patrem, figulum vas, fontem rivulus aeger</l>
+<l rend="indent">Deposcit medicum voce, timore, fide.</l> 
+<l>Justus es et justa tua sunt examina, summe</l>
+<l rend="indent">Rex, aeterne, potens, vita, lucerna, salus;</l>
+<l>Rex regum, Dominus dominantum, cujus amicant</l>
+<l rend="indent">Verba, dulcescit poena, flagella juvant:</l>
+<l>Quem memorare nequit mens, noscere, laudes</l>
+<l rend="indent">Exaltare, loqui lingua, locare locus.</l> 
+<l>Sub perpendiculo disponis singula, nullum,</l>
+<l rend="indent">Te mediante, ratum depretiatur opus.</l> 
+<l>Non tibi peccantis mors, sed conversio; vita,</l>
+<l rend="indent">Non vindicta; cruor non placet, imo salus.</l> 
+<l>
+<pb ed="PL" n="941C"/>Grates exhibeo tibi, te caecatus adoro,</l>
+<l rend="indent">Damnatus vereor, excruciatus amo.</l> 
+<l>Ne reminiscaris servi delicta, parentum</l>
+<l rend="indent">Sint peccata licet multa, remitte reis.</l> 
+<l>Nos nocui, nos transgressi tua jussa; sed aegra</l>
+<l rend="indent">Vulnera non gladii, sed medicantis egent</l>
+<l>Non intres in judicium cum paupere dives,</l>
+<l rend="indent">Cum servo Dominus, cum fluitante potens:</l>
+<l>Non in judicium intres cum pulvere fortis</l>
+<l rend="indent">Exsule rex, stabilis hospite, messe sator.</l> 
+<l>In vas quis figulus, fabricam faber, in genituram</l>
+<l rend="indent">Quis pater, in stipulam quis sator arma gerat!</l> 
+<l>Ultio non placeat tibi, sed miseratio; flecte</l>
+<l rend="indent">Judicium, misero parce, medere malis.</l> 
+<l>Peccavi, redeo, miserere, precor; miserendi</l>
+<l rend="indent">
+<pb ed="PL" n="941D"/>Tempus adest, miseros te refovere decet.</l> 
+<l>Heu patior, refoventis egens, abjectio plebis,</l>
+<l rend="indent">Fabula vicinis, ridiculosa lues!</l> 
+<l>Heu videor vermis, non homo, consumere fruges</l>
+<l rend="indent">Natus, vita nocet, postulo morte frui!</l> 
+<l>
+<pb ed="PL" n="942A"/>Heu vitae taedet animam derisio factus</l>
+<l rend="indent">Publica, posco mori, mors mihi sola salus</l>
+<l>Postulo suscipias animam, tua sacra voluntas</l>
+<l rend="indent">Fiat, ut optatae mortis amore fruar.</l> 
+<l>Est mihi vita mori, mors vivere, mors mihi vita</l>
+<l rend="indent">Dulcior est, redolet vivere mortis amor.</l> 
+<l>Deprecor, aspira; patior, succurre; molestor,</l>
+<l rend="indent">Consolare; sequor, respice; posco, fave.</l> 
+<l>Sic mortem dolor invitat, sententia mortis</l>
+<l rend="indent">Fronte patet, legitur ore doloris onus.</l> 
+<l>His precibus similis querimonia consonat urbis</l>
+<l rend="indent">Medorum, loca sunt dissona, tempus idem.</l> 
+<l>Increpat excessus ancillae Sara venusta</l>
+<l rend="indent">Virgo, cui Raguel est pater, Hanna parens.</l> 
+<l>In fragili species sexu miratur honesto</l>
+<l rend="indent">
+<pb ed="PL" n="942B"/>Nupta, sibi morum forma maritat opes.</l> 
+<l>Septem nupta viris fuit haec, quos daemonis ira</l>
+<l rend="indent">Pressit, et illaeso vernat honore pudor.</l> 
+<l>Pressit poena reos, dum carnis amore pudoris</l>
+<l rend="indent">Virginei satagunt depretiare rosam.</l> 
+<l>Hasmo daemonio nomen, pes ultima vocis</l>
+<l rend="indent">Restat, ne videar intitulare malum;</l>
+<l>Fiat honore Dei decisio nominis, hoste</l>
+<l rend="indent">Nempe Dei pudor est, aequiparare Deo.</l> 
+<l>Non est ad Belial Domini conjunctio, lucis</l>
+<l rend="indent">Ad tenebras, Themesis hac ratione placet</l>
+<l>A diverticulo repetatur mentio Sarae</l>
+<l rend="indent">Virginis; ancillam dum regit, ira riget,</l>
+<l>In dominam conspirat atrox ancilla venenum</l>
+<l rend="indent">Naturae, loquax elicit ista, refert:</l>
+<l>
+<pb ed="PL" n="942C"/>Infecunda, precor, vivas et inutilis, expers</l>
+<l rend="indent">Conjugii, damnis obruta, prolis inops;</l>
+<l>Poena ream reprimat, pietas divina virorum</l>
+<l rend="indent">Interfectricem, fructificare negat.</l> 
+<l>Innocuum nunquid proponis caedere, sicut</l>
+<l rend="indent">Nocte cecidisti prodigiosa viros?</l> 
+<l>His dolet auditis pia virgo propheta doloris</l>
+<l rend="indent">Virginei fletus pullulat, ora madent;</l>
+<l>Ad famae gemit interitum, ne laesa laborat</l>
+<l rend="indent">Fama, fames mortis impetuosa placet.</l> 
+<l>Desolata jacet conclavi, moesta cubili</l>
+<l rend="indent">Incubat et lacrymas continuare studet.</l> 
+<l>Dum fluit in lacrymas, iterat lamenta, diaeta</l>
+<l rend="indent">Haec triduana cibus, hic placet absque cibo.</l> 
+<l>Moesta die quarto Dominum rogat anxia, tales</l>
+<l rend="indent">
+<pb ed="PL" n="942D"/>Eructat, gemitu praepediente, preces:</l>
+<l>Nostrorum Deus alme patrum, tibi sit benedictum</l>
+<l rend="indent">Nomen, sit tibi laus, gloria, regna, decus;</l>
+<l>Exsilio via, vita polo, dux orbe lucerna</l>
+<l rend="indent">
+<pb ed="PL" n="943A"/>In tenebris, pelago nauta, labore quies;</l>
+<l>Principium sine principio, sine fine priorem</l>
+<l rend="indent">Tempore te series temporis esse stupet;</l>
+<l>Spes sine defectus offendiculo, sine nube</l>
+<l rend="indent">Sol, sine desidio pax, sine nocte dies.</l> 
+<l>Te colo, te laudo, voco, rogo, diligo, posco timore,</l>
+<l rend="indent">Affectu, precibus, spe, pietate, fide:</l>
+<l>Quippe viae tibi judicium, miseratio, verum</l>
+<l rend="indent">Sunt, verus judex es, miserere precor.</l> 
+<l>Exsultas venia, non judicio, pietate</l>
+<l rend="indent">Non nece; non gladius, sed medicina placet.</l> 
+<l>Absolvas, precor, innocuam de caede virorum,</l>
+<l rend="indent">Objectum scelus hoc purificare velis;</l>
+<l>Nupsi non stimulo carnis, non amore virilis</l>
+<l rend="indent">Contractus, remove crimina, parce, precor,</l>
+<l>Parce precor, quia malo pati discrimina vitae,</l>
+<l rend="indent">
+<pb ed="PL" n="943B"/>Quam famae vitio sordidiore frui:</l>
+<l>Parce precor, quia tot patior discrimina vitae,</l>
+<l rend="indent">Interitu cupio commodiore frui.</l> 
+<l>Scrutaris renes et corda, Deus, patet omne</l>
+<l rend="indent">Cor tibi, mens loquitur, notificatur opus.</l> 
+<l>Scis me, summe Pater, immunem sanguine, caede;</l>
+<l rend="indent">Nec volo, nec volui commaculare fidem.</l> 
+<l>Sunt tua judicia, justissime rector, abyssus</l>
+<l rend="indent">Multa, non humanae conditionis egent.</l> 
+<l>Flores post hiemem, mel post absinthia, risum</l>
+<l rend="indent">Praestas post lacrymas, post tenebrosa jubar,</l>
+<l>Cur cecidere viri, scis, nescio: forte maritum</l>
+<l rend="indent">Vis alium, salva virginitate, frui.</l> 
+<l>Vitae malo statum labi, quam labe reatus</l>
+<l rend="indent">
+<pb ed="PL" n="943C"/>Fama labet, cesset poena, reatus erit.</l> 
+<l>Largitor veniae, Rex summe, salutis amator</l>
+<l rend="indent">Et dator, objectum crimen abesse jube.</l> 
+<l>Et mihi sola salus, mihi sola medela; vel aufer</l>
+<l rend="indent">Criminis objecta probra, vel adde mori.</l> 
+<l>Affligor, miserere precor; defende, laboro;</l>
+<l rend="indent">Subvenias, crucior; protege, laedor; ades?</l> 
+<l>Nescit abesse Deus in se sperantibus, aegros</l>
+<l rend="indent">Visitat, elisos erigit, arcet onus.</l> 
+<l>Impetrat auxilium pietas, pia virgo perorat</l>
+<l rend="indent">Et senior, redolent cordis in ore preces;</l>
+<l>Est accepta Deo praefata querela duorum</l>
+<l rend="indent">Fiunt vota, salus unica, plaga duplex.</l> 
+<l>Coelo missus adest Raphael, qui vulnera sanat</l>
+<l rend="indent">Amborum redimat probra, propinat opem.</l> </div>
+<div type="textpart" n="4">
+          <head>CAPUT IV.</head>
+
+<pb ed="PL" n="943D"/>
+<l>Tobias Domino grates ait, ut moriatur,</l>
+<l rend="indent">Credit apud Dominum praevaluisse preces.</l> 
+<l>Displicet haec mors grata patri, quia gaudia prolis</l>
+<l rend="indent">Discutiet mortis perniciosa dies.</l> 
+<l>Quippe pater prolis vernat pietate, dolorem</l>
+<l rend="indent">
+<pb ed="PL" n="944A"/>Laetificat prolis gloria, prolis amor.</l> 
+<l>. . . . . . . . . . . . . . . .</l> 
+<l>Patrissare studet Tobias junior, horti</l>
+<l rend="indent">Delicias rosulae, testificatur odor.</l> 
+<l>Messis agrum redolet, radicem virgula, fontem</l>
+<l rend="indent">Rivus; messis agro, messe probatur ager:</l>
+<l>Lampas luce micat, lux lampade, patris honore</l>
+<l rend="indent">Praeradiat proles, prolis honore pater:</l>
+<l>In fructum renovatur ager, rosa primula spinam</l>
+<l rend="indent">Festivat, redimit plantula grata senem,</l>
+<l>Dum recolit prolem Pater et primordia sacra</l>
+<l rend="indent">Indolis, emergunt gaudia, vita placet.</l> 
+<l>Dum sponsae memorat opprobria, gaudia mergit</l>
+<l rend="indent">Moeror, amor vitae languet, obire sitit.</l> 
+<l>Sic dubitat, sic mortis amor cum prolis amore</l>
+<l rend="indent">Disputat et pugnet cum pietate dolor.</l> 
+<l>
+<pb ed="PL" n="944B"/>Non sibi sed genito genitor, vult vivere, quamvis</l>
+<l rend="indent">Amplius esse negat, non negat esse pater.</l> 
+<l>Mors et vita placent genitori, vita dolenti</l>
+<l rend="indent">Mors placet, a patre mors, vita dolente fugit.</l> 
+<l>Sic vitam probat et reprobat, negat, appetit, horret,</l>
+<l rend="indent">Flagitat, infestat, eligit, odit, amat.</l> 
+<l>Allegat pro morte dolor, natura perorat</l>
+<l rend="indent">Proli sic fluitat inter utrumque pater.</l> 
+<l>Mors tamen hac ratione placet, quia praemia sperat</l>
+<l rend="indent">Emeritus, sperat coelica regna Patris.</l> 
+<l>Orbe peregrinus patriam sitit, ut patris aede</l>
+<l rend="indent">Exsilium mutet, hospitiumque domo.</l> 
+<l>Sperata mercede ratus contagia mundi</l>
+<l rend="indent">
+<pb ed="PL" n="944C"/>Respuit, ad coelum praemeditatur iter.</l> 
+<l>Ergo vocat natum, qui patris gloria, patris</l>
+<l rend="indent">Est speculum, patris sollicitudo frequens,</l>
+<l>Ut putat optata de morte ratus, vocata</l>
+<l rend="indent">Prole suae domui dispositurus ait:</l>
+<l>Nate, precor, mea jussa libens intellige, patris</l>
+<l rend="indent">Expedit in factum fructificare preces.</l> 
+<l>Nate, cavenda cave, sectare sequenda, relega</l>
+<l rend="indent">Crimina, vas mentis purificare stude;</l>
+<l>Spinis et tribulis purgare novalia debet</l>
+<l rend="indent">Qui serit, ut semen fructificare queat.</l> 
+<l>Purga vasa, nisi purges, liquor omnis acescit</l>
+<l rend="indent">Infusus, pereunt semina, messis obit,</l>
+<l>Cede malis, cole virtutes, sic floribus hortus,</l>
+<l rend="indent">Messe redundabit area, spina rosis.</l> 
+<l>
+<pb ed="PL" n="944D"/>Spina potens desit ventosa superbia, morum</l>
+<l rend="indent">Prodiga, nequitiae fomes, origo necis.</l> 
+<l>Ne sit avaritiae fex, cui sua deesse stupescit</l>
+<l rend="indent">Copia nuda, sitis ebria, plena fames.</l> 
+<l>Invidiam fugias, quae nata nocere, dolore,</l>
+<l rend="indent">Laeta, dolet laetis, commoda visa premit.</l> 
+<l>
+<pb ed="PL" n="945A"/>Respue Luxuriam, quae prodiga sanguinis, hostis</l>
+<l rend="indent">Est animae, fragilis carnis amica nocens.</l> 
+<l>Parvulus ad petram furor allidatur, ut Ira</l>
+<l rend="indent">Sopita pereant schismata, regnet amor.</l> 
+<l>Nunquam crede Gulae, cui Crapula servit, obedit</l>
+<l rend="indent">Gustus, adulatur suavis in ore sapor.</l> 
+<l>Effugias avidae mentis contagia, vitae</l>
+<l rend="indent">Taedia, divini muneris esto memor.</l> 
+<l>Sis humilis, largus, castus, miserator, abundans</l>
+<l rend="indent">Pace, modo vitae munere plaude Deo.</l> 
+<l>Insere virtutes, decisis sentibus, horto</l>
+<l rend="indent">Purgato poterunt fructificare rosae,</l>
+<l>Hoc precor, hoc jubeo toto conamine, tota</l>
+<l rend="indent">Ex anima, toto dilige corde Deum</l>
+<l>Ut legi faveas tibi, sicut ameris, ametur</l>
+<l rend="indent">
+<pb ed="PL" n="945B"/>Proximus, ex primo pendet amore sequens.</l> 
+<l>Sabbatha devotus recoles, ut praecipit alma</l>
+<l rend="indent">Lex, servile dies festa relegat opus.</l> 
+<l>Et patris et matris potiaris honore, tenorem</l>
+<l rend="indent">Vitae multiplicat hac pietate Deus.</l> 
+<l>Non interficias; nunquam moechabere; furtum</l>
+<l rend="indent">Non facias; falsum testificare nihil,</l>
+<l>Non cupidum faciat aliena pecunia; nullam</l>
+<l rend="indent">Damnis alterius luxuriare decet.</l> 
+<l>Sponsam non capias quam duxit proximus; imo</l>
+<l rend="indent">Floreat illaesus proximitatis amor.</l> 
+<l>Haec legis praecepta decem, nisi fallar, habere</l>
+<l rend="indent">Ex patrum veterum traditione potes.</l> 
+<l>Haec aliis facias, quae scis tibi commoda, nulli</l>
+<l rend="indent">Fac, quae facta tibi perniciosa times.</l> 
+<l>
+<pb ed="PL" n="945C"/>Tres reor ancillas operis congressio quarum</l>
+<l rend="indent">Quodlibet in fructum fructificare facit.</l> 
+<l>Tertia, si desit, aut commoditate carebit,</l>
+<l rend="indent">Aut semiplenum destituetur opus</l>
+<l>Quidquid agant homines, prior est ancilla voluntas</l>
+<l rend="indent">Propositi, facti praevia, mentis iter.</l> 
+<l>Haec inter socias prior est operique sororum</l>
+<l rend="indent">Primum praefigit officiosa gradum.</l> 
+<l>Inde secunda subit consulta licentia, quidquid</l>
+<l rend="indent">Expediat licito conciliare studet:</l>
+<l>Tertia propositi consummatura facultas</l>
+<l rend="indent">Supremam satagit conciliare manum.</l> 
+<l>Haec tria, quidquid agas, cole, concurrentibus istis</l>
+<l rend="indent">Quodlibet humanum fructificabit opus.</l> 
+<l>Effuge tres hostes animae, versutia quorum</l>
+<l rend="indent">
+<pb ed="PL" n="945D"/>Perversis triplici perditione nocet.</l> 
+<l>Tres hostes hominis: daemon, caro, mundus acerbant</l>
+<l rend="indent">Insidiis fructus spiritualis obit,</l>
+<l>Est caro defectus ancilla, sophisticus hostis</l>
+<l rend="indent">Mundus, apostatica daemonis ira riget.</l> 
+<l>Mundus spondet opes, regnat connata voluptas</l>
+<l rend="indent">
+<pb ed="PL" n="946A"/>Carne, superstitio daemonis arma gerit.</l> 
+<l>Mundus avaritia tentat, caro saevit hiatu,</l>
+<l rend="indent">Luxuriae latram daemonis ira premit,</l>
+<l>Proditor est animae daemon, seducit ocellos</l>
+<l rend="indent">Mundus, adulatur renibus aegra caro.</l> 
+<l>Mundi sperne rotam, caro contineat, cole toto</l>
+<l rend="indent">Corde Deum; tria sunt tela, medela triplex:</l>
+<l>Carnem frange, juvat; carni blandire, minatur;</l>
+<l rend="indent">Hanc afflige, favet; huic famulare, necat.</l> 
+<l>Sunt famulae carnis tres: lubrica lingua, soluti</l>
+<l rend="indent">Renes, ingluvies ambitiosa gulae.</l> 
+<l>Renes vana petunt, gula devorat, ebria lingua</l>
+<l rend="indent">Palpitat et currit liberiore rota.</l> 
+<l>Est duplex hominis motus: caro, spiritus, alter</l>
+<l rend="indent">Alterius pretium depretiare studet.</l> 
+<l>
+<pb ed="PL" n="946B"/>Spiritus est sponsus, caro sponsa, domesticus hostis,</l>
+<l rend="indent">Sponsum sponsa premit proximiore dolo:</l>
+<l>Militat adversus animam caro noxia, sponso</l>
+<l rend="indent">Sponsa nocet, sponsae sponsus amicat opem.</l> 
+<l>Haec nocet, iste docet; haec destruit, hic struit, iste</l>
+<l rend="indent">Praemiat; haec cruciat; haec premit, ille gemit.</l> 
+<l>Si rerum jubar inspicias, est spiritus Adam,</l>
+<l rend="indent">Eva caro, sponsi perniciosa comes.</l> 
+<l>Eva nocens Adae pomum praesentat, amicat</l>
+<l rend="indent">Blanditiis, palpat munere, fraude nocet:</l>
+<l>Alludit caro spiritu, blanditur, inescat,</l>
+<l rend="indent">Palpat, adulatur, pollicitisque ligat.</l> 
+<l>Quam caro spiritui dat, delectatio pomum</l>
+<l rend="indent">Esse potest, pomum mordet avara caro.</l> 
+<l>In pomo tria sunt: odor et sapor et color, imo</l>
+<l rend="indent">
+<pb ed="PL" n="946C"/>His tribus allicitur ambitiosa caro.</l> 
+<l>Laudis odor, tactus sapor, et color oris</l>
+<l rend="indent">Sunt in carne, quibus illaqueatur homo.</l> 
+<l>A morsu vetito mors dicitur, omnia mordens,</l>
+<l rend="indent">Nominis exponens significata sui.</l> 
+<l>Pone merumque et talos, caro clamitat, audit</l>
+<l rend="indent">Et dolet offendi spiritualis honor.</l> 
+<l>Spiritus exclamat: crucifige ream, crucifige</l>
+<l rend="indent">Carnem, templa Dei destruit aegra caro.</l> 
+<l>Spiritus expugnat carnem, ne sponsa maritum</l>
+<l rend="indent">Laedat, et infligat collaterale malum.</l> 
+<l>Est carni cognata Venus, jactantia, fastus,</l>
+<l rend="indent">Ambitio, livor, crapula, rixa, dolus.</l> 
+<l>
+<pb ed="PL" n="946D"/>Ventre saginato Veneris suspirat ad usum</l>
+<l rend="indent">Carnis amica caro, carnea membra petens.</l> 
+<l>Victus sobrietas dat grata remedia luxus</l>
+<l rend="indent">Et veneris: paucis utere, luxus obit</l>
+<l>Spiritus excludit vitium carnale, propinat</l>
+<l rend="indent">Vitam spiritui mortificata caro.</l> 
+<l>Asserit ut Salomon, tria sunt, confusio quorum</l>
+<l rend="indent">Excludit fragiles commodiore domo.</l> 
+<l>
+<pb ed="PL" n="947A"/>Haee tria sunt: Fumus aqua stillans, noxia conjux,</l>
+<l rend="indent">Sub palea granum spirituale latet.</l> 
+<l>Est aqua consuetum scelus, ignorantia fumus.</l> 
+<l rend="indent">Conjux esse potest nata nocere caro.</l> 
+<l>Nate, precor, dissuesce malis, cole dogmata, carnem</l>
+<l rend="indent">Refrena, tria sunt tela, medere tribus.</l> 
+<l>Septem sterne Deo quae sunt odiosa, supremum.</l> 
+<l rend="indent">Detestatur, habes ex Salomone fidem,</l>
+<l>Scilicet haec: Oculi sublimes, lingua dolosa;</l>
+<l rend="indent">Sanguinis innocui caede cruenta manus;</l>
+<l>Additur his modis meditatio pessima; proni</l>
+<l rend="indent">Ad mala discursu liberiore pedes:</l>
+<l>Testis falsidicus, quam detestabile, constat</l>
+<l rend="indent">
+<pb ed="PL" n="947B"/>Esse Deo, fratrum schismata saeva ferens.</l> 
+<l>Non in carne tibi fiducia, carnem</l>
+<l rend="indent">Comprime, ne reprimat te vitiosa caro.</l> 
+<l>Si quis materiam perpendit originis hujus</l>
+<l rend="indent">Unde supercilium tollitur, unde tumor?</l> 
+<l>Est caro vas luteum, vas lamentabile, fenum</l>
+<l rend="indent">Aridolum, fragilis glebula, saccus olens.</l> 
+<l>Carnis vita labor, carnis conceptio tabes,</l>
+<l rend="indent">Menstrua putredo finis, origo lutum.</l> 
+<l>Sperma prius, modo saccus olens, post vermibus esca</l>
+<l rend="indent">In <choice><sic>tuniba</sic><corr>tumba</corr></choice>, quamquam dote superbit homo.</l> 
+<l>Es sapiens, marcet sapientia, morte redundans</l>
+<l rend="indent">Divitiis lapsu mobiliore fluunt.</l> 
+<l>Es probus, exspirat probitas; es honestus, honestas</l>
+<l rend="indent">
+<pb ed="PL" n="947C"/>Labitur; es fortis, fortia morte jacent.</l> 
+<l>Regreditur cinis in cinerem, resolutio carnis</l>
+<l rend="indent">Monstrat principii materiale, lutum.</l> 
+<l>Hostes ne timeas, tua circumcidere debes</l>
+<l rend="indent">Membra Deo, quod obest, emaculare stude</l>
+<l>Ne vacuum videas, oculos averte, fenestris</l>
+<l rend="indent">Ne patulis mortis ingrediatur hiems.</l> 
+<l>A labiis expelle dolum, meditatio cordis</l>
+<l rend="indent">Aspectu vigilet, judicis oret opem.</l> 
+<l>A lapsu diverte pedem, vaga lumina flecte</l>
+<l rend="indent">Ad lacrymas, animam ne moriatur, ama.</l> 
+<l>Vas figulum laudare stude, mens concolor ori</l>
+<l rend="indent">Consonet ut laudem confiteatur opus.</l> 
+<l>Se laudi conformet, nisi verba marites</l>
+<l rend="indent">
+<pb ed="PL" n="947D"/>Verbis, verba nocent frivola, fructus obit.</l> 
+<l>Turtur ad cellas rostrum deflectit in actum,</l>
+<l rend="indent">Sermones sapiens fructificare facit.</l> 
+<l>Est laus sacra Dei, via vitae, coelica vita</l>
+<l rend="indent">Laudatoris honor, plasmatis hostis onus.</l> 
+<l>
+<pb ed="PL" n="948A"/>Laus divina juvat, labiorum sit labor hospes,</l>
+<l rend="indent">In reliquis studeas magnificare Deum,</l>
+<l>Lubrica fortunae, non te premat alea, vivas</l>
+<l rend="indent">Major in adversis, prosperitate minor.</l> 
+<l>Quanto major eris malis descendere, vivas</l>
+<l rend="indent">In magno minimus, in dominante cliens.</l> 
+<l>Ut tua sis pronus, ad proxima commoda supplex</l>
+<l rend="indent">Alterius plausu, plaude, dolore dole.</l> 
+<l>Sperne malos, cole prudentes, compesce rebelles</l>
+<l rend="indent">Da miseris, sontes respice, parce reis.</l> 
+<l>Quidquid agas, vitio nunquam mergatur honestas.</l> 
+<l rend="indent">Fama lucro, rebus perficiatur honor.</l> 
+<l>Sit tibi juris amor, timor . . ., pudor almus</l>
+<l rend="indent">
+<pb ed="PL" n="948B"/>Criminis innocuae simplicitatis honor.</l> 
+<l>Sit tibi lex requies Domini, caro victima, mundus</l>
+<l rend="indent">Exsilium, coelum patria, vita Deus.</l> 
+<l>Sic bonus et redolens famae dulcedine, morum</l>
+<l rend="indent">Lampade vita dolet, moribus orba mori.</l> 
+<l>Sis pius obsequio, facundus dogmate, suavis</l>
+<l rend="indent">Alloquio, stabilis mente, favore placens.</l> 
+<l>Pax iram reprimat, fastum patientia, luxum</l>
+<l rend="indent">Sobrietas, odium gratia, probra decus.</l> 
+<l>Si quaeratur honor, onus intricatur honori</l>
+<l rend="indent">Quaeris opes, ad opus, fructificare petunt.</l> 
+<l>Si quaerantur opes tribuas, ut oportet, egeno,</l>
+<l rend="indent">Dives opum, fer opem; sic operantur opes.</l> 
+<l>
+<pb ed="PL" n="948C"/>Si delectat honor onus adjacet exigit esse</l>
+<l rend="indent">Fructus honos oneris, fructus honoris onus.</l> 
+<l>Si quaeratur honor, ut onus restringat honoris</l>
+<l rend="indent">Delicias, oneri compatiatur honor.</l> 
+<l>Nubat honos oneri, nec onus blasphemet honoris</l>
+<l rend="indent">Praesidium, nec honor, diffiteatur onus.</l> 
+<l>Quaeris opes, inopi fer opem; venaris honorem,</l>
+<l rend="indent">Si quaeratur honor, ne fugiatur onus.</l> 
+<l>Te non excruciat census, sitis ebria, cujus</l>
+<l rend="indent">Pullulat ex gustu multiplicata fames,</l>
+<l>In cupidis sitit ebrietas, praesentia desunt,</l>
+<l rend="indent">Quaerit habens, inhiat copia, plenus eget.</l> 
+<l>Heu quid pro croceis affectas stercora morum?</l> 
+<l rend="indent">
+<pb ed="PL" n="948D"/>Heu quid opes opibus cumulas, quid propria quaeris?</l> 
+<l rend="indent">Cum se nemo queat appropriare sibi:</l>
+<l>Nil possessor habet, quia quisquis habetur, habere</l>
+<l rend="indent">
+<pb ed="PL" n="949A"/>Nulla potest, se non possidet, ergo nihil</l>
+<l>Servit habens habitis; nec habet, sed habetur; avarum</l>
+<l rend="indent">Census habet; domino praedominantur opes.</l> 
+<l>Jure poli, non jure fori communia constant</l>
+<l rend="indent">Omnia, libertas unica parque status.</l> 
+<l>Jure poli proprium nihil est, a jure forensi</l>
+<l rend="indent">Improbus emergit proprietatis amor.</l> 
+<l>Ambitione parantur opes, communio prima</l>
+<l rend="indent">Exspirat, paritas dispariata fugit.</l> 
+<l>Cum nequeas tuus esse, tuum nihil est, suus esse</l>
+<l rend="indent">Nemo potest: ergo nihil reor esse suum.</l> 
+<l>Rebus ab humanis excludit propria, claudens</l>
+<l rend="indent">Omnia pugillo primipotentis honor.</l> 
+<l>O felix, sed felici felicior omni</l>
+<l rend="indent">
+<pb ed="PL" n="949B"/>Quem sibi Primipotens destinat esse suum!</l> 
+<l>O felix quem summus habet possessor, haberi</l>
+<l rend="indent">Sic poterit . . . proprietatis opes.</l> 
+<l>Rursus nil homini proprium permittit habere,</l>
+<l rend="indent">Mortis hiems vitam terminat, aera rapit.</l> 
+<l>Mortis ad occursum cessat possessio, transit</l>
+<l rend="indent">Ad dominos, et habens, et quod habetur, abest.</l> 
+<l>Servus avaritiae sibi non dominatur, abutens</l>
+<l rend="indent">Arbitrio proprio, proprietate caret.</l> 
+<l>Sic tua de propriant proprium, divina potestas</l>
+<l rend="indent">Claudens cuncta, jugum mortis amara lues.</l> 
+<l>Cum proprium nihil esse scias, et danda facultas</l>
+<l rend="indent">Quemque retenta nocent, particulata juvant.</l> 
+<l>Dispensa quod habes, ut consulit usus, ad usum,</l>
+<l rend="indent">Non ad avaritiae pabula confer opem.</l> 
+<l>
+<pb ed="PL" n="949C"/>Da nudis, da pauperibus; te pinguibus uti</l>
+<l rend="indent">Non decet, in membris esuriente Deo.</l> 
+<l>Quatuor haec cognata datis sunt, causa, voluntas</l>
+<l rend="indent">Dantis; cui dederis, materiesque dati.</l> 
+<l>Cui dederis, sit egens; te cognoscente, voluntas</l>
+<l rend="indent">Gratia, materies propria, causa Deus.</l> 
+<l>Affectus parit affectum, non aspice quantum,</l>
+<l rend="indent">Sed fuit ex quanta sedulitate datum.</l> 
+<l>Non tibi quid dabitur, sed cur, intellige: solum</l>
+<l rend="indent">Sola voluntatis forma monetat opus</l>
+<l>Obsequio refovetur amor, quia verus amicus</l>
+<l rend="indent">Dantis in effectum, non datione patet.</l> 
+<l>Nonnunquam fuge, quod dabitur, susceptio doni</l>
+<l rend="indent">
+<pb ed="PL" n="949D"/>Arbitrii vendit liberioris opes.</l> 
+<l>Saepe repulsa juvat, nocet impetrare, repulsa</l>
+<l rend="indent">Liberat arbitrium, munera sumpta ligant.</l> 
+<l>Venditur arbitrium, dum vivitur ex alieno</l>
+<l rend="indent">Sumptu; pane tuo vescere, tutus eris.</l> 
+<l>
+<pb ed="PL" n="950A"/>Si locus est, quando datum, non respue, quippe</l>
+<l rend="indent">Si fugis oblatum, retribuisse negas.</l> 
+<l>Donis dona dator, qui poscit, adulterat, instat,</l>
+<l rend="indent">Foeneris aut speciem venditionis habet.</l> 
+<l>Da cito, da gratum gratis ne gratia fiat</l>
+<l rend="indent">Venalis; grato munere gratus eris.</l> 
+<l>Denigrat dantis mora meritum: sed data raptim</l>
+<l rend="indent">Munera plus laudis, plusque favoris habent.</l> 
+<l>Gratius est jamjamque datum, meritique noverca</l>
+<l rend="indent">Esse solet dantis desidiosa manus.</l> 
+<l>Sic des pro modulo census, ne prodiga dandi</l>
+<l rend="indent">Virtus in vitium collaterale ruat.</l> 
+<l>Largus eris dans digna dari, dans digna teneri:</l>
+<l rend="indent">Prodigus ut capias grata, nociva cave.</l> 
+<l>Parcus eris, retinens quae censes digna teneri</l>
+<l rend="indent">
+<pb ed="PL" n="950B"/>Usus; avarus eris, distribuenda tenens.</l> 
+<l>Prodigus excedit mensuram; largus honori</l>
+<l rend="indent">Servit; fructificat parcus, avarus eget.</l> 
+<l>Sit tua larga manus, non prodiga; parcus, avarus</l>
+<l rend="indent">Esse cave; spreto cortice grana metes.</l> 
+<l>Pauperiem consulta regat prudentia pauper</l>
+<l rend="indent">Succinta studeas sobrietate fovi:</l>
+<l>Pauper delicias fuge, pauperis exigit esse</l>
+<l rend="indent">Simplicitas humilis ingeniosa comes.</l> 
+<l>Consule quid moneat rugosa crumena, monetae</l>
+<l rend="indent">Nescia, jejunis faucibus aera petens.</l> 
+<l>Haec tria displiceant: lasciva senecta, coacta</l>
+<l rend="indent">Latria, pauperies deliciosa petens.</l> 
+<l>Paupertatis onus honor est patientibus; imo</l>
+<l rend="indent">
+<pb ed="PL" n="950C"/>Semina virtutum commodiora facit.</l> 
+<l>Non defectus opum, sed desperatio confert</l>
+<l rend="indent">Pauperiem mentis deficiente statu.</l> 
+<l>Non rerum cumulus sed sufficientia mentis</l>
+<l rend="indent">Ditat; sufficiant paucula, dives eris.</l> 
+<l>Da Domino grates in paupertate, grabato</l>
+<l rend="indent">Si jaceas celebra sospite mente Deum.</l> 
+<l>Spe lucri Dominum noli rogitare, videtur</l>
+<l rend="indent">Gratia venalis emolumenta petens.</l> 
+<l>Ut nos pro nobis amat, amplexatur, amari</l>
+<l rend="indent">Se per se Dominus vult, non amore lucri.</l> 
+<l>Da Domino grates jucundo tempore, lauda</l>
+<l rend="indent">Turbine fortunae flebiliore Deum.</l> 
+<l>Laus meritum damnat, dilata noverca favoris</l>
+<l rend="indent">
+<pb ed="PL" n="950D"/>Est mora; tolle moram, nec moriatur amor</l>
+<l>Si bona cepisti, Domino praestante, malorum</l>
+<l rend="indent">Articulo noli insimulare Deum.</l> 
+<l>Fac ut amoris, ama quos fructus amoris amicos</l>
+<l rend="indent">Praedicat, et bravio dignus amoris amor.</l> 
+<l>
+<pb ed="PL" n="951A"/>Fructus amicitiae redimit dispendia vitae</l>
+<l rend="indent">Flebilis, exsilium gratius esse facit.</l> 
+<l>Est sine melle favus, sine messe seges, sine fructu</l>
+<l rend="indent">Arbor, amicitiae conjuge vita carens</l>
+<l>Dulcis amicorum vernat congressus, honesti</l>
+<l rend="indent">Nulla superfluitas foederis esse potest:</l>
+<l>Sis placidus placidis, recolentes te cole, justo</l>
+<l rend="indent">Justa relaturo gaudet honore fides.</l> 
+<l>Sunt in amore gradus tres, triplex gratia; fundat</l>
+<l rend="indent">Prima, secunda fovet, tertia firmat opus.</l> 
+<l>Fundat origo, fovet progressio, foedus amico</l>
+<l rend="indent">Obsequio solidat continuata fides.</l> 
+<l>Prima serit foedus, rigat altera, tertia messem</l>
+<l rend="indent">
+<pb ed="PL" n="951B"/>Siccat et horreolo continuare studet.</l> 
+<l>Nutritura triplex tenero tribuatur amori</l>
+<l rend="indent">Te duce, ni foveas semina, messis abit</l>
+<l>Foedus alit morum par gratia, par studiorum</l>
+<l rend="indent">Usus, in obsequiis alterutrata fides.</l> 
+<l>Quinque, precor, famulos rege, quos natura ministros</l>
+<l rend="indent">Usibus humanis officiosa dedit:</l>
+<l>Visus, odoratus, auditus, tactus, amicus</l>
+<l rend="indent">Gustus, ventris opus officiale gerunt.</l> 
+<l>Si quis adulatur sensus, ne crede maligno</l>
+<l rend="indent">Saepe ministerio servus acerbat herum:</l>
+<l>Corporis excubias dum servat visus, abutens</l>
+<l rend="indent">Officio, mentem vulnerat, urget herum.</l> 
+<l>Visus obest, oculus legatus amoris, adulter</l>
+<l rend="indent">
+<pb ed="PL" n="951C"/>Mentis, opes animae depretiare studet.</l> 
+<l>Interius Babylonis opes, redimicula mundi</l>
+<l rend="indent">Nuntiat in mortis damna fenestra patens.</l> 
+<l>Carnem deliciis corrumpit, inebriat, inde</l>
+<l rend="indent">Prodit amarus amor, prodit amara lues,</l>
+<l>Nonnunquam nocet auditus, dum percipit auris</l>
+<l rend="indent">Non credenda, fides impetuosa nocet.</l> 
+<l>Tactus adulatur, fallit, dum vendit amanti</l>
+<l rend="indent">Plana superficies quae scabiosa latent.</l> 
+<l>Gustus edax ventris venator, praedo crumenae</l>
+<l rend="indent">Irato vacuas increpat ore manus.</l> 
+<l>Laedit odoratus minus his sine crimine sensus</l>
+<l rend="indent">Hic sibi collatis fratribus esse potest.</l> 
+<l>Hos famulos cogas tibi deservire, ministri</l>
+<l rend="indent">Imperium domino dedecus esse solet.</l> 
+<l>
+<pb ed="PL" n="951D"/>Sit tibi vita decens, discretio provida, justum</l>
+<l rend="indent">Consilium, stabilis actio, fama nitens.</l> 
+<l>Est famae pretiosa fames; si fama laborat</l>
+<l rend="indent">Vita labat, pretium labitur, alget honor.</l> 
+<l>Gratius est meritum famae, quam fama, potiri</l>
+<l rend="indent">Imperio minus est, quam meruisse decus.</l> 
+<l>
+<pb ed="PL" n="952A"/>Est gravius meritum poenae, quam poena, necari</l>
+<l rend="indent">In cruce, credo minus quam meruisse crucem.</l> 
+<l>Famosos recoles mores infamia mortis</l>
+<l rend="indent">Est species, sepelit fama sepulta decus.</l> 
+<l>Sarcina dedecoris damno praeponderat, omnis</l>
+<l rend="indent">Est gravitas famae perditione minor.</l> 
+<l>Non credit titulis fama, te consule, crede</l>
+<l rend="indent">Menti, vera canit mens, sibi fama favet.</l> 
+<l>Fama citat laudem, laus praemia, praemia mentem,</l>
+<l rend="indent">Mens studium, studium dogmata, dogma decus.</l> 
+<l>Doctrinae praeter pater est usus, doctrina scholaris</l>
+<l rend="indent">Intercisa perit, continuata viget.</l> 
+<l>Pullulat inflores natura labore ministro</l>
+<l rend="indent">Virtutis, requies confirmata nocet.</l> 
+<l>Est animae cultura labor, caro nuda labore</l>
+<l rend="indent">
+<pb ed="PL" n="952B"/>Est sterilis, spinis obsita, messis inops.</l> 
+<l>Ex requie serpit pestis saevissima luxus</l>
+<l rend="indent">Armiger, et famae prodigus, hostis amor.</l> 
+<l>Est amor injustus judex, adversa maritans</l>
+<l rend="indent">Rerum naturas degenerare facit.</l> 
+<l>Consonat antithesis in amore, scientia nescit</l>
+<l rend="indent">Ira jocatur, honor sordet, abundat egens.</l> 
+<l>Probra probant, reprobat laus, desperatio sperat,</l>
+<l rend="indent">Spes metuit, prosunt noxia, lucra nocent.</l> 
+<l>Anxietas in amore sapit, dulcescit amarum,</l>
+<l rend="indent">Vernat hiems, sudant frigora, morbus alit.</l> 
+<l>Ne noceat, carnem compesce labore; labora,</l>
+<l rend="indent">Languescit vitium; nil age, morbus adest</l>
+<l>Nostrorum sectare patrum vestigia, patres</l>
+<l rend="indent">Quae coluere cole, quae docuere doce.</l> 
+<l>
+<pb ed="PL" n="952C"/>Sunt assistrices doctrinae quatuor, harum</l>
+<l rend="indent">Conjugio studium fructificare solet.</l> 
+<l>Prima perit natura, quod ingenium fovet, auget.</l> 
+<l rend="indent">Vis exercitii, perficit usus opus.</l> 
+<l>Est incultus ager, sed fertilis, artis egenum</l>
+<l rend="indent">Ingenium, studii sedulitate carens.</l> 
+<l>Est sterilis, sed cultus ager, studii labor expers</l>
+<l rend="indent">Ingenii, jungas haec duo, messis adest.</l> 
+<l>Consule doctores legis, discede malorum</l>
+<l rend="indent">A conventiculis, concomitare bonos.</l> 
+<l>Ut de melle favum, nectar de nectare, rivum</l>
+<l rend="indent">De fluvio, radium de radiante metes.</l> 
+<l>Ut granum de messe tibi, de fonte salubri</l>
+<l rend="indent">Pocula, de docta dogmate mente leges.</l> 
+<l>Plaude bonis, fuge pravorum consortia, labem</l>
+<l rend="indent">
+<pb ed="PL" n="952D"/>De pice tractata contrahit aegra manus.</l> 
+<l>Ut Domino placeas, noli peccare, relega</l>
+<l rend="indent">Peccatum, veniam posce, beatus eris.</l> 
+<l>Da miseris, potum sitienti funde, molestum</l>
+<l rend="indent">Laetifica, parcus semine, pauca metes.</l> 
+<l>Est ancilla Dei simplex elemosyna mortis</l>
+<l rend="indent">
+<pb ed="PL" n="953A"/>Antidotum, veniae porta, salutis iter.</l> 
+<l>Disputat adversus dantis peccata, perorat</l>
+<l rend="indent">Actori, redimit probra, precatur opem</l>
+<l>Peccatum mors est animae, mors debita poena</l>
+<l rend="indent">Peccati, sana vulnera, morbus abest,</l>
+<l>Cordis amor manibus praeponderat, hostia grata</l>
+<l rend="indent">Est humilis Domino spiritus, ara placens.</l> 
+<l>Da, quod amas, si quid deposcit amicus, amarum</l>
+<l rend="indent">Munus ni dederis, nulla petita feres.</l> 
+<l>Est, dare, laetitiae vox, verbum nobile, verbum</l>
+<l rend="indent">Mellifluum, dantis gloria, dantis honor.</l> 
+<l>Est, rogo, vox miseri, vox importuna, pudoris</l>
+<l rend="indent">Prodiga, moeroris plena, favoris egens</l>
+<l>Debita solve, precor, largire rogata roganti,</l>
+<l rend="indent">Si poteris, superat munera mentis honor.</l> 
+<l>
+<pb ed="PL" n="953B"/>Da, dabitur; dimitte, tibi dimittet opimus</l>
+<l rend="indent">Judex, consimili semina lance metes.</l> 
+<l>Sparge dapes, operi nudos, caput accipe membris</l>
+<l rend="indent">Hospitibus, sepeli corpora, vive Deo.</l> 
+<l>Sperne malignantes, sapientes consule, pravos</l>
+<l rend="indent">Non reprobes, nec te magnificare velis.</l> 
+<l>Solve laboranti lucra, mercenarius omnis</l>
+<l rend="indent">Debet promerita conditione frui.</l> 
+<l>Solam solus ama sponsam, solam cole, soli</l>
+<l rend="indent">Huic sociae solum te sociare velis.</l> 
+<l>Non caput impinguet oleum peccantis et aures</l>
+<l rend="indent">Si quis adulator lactat, omitte fidem:</l>
+<l>Si quis quem reprobat, discernere te decet, utrum</l>
+<l rend="indent">Hostis, an invidus, an ambitiosus adest.</l> 
+<l>Ambitio, livor, odium, tria sunt mala, quorum</l>
+<l rend="indent">
+<pb ed="PL" n="953C"/>Fautores facili credulitate nocent.</l> 
+<l>Hostis si reprobet hostem, ne crede, furorem</l>
+<l rend="indent">Exercere suum, te mediante, cupit.</l> 
+<l>Invidus ut noceat aliis studet; aut sibi soli,</l>
+<l rend="indent">Aut prodesse suis ambitiosus amat.</l> 
+<l>Sic famuli merces perit exspectata, potentes</l>
+<l rend="indent">In famulos armat perpetuosa fides.</l> 
+<l>Solve libens mortem, ne desperatio vitae,</l>
+<l rend="indent">Prodiga te merita proditione premat.</l> 
+<l>Mors properat, fuga nulla patet, mortale tributum</l>
+<l rend="indent">Solvere naturae lege tenetur homo.</l> 
+<l>Suscipe judicium Domini, prece simplice, rebus</l>
+<l rend="indent">Dispersis, humili corde, timore, fide.</l> 
+<l>Quis fugiat patriam miser exsul? patria coelum,</l>
+<l rend="indent">
+<pb ed="PL" n="953D"/>Exsilium mundus; hic mare, portus ibi.</l> 
+<l>Ex hac valle gravis cursus, via lubrica, jugis</l>
+<l rend="indent">Anxietas, tempus mobile, vita brevis.</l> 
+<l>
+<pb ed="PL" n="954A"/>Mors parcit reprobis, deflorat florida, quippe</l>
+<l rend="indent">Ventis erigitur spina, roseta jacet.</l> 
+<l> Matris honore frui studeas, matrem cole, prolem</l>
+<l rend="indent">Expedit in matris fructificare decus.</l> 
+<l>Post patris exsequias, defuncta matre, paterno</l>
+<l rend="indent">Maternum tumulum continuare stude.</l> 
+<l>Expedit ut quos una fides, quos unit amoris</l>
+<l rend="indent">Integritas, tumulus dispariare negat.</l> 
+<l>Esto pacificus, fuge jurgia, vincula pacis</l>
+<l rend="indent">Coelica sunt animae pabula, corpus alunt.</l> 
+<l>Plausus alit gentes, gens gaudia, gaudia pacem,</l>
+<l rend="indent">Pax requiem, requies semina, semen . . ..</l> 
+<l>Heu! vitam gerimus inopem, timeatur amica</l>
+<l rend="indent">Mente Deus, cumulus prosperitatis adest.</l> 
+<l>
+<pb ed="PL" n="954B"/>Argenti consanguineo bis quinque Gabelo.</l> 
+<l rend="indent">Fili, chirographo teste, talenta dedi.</l> 
+<l>Mansitat urbe Rages Medorum, vade, reposce</l>
+<l rend="indent">Debita; chirographum redde, petita feres.</l> 
+<l>His accede patris monitis te credere patris</l>
+<l rend="indent">Consiliis, pietas intemerata jubet.</l> 
+<l>Vive, vale; valeas cum veneris ante tribunal</l>
+<l rend="indent">Judicis in patria gaudia patris habe.</l> </div>
+<div type="textpart" n="5">
+          <head>CAPUT V.</head>
+<l>Sic genitor, cui progenies devota favorem</l>
+<l rend="indent">Exhibet, assensum commodat, ista refert:</l>
+<l>Pro modulo, pater, aetatis, parere paratus</l>
+<l rend="indent">Sum tibi; quod suades approbo, jussa sequor.</l> 
+<l>Si nescis, ignoro vias, ignoro Gabelum,</l>
+<l rend="indent">Vix dabit ignoto quas tibi servat opes.</l> 
+<l>
+<pb ed="PL" n="954C"/>Cui genitor: Noli certis dubitare, recedat</l>
+<l rend="indent">Pessimus in dubia sorte propheta timor.</l> 
+<l>Ne timeas, solvet tibi depositarius omne</l>
+<l rend="indent">Depositum, reddet debita, tutus abi.</l> 
+<l>Viso chirographo reddet quaesita, viarum</l>
+<l rend="indent">Ne seducaris schismate quaere ducem.</l> 
+<l>Jussus abit, juvenem videt, oblatum sibi formae</l>
+<l rend="indent">Dotibus insignem; laetificatus ait:</l>
+<l>Cujus es, o juvenis? Raphael sic: Israelita</l>
+<l rend="indent">Sum. Puer huic: Rages notificabis iter?</l> 
+<l>Huic Raphael: Via nota mihi patet, aede Gabeli</l>
+<l rend="indent">Mansi; si placeat ire, redire, veni.</l> 
+<l>Nosco viam, Rages urbs est, sita monte vocato</l>
+<l rend="indent">Abathanus; novi quo properare paras.</l> 
+<l>
+<pb ed="PL" n="954D"/>Quem videt, ignorat puer, ignorat Raphaelem</l>
+<l rend="indent">Esse suae comitem, quem rogat, esse viae.</l> 
+<l>Angelus angelicas dotes occultat, obumbrat</l>
+<l rend="indent">
+<pb ed="PL" n="955A"/>Effigies hominis spirituale jubar.</l> 
+<l>Quem natura levat pietas inclinat, honesti</l>
+<l rend="indent">Forma ministerii pensat honoris opes.</l> 
+<l>Sic radium nubes obnubilat, umbra lucernam,</l>
+<l rend="indent">Sic latet angelicae nobilitatis apex.</l> 
+<l>Sic praeceptoris non immemor angelus, esse</l>
+<l rend="indent">Vult minor obsequio, conditione prior.</l> 
+<l>Ad patrem maturat iter puer, omnia narrat</l>
+<l rend="indent">Visa, jubet juvenem laetus adesse pater.</l> 
+<l>Procinctus Raphael venit, intrat tecta, salutat</l>
+<l rend="indent">Patrem progrediens exiguosque lares,</l>
+<l>Dicens: Sit Dominus vobiscum, verba salutis.</l> 
+<l rend="indent">Obstupet anxietas obtenebrosa senis.</l> 
+<l>Caecatus tenebris languens, squalore grabati,</l>
+<l rend="indent">Sordidulus nescit, pullulat unde salus.</l> 
+<l>
+<pb ed="PL" n="955B"/>Anxius et rogitans mortis compendia, vitae</l>
+<l rend="indent">Flebilis, horrescit dona salutis opem.</l> 
+<l>Sic queritur: Fluit unde salus misero mihi, cujus</l>
+<l rend="indent">Poena quies, mors est vivere, vita mori.</l> 
+<l>Heu! mors pigra venit, nec pervenit, est mihi vita</l>
+<l rend="indent">Mors melior; tenebris lugeo, posco mori.</l> 
+<l>Huic Raphael: Spera Domini suffragia, spera</l>
+<l rend="indent">In Domino, Dominum dilige, sanus eris.</l> 
+<l>Est pietas praegrata Dei praedulce flagellum</l>
+<l rend="indent">Virga docens, vulnus utile, suave jugum.</l> 
+<l>Verbera sunt patris, velut verbera grata, medetur</l>
+<l rend="indent">Vulnere, vulneribus mulcet amore, domat,</l>
+<l>Elimat, recolit, figulus sua vasa, flagellat</l>
+<l rend="indent">
+<pb ed="PL" n="955C"/>Quas recipit, medico vulnere, pastor oves.</l> 
+<l>Tunc senior: juvenis bone, dic mihi, quae sit origo</l>
+<l rend="indent">Sanguinis, unde genus contrahis, ede, praecor.</l> 
+<l>Cui Raphael: Quaeris tibi, mercenarius an sit,</l>
+<l rend="indent">An satis est ejus notificare genus;</l>
+<l>Vis audire? vocor Azarias, Ananiae</l>
+<l rend="indent">Filius, haec animo sollicitudo cadat.</l> 
+<l>Exaltare suas dotes negat angelus, imo</l>
+<l rend="indent">Providus hac sepelit calliditate genus.</l> 
+<l>Tunc supplex senior: Non irasceris amice,</l>
+<l rend="indent">Quod volui generis conditione frui.</l> 
+<l>Si placeat Rages natum perducere, praesta</l>
+<l rend="indent">Consilium, puero consule, confer opem.</l> 
+<l>Ne dubita dabitur merces condigna, laboris</l>
+<l rend="indent">Antidotum, re, me restituente, feres,</l>
+<l>
+<pb ed="PL" n="955D"/>Ad Medos puerum ducas, exoro, reducas,</l>
+<l rend="indent">Plus peto; plus reditus quam via prima placet.</l> 
+<l>Sic Raphael: Quod poscis, adest, me praeside, fretus,</l>
+<l rend="indent">Me duce, tutus erit, me comitante tutus.</l> 
+<l>Flet genitor prolis digressu, praeside tanto</l>
+<l rend="indent">
+<pb ed="PL" n="956A"/>Gaudet, spes reditus gaudia praeesse facit.</l> 
+<l>Progenies, pater, alterutrant suspiria, proles</l>
+<l rend="indent">Patris amore gemit, prolis amore pater.</l> 
+<l>Praeparat ergo viae condigna viatica patris</l>
+<l rend="indent">Cura, Deo grates multiplicare studet.</l> 
+<l>Digressus, Ave, geminat puer, oscula nato</l>
+<l rend="indent">Ingeminat gemitu flebiliore pater.</l> 
+<l>In lacrymis animam dispensat moesta senectus</l>
+<l rend="indent">Patris, quippe pater degenerare negat.</l> 
+<l>Clamat: Erit Dominus vobiscum, vos comitetur</l>
+<l rend="indent">Angelus, et vigili sedulitate regat.</l> 
+<l>Dant pater et mater lamenta, salutat utrumque</l>
+<l rend="indent">Filius; hinc abeunt, aggrediatur iter.</l> 
+<l>Hanna parens ruit in lacrymas; lamenta, querelas</l>
+<l rend="indent">
+<pb ed="PL" n="956B"/>Ingeminat, matrem dissimulare nequit.</l> 
+<l>Qui praesens placuit, absens exasperat, instat</l>
+<l rend="indent">Quo praesente fuit plausus, eunte dolor.</l> 
+<l>Matrem matris amor redolet, cum conjuge tristis</l>
+<l rend="indent">Litigat, ut pietas officiosa jubet.</l> 
+<l>Heu nunquam fuerat quaesita pecunia, cujus</l>
+<l rend="indent">Causa prole pater orbus es, orba queror</l>
+<l>Cur abiit mea tota salus, mea cura, senectae</l>
+<l rend="indent">Praesidium, matris gaudia, matris honor.</l> 
+<l>Quod nobis aberat, redimebat gratia prolis</l>
+<l rend="indent">Pauperiem fugit hoc effugiente salus.</l> 
+<l>Praesens delicias cumulabat filius, omnis</l>
+<l rend="indent">Anxietas, viso prolis honore sapit.</l> 
+<l>Sic genitrix; genitor lacrymas castigat, amicat</l>
+<l rend="indent">
+<pb ed="PL" n="956C"/>Blanditiis, gemitus luxuriare vetat.</l> 
+<l>Ne timeas, desiste queri, reor, angelus alti</l>
+<l rend="indent">Consilii, pueri concomitatur iter.</l> 
+<l>Ducet et adducet Deus hunc, sospes remeabit</l>
+<l rend="indent">Natus, et incolumis prosperiore gradu.</l> 
+<l>Cessat ad hanc vocem matris querimonia, fletus</l>
+<l rend="indent">Castigat, lacrymas terminat, ora premit.</l> </div>
+<div type="textpart" n="6">
+          <head>CAPUT VI.</head>
+<l>Procedunt comites puer, angelus; hoc duce felix</l>
+<l rend="indent">Hoc socio, puero dux, Raphaele puer.</l> 
+<l>Se tanto ductore puer Raphaele ministro,</l>
+<l rend="indent">Se Domino nescit sedulitate regi.</l> 
+<l>Pascit uterque viam verbis, collega fidelis</l>
+<l rend="indent">Et custos, satagit praevius ire comes.</l> 
+<l>Ambos prima dies prope Tigrin ducit, in amnem</l>
+<l rend="indent">
+<pb ed="PL" n="956D"/>Tobias properat mundificare pedes.</l> 
+<l>Piscis adest, pedibus immersis et instat, hiatum</l>
+<l rend="indent">Ampliat, ut patulo devorat ore pedem</l>
+<l>Clamitat: Me piscis, heu! devorat; extrahe, suadet</l>
+<l rend="indent">Angelus, extracto pisce medela patet.</l> 
+<l>
+<pb ed="PL" n="957A"/>Extrahit angelicis monitis, exenterat, inde</l>
+<l rend="indent">Intestina rapit sedulitate ducis.</l> 
+<l>Eligit, explorat fel, cor, jecur, haec tria sumi</l>
+<l rend="indent">Providus insinuat angelus, ille favet.</l> 
+<l>Quod piscis superest delibutum sale, vitae</l>
+<l rend="indent">Sufficit, usque Rages perficiatur iter.</l> 
+<l>Luce sequente die redimunt fastidia verbis</l>
+<l rend="indent">Alternis, rogat hic a Raphaele puer:</l>
+<l>Dic, Azaria frater, nobis de pisce reponi</l>
+<l rend="indent">Quae suades, aliquid utilitatis habent?</l> 
+<l>Angelus huic: Non vana rogas sed seria, jussi</l>
+<l rend="indent">Servari tria, quae commodiora scio.</l> 
+<l>Particulam cordis adhibe carbonibus, omne</l>
+<l rend="indent">Daemonium, fumo subveniente, fugit.</l> 
+<l>Fel prodest oculis, fellis medicamine morbus</l>
+<l rend="indent">
+<pb ed="PL" n="957B"/>Omnis abest, oculos obtenebrare potens.</l> 
+<l>Lumina fel sanat, virtus promiscua cordis</l>
+<l rend="indent">Et jecoris, pulso daemone, praestat opem.</l> 
+<l>Inde puer loquitur: Ubi vis maneamus in ista</l>
+<l rend="indent">Nocte; tua refert dicere, jussa sequor.</l> 
+<l>Angelus huic: Raguel prope mansitat aequus honesti</l>
+<l rend="indent">Cultor et affinis proximitate tribus:</l>
+<l>Cui patris servantur opes, huic unica vernat</l>
+<l rend="indent">Nata decens, patris gloria, patris honor.</l> 
+<l>Haec tibi debetur; hanc posce, pater dabit, imo</l>
+<l rend="indent">Hac uxore metes praedia, rura, domos.</l> 
+<l>Tota patris tibi debetur substantia, ducas</l>
+<l rend="indent">Hanc, moneo. Puer his obstupefactus, ait:</l>
+<l>Audivi, sic fama refert, fuit haec data septem</l>
+<l rend="indent">
+<pb ed="PL" n="957C"/>Sponsis, daemonio mortificante jacent.</l> 
+<l>Si patiar similes casus, uterque parenti</l>
+<l rend="indent">Unicus, hos constat, me moriente, mori.</l> 
+<l>Angelus huic: Aderunt tibi grata remedia, gratum</l>
+<l rend="indent">Antidotum, monitis percipe tutus eris.</l> 
+<l>Hos daemon perimit quos delectatio carnis,</l>
+<l rend="indent">Non sobolis, stimulat virginitate frui.</l> 
+<l>Quisquis sicut equus aut mulus gaudet abuti</l>
+<l rend="indent">Conjugio, carnis victus amore perit.</l> 
+<l>Virgine non tacta, tribus ora noctibus, insta</l>
+<l rend="indent">Votis vota, preces accumulare stude.</l> 
+<l>Prima nocte jecur piscis combure, fugabis</l>
+<l rend="indent">Daemonium, jecur hac commoditate juvat.</l> 
+<l>Nocte sequente Deo fundas suffragia, possis</l>
+<l rend="indent">
+<pb ed="PL" n="957D"/>Ut patriarcharum religione frui.</l> 
+<l>Tertia nox fructum dabit, ut benedictus honore</l>
+<l rend="indent">Multiplicis prolis fructificare queas.</l> 
+<l>Has tres excubias cole, ne prurigine carnis</l>
+<l rend="indent">Victus, quam metuis promereare necem.</l> 
+<l>Sic age, fructus adest, divino amore</l>
+<l rend="indent">Sic tua virginitas carne carere caro</l>
+<l>
+<pb ed="PL" n="958A"/>Indulget nox quarta thoro spe prolis habendae,</l>
+<l rend="indent">Non Veneris; monitis crede, medela datur.</l> </div>
+<div type="textpart" n="7">
+          <head>CAPUT VII.</head>
+<l>Angelus haec; puer obsequitur, Raguelis in aedem</l>
+<l rend="indent">Angelicae monitu sedulitatis eunt.</l> 
+<l>Occurrit Raguel, jucunda fronte serenat</l>
+<l rend="indent">Hospitium, faciem purpurat oris honor.</l> 
+<l>Hospitis arridet non hospes gratia, plausus</l>
+<l rend="indent">Hospitis hospitium gratius esse facit.</l> 
+<l>Haeret in aspectu pueri, dijudicat oris</l>
+<l rend="indent">Effigiem, tanta gratuitate stupet.</l> 
+<l>Quod prolis facie, prolem prognosticat, arbor</l>
+<l rend="indent">Fronde patet, legitur prolis in ore pater.</l> 
+<l>Post ait: Hanna soror consobrino Ninivitae</l>
+<l rend="indent">Hic quantum simili consonat ore puer.</l> 
+<l>
+<pb ed="PL" n="958B"/>Post ait hospitibus: Mihi, quaeso, pandite vestra</l>
+<l rend="indent">Quae sit origo, mihi notificate genus.</l> 
+<l>Angelus huic: Nos Neptalia sumus ex Ninivitis</l>
+<l rend="indent">Captivis, voluit nos superesse Deus.</l> 
+<l>Sic Raguel: Nunquid Tobiam gratia vestra</l>
+<l rend="indent">Noverit? Angelus huic: Novimus ambo virum.</l> 
+<l>Urbe, tribu nobis Tobias proximus, iste</l>
+<l rend="indent">Tobiae puer et filius; adde fidem.</l> 
+<l>His sibi narratis, Raguel stupet, oscula laetus</l>
+<l rend="indent">Dat puero teneris fletibus ora rigat.</l> 
+<l>Gaudia testatur verbis: Benedictio, fili,</l>
+<l rend="indent">Sit tibi multa, precor, perpetuumque decus.</l> 
+<l>Ex sacro genitore satus, quem voce fateris</l>
+<l rend="indent">Et facie, simili simplicitate placens.</l> 
+<l>
+<pb ed="PL" n="958C"/>Haec dicente viro, lacrymis exuberat uxor</l>
+<l rend="indent">Anna pro fletu filia sacra madet.</l> 
+<l>Inde domum videre jubet, desudat in usum</l>
+<l rend="indent">Obsequii celebris Anna, puella, pater.</l> 
+<l>Fercula festa parant, aries mactatur, honore</l>
+<l rend="indent">Hospitii, cumulat prandia mentis honor.</l> 
+<l>Cursitat huc illuc Raguel, discumbere laetus</l>
+<l rend="indent">Suadet utrumque; puer inficiatus ait:</l>
+<l>Non epulas sumam vel prandia, donec</l>
+<l rend="indent">Quam peto des natam conditione tori.</l> 
+<l>Miratur Raguel, septem periisse revolvens.</l> 
+<l rend="indent">Ne cadat hic simili perditione timet.</l> 
+<l>Dum dubitat dare, quod petitur, sic angelus: Omnem</l>
+<l rend="indent">Pone metum, dabit his tibi prospera quaeque Deus.</l> 
+<l>
+<pb ed="PL" n="958D"/>Crede, reservatur puero tua filia, sola</l>
+<l rend="indent">Soli debet ei virginitatis apex.</l> 
+<l>Tunc Raguel: Dominus gemitum, lamenta, querelas,</l>
+<l rend="indent">Ut reor, admisit, convaluere preces.</l> 
+<l>Assensit precibus Domini miseratio, septem</l>
+<l rend="indent">Stratis, hunc voluit fructificare Deus,</l>
+<l>
+<pb ed="PL" n="959A"/>Et juxta legem Moysi cognata marito</l>
+<l rend="indent">Tradita cognato prolis abundat ope.</l> 
+<l>Trado lubens dextrae puerili, deinde maritans</l>
+<l rend="indent">Dextram virgineam; flet pater, ista refert:</l>
+<l>Qui Deus est Abraham, Deus Isaac et Jacob, omni</l>
+<l rend="indent">Tempore vos foveat, vos benedicat, amen!</l> 
+<l>Vestrum conjugium confirmet, prole beatos</l>
+<l rend="indent">Vos faciat, solidet foedera, praestet opem.</l> 
+<l>Inde pater calamum deposcit, foedera firmat</l>
+<l rend="indent">Conjugii, scripti testificante nota.</l> 
+<l>Inde vacant epulis, ut sufficientia dictat,</l>
+<l rend="indent">Non gula, non ventris ambitus, imo fames.</l> 
+<l>His factis tenebris, sopito sole, jubente</l>
+<l rend="indent">Patre, maritalem praeparat Anna torum.</l> 
+<l>Inde pius natam pater introducit in usum</l>
+<l rend="indent">
+<pb ed="PL" n="959B"/>Conjugis, ingreditur virgo coacta torum.</l> 
+<l>Virgo timet, lacrymis teneris exuberat, usum</l>
+<l rend="indent">Vomeris ignoti glebula prima timet.</l> 
+<l>Solatur genitor sic: Taedia multa, labores</l>
+<l rend="indent">Multos passa, filia, funde preces.</l> 
+<l>Plausum post lacrymas, mel post absynthia, praestet</l>
+<l rend="indent">Omnipotens, redimit prosperitate crucem,</l>
+<l>Inde pius puerum pater introducit, uterque</l>
+<l rend="indent">Sic cubat, ut manui collaterata manus.</l> 
+<l>Mente pares, par forma beat, par gratia morum,</l>
+<l rend="indent">Consona vota, paris religionis amor,</l>
+<l>Felix conjugium, par copula dum sociantur,</l>
+<l rend="indent">Quorum par pietas, par genus, una fides.</l> 
+<l>Ambo pares, paritas quos comparat oris et aevi,</l>
+<l rend="indent">
+<pb ed="PL" n="959C"/>Mentis comparitas dispariare negat.</l> 
+<l>Nubit casta viro, justo devota, puella,</l>
+<l rend="indent">Conjuge vir dignus, digna puella viro.</l> 
+<l>Quippe dolo purus puer, excessus pueriles</l>
+<l rend="indent">Horret, et in puero scit redolere senem.</l> 
+<l>Praevenit aetatem ratio, praeponderat agro</l>
+<l rend="indent">Messis adulta, minor messe stupescit ager.</l> 
+<l>Exspectare negat torporem temporis, annos</l>
+<l rend="indent">Transgrediens virtus, increpat usque moram.</l> 
+<l>In tenero sapit emeritum, stupet arbore major</l>
+<l rend="indent">Fructus, conqueritur area messe minor.</l> 
+<l>Mira patent, aevi novitas, oblita dierum</l>
+<l rend="indent">Obstupet in puero delituisse senem.</l> 
+<l>Ultra femineum sexum virguncula vernat</l>
+<l rend="indent">Moribus, in fragili pectore rara fides.</l> 
+<l>
+<pb ed="PL" n="959D"/>Esse pudica decens satagit se forma pudori,</l>
+<l rend="indent">Seque pudor formae conciliari studet.</l> 
+<l>Alloquio suavis, verbo succincta, modesta</l>
+<l rend="indent">Vultu, fraude carens, officiosa datis,</l>
+<l>Sobria mente, vago discursu libera, fastus</l>
+<l rend="indent">Nescia, consulta simplicitate praeit.</l> 
+<l>
+<pb ed="PL" n="960A"/>Arma supercilium gerit exclusiva favoris</l>
+<l rend="indent">Illiciti, Veneri forma favere negat.</l> 
+<l>Forma pudicitiae pacem conjurat, et hostis</l>
+<l rend="indent">Quae solet esse, fidem perpetuare studet.</l> 
+<l>Femina justa, potens, pia, casta, pudica, maritat.</l> 
+<l rend="indent">Sic adversa ligat, quae fluitare student.</l> 
+<l>Quantum conjugii praefati forma modernis</l>
+<l rend="indent">Distat conjugiis, quis sine labe torus?</l> 
+<l>Ecclesiae nostrae quantum Synagoga fidelis</l>
+<l rend="indent">Temporis antiqui praeminet? Unde pudor</l>
+<l>Nos pudeat, quod praefuerat Judaea modernae</l>
+<l rend="indent">Ecclesiae; nucleo testa, figura rei.</l> 
+<l>Heu! quantum deserta fides mendicat, et unde</l>
+<l rend="indent">Catholicae cecidit religionis apex.</l> 
+<l>
+<pb ed="PL" n="960B"/>Quae nubit, vel quis nunc uxoratur amore</l>
+<l rend="indent">Prolis, quis Veneris armiger esse negat?</l> </div>
+<div type="textpart" n="8">
+          <head>CAPUT VIII.</head>
+<l>Introducta timet pia virgo, propheta timoris.</l> 
+<l rend="indent">Supplicat in vultu simpliciore rubor.</l> 
+<l>Illibata timet fossorem gleba, timescit</l>
+<l rend="indent">Ad maris accessum virginitatis honor.</l> 
+<l>Angelici monitus Tobias fit memor, inde</l>
+<l rend="indent">Cassiduli profert auxiliare jecur.</l> 
+<l>Servati jecoris partem carbone marito</l>
+<l rend="indent">Urit, odor fumi spargitur, hostis abest,</l>
+<l>Partibus Aegypti summis Raphaele ministro</l>
+<l rend="indent">Daemonis improbitas illaqueata latet.</l> 
+<l>Tobias vocat uxorem, cui talia: Sara</l>
+<l rend="indent">
+<pb ed="PL" n="960C"/>Surge toro, decus est nos vigilare Deo.</l> 
+<l>Expedit ut Domino jungamus nos triduanis</l>
+<l rend="indent">Noctibus, orantes magnificare Deum.</l> 
+<l>Patrissare decet nos, sacra stirpe creati</l>
+<l rend="indent">Debemus meritis aequiparare patres.</l> 
+<l>Post triduum nobis dabitur commissa facultas</l>
+<l rend="indent">Conjugii; virgo surgere jussa, favet.</l> 
+<l>Virgo verecundat, solvensque tributa pudoris</l>
+<l rend="indent">Virginei, roseus supplicat ore rubor.</l> 
+<l>Surgit uterque, preces satagunt effundere, vitae</l>
+<l rend="indent">Incolumis rogitant commodiore frui.</l> 
+<l>Tobias docet exemplo, quod praedicat ore,</l>
+<l rend="indent">Supplicat, ut pietas officiosa jubet:</l>
+<l>Te, Deus omnipotens, benedicant omnia, laudes</l>
+<l rend="indent">Exhibeant ignis, humor, inane, solum.</l> 
+<l>
+<pb ed="PL" n="960D"/>De limo terrae placuit formare parentem</l>
+<l rend="indent">Primum; solus erat posteritatis inops.</l> 
+<l>Huic Evam sociam tua dispensatio jungi</l>
+<l rend="indent">Disposuit, nostrum pullulat unde genus.</l> 
+<l>Sic nos consocia, sic firma foedera nostri</l>
+<l rend="indent">Conjugii, sic nos fructificare velis.</l> 
+<l>
+<pb ed="PL" n="961A"/>Non nos sollicitat Veneris lascivia, verum</l>
+<l rend="indent">Progenies, verum posteritatis honor.</l> 
+<l>Nos sociat, nos legitime consensus amicat</l>
+<l rend="indent">Mentis non Veneris praeda pudoris amat;</l>
+<l>Da sobolem, rogo, quae studeat per saecula saecli</l>
+<l rend="indent">Successiva tuum magnificare decus.</l> 
+<l>Sara refert: Miserere, precor, miserere duorum</l>
+<l rend="indent">Ut liceat nobis consenuisse simul.</l> 
+<l>Inde vocat Raguel servos, cum praeco diei</l>
+<l rend="indent">Gallus praevigili concinit ore diem.</l> 
+<l>Suspectus senior vigilat, timet ille maritus</l>
+<l rend="indent">Ne cadat, ut septem procubuisse liquet.</l> 
+<l>Ergo parat foveam lugubri mente sepulcrum</l>
+<l rend="indent">Tobiae, generum morte jacere timet.</l> 
+<l>Post, sponsae loquitur, eat una pedissequa, vitam</l>
+<l rend="indent">
+<pb ed="PL" n="961B"/>Vel generi properet notificare necem:</l>
+<l>Si cecidit gener ut reliqui, noctu sepeliri</l>
+<l rend="indent">Hunc decet, in generum degenerare nego.</l> 
+<l>Ad thalamum maturat iter, discurrere jussum</l>
+<l rend="indent">Mancipium jubet, hos vivere visa refert.</l> 
+<l>Laetatur Raguel, plausus agit Anna fideli</l>
+<l rend="indent">Mente, Deo grates accumulare studet:</l>
+<l>Te benedicamus, Deus Israel, est data nobis,</l>
+<l rend="indent">Te tribuente, salus; te mediante, favor,</l>
+<l>Blanditiis fletum commutas, melle cicutam.</l> 
+<l rend="indent">Damna datis stipulam messe, favore metum.</l> 
+<l>Nos tua respexit miseratio, quos tua nectit</l>
+<l rend="indent">Gratia, perpetua sedulitate regas:</l>
+<l>Ut valeant offerre preces, holocausta, fateri</l>
+<l rend="indent">Te Dominum, laudes concelebrare tuas.</l> 
+<l>
+<pb ed="PL" n="961C"/>Gentibus ut cunctis fiat liquidum, quia solus</l>
+<l rend="indent">Jura monarchiae primipotentis habes.</l> 
+<l>Post Raguel foveam cumulari praecipit, exsul</l>
+<l rend="indent">Spes redit, emergunt gaudia, moeror abit.</l> 
+<l>Anna deinde jubet, ut quaerat prandia, quaerat</l>
+<l rend="indent">Congrua quaeque, quibus expediatur honor.</l> 
+<l>Inde duos vitulos pingues oviumque maritos</l>
+<l rend="indent">Quatuor occidi praecipit, Anna favet.</l> 
+<l>Laetus adesse jubet dapes, introducit amicos</l>
+<l rend="indent">Vicinos, domini ridet honore domus.</l> 
+<l> Dissonat, heu! quantum mensae mensura modernis</l>
+<l rend="indent">Deliciis, quantas scurra ligurit opes.</l> 
+<l>Quid servire gulae prodest, ut praeda macelli</l>
+<l rend="indent">Venter praecipiti pondere membra premat.</l> 
+<l>Ut vivant, comedant prudentes; histrio vivit</l>
+<l rend="indent">
+<pb ed="PL" n="961D"/>Ut comedat, vendit praedia, vendit agros.</l> 
+<l>Ventribus esca datur, venter escis, Deus escas</l>
+<l rend="indent">Destruit et ventres; sic sacra verba canunt.</l> 
+<l>Hoc conviviolo via vitae sufficit, omnis</l>
+<l rend="indent">
+<pb ed="PL" n="962A"/>Luxus abest, omnis crapula, pauca placent.</l> 
+<l>Non petitur placitura gulae venatio, nullum</l>
+<l rend="indent">Altile, nec sicci pectoris ira piper;</l>
+<l>Non verubus volvuntur aves gustusque saporis</l>
+<l rend="indent">Index, non studet hic intitulare merum.</l> 
+<l>Nullus adulatur, sententia nulla palati</l>
+<l rend="indent">Quaeritur, hic satis est pacificare famem.</l> 
+<l>Sufficit hic quicunque liquor, cibus omnis, et esca,</l>
+<l rend="indent">Sic quaecunque fames victa, liquore sitis.</l> 
+<l>Praestant nulla gulae, naturae paucula, vitae</l>
+<l rend="indent">Usum pauperibus plurima, cuncta Deo;</l>
+<l>Praestat honor dapibus; inter convivia laetus</l>
+<l rend="indent">Tobiam Raguel flagitat, iste petit.</l> 
+<l>Me tua sollicitat, fateor, digressio, gaudens</l>
+<l rend="indent">Quo praesente fui, digrediente queror.</l> 
+<l>
+<pb ed="PL" n="962B"/>Hoc precor; hoc moneo, me deposcente duabus</l>
+<l rend="indent">Hebdomadis, placeat continuare, moram</l>
+<l>Convivio, foveat precibus tua gratia, noli</l>
+<l rend="indent">Noli primitias depretiare precum:</l>
+<l>Armatae valuere preces, quod amicus amicum</l>
+<l rend="indent">Seu dominus servum postulat, arma gerit.</l> 
+<l>Inde facultatem Tobiae fronte serena</l>
+<l rend="indent">Dimidiat, scripto testificante, socer:</l>
+<l>Post obitum reliquam partem largitur habendam</l>
+<l rend="indent">Confirmant; statuunt foedera, pacta ligant.</l> </div>
+<div type="textpart" n="9">
+          <head>CAPUT IX.</head>
+<l>Tobiae pietas Raphaelem mulcet, amicat,</l>
+<l rend="indent">Obsequitur, placida simplicitate favet.</l> 
+<l>Aestimat hunc hominem forma deceptus, honorem</l>
+<l rend="indent">Angelus angelicum notificare negat.</l> 
+<l>Nescit quid lateat hominis sub imagine</l>
+<l rend="indent">
+<pb ed="PL" n="962C"/>Quod tegitur fragili cortice, thuris odor.</l> 
+<l>Exhibet huic grates, colit hunc, quem praeco favoris</l>
+<l rend="indent">Dictat amor, fida sedulitate rogat:</l>
+<l>Scis Azaria frater, fateor, quod munere nullo,</l>
+<l rend="indent">Obsequiis valeam concolor esse tuis.</l> 
+<l>Si tibi me servum tribuam, tibi consona merces,</l>
+<l rend="indent">Digna dari nequeunt praemia, dignus honor.</l> 
+<l>Quippe tibi sacra religio; tibi vernat honestum</l>
+<l rend="indent">Consilium, morum gratia, firma fides.</l> 
+<l>Excedis decus humanum, virtutis in usum</l>
+<l rend="indent">Mentem, verba, manus fructificare facit.</l> 
+<l>Tanta fides, tantum meritum fastidit honorem</l>
+<l rend="indent">Mentibus humanis conciliare suum</l>
+<l>
+<pb ed="PL" n="962D"/>Moribus, incessu membris, qui totus in astrum</l>
+<l rend="indent">Exuis humanae conditionis onus.</l> 
+<l>Hoc precor, hoc rogito, Dominus mihi praestet honori</l>
+<l rend="indent">
+<pb ed="PL" n="963A"/>Respondere tuo prosperiore manu.</l> 
+<l>Si mora nos teneat reduces, utrumque parentem</l>
+<l rend="indent">Expressa reprimit anxietate dolor.</l> 
+<l>Me meus adjurat socius, adjuratio cujus</l>
+<l rend="indent">Me retinet, pudor est depretiare preces.</l> 
+<l>Vade Rages, servos, animalia sume, Gabelo</l>
+<l rend="indent">Tutus chirographum trade, talenta feres.</l> 
+<l>Vade, vale, nobis jubeas salvere Gabelum</l>
+<l rend="indent">Cognatum, veniat te redeunte, precor:</l>
+<l>Angelus obsequitur Tobiae, nescit abesse</l>
+<l rend="indent">Justis angelicae nobilitatis honor.</l> 
+<l>Aspirat precibus, parat ire duosque camelos,</l>
+<l rend="indent">Bisque duos servos eligit, haurit iter.</l> 
+<l>Inde Rages properat citus, ingressusque Gabeli</l>
+<l rend="indent">Tecta, viae causas explicat, ista refert,</l>
+<l>
+<pb ed="PL" n="963B"/>Chirographum tradit, recipit talenta, Gabelo</l>
+<l rend="indent">Tobiae precibus concomitante redit.</l> 
+<l>Maturant reditus, Raguelis tecta Gabelus,</l>
+<l rend="indent">Intrat, dum colitur connubiale sacrum,</l>
+<l>Praecipite pede Tobias occurrit, amica</l>
+<l rend="indent">Voce relaturum, clamat uterque, Vale:</l>
+<l>Sumens illud Ave, teneris rigat ora Gabelus</l>
+<l rend="indent">Fletibus, et religit prolis in ore patrem.</l> 
+<l>Flens rogat hunc: Tibi sit benedictio plurima, multa</l>
+<l rend="indent">Prosperitas, Dominus te benedicat, Amen.</l> 
+<l>Optimus est genitor, elemosyna cujus egenus</l>
+<l rend="indent">Compatitur, sepelit corpora, praestat opem.</l> 
+<l>Prospera det vobis Dominus, dat cernere natos</l>
+<l rend="indent">
+<pb ed="PL" n="963C"/>Natorum, tribuat multiplicare genus.</l> 
+<l>Tertius et quartus, precor, a vobis videatur</l>
+<l rend="indent">In vestrae sobolis prosperitate gradus.</l> 
+<l>Respondetur, Amen, a circumstantibus, inde</l>
+<l rend="indent">Dat festiva dapes, lagena merum:</l>
+<l>Dulcis amicorum redolet congressus, amicos</l>
+<l rend="indent">Expedit affectus alterutrare suos</l>
+<l>Casus commemorant, nec prandia festa timorem</l>
+<l rend="indent">Excludunt Domini, nec pietatis egent.</l> </div>
+<div type="textpart" n="10">
+          <head>CAPUT X.</head>
+<l>Tobias pater exspectat, miratur, acerbat,</l>
+<l rend="indent">Qui timor in dubiis deteriora canit.</l> 
+<l>Computat elapsi dispendia temporis, aeger</l>
+<l rend="indent">Nati conqueritur ulteriore mora.</l> 
+<l>Dum recolit prolis pretium, qui prolis egenus</l>
+<l rend="indent">
+<pb ed="PL" n="963D"/>Dimidia queritur parte carere sui.</l> 
+<l>Canitie miser impexa lamenta propinat,</l>
+<l rend="indent">Quae mentis pietas expositura jubet:</l>
+<l>Vae mihi, quod nocui tibi, fili, vae mihi, nunquid</l>
+<l rend="indent">Schismata te retinent insidiosa viae?</l> 
+<l>Dic, soror Anna, putas quod depositarius ille</l>
+<l rend="indent">Decessit, nunquid inficiantur opes?</l> 
+<l>Anna parens ruit in lacrymas moestissima, planctus</l>
+<l rend="indent">Aggregat, armato destruit ungue genas.</l> 
+<l>
+<pb ed="PL" n="964A"/>Ad prolis reditum mater suspirat, amica</l>
+<l rend="indent">Mente sapit, matrem degenerare negat,</l>
+<l>Dant gemitus senior, veterana, remedia fletus</l>
+<l rend="indent">Continui neuter accipit, Anna refert:</l>
+<l>Heu! fili, mea salus, mea gloria, cesset</l>
+<l rend="indent">Haec mora, ne cogat nos mora certa mori,</l>
+<l>Quod peregrinari te misimus, unica nostrae</l>
+<l rend="indent">Virga senectutis, posteritatis honor.</l> 
+<l>Te praesente, nihil aberat, tua gratia praesens</l>
+<l rend="indent">Ampliat et redimit, quod minus esse potest.</l> 
+<l>Nos miseri merito patimur, conamine quorum</l>
+<l rend="indent">Est data digressus copia, causa viae.</l> 
+<l>Sic genitrix; genitor solatur: Tolle querelas,</l>
+<l rend="indent">Nos decet in dubio prosperiora loqui.</l> 
+<l>Anna tace, noli turbari, sospite nato</l>
+<l rend="indent">
+<pb ed="PL" n="964B"/>Gaudebis, lacrymae commoditatis egent.</l> 
+<l>Ne timeas, vir qui pueri moderatur habenas</l>
+<l rend="indent">Et reditum vernat religione, fide.</l> 
+<l>Mater non recipit fletus solatia, matris</l>
+<l rend="indent">Excubias vigili sedulitate gerit.</l> 
+<l>Circinat, egressus scrutatur compita, quaerit,</l>
+<l rend="indent">Explorat, sobolis non meminisse nequit.</l> 
+<l>Dum recolit sobolem sapiunt lamenta, querelae</l>
+<l rend="indent">Dulcescunt, redolet prolis amore dolor.</l> 
+<l>Tobiam Raguel precibus circumvenit, instat</l>
+<l rend="indent">Arguit, adjurat, inficiatur iter.</l> 
+<l>Dissuadet reditum sic: Fili, postulo, crede</l>
+<l rend="indent">Consilio, reditum praecipitare nega,</l>
+<l>Non te sollicitet mora, mittamus paranymphum,</l>
+<l rend="indent">
+<pb ed="PL" n="964C"/>Quo mediante, patri sit tua certa salus.</l> 
+<l>Quaeso, mane noli, noli discedere, noli</l>
+<l rend="indent">Ut redeas soceri sollicitare domum.</l> 
+<l>Fructus amicitiae jubet haec secreta profari,</l>
+<l rend="indent">Uti consiliis, alterutrare jocos.</l> 
+<l>Tobias negat assensum, sic littus aratur,</l>
+<l rend="indent">Sic later abluitur, sic pia verba cadunt.</l> 
+<l>Dum genitus memorat utriusque parentis, anhelat</l>
+<l rend="indent">Ad patriam, subitum praemeditatur iter.</l> 
+<l>Quippe timet pia progenies, ne moesta senectus</l>
+<l rend="indent">Amborum deleat luxuriare moram.</l> 
+<l>Saepius excusat sic: Me desiste precari,</l>
+<l rend="indent">Chare pater, monitis parce, reflecte preces.</l> 
+<l>Quippe dies numerant pater et matercula, nolo,</l>
+<l rend="indent">
+<pb ed="PL" n="964D"/>Nec decet in mortem praecipitare senes.</l> 
+<l>Flet genitor, genitrix iterat lamenta; moranti</l>
+<l rend="indent">Vae mihi, ne pereant, me faciente moram.</l> 
+<l>Nolo mei causa patrem decedere, malo</l>
+<l rend="indent">Praecipitare moram, quam patricida mori.</l> 
+<l>Copia sit nobis reditus, oratio nulla</l>
+<l rend="indent">Impetrare potest, nos remeare jube.</l> 
+<l>Cum Raguel nullis precibus, nec amore teneri</l>
+<l rend="indent">Sensit eos, moesta sedulitate favet.</l> 
+<l>
+<pb ed="PL" n="965A"/>Saram tradit ei, famulos, armenta, camelos,</l>
+<l rend="indent">Ancillas, reliquas, quae retinentur, opes:</l>
+<l>Partitur genero, quae singula possidet, ornat</l>
+<l rend="indent">Obsequiis, <choice><sic>honerat</sic><corr>onerat</corr></choice> rebus, honorat opem</l>
+<l>Affligit socerum generi digressio, natam</l>
+<l rend="indent">Dum videt . . , pater, non pater esse nequit.</l> 
+<l>Sic rogitat: Domini vos dirigat angelus, adsit,</l>
+<l rend="indent">Aspiret, faveat prosperiore gradu.</l> 
+<l>O si nostra mihi pateat generatio, summis</l>
+<l rend="indent">Deliciis, summa prosperitate fruar.</l> 
+<l>Vos Dominus regat incolumes, vos prole beatos</l>
+<l rend="indent">Efficiat, stabili vos pietate regat.</l> 
+<l>Tristis uterque parens natam producit, amica</l>
+<l rend="indent">Oscula dant, fletu liberiore madent.</l> 
+<l>Talibus exorant: Socerum venerare, maritum</l>
+<l rend="indent">
+<pb ed="PL" n="965B"/>Dilige, moechari respue, sperne malos.</l> 
+<l>Provideas domui, servis blandire; protervos</l>
+<l rend="indent">Corrige, pauperibus consule, plaude bonis.</l> 
+<l>Sit discurrendi frenata licentia, sponsi</l>
+<l rend="indent">Cognatos humili sedulitate cole,</l>
+<l>Sis pia, sis simplex, sis blanda, modesta, fidelis,</l>
+<l rend="indent">Justa, favens, humilis, religiosa, placens.</l> 
+<l>His dictis, iteratur ave, dant oscula, fletu</l>
+<l rend="indent">Delibuta pio, disgrediuntur, eunt.</l> </div>
+<div type="textpart" n="11">
+          <head>CAPUT XI.</head>
+<l>Hos reduces Carran vix senes et quinque diebus</l>
+<l rend="indent">Provehit, hic coeptum dimidiatur iter.</l> 
+<l>Tobiae Raphael haec suadet: Amice, parentis</l>
+<l rend="indent">Sis memor, intuitu sospite caecus eget.</l> 
+<l>
+<pb ed="PL" n="965C"/>Maturemus iter, conjux, animalia, servi</l>
+<l rend="indent">Nos poterunt gressu properiore sequi.</l> 
+<l>Tobias favet his, procedunt ambo, relicta</l>
+<l rend="indent">Caetera succedunt languidiore gradu.</l> 
+<l>Angelus haec: De pisce datam tibi fellis habeto</l>
+<l rend="indent">Particulam, nobis auxiliaris erit.</l> 
+<l>Tobias fovet his, patrisque salute salutem,</l>
+<l rend="indent">Qua fruitur natus alterutrare cupit.</l> 
+<l>Accelerant, natalis humi dulcedine gaudent</l>
+<l rend="indent">Tobias, stimulos addit uterque parens.</l> 
+<l>Anna supercilio montis speculatur, amica.</l> 
+<l rend="indent">Sedulitate vices excubitoris agit.</l> 
+<l>Dum desiderio famulantur lumina, natum</l>
+<l rend="indent">Prospicit, exspirat qui fuit ante dolor.</l> 
+<l>Gaudia visa patri denuntiat, obvia proli</l>
+<l rend="indent">
+<pb ed="PL" n="965D"/>Cursitat, aetatis immemor, exit anus.</l> 
+<l>Ad geniti reditum genitoris gaudia nullum</l>
+<l rend="indent">Obsequium vocis enucleare potest.</l> 
+<l>Angelus haec iterat: Dominum prece pronus adora</l>
+<l rend="indent">Supplice, dum patris ingrediare domum.</l> 
+<l>Solve Deo grates cujus remeas ope, gaudens;</l>
+<l rend="indent">
+<pb ed="PL" n="966A"/>Incolumis, placida sedulitate fruens.</l> 
+<l>Cujus praesidio, cujus conamine, cujus</l>
+<l rend="indent">Consilio nostrum fructificavit iter.</l> 
+<l>Oscula multiplica patri, medicamine fellis,</l>
+<l rend="indent">Quod geris, unge patris lumina, morbus abest;</l>
+<l>Naturae vitium redimens, pietate fidelis.</l> 
+<l rend="indent">Excubitor certat procelerare canis,</l>
+<l>Blanditur laribus notis, dominique salutes</l>
+<l rend="indent">Insinuat, cauda mobiliore loquens.</l> 
+<l>Tobiae canis adventum praenosticat, exit,</l>
+<l rend="indent">Currit uterque parens, hic anus, inde senex,</l>
+<l>Annos evacuat caecus pater, oscula nato</l>
+<l rend="indent">Imprimit et palpat praedubitante manu.</l> 
+<l>Ora madent lacrymis gaudentibus, oscula, plausus;</l>
+<l rend="indent">Amplexus satagit ingeminare pater.</l> 
+<l>
+<pb ed="PL" n="966B"/>Angelus ut suadet, Tobias intrat, adorat,</l>
+<l rend="indent">Et Domino grates officiosus agit.</l> 
+<l>Ut pietas dictat fellis medicamina profert</l>
+<l rend="indent">Cassiduli, sanat lumina, visus adest.</l> 
+<l>Est albugo velut ovi membranula lapsa</l>
+<l rend="indent">Ex occulis, lumen redditur, umbra fugit,</l>
+<l>Exhilarat caecum visus, dulcedo salutis</l>
+<l rend="indent">Gratius ex morbo praeveniente sapit.</l> 
+<l>Respirat vigor intuitus, privatio pulsa</l>
+<l rend="indent">Cedit, adest habitus, laetificatque senem.</l> 
+<l>Praecursor baculis gaudet cessare, quiescit</l>
+<l rend="indent">Tentatura viae, quae solet esse manus.</l> 
+<l>Glorificant Dominum senior, veterana, laborant</l>
+<l rend="indent">Laetitia, senior supplicat, ista refert:</l>
+<l>
+<pb ed="PL" n="966C"/>Te benedicamus, Deus Israel, es mihi gratum</l>
+<l rend="indent">Praesidium, morbi meta, salutis iter:</l>
+<l>Tentas, ut releves; premis, ut medeare; flagellis</l>
+<l rend="indent">Sanas; vulneribus scis redolere patrem.</l> 
+<l>Te laudo, te glorifico, te praedico, cujus</l>
+<l rend="indent">Munere progenies aspicienda venit.</l> 
+<l>Ut dilapsa dies est septima, sacra camelis,</l>
+<l rend="indent">Servis et reliquis concomitata venit.</l> 
+<l>Sacra refert Raguelis opes, censumque Gabelo</l>
+<l rend="indent">Depositum, soceros laetificare nuru.</l> 
+<l>Cursitat Anna senex, nurus congaudet, amicis</l>
+<l rend="indent">Sudat in obsequiis officiosa domus.</l> 
+<l>Tobiae congressa tribus laetatur, amici</l>
+<l rend="indent">Conveniunt, celebrant gaudia, verba serunt.</l> 
+<l>Adveniunt Nabogar et Caphat, patris amici,</l>
+<l rend="indent">
+<pb ed="PL" n="966D"/>Et consobrini, proximitate tribus.</l> 
+<l>Junior exsultat Tobias, prospera narrat,</l>
+<l rend="indent">Quaeque viae monstrat commoda, monstrat opes.</l> 
+<l>Magnificat laudes Raphaelis, quo duce sanum</l>
+<l rend="indent">Ire redire dedit Primipotentis apex.</l> 
+<l>Post consobrinos plausus genitoris, amicos</l>
+<l rend="indent">
+<pb ed="PL" n="967A"/>Convocat, et gemino vernat honore domus.</l> 
+<l>Gratia dum nubit fortunae, fructus honoris</l>
+<l rend="indent">Plenior est, favor hinc militat, inde genus.</l> 
+<l>Hinc reditu prolis gaudent, hinc sospite visu</l>
+<l rend="indent">Visu, sic geminat gaudia causa duplex.</l> 
+<l>Laeta tribus septem convivia festa diebus</l>
+<l rend="indent">Continuant, plausu mellificare dapes.</l> </div>
+<div type="textpart" n="12">
+          <head>CAPUT XII.</head>
+<l>Inde pater nato loquitur: Quae praemia digna</l>
+<l rend="indent">Isti, quae dabimus emolumenta viro?</l> 
+<l>Quippe tibi fidus comes exstitit, utilis, almus,</l>
+<l rend="indent">Verax, consilio providus, arte potens.</l> 
+<l>Nil mortale sapit sua conversatio, sacrae</l>
+<l rend="indent">Mentis honestatem praedicat oris honor</l>
+<l>Filius huic: Comes est dignus mercede, labori</l>
+<l rend="indent">
+<pb ed="PL" n="967B"/>Respondere suo praemia digna decet.</l> 
+<l>Quanta fides, quis honor, quae gratia, nulla</l>
+<l rend="indent">Lingua, labor nullus, certificare potest.</l> 
+<l>Est pretio dignus operarius, aspice quantae,</l>
+<l rend="indent">Quantae contulerit commoditatis opem.</l> 
+<l>Duxit, rexit iter, fida pietate reduxit</l>
+<l rend="indent">Incolumem, gressu praevius, aede cliens.</l> 
+<l>Morsibus eripuit me piscis, ducere Saram</l>
+<l rend="indent">Suasit, daemonium repulit, unde salus;</l>
+<l>Progrediens Rages, quaesita talenta Gabelo</l>
+<l rend="indent">Attulit; hoc, genitor, subveniente vides.</l> 
+<l>Commoda restituit tria: Te solamine moestum</l>
+<l rend="indent">Laetificat, caecum lumine, prole patrem.</l> 
+<l>Blandus in obsequiis erat, in sermone modestus,</l>
+<l rend="indent">
+<pb ed="PL" n="967C"/>Proposito stabilis, religione sacer.</l> 
+<l>Qui studet illius praeconia promere, solem</l>
+<l rend="indent">Famosis facibus praeradiare parat.</l> 
+<l>Quae dabimus condigna viro stipendia, poscit</l>
+<l rend="indent">Dos compensare dote, favore favor.</l> 
+<l>Vade, rogo, genitor, dignetur sumere censum</l>
+<l rend="indent">Dimidium, dignus uberiore dato,</l>
+<l>Cum sit digna fides finali messe, quod isti</l>
+<l rend="indent">Detur, cum sata sint plurima, pauca seges.</l> 
+<l>Quae sevit, capiat, coluit vineta, fruatur</l>
+<l rend="indent">Fructu; fregit humum vomere, grana metat.</l> 
+<l>His dictis, genitor, natus, Raphaele vocato,</l>
+<l rend="indent">Conveniunt, resident interiore domo.</l> 
+<l>Sic genitor: Tibi digna Deus stipendia praestet</l>
+<l rend="indent">Pro meritis, meritae messis honore vive.</l> 
+<l>Pauperies quae nostra nequit, divina facultas</l>
+<l rend="indent">
+<pb ed="PL" n="967D"/>Suppleat, eclipsim ne patiatur honor.</l> 
+<l>Accipe dimidium census, cape fronte serena,</l>
+<l rend="indent">Quod dabitur, redolet dantis honore datum,</l>
+<l>Ut pateat jubar angelicum, parat angelus, error</l>
+<l rend="indent">
+<pb ed="PL" n="968A"/>Discedit, redeunt vera, lucerna patet,</l>
+<l>Emergit jubar in tenebris, farragine granum</l>
+<l rend="indent">Elicitur, nucleus cortice, nube nitor.</l> 
+<l>Exuit ambiguum veri emptor, exit opaca</l>
+<l rend="indent">Nocte dies, fumo flamma sepulta nitet.</l> 
+<l>Angelus haec: Pretium nolo mortale, nec istis</l>
+<l rend="indent">Indigeo, munus spirituale metam.</l> 
+<l>Quod praestat, Dominum benedicite, fabrica fabro,</l>
+<l rend="indent">Auctorique suo confiteatur opus.</l> 
+<l>Secretum regale regi deposcit, ad horam</l>
+<l rend="indent">Mysterium latuit, exhibeatur opus.</l> 
+<l>Jejunante, comes prodest elemosyna, vita</l>
+<l rend="indent">Justa, reos possunt conciliare Deo.</l> 
+<l>Liberat a mortis laqueis elemosyna, sordes</l>
+<l rend="indent">
+<pb ed="PL" n="968B"/>Abluit, auctori dulce perorat opus.</l> 
+<l>Vitam perpetuam venturam praestat, honorem</l>
+<l rend="indent">Corporeum, praestat spirituale decus.</l> 
+<l>Sunt ejus comites: pietas, fiducia, plausus</l>
+<l rend="indent">Mentis, sobrietas, intemerata fides.</l> 
+<l>Quisquis iniqua gerit, animam captivat, honestum</l>
+<l rend="indent">Prosequitur, justum damnat, honoris eget.</l> 
+<l>Proh dolor! heu mors est retributio criminis, haeres</l>
+<l rend="indent">Anxietas, moeror armiger, ira comes.</l> 
+<l>Occultum reserare libet, sub imagine tectum</l>
+<l rend="indent">Humana voluit me latitare Deus.</l> 
+<l>Dum nudos vestire soles, sepelire peremptos</l>
+<l rend="indent">Pascere mendicos, collateralis eram.</l> 
+<l>Me pro te fudisse preces perpende, precanti</l>
+<l rend="indent">
+<pb ed="PL" n="968C"/>Compatiens, Domini gratia misit opem.</l> 
+<l>Te non sollicitent divina flagella, probare</l>
+<l rend="indent">Te voluit, medico vulnere, patris honor.</l> 
+<l>Me Deus huc misit, ut nubat Sara, fugato</l>
+<l rend="indent">Daemone, ne visu destituaris inops.</l> 
+<l>De numero septem sum spirituum quibus esse</l>
+<l rend="indent">Esse datur summi praesulis ante statum.</l> 
+<l>Causa fuit duplex adventus, oratio Sarae</l>
+<l rend="indent">Et tua, cura fuit una, ruina duplex,</l>
+<l>Sum Raphael, summi Patris angelus. Audit uterque</l>
+<l rend="indent">Et stupet, attonito supplicat ore timor,</l>
+<l>Prostrati facies inclinant, angelus aegros</l>
+<l rend="indent">Solatur, timidos recreat, ista refert:</l>
+<l>Pax vobis maneat, nolite timere, voluntas</l>
+<l rend="indent">Me Domini misit, jussa paterna sequor.</l> 
+<l>
+<pb ed="PL" n="968D"/>Coelica consuluit vobis miseratio, grates</l>
+<l rend="indent">Expedit assiduas vos iterare Deo.</l> 
+<l>Esse videbar homo vobis mortalibus, uti</l>
+<l rend="indent">Deliciis, potu, veste, sopore, cibis.</l> 
+<l>
+<pb ed="PL" n="969A"/>Mortales non gusto cibos, me latria pascit,</l>
+<l rend="indent">Me condimentum spirituale fovet,</l>
+<l>Me Domini jubar irradiat, me lampade summi</l>
+<l rend="indent">Praesidis intuitus exsatiare nequit.</l> 
+<l>Ut redeam tempus petit, ergo revertar ad illum,</l>
+<l rend="indent">Qui me misit, eum nos celebrare decet.</l> 
+<l>Hoc moneo, Dominum benedicite, psallite, laudes</l>
+<l rend="indent">Decantate, Dei concelebrate decus.</l> 
+<l>His dictis, fugit ex oculis, nec luminis usus</l>
+<l rend="indent">Ad patriam raptam notificare potest.</l> 
+<l>Prosternuntur humi tribus horis, extasis ambos</l>
+<l rend="indent">Occupat, accumulant vota, pluuntque preces</l>
+<l>In mirabilibus Domini desudat uterque,</l>
+<l rend="indent">Laudibus, et gemitu flebiliore madent.</l> 
+<l>Sed quia regreditur Raphael responderit utrum</l>
+<l rend="indent">
+<pb ed="PL" n="969B"/>Vera, labor meritus enucleare parat.</l> 
+<l>Seria, nec sterilis emergit quaestio, digna</l>
+<l rend="indent">Solvi, ne lateat, quod patuisse decet.</l> 
+<l>Discutiatur utrum sit verus angelus? absit.</l> 
+<l rend="indent">Absit ut angelico peccet in ore dolus,</l>
+<l>Non potuit nisi vera loqui paranymphus, amoeno</l>
+<l rend="indent">Fonte madens, a quo vera fluenta fluunt.</l> 
+<l>Retulit ista: Vocor Azarias, Ananiae</l>
+<l rend="indent">Filius; inciso cortice, grana patent.</l> 
+<l>Involvit cinis igniculum, laterna lucernam,</l>
+<l rend="indent">Vox sensum, nucleum testa, favilla jubar.</l> 
+<l>Granum praeniteat stipulis, essentia formae,</l>
+<l rend="indent">Res umbrae, cineri flamma, lucerna luto.</l> 
+<l>Inspice, quid lateat, pateant aenigmata, verum</l>
+<l rend="indent">Sit tibi, quod recitat spiritus, alma nois.</l> 
+<l>
+<pb ed="PL" n="969C"/>Dicitur adjutor Azarias, Ananias</l>
+<l rend="indent">Gratia, sive Dei gloria, fige fidem.</l> 
+<l>Quippe ministerio Deus angelico sua praestat</l>
+<l rend="indent">Munera, praemonstrat signa, propinat opem</l>
+<l>Dum servit natura Deo, dum coelica replet</l>
+<l rend="indent">Jussa, juvant figulum vascula, membra caput,</l>
+<l>Quippe creaturis uti divina potestas</l>
+<l rend="indent">Jure potestatis ad sua jura potest.</l> 
+<l>Quos in filiolos exaltat adoptio summi</l>
+<l rend="indent">Patris, eos Domini jussa juvare decet.</l> 
+<l>Consule Scripturas, lege Pauli dogmata. Paulus</l>
+<l rend="indent">Nos adjutores asserit esse Dei.</l> 
+<l>Est Azarias Ananiae filius omnis</l>
+<l rend="indent">Quo famulante Dei gratia <foreign xml:lang="greek">δόξα</foreign> patet.</l> 
+<l>
+<pb ed="PL" n="969D"/>Sic sopita jacet dubitatio, nubila lucent,</l>
+<l rend="indent">Res radiat, loquitur spiritus, umbra tacet.</l> </div>
+<div type="textpart" n="13">
+          <head>CAPUT XIII.</head>
+<l>Mirantur veterana, senex maturior aevo</l>
+<l rend="indent">Et sensu, senior supplicat, ista refert:</l>
+<l>Rex, aeterne Deus, tibi laus, tibi gloria, regnum</l>
+<l rend="indent">
+<pb ed="PL" n="970A"/>Immortale tibi, sit sine fine decus.</l> 
+<l>Solus ubique potens, solus regis omnia, solus</l>
+<l rend="indent">Rex es justitiae, sol sine nube nitens.</l> 
+<l>Te solum sine fine Deum venerantur, adorant</l>
+<l rend="indent">Aer, ignis, aqua, locale locus.</l> 
+<l>Quidquid erat, facit, est tibi confiteatur et omnis</l>
+<l rend="indent">Lingua tuum nomen magnificare velit.</l> 
+<l>Rex es, eris, sine principio, sine fine, creatis</l>
+<l rend="indent">Rebus cuncta creans, non nequit esse prior.</l> 
+<l>Non habuit, nec habere potest primordia princeps,</l>
+<l rend="indent">A quo principium primitiatur iter.</l> 
+<l>Non cepit, nec incipiat Deus esse, potestas</l>
+<l rend="indent">Cujus principium fons et origo fuit.</l> 
+<l>Incepisse nequit causarum causa, creator</l>
+<l rend="indent">Urbis, origo boni principioque prior.</l> 
+<l>
+<pb ed="PL" n="970B"/>Omnia qui fecit, prior est cunctis, prior esse</l>
+<l rend="indent">Non poterit soboles patre, satore satum.</l> 
+<l>Ducis ad infernum, miserando reducis acerbis</l>
+<l rend="indent">Nos Pater ex vitiis, nos pietate juvas.</l> 
+<l>Nemo potens poterit, ut te fugiat, tua virtus</l>
+<l rend="indent">Regnat ubique, premis fortia, saeva domas.</l> 
+<l>Nescit honor tuus eclypsim, tua gloria finem,</l>
+<l rend="indent">Lux tenebras, mortem vita, corona jugum.</l> 
+<l>Gens quae non . . . Deus esse, fuisse, futurus</l>
+<l rend="indent">Esse queat stabili sedulitate sciat.</l> 
+<l>Crimina nostra patris pietas castigat, amicat</l>
+<l rend="indent">Suppliciis, sanat vulnere, clade docet.</l> 
+<l>Illum confiteor, illi grates ago; casus</l>
+<l rend="indent">Peccatoris ei non placet, imo salus.</l> 
+<l>Magnifica Dominum, plebs Israelitica, lauda,</l>
+<l rend="indent">
+<pb ed="PL" n="970C"/>Confiteare, nega non meminisse Dei.</l> 
+<l>Dispersit Domini nos indignatio, nostris</l>
+<l rend="indent">Ut colat exemplis, gens inimica Deum</l>
+<l>Vos narrare decet Domini magnalia, magnus</l>
+<l rend="indent">Laudes magnificas promeruisse potest.</l> 
+<l>Quae bona contulerit nobis perpendite, regem</l>
+<l rend="indent">Exaltate, fidem confiteatur opus.</l> 
+<l>A vitiis convertimini, coram patre justi</l>
+<l rend="indent">Esse studete, scelus cesset; abundat amor.</l> 
+<l>Electi Domini Dominum benedicite, corde</l>
+<l rend="indent">Voce, manu laudes notificate Deo.</l> 
+<l>Sit Domini timor in vobis, castoque timori</l>
+<l rend="indent">Nubat et in fructum promoveatur honor.</l> 
+<l>Jerusalem, recte Dominus castigat, iniqua</l>
+<l rend="indent">
+<pb ed="PL" n="970D"/>Plebs tua fusa jacet, flebilis, exsul, inops</l>
+<l>Quae pateris mala, promeruit tua crapula, casus</l>
+<l rend="indent">Dignus te cruciat, talio digna premit.</l> 
+<l>Affligit reprobos Deus, ex pietate tenetur</l>
+<l rend="indent">Castigare suos provida cura Patris.</l> 
+<l>Non punit gladio Domini clementia, nullis</l>
+<l rend="indent">
+<pb ed="PL" n="971A"/>Infert supplicium materiale Deus.</l> 
+<l>Sic Deus affligit reprobos, non incitat hosti</l>
+<l rend="indent">Exponit, retrahit dona, reflectit opem</l>
+<l>Quippe Pater noster, dum se sperni videt, hosti</l>
+<l rend="indent">Nos servire suo non refovere negat.</l> 
+<l>Es pius, es patiens, irae turbatio nulla</l>
+<l rend="indent">Pacis in auctorem bella movere potest.</l> 
+<l>Dicitur irasci, quia dum se retrahit irae</l>
+<l rend="indent">Filius, hostis atrox instat, acerbat, obest.</l> 
+<l>Jerusalem, tibi multa dedit Dominus Deus, ausa</l>
+<l rend="indent">Es reprobare Deum, depretiare fidem.</l> 
+<l>Invitavit opum luxus, contagia, vitae</l>
+<l rend="indent">Perniciem, meritae perditionis onus.</l> 
+<l>Hostis eras fidei luxu corrupta, soluta</l>
+<l rend="indent">Deliciis, vitiis ebria, legis inops.</l> 
+<l>
+<pb ed="PL" n="971B"/>Unde Deus tibi consuluit, mandata relegas</l>
+<l rend="indent">Coelica, compensas perditione datum.</l> 
+<l>Heu pateris gentile jugum, captiva laboras</l>
+<l rend="indent">Sub Domino, Domini carcere pressa gemis.</l> 
+<l>Non est qui miseram te consoletur, asylum</l>
+<l rend="indent">Commodum, auxilium praesidiale ferat.</l> 
+<l>Ecce Jacob premitur, Esau dominante, coercet</l>
+<l rend="indent">Joseph compedibus Ismaelita patens.</l> 
+<l>Ejulat Hebraeus, Aegyptus imperat, instat</l>
+<l rend="indent">Perfidiae cumulus, spernitur aegra fides</l>
+<l>Fructibus, heu! rapti sicut custodia cessat</l>
+<l rend="indent">Pomorum, caesis civibus, orba jaces.</l> 
+<l>Invitat Deus ad veniam per scandala, quaerit</l>
+<l rend="indent">Tete legitima religione frui.</l> 
+<l>Te Deus implevit opibus, dispendia morum</l>
+<l rend="indent">
+<pb ed="PL" n="971C"/>Tota superfluitas luxuriare facit.</l> 
+<l>Libera, dives eras, successibus obvia, vernans</l>
+<l rend="indent">Deliciis, felix principe, cive potens.</l> 
+<l>Te cruciat Deus ex propriis excessibus, instat</l>
+<l rend="indent">Tanta lues, quantum praeradiare soles.</l> 
+<l>Est innata tibi dissensio, sanguine primum</l>
+<l rend="indent">Delibuta, seris schismata, bella moves.</l> 
+<l>Jerusalem, tua progenies te cogit abuti</l>
+<l rend="indent">Nomine, dum pacis visio pacis eget.</l> 
+<l>Te prohibet tua plebs mala, pejor, pessima, discors,</l>
+<l rend="indent">Vocis pacifici significata sequi.</l> 
+<l>Nominis effectum nescit exponere, crebra</l>
+<l rend="indent">Caede, per antiphrasim nomen habere potest.</l> 
+<l>Vicinis es facta tuis illusio, dantur</l>
+<l rend="indent">
+<pb ed="PL" n="971D"/>Esca volatilibus viscera caesa patrum.</l> 
+<l>Consolare, queri noli, laetare, doloris</l>
+<l rend="indent">Antidotum, Domino conciliante, patet.</l> 
+<l>Spem refove, Dominum confessa revertere, laudes</l>
+<l rend="indent">Multiplica, dabitur continuata salus.</l> 
+<l>Indilata tibi dabitur protectio, cives</l>
+<l rend="indent">Restituet Dominus, moenia, rura, domos.</l> 
+<l>
+<pb ed="PL" n="972A"/>Pristina reddetur tibi jurisdictio, fractis</l>
+<l rend="indent">Gentibus, expulso schismate, plausus erit.</l> 
+<l>Gentilis rabies modo victrix victa tributum</l>
+<l rend="indent">Reddet supplicium vincta coacta pati.</l> 
+<l>Psalle Deo, persolve Deo pia vota, fovebit</l>
+<l rend="indent">Te Deus, et redimit prosperitate crucem.</l> 
+<l>Reliquiae nostri generis te praeesse videbunt,</l>
+<l rend="indent">Orbe tua dabitur ampla salute salus.</l> 
+<l>Depretiata prius fides praedaria, praedae</l>
+<l rend="indent">Praeda, suae fiet praedo, ligatus, inops.</l> 
+<l>Qui te despiciunt, maledicantur; benedicens</l>
+<l rend="indent">Te benedicatur Primipotentis ope.</l> 
+<l>Filiolis laetare tuis, urbs sacra, reducet</l>
+<l rend="indent">Hos ad te Dominus commodiore via.</l> 
+<l>Clara smaragdus erit tibi sive sapphirus, ut inde</l>
+<l rend="indent">
+<pb ed="PL" n="972B"/>Multiplices muros aedificare queas.</l> 
+<l>Ex lapidibus fient pretiosi schemate muri</l>
+<l rend="indent">Ambitus, ut pretium schematis ornet opus</l>
+<l>A perior quanto praecessit laesio, tanto</l>
+<l rend="indent">Successu dabitur liberiore frui.</l> 
+<l>Natio proveniet tibi fundet munera votis</l>
+<l rend="indent">Rebus adorabit religiosa Deum.</l> 
+<l>Plebs diversa tibi remeabit nescio luxus</l>
+<l rend="indent">Sobria, justa, placens, officiosa Deo.</l> 
+<l>Per vicos populus canet Alleluia, plateae</l>
+<l rend="indent">Ridebunt vario flore, favore, jocis.</l> 
+<l>Plebs concinnabit Domini praeconia, mentis</l>
+<l rend="indent">Devotae jubilum notificabit opus.</l> 
+<l>Rex benedicatur, cujus clementia planctus</l>
+<l rend="indent">Pressae Jerusalem respicit, addit opem.</l> 
+<l>
+<pb ed="PL" n="972C"/>Spiritus omnis amet Dominum, benedicat, adoret</l>
+<l rend="indent">Glorificet, celebri credulitate colat.</l> 
+<l>Et pius et fortis, Pater et Dominus dominantem</l>
+<l rend="indent">In Patre te colimus, in dominante Patrem.</l> 
+<l>Sit tibi majestas, laus, fama, potentia, virtus,</l>
+<l rend="indent">Imperium, resonet spiritus omnis, Amen.</l> </div>
+<div type="textpart" n="14">
+          <head>CAPUT XIV.</head>
+<l>Sic genitor; nec verba carent virtute, moderno</l>
+<l rend="indent">Tempore verborum pars manifesta patet.</l> 
+<l>Altera pars quae spondet opem, sub judice pendet</l>
+<l rend="indent">Et fluitat, victo gaudeat hoste fides.</l> 
+<l>Vitae reliquias post reddita lumina pace</l>
+<l rend="indent">Haurit et illaesa religione senex.</l> 
+<l>Dispensat radios sol vespere, plenius hora</l>
+<l rend="indent">
+<pb ed="PL" n="972D"/>Vespertina solet intitulare diem.</l> 
+<l>Desudat virtutis ager coeleste talentum</l>
+<l rend="indent">Multiplicans, Patris horrea messe replet.</l> 
+<l>Obsequitur regi, castigat turpia prolem.</l> 
+<l rend="indent">Instruit exemplis, religione docet.</l> 
+<l>Increpat elatos, iratos mitigat, aegris</l>
+<l rend="indent">Compatitur, miseros visitat ore, manu.</l> 
+<l>
+<pb ed="PL" n="973A"/>Continuat meritum merito, finemque maritans</l>
+<l rend="indent">Principio, sanctus sanctior esse studet.</l> 
+<l>Jam gravis est aetate senex, a carne tributum</l>
+<l rend="indent">Exigit asperitas irrevocata necis.</l> 
+<l>Languet vita senis, mortis cognata senectus</l>
+<l rend="indent">Praecinit adventum flebiliore tuba.</l> 
+<l>Plurima clarescunt mortis symptomata, tanquam</l>
+<l rend="indent">Conjurata premunt taedia multa senem.</l> 
+<l>Contrahitur natura senis, vox rauca minores</l>
+<l rend="indent">Sunt oculi, naris uda, saliva frequens,</l>
+<l>Pes tremulus titubat, manus est tremebunda, noverca</l>
+<l rend="indent">Pectoris, hinc tussis, inde catharrus obest;</l>
+<l>Ferroris stomachus, dentis maxilla, saporis</l>
+<l rend="indent">Lumina lippa, pilis area frontis egens;</l>
+<l>
+<pb ed="PL" n="973B"/>Gibbus terga, caput scabies, premit hernia clunes,</l>
+<l rend="indent">Ruga autem, pectus struma, ruma gradus.</l> 
+<l>Tobiae senii non sunt haec taedia, credas,</l>
+<l rend="indent">Quae loquor, aetatis non epitheta viri.</l> 
+<l>Mortis ad adventum senior laetatur, anhelat</l>
+<l rend="indent">Ad patriam, Patri supplicat, orat opem.</l> 
+<l>Morte patente, timet Dominum, non dico timore</l>
+<l rend="indent">Servili, sed eo quo reveretur amor.</l> 
+<l>Mors patet in foribus, mors pulsat ad ostia, prolem</l>
+<l rend="indent">Convocat in totum provida cura patris.</l> 
+<l>Ergo parat domui disponere, quae Ninivitis</l>
+<l rend="indent">Et soboli sentit insidiosa, refert.</l> 
+<l>Ad patris edictum natus, septemque nepotes</l>
+<l rend="indent">Conveniunt, monet hos ore madente pater:</l>
+<l>
+<pb ed="PL" n="973C"/>Imminet interitus Ninivae, Ninivita laborat</l>
+<l rend="indent">Ad casum populus, proxima poena patet.</l> 
+<l>Non cecidit verbum Domini mirabile, cujus</l>
+<l rend="indent">Verba voluntatem concomitatur opus</l>
+<l>Jerusalem renovabit iter, dispersio fratrum</l>
+<l rend="indent">Laeta, revertitur Israelita potens.</l> 
+<l>Quippe domus Domini reparabitur in meliorem,</l>
+<l rend="indent">Quamvis fusa jacet, aedificata statum.</l> 
+<l>Israel in regem conversio provida regum</l>
+<l rend="indent">Credet, adorabit voce, favore, datis.</l> 
+<l>Exaudite patrem vestrum, perfusio cujus</l>
+<l rend="indent">Vos amat et patria sedulitate docet.</l> 
+<l>Hoc moneo, Domino servite timore, tremore</l>
+<l rend="indent">Exaltate, pia mente placere Deo.</l> 
+<l>
+<pb ed="PL" n="973D"/>Se verbis conformet opus, doceatis in usum</l>
+<l rend="indent">Justitiae nostras fructificare preces.</l> 
+<l>Nate, precor, moneo votis, sermonibus, actu</l>
+<l rend="indent">Te, tua, te totum des holocausta Deo.</l> 
+<l>Credas consiliis, rogo, nec vestigia patris</l>
+<l rend="indent">Sperne, nec in patrem degenerare velis</l>
+<l>
+<pb ed="PL" n="974A"/>Conjugium facias, oratio sponsa maritus</l>
+<l rend="indent">Sit jejunandi deliciosus amor.</l> 
+<l>Ne steriles veniant eleemosyna prodeat alma</l>
+<l rend="indent">Proles, prole pater fructificare stude.</l> 
+<l>Hic est funiculus triplex, qui turbine nullo</l>
+<l rend="indent">Rumpitur, hic hostis rete ligatus adest.</l> 
+<l>Sic dabitur requies vitae, jucunda senectus</l>
+<l rend="indent">Jugis prosperitas, continuata salus.</l> 
+<l>Mente Deum memori benedicite, laudibus ejus</l>
+<l rend="indent">Impendatur amor, gratia, fama, decus.</l> 
+<l>Ecce patet Ninivitarum confusio, casum</l>
+<l rend="indent">Urbs feret, emerita perditione ruens.</l> 
+<l>Vos precor, hinc migrare loco, sic matre sepulta</l>
+<l rend="indent">Ut nos contineat immediata quies.</l> 
+<l>Vivite felices, benedictio plurima summi</l>
+<l rend="indent">
+<pb ed="PL" n="974B"/>Patris vos patria commoditate regat.</l> 
+<l>Regredior cinis in cinerem, mortale tributum</l>
+<l rend="indent">Solvo libens, mihi mors patris amore placet.</l> 
+<l>Vivite devoti Domino, sine crimine, justi.</l> 
+<l rend="indent">Unanimes, humili corde, timete Deum.</l> 
+<l>Crescat in immensum generatio vestra, valete</l>
+<l rend="indent">In Domino stabiles pace, salute, fide.</l> 
+<l>His dictis, senior domui disponit, anhelat</l>
+<l rend="indent">Ad patriam, spreto carcere, regna cupit.</l> 
+<l>Judicium Domini pater accipit, ore sereno,</l>
+<l rend="indent">Laeta mente, pia laude, timore rato.</l> 
+<l>Rebus dispositis, benedicta prole, quiescens</l>
+<l rend="indent">Pace, polos anima, corpora ditat humum.</l> 
+<l>Heu! quid homo, cujus lucem premit umbra, cadaver</l>
+<l rend="indent">Fetor, delicias busta, ruina statum.</l> 
+<l>
+<pb ed="PL" n="974C"/>Cur hominem parit et perimit natura, noverca</l>
+<l rend="indent">Et genitrix, ortu commoda, morte nocens.</l> 
+<l>Quid fuit, est et erit, nisi foex vilissima, quamvis</l>
+<l rend="indent">Cara sit, heu carie non caritura caro.</l> 
+<l>Non natus valeo mortem non solvere, natus</l>
+<l rend="indent">Non nequeo misera conditione frui.</l> 
+<l>Lex gravis est carnis, cujus vita transitus, esse</l>
+<l rend="indent">Est debere sibi deesse, sepulcra pati.</l> 
+<l>Heu quantis vitiis, quanta gravitate moderni</l>
+<l rend="indent">Exsilii petimus perpetuare moram.</l> 
+<l>Nasceris ergo cinis, eris, incipis esse, teneris</l>
+<l rend="indent">Post non esse datur vita, tenere mori.</l> 
+<l>Nos trahit in mortem natura, coactio moras,</l>
+<l rend="indent">Est haec vita brevis, lubrica poena dolor.</l> 
+<l>
+<pb ed="PL" n="974D"/>Tobiae sunt plura necis solatio, lumen</l>
+<l rend="indent">Perpetuum, jugis vita, jocosa quies.</l> 
+<l>Non moritur, sed mutantur fluitantia certis</l>
+<l rend="indent">Terra polo, gemitus pace, quiete labor.</l> 
+<l>Ad solem radius, ad patrem filius exsul</l>
+<l rend="indent">Ad patriam victor, ad diadema redit.</l> 
+<l>
+<pb ed="PL" n="975A"/>Justus obit, nec obit; obit orbe, renascitur astris</l>
+<l rend="indent">Et jucunda novum sidera sidus habent.</l> 
+<l>Justus obit, nec obit, sed abit, sed ab hospite migrans</l>
+<l rend="indent">Carne, petit patriam, deliciasque patris.</l> 
+<l>Magnus erat, modo major erit, sed maximus orbe,</l>
+<l rend="indent">Orbe bonus, melior, optimus, astra petit.</l> 
+<l>Doctrina Moyses, alter David, alter Elias,</l>
+<l rend="indent">Orbe Jacob, coelis Israel, astra colit.</l> 
+<l>Exsul erat, modo cinis erit; nec obit, sed obedit</l>
+<l rend="indent">Patri, dum patriae, dum patris optat opes.</l> 
+<l>Quippe pater patriae, pater et patriarcha, patronus,</l>
+<l rend="indent">Imo patronium legis obire nequit.</l> 
+<l>Non moritur, poteritne mori, cui fama perorat,</l>
+<l rend="indent">Laus sequitur, redolet fructus, abundat amor?</l> 
+<l>
+<pb ed="PL" n="975B"/>Unde dolens tristatur homo, canit angelus unde,</l>
+<l rend="indent">Unde serenantur sidera, pallet humus.</l> 
+<l>Dormit cum patribus, dormit patris in lare, dormit,</l>
+<l rend="indent">Et metit in patria, coelica lucra viae.</l> 
+<l>Qui studuit sancire Dei magnalia, sanctum</l>
+<l rend="indent">Sanctorum numero connumerare decet</l>
+<l>Qui Dominum coluit exemplo, dogmate votis,</l>
+<l rend="indent">Laude relativo debet honore coli.</l> 
+<l>Tobias Ninivae jacet, hujus fama nepotes</l>
+<l rend="indent">Irradiat, coelum spiritus, ossa solum.</l> 
+<l>Quinque pater decies et sex praevixerat annis,</l>
+<l rend="indent">Cum caecavit eum Primipotentis apex.</l> 
+<l>Visum suscepit sexagenarius annis,</l>
+<l rend="indent">
+<pb ed="PL" n="975C"/>Post vixit decies quatuor, adde duos,</l>
+<l>Adde duos annos centum mensura dierum</l>
+<l rend="indent">Tobiae stabili cognitione patet.</l> 
+<l>Patri compatitur cognatio moesta, querelas</l>
+<l rend="indent">Ampliat, imbre madent uberiore genas.</l> 
+<l>Conveniunt tribus, affines, mors unica damno</l>
+<l rend="indent">. . . . patriam, patre jacente, premit.</l> 
+<l>Tobias dolet, Anna gemit, flet Sara, nepotes</l>
+<l rend="indent">Plangunt, plebs gemitus ingeminare studet.</l> 
+<l>Quippe tenor fidei, speculum virtutis, asylum</l>
+<l rend="indent">Justitiae, legis anchora, mersa jacet.</l> 
+<l>Ut legis praecepta jubent, sepelire labora</l>
+<l rend="indent">Patrem progenies officiosa patris.</l> 
+<l>Temporis elapsu, defuncta matre, sepulcra</l>
+<l rend="indent">Filius amborum continuare studet.</l> 
+<l>
+<pb ed="PL" n="975D"/>Ad soceros maturat iter, post funera matris,</l>
+<l rend="indent">Tobias abit, hoc disgrediente, tribus.</l> 
+<l>Sara virum sequitur, patrem genitura supellex,</l>
+<l rend="indent">Tota domus . . . concomitatur iter.</l> 
+<l>Cursitat Anna, gradu juvenescit blanda senectus,</l>
+<l rend="indent">
+<pb ed="PL" n="976A"/>Obsequio credas non senuisse senes.</l> 
+<l>Cursitat, occurrit Raguel, redimitque senectae</l>
+<l rend="indent">Torporem, sobolis advenientis amor.</l> 
+<l>Compatitur soceris generi clementia, supplet,</l>
+<l rend="indent">Quidquid debilitas inveterata nequit.</l> 
+<l>Obsequitur, blanditur, amat, veneratur in omni</l>
+<l rend="indent">Nititur obsequio concelebrare senes.</l> 
+<l>Defunctis soceris, processu temporis, ambos</l>
+<l rend="indent">Tobiae sepelit compatientis amor.</l> 
+<l>Dispensat lacrymas, fructum pietatis amore</l>
+<l rend="indent">Multiplicem, nec onus sentit honestus amor.</l> 
+<l>Hiis praelibatis, Tobias vindicat haeres</l>
+<l rend="indent">Jure facultatem, praedia, rura, boves.</l> 
+<l>Vindicat ancillas, famulos, et caetera spargit</l>
+<l rend="indent">Pauperibus, redolet nomine, mente patrem.</l> 
+<l>
+<pb ed="PL" n="976B"/>Providus, innocuus, dispensat dogmata, prolem</l>
+<l rend="indent">Patrissare pia sedulitate docet.</l> 
+<l>Prosperitas arridet ei cumulata, nepotum</l>
+<l rend="indent">Quinta beatificat, linea visa patrem.</l> 
+<l>Annis inde decem labentibus, uno</l>
+<l rend="indent">Dempto, mortis adest irrevocata dies.</l> 
+<l>In cinerem redit, ante cinis, satur astra serenat</l>
+<l rend="indent">Spiritus innocuo corpore vernat humus.</l> 
+<l>Tobiam mors ausa rapit, pietatis asylum</l>
+<l rend="indent">Mergit humus, mergit flebilis umbra diem.</l> 
+<l>Lex cum legifero jacet obruta, remige classis,</l>
+<l rend="indent">Rivus fonte, jubar lampade, sole dies.</l> 
+<l>Eclypsis radium, speculum cinis, umbra nitorem</l>
+<l rend="indent">Mors patrem patriae perniciosa rapit.</l> 
+<l>
+<pb ed="PL" n="976C"/>Commutatur ei patria via, pace tumultus,</l>
+<l rend="indent">Nubila luce, polo terra, quiete labor.</l> 
+<l>Da gemitus, Judaea, dole Synagoga duobus</l>
+<l rend="indent">Palescis radiis orba, nitoris egens.</l> 
+<l>Eclypsin pateris duplicem, caligine mortis</l>
+<l rend="indent">Heu! jacet in tenebris mersa lucerna duplex.</l> 
+<l>Orba patrocinio gemina lamenta, sepultis</l>
+<l rend="indent">Legitimis, legem legis egere dole.</l> 
+<l>Ecce secundus obit Tobias nomine, morum</l>
+<l rend="indent">Lampade patrissans, dogmate, laude, statu.</l> 
+<l>Heu! tenor exspirat legales, utroque sepulto</l>
+<l rend="indent">Tobia trabea religionis egens.</l> 
+<l>Parca per antiphrasin mors, incipe parcere, cesset</l>
+<l rend="indent">Antiphrasis, verum nomen habere studet.</l> 
+<l>Visne bonis, justis vel sanctis parcere? parce,</l>
+<l rend="indent">
+<pb ed="PL" n="976D"/>Parce; bonus, justus, sanctus uterque fuit.</l> 
+<l>Alter in alterutro dum vitam duxit, in uno</l>
+<l rend="indent">Alterius votis, alteruterque fuit.</l> 
+<l>Dum discernit idem binarius esse videtur</l>
+<l rend="indent">Mendax, dum numero sunt duo, rebus idem.</l> 
+<l>
+<pb ed="PL" n="977A"/>Mentitur dum scindit eos binarius, ausus</l>
+<l rend="indent">Dimidium toti continuare suo.</l> 
+<l>Amborum titulos, natura recolige, dando</l>
+<l rend="indent">Pauper, quae dederis retrahe, dives eris.</l> 
+<l>Ambo boni, pius hic, pietas erat ille; fidelis</l>
+<l rend="indent">Hic erat, ille fides; hic sacer, ille sacrum.</l> 
+<l>De torrente tua potavit uterque, recepti</l>
+<l rend="indent">In patria nectar spirituale bibunt.</l> 
+<l>Nomine, re similes, pax coelica, pax in idipsum</l>
+<l rend="indent">Pascit, et occasum non habitura quies.</l> 
+<l>Sanctum sancta patrem soboles imitantur, honesta</l>
+<l rend="indent">Innocuum, stabilem sobria, justa pium.</l> 
+<l>Horum vita decens, sacra conservatio quippe</l>
+<l rend="indent">Insequitur truncum virgula, membra caput.</l> 
+<l>Est Domino soboles Tobiae grata, sapore</l>
+<l rend="indent">
+<pb ed="PL" n="977B"/>Radicis redolent vimina, spirat odor.</l> 
+<l>Hanc refovet summus pater, ut discursibus aevi</l>
+<l rend="indent">Eulogiis hominum, patris abundat ope.</l> </div>
+<div type="textpart" n="15">
+          <head>EPILOGUS AUCTORIS.</head>
+<l>Sisto ratem, quia portus adest, has fronte beati</l>
+<l rend="indent">Hieronymi praesens urceus haurit aquas.</l> 
+<l>Vivite Tobiae tituli, vos nullus obumbret</l>
+<l rend="indent">Livor, nulla lues, nulla procella premat.</l> 
+<l>Non favor appetitur, aut famae fistula; scribo</l>
+<l rend="indent">Cunctis, scribo Dei munere, scribo Deo.</l> 
+<l>Vobis hexametrum desit Galteridos uti</l>
+<l rend="indent">Pentametris elegis Vindocinensis amat.</l> 
+<l>Vos elegos magis elegi, quia legis amico</l>
+<l rend="indent">Vos metricae metrica censeo lege legi.</l> 
+<l>
+<pb ed="PL" n="977C"/>Succinctis opus est elegis, elegia claudum</l>
+<l rend="indent">Vindicat ornatus integritate pedum.</l> 
+<l>Non placet aut placeat elegis hyperbaton, uti</l>
+<l rend="indent">Succincte brevitas enucleata juvat.</l> 
+<l>Pentameter minor hexameter, velut armiger umbram</l>
+<l rend="indent">Explicat aut claudit anterioris iter.</l> 
+<l>Hexameter praeit ut Dominus, vestigia claudit</l>
+<l rend="indent">Armiger obliquat languidiore gradu.</l> 
+<l>Quis metrum mutilet, seu Baucis oscula, metra</l>
+<l rend="indent">Intercisa magis integritatis habent.</l> 
+<l>Vocum congeries prolixa, noverca favoris</l>
+<l rend="indent">Displicet, excurrit, labitur, auris abest.</l> 
+<l>Digreditur citius epulum, per fraccina plena</l>
+<l rend="indent">Lance, minutiolis carmina coela patent.</l> 
+<l>
+<pb ed="PL" n="977D"/>Hos elegos distingue, placent; distinctio cesset,</l>
+<l rend="indent">Fructus abest, errat clausula, sensus hebet.</l> 
+<l>Nullus ad auctorem fiat respectus honore</l>
+<l rend="indent">Thematis hoc lector experiatur opus.</l> 
+<l>
+<pb ed="PL" n="978A"/>Thema suum festivat opus, non auctor honestas</l>
+<l rend="indent">Materiae celebris materiata juvat.</l> 
+<l>Si qua boni scintilla patet, stillat bonitatis</l>
+<l rend="indent">Fronte, Deus bona dat quisque ministrat homo</l>
+<l>Plasma dat obsequium, Deus incrementa propinat</l>
+<l rend="indent">Grata, ministerium lingua, charisma Deus.</l> 
+<l>Fructificat Deus in famulis, divina supellex</l>
+<l rend="indent">Est homo, ponit homo semina, grana Deus.</l> 
+<l>Dispensat figulus artem per vascula, fractis</l>
+<l rend="indent">Utitur ad stabilis integritatis opus.</l> 
+<l>Unde prophetiae Caiphas habet, unde Pilatus</l>
+<l rend="indent">Verba malis fruitur ad bona patris amor.</l> 
+<l>Quae tibi dat Turoni metra Vindocinensis alumna</l>
+<l rend="indent">Perlege Parisius, Aurelianus habe</l>
+<l>Rivulus aridolus de vena paupere pingues</l>
+<l rend="indent">
+<pb ed="PL" n="978B"/>Serpit ad areolos pauperiore gradu.</l> 
+<l>Verborum placuit macies infantia, metri</l>
+<l rend="indent">Floris egena, carens schemate, nuda tropis.</l> 
+<l>Vera loquens non pingo metrum, ne picta supellex</l>
+<l rend="indent">Carminis incurrat ambitionis onus.</l> 
+<l>Vernans metaphoris, epithetis fabula, nugis</l>
+<l rend="indent">Ebria venator credulitatis opem.</l> 
+<l>Vera negant pingi, quia vera relatio vocum</l>
+<l rend="indent">Nescit adulari, floridiore sano</l>
+<l>Littera non fallit perimit perversa legentem</l>
+<l rend="indent">Littera, vivificat spiritualis odor.</l> 
+<l>Ad quoscunque potest rivales, conjuge sensu</l>
+<l rend="indent">Postposito, meretrix littera flectit iter.</l> 
+<l>
+<pb ed="PL" n="978C"/>Cum vetito sensu vox peccat adultera, casus</l>
+<l rend="indent">Convertit dubios amphibolia biceps.</l> 
+<l>Amphibolia nocet, nocet aequivocatio, plura</l>
+<l rend="indent">Unicus aequivocat significata sonus.</l> 
+<l>Summus Aristoteles ut protestatur elenchis</l>
+<l rend="indent">Sex phantasias voce latere docet.</l> 
+<l>Nunquid dicatur, sed cur perpendite: quippe</l>
+<l rend="indent">Quodlibet intitulat mens operantis opus.</l> 
+<l>Imperium tibi sit, rex Christe, potentia, virtus,</l>
+<l rend="indent">Gloria, majestas, laus, diadema, decus.</l> 
+<l>Existens alius, non aliud quam ut Pater, imo</l>
+<l rend="indent">Cum Patre non idem, unus idemque Patris</l>
+<l>Et Pater et Natus et Spiritus est Deus, unus</l>
+<l rend="indent">Et plures; tres sunt, non tria, tres et idem</l>
+<l>Est personarum distinctio trina, sed una</l>
+<l rend="indent">
+<pb ed="PL" n="978D"/>Est una, Deus unicus, una nois</l>
+<l>Natus es ancilla Deus, ut baptismatis almo</l>
+<l rend="indent">Fonte renascatur et renovetur homo.</l> 
+<l>Natus es ex ramo radix, sol sidere, totum</l>
+<l rend="indent">
+<pb ed="PL" n="979A"/>Particula, figulus vase, colonus agro.</l> 
+<l>Conscendit apex convalli, praepura sacco</l>
+<l rend="indent">Rex famulae, cineri lampas, oliva rubo.</l> 
+<l>Ne dispergat opes lupus hostis, cardine clauso</l>
+<l rend="indent">Intrat et exit ovis pastor et agnus ove.</l> 
+<l>Prodit messe sator, genitrix sit filia Patris,</l>
+<l rend="indent">Et geniti lactat filia Virgo Patrem.</l> 
+<l>Felix conjugium, dum se sacra verba maritant</l>
+<l rend="indent">Auricolae Verbum fit caro, patre carens:</l>
+<l>Angelus obstetrix, pater infans, sermo maritus,</l>
+<l rend="indent">Auris sponsa, parens nata, creator homo.</l> 
+<l>Intus et exterius totus, quia Virgine totus,</l>
+<l rend="indent">Totus apud Patrem, totus ubique Deus.</l> 
+<l>Felix partus, ubi caput orbe capacior alma</l>
+<l rend="indent">Virgo Deum, soli pervia, sola Deo.</l> 
+<l>
+<pb ed="PL" n="979B"/>Felix partus, ubi parit aula pudoris, aperta</l>
+<l rend="indent">Quanquam clausa, velut sole micante vitrum.</l> 
+<l>Excludit fragilis naturae crimina, poenam,</l>
+<l rend="indent">Non culpam retinens Virgine sumpta caro.</l> 
+<l>
+<pb ed="PL" n="980A"/>Cur poenam retinens puniri venerat unde</l>
+<l rend="indent">Probra pati voluit, sputa flagella crucem?</l> 
+<l>Rex pie, Rex fortis, Rex optime, te benedicant</l>
+<l rend="indent">Cuncta, Creatorem testificata suum.</l> 
+<l>Sit tibi laus, quia vivo; loquor quia paucula scribo</l>
+<l rend="indent">Metra, tuum teneor concelebrare decus.</l> 
+<l>Quod portem teneo, tibi grates exigo, quamvis</l>
+<l rend="indent">Laus humana Deum magnificare nequit.</l> 
+<l>Te laus nulla canit, quia significatio vocum</l>
+<l rend="indent">Deficit auctorem significare suum.</l> 
+<l>De virtute tua vocum penuria cogit</l>
+<l rend="indent">Nos, quasi vagitu deficiente, loqui.</l> 
+<l>Trinus et unus ades scribenti, ternus in uno,</l>
+<l rend="indent">Unicus in trino, sis benedictus. Amen.</l> 
+<l>Insontes elegi dormite, quiescite, vobis</l>
+<l rend="indent">
+<pb ed="PL" n="980B"/>Compatior, fessis in paritate pedum.</l> 
+<l>Explicit, expletum Tobiam qui legit, instet</l>
+<l rend="indent">Tobiam merita religione sequi.</l> 
+<p>
+            <emph>
+              <pb ed="PL" n="979"/> <hi>Anno Domini</hi> 1315, <hi>Tiburtii et Valeriani</hi>.</emph>
+</p>
+</div>
+      </div>
+</div></body></text></TEI>

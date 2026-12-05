@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Landuleum</title>
+      <author><persName>Anastasius bibliothecarius</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Anastasius bibliothecarius</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1841">1841</date>
+        <biblScope unit="volume">41</biblScope>
+        <biblScope unit="column" from="818" to="818"/>
+        <idno type="mlat-text">7417</idno>
+        <idno type="mlat-source">AnaBib.EpAdLa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1042/859/7417"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad Landuleum</head>
+
+<p>LANDULEO <hi>egregio et Deo digno episcopo Capuano,</hi> 
+ANASTASIUS <hi>exiguus Apostolicae bibliothecarius, in
+Domino salutem.</hi> 
+
+        </p>
+        <div type="textpart" n="1">
+            <head>1.</head>
+          <p>
+ Quia sancta Ecclesia, cui Venerabilitas tua
+praeesse decenter agnoscitur, beati Stephani reliquiis
+et memoria celebris et insignis habetur, ac per hoc
+magno erga ejus reverentiam Sanctitas tua flagrat
+affectu; ratum duxi, penes Mantuanam urbem Sedis
+apostolicae legationis apud Augustos explenda causa
+degens, Translationem ipsius sacri corporis graece
+conscriptam, ac ex improviso delatam, latineque
+nusquam a me ante prorsus inventam, romano dare
+sermoni, tuaeque piae destinare devotioni: quatenus
+per hoc et otiositatis a me rancor excluderetur, et
+latinitas tantorum miraculorum cognitione minime
+fraudaretur. Accidit autem, ut etiam super hoc a
+<pb ed="PL" n="818"/>
+praefatae urbis incolis obnixe rogarer, eo quod illic
+hujus martyris habeatur templum, honesta qualitate
+constructum.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ Suscipe itaque hoc opusculum, et mira quae primus
+Christi Domini Martyr atque Diaconus post
+transitum gessit, quaeque forte hactenus ignorasti,
+comperiens, laudes auctori dignas repende: diemque
+anniversarium, mei quoque non immemor, in hujus
+mirabilis translationis celebrationem solemniter age.
+Sed quoniam tunc temporis ibidem positus sermonem
+nihilominus quem de virginitate super Anna et Simeone,
+imo quem de tribus professionibus Amphilochius
+Iconii praesul habuerat, interpretatus sum, et
+hunc quoque cum memorato simul opusculo Sanctimoniae
+tuae mittere procuravi. Spirituali quippe nil
+fere commodius duxi, quam spiritualia offerenda.
+Beatitudo tua in aeternum valeat mei memor, impetrantibus
+Dei sedes orationibus suis.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

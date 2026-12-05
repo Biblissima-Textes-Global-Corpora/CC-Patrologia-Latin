@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Eucharistion</title>
+      <author><persName>Honorius Augustodunensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Honorius Augustodunensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">172</biblScope>
+        <biblScope unit="column" from="1249A" to="1249B"/>
+        <idno type="mlat-text">10987</idno>
+        <idno type="mlat-source">HonAug.Euchar2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2211/5948/10987"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>PROLOGUS.</head>
+
+<pb ed="PL" n="1249A"/>
+<p>In multa messe Domini ardenter desudanti finito
+ labore frui requiei renumeratione. Hortum
+sponsae, frater amplectende, ingressus Spiritu sancto.
+Inter lilia in areolis aromatum quaesiturus, non
+uno pulchro visu vel suavi odore pomorum tantum,
+uti quibusdam moris est, delectaris; sed etiam ipso
+gustu diversorum fructuum satiari affectaris. Et cum
+facili manu cujuslibet arboris valeas cacumen inclinare;
+poscis tamen a me; ut velim desiderabilis
+ligni vitae ramos sibi incurvare, quatenus fructum,
+immortalitatem conferentem, queas absque labore
+manu attingere, quo salubre pestifero mortis edulio
+laborantibus possis antidotum porrigere. Est namque
+in campis scripturae discurrentibus familiare
+<pb ed="PL" n="1249B"/>
+aliorum studium, aliorum opus commendare. Sicuti
+mutuo se amantes varios de pratis flores legentes,
+serta ab aliis contexta sibi tollere, a se autem nexa
+solent aliis imponere. Quia ergo id fraterne petis,
+quid de Dominico corpore sentiam, ad utilitatem
+aliorum quam brevissime expediam.</p>
+</div>
+</div></body></text></TEI>

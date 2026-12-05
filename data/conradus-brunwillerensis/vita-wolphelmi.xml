@@ -1,0 +1,1963 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita Wolphelmi</title>
+      <author><persName>Conradus Brunwillerensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Conradus Brunwillerensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">154</biblScope>
+        <biblScope unit="column" from="405" to="434A"/>
+        <idno type="mlat-text">10502</idno>
+        <idno type="mlat-source">ConBru.VitWol</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2048/5467/10502"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>OBSERVATIONES PRAEVIAE.</head>
+<div type="textpart" n="1">
+          <head>1.</head>
+          <p>
+ Beatus Wolphelmus, tertius monasterii Brunwillerensis abbas, vitae suae scriptorem habuit unum e suis
+discipulis, Conradum nomine, qui sancti magistri sui gesta, ut pleraque viderat, ac de caetero ab aliis viris
+fide dignis audierat, scriptis fideliter et accurate commendavit. Illud opus paucis post beati viri obitum
+annis scriptum fuisse patet, tum quod Everhardo proximo Wolphelmi successori sit nuncupatum, tum ex
+fine prologi, ubi auctor sic loquitur:  « Quod si ullius fides haesitaverit, tot exstant idonei testes quot ex
+illius temporis collegio fratres usque nunc permanent superstites. « Conradi vero ipsius elogium paucis his
+verbis describit Trithemius in Chronico Hirsaugiensi ad annum 1091, ubi de Wolphelmo agens ait:  « Ejus
+vitam plenam virtutibus et signis Conradus monachus atque discipulus ejusdem veraci narratione descripsit
+ad Everardum Brunwillerensem et Hermannum Sancti Pantaleonis abbates; qui Conradus, cum
+esset in sacris saecularibusque litteris non infime doctus, et a bono doctissimoque praeceptore optime in
+omni scientia imbutus, composuit et alia quaedam opuscula quibus ingenii sui acrimoniam ad posteritatis
+notitiam transmisit. »  Quaenam sint illa opuscula quae edidit Conradus, nos latet, nisi quod idem Trithemius
+in Sangallensi Hirsaugiensis Chronici editione et in Catalogo virorum illustrium, alterum librum de
+beati Wolphelmi miraculis praeter ejus Vitam, ac complures sermones ab eo editos fuisse dicit, cum aliis
+opusculis quae sibi incognita fatetur. Laudatum hic a Trithemio De miraculis librum, si alius fuerit a
+Vita quam Bollandiani exhibent, excidisse facile crediderim, cum neque a Surio, neque a Bollandianis, ad
+quos multa de Brunwillerensibus sanctis transmissa sunt, editus fuerit.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ Porro ex hac Conradi Vita plerique auctores qui postea secuti sunt beati Wolphelmi elogium contexuere,
+quales sunt ex recentioribus Yepesius tomo VI Annalium Benedictinorum, Bucelinus in Menologio
+Benedictino, aliique ordinis nostri historiae scriptores, et inter caeteros ipse Trithemius, qui in Chronico
+Hirsaugiensi haec ad annum 1091 habet:  « Eodem anno quo in abbatem fuerat electus Gebhardus, tribus
+videlicet et septuaginta diebus ante obitum sancti Patris Wilhelmi, anno Christianae salutis 1091 x Kalendas
+Maii, mortuus est venerabilis atque sanctissimus ille Brunwillerensis coenobii abbas, Wolphelmus
+nomine, vir tam in divinis Scripturis quam saecularibus litteris egregie doctus, cujus sanctissima conversatio
+multis profuit ad salutem. Magna inter duos istos reverendissimos viros, Wilhelmum Hirsaugiensem
+et Wolphelmum Brunwillerensem familiaritas pari fuit sanctitate comparata, quae usque ad
+mortem utriusque inviolata permansit, »  etc. Iisdem elogiis eum exornat in Catalogo virorum illustrium.
+qui Germaniam suis scriptis illustrarunt, ubi etiam opuscula ab ipso edita recenset. « Wolphelmus,
+inquit, abbas . . . , vir in divinis Scripturis eruditus, et in saecularibus litteris egregie doctus, vita et conversatione
+devotus atque sanctissimus, et multorum miraculorum patratione clarus, ingenio subtilis et
+comptus eloquio, metro excellens et prosa. Scripsit nonnulla praeclara volumina, sed pauca eorum ad
+notitiam meam pervenerunt. Contra Berengarium Turonensem de sacramento altaris edidit parvum, sed
+necessarium opus ad Meginhardum abbatem, lib. I. Sermones quoque multos ad fratres, et varias ad
+diversos epistolas. Carmina etiam multa et elegantia vario genere metri composuit, et epigrammata super
+omnibus voluminibus suae bibliothecae ordinavit. Alia quoque nonnulla scripsisse dicitur, quae ad notitiam
+nostrae lectionis minime venerunt. »  Ejus opusculum De sacramento altaris, cujus Baronius meminit ad
+annum 1059, Conradus Vitae inseruit num. 10, in quo illud singulare observari potest quod Berengarius
+Dominum Christum ad discipulos januis clausis ingressum fuisse negaverit, quem errorem ab aliis auctoribus
+ei fuisse tributum nusquam invenimus.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ Praeter monasteria Sancti Maximini Trevirense et Sancti Pantaleonis Coloniense, in quibus privatam
+vitam egit beatus Wolphelmus, aliis tribus praefuit, quae non solum sanctissima vita, sed etiam cura pastorali
+<pb ed="PL" n="405"/>
+et paterna sollicitudine egregie illustravit. Primum est Gladbacense in agro Juliacensi, alterum vero
+Sigeburgense trans Rhenum; sed cum ibi exterioribus negotiis supra modum gravaretur, ab Annone
+Coloniensi episcopo ad Brunwillerense monasterium, quod aliquot leucis ab eadem urbe distat, translatus
+est; ibique usque ad vitae finem perseveravit. Monasterium istud Erenfrido seu Ezzoni comiti
+palatino originem suam debet, qui illud in honorem sancti Nicolai cum uxore sua Mathilde, Ottonis secundi
+imperatoris filia, construxit, operam promovente beato Poppone abbate Stabulensi, qui ibi Ellonem
+abbatem primum instituit, anno circiter 1024. Ezzonis comitis Mathildisque ejus uxoris ac filiorum Vitam ad
+nos transmisit R.  P. Willelmus Wlfrath, prior Sancti Pantaleonis Coloniensis; sed cum jam a Bollandianis
+ad diem 21 Maii edita sit, nonnullisque fabulis aut dubiis rebus videatur interpolata, eam omittere visum
+est. Id solummodo notandum velim Ezzonis filias sex totidem ordinis nostri monasteriis praefuisse, praeter
+Richezam Poloniae reginam, erga Brunwillerense monasterium munificentissimam. Monasteriorum autem,
+et ipsarum nomina sic recenset ille auctor:  « Adheleit in Nivilla monasterio, Theophanu in Asynde,
+Heileweig in Nussia, Mathilt in Didinckirica atque Wilica, Ida in monasterio Sanctae Mariae in Colonia,
+Sophia similiter in monasterio Sanctae Mariae Moguntiae, atque Gandersheim, sanctimonialibus feminis
+sunt praelatae loco regiminis. » </p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Caeterum cum Wolphelmus nondum publico decreto inter sanctos annumeratus sit, nullaque etiam
+apud Brunwillerenses nostros, ut quidem scribit Henschenius, officio publico colatur, eum <hi>beati</hi> titulo
+donasse satis fuit. Quamvis in catalogo reliquiarum ejusdem monasterii, qui ad nos transmissus est,
+inter alias recenseatur <hi>caput beati Wolphelmi,</hi>  « cujus, inquit, catalogi scriptor, ossa reliqua per bella
+huc illuc distracta et asportata fuerunt violentia militum. »  Quae sane indicant ejus sacras reliquias e
+terra levatas fuisse ac publicae venerationi expositas. Unde Gelenius libro tertio De admirandis Coloniae
+Agrippinae, inter festa peculiaria monasterii Brunwillerensis, festum sancti Wolphelmi ad diem 22 Aprilis
+assignat. Quo quidem die memoriam ejus recolunt Martyrologia Benedictina Arnoldi Wionis, Hugonis
+Menardi et Benedicti Dorganii, Molanus in additionibus ad Usuardum, Martyrologium Germanicum, Philippus
+Ferrarius in Catalogo sanctorum qui in Martyrologio Romano non habentui, aliique passim ejusmodi
+auctores.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="2">
+        <head>PROLOGUS.</head>
+
+<pb ed="PL" n="405sq"/>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="405A"/>Dominici gregis pastoribus, rectoribusque vigilantissimis,
+Everhardo videlicet coenobii
+Brunwillerensis, et Herimanno in Colonia beati
+Pantaleonis, Conradus infimus omnium sub regulari
+proposito, coronam vigilantibus repositam a
+Domino. Hortamini, Patres excellentissimi, nos vitam
+beati Wolphelmi abbatis scriptis depromere,
+secundum a Deo vobis collatam praescientiam, non
+modicam hinc fidelibus providentes aedificationis
+gratiam. Satagitis enim ut virtutum ejus exempla
+ad notitiam legentium litteris deducta, bene vivendi
+piis mentibus pariant instituta. Sed quid, Patres
+illustrissimi, id placuit injungere nobis, dum nec
+scientia suppetit, nec facundia sermonis suppeditat?
+Porro in jubendo vestra tanta est auctoritas, ut,
+<pb ed="PL" n="405B"/>
+licet quod exigitis paveamus, omnino tamen negare
+vobis nefas esse ducamus. Liceat autem sub exemplo
+rei visibilis, plenius vobis declarare qua sumus
+hactenus suspensi dilatione. Nostis quod absque
+dubio acies oculorum solis succumbat reverberata
+splendore; quanto magis scintilla nostrae scientiae,
+si altiora se praesumpserit attentare? Verum, ne
+sanctitatis illius testimonium diutius differendo
+videamur subtrahere, quamvis mole videamur
+victi succumbere, vestris tamen votis, pro virium
+nostrarum facultate, statuimus obedire. Dat ausum
+etiam vel fiduciam istud praesumendi, quod
+quisque pro suo modulo, in Domini legitur obtulisse
+tabernaculo: alius aurem et argentum; alius
+purpuram vel coccum tinctum; alius pelles rubricatas
+<pb ed="PL" n="405C"/>
+arietum. Bene autem agitur nobiscum, si pilos
+<pb ed="PL" n="406A"/>
+obtulerimus caprarum. Haec autem omnia cum
+allegorica sint, ut catholici doctores tradunt, in diversis
+donariis gratiarum genera distinguentes, in
+pilis caprarum, quibusdam locis verba exprimi voluere
+laudationum. Unde, quoniam per scientiae donum,
+vel affluentiam meritorum, perfectionem illam
+attingere nequimus auro figuratam et argento, purpura,
+vel cocco bis tincto, caeterisque donariis: cupimus
+saltem pilos offerre caprarum, quod est, vitulos
+labiorum nostrorum; quatenus in tabernaculo
+Domini utcunque nos contingat utiles inveniri, ne
+vacui prorsus appareamus in conspectu Domini. Itaque
+virorum illustrium actibus vel triumphis traditis
+litterarum monimentis, triplex inesse commodum
+reperitur utilitatis, dum studio aemulandae pietatis,
+<pb ed="PL" n="406B"/>
+tot plerique modis illorum informantur exemplis.
+Sunt quippe instrumenta bonorum operum errantium
+via, poenitentium venia, perseverantium spes et
+corona. His tribus generibus differentiarum vim profecto
+patitur regnum coelorum <note>(Matth. XI, 12)</note>, dum
+errans corrigi, poenitens justificari, perseverans contendit
+salvari. Laudes etiam divinae attolluntur, dum
+ad exemplum fidelium, sanctorum merita ad memoriam
+revocantur. Ne vero plura replicando fastidium
+legenti faciam, per haec omnia ad illud tendit
+oratio, ut doceam sanctorum merita, rediviva fidelium
+votis semper accipere incrementa; dum superna
+gratia illorum fecunditatem mentibus praestat, et
+fructificandi gratiam subministrat. Igitur sancti ac
+beatissimi Wolphelmi abbatis vitae seriem explicaturi,
+<pb ed="PL" n="406C"/>
+nil aliud prorsus intendimus prosequi, quam quod
+<pb ed="PL" n="407A"/>
+ab idoneis testibus contigit audiri, seu quod aliquot
+annis ministrantibus vel astantibus sibi, divina nobis
+gratia contulit intueri. De quibus, si ullius haesitaverit
+<pb ed="PL" n="408A"/>
+fides, tot nobiscum exstant idonei testes, quot ex
+illius temporis collegio fratres nunc usque manent
+superstites.</p>
+        </div>
+</div>
+
+<div type="textpart" n="3">
+        <head>INCIPIT VITA.</head>
+
+<pb ed="PL" n="407"/>
+<div type="textpart" n="1">
+          <head>2. </head>
+<p>
+            <pb ed="PL" n="407Asq"/>Igitur gloriosus Domini confessor Wolphelmus
+in Ribuarensi pago ex illustri prosapia ortus,
+Dei, omnem justum gratuito illuminantis, praeveniente
+gratia, lineam generosae propaginis ornavit
+titulo sanctitatis. Qui merito juxta etymologiam, vel
+idioma linguae regionis illius, Wolphelm dignoscitur
+appellatus, quoniam pro castris Domini contra
+<pb ed="PL" n="407B"/>
+immanissimum lupum, id est diabolum, galea
+salutis munitus, erat congressurus; quod quam efficaciter,
+quam strenue, pro re, pro tempore, nomini
+contendens gestis congruere, studuerit exercere,
+loco suo lector plenius poterit invenire. Pater vero
+ipsius, Frumoldus nomine, ut ex nominis ejus liquet
+expressione, probus modis omnibus floruit actione.
+Hic genere moribusque sibi competentem,
+Evezam nomine, sortitur uxorem: quibus, juxta
+Apostolum, honorabile connubium et torus exstitit
+immaculatus <note>(Hebr. XIII, 4)</note>; quoniam matrimonium
+non contraxere causa explendae libidinis, sed gratia
+procreandae sobolis. Qui genere clari, et inter suos
+quodam innocentiae privilegio insigniti, erant christianae
+religionis devotissimi cultores, fidei dote pollentes,
+<pb ed="PL" n="407C"/>
+charitate ferventes, pietatis amatores, juxta
+Apostolum, bonum operantes ad omnes <note>(Gal. VI, 10)</note>.
+Verum domina Eveza, ut illustrem exponam familiam
+et alti sanguinis decus, ex cujusdam illustrissimi
+comitis, Sicconis nomine, stirpe descenderat,
+quem et ampla praediorum spatia, et utriusque sexus
+numerosa familia, sed et militaris animi commendabat
+audacia. Hic, quod opibus et nobilitate sit celsius,
+justitiam aequitatemque sectatus, qua Deo nil
+invenitur acceptius, totis elaborabat nisibus ut, sicut
+propaginem magnificentia generis, ita et illustraret
+operibus pietatis. Unde procul dubio innuitur hunc
+justum tamque praeclari meriti virum, ex modestis
+et piis parentibus ortum, quanquam plerosque legamus
+<pb ed="PL" n="407D"/>
+justorum ex parentibus editos impiis, veluti
+rosae gignuntur ex spinis. Genitricem vero ejus, quam,
+exemplo Rachelis, pro filio doloris ac dexterae, in
+benedictione seminis Abrahae hunc constat peperisse,
+dubium non est, cum Anna Samuelis matre, vicem
+a Deo commodati fenoris meruisse. Pari quippe voto
+haec filium invenitur obtulisse Domino. De qua etiam
+plane sentiendum, quod non minus placuerit in tabernaculo
+Domini propter commercium conjugii,
+quam si toro minime fuisset sociata virili; hinc etenim
+<pb ed="PL" n="408Asq"/>
+potius laudis ejus videtur propagari titulus,
+quod tam bene redolentis floris fructum ad totius
+Ecclesiae edidit statum, quam quod clarissimum
+stemmatis ramum, ab anteritate dignoscitur traxisse
+priorum. Magis denique Omnipotens uniuscujusque
+approbat mentem, quam conditionem, dum liber ac
+servus, unum profecto in Domino sumus. Ea vero
+<pb ed="PL" n="408B"/>
+solum, praeter omnem mundi gloriam, Deo probatur
+grata libertas, eamque nobilitatem non eximet ulla
+vetustas, si quid boni, si quid recti aut nos ipsi fecerimus,
+aut talium studiosos successores habere
+meruerimus.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>3.</head>
+          <p>
+ Primam itaque humani incrementi beatus Wolphelmus
+ascendens lineam, auspice Deo, de infantia
+ad bonae indolis transiit pueritiam. In qua aetate,
+et liberalium artium disciplinam est professus, et
+suorum instantia, Coloniae apud aedem beati Petri
+apostolorum principis, corpori congregationis sociatus.
+Quo temporis articulo, post juniorem Ottonem
+sceptrum imperii Henrico secundo feliciter administrante,
+rebus quidem bellicis viro potentissimo,
+circa ecclesiasticas vero disciplinas solertissimo,
+<pb ed="PL" n="408C"/>
+sanctus Heribertus, toto jam orbi fama sanctitatis
+notissimus, sanctae Coloniensi Ecclesiae praesidebat
+episcopus. Qui beatissimus pontifex, jam ultimae
+aetatis senio fessus, famulum Dei Wolphelmum, tam
+corpore adhuc quam et malitia parvulum, more sibi
+Christianae religionis oblatum, ut evangelicum Dominus
+parvulum, in medio statutum benedixerat, et
+per sacri chrismatis unctionem, sanctique Spiritus
+invocationem, in filiorum Dei transtulerat sortem.
+Porro ne inanis, aut vacua, vel certe fortuita in illo
+posset aestimari tanti benedictio viri, sancti Spiritus
+attractus calore, ad contemplativam vitam toto jam
+mentis desiderio coeperat anhelare, satisque fecisset
+votis, si immaturitas id non impedisset aetatis. Verum
+<pb ed="PL" n="408D"/>
+quanto naturali processu augmentum capiebat virium,
+tanto in dies sancti fervoris illius crescebat
+desiderium.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>4.</head>
+          <p>
+ Fuit autem ut corpore castus, ita mente sobrius,
+tantam possidens gratiam vultus, ut quodammodo
+angelicus ejus putaretur aspectus. Praeter haec
+divinae pietatis indicia, in eruditione Scripturarum
+tantam promeruit efficaciam, ut quod semel legendo
+adverteret, perpetuo retineret. Quod plerumque, ut
+credimus, occulto Dei agebatur judicio, ne beatissimo
+<pb ed="PL" n="409A"/>
+viro, in aliquo scientiae deesset plenitudo. Igitur,
+exceptis divinorum voluminum paginis, quidquid
+poeta cecinit, orator facundus disseruit, philosophus
+excogitavit, quadam penna altioris sensus penetravit.
+Quanquam vero tanta juvenis scientia praeditus
+claruerit, nunquam tamen hinc jactantiae vitio elatus
+succubuit, memor dicentis Apostoli: Nolite seduci
+per inanem sapientiam hujus mundi <note>(Ephes. V, 6)</note>.
+Tanta autem gravitas, tanta morum illi inerat maturitas,
+ut palam cunctis daretur intelligi, vas illum
+electionis existere. Nullam vero pro carnali ingenuitate
+sibi patiebatur reverentiam exhiberi, utilius
+censens amore Christi se humilem exhibere personam,
+quam animum habere degenerem. Ineptas
+etiam fabulas, juvenumque lasciviam declinabat,
+<pb ed="PL" n="409B"/>
+venenatas adulantium linguas abhorrebat; vaniloquium,
+levitatem oculorum, totiusque motus corporis,
+anchora cohibebat gravitatis. Considerans itaque
+et perpendens magister scholarum hunc illius in omnium
+virtutum disciplinis profectum, gaudebat doctrinae
+illi impendisse studium, quem perfectionis
+cernebat attigisse fastigium. Arctius itaque sibi eum
+eligens annectendum, honorificentiusque servandum,
+assumpsit illum consortem participemque laboris,
+onus cum illo partiens regendae disciplinae scholaris,
+Fervebat itaque in eo magnifice studium, jugi exercitatione
+Scripturarum: et, quoniam scientiae illius
+thesaurus non occultabatur absconditus, fiebat ubique,
+fama vulgante, celeberrimus. Hinc non minor
+de longinquo, quam ex proximo, studiosorum illum
+<pb ed="PL" n="409C"/>
+clericorum expetebat frequentia, praesenti auditu cupientium
+experiri quanta in illo veri Salomonis vigeret
+sapientia. Verum sicuti nulla eum argumentatione
+concludere, sic nulla tam argutae propositionis
+valebant documenta proponere, quae concite non solverentur,
+convenienti historica vel allegorica expositione.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>5.</head>
+          <p>
+ Itaque novorum iste ac veterum de bono thesauro
+sui cordis prolator, animadvertens quantae
+impossibilitatis sit duobus dominis servire <note>(Luc. XVI,
+13)</note>, ut uni Deo, cui servire regnare est, liberiori
+animo posset inhaerere, saeculo penitus deliberat
+renuntiare. Juxta illud ergo Gregorianum <note>(lib. II,
+Dialog., c. I)</note>, pedem quem quasi in ingressu mundi
+<pb ed="PL" n="409D"/>
+posuerat, retrahens, ruptis terrenarum voluptatum
+catenis, morarum impatiens, fugam iniit, latenter
+discessit, sanctumque Maximinum in Treverica urbe
+expetiit, ubi sub venerabilis Patris Bernardi
+regimine, amplius et perfectius tunc temporis monachicam
+vitam fervere cognovit. Ibi praeoptati diu
+<pb ed="PL" n="410A"/>
+voti compos effectus, se monachum est professus,
+senisque cum Seraphim alis amictus, Deum excelso
+gloriae solio subnixum tranquilla mentis acie contemplari
+laetatur. Quod ne abusive videatur prolatum,
+noverit lector, Romana auctoritate decretum,
+illius ordinis habitu significantiam exprimi
+sex alarum. Duas alas, illo quo totius corporis velatur
+altitudo: duas, quo brachiorum tegitur latitudo;
+duas vero superiores, invicem sibi junctas, capitis
+operimento. Quod quia priorum sancta definivit
+auctoritas, nulla argumentatione refellere habet
+posteritas, cum videatur et crucis per omnia speciem
+gerere ejusdem habitus inspecta qualitas. Quam
+crucem beatus Wolphelmus, ut alter Paulus, vel
+Antonius, non tantum exterius assumens, sed et
+<pb ed="PL" n="410B"/>
+interiori homini indissolubiliter astringens, onere
+saeculi expeditus, sequebatur Christi vestigia, expansis
+in suae exaltationis ligno manibus ad se
+trahentis omnia.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>6.</head>
+          <p>
+ Colonienses interea, quibus non leviter ferendum
+videbatur tantae sanctitatis viro carere, ubi ubi
+requisitum, tandem audientes Treviris angelicae
+conversationi studere, invicem contulerunt qualiter
+eum possent repetere. Hinc Herimannum, illis
+diebus Coloniae currum Dei aurigantem, adeunt,
+quid habeant voti palam faciunt illi, et cur alio
+translatum insigne urbis suae non repetat, pie severa
+indignatione in eum conclamant. Erat tunc
+videre togatae urbis primores iterum Gregorii
+<pb ed="PL" n="410C"/>
+sui discessum conquerentes; quia non major illo
+discedente Romanorum confusio, quam hoc absente
+Coloniensium agitabatur quaestio. Nec id injuria.
+Sicut enim ille, suo nomini bonis operibus congruendo,
+suae et proximorum saluti invigilabat; ita et iste
+fidei opera exsequendo, cunctorum dilectione et
+veneratione dignissimus erat. Archiepiscopus autem
+juxta illud Sapientis: <hi>Qui a multis timetur,
+necesse est ut multos timeat,</hi> subjectorum importunitatibus
+obtemperare festinat; sed suspicatus
+Trevirenses difficile reddituros virum tam laudabilis
+vitae, aestimavit eum repetendum, facta in totius
+Ecclesiae auditu vocatione.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>7.</head>
+          <p>
+ Eminebat tunc temporis inter praesentis regni
+coelorum majores, Henricus abbas monasterii
+<pb ed="PL" n="410D"/>
+Sancti Pantaleonis, qui memorati et saepius memorandi
+viri avunculus erat. Iste charissimi sui revocationem
+gratanter quidem suscipiens, sed illam
+aequanimiter ferre nequiens, episcopi praesentiam
+expetiit, quid facto opus sentiret, exposuit. Pontifex
+sani consilii neglector fugiens apparere, litteras
+<pb ed="PL" n="411A"/>
+sigilli sui impressione bullatas, Treviros maturat
+dirigere, ad patrem videlicet Bernardum, sub cujus
+conversabatur regimine. Ille perpendens nihil interesse
+utrum ovem alienam de manu pastoris sui
+rapuisset, vel eo invito retinere contenderet, humilem
+tantae legationi praebuit assensum, quamvis non
+sine gravi moerore tantum gregis omitteret ornamentum.
+Talem adolescens, monasticae vitae desiderantissimus,
+Coloniensium passus violentiam, in sui
+pontificis deducitur praesentiam: a quo, ut filius
+debito paternae dilectionis affectu recipitur, et propter
+assumptum angelicae dignitatis habitum, Henrici
+avunculi sui providentiae commendatur. Qui videns
+eum assuetae solitudinis inhaerentem studio,
+frequentiam audiendi et videndi causa undique concurrentium
+<pb ed="PL" n="411B"/>
+habere fastidio, urbe eductum, praeposuit
+cuidam sui regiminis abbatiae, nomine Gladebaco.
+Cujus utilitatibus quam strenuam suae sagacitatis
+curam impenderit, nemo eorum qui praecesserunt
+credulus dubidare poterit.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>8.</head>
+          <p>
+ Interea isdem vir Dei, cujus animus a terrenorum
+appetitu <hi>pergere</hi> erat, et <hi>sine corpore velox <note>(HOR.
+EPIST. I, 12, 13)</note>
+          </hi> ad supernorum civium societatem
+tendebat, dudum praeconceptam aggressus est peregrinationem,
+Romamque petiit causa solvendi vota
+precum apud apostolorum confessionem. Qui vero, in
+suis positus, unicam salutis nostrae hostiam singulis
+diebus assueverat immolare, ab hoc etiam inter eundum
+noluit desuescere. Neque enim gravis videbatur
+<pb ed="PL" n="411C"/>
+itinerisdilatio, quae fiebat solo amore patriae coelestis.
+Factum est autem ut nonnulli peregrinationis illius
+comites, humano more ad dulcia soli natalis arva
+suspirantes, eo paucis cum necessariis relicto, abirent,
+quasi ex hoc expeditiorem et viam et reditum
+habituri essent. Sed frustra renisi sunt sententiae
+Apostoli, qui omnem [profectum] non volentis neque
+currentis, sed miserentis ait esse Dei <note>(Rom. IX, 16)</note>.
+Ita enim occulta Dei voluntate profecit sancti viri
+dilatio, et ita illorum dilata est acceleratio, ut unius
+horae una omnium fuerit perventio. Nondum enim
+illi expediti viatores apostolorum subintrarunt limina,
+cum vir Dei subsequenti gradu pressit eorum
+vestigia; non tam verbis ostendens quam rebus,
+non esse in quoquam hominum viam ejus. Qui expertam
+<pb ed="PL" n="411D"/>
+in hoc rerum eventu Dei omnipotentiam
+admirati, transacto peregrinationis negotio, in sua
+sunt reversi, ex illo tempore Dei hominem digno
+reverentiae loco habituri.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>9.</head>
+          <p>
+ Herimanno autem Pelegrini successore cum
+vita pontificatus infulis exuto, pari Coloniensium
+assensu substitutus est divae memoriae archiepiscopus
+Anno. Qui cum, ut sacerdos magnus in diebus
+suis, volens Deo placere, miro religionis ferveret
+amore, non minimum expendebat in constructione
+coenobiorum, unde unde legis Dei aemulatores aggregans
+inhabitationi eorum. Caetera igitur piae sollicitudinis
+monimenta Sigebergensis coenobii constructione
+<pb ed="PL" n="412A"/>
+decoravit, virumque saepedictum, accepta
+sanctitatis ejus notitia, loco praeponere curavit. Sed
+studiosum divinae contemplationis hominem, activae
+vitae, talibus initiis pernecessariae, videns omnino
+expertem, eduxit eum ad locum solitudini ejus competentiorem.
+In proximo enim abbatia Brunwilerensis
+erat, quae quoniam viduata erat pastore, curam
+ejus sancti viri commendavit providentiae, quam
+sine propositi detrimento facile posset explere.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>10.</head>
+          <p>
+ Istis diebus Francia turbabatur per Berengarium
+Turonensem, qui asserebat eucharistiam,
+quam sumimus in altari, non esse revera corpus et
+sanguinem Christi. Unde contra eum, et pro eo,
+multum a multis et verbis et scriptis disputatum
+est. Adversus quem etiam exstat hujus beatissimi
+<pb ed="PL" n="412B"/>
+viri epistola ad quemdam Meginhardum abbatem
+Gladebacensem edita, firmiter undique veritatis
+assertione subnixa: qui quasi filius patrem scriptis
+consuluit super hujus quaestionis definitione. Quam
+licet attexere sit longum, utilitati tamen prospicientes
+legentium, non incongruum duximus praesenti
+inserere opusculo, ut ad notitiam translata posterorum,
+hinc ejus cognita sinceritate fidei, caveant
+fideles aliquando hujusmodi erroribus implicari. Est
+autem hic modus vel textus epistolae:
+</p>
+          <p>
+            <emph> <hi>Epistola sancti Wolphelmi de sacramento eucharistiae,
+contra errores Berengarii.</hi> </emph>
+          </p>
+</div>
+<div type="textpart" n="10">
+          <head>11.</head>
+          <p>
+ « Dei gratia WOLPHELMUS abbas, coabbati
+MEGINHARDO salutem.
+</p>
+          <p>Lac doctrinae spiritualis, quod a me rogasti, de
+<pb ed="PL" n="412C"/>
+coelo tibi fide et humilitate largius accumulasti.
+Fide, quoniam quod in me non est, credis in me
+posse Deum omnipotentem operari; humilitate
+vero, quia, deficientibus meritis et sapientia,
+canitiem et ordinis dignitatem non abhorres in
+me venerari. O quam consequens est ut, dum
+nocet quod inebriat, pro remedio desideres quod
+deebriat. Nocet autem quaedam ebrietas haeresis
+Berengarii, cujus ebrietatis periculum declinemus,
+et ad ubera vino meliora appropiemus. Et mox,
+ut eam assertionem, juvante Christo, possimus
+destruere, quae clausis januis eum ad discipulos
+post resurrectionem non intrasse nititur astruere;
+ex matris Ecclesiae manans mammis, lactet nos
+<pb ed="PL" n="412D"/>
+Evangelium Joannis: <hi>Cum esset,</hi> inquiens, <hi>sero
+die illo una Sabbatorum, et fores essent clausae,
+ubi erant discipuli congregati, stetit Jesus in medio <note>(Joann. XX, 19)</note>
+            </hi>.
+Et paulo inferius: <hi>Post dies
+octo, iterum erant discipuli ejus intus, et Thomas
+cum eis; et venit Jesus januis clausis, et stetit in
+medio <note>(Ibid. 26)</note>
+            </hi>. Ecce inter Berengarium, quod
+non intraverit Dominus januis clausis, et
+inter Joannem, quod intraverit, cum sit controversia,
+superat ille, cui, scimus, inquienti, quia
+verum est testimonium ejus, omnis applaudit
+Ecclesia. Nam si gentilitas, dum libros claudit,
+his quos recipi judicat applaudit, multo verius
+<pb ed="PL" n="413A"/>
+huic Evangelio perhibet Ecclesia testimonium <note>(Joan. XXI, 24)</note>,
+pro quo, priusquam scriberetur,
+praemisit orationes et jejunium. Norit igitur
+Berengarius haec sibi sufficere, quibus, cum a
+Deo sint, non possit homo contradicere. Itaque
+deinceps ad id quoque, Domino juvante, veniam,
+quod in eucharistiae sacramenta loquitur blasphemiam.
+Sed quia Scriptura docet stulto juxta
+stultitiam suam esse respondendum <note>(Prov. XXVI,
+5)</note>; repressis interim ipsis blasphemiae verbis,
+ad fontem ejus praecurrendum, ut, si Dominus
+dederit nos eum obstruere, desinat inde sanies
+hujus blasphemiae ad nos defluere. Est autem vena
+hujus scaturiginis, quod non recte sentit de
+sacramento Dominici corporis et sanguinis: et
+<pb ed="PL" n="413B"/>
+dum ad aspiciendum in eis panem et vinum,
+oculos corporis habet, ad perspiciendum in eisdem
+carnem et sanguinem, oculos mentis non adhibet.
+Nos autem ut visum acuamus, et acuendo proficiamus
+quo haec intueamur, ad obtinendam semel
+acceptam hujus veritatis traditionem nosmet hoc
+modo cohortemur. Si qui <hi>dixit, et facta sunt; et
+mandavit, et creata sunt <note>(Psal. XXXII, 9)</note>
+            </hi> omnia;
+si is, inquam, dixit de hoc pane: <hi>Hoc est corpus
+meum <note>(Matth. XXVI, 26)</note>
+            </hi>; et de vino: <hi>Hic est sanguis
+meus <note>(Ibid., 28)</note>
+            </hi>; necesse est omnino sic
+esse. Nam haec sola mysteria non ab aliis sunt
+separata, quae, dicente Deo, facta sunt, vel mandante
+creata. Est autem unus atque idem Deus,
+primo mundum formans, deinde hoc sacramento
+<pb ed="PL" n="413C"/>
+suam imaginem reformans. Si enim alius faceret
+hominem, et alius redimeret; redimens plus
+honoris sibi assumeret, atque ita et Deus per se
+redempturus erat, et homo non nisi per se redimi
+poterat; quia videlicet nil homini jure redimendo
+proficeret, quidquid aliud quam hominem induendo
+Deus perficeret; ut ex hoc liquido constet quod
+unus atque idem, Deus et homo, redemptor
+hominis exstet. Igitur omnino sic esse necesse
+est quod, dicente Deo vel mandante, non esse non
+potest. Ecce Novi et Veteris Testamenti nos haec
+auctoritate probamus: quibus Berengarius tertium
+addit, quod non minus quam tertium
+de coelo cecidisse Catonem reprobamus. Eia
+<pb ed="PL" n="413D"/>
+ergo, post duo Testamenta, tertium hoc; et ideo
+tertium, quia ab eis alienatur, verbis ipsius auctoris,
+ita loquitur: Si mures consecratum corpus
+Christi comederint, non ideo Christus in eis, et
+ipsi in Christo manebunt, nec vitam aeternam
+habebunt. O si nunc apud inferos tortor Horatii
+desideat, dum hostem Ecclesiae hunc verbis his
+derideat:
+<l> <hi>Parturient montes, nascetur riduculus mus!</hi> </l>
+Putavimus hunc inter montes exaltatum, magnum
+quid parturire, dum ecce mures in adjutorium
+ejus conspicimus eum de cavernis accire. Jam
+<pb ed="PL" n="414A"/>
+autem mediam hanc ironiam abrumpentes, contra
+Berengarium et pro nobis nosmet cohortemur,
+ita dicentes: Si corpus hoc, unde agitur, ab
+apostolis et ab omnibus electis comestum, qui
+soli sic illud comedunt ut Christus in eis maneat,
+et ipsi in Christo: et non Judas et omnes reprobi,
+ad quos post buccellam panis Satanas intrat, et fit
+longe alia conglutinatio intrantis Satanae et reproborum,
+quam ea quae est Christi et electorum
+(nusquam enim angelos apprehendit, sed semen
+Abrahae apprehendit): si, inquam, hoc corpus ita
+ab electis comestum et eis conglutinatum, illis
+quoque conglutinatis eidem, se sanum et incolume,
+vivum et integrum recipit ad Patrem; multo
+magis a Juda et reprobis omnibus, plus etiam a
+<pb ed="PL" n="414B"/>
+muribus et ab aliis mundi spurcitiis, recolligitur
+in regnum suum sine sui dimunitione vel contaminatione.
+Nam et sol hic visibilis, creatus et non
+omnipotens, radios suos in cloacas et alias mundi
+sordes emissos, rursus retrahit ad se sine aliqua
+pollutione. Hoc autem corpus, post expletam more
+catholico communionem, sanum et incolume,
+vivum et integrum se recipit ad Patrem. Sic enim
+testatur Ecclesia Achaiae beatum Andream
+apostolum dicere: Postquam omnis populus credentium
+Agni carnes comederit et sanguinem
+biberit, Agnus, qui sacrificatus est, integer perseverat
+et vivus: et cum vere sacrificatus sit, et
+vere carnes ejus comestae sint a populo, et vere
+sanguis ejus sit bibitus; tamen, ut dixi, et integer
+<pb ed="PL" n="414C"/>
+permanet, et immaculatus, et vivus. Igitur corpus
+hoc ab his, quibus ille participibus particeps est,
+se vivum et integrum et incolume recipiens,
+multo magis ab his [qui ejus gratiae non participant]
+colligit in regnum suum. Hoc interim charitati
+tuae puto sufficere, dum videamus si sit opus
+his aliquid adjicere. Verumtamen et quod dixi, et
+si quid dicturus sum, tuis orationibus et omnium
+pie de me sentientium commendo; quoniam, etsi
+mortui sunt obtrectatores Hieronymi, auctorem
+obtrectationis hujusmodi vivere perpendo. » </p>
+<p>Taliter hic miles emeritus armis justitiae, fide scilicet,
+spe et charitate munitus, perfidiam Berengarii,
+in acie Domini constitutus, suo loco expugnavit
+<pb ed="PL" n="414D"/>
+invictissimus. Quod quanta fecerit devotione, testantur,
+quas fundebat, orationes et lacrymae, quatenus
+seducti resipiscerent, catholica fides intemerata
+consisteret, et a recto tramite nulla pravitate infecta
+deviaret.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>12.</head>
+          <p>
+ His ita praelibatis, vertatur stylus ad describendum
+quales, pro bono ecclesiae suae, Cloteno videlicet
+nomine, pertulit labores, imo, si dici fas est,
+persecutiones. Quod qualiter ecclesiae collatum fuerit
+et ablatum, paucis videtur intimandum; quoniam
+non pleniter advertitur ratio, cujus ignoratur
+origo. Domina Richeza, cujus genitores Brunwilerense
+<pb ed="PL" n="415A"/>
+a fundamentis exstruxerunt coenobium,
+fidei ac devotionis illorum aemulatrix existens, terrenarum
+possessionum suarum ecclesias Dei fecit
+haeredes, ut regni coelestis, ipsa compos effici mereretur
+et haeres. Tradidit itaque beato Petro in Colonia
+Comburg et Salevelt, cum universis appendiciis
+suis; sancto vero Nicolao in Brunwilere villam quae
+dicitur Cloteno, cum omnibus reditibus suis. Quam
+traditionem, sub multarum probabilium personarum
+testimonio factam, praesens domnus episcopus Anno
+sua auctoritate corroboravit, auctorizavit; et, ut per
+saecula inconvulsa consisteret, violatores, raptores
+perpetuo anathemate damnavit. Solvente vero domna
+Richeza regina mortis debitum, dum deferretur tumulanda
+in Brunwilerensi coenobio, uti ipsa vivens
+<pb ed="PL" n="415B"/>
+constituerat, nam et locum sibi sepulturae ibidem
+designaverat, jussu praedicti archiepiscopi Annonis
+corpus ejus vi retinetur, et in ecclesia, quam
+ipse in honorem beatae Dei genitricis semper virginis
+Mariae a fundamento erexerat, sepelitur. Quo facto,
+memoratum allodium Cloteno eidem contulit ecclesiae,
+contradicentibus illis, quibus ardore justitiae
+haec erat ad videndum violentia gravis. Adeo tunc
+vir <choice><sic>prudeus</sic><corr>prudens</corr></choice> et solertissimus pravorum fuerat consiliis
+circumventus, nec repente poterat animus ab incoepto
+revocari, quippe cujus nutu etiam tunc disponebantur
+negotia regni.
+</p>
+          <p>His ita patratis, imminente jam ejus mortis articulo,
+gravi coepit anxiari infirmitatis incommodo.
+Tunc vir beatus Wolphelmus visendi eum gratia
+<pb ed="PL" n="415C"/>
+adiens, inter consolationis verba hujus rei mentionem
+ingerens, monuit eum pia sollicitudine hoc piaculum
+expiare, hanc injustitiam eliminare: addens,
+nisi emendatione mutasset commissum, perniciosum
+ejus animae imminere periculum. Cujus ille, ut erat
+vir mentis ingenuae, benigne suscepta admonitione,
+sciens eum virum justum et sanctum, humiliter ejus
+se commendat orationi, spondens in proximo aut
+idem bonum redditurum, aut aliud reciproca vicissitudine
+pro eodem restituturum. His exhilaratus
+promissionibus, gaudens remeat ad propria Domini
+servus. Sed, proh dolor! secus quam promiserat,
+accidit; nam immatura morte praeventus obiit, et
+cum vita in medio, quod promiserat, imperfectum
+<pb ed="PL" n="415D"/>
+dereliquit. Igitur quae a majoribus nostris, coaevis
+videlicet vel discipulis beatissimi viri, comperimus,
+fideliter stylo percurrente digessimus: nunc quae nostris
+sint acta temporibus, et ipsi vidimus, in gestorum
+illius ordinem referamus.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>13.</head>
+          <p>
+ Post excessum itaque venerabilis archiepiscopi
+Annonis, domnus Hildolphus, non absque Coloniensium
+injuria, praesulatus obtinuit insignia:
+qui super hac eadem re saepius est conventus a venerabili
+Patre. Qui praemonitus a praedicti loci congregatione,
+respondit se nulla ratione id sanctae Dei
+<pb ed="PL" n="416A"/>
+genitricis adimere, quod tanti meriti vir pro sua
+contulerit devotione. Tunc vir Domini apud archiepiscopum
+minime se cernens proficere, per suos
+legatos regiam magnificentiam studuit adire, omnemque
+gestae rei ordinem proclamare. Tunc quartus
+Henricus rex, postmodum Romanorum Augustus,
+qui illo tempore regni monarchiam strenue gubernabat,
+hujus rei comperta proclamatione, spondet se
+omnimodis adfuturum juvamine: factum quidem
+graviter ferre, nunquam vero, quoad viveret, permissurum
+stabile. Animadvertens etiam famam
+bonitatis domni archiepiscopi Annonis hac praevaricatione
+legum vel justitiae non mediocriter posse
+obfuscari, memor veteris amicitiae viri (ab illo quippe
+educatus vel nutritus fuerat) mandat domno Hildolpho
+<pb ed="PL" n="416B"/>
+ejus successori, Cloteno celerius restitui coenobio
+Brunwilerensi. At illo nil certi ad haec respondente,
+sed potius de die in diem differendo tempus
+redimente, non ex voto consulti, sed spe frustrati,
+rediere legati. Tunc vir Domini, omni humano destitutus
+consilio, quid ageret, quod se verteret, dubius
+fluctuabat; sed ab eo sibi opem vel consilium
+flagitat, qui solus novit in periculis et necessitatibus
+subvenire.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>14.</head>
+          <p>
+ Tunc ejus incidit animo, nil praestantius, nil
+consultius fore, quam pontificem sedis apostolicae
+super hac re interpellare. Qua inspiratione animaequior
+factus, destinat velociter legatos ad apostolicum,
+tunc forte consistentem in confinibus Alpium.
+Qui ubi coram senatus primoribus, et Romanae Ecclesiae
+<pb ed="PL" n="416C"/>
+judicibus ad liquidum verbis papae exposuere
+singula, quae ab archiepiscopo Annone de Cloteno
+saepius memorato gesta fuere, omnium mentes et
+corda stupor apprehendit cum admiratione non modica.
+Tunc domnus papa Hildebrandus, qui et Gregorius,
+ex auctoritate beati Petri apostoli per epistolas
+ suas denuntiat domno Hildolpho ejus successori,
+ne, sub specie pietatis defensor existens impietatis,
+Cloteno, Brunwilerensi Ecclesiae violenter ablatum,
+diutius patiatur irrevocatum. Non eget, inquiens,
+o fili, Deus offerri quidquam ex injustitia sibi; quia,
+ut legimus, sic ei fiunt victimae ex rapina, quomodo
+si mactet quis filium in patris praesentia <note>(Eccli.
+XXXIV, 24)</note>. Patratorem quidem multorum bonorum
+<pb ed="PL" n="416D"/>
+agnovimus fratrem nostrum Annonem archiepiscopum;
+sed tamen in hac parte minime defendendus
+est non errasse; dum quod beato Nicolao praeripuit,
+sanctae Genitrici Dei gratum holocaustum aestimavit,
+dicente Domino per prophetam: <hi>Quia ego Dominus
+diligens judicium, et odio habens rapinam in holocausto <note>(Isai. LXI, 8)</note>
+          </hi>.
+Nec fas est a fidelibus credi
+matrem discrepare a voluntate filii, dum id prorsus
+constet utrisque proprium atque commune eadem
+velle et eadem nolle. At tu, ne defendendo injustitiam
+videaris offendere Deum, tolle de medio quod,
+<pb ed="PL" n="417A"/>
+alias licet bonus, hic male consultus commisit episcopus
+Anno: ne et illius detrimentum sit coronae,
+et tibi occasio culpae.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>15.</head>
+          <p>
+ Hujusmodl paternis admonitionibus a sedis
+apostolicae auctoritate susceptis, praedicti pontificis
+Hildolphi magis in furorem versus est animus, quam
+ad justitiam vel misericordiam provocatus. Denique
+convocat Ecclesiae Coloniensis primores, se diffamatum
+et accusatum per virum Dei conquerens apud
+apostolicum. Tunc vir mitissimus, his humiliter renitens
+objectionibus: Proferatur, inquit, o domine,
+in medium, si placet, accusationis testimonium; si
+nequeo me excusare de quibus criminor a te, tunc
+demum digne convincar offensam meruisse. Episcopus
+itaque domni apostolici epistolam tenens prae
+<pb ed="PL" n="417B"/>
+manibus, legendam tradit in publico, aestimans per
+ejus relationem cunctos in servi Dei armari contradictionem.
+Qua recitata, plures assensere nil actum
+dignum offensione. Quidam vero Bezelinus, domus
+[ <hi>i.</hi> eccles. cathedralis] beati Petri apostoli custos,
+cum aliis, quibus erat animus rem potius perturbare,
+quam ex aequo determinare, cum aliud non invenirent
+quod obtenderent, non absque suo consultu papam
+super hac re asserunt licuisse expetere. Dum
+facili responsione hanc Domini famulus objectionem
+quivisset refellere, episcopi magis furentis odio,
+quam justo judicio, injuriatur, calumniatur; conviciis
+quoque et contumeliis, secus quam pati dignum
+fuerat tantae reverentiae virum, attrectato, postremo
+<pb ed="PL" n="417C"/>
+etiam terribilibus sacramentis pastoralis curae baculum
+adempturum minatur. Tunc vir beatus in injuriis
+patientissimus, virtute constantiae roboratus, timore
+nudus, adversariorum conatibus respondit intrepidus
+(nesciebat quippe mens justi pavere, quae
+nulla torquebatur conscientia culpae): Divina nos comitante
+clementia, non hic hodie praejudicium veremur
+incurrere, puram gerentes conscientiam, totius
+prorsus criminationis innoxiam. Hic sermo videtur
+completus, ubi dicitur ut leo confidere justus <note>(Prov.
+XXVIII, 1)</note>. Dum haec et his similia vir Deo plenus
+efficacissime loqueretur, oris gratiam, mentisque
+constantiam omnes aemuli mirabantur: et veluti
+nox quaedam et tenebrae mentibus eorum infusae
+quid agerent, quo se verterent, dubii nutabant, dolentes
+<pb ed="PL" n="417D"/>
+se casso consumptos labore, non invenientes,
+qua parte eum caperent in opere et sermone.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>16.</head>
+          <p>
+ In his perturbationum angustiarumque pressuris,
+ex primoribus praecipue favebant beato viro
+Bertulfus, vir probus, ecclesiae beati Andreae apostoli
+praepositus, quidam Wigmannus de Heversbach, vir
+militaris et nobilis, sed et eloquentia insignis. Hi duo
+medium habentes eum, ut olim coelitus directi Machabaeum,
+pro defensione justitiae non sunt reveriti
+injustitiam oppugnare; adeo ut nec minis, nec terroribus
+concuti, nec a proposito aliquo possent
+munere frangi. Instabant igitur viriliter ex apostolica
+auctoritate, precantes judicium Ecclesiae Brunwilerensi
+<pb ed="PL" n="418A"/>
+fieri, juxta mandatum et legationem apostolici.
+Quorum vocibus et instantia non mediocriter
+exacerbatus episcopus, cum gravi indignatione
+inquit: Habetote vobis Cloteno; meum erit tam et
+injuriam meam vindicare, quam et utiliora pro
+Cloteno data recipere. Itaque raptum ex ore ejus
+verbum, et cum velocitate diriguntur legati, idem
+bonum vindicaturi.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>17.</head>
+          <p>
+ His ita patratis, jubet episcopus virum Domini
+apud Nussiam castrum sibi occurrere, ea
+omnimodis intentione, ut nullo ejus obsistente adjutore
+vel defensore, facilius eum valeret pro voto
+deponere. Sed <hi>non est sapientia, non est prudentia,
+non est consilium contra Dominum <note>(Prov. XXI, 30)</note>
+          </hi>.
+Quandiu vero ista incubuit adversitas, tandiu fratrum
+<pb ed="PL" n="418B"/>
+non destitit votiva charitas septem psalmorum
+et litaniae supplicatione Dominum incessanter exorare,
+ut de moerore gaudium, de tribulatione laetitiam
+concederet invenire. Vir itaque Domini sciens
+tutam defensionem constare non posse per hominem,
+Psalmista dicente: <hi>Bonum est sperare in Domino,
+quam sperare in principibus <note>(Psal. CXVII, 19)</note>
+          </hi>;
+de adjutorio Domini confisus, hilaris et gaudens iter
+aggreditur, quo fuerat imperatus. Perveniens igitur
+ad locum, non modica inopum collecta multitudine,
+per opera pietatis et misericordiae se Deo coepit attentius
+commendare. Cumque in solario cujusdam
+domus resedissent, et vir Domini cum suis necessaria
+ministrans, sollicitus circuiret, ex improviso
+<pb ed="PL" n="418C"/>
+solarium corruit, totaque illa multitudo cum viro Dei
+in cellarium subterraneum cadendo devenit. Quos
+e vestigio pars non minima domus subsequens oppressit,
+sed ex Dei providentia, servi sui meritis,
+nulli laesionem intulit. Itaque exciti cives tanti sonitus
+fragore, ocius advolant undique, et non sine
+grandi admiratione sospites extrahunt, quos jamjamque
+periisse crediderunt. Quidam vero prae caeteris
+lapsus oppressusque <choice><sic>periculossius</sic><corr>periculosius</corr></choice>, dum jam
+ac si mortuus defleretur ab omnibus, eductus,
+nulla reperitur parte corporis laesus. Sed et pincerna
+hominis Dei, Godecho nomine, ipsa hora bina
+vasa testea vino repleta prae manibus tenens, cum
+ruentibus pariter ruit. Sed, mirum dictu! nec sui,
+vel vasorum, vel vini pertulit effusionem. Quod
+<pb ed="PL" n="418D"/>
+factum mirabile idcirco divinae clementiae placuit
+demonstrare, ut panderetur mortalibus quanti apud
+se meriti vir sanctus iste fuerit. At vero episcopus,
+qui eo illum advenire compulerat, divinitus, ut creditur,
+refrenatus, in nullo tunc ei valuit esse contrarius.
+Egit quippe hoc miro modo circa famulum
+suum divina provisio, ne mortalis hominis premeretur
+judicio, quem tanto magnificare disposuit prodigio.
+Hinc non sopitum, sed acrius accensum est
+praedicti episcopi furoris incendium. Nam quamvis
+tunc eum siverit abire, rursus tamen Coloniam
+statuto die ad se jubet redire. Interea fratribus, ut
+supra meminimus, pro eo sollicitis in vigiliis et orationibus,
+<pb ed="PL" n="419A"/>
+adest vir Domini improvisus. Quis, quaeso,
+fluctus eloquentiae, quae lingua potest evolvere gaudium
+tunc factum in commune? Gloriabatur quippe
+non immerito humilitas gregis ex praesentia sui
+pastoris, quem Dominus glorificaverat admirandae
+protestatione virtutis.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>18.</head>
+          <p>
+ Ea tempestate, quidam Hartmannus,
+abbas Tuitiensis, dum nocte quadam somno indulsisset,
+tale vidit somnium, praesagium utique futurorum.
+Vidit igitur per visum, virum quemdam forma
+egregium, vultu reverendum, episcopalibus infulis
+decenter ornatum, a Brunwilerensi Ecclesia prodeuntem,
+et iter Coloniam dirigentem. Quem praecedentem,
+beatum Wolphelmum abbatem cum fratrum
+caterva cernit e vestigio subsequentem, septem
+<pb ed="PL" n="419B"/>
+psalmos cum litaniis saepius modulatis vocibus iterantes.
+At ubi ad fores perventum est cubiculi
+episcopi quiescentis, fores obseratae, virga praecedentis
+impulsae, dicto velocius sunt apertae. Quibus
+taliter intromissis, dux praevius stratum adiens recubantis,
+cum gravi requirit animadversione, cur
+tanta contra se temerarius praesumpsisset exercere.
+Expleto sermone, virga, quam manu gestabat, ad
+ultionem injuriae graviter illum percussit in vertice.
+Itaque somno excitus abbas prae pavore, virum
+Domini certum reddit ex divina protectione et beati
+Nicolai consolatione. Nec falsum prorsus somnium
+exstitit vel inane, dum quod fratres in psalmis et
+litaniis constitit egisse, hoc illi Dominus per visum
+dignatus sit revelare. Adhibet etiam certam fidem
+<pb ed="PL" n="419C"/>
+visioni exhibitio operis. Nam uno eodemque momento,
+ut hic illum vidit percuti, se sensit episcopus
+morbo gravari. Tali ergo modo divinitus relisa, nisu
+frustrata illius adversatrix intentio est; morbo
+quippe invalescente, post dies paucos obiit, et cathedram
+praesulatus Seguinus vir pius obtinuit. De
+his ita meminisse sufficiat; nunc se ad gestorum
+ejus sequentia describenda articulus vertat.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>19.</head>
+          <p>
+ Hic itaque Domini famulus, quae retro sunt
+oblitus, in anteriora se extendens totis viribus,
+exemplo David prophetae dicentis: <hi>Domine, dilexi
+decorem domus tuae, et locum habitationis gloriae
+tuae <note>(Psal. XXV, 8)</note>
+          </hi>; domum Dei aggressus est adornare
+omni decoris varietate; quod quia devotissima
+<pb ed="PL" n="419D"/>
+mente concepit, mirifico effectu consummavit. Denique,
+ut breviter cuncta perstringam, ejus instantia
+vel tempore, in varios ornatus picturae vel fabricae,
+seu etiam musivi operis decore, intus et extra se
+status extulit Brunwilerensis Ecclesiae. Textum praeterea
+cujusque operis versibus expressit egregiis, ut
+liquido pateret inquirenti totius plenitudo materiei.
+Operae pretium est, illud etiam non reticere, quod
+singulis annis vir Domini, Novi ac Veteris Testamenti
+paginas ex integro faciebat legendo revolvi:
+quatuor vero Evangeliorum libros, quoniam non eo
+loco vel ordine, quo reliquos, competebat expleri,
+<pb ed="PL" n="420A"/>
+statuit quatuor temporibus recurrentibus anni in
+quatuor plagis claustri singulos a singulis diaconibus
+recitari. Quod cujus fecerit utilitatis intuitu,
+vel devotionis affectu, ex subjectis ejus, super
+utrumque Testamentum compositis, liquet versibus.
+In quibus singulis annis utrisque explendis non
+parvipendendam annectit causam utilitatis: plurima
+etiam necessaria tangens, nunc personas subito decenter
+immutans, nunc electorum per verbera salutem
+denuntians, nunc Scripturarum suavem gustum
+commendans, postremo geminam in Christo naturam
+generis humani medicinam declarans. Haec idcirco
+praelibavimus, ut cum ad talia ventum fuerit
+loca, intrepidus lector percurrere possit, quod se jam
+didicisse meminerit:
+</p>
+          <l rend="indent">
+<pb ed="PL" n="420B"/>
+</l>
+        </div>
+<div type="textpart" n="19">
+          <head>20. </head>
+          <p>
+ <hi>Late diffusus sic ecclesiasticus usus,</hi> 
+</p>
+          <l> <hi>Se Testamentis exercet in Omnipotentis,</hi> </l>
+<l> <hi>Ut legat haec ambo, sed et omni compleat anno,</hi> </l>
+<l> <hi>Sicut in hebdomada psalmorum clauditur oda.</hi> </l>
+<l> <hi>Ast hinc psallendi cum stet status, inde legendi,</hi> </l>
+<l> <hi>Lectio quo prosit, nunquam praefatio desit,</hi> </l>
+<l> <hi>Qua clavi limen patet ad quodcunque volumen:</hi> </l>
+<l> <hi>Pandat ut admisso quod clamet abyssus abysso.</hi> </l>
+<l> <hi>Admitti vero dedit ejus gratia clero,</hi> </l>
+<l> <hi>Qui populis ipso parat hinc documenta ministro.</hi> </l>
+<l> <hi>Sed cunctis aeque non detegit intima quaeque;</hi> </l>
+<l> <hi>Quis tamen interea non abnuit interiora.</hi> </l>
+<l> <hi>Angelus hinc ensem suspendit percutientem.</hi> </l>
+<l> <hi>Altius inflictus non laedit fulminis ictus,</hi> </l>
+<l>
+<pb ed="PL" n="420C"/> <hi>Non ignis torrens, non vultus daemonis horrens,</hi> </l>
+<l> <hi>Captivis dirae discedunt sensibus irae;</hi> </l>
+<l> <hi>Vasta lues morbi, quae saepe supervenit orbi,</hi> </l>
+<l> <hi>Aut non accedit, citiusve precando recedit:</hi> </l>
+<l> <hi>Exceptos natos quod vult pater esse paratos,</hi> </l>
+<l> <hi>Verberibus tangi, poenisque fugacibus angi,</hi> </l>
+<l> <hi>Queis absterrendi nocuo sunt foedere mundi;</hi> </l>
+<l> <hi>Sed non donorum Deus usum subtrahit horum,</hi> </l>
+<l> <hi>Quin patrem sese per verbera comprobat esse.</hi> </l>
+<l> <hi>Si sit eis ritus legaliter hic stabilitus,</hi> </l>
+<l> <hi>Ut sic psallatur, ceu diximus, atque legatur,</hi> </l>
+<l> <hi>Utilitas extra patet haec, latet altior intra.</hi> </l>
+<l> <hi>Hunc introductus gustabit munera fructus,</hi> </l>
+<l> <hi>Cui donat mentem Dominus gustare scientem</hi> </l>
+<l>
+<pb ed="PL" n="420D"/> <hi>Fructus majoris, quam pandat lingua, saporis.</hi> </l>
+<l> <hi>Sed nec erit, gustum qui scriptis exprimat istum:</hi> </l>
+<l> <hi>Gustans ipse magis scit, quam sit gratia suavis,</hi> </l>
+<l> <hi>Quam Scripturarum conservat cella sacrarum,</hi> </l>
+<l> <hi>Et quae diffundi se vult per climata mundi:</hi> </l>
+<l> <hi>Quo genus humanum sit in hoc medicamine sanum;</hi> </l>
+<l> <hi>Quod naturarum peragit compago duarum,</hi> </l>
+<l> <hi>Dum Deus inde Pater parit, hinc parit innuba Mater.</hi> </l>
+<l> <hi>Nil coelis illinc, nil terris clarius est hinc,</hi> </l>
+<l> <hi>Qua specie bina componitur haec medicina,</hi> </l>
+<l> <hi>Christus Patre satus, Deus: ast homo, Virgine natus;</hi> </l>
+<l> <hi>Qui cum Patre Deus, sed et almo Pneumate, verus,</hi> </l>
+<l>
+<pb ed="PL" n="421A"/> <hi>Ad nos indultis pandat pia viscera culpis,</hi> </l>
+<l> <hi>Saecla per examen dum juste discutit. Amen.</hi> </l>
+        </div>
+<div type="textpart" n="20">
+          <head>21.</head>
+          <p>
+ Hos versiculos beati viri ideo huic operi
+inserendos utile dixi, ut quomodo simpliciores plane
+currentis prosae delectantur pastu, ita perfectiores
+enucleatius spiritualiter dicta indagantes, eorum
+spirituali gustu pariter reficiantur et fructu. Saepius
+autem in conventu fratrum de salute disputans et
+suadens animarum, inter multimodas virtutum propositiones,
+hoc modo plerumque eleemosynarum
+vel hospitalitatis commendabat gratiam. Oportet,
+inquit, ut scriptum est, et testimonium habere bonum
+ab his qui foris sunt <note>(I Tim. III, 7)</note>, et hospitalitatem
+non oblivisci: dum et quosdam placuisse
+<pb ed="PL" n="421B"/>
+legamus, angelis etiam hospitio receptis. Unde magnopere
+vos, fratres, pauperum vel hospitum susceptioni
+curam impendere admoneo; quia profecto
+quidquid illis fideli devotione confertur, Christo nimirum,
+qui se in paupere suscipi, in hospite colligi
+vult, impenditur. Ideoque maxime necessariam
+hospitalitatis vel eleemosynarum intuli gratiam <note>(Hebr. XIII, 2)</note>:
+quia nec locum propagari perpendo
+vel inhabitantes, nisi per eleemosynas et assiduas
+preces. Verum, charissimi, dum alicujus in vobis
+boni scintillam videritis ignescere, ne vestris, quaeso,
+meritis velitis ascribere; quoniam, ut scriptum
+est: <hi>Neque volentis, neque currentis, sed Dei est miserentis <note>(Rom. IX, 16)</note>
+          </hi>.
+Omnipotens quippe Deus,
+aspirando nos praevenit, ut bona velimus, et adjuvando
+<pb ed="PL" n="421C"/>
+subsequitur, ut possimus. Inanis enim aliter
+esset conatus noster, nisi divina cooperaretur et
+virtus. Taliter autem gratia praecurrente, et bona
+voluntate subsequente, quod Conditoris est doni,
+nostri fit meriti. His et hujusmodi exhortationibus
+corda fratrum irrigans frequentius, ad sectandam
+provocabat pietatem. Lucrandis autem sedulus invigilans
+animabus, satagebat nil promere verbis,
+quod non roboraret exemplis, ne vitae munditia
+prorsus discreparet a lingua. Hoc ordine nimirum hypocritarum
+declinabat consortium, qui verba quidem
+sanctorum habent, sed vitam non habent: et quos
+sermonibus generant, non fovent exemplis; et quos
+verbis aedificant, moribus et vita destruunt. Namque
+<pb ed="PL" n="421D"/>
+vir beatus non solum lingua sua suasit, sed et exemplis,
+moribus et vita subjectis ostendit quaecunque
+fidelibus suis omnipotens Deus observanda mandavit.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>22.</head>
+          <p>
+ Pauperum vero illi semper fuerat maxima
+cura. Unde dispensatione provida xenodochio superaddidit
+decimas atque vineta, ut absque pecunia
+victus eis praeberentur necessaria. Jugiter illi adversus
+vitia pugna; quia mens ad virtutes erecta,
+non erat proclivis ad vitia. Radicem omnium malorum
+cupiditatem vel avaritiam adeo perhorrebat,
+ut, praeter communem simplicemque victum, nil
+sibi prorsus quod speciale foret, assumeret. Pietatis
+affectu potius amari quam timeri satagebat;
+unde jactantiam et elationem procul dubio respuebat.
+Nulli vero detrahere, nullum volens odire, exstinctis
+<pb ed="PL" n="422A"/>
+facibus irae vel invidiae, elegit omnes fraterna
+dilectione diligere. Semper hilaris, semper
+laetus; praeferens hilaritate vultus quam sincerus
+et purus erga Deum et hominem ejus esset affectus.
+Quanquam vero jugi esset contemplatione suspensus,
+erat tamen singulis compassione proximus;
+mente minime deflectens a contemplatione, dum
+pietas ferveret in opere. Sic nimirum in similitudine
+coelestium animalium, ante et retro oculatus,
+utrarumque virtutum fuerat charitate devinctus:
+ut dum cuilibet earum videretur intentus, proprietate
+tamen non careret alterius.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>23.</head>
+          <p>
+ Taliter se agebat, qui Deo nil charius possidens
+praeferebat, ex omni cordis et animi affectu
+diligens Deum, omnem vero Christianum tanquam
+<pb ed="PL" n="422B"/>
+se ipsum: servans in simplicitate innocentiam, in
+charitate concordiam, in humilitate modestiam, in
+disciplinae severitate censuram. Erga bene agentes
+apparere praelatus noluit, sed ut coaequalis et socius;
+adversus vero vitia delinquentium, promotionis
+suae exercebat privilegium. Quis autem verbis
+valeat exprimere quanta discretione omnia judicia
+sua studuerit temperare, quantave justitia moderari?
+Dum etenim pro quovis delicto alicui foret inferenda
+correctio, primitus in se descendens, juxta
+illud Apostoli: <hi>Si praeoccupatus fuerit homo in aliquo
+delicto, vos qui spirituales estis, instruite hujusmodi
+in spiritu lenitatis, considerans teipsum, ne et
+tu tenteris <note>(Gal. VI, 1)</note>
+          </hi>; tanquam proprii reatus delictum
+deflebat alterius. Ita nimirum mens Deo devoti
+<pb ed="PL" n="422C"/>
+pectoris omni se excoluit genere pietatis, satagens <hi>gaudere cum gaudentibus, flere cum flentibus <note>(Rom. XII, 15)</note>
+          </hi>,
+vir plane mitis et justus, sic omnibus
+omnia factus. Quo enim dolente non condoluit?
+Quis ad illius aspectum moerorem non mutavit in
+gaudium? Quis ira inflammatus, illius sermone non
+est mitigatus? Quis iniqua cogitatione pulsatus,
+non illo est medente curatus? Quis consolari petiit,
+et consolationem non invenit? Quis vim verborum,
+quis efficaciam exprimat sermonum? Quis pietatem
+evolvere, quis charitatem valeat enarrare? in qua
+adeo radicatus fuerat et fundatus, ut, licet nullius
+expers esset virtutis, hujus tamen cultor existeret specialis.
+Non segniter etiam animo retinens quod quanto
+<pb ed="PL" n="422D"/>
+[pluribus. ED. P.] subjectis praelatus, tanto curis majoribus
+esset occupatus, studebat omnimodis Deo per
+contemplationem placere, exteriorum curas per idoneas
+quasque [personas] solemniter [ <hi>f.,</hi> solerter] administrare.
+Taliter ex voto liberius vacans Domino, utrobique
+providus gregi prospexit; intus propria vigilantia,
+exterius congrua providentia. At quoniam
+fuerat mirae mansuetudinis et discretionis; sciens
+quod districtio, si modum excedit, saevitiam gignit,
+et nimia pietas dissolutionem disciplinae parturit,
+tanta inter utrumque usus est discretione, ut nec
+indiscreta districtio subditis recusandi laboris fieret
+occasio, nec nimia pietatis exhibitio disciplinae foret
+immoderata remissio. Ita nempe exemplo sanctorum
+Patrum gressus suarum instituit actionum, ut
+<pb ed="PL" n="423A"/>
+nullatenus extra limitem justitiae propriam sineret
+effluere actionem.</p>
+        </div>
+<div type="textpart" n="23">
+          <head>24.</head>
+          <p>
+ Hinc profecto felicem ac jure beatum talem
+dixerim virum, qui et ecclesiasticae disciplinae vigorem
+fortiter tenuit, et tamen matrem virtutum discretionem
+nunquam deseruit. Cujus ut mores vel
+actus summatim perstringam, fuit vita laudabilis,
+verbo discretus et utilis, consilio providus, moribus
+ornatus, affabilitate mellifluus, misericors et benignus,
+pronus ad veniam, tardus ad iram; per pietatis
+affectum, omnium condescendens necessitatibus
+miserorum, juxta beatum Job, pater erat pauperum <note>(Job XXIX, 16)</note>,
+moerentium consolator, pupillorum
+adjutor; non despexit inopem, nec dimisit
+absque operimento pauperem; alios refovens
+<pb ed="PL" n="423B"/>
+verbo consolationis, alios ope relevans pietatis. Ab
+infantia Deum timere didicit, ex utero enim secum
+egressa miseratio crevit. Arca cordis jugiter referta
+bona voluntate, nunquam vacua manus exstitit
+munere. Pauperum sibi apud Deum sic conciliabat
+patrocinia, faciens sibi amicos de iniquo mammona,
+qui eum quandoque reciperent in aeterna tabernacula <note>(Luc. XVI, 9)</note>.
+Ne autem mundum plus justo
+videretur diligere, mundo solummodo usus est ad
+necessitatem, non ad superfluam delectationem.
+Noxias quippe ab animo excludens delectationes,
+apostolicas aemulabatur traditiones, corpus videlicet
+castigare et in servitutem redigere <note>(I Cor. IX)</note>,
+ut extenuatum coelestibus disciplinis vas aptum fieret
+sanctificationis. Noverat enim animum non posse
+<pb ed="PL" n="423C"/>
+legitimo imperio perfrui, nisi carnis motus penitus
+essent subjugati. Hoc denique ritu sacrificii in sui
+cordis penetralibus hostiam vivam, sanctam, Deoque
+placentem se exhibuit <note>(Rom. XII, 1)</note>, dum singulis
+diebus, cum sacrosanctis corporis et sanguinis
+Christi mysteriis per compunctionis gratiam sese in
+holocaustum mactavit.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>25.</head>
+          <p>
+ Exstiterat huic beatissimo viro frater germanus,
+Frumoldus nomine, sorores sanctimoniales
+duae, quarum una, Oswenda nomine, mirae simplicitatis
+et innocentiae fuit femina; altera vero, Berta
+nuncupata, litterarum plurimum emicuit scientia.
+Haec vitam beatae Adelheidis, primae Vilecensis
+abbatissae, eleganti satis admodum stylo conscripsit,
+et plurimum religionis vel scientiae suae
+<pb ed="PL" n="423D"/>
+fructum in eodem loco dereliquit. De cujus praedicta
+sorore, domna videlicet Oswenda, nostris temporibus
+factum libet referre miraculum, omni sane
+laude, memoria et veneratione dignissimum. Quidam
+frater ex coenobio Brunwilerensi, Udo nomine,
+adeo pessima laborabat infirmitate, ut omnes cogerentur
+de ejus desperare salute. Denique toto miserabiliter
+intumescente corpore, omnium membrorum
+amissa sanitate, trunco potius quam humano corpori
+videbatur similis, quodque maxime mortis indicium
+solet existere, nullum remedium illi adhibitum
+valuit proficere; volente, ut credimus, Domino
+<pb ed="PL" n="424A"/>
+demonstrare quod quanto gravior morbus,
+tanto potentior Omnipotens credendus est medicus.
+Cumque de solis ejus ageretur exsequiis, lento sopore
+corripitur, videtque per somnium domnam
+Oswendam, jam immortalitatis luce potitam, sibi
+assistere, compatientisque affectu, manu totum corpus
+permulcendo, vim doloris lenire. Inde oratorium,
+jacentis lecto contiguum, ingressa, tertio flexis genibus
+adoravit; sicque super aegrotum signum sanctae
+crucis exprimens, disparuit. Illico virtus divina
+est subsecuta: nam post paucos dies convaluit, integra
+sospitate recepta. Unde nec dubium exstitit,
+illo visa pandente, ipsius suffragantibus meritis,
+erutum illum de confinio mortis. Fuerat autem tam
+immanissimus languor, ut a planta pedum usque ad
+<pb ed="PL" n="424B"/>
+verticem in eo non esset sanitas; sed tota corporis
+cute subtracta, ac si vetere homine exutus, recenti
+corio cum salute est superindutus.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>26.</head>
+          <p>
+ At vero praedictus beati Wolphelmi germanus,
+domnus videlicet Frumoldus, armis terrenae
+militiae exutus, se illis implicari recusavit ulterius,
+ut Deo servire posset expeditius. Studium itaque
+peregrinationis arripiens, ne exsul coelestis fieret
+patriae, omni reliquo vitae suae tempore longe lateque,
+ad promerenda sanctorum patrocinia, se studuit
+exsiliare, uno tantum contentus servulo comite,
+cui tamen versa vice, ut alter Martinus, hic saepius
+consuevit ministrare. Quod genus divinae propitiationis
+illo pedibus jugiter exsequente nudis, adeo
+saepius vidimus eum liventes plantas habere, ut
+<pb ed="PL" n="424C"/>
+nulla ratione calceamenta valeret admittere. Erat
+etiam ei solemnis consuetudo, quandiu ad divinum
+in ecclesia assistebat officium, omnimodis alicujus
+vitare colloquium; sed stans, vel humi prostratus
+orans, tanta lacrymarum potiebatur ubertate, ut velut
+imbre perfusum, madidum reliquerit pavimentum.
+Hanc compunctionis gratiam per divinam possidens
+clementiam, custodem in se reliquarum deputavit
+esse virtutum; quia nullum penitus ei dominari
+novit delictum, cujus mens sedulo compungitur
+ad lamentum. Quis hunc fidelissimum Domini
+dubitaverit servum, cujus exsecutio mandatorum
+tam evidens meritis illius praebet testimonium?
+Quamvis etenim in pace praesentis vitae consummaverit
+cursum, explevit tamen martyrium, satagens
+<pb ed="PL" n="424D"/>
+crucifixum habere mundum, dum carnem suam cum
+vitiis et concupiscentiis crucifixit, et, Dominum fideliter
+sequens, mundo peregrinus exstitit. Hic coetibus
+justorum, ut confidimus, conjunctus, in ecclesia
+propriae possessionis quiescit sepultus. Haec
+pauca prolata sufficiant ad sanctitatis testimonium
+beatissimi Patris Wolphelmi et Frumoldi germanorum.</p>
+        </div>
+<div type="textpart" n="26">
+          <head>27.</head>
+          <p>
+ Erat tunc temporis vir quidam genere nobilis,
+sed moribus nobilior, Burchardus nomine,
+praefectoriae dignitatis, sed et praepotens armis,
+qui germanus exstitit illustrissimi viri Einehardi
+<pb ed="PL" n="425A"/>
+ Wiceburgensis episcopi. Hic Evangelii
+non surdus auditor: <hi>Si vis perfectus esse,
+vade, vende omnia quae habes, et da pauperibus,
+et veni, sequere me <note>(Matth. XIX, 21)</note>
+          </hi>, relictis omnibus
+quae temporaliter videbatur possidere, Kanerberch,
+castellum suae munitionis, Domino consecrari
+fecit locum orationis. Taliter cum dives
+esse posset in mundo, pauper elegit esse cum
+Christo; plebeio habitu amictus, sanctorum perlustrabat
+loca, servorum Dei solerter requirens alloquia.
+Unde et ad notitiam famuli Dei Wolphelmi
+deductus, maximae ab eo loco venerationis est habitus:
+et ut quondam animae David colligata est
+anima Jonathae, sic amor Dei confoederavit utrosque.
+Ex hac itaque mutuae charitatis affectione, frequenter
+<pb ed="PL" n="425B"/>
+eum solitus invisere, dulcissimos gaudebat
+verbi divini favos ex ore ejus percipere. Mirabatur
+autem supra modum tantam illi coelitus concessam
+divini affluentiam verbi, ut quomodo ex supercrescente
+fluvio rivus, ita ex illius mellito gutture
+manaret sermo divinus. Sed quid mirum, quod
+semper animus fixus in coelestibus, de divinis tractare
+malebat subtilius? Ut ergo rei ordinem prosequamur,
+volens Dominus pio revelare discipulo
+quanta perfectio lateret in magistro, talis ei nocturno
+silentio divinitus declaratur visio. Vidit igitur
+illum quem tremit tartarus, colit abyssus, coelorum
+adorat exercitus, in quem desiderant prospicere ordines
+dignitatis angelicae: hunc, inquam, vidit balneo
+impositum, manibus et officio beatissimi Wolphelmi
+<pb ed="PL" n="425C"/>
+reverenter foveri, ablui et detergi; ubi etiam
+circumstantes duodecim apostoli, adminiculum ferre
+videbantur ministranti. Ille igitur vir praeclarissimus
+coelitus sibi ostensam visionem per quemdam,
+Meginhardum nomine, monachum, fratrem sibi
+satis familiarem, ad viri Dei properavit transferre
+notitiam. Qui sagaci animo vim somnii discutiens,
+coepit diligenter investigare quid visio haec videretur
+portendere. Intellexit itaque patenter se commoneri
+vigilanter boni servare tenorem propositi,
+Christo in suis omnimodis membris ministrare, juxta
+ipsius dicentis vocem: <hi>Quod uni ex minimis meis
+fecistis, mihi fecistis <note>(Matth. XXV, 45)</note>
+          </hi>. Gaudebat autem
+vir Deo amabilis, summo electorum capiti se
+<pb ed="PL" n="425D"/>
+operibus placuisse pietatis; sed seriem actibus
+exsequi cupiens visionis, vice Domini balneum praeparatur
+egenti, in cujus singula peraguntur obsequia,
+quae visionis poposcerat ordo. Quibus rite
+completis, toto corpore mundus et sanus egressus,
+ex integro novis est vestibus ornatus. A quo tempore
+tantam gratiam meruit obtinere, ut mirabilium
+quoque patrator operum mereretur existere.</p>
+        </div>
+<div type="textpart" n="27">
+          <head>28.</head>
+          <p>
+ Ipso namque tempore fuit quaedam mulier in
+territorio Brunwillerensi, Golda nomine, quae utrorumque
+luminum caecitatem se doluit incurrisse.
+<pb ed="PL" n="426A"/>
+Cumque omnium Illuminatori placuisset per famuli
+sui merita illi subvenire, sub nocturno silentio tali
+perfruitur visione: videbatur illi leviter dormienti,
+viro Dei Wolphelmo missarum solemnia celebranti
+assistere, et post expletionem, manuum ejus ablutione
+oculos suos diluere, extersosque fimbriis vestimentorum
+ejus, diu optatum lumen recepisse. Quam
+visionem ad nos perlatam, famulo Dei ad divina
+mysteria properanti humiliter suggessimus, et, ut
+pauperculae mulieri compateretur, exoravimus. Qui
+non assensit, hoc sui non esse referens meriti, et
+somniis saepe fallentibus fidem non leviter adhibendam.
+Sed si est, inquit, haec visio ex se, secundo ac
+tertio Dominus eam dignetur revelare. Itaque corde
+contrito et humiliato, in jejuniis et orationibus eo
+<pb ed="PL" n="426B"/>
+constituto, eadem visio, quae mulieri primo, apparuit
+secundo ac tertio. Quid plura? Tandem vir Domini
+nostra victus est instantia, et secreto admittitur
+illa, ante fores ecclesiolae jussa consistere; quia
+non ei usus fuerat facile, nisi certa ex causa, frequentiam
+mulierum admittere. Itaque rite peractis
+missarum solemniis, ut docuit visio, abluit, extersit,
+mox clare videns remeavit. Tunc vir sanctus,
+nolens virtute facti hujus humanis favoribus attolli,
+memor Dominicae praeceptionis, jubentis discipulis
+ne quoadusque tempus compleretur resurrectionis,
+ordinem cuilibet panderent visionis, interdixit summopere
+nobis id, illo in vita superstite, nulla ratione
+prodere, nulla necessitate detegere.</p>
+        </div>
+<div type="textpart" n="28">
+          <head>29.</head>
+          <p>
+ Vir itaque Domini de die in diem virtutum
+<pb ed="PL" n="426C"/>
+exuberans copia, indesinenter ad vitae coelestis suspirabat
+gaudia, quae jam promeruisse gaudet felix
+ejus spiritus in Domini sui praesentia. Nam quandiu
+in corpore vixit, mundum corpore, non mente, inhabitavit:
+ibi magis habere fixum appetens animum,
+ubi gaudium noverat sine fine mansurum. Unde et
+merito dicere valebat cum Apostolo: <hi>Nostra conversatio
+in coelis est <note>(Phil. III, 20)</note>
+          </hi>. Et illud: <hi>Non habemus
+hic manentem civitatem, sed futuram inquirimus <note>(Hebr. XIII, 14)</note>
+          </hi>.
+Coelestis ergo patriae incessabili flagranti
+amore, inter alia atque alia virtutum exercitia,
+tanta ei erat orationis instantia, ut quanquam
+omnibus floreret virtutibus, hanc tamen possidere
+videretur principalius. Ex cujus assiduitate haec
+<pb ed="PL" n="426D"/>
+etiam ei inolevit devotio, ut singulis annis, dum
+more sanctae et universalis Ecclesiae jejunium observaretur
+quadragesimale, non solum circumjacentia,
+sed et Agrippinae Coloniae ubique sanctorum orando
+inviseret loca.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>30.</head>
+          <p>
+ At, quoniam hujus rei nunc incidit mentio,
+libet referre grande periculum, imo miraculum, quod
+nobis contigit redeuntibus Coloniam e Tuitio. Beati
+et gloriosi confessoris Heriberti sepulcrum oratum
+petiveramus; redituri, puppim ascendimus; soluti
+a littore, admodum prospere navigabamus. Introrsum
+<pb ed="PL" n="427A"/>
+nos unda jam longius rapuerat, dum ecce repente
+intolerabili exorta tempestate, rupta quies
+Rheni ab imis sedibus perturbatur, undaeque in se
+redundantes, ad instar prominentium rupium, capitibus
+imminere videbantur in navi residentium.
+Sicque navis huc illucque vagis dilabitur undis, et
+nunc summo in fluctu pendens, nunc unda dehiscens
+terram inter fluctus aperit, turbatisque nautis
+prae pavore mortis, sonus haesit in gutture vocis.
+Tanto nobis vallatis periculo, virum Domini in posteriori
+navis parte residentem, et suo more nescio
+quia secreti meditantem, et eorum quae nobis evenerant
+prorsus ignarum, adii, et mortem omnimodis
+imminere nuntiavi. Qui protinus ad orationem convolans,
+nota praesidia, sanctorum devotissime implorat
+<pb ed="PL" n="427B"/>
+suffragia, litaniae supplicatione imposita.
+Dehinc cum crebra sanctae crucis objectione, Salvator
+mundi, salva nos, coepit canere. Qui per crucem,
+inquiens, et sanguinem redemisti nos, auxiliare.
+Hortatur dehinc, resumptis viribus constanter remigare
+viros, nullo metu mortis concuti, nullum ex
+eis asserens periturum providentia Dei. Hac exhortatione
+animati, et quoniam res pro anima fuerat
+illis, dum fortiter ad littus tendunt, viriliter aequora
+scindunt. Interea miserabilis clamor utriusque sexus
+super littus consistentium attollitur in coelum, periculum
+nostrum eminus intuentium. Quid multis
+morer? Inter confinia positi mortis et vitae, tandem
+perlabimur ad locum, ubi multitudo navium latius
+Rheni occupaverat sinum. Quas attingentes, et ex
+<pb ed="PL" n="427C"/>
+altera in alteram transmigrantes, juxta viri Dei vocem,
+praeter spem evasimus omnes. Verumtamen
+ne dubitaretur ullo modo illius nos salvatos merito,
+concite id rabies Rheni fluminis divino declaravit
+indicio. Denique ut ille beatus pedem extra puppim
+extulit, paulo ante divinitus suspensis fluctibus,
+praedae fuit; et quae prius onusta mergi non potuit,
+subsistere tanto viduata patrono nequivit, sed protinus,
+nobis cernentibus, submersa disparuit. Taliter
+per immensi moeroris praecipitium, meritis servi sui,
+maximi nobis gaudii Dominus contulit beneficium;
+dum et virtutum ejus gratiam extulit, et quod verebamur
+avertit.</p>
+        </div>
+<div type="textpart" n="30">
+          <head>31.</head>
+          <p>
+ Per idem tempus quadam die cum secretorum
+<pb ed="PL" n="427D"/>
+suorum consciis, oratorium, ut tunc falso credebatur,
+Brunwillerensis parochiae in villa, Kyrchedoro
+nomine, oraturus intravit: et ecce solo prostratus,
+carere locum sanctorum patrocinio, Spiritu sancto
+revelante, didicit. Qui surgens ab oratione, cum
+secum consistentibus accessit ad altare, et velamine
+subducto, cum omnia diligenti intuitu perlustrasset,
+nihil omnino vel sub sigillo, vel rimarum fissuris,
+praeter nidificationes vespertilionum, et telas reperit
+aranearum. Unde nimirum [ <hi>f.,</hi> nimium], ut par
+erat, mente consternatus, absque morarum dilatione
+Coloniensis Ecclesiae praesulem adiit, illi, quae gesta
+<pb ed="PL" n="428A"/>
+fuerant, ordine exposuit. Cujus mentis dolori ille
+condolens, datis etiam sanctorum reliquiis, evocatum
+ad se direxit cum eo quemdam Hezelinum,
+Scarnensis sedis antistitem, ut sua vice praedictum
+locum, quia episcopii sui dioecesis erat, Deo
+consecraret, et ejus servitiis manciparet. Qui libenti
+animo ejus obtemperans imperio, congregata multitudine
+fidelium, divinae religioni dedicaverunt idem
+oratorium, statuentes ibi duo altaria: superius quidem
+in honore archangeli Michaelis, inferius vero
+in veneratione habenda beati Martini confessoris.
+Hoc in facto illi nimirum cum beato Martino similis
+exstitit proportio virtutis, qui pari modo similiter
+illustratus divina revelatione, populum absolvit a
+diabolicae fraudis seductione, ara destructa latronis,
+<pb ed="PL" n="428B"/>
+qui in vice venerabatur martyris. His ita rite celebratis,
+redierunt uterque ad propria Deum collaudantes
+in jubilo.</p>
+        </div>
+<div type="textpart" n="31">
+          <head>32.</head>
+          <p>
+ Illud etiam non reticendum arbitror rei gestae
+miraculum, quod vidimus fieri sub testimonio
+omnium fratrum, et est, fama vulgante, circumquaque
+notissimum. Mulier quaedam, Adelheidis
+nomine, variis omnium membrorum languoribus
+oppressa, ad beati Nicolai in Brunwillerensi coenobio
+limina, recuperandae salutis gratia, est perlata.
+Quae, cum detrimento omnium membrorum, occultis
+etiam viscerum doloribus ac non ferendis cruciatibus
+quatiebatur, ita ut omnis generis annonae
+panem adeo fastidiret, ut non solum gustare, sed et
+<pb ed="PL" n="428C"/>
+vitaret attingere. Haec quidem beati Nicolai meritis
+celerem sospitatem recepit in membris. Verumtamen
+occulto Dei judicio omnimodis, ut prius, abstinuit
+edulio. Dum vero post aliquot annos divinae
+clementiae ab hac illam placuisset infirmitate absolvere,
+intempestae noctis silentio tali perfruitur
+visu. Videbatur illi, beatissimum virum Wolphelmum
+panem benedixisse, et illum susceptum ab
+ejus venerabili manu se avide comedere. Quae fidem
+adhibens visioni, sciens per eum his majora posse
+fieri, flebilibus vocibus panem sibi ab eo obsecrat
+benedici. Qui renitens totis viribus, indignum se
+proclamat ministrum operis hujus. Tunc videres
+animum viri Dei anxie perturbari; velle quidem
+misereri, sed palam id propter jactantiam favoremque
+<pb ed="PL" n="428D"/>
+nolle fieri. Attamen ne diutius videretur protrahere
+quod divinitas per eum disposuerat adimplere,
+allatum panem benedixit, mulieri porrexit,
+praesentibus nobis illa comedit. Quae viri Dei meritis
+ex integro sanitati restituta, omni, quoad vixit,
+tempore ibidem ecclesiae usibus tanto commodius
+ac devotius studuit deservire, quanto prae aliis multiplicius
+ac differentius gratias sanitatum meruit
+obtinere. Vir autem Domini, quanquam tam praeclaris
+et eximiis polleret virtutibus, nunquam tamen
+illius elationi succubuit animus, non gloriandum
+recolens ex virtute signorum, sed ex consortio collegii
+<pb ed="PL" n="429A"/>
+electorum. Quis vero singulatim queat referre
+sanitatum genera, in diversis per illum languentibus
+exhibita miseratione divina? Saepius enim, illo visitante,
+est indulta aegrotantibus salus, quod tamen
+ab aliquo sibi imputari prorsus non patiebatur. Sufficiant
+e pluribus ista fidelibus ex illius memorata
+virtutibus. Nunc ad referendum, qualis ei fuerit de
+hac vita transitus, dirigatur articulus.</p>
+        </div>
+<div type="textpart" n="32">
+          <head>33.</head>
+          <p>
+ Post innumera divinae per illum operationis
+patrata beneficia, volens pius Dominus servi sui
+consolari gemitus et suspiria, crebro dicentis cum
+Propheta: <hi>Quando veniam, et apparebo ante faciem
+Dei mei? <note>(Psal. XLI, 3)</note>
+          </hi> Satiabor, dum manifestabitur
+gloria ejus <note>(Psal. XVI, 15)</note>; placuit ei hoc ordine,
+dissolutionis suae tempus revelare. Quodam die, tempore
+<pb ed="PL" n="429B"/>
+meridiano, pro consuetudine, illo, non jacendo,
+sed sedendo dormiente, speciosissimus per visum
+juvenis ei astitit, et ut se quantocius sequi festinaret,
+admonuit. Qui comitatus euntem, angelico ductu
+ad loca perducitur amoenissima, omni decoris varietate
+vernantia, incomparabili lucis splendore micantia,
+totius etiam suavitatis odore redolentia. Ibi
+ostensis illi diversarum habitaculis mansionum,
+fidelibus nimirum a Domino promissarum, tandem
+in quoddam illum angelus magnae venustatis et proceritatis
+introduxit aedificium, cujus intus et extra
+contemplari jubetur diligenter ornatum; hunc sibi
+mansionis locum divinitus esse praenuntians destinatum:
+Quem, inquiens, quanto studiosius ac venustius
+exornaveris, tanto jucundius ac felicius in
+<pb ed="PL" n="429C"/>
+perceptione illo frueris. Taliter angelico affatu de
+perennis gloriae felicitate commonitus, evigilans,
+seorsum quibusdam visum indicat fratribus, adnectens
+procul dubio se quantocius dissolvendum.
+Unde miro modo animo consternati, utpote, cujus
+semper fuerant beneficia pietatis experti, de illius
+merito amissione intolerabili torquebantur afflictione.
+Verum certius hinc colligere cupientes, diem
+signant, eum cum visione notantes: quem anni revoluto
+circulo ipsa die carnis solvi contigit ergastulo,
+quo coelitus ei fuerat visio oblata. Unde patuit,
+non phantasticam illusionem, sed veram fuisse visionem,
+quae tam evidenter et viri Dei dissolutionem,
+et coelestem ei designavit mansionem.
+<pb ed="PL" n="429D"/>
+</p>
+        </div>
+<div type="textpart" n="33">
+          <head>34. </head>
+          <p>
+Per continuum itaque illius anni spatium, non
+segniter dormiendo, sed solerter bonis operibus invigilando,
+Domini sui adventum exspectabat, atque
+conservis suis talentum sibi creditum erogabat.
+Tanta autem vis divini amoris cor ejus penetraverat,
+ut etiam si nollet de Deo loqui, silere non posset.
+Cumque id solito instantius atque ferventius
+ageret, proinde nonnulli coeperunt fastidire, minusque
+libenter audire. Quod ille perpendens, non se
+a bona subtraxit intentione; sed volens eos resipiscere,
+illud Apostoli crebra inculcabat repetitione: <hi>Filioli mei, quos iterum parturio, donec formetur
+Christus in vobis 
+ <note>(Gal. IV, 19)</note>
+          </hi>. Haec quippe dicebat,
+<pb ed="PL" n="430A"/>
+quia quos jam praedicando pepererat, reformando
+gemens iterum parturiebat, illud subjungens: <hi>Mihi
+quidem non pigrum, vobis autem necessarium <note>(Phil.
+III, 1)</note>
+          </hi>. Dum vero quadam die paterna se minus cerneret
+admonitione proficere, Spiritum sanctum tota
+concipiens mente, in haec verba prorupit Amos prophetae;
+imo, ut potius postmodum rerum probavit
+eventus, ipse spiritu tactus prophetiae: <hi>Venient,</hi> inquit, <hi>dies, dicit Dominus, et mittam famem in vos:
+non famem panis, neque sitim aquae, sed audiendi
+verbum Dei 
+ <note>(Amos VIII, 11)</note>
+          </hi>. Noverat, procul dubio,
+quod sicuti fames est carnis subtractum subsidium
+corporis, ita fames est mentis silentium vel amissio
+divinae collocutionis. Unde futura eis quasi jam
+praeterita narrans: Noveritis, asserebat, quod absque
+<pb ed="PL" n="430B"/>
+dubio in quibus nunc vobis onerosus existo, vel
+fastidium genero, summo ea vobis quandoque, non
+tamen effectum habituris, futura desiderio. <hi>Ego
+enim jam delibor, et tempus resolutionis meae instat <note>(II Tim. IV, 6)</note>
+          </hi>.
+Haec idcirco non praetereunda putavi,
+ne incassum prolata haec verba credantur
+hominis Dei, dum omne quod locutus est verbum,
+aut impletum, aut in futuro non ambigamus implendum.</p>
+        </div>
+<div type="textpart" n="34">
+          <head>35.</head>
+          <p>
+ Licet autem jam ultimam duceret aetatem,
+nullatenus tamen propositi sui passus est infirmare
+rigorem, indulgentius vivendo, labore remisso.
+Exiguum quippe reputabat praesentis temporis laborem,
+ad superventurae gloriae recompensationem.
+<pb ed="PL" n="430C"/>
+Quapropter nec longaevitatem temporis, nec
+difficultatem causabatur laboris; sed potius omnimodis
+apponens labori laborem, angelicam exsequi
+studebat exhortationem. At vero, imminente jam
+ejus migratione, ubi se sensit repente viribus destitui,
+infirmitate gravari, evocatum reverendissimum
+abbatem coenobii beati Pantaleonis martyris,
+nomine Herimannum, totius honestatis et religionis
+virum, olei sacrati se fecit liquore perungi.
+Paucis dehinc evolutis diebus, primo lucis crepusculo,
+decimo Kalendas Maii, viam universae carnis ingressus
+obiit, et gaudium Domini sui felix feliciter introivit.
+Floruit autem temporibus secundi Henrici
+imperatoris, qui monarchiam regni obtinuit post
+decessum tertii Ottonis, tempore beati Heriberti,
+<pb ed="PL" n="430D"/>
+sanctae Coloniensis Ecclesiae archiepiscopi, et vixit
+usque ad tricesimum tertium annum quarti Henrici
+imperatoris, cujus pater exstitit tertius Henricus.
+avus imperator Conradus. Transiit autem plenus
+dierum, omniumque profectibus operum bonorum,
+anno millesimo nonagesimo primo Dominicae Incarnationis.
+Cujus obitu comperto Herimannus,
+tunc temporis archiepiscopus Coloniensis, exsequiis
+ejus summopere satagens devotionis obsequium impendere,
+ad sepeliendum eum devotus occurrit. Cujus
+exemplo religiosorum virorum etiam turba confluxit;
+inter quos praecipui et illustriores habebantur abbates,
+Herimannus videlicet, supra memorati coenobii
+<pb ed="PL" n="431A"/>
+Sancti Pantaleonis, et Reginhardus bonae memoriae
+Sigebergensis; qui utrique famulum Domini summo
+semper coluere studio pietatis. Expletis itaque ab
+archiepiscopo pro ejus veneranda memoria missarum
+solemniis, ubi sacrosanctum corpusculum deponi
+debuit in sepulcrum, accedens per se, amictum
+amovit quo sacer ejus velabatur aspectus: et ecce,
+mirum dictu! cum esset jam triduanus mortuus,
+apparuit non defuncti more pallidus, sed roseo colore
+perfusus, gratia plenus, et veluti roscidulis
+guttis sudore respersus; quo praeclaro viso miraculo,
+plerique flevere prae gaudio. Ad circumstantes
+vero conversus episcopus: En, inquit, Patres dilectissimi,
+quam devotus hic fuerit Domini servus,
+quem tanta ac talis commendat gratia vultus. His a
+<pb ed="PL" n="431B"/>
+praesule peroratis, cum debita veneratione secus
+beati Petri apostoli altare decenter traditur sepulturae.
+Ibi suffragantibus meritis ejus, fidelium exaudiuntur
+vota, infirmis impenduntur beneficia, praestante
+Domino nostro Jesu Christo, cui una cum
+Patre et Spiritu sancto est honor, potestas et gloria
+per infinita saecula saeculorum. Amen.</p>
+        </div>
+<div type="textpart" n="35">
+          <head>36.</head>
+          <p>
+ Itaque veluti magno mari emenso praesentis
+historiae pelago, jam quasi littus cernentes respiramus,
+dum quaedam solum de miraculis ejus referenda
+superesse videmus. Satagendum est ergo ut
+portum teneamus, cursum consummemus; quoniam,
+sicuti solent solem obducere nubes, sic pigri, desidesque
+scriptores, utilium rerum saepe subtrahunt
+<pb ed="PL" n="431C"/>
+cognitiones. Aggrediamur itaque referre miracula
+quae post obitum ejus divina per eum sunt celebrata
+virtute. In territorio Brunwillerensi mulier
+quaedam, Wazela nomine, dum quadam die ad opus
+consedisset textile, tam crudeli ex improviso utrarumque
+manuum torqueri coepit vexatione, ut clamore
+dirae vocis cives cogeretur excire. Ex cujus
+immanitate doloris, paralysis obnoxia credebatur
+passioni. Subito namque adeo inutilis est reddita
+manibus, ut ad nullos eas valuerit usus applicare.
+Quo magis magisque ingravescente morbo, prae nimia
+doloris contritione inter manus tenentium obdormivit,
+et hujusmodi lenis vocis sonum dulciter
+audit: Quid sopore deprimeris? Si praesenti passione
+carere volueris, surge velocius, et cum oblatione
+<pb ed="PL" n="431D"/>
+cerei domini Wolphelmi adito sepulcrum. Illius enim
+meritis es gaudio potitura salutis. Quae, alacri fide,
+promptaque devotione, jubenti satagens obedire, ardente
+sepulcrum invisit cereo, nec beati Patris diffidens
+meritis, nec dictis credere cunctata monentis.
+Quae ubi ad orationem procubuit, post pusillum sana
+surrexit, et, gratias agens Deo, sospes ac laeta recessit.</p>
+        </div>
+<div type="textpart" n="36">
+          <head>37.</head>
+          <p>
+ Frater quidam ex coenobio Brunwilerensi,
+Heribertus nomine, post obitum beati Wolphelmi in
+Daciam provinciam fuerat transmissus, cum
+aliis quibusdam, religionis monasticae gratia, fratribus.
+Ubi cum aliquantisper commoratus esset, et
+<pb ed="PL" n="432A"/>
+jam reditum ei persuaderet animus, comitantibus
+secum viris honestis ac religiosis, iter est aggressus.
+Cumque ad mare pervenissent, piratis insidiantibus,
+et die noctuque maris sinum occupantibus, ferme
+per dies novem negabatur transitus. Unde nimia
+cordis contritione omnes pariter afflicti, ut propitius
+adesse dignaretur Dominus se invocantibus, intimis
+precabantur visceribus. Nec distulit pius Dominus
+suorum vota fidelium, concite largiendo subsidium.
+Adest namque praedicto fratri sub noctis
+silentio beatus Wolphelmus ter visum, in crastinum
+jubens accelerare transitum, mare pacatum, hostium
+denuntians impetum refrenatum. In memoriam vero
+suae liberationis, ter ternis psalmis cultor ille sanctae
+Trinitatis, Domino vota persolvi jussit jubilationis.
+<pb ed="PL" n="432B"/>
+Taliter hostium sublata formidine, non modicum
+gaudium sumpsere ex divina revelatione, et
+marinis se laeti ingerunt fluctibus, piratis minime
+nocere valentibus. Hoc ordine per servi sui merita
+ab imminentibus malorum procellis eruti, divinae
+gratias agunt liberationi. Quod et ab ipso fratre, qui
+pertulit, agnovimus, fideli narratione retulimus.</p>
+        </div>
+<div type="textpart" n="37">
+          <head>38.</head>
+          <p>
+ Eodem tempore claudus quidam, Willemannus
+nomine, ex villa loco Brunwilerensi contigua,
+Polheim videlicet nuncupata, obtentu beati Wolphelmi,
+diu negata membrorum recepit officia. Tempore
+quippe quadragesimali, ad locum accedens sepulcri,
+quo salutis arderet desiderio, cordis promebat
+gemitu: quo salutis ducebatur gemitu, cordis
+illius declarabat afflictio. Denique ad Deum tota intentione
+<pb ed="PL" n="432C"/>
+conversus, lacrymosis precabatur suspiriis,
+ut servi sui meritis sospitatem mereretur in membris.
+Nec spes fefellit, cui fides incitamentum praebuit.
+Citius enim dictu claruit, cujus sanctitatis vel
+meriti vir beatus exstiterit. Repente enim diu contracti
+se coeperunt extendere nervi, et venarum
+meatus vitalis sanguinis infusione repleri, et membra
+prius praemortua, in pristinum vigorem restitui.
+Quid longius morer? Sentiens homo divinam in se
+operari virtutem, lento conamine assurgere nitens,
+quanquam adhuc nutante gressu, in pedes constitit
+et quae circa se acta fuerant praesentibus fideliter
+disseruit. Quorum manibus sustentatus, et huc illucque
+deductus, ut res innotuit fratribus, magnifice
+<pb ed="PL" n="432D"/>
+laudatur et glorificatur Deus, qui in sanctis suis mirabilis
+est <note>(Psal. LVII, 36)</note> et gloriosus <note>(Dan. III, 52)</note>,
+faciens mirabilia solus <note>(Psal. LXXI, 18)</note>. Ad indicium
+vero tanti miraculi, sustentatorii illius baculi super
+sepulcrum beatissimi viri multo tempore mansere
+suspensi.</p>
+        </div>
+<div type="textpart" n="38">
+          <head>39.</head>
+          <p>
+ Alio ferme tempore huic miraculo accidit
+consimile, quod quando qualiterve sit factum, libet
+referre. De villa Geroldeshoven, mulier omnimodis
+contracta ad saepe memoratum locum ab amicis est
+deducta. Haec sedulo ibidem incubans precibus,
+templi limina frequentabat attentius: existente autem
+sacratissima beati Petri apostolorum principis solemnitate,
+<pb ed="PL" n="433A"/>
+et hanc cum reliquo vulgo tantis contigit
+interesse solemniis. Quae largiter flens, et longa
+suspiria trahens, ante sepulcrum beate viri prosternitur,
+miseram se ac infelicem nimium conqueritur;
+cujus nec preces mererentur admitti, nec corporis
+incommoda solvi. Sed qui quondam mulieris
+Chananaeae, et hujus voluit preces differre, ut importunum
+illius desiderium, fidei esset experimentum.
+At vero quoniam beati viri meritis salvari
+posse non haesitavit, sed in fide postulans perseveravit,
+<pb ed="PL" n="434A"/>
+effectum meruit. Erecta quippe divinitus, exclamavit,
+omniumque silentium clamoribus rupit.
+Ubi enim ossibus ossa se conjunxere disjuncta, et nervorum
+contractio juncturarum fiebat connexio, non
+est mirandum quod fragilior mulieris sexus expavit
+animus. Exsurgens itaque a pavimento, recepto vigore,
+incolumis praevaluit ad propria remeare. Talibus
+miraculorum effectibus veraciter cum Christo
+se vivere mundo testatur vir iste beatus. Amen.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

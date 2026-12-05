@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Heldricum</title>
+      <author><persName>Bruno Lingonensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Bruno Lingonensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="1533A" to="1534A"/>
+        <idno type="mlat-text">9772</idno>
+        <idno type="mlat-source">BruLin.EpAdHe5</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1763/4743/9772"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad Heldricum</head>
+<p>
+          <pb ed="PL" n="1533A"/>Venerabili HEL omnique congregationi sibi commissae
+BrUNO, gratia Dei Lingonensium episcopus,
+verae religionis exercitium et aeternae beatitudinis
+emolumentum.</p>
+<p>Loquor inscius philosophis vanitatibus saeculi
+irretitus, contemplatione coelestium mundanis illecebris
+<pb ed="PL" n="1534A"/>
+expeditis: vigeat igitur aequitas, nec culpetur
+vitio levitatis quod incomposite familiaribus
+nostra pronuntiet scedula. Dat enim ausum loquendi
+cum conjuncti officii auctoritas, tum amicitiae apud
+quam, Boetio teste, quemquam inscium inter suos
+garrire non dedecet. . . . . . . .
+
+</p>
+      </div>
+</div></body></text></TEI>

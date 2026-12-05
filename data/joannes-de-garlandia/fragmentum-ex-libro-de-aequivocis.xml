@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum ex libro de aequivocis</title>
+      <author><persName>Joannes de Garlandia</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Joannes de Garlandia</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">150</biblScope>
+        <biblScope unit="column" from="1589D" to="1590D"/>
+        <idno type="mlat-text">10359</idno>
+        <idno type="mlat-source">JoDeGa.FrExLiD2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1993/5325/10359"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Fragmentum ex libro de aequivocis</head>
+
+<l>
+<pb ed="PL" n="1589D"/>Augustus, ti, to, Caesar vel mensis habeto.</l> 
+<l>Augustus, tus, ui vult divinatio dici.</l> 
+<l>Mobile cum fiat augustus, nobile signat.</l> 
+<l>Augeo dat primum, dat gustus avisque secundum.</l> 
+<l>Aura, favor, splendor, flatus dicatur, et aer.</l> 
+<l>
+<pb ed="PL" n="1590D"/>Est abacus mensa, metrum capitale columnae.</l> 
+<l>Haec acus est stilus, calamistrum, subula, rome.</l> 
+<l>Hoc aceris faciet, sed acus dabit haec genitivo.</l> 
+<l>Hoc acus est palea, sicut haec acus, hic acus, ornat, etc.</l> 
+
+</div>
+</div></body></text></TEI>

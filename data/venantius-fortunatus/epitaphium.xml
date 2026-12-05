@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium</title>
+      <author><persName>Venantius Fortunatus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Venantius Fortunatus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1847">1847</date>
+        <biblScope unit="volume">58</biblScope>
+        <biblScope unit="column" from="123D" to="124D"/>
+        <idno type="mlat-text">7679</idno>
+        <idno type="mlat-source">VenFor.Epitap</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/909/2689/7679"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium</head>
+
+<l>
+<pb ed="PL" n="123D"/>Invida mors, rapido quamvis miniteris hiatu,</l>
+<l rend="indent">Non tamen in sanctos jura tenere vales.</l> 
+<l>Nam postquam remeans domuit fera tartara Christus,</l>
+<l rend="indent">Justorum meritis sub pede victa jaces.</l> 
+<l>Hic sacra pontificum, toto radiantia mundo,</l>
+<l rend="indent">Membra sepulcra tegunt; spiritus astra colit.</l> 
+<l>Ruricii gemini flores quibus Anniciorum,</l>
+<l rend="indent">Juncta parentali culmine Roma fuit.</l> 
+<l>Accumulante gradus praenomine, sanguine nexi,</l>
+<l rend="indent">Exsultant pariter hinc anus, inde nepos.</l> 
+<l>
+<pb ed="PL" n="124D"/>Tempore quisque suo fundans pia templa patroni,</l>
+<l rend="indent">Iste Augustini, condidit ille Petri.</l> 
+<l>Hic probus, ille pius; hic serius, ille serenus,</l>
+<l rend="indent">Certantes pariter quis sibi major erit.</l> 
+<l>Plurima pauperibus tribuentes divite censu,</l>
+<l rend="indent">Miserunt coelos, quas sequerentur opes.</l> 
+<l>Quos spargente manu redimentes crimina mundi,</l>
+<l rend="indent">Inter apostolicos credimus esse choros.</l> 
+<l>Felices qui sic de nobilitate fugaci</l>
+<l rend="indent">Mercati, in coelis jura senatus habent.</l> 
+
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistolae Tegernseensium</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="373A" to="374B"/>
+        <idno type="mlat-text">9764</idno>
+        <idno type="mlat-source">AucVar.EpiTeg</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/4735/9764"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>EPISTOLA PRIMA. AD GOZPERTUM ABBATEM SUUM.</head>
+
+<pb ed="PL" n="373A"/>
+<p>
+          <emph> <hi>De ducis animo quaedam ablata restituere volentis, et
+de decimatione cuidam inclusae olim donata.</hi> </emph>
+        </p>
+<p>Seniori nostro domno abbati G. fratres sibi subjecti,
+quidquid dilecto Patri.</p>
+<p>Frater noster Nonnus Eigino, de itinere quo directus
+erat monasterium regressus, retulit nobis de
+domno nostro duce quod sponderat se libenter velle
+restituere quae monasterio nostro abstracta sunt in
+Oriente, jussitque fratrem Meginh. inibi exspectare,
+ut se commonefaciat de his quaecunque sint illic
+requirenda, et hoc quando nunc proxime domnus
+noster dux illuc revertetur. Nam frater Meginh.
+adhuc illic exspectat, et in maturitate vindemiae
+<pb ed="PL" n="373B"/>
+coactus et spe regressionis domni ducis. Remandate,
+precor, mihi servo vestro Froumund, si domnae
+inclusae ad Niunpurc decimationem dedistis, quam
+antea ab abbate nostro habuit. Timeo namque ut
+penitus hinc pereat, quia nunquam [ad] investituram
+nostram venerat, sed semper per beneficia hinc
+inde vagabatur.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>EPISTOLA II. AD HENRICUM BOJARIAE DUCEM.</head>
+<p>
+          <emph> <hi>De ejusdem Gozperti obitu novique abbatis electione,
+quam ut liberam sibi concedat, obnixe rogant.</hi> </emph>
+        </p>
+<p>Seniori nostro duci H. congregatio monasterii
+<pb ed="PL" n="374A"/>
+S. Quirini, paupercula eleemosynatrix vestra, instantiam
+orationis pro sospitate vestra diu noctuque.</p>
+<p>Beatus Pater noster Gozpertus XII Kal. Febr. somno
+pacis requievit in Domino, pro quo miseri nequaquam
+possumus consolari, nisi vos, sicut unicissimus
+post Deum nobis estis domnus, ita etiam visceribus
+piae paternitatis nostri misereri dignemini.
+Primum pedibus vestris solo tenus prostrati humili
+precatu supplicamus ne locum monasteriumque
+S. Quirini ullius alius unquam potestati concedatis
+nisi vestrae, ne vestris temporibus [res] quas pater
+vester caeterique parentes vestri ob eleemosynam
+sui huic monasterio concesserunt, subtrahi vel distribui
+ab aliquibus videntes, nos posterique nostri
+<pb ed="PL" n="374B"/>
+semper deinceps haec damna doleamus.</p>
+<p>Cum de infirmitate abbatis nostri causati sumus
+coram vobis, quod de electione nobis promisistis,
+quasi Dei ore prolatum adhuc firmum tenemus, iterumque
+petimus pro amore Dei et S. Quirini, ne
+extra petitionem nostram aliquem nobis abbatem
+constituatis. Quando denique felici regressione patriam
+venitis, coram vobis congregati, jussu vestro
+et licentia illum eligemus, quem regularis religionis
+putamus servatorem, vestrique servitii, quantum
+sufficit, nullo modo immemorem.
+
+</p>
+      </div>
+</div></body></text></TEI>

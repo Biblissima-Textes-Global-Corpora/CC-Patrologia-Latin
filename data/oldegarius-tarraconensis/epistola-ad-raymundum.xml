@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Raymundum</title>
+      <author><persName>Oldegarius Tarraconensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Oldegarius Tarraconensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">172</biblScope>
+        <biblScope unit="column" from="1359B" to="1360B"/>
+        <idno type="mlat-text">11006</idno>
+        <idno type="mlat-source">OldTar.EpAdRa2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2213/5967/11006"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad Raymundum</head>
+<p>
+          <pb ed="PL" n="1359B"/>OLLEGARIUS Dei gratia Tarraconensis archiepiscopus,
+venerabili fratri RAYMUNDO Ausonensi episcopo,
+salutem.</p>
+<p>De juvene illo super quo me consuluistis ut vobis
+consulerem, qui puer puerum ludens ludentem impedivit
+ad casum quod caput frangeretur, hoc nobis
+respondendum videtur. Quoniam ille vulneratus
+postmodum, ut fertis, convaluit, et post dies multos
+in languorem recidens defunctus est, rem quidem
+dubiam certa determinare sententia minime possumus.
+Ambiguum namque videtur, utrum ex occasione
+vulneris aut ex incuria, aut ex aliquo, ut
+assolet, accidenti recidivus, eum languor oppreserit.</p>
+<p>
+          <pb ed="PL" n="1360B"/>erum quoniam beati Augustini et aliorum doctorum
+consilia nos edocent talia incerta in meliorem
+semper partem interpretari debere; de confidentia
+Dei, cujus misericordia melior est super vitas, praesumentes,
+hunc bonae indolis juvenem laudamus
+in Ecclesia Dei ad minores gradus posse provehi.
+Si vero laudabilis vita et honesta morum conversatio
+cum aetate proficiens, ipsum canonico tempore
+acceptabilem commendaverit, sacros nihilominus
+gradus, mediante Dei gratia sortiri poterit.</p>
+<p>Ollegarius archiepiscopus subscripsi.</p>
+<p>Raymundus Dei gratia, Ausonensis episcopus.
+</p>
+</div>
+</div></body></text></TEI>

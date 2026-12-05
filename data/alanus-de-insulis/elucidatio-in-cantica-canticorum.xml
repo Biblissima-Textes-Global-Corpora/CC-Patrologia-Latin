@@ -1,0 +1,3879 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Elucidatio in Cantica canticorum</title>
+      <author><persName>Alanus de Insulis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Alanus de Insulis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">210</biblScope>
+        <biblScope unit="column" from="51A" to="110B"/>
+        <idno type="mlat-text">11762</idno>
+        <idno type="mlat-source">AlDeIn.ElInCaC</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2423/6713/11762"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Elucidatio in Cantica canticorum</head>
+
+<l>Qui elucidant me, vitam aeternam
+habebunt. <hi>Eccli.</hi> XXIV</l>
+</div>
+
+<div type="textpart" n="2">
+        <head>PRAEFATIO AD LECTOREM.</head>
+<p> <emph>1</emph> Libellum hic habes, lector, mole quidem exiguum, at efficacia provocandi affectus lectorum ad cultum
+et amorem Deiparae virginis eximium, ex quo (velut ex ungue leonem) colligere poteris pios animi
+sensus ipsius auctoris erga eamdem sanctissimam Virginem: simulque ingenii subtilitatem in mysticis
+sacrarum Scripturarum intellectibus eruendis. Hic ille libellus est, cujus intuitu, doctissimus Hippolytus
+Maraccius, Lucensis, e congregatione matris Dei (in <hi>Bibliotheca</hi> sua <hi>Mariana,</hi> quam anno 1648 Romae
+publicavit typis Francisci Caballi) Alanum nostrum, non sine praeclaro elogio, caeteris adcensuit illustrioribus
+scriptoribus qui de beatissima Deipara virgine quidpiam scripserunt. Hic etiam est, quem Martinus
+Ant., Delrio societatis Jesu clarissimus scriptor, diu frustra quaesitum, tandem diligentia et <emph>2</emph> beneficio
+P. Andreae Schotti, se nactum scribit, in <hi>Isagoge Comment. in Cantic. cantic.</hi> fuerat quidem anno
+1540 typis Jacobi Keruer Parisiis impressus, ex <hi>Bibliotheca S. Victoris</hi> ut referunt hi versus frontispicio
+ascripti:
+<l> <hi>Hunc tibi nunc primum, lector, depromit Alanum</hi> </l>
+<l rend="indent"> <hi>Victorina suo Bibliotheca sinu.</hi> </l>
+        </p>
+<p>Sed mox omnia exemplaria ita distracta fuerunt, ut difficillime quispiam vel unicum reperire
+potuerit.</p>
+<p>Nihilominus, exquisita diligentia viri clarissimi Claudii Doresmieulx, Atrebatii, ex his exemplaribus
+unum adhuc assecutus, illud sedula collatione ad duo antiquissima exemplaria mss. <note>(videlicet S. Martini
+Tornacensis ord. S. Benedicti, et abbatiae Villariensis, ordin. Cisterciensis)</note> recognitum, et adnotationibus
+marginalibus, nec non plurimorum, hinc inde, verborum diversa lectione illustratum, usibus tuis
+offero. Quod si attentius perlegeris, caetera quoque ejusdem auctoris opera (non sine optato fructu)
+avidius lustrabis.</p>
+<p>Vale.</p>
+<p>
+          <emph>F. Carolus DE VISCH, <hi>Prior Dunensis.</hi> </emph>
+</p>
+</div>
+
+
+
+<div type="textpart" n="3">
+        <head>ELUCIDATIO IN CANTICA.</head>
+        <head> <emph>3</emph> PROLOGUS AUCTORIS</head>
+
+<pb ed="PL" n="51A"/>
+<p>Cum multi ad ornandum tabernaculum Dei offerant
+<pb ed="PL" n="52A"/>
+aurum, argentum, lapides pretiosos, byssum,
+coccum bis tinctum, purpuram, ego aliorum more
+<pb ed="PL" n="53A"/>
+pilos caprarum offero <note>(Exod. XXXV)</note>. Et cum divites
+de abundantia sua in gazophylacium Domini thesauros
+mittant, ego cum paupercula muliere duo
+minuta mitto <note>(Marc. XII)</note>. Et cum multi Salomonis
+sapientiam, Tullianam eloquentiam, ad
+laudem Virginis matris effundunt, quae est tabernaculum
+Dei, coelestis regis palatium, virtutum gazophylacium,
+qui etiam virtutibus praediti, castitate
+mundi, charitate accensi, ego pauper scientia,
+dejectus vita, nullus in gratia, asperitate peccati
+hispidus, qualemcunque laudem in honorem Virginis
+propono. Quia ex lapide scintilla excuti, et
+cum calamo fragili mel solet reperiri; sicut linguae
+hominum et angelorum laudem Virginis praeconantur;
+ita ex omni creatura significante, laus
+<pb ed="PL" n="53B"/>
+ejusdem elicitur et in omni scriptura matris dignitas
+praedicatur. Unde cum canticum amoris, scilicet
+epithalamium Salomonis, specialiter et spiritualiter
+ad Ecclesiam referatur, tamen specialissime
+et spiritualissime ad gloriosam Virginem reducitur
+quod divino nutu (prout poterimus) explicabimus.
+Gloriosa igitur Virgo sponsi optans praesentiam,
+desiderans gloriosam conceptionem ab angelo nuntiatam,
+affectans divinam Incarnationem, ait sic:</p>
+
+
+<div type="textpart" n="1">
+          <head>CAPITULUM PRIMUM.</head>
+<p>
+            <emph> <hi>Osculetur me osculo oris sui.</hi> </emph>
+          </p>
+<p>Hoc est quod alibi dicitur:  « Ecce ancilla Domini,
+fiat mihi secundum verbum tuum <note>(Luc. I)</note>. »  Audierat
+ergo coelestem paranymphum ad se missum
+<pb ed="PL" n="53C"/>
+Gabrielem archangelum, qui speciali et inaudita salutatione
+honorans Virginem, speciali et spirituali
+benedictione <emph>4</emph> refertam, ait:  « Ave, Maria, gratia
+plena; Dominus tecum <note>(ibid.)</note>. »  Quae cum audisset
+de se Filium Dei nasciturum, non tumida de
+nuntio, non elata de verbo, non superba de filio, sed
+in omnibus et per omnia se humilians Deo, non
+diffidens de oraculo, ait:  « Ecce ancilla Domini. » </p>
+<p>Quasi dicat,  « fiat mihi secundum verbum tuum, » 
+id est ad verbum tuum concipiam Dei Verbum. Et
+hoc est quod hic dicitur: <hi>Osculetur me osculo oris
+sui.</hi> </p>
+<p>Os Patris dicitur Filius multiplici de causa. Sicut
+enim aliquis alicui loquitur ore proprio, sic Pater
+per Filium locutus est mundo. Os est ejusdem naturae
+<pb ed="PL" n="53D"/>
+cum reliquo corpore, ita Filius est ejusdem
+naturae cum Patre. Et sicut ore propinatur osculum,
+ita Pater per Filium fideli animae propinat
+gratiae ferculum. Petit ergo Virgo triplex osculum.
+Unum osculum est Incarnatio. Sicut enim in uno
+osculo duo labia uniuntur; sic per Incarnationem
+divina natura humanae unitur. Aliud osculum est
+Spiritus sancti quo Patrem osculatur Filius, quo
+Pater Filium diligit, qui Patrem et Filium unit: qui
+est amborum amor, nexus et osculum. Tertium osculum,
+<pb ed="PL" n="54A"/>
+est praesentia doctrinae Christi, ut os Christus
+non intelligatur; sed per os Christi doctrina figuretur,
+et per oris osculum doctrinae praesentia.
+Petit ergo, ut in se celebretur Incarnatio, et ut Spiritus
+sanctus superveniat, et virtutis altissimi obumbratio <note>(ibid.)</note> 
+ et doctrinae Christi adsit praesentia.</p>
+<p>Haec sunt oscula, quibus Pater osculatur Filium,
+aut sponsus sponsam, aut Dominus ancillam, matrem
+filius, nutricem alumnus. Christus autem
+reddens vice desiderii laudem, respondet ad desiderium
+Virginis:</p>
+<p>
+            <emph> <hi>Quia meliora sunt ubera tua vino.</hi> </emph>
+          </p>
+<p>Quasi dicat: Tu desideras mea oscula et ego tua
+<pb ed="PL" n="54B"/>
+ubera, <hi>quia meliora sunt ubera tua vino.</hi> Ad litteram
+possum haec referre ad naturalia ubera Virginis
+de quibus dicitur in Evangelio:  « Beatus venter
+qui te portavit et ubera quae suxisti <note>(Luc. XI)</note>. » 
+Quae delectabiliora, quae meliora, quam illa ubera
+quae propinaverunt lac Christo, non ex libidinis
+foeditate, sed virginitatis fecunditate? Talia optabat
+Christus ubera, a tali ubere lac sugere, quod non
+saperet carnis lubricum, sed virginitatis antidotum.</p>
+<p>Haec ubera dulciora fuerunt Christo omni vino,
+id est omni delectabili potu. Quia vinum est privilegiatus
+potus, per ipsum intelligitur delectabile
+poculum.</p>
+<p>
+            <emph> <hi>Fragrantia unguentis optimis.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="54C"/>Id est, optimorum unguentorum fragrantiae comparabilia;
+quia quod faciunt unguenta odore, hoc
+faciunt ubera virginitatis integritate. Quia, sicut
+illa sui fragrantia attrahunt; sic et ista redolentia
+Christum alliciunt. Possunt etiam praedicta mystice
+intelligi, ut sic de Christo fiat sermo in persona capitis
+cum dicitur: <hi>Osculetur me osculo oris sui,</hi> 
+consequenter intelligatur loqui in persona corporis,
+id est populi fidelis. Quia sicut Virgo fuit mater
+Christi per conceptionem, ita fidelium per doctrinam
+et exemplarem instructionem. Fuerunt autem
+in Virgine duo exemplaria bene vivendi, castitas
+et humilitas, quas nobis in exemplum proposuit.
+Quibus quasi quibusdam uberibus fidelem populum
+<pb ed="PL" n="54D"/>
+tanquam mater filium lactavit. Haec autem fidelibus
+sunt dulciora vino, id est carnalibus delectationibus;
+quia humilitatis et castitatis exempla dulcius
+sapiunt palato mentis, quam aliqua delectabilia palato
+ventris. Vel sic intelligi potest quod dicitur: <hi>Meliora sunt ubera tua vino.</hi> 
+ Ubera conjugum sunt
+lapsus carnis, concupiscentiae discursus, quibus
+propinatur lac infirmitatis, quibus lactantur pueri
+vel reficiuntur infirmi. Ubera viduarum sunt austeritas
+continentiae, refrenatio <emph>5</emph> libidinis expertae. Haec
+<pb ed="PL" n="55A"/>
+ubera non propinant mel dulcedinis, sed vinum
+austeritatis. Ubera Virginis sunt virginitas mentis,
+integritas carnis. Haec propinant vinum aeternae
+delectationis, et mel jucundae quietis. Haec ubera
+superant omne vinum, id est viduarum et conjugum
+statum. <hi>Fragrantia unguentis optimis;</hi> quia
+ineffabilis Virginis humilitas, ejusque defaecata virginitas,
+aliorum spiritualium donorum comitativa
+ fulgent. Unde et sequitur:</p>
+<p>
+            <emph> <hi>Oleum effusum nomen tuum:</hi> </emph>
+          </p>
+<p>Quia propter privilegiata Spiritus sancti dona,
+quae resultant in Virgine gloriosa, nominis ejus
+fama et gloria per universum orbem est dilatata.
+Cujus enim nomen praeconatur mundus, nisi Virginis
+hujus? Cujus laus celebratur in ore populi
+<pb ed="PL" n="55B"/>
+fidelis, nisi Virginis matris? Cujus humilitas nobis
+proponitur in exemplum, nisi virginis Mariae? Cujus
+virginitas nobis datur in speculum, nisi Genitricis
+incorruptae? Et eleganter fama et gloria nominis
+ejus oleo effuso comparatur. Oleum esurientem
+reficit, aegrotantem sanat, membra defatigata
+mitigat, odorem parit, flammam nutrit. Sic et in
+laude Virginis reficimur, exemplo ejus ad virtutum
+medicamina invitamur, adversitatibus fessi ejus
+patientia recreamur, vitae ejus forma illustramur.
+Nominis fama diffunditur; et non solum oleo, sed
+et oleo effuso nomen ejus comparatur. Quia, sicut
+oleum effusum magis redolet, sic quanto magis nomen
+Virginis dilatatur, tanto magis gloria augetur.
+<pb ed="PL" n="55C"/>
+Unde sequitur:</p>
+<p>
+            <emph> <hi>Ideo adolescentulae dilexerunt te:</hi> </emph>
+          </p>
+<p>Quia quanto magis forma ejus declaratur, tanto
+magis aliae virgines ad illius imitationem et dilectionem
+invitantur. Et eleganter respectu Virginis
+matris aliquae virgines adolescentulae dicuntur,
+quia haec mater, hae filiae; haec regina, hae famulae;
+haec matrona, hae adolescentulae; haec magistra, hae
+discipulae.</p>
+<p>
+            <emph> <hi>Trahe me post te.</hi> </emph>
+          </p>
+<p>Haec sunt verba coelestis sponsi consortium postulantis,
+verba matris ad praesentiam filii suspirantis.
+Quasi diceret: Postulavi tuam praesentiam,
+potita sum praesentia; postulavi doctrinam tui,
+sum doctrina consolata, sed ascendisti in coelum
+<pb ed="PL" n="55D"/>
+ascensione miraculosa: et ideo dolens de tui absentia,
+plena mundanae calamitatis praesentia ad te
+clamo: <hi>Trahe me post te.</hi> Eleganter autem ait, <hi>trahe.</hi> 
+ Non est enim humanae naturae ut ex sese
+ascendat in coelum, nisi hoc ei divina gratia conferat
+per miraculum. Et nota quod Virgo gloriosa,
+sicut desideravit Christi adventum in carnem, ita
+omnibus votis optavit venire ad ipsum post ascensionem;
+ut, sicut cum filio fuerat peregrinata in
+terris, ita cum eodem regnaret in coelis. Sicut
+<pb ed="PL" n="56A"/>
+enim dolor pertransiit Mariae animam in passione <note>(Luc. II)</note>,
+cum Filius moreretur, ita in ascensione
+cum a Filio separaretur. Et ideo optans filii praesentiam,
+ait: <hi>Trahe me post te.</hi> Et bene ait, <hi>post
+te,</hi> quia post filium ascendit Virgo, et filii subsidio.
+Et interim antequam trahar, ut trahi merear:</p>
+<p>
+            <emph> <hi>Curremus in odorem unguentorum tuorum.</hi> </emph>
+          </p>
+<p>Id est, ego et adolescentulae tractae odore unguentorum
+tuorum, id est imbutae fragrantia spiritualium
+donorum, quibus nos spiritualiter ungis,
+quae dicuntur tua, quia a te specialiter data: curremus,
+non stabimus delectatione in via mundi,
+sub umbra saeculi, aut phantasia terrestris oblectamenti,
+sed curremus bene operando, de virtute
+<pb ed="PL" n="56B"/>
+in virtutem ascendendo. Curremus per <emph>6</emph> stadium,
+ut perveniamus ad bravium <note>(I Cor. IX)</note>.</p>
+<p>
+            <emph> <hi>Introduxit me in cellaria sua.</hi> </emph>
+          </p>
+<p>Postquam Rex regum et Dominus dominantium
+introduxit se in cellam virginalis uteri, consequenter
+post ascensionem introduxit Virginem in cellam
+paradisi. Eleganter autem nomine cellae vel
+cellarii significatur proprietas coeli; quia (ut praemittamus
+allusionem vocabuli) sicut in cellario reponuntur
+vina quae hominem satiant, inebriant, a
+curis saecularibus alienant; sic coelestis beatitudo
+beatos ita inebriat, quod solitarios reddit et omnino
+ab amore terrenorum secludit. Unde in
+Psalmo legitur:  « Inebriabuntur ab ubertate domus
+<pb ed="PL" n="56C"/>
+tuae, et torrente voluptatis tuae potabis eos <note>(Psal. XXXV)</note>.
+»  Et sicut aliquis existens in cella,
+ut solitarius eremita, seclusus est a strepitu saeculi,
+ita aliquis existens in coelo a tumultu mundi.
+Vel per cellaria intelligitur repositio thesaurorum
+sapientiae et scientiae Dei. Sicut enim in cellario reponuntur
+servanda; sic apud gloriosam Virginem
+(tanquam spirituale cellarium) sunt secreta sapientiae
+et scientiae Dei. Audientes autem adolescentulae,
+id est aliae virgines commendationem Virginis
+gloriosae ab uberibus virginis sumptam, congratulantes
+Virgini dicunt:</p>
+<p>
+            <emph> <hi>Exsultabimus et laetabimur in te; memores uberum
+tuorum super vinum.</hi> </emph>
+          </p>
+<p> <hi>Exsultabimus</hi> mentis devotione, <hi>laetabimur</hi> corporali
+<pb ed="PL" n="56D"/>
+ applausione. <hi>In te,</hi> id est in tui laude et
+imitatione; <hi>memores uberum tuorum,</hi> id est ad memoriam
+reducentes ubera tua, humilitatem scilicet
+et virginitatem, quibus adolescentulas factas ad
+imitandum; <hi>super vinum,</hi> id est super terrenam
+delectationem in hoc invitantes justos qui te
+imitantur et diligunt. Et hoc est quod sequitur:</p>
+<p>
+            <emph> <hi>Recti diligunt te.</hi> </emph>
+          </p>
+<p>Illi recti dicuntur qui directe per viam regiam
+<pb ed="PL" n="57A"/>
+incedunt, non declinantes ad dexteram illecti prosperitate,
+nec ad sinistram fracti adversitate, qui
+non incurvantur ad mundana amore terrestrium;
+sed diriguntur ad coelestia amore coelestium; qui
+non diligunt Deum propter mundum, sed propter
+ipsum Deum. Vel recti dicuntur qui altero pede
+non claudicant. Ille altero pede claudicat, qui utramque
+virginitatem non servat corporis scilicet et
+mentis. Hic non sequitur Agnum quocunque ierit <note>(Apoc. XIV)</note>,
+nec matrem Agni. Illi vero qui utroque
+pede recti incedunt, vere uberum Virginis memores
+sunt et eam recte diligunt. Illi etiam specialiter
+recti sunt, qui duo ubera Virginis diligendo et imitando
+sugunt, id est humilitatem et virginitatem,
+et sic eorum uberum specialiter memores sunt. Ita
+<pb ed="PL" n="57B"/>
+introductus est Christus in cellam materni uteri per
+conceptionem, sed illa denigrata et obfuscata visa
+est per concupiscentiam, quantum ad hominum
+opinionem. Et hoc est quod dicit:</p>
+<p>
+            <emph> <hi>Nigra sum, sed formosa, filiae Jerusalem, quasi
+tabernacula Cedar, sicut pelles Salomonis.</hi> </emph>
+          </p>
+<p> <hi>Nigra sum,</hi> id est gravida, et ita videor virginitate
+non esse integra, <hi>sed</hi> tamen sum <hi>formosa,</hi> quia
+virgo mentis et corporis integritate. Unde dirigens
+sermonem ad reliquas Judaeae virgines, ait: <hi>Filiae
+Jerusalem,</hi> quasi nigra videor humana opinione;
+sed tamen formosa sum, id est Virgo rei veritate.
+Nigra inquam, <hi>sicut tabernacula Cedar.</hi> Per tabernacula
+Cedar, significatur impetus tribulationum,
+<pb ed="PL" n="57C"/>
+cui exposita fuit Virgo gloriosa; non tantum in se,
+sed et in filii angustia. Filii enim tribulationes vocabat
+suas, et ejusdem adversitates a se non faciebat
+alienas. Unde ad ipsam dictum est:  « Et
+tuam ipsius animam pertransibit gladius <note>(Luc. II)</note>. » 
+Eleganter autem per tentoria <emph>7</emph> Cedar tribulationes
+figurantur. De Cedar enim legitur, quod semper in
+tabernaculis habitabat; unde et tabernacula ejus
+variis turbinibus et procellis ventorum et imbrium
+erant exposita. Unde eleganter per tentoria Cedar
+Virgo figuratur quae in se et in filio tribulationibus
+exposita fuisse legitur. <hi>Sed formosa sicut pelles
+Salomonis.</hi> Pelles Salomonis erant de coriis mortuorum
+animalium picturatae varietate colorum.
+Eleganter ergo Virgo comparatur pellibus Salomonis
+<pb ed="PL" n="57D"/>
+propter varietatem virtutis, cujus carne vestitus
+est verus pacificus, id est Jesus Christus. Et
+quia Joseph maritus Virginis <note>(Matth. I)</note> videns Virginem
+gravidam obstupuit, et quomodo gravidatio
+illa facta fuerit ignoravit, potest introduci loquens
+ad sponsum in hunc modum:</p>
+<p>
+            <emph> <hi>Nolite me considerare, quod fusca sim, quia decoloravit
+me sol.</hi> </emph>
+          </p>
+<p> <hi>Nolite considerare quod fusca sim,</hi> id est quod
+fusca propter gravidationem videor; quia non vir,
+<pb ed="PL" n="58A"/>
+sed <hi>sol</hi> justitiae <hi>decoloravit me,</hi> id est valde coloravit;
+non colore mali, sed colore mentali. Quia
+ita me gratia Spiritus sancti gravidavit, quod virginitatem
+non abstulit; vel ita gravidam me fecit
+quod me decoloravit, id est extra colorum proprietatem,
+scilicet naturam aliarum gravidarum me
+constituit. Et vere nigra per tribulationes, quia:</p>
+<p>
+            <emph> <hi>Filii matris meae pugnaverunt contra me; posuerunt
+me custodem in vineis.</hi> </emph>
+          </p>
+<p> <hi>Filii matris meae,</hi> id est Judaei filii Synagogae, <hi>pugnaverunt contra me</hi> 
+ in filio meo quasi contra me
+alteram, dum filium meum persecuti sunt, usque
+ad mortem. Et sic <hi>posuerunt me custodem in vineis.</hi> </p>
+<p>
+            <emph> <hi>Vineam meam non custodivi.</hi> </emph>
+          </p>
+<p>Quia virgo, quae prius fuit forma Synagogae ad
+<pb ed="PL" n="58B"/>
+bene credendum et vivendum, postquam illa incredula
+facta est; virgo desiit esse ejus custodia, ad
+gentes transiens, eos exemplo instruens et protectione
+muniens. Et sic diversarum vinearum, id
+est Ecclesiarum ex gentibus facta est custodia, relicta
+propria vinea, id est Synagoga, Quia sciendum
+est quod quidquid in hoc cantico de beata Maria
+dicitur, ad corporales vel spirituales ejus actus refertur;
+unde sequitur:</p>
+<p>
+            <emph> <hi>Indica mihi quem diligit anima mea.</hi> </emph>
+          </p>
+<p>Hoc refertur ad tempus passionis et sunt verba
+Virginis ad Christum, cum passionis tempore discipuli
+defecerunt a fide, Virgine a statu fidei non
+deficiente. Dubitavit illa in quibus tunc per fidem
+<pb ed="PL" n="58C"/>
+requiesceret, quos sibi spiritualiter incorporaret.
+Legitur enim solum latronem tunc manducasse, id
+est incorporasse. Et ideo introducitur quaerens
+in hunc modum: <hi>Indica mihi quem diligit anima
+mea;</hi> quia video contribules tuos in te desaevientes,
+video apostolos fugientes, et ideo nescio in quibus
+per fidem habites. Ideoque indica mihi quem diligit
+anima mea, id est demonstra mihi in quibus
+sciam te habitare per fidem Expressius autem ait,
+quem diligit anima mea, quam si dixisset te, ut exprimatur
+amor ineffabilis matris ad filium, quae
+illum in passionis articulo non reliquit, cum in
+apostolis ardor charitatis defecerit. Ipsa enim
+Christum toto corde dilexit, quae carnem Christi sic
+nutrivit et fovit ut ob amorem carnis ejus ab
+<pb ed="PL" n="58D"/>
+amore carnis suae suspensa, necessitatibus nascentis,
+lactantis, vagientis, crescentis, omnes cordis
+affectiones effunderet. Tota etiam anima <emph>8</emph> Christum
+dilexit, quia tantus vigor Spiritus sancti eam adjuvit,
+ut ad quaelibet salubria et sanctissima eam
+confortando in amorem Christi accenderet. Tota de
+nique et tanta virtute Christum dilexit ut ad titulum
+suae laudis sufficiat, quod mentem ejus tanta
+vis amoris occupaverat, ut fugientibus discipulis
+oblita sexus fragilis, ipsa cum lacrymis astans cruci
+<pb ed="PL" n="59A"/>
+et condolens morienti, animam suam pro filio suo,
+et si minime, posuit patiendo, tamen exposuit compatiendo.</p>
+<p>
+            <emph> <hi>Ubi pascas, ubi cubes in meridie.</hi> </emph>
+          </p>
+<p>Indica ergo mihi <hi>ubi,</hi> id est in cujus mente te <hi>pascas</hi> 
+ per fidem; <hi>ubi cubes,</hi> in cujus animo requiescas
+per charitatem, qui exterius laboras per passionem.
+Et hoc <hi>in meridie,</hi> id est in passionis tempore.
+Eleganter per meridiem tempus passionis
+designatur, quia (ut juxta Joannem) hora sexta
+crucifixus est Christus <note>(Joan. XIX)</note>. Et sicut in meridie
+solis fervor ascendit, sic tempore passionis
+Christi fervor tribulationis Christum incendit. Hoc,
+inquam, peto:</p>
+<p>
+            <emph> <hi>Ne vagari incipiam post greges sodalium tuorum.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="59B"/>Per sodales Christi discipuli figurantur, qui,
+percusso pastore, tanquam oves gregis vagabantur <note>(Matth. XXIV)</note>.
+Tunc cum discipulis Virgo fluctuaret,
+si in ambiguitate maneret, si fidem omnino defecisse
+crederet. Ad hoc respondens Christus introducitur
+in hunc modum.</p>
+<p>
+            <emph> <hi>Si ignoras te, o pulchra [pulcherrima] inter mulieres,
+egredere et abi post vestigia gregum tuorum.</hi> </emph>
+          </p>
+<p>Quae pulchra inter mulieres nisi Virgo mater quae
+prae caeteris privilegiata est donis spiritualibus,
+mater est Dei sacrarium Spiritus sancti, sigillum
+virginitatis, speculum humilitatis? Ad hanc ergo
+dicit Christus: <hi>Si ignoras te,</hi> quasi dicat: Quandiu
+me diligis te cognosces, et in te me requiescere per
+<pb ed="PL" n="59C"/>
+amorem scies. Si autem te matrem Dei esse ignorares,
+et me tanquam mater filium non diligeres,
+a me per ignorantiam et infidelitatem exires et post
+vestigia gregum abires, id est apostolis infidelibus
+per ignorantiam et infidelitatem similis fieres. Et
+quae modo aliis es forma per fidem apostolos (ratione
+incredulitatis haedis comparabiles) exemplo
+infidelitatis deformares. Et hoc est quod ait: <hi>Egredere
+et abi post vestigia gregum.</hi> </p>
+<p>
+            <emph> <hi>Et pasce haedos tuos juxta tabernacula pastorum.</hi> </emph>
+          </p>
+<p>Dicuntur haedi Ecclesiae Dei, quos regunt ecclesiastici
+pastores. Apostoli vero, qui in fide defecerant,
+jam in Ecclesia vel de Ecclesia non erant,
+sed quasi juxta Ecclesiam per infidelitatem errabant
+; tamen praedestinati erant. Si, inquam, te
+<pb ed="PL" n="59D"/>
+ignorares, haec fierent; sed non ignoras, imo in te
+sedeo per fidem, quiesco per charitatem. Et ideo:</p>
+<p>
+            <emph> <hi>Equitatui meo in curribus Pharaonis assimilavi
+te, amica mea.</hi> </emph>
+          </p>
+<p>Quis est equitatus Dei, nisi Ecclesia quae frenum
+disciplinae ejus accipit, et jugum portat suavitatis
+ejus, et quae Spiritu Dei agnoscitur, et in hoc est
+ei salus. Unde legitur: Equitatus tuus salus <note>(Habac.
+3)</note>. Et hoc est: <hi>Equitatui meo in curribus Pharaonis
+assimilavi te.</hi> Per contrarium, currus Pharaonis
+dicuntur illi, qui sub spirituali Pharaone, id est sub
+<pb ed="PL" n="60A"/>
+diabolo positi sunt, et quadrigae ejus, quas ipse agit
+et ducit ad persequendum populum Dei et ad opprimendum
+Israel. Qui se convertunt ad fidem fiunt
+equitatus Dei, curvantes dorsum suum, id est arbitrii
+libertatem, ut suscipiant super se Christum sessorem,
+et frena ejus patiantur ut quocunque voluerit
+flectat eos. Et est sensus: <hi>Amica mea,</hi> id est
+virgo <emph>9</emph> Maria dilecta mea, sponsa mea, singularis et
+unica, assimilavi te, id est similem feci equitatui
+meo, id est Ecclesiae meae, quae prius fuit in curribus
+Pharaonis, dum subjecta erat spiritualibus nequitiis.
+Virgo enim Maria similis est Ecclesiae
+Dei in pluribus. Sicut enim Ecclesia Dei mater est
+Christi in membris per gratiam; sic Virgo mater
+est Christi, capitis per humanam naturam. Et sicut
+<pb ed="PL" n="60B"/>
+Ecclesia est sine macula et ruga, ita et Virgo gloriosa.
+Et sicut Ecclesia in diversis personis habet
+universitatem donorum, sic Virgo Maria in se universitatem
+charismatum. Quia Christus videbatur
+Virgini protestari, quod nisi cognosceret seipsam,
+exitura esset in vestigiis gregum, ut pasceret
+non oves, sed haedos. Quasi erubuerit virgo super
+austeritatem admonitionis et, purpura verecundiae
+in vultu diffusa, speciosas fecerit genas, ait Sponsus:</p>
+<p>
+            <emph> <hi>Pulchrae sunt genae tuae sicut turturis.</hi> </emph>
+          </p>
+<p>Turturum fertur natura hujusmodi esse, ut neque
+masculus praeter feminam ad coitum, neque femella
+amplius quam unum patiatur marem; ita ut
+si accidat altero interempto sive intercepto superesse
+<pb ed="PL" n="60C"/>
+alterum, pariter cum conjuge, exstinctus sit
+ei concubitus amor. Convenienter ergo similitudo
+turturis aptatur virgini Mariae: quod alterius viri
+quam Christi conjugium nesciat, vel quod continentiae
+et pudicitiae in ea tanquam turturum volitet
+multitudo. Genae autem vultus dicuntur; in quibus
+honestas et verecundia cognoscitur. Eleganter autem
+genae ejus turturibus comparantur; quia in
+hujusmodi avibus et honestas vultus et simplicitas
+denotatur. Secundum hanc intelligentiam et cervix
+Virginis accipitur vel collum cum sequitur:</p>
+<p>
+            <emph> <hi>Collum tuum sicut monilia.</hi> </emph>
+          </p>
+<p>Et nota quod ipsi ornamento, quod cervicibus et
+collo imponi solet, cervicem ejus comparavit; quod
+sic intelligendum est: Per collum, quod inclinare
+<pb ed="PL" n="60D"/>
+solemus in obedientiae signum significatur obedientia
+et subjectio quam Christo exhibuit, pro
+eo quod quasi jugum Christi accepit, et fidei
+ejus obedientiam praebuit. Ornamentum ergo
+cervicis, quod est obedientia, Christus est. Ipse
+enim prior  « factus est obediens usque ad mortem <note>(Philip. II)</note>.
+»  Exornatio ergo et monile cervicis
+ejus, id est, obedientiae Virginis, obedientia Christi
+est. Sed et cervix ejus, id est obedientia similis effecta
+est obedientiae Christi, quae est monile Christi.
+Magna ergo in hoc laus Mariae, magna ejus
+<pb ed="PL" n="61A"/>
+gloria, quod imitatio ejus gloriae exaequatur obedientiae
+Christi quam imitatur illa. Audientes amici
+sponsi coelestes paranymphi tantam Virgini a Deo
+collatam gratiam, volunt et ei sua conferre munera.
+Unde sequitur vox amicorum:</p>
+<p>
+            <emph> <hi>Murenulas aureas faciemus tibi vermiculatas argento.</hi> </emph>
+          </p>
+<p>Murenula est piscis in aqua latens valde lubricus
+et labilis. Per murenulas ergo intelliguntur divinae
+sapientiae, quae latent in profundo sacrae Scripturae
+labiles et lubricae; quia de facili a memoria
+et intellectu labuntur humano. Hae sunt aureae propter
+scientiae dignitatem vermiculatae argento, id
+est distinctae varietate eloquii juxta eloquentiae pulchritudinem.
+Vermiculus solet terram variis sulcis
+<pb ed="PL" n="61B"/>
+distinguere: ideo auctor vermiculatas posuit pro
+distinctas. Vel quia vermiculum vocamus quemdam
+colorem qui rei apponitur ad decorem, ideo per vermiculatas
+intellexit ornatas. Has murenulas, id est,
+divinas sententias ediderunt sancti Patres in laudem
+Virginis et honorem. Ait enim Isaias:  « Egredietur
+virga de radice Jesse et flos de radice ejus
+ascendet <note>(Isai. XXXI)</note>. »  Jeremias etiam ait:  « Novum
+faciet Dominus super terram; mulier circumdabit
+virum <note>(Jerem. XXXI)</note>. »  Et David:  « In sole
+posuit tabernaculum suum <note>(Psal. XVIII)</note>. »  Et in Daniele
+legitur quod lapis excisus est de monte sine
+manibus <note>(Daniel. II)</note>. Et quasi sponsus intrasset in
+cubiculum sponsae, loquitur sponsa in hunc modum.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="61C"/> <emph>10</emph> <hi>Dum esset rex in accubitu suo nardus mea
+dedit odorem suum.</hi> </emph>
+          </p>
+<p>Postquam gloriosa Virgo non solum mente, sed
+etiam ventre concepit, factus est in ea spiritualis
+Christi recubitus. Ubi enim specialiter
+coenavit cum Patre et Spiritu sancto, ubi specialem
+fecit mansionem, ubi spiritualiter et plene
+recubuit, nisi in mente Virginis? In cujus ventre
+secundum humanam naturam perfecte recubuit. O
+felix mens in qua coelestes convivae, id est tres
+personae specialiter et spiritualiter reficiuntur! Pax
+ibi primus cibus est. Humilitas simul apponitur
+cum patientia, mansuetudo quoque et lenitas,
+et quod summe est, suavitas et puritas cordis. Charitas
+autem in hujusmodi convivio principalem
+<pb ed="PL" n="61D"/>
+obtinet locum. Ergo, dum esset rex Christus, videlicet
+me et alios regens, in accubitu suo, id est in
+me, in qua erat non solum in mente per gratiam,
+verum etiam in ventre per humanam naturam,
+nardus mea dedit odorem suum, id est caro mea
+fragilis, per nardum arborem humilem significata,
+adventu Spiritus sancti mundata, fomite peccati
+exstincto, in ea dedit odorem suum; aliis proposita
+est in exemplum: ut per carnis mortificationem
+purgarent propriam carnem. Vel, <hi>dum esset rex in
+accubitu suo,</hi> id est Dominus Jesus in requiem assumptus,
+<pb ed="PL" n="62A"/> <hi>nardus mea, dedit odorem suum</hi>,
+id est
+fama mea, quae prius erat humilis et dejecta, per
+totum orbem est diffusa.</p>
+<p>
+            <emph> <hi>Fasciculus myrrhae, dilectus meus mihi inter ubera
+mea commorabitur.</hi> </emph>
+          </p>
+<p>Sed antequam assumeretur in coelum dilectus
+meus, quem super omnia diligo, fuit mihi tempore
+passionis <hi>fasciculus myrrhae,</hi> id est summa et multa
+amaritudo; quia passioni ejus compassa sum dolore
+intimo. Eleganter per myrrham doloris amaritudo
+significatur; quia myrrha <hi>amaritudo</hi> interpretatur.</p>
+<p>Et quia pro nostra redemptione passus <hi>inter ubera
+mea commorabitur,</hi> id est in intimo mei cordis
+amore detinebitur. Duo ubera Virginis duo sunt
+<pb ed="PL" n="62B"/>
+brachia charitatis: unum quo dilexit Christum tanquam
+Deum, aliud, quo dilexit eum tanquam filium;
+et his duobus brachiis charitatis amplexatur
+illum. Eleganter autem duo rivuli charitatis dicuntur
+ubera; quia mulieres illis parvulis solent offerre
+ubera ad lactandum quos diligunt. Et hos duos rivos
+charitatis proposuit aliis in exemplum et ad
+alios informandum, tanquam mater ubera ad lactandum.
+Vel ideo Christus dicitur Virgini matri
+fasciculus myrrhae; quia veniens in carnem exclusit
+a Virgine omnem concupiscentiae putredinem, sicut
+myrrha servat carnem a putredine immunem. Unde
+ad litteram etiam potest intelligi quod sequitur: <hi>Inter ubera mea commorabitur;</hi> 
+ quia a Virgine natus,
+a sola Virgine est lactatus; nec suxit ubera alterius
+<pb ed="PL" n="62C"/>
+mulieris, nisi Virginis matris. O beata mater,
+quae ubere eum lactat, qui omnibus ubera misericordiae
+propinat! O mira res! filia lactat patrem,
+creatura creatorem, famula dominantem! Et quia
+per ubera intelligitur duplex amor in Virgine, sequitur:</p>
+<p>
+            <emph> <hi>Botrus cypri dilectus meus mihi, in vineis Engaddi.</hi> </emph>
+          </p>
+<p> <hi>Botrus</hi> vineae in flore habet fragrantiam; in fructu
+vim calefaciendi et fovendi dicitur possidere.
+Christus ergo gloriose Virginis fuit botrus; quia et
+primo Virginem ante ipsius Christi adventum odore
+suae famae respersit, quando per legem et prophetas
+ei innotuit, et eam incalescere erga fidem sui et
+<pb ed="PL" n="62D"/>
+charitatem fecit, et in carne veniens eam se tanquam
+spiritali vino refecit. Unde illa tanto fervore
+charitatis incaluit, quod ad omnem tribulationem
+et moerorem et tentationem sustinendam parata
+fuit. Et ideo eleganter sequitur, <hi>cypri:</hi> cyprus
+enim <hi>maeror</hi> et <hi>tristitia</hi> interpretatur. <emph>11</emph> Quia
+Virgo in ipsis tribulationibus et tentationibus
+agnovit, ita ut de se ipsa dicere possit in his omnibus:
+Non peccavi labiis meis coram Deo <note>(Job. I)</note>;
+et intellexit, quomodo quis a Deo eripitur a tentatione,
+et quomodo vita hominis super terram est
+<pb ed="PL" n="63A"/>
+tentatio <note>(Job. VII)</note>; competenter adjungitur <hi>in vineis
+Engaddi.</hi> Engaddi interpretatur <hi>oculus tentationis.</hi> 
+Vineae autem intelliguntur conventus fidelium qui in
+Engaddi sunt constituti, quia oculo tentationis
+illuminati, intelligunt suae tentationis qualitatem,
+et se a tentatione liberari per Dei miserationem.
+Christus intelligens Virginem, bona quae habebat,
+non sibi sed Christo ascribere, introducitur quasi
+respondens ad Virginem, et versa vice eam commendans
+in hunc modum:</p>
+<p>
+            <emph> <hi>Ecce tu pulchra es, amica mea, ecce tu pulchra:
+oculi tui columbarum.</hi> </emph>
+          </p>
+<p>Hunc Christus titulum laudis extollit et affirmat,
+quia non tantum, cum proxima est ei corpore,
+sponsa sit; sed etsi contingat ei absentem esse,
+<pb ed="PL" n="63B"/>
+etiam sic sponsa sit. Hoc enim indicatur in eo
+quod cum dixisset: <hi>Ecce tu pulchra es, amica mea,</hi> 
+addidit post haec absolute et sine adjectione: <hi>Ecce
+tu pulchra; oculi tui columbarum.</hi> Quia autem oculi
+ejus comparantur oculis columbarum, ob hoc profecto
+fit, quia Scripturas divinas non jam secundum litteram,
+sed secundum spiritum intelligat, et aspiciat in
+eis spiritualia mysteria. Columba enim indicium Spiritus
+sancti. Spirituali ergo sensu intelligere legem
+et prophetas, hoc est oculos columbae habere. Potest
+adhuc profundiore fortasse sacramento, quod dixit, <hi>ecce tu pulchra es, amica mea,</hi> 
+ intelligi de praesenti
+saeculo dictum; quia sponsa quidem fuit et hic
+Virgo Maria cum proxima fuit Christo. Quia vero
+<pb ed="PL" n="63C"/>
+iteravit et dixit. <hi>Ecce tu pulchra,</hi> ad futurum saeculum
+pertinet, ubi non solum imitatione, sed ipsa
+sui perfectione formosa est et sponsa. Duo autem
+oculi columbarum intelliguntur duo intellectus virginei:
+quorum altero intellexit Christum manens
+in via, altero nunc intuetur permanens in patria.
+Uterque autem columbinus, id est simplex; quia
+ab errore alienus. Audiens Virgo se a Christo
+commendari, vicem laudis reddit ei, dicens:</p>
+<p>
+            <emph> <hi>Ecce tu pulcher es, dilecte mi, et decorus.</hi> </emph>
+          </p>
+<p>Dilecte mi, quem specialius caeteris diligo, et specialius
+quam caeteros: <hi>ecce tu pulcher es</hi> secundum
+humanitatem, <hi>et decorus</hi> secundum Divinitatem. Nec
+solum tu pulcher es, sed etiam et ego pulchra.</p>
+<p>
+            <emph> <hi>Lectulus noster floridus.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="63D"/>Lectulus Christi dicitur caro quam assumpsit,
+propter duos lecti usus; in lecto laborat homo in
+infirmitate, quiescit in sanitate: similiter Christus
+in carne humana laboravit in infirmitatibus humanis
+ante passionem, quievit in eadem carne post
+resurrectionem. Et eleganter dixit <hi>lectulus noster
+floridus;</hi> quia caro Christi, quae prius in vita
+floruit, per moriem effloruit, et per resurrectionem
+refloruit. Unde in Psalmo:  « Et refloruit caro mea » <note>(Psal. XXVII)</note>.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="64A"/> <hi>Tigna domorum nostrarum cedrina, laquearia
+nostra cypressina.</hi> </emph>
+          </p>
+<p>Domus haec intelliguntur corpus Christi et corpus
+Virginis: tigna domorum substantiae corporum,
+quae dicuntur cedrinae, id est imputribiles:
+cedrus enim imputribilis est: Sicut enim credimus
+corpus Christi putredine non esse resolutum;
+unde legitur:  « Non dabis Sanctum tuum videre
+corruptionem <note>(Psal. XIX)</note>: »  ita probabile est a corruptione
+putredinis alienum esse corpus Mariae: Unde
+Aug. in sermone <hi>De Assumptione Virginis:</hi> Non solum
+carnem quam Christus assumpsit, sed etiam <emph>12</emph> 
+ carnem de qua assumpsit credimus esse assumptam
+in coelum. Unde in oratione edita legitur:
+Nec tamen mortis nexibus deprimi potuit,
+<pb ed="PL" n="64B"/>
+etc. Et nisi resurrexerit, quare de ipsa dicitur:
+Assumpta est Maria in coelum? <hi>Laquearia nostra
+cypressina.</hi> Laquearia quae adhaerent tignis,
+significant corporum infirmitates, quae adhaeserunt
+corporibus Christi et Virginis. Quae eleganter cypressinae
+dicuntur; quia cypressus solet adhiberi corporibus
+quae comburuntur, et mira ab eis fragrantia
+redditur. Sic et infirmitates quae ad mortem pertinent,
+et in Virgine et in Christo per patientias, quas in infirmitatibus
+habuerunt, mirabilius redolent. Vel domus
+intelliguntur ecclesiae, quae dicuntur esse domus
+Christi ratione regiminis, ratione spiritualis inhabitationis;
+Mariae vero dicuntur esse ratione informationis,
+quia eas Virgo informavit exemplo.
+<pb ed="PL" n="64C"/>
+Tigna sive trabes dicuntur Ecclesiae doctores; cedrina,
+propter indeficientem fortitudinem et virtutum
+fragrantiam. Cedrus enim imputribile lignum
+est et boni odoris. Unde Apostolus:  « Christi bonus
+odor sumus Deo <note>(II Cor. II)</note>. »  Laquearia quae
+adhaerent tignis vel trabibus, auditores sunt qui
+per doctrinam majorum Deo et Ecclesiae Dei adhaerent,
+et decorem domus Dei complent. Quare et
+ipsa laquearia cypressina dicuntur, quod lignum
+est imputribile et boni odoris; quia ipsi auditores
+verbi Dei et factores efficiuntur et bonae fragrantiae.
+Et quia Virgo lectulum floridum dixerat, quo flore
+floridus sit, consequenter declarat Christus, dicens:</p>
+</div>
+
+<div type="textpart" n="2">
+          <head>CAPITULUM II.</head>
+<p>
+            <emph>
+              <pb ed="PL" n="64D"/> <hi>Ego flos campi, et lilium convallium.</hi> </emph>
+          </p>
+<p>Campus dicitur humana Christi natura. Sicut
+enim in campo florum pullulat varietas, sic in humana
+Christi natura virtutum pluralitas. In ea fuit
+viola humilitatis, patientiae rosa, lilium castitatis.
+Hujus <hi>campi flos</hi> fuit Christus, id est decor secundum
+divinitatem; quia et ex virtute divinitatis habuit
+in humana natura donorum plenitudinem. Eleganter
+autem humana Christi natura per campum significatur
+propter amplitudinem et planitiem; quia
+<pb ed="PL" n="65A"/>
+humana Christi natura habuit amplitudinem virtutis,
+et planitiem veritatis; quia in eo nullus fuit
+scrupulus erroris. Unde et de eodem dicitur: <hi>Lilium convallium;</hi> 
+ quia perfecta humilitas fuit
+in Maria, et in humana Christi natura. Ideo persona
+Virginis et natura humana Verbi valles dicuntur propter
+eminentiam humilitatis; non solum valles, sed
+convalles ratione similitudinis, quia Virgo specialiter
+Christo fuit similis. Harum convallium Christus
+fuit lilium; quia juxta perfectionem humilitatis
+ejus dedit perfectionem castitatis. Unde et ipsa
+Virgo eleganter dicitur: <hi>Lilium inter spinas.</hi> Quare
+sequitur:</p>
+<p>
+            <emph> <hi>Sicut lilium inter spinas, sic amica mea inter
+filias.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="65B"/>Haec sunt verba Christi de Virgine. Est ergo
+sensus: Sicut castissima est inter luxurias, sic
+amica mea, id est Virgo Maria, inter filias. Istas filias,
+inter quas virgo <hi>sicut lilium inter spinas</hi> consistit
+animadvertere possumus non Dei, sed diaboli
+nuncupari, quem per imitationem habent <emph>13</emph> patrem.
+Sicut autem Christus matrem suam lilio
+comparavit, ita et ipsa convenienter filium arbori
+comparat. Unde sequitur:</p>
+<p>
+            <emph> <hi>Sicut malus inter ligna silvarum; sic dilectus
+meus inter filios.</hi> </emph>
+          </p>
+<p>Quia omnes haeretici infructuosi sunt <hi>inter ligna
+silvarum;</hi> ipse vere cum membris suis et fructu
+Ecclesiae pascit et odore bonae famae delectat.
+<pb ed="PL" n="65C"/>
+Ligna silvarum porcos priusquam homines pascunt;
+quia diabolus cum membris suis, scilicet
+haereticis, immundas animas per immunda desideria
+pascit. Hujus mali umbra, est Spiritus sancti
+protectio. Unde sequitur:</p>
+<p>
+            <emph> <hi>Sub umbra illius quem desideraveram sedi.</hi> </emph>
+          </p>
+<p>Verba sunt beatae Virginis; quasi dicat: Ego humiliata
+ad verba Gabrielis, sedi, id est requievi sub
+umbra illius, id est sub protectione Filii Dei per
+obumbrationem Spiritus sancti facta, de qua dicitur:
+ « Spiritus sanctus superveniet in te et virtus
+Altissimi obumbrabit tibi <note>(Luc. I)</note>. »  Tempore
+enim Incarnationis, gratia Spiritus sancti fuit tabernaculum
+vel umbraculum in ea contra concupiscentiae
+incentivum. <hi>Sub umbra illius quem desideraveram
+<pb ed="PL" n="65D"/>
+sedi,</hi> non steti rigida elatione, non ambulans
+inquieta curiositate, non jacui resoluta voluptate:
+ideo plena gratia apud Deum per humilitatem,
+apud angelos per virginitatem, apud homines
+per fecunditatem. Haec est illa de qua in parabolis
+dicitur <hi>Mulier: gratiosa inveniet gloriam <note>(Prov. XI)</note>
+            </hi>;
+Gloria autem  « patris filius sapiens <note>(Prov. XV)</note>: » 
+invenit ergo gloriam Filium videlicet Dei Patris.</p>
+<p>
+            <emph> <hi>Et fructus ejus dulcis gutturi meo.</hi> </emph>
+          </p>
+<p>Fructus hujus ligni sapientia divina est, quae dulcis
+esse memoratur, quia omnia quae desiderantur
+<pb ed="PL" n="66A"/>
+huic non valent comparari. Cui dulcior fuit sapientia
+Christi quam gloriosae Virgini, quae plenius
+hausit de fonte sapientiae Dei, de qua et ipsa sapientia
+incarnata est? Quae specialiter <hi>gustavit et vidit
+quoniam suavis est Dominus,</hi> hoc est, <hi>lignum quod
+plantatum est secus decursus aquarum <note>(Psal. I)</note>
+            </hi>: hoc
+est, lignum plantatum in paradiso deliciarum <note>(Gen.
+II)</note>. Nec mirum si <hi>fructus ejus dulcis gutturi meo,</hi> 
+quia:</p>
+<p>
+            <emph> <hi>Introduxit me rex in cellam vinariam.</hi> </emph>
+          </p>
+<p>Vetus Testamentum significatur per cellam vinariam.
+Quia, sicut in cella victualia reponuntur, sic
+sub figuris Veteris Testamenti latebant secreta coelestia,
+quibus spiritualiter saginatur anima. Et recte
+per cellam vinariam lex Mosaica significatur,
+<pb ed="PL" n="66B"/>
+propter austeritatem legis et rigorem; et quia, ut
+dictum est, spiritualiter legem intelligentes spirituali
+vino inebriat. In hanc cellam Christus Virginem
+introduxit, cum ei spiritualiter legis intelligentiam
+revelavit. Unde et de ipsa legitur:  « Maria
+autem conservabat omnia verba haec, conferens
+in corde suo <note>(Luc. II)</note>. »  Quia ea quae fiebant circa
+Christum, conferebat his quae Vetus Testamentum
+promittebat.</p>
+<p>
+            <emph> <hi>Ordinavit in me charitatem.</hi> </emph>
+          </p>
+<p>In quo fuit charitas ordinata, nisi in virgine Maria;
+quae dilexit Christum ex toto corde, quia sine
+intellectus errore, ex tota mente, id est memoria
+sine oblivione, ex tota anima, id est voluntate, sine
+torpore? Et post Deum se. Et quia Virgo tempore
+<pb ed="PL" n="66C"/>
+Veteris Testamenti specialiter se voto virginitatis
+astrinxit, et contra omnes illecebras fortis fuit, invitans
+alias ad florem virginitatis, ad robur fortitudinis,
+volens habere sodales in virginitate, in fortitudine
+comites, ait:</p>
+<p>
+            <emph> <emph>14</emph> <hi>Fulcite me floribus, stipate me malis, quia
+amore langueo.</hi> </emph>
+          </p>
+<p>Habeam in vestris virginitatibus meae virginitatis
+solatium, in vestris patientiis meae fortitudinis
+exemplum, quia hoc amore langueo. Vel per cellam
+vinariam intelligitur mentis excessus, qui et extasis
+dicitur, quo Virgo ad coelestium contemplationem
+rapiebatur, quae et apotheosis, id est deificatio
+vel theophania divina apparitio nuncupatur, in
+<pb ed="PL" n="66D"/>
+hanc Virgo ab amore terrenorum suspensa rapiebatur.
+Quae contemplatio recte cella vinaria dicitur;
+quia ex ea spiritualia vina, id est arcana coelestia
+propinabantur, quae ideo animam ebriam faciunt,
+quae sobriam reddunt. In hac contemplatione
+vera charitas ordinatur. Quanto magis enim animus
+hominis ab amore terrenorum suspenditur,
+tanto magis charitas recto tramite ad Deum diligendum
+dirigitur. Amor enim terrenorum quodammodo
+ordinem impedit et charitatis curriculum.
+Haec autem contemplatio eleganter dicitur flos;
+<pb ed="PL" n="67A"/>
+quia, sicut in flore est spes fructus et a flore pervenitur
+ad fructum, sic per hanc contemplationem
+aenigmaticam suspiramus ad aeternam. Per malum
+vero quae robustior est, significatur fortitudo,
+quae est in contemplatione, quam nullus terrenorum
+appetitus, nullus tribulationum impulsus potest
+infirmare. Virgo ergo in contemplatione confirmata,
+invitans sodales ad contemplationis fortitudinem,
+ait: <hi>Fulcite me floribus, stipate me malis,
+quia amore langueo,</hi> id est aeternae vitae desiderio.</p>
+<p>
+            <emph> <hi>Laeva ejus sub capite meo, et dextera illius amplexabitur
+me.</hi> </emph>
+          </p>
+<p>Quia volo ut dextera ejus, divinitas scilicet ejus
+amplexetur me, ut divinitatis participem me faciat.
+<pb ed="PL" n="67B"/>
+Laeva Christi humana natura dicitur, dextera, divina.
+Inflammata ergo amore divinitatis, vult non
+tantum frui praesentia humanae naturae, verum
+etiam et divinae, quia divina praefertur humanae,
+quia humana natura a Christo est et sub Christo
+cui nihil debet. Vel per caput potest intelligi naturalis
+sensus in Virgine, quem informavit Christus
+in humana natura. Et sic laeva Christi fuit sub
+capite Virginis: quia quodammodo sustentando
+ejus naturalem sensum, informavit; et quia Virgo
+a somno contemplationis non est excitata usquedum
+descendit ad vigilias actionis, usque ad tempus suae
+conceptionis et partus. Etiam quia post conceptum
+obsecuta est Elizabeth parienti, et post partum curam
+<pb ed="PL" n="67C"/>
+habuit filii sui nutriendi et educandi, eleganter
+sequitur:</p>
+<p>
+            <emph> <hi>Adjuro vos, filiae Jerusalem, per capreas cervosque
+camporum, ne suscitetis, neque evigilare faciatis
+dilectam donec ipsa velit.</hi> </emph>
+          </p>
+<p>Filiae Jerusalem dicuntur virgines Judeae, quae ad
+matrimonium aspirabant et conceptionis fecunditate
+et prolis honore donari volebant, ne maledictioni
+legali subjacerent, si steriles essent. Et ideo consobrinae
+Virginis ad simile Virginem invitabant,
+ut scilicet nuberet, conciperet, pareret, ne legis
+maledictionem incurreret. Sed Virgo in contrarium
+divina dispositione proposuerat, scilicet ut votum
+virginitatis servaret, nisi Deus aliter ordinaret, et
+ita a sopore contemplationis ad tumultum actionis
+<pb ed="PL" n="67D"/>
+non descenderet. Expeditius enim vacant contemplationi
+virgines quam conjuges: multae enim sunt
+sollicitudines temporales, quae conjugali statui adhaerent,
+ut dicit Apostolus, ut filiorum educatio <note>(Ephes. VI)</note>.
+Virgo autem ante concipere noluit vel
+prole gaudere, quam ab angelo accepit sui conceptus
+fecunditatem et prolis honorem. Et tunc primo
+voluit conceptum et partum, cum ait:  « Fiat mihi
+secundum verbum tuum <note>(Luc. I)</note>. »  Filius ergo Dei
+sic ordinavit, ut nulla admonitione, nullo exemplo
+aliarum virginum invitaretur ad conceptus vel partus
+appetitum, antequam ab angelo <emph>15</emph> audiret
+divinum oraculum. Introducitur ergo Filius Dei
+<pb ed="PL" n="68A"/>
+quasi loquens ad virgines gloriosae Virginis consobrinas
+in hunc modum: <hi>Adjuro vos, filiae Jerusalem,</hi> 
+id est virgines Judaeae, hoc circa vos stabilivi,
+ut nullo vestro exemplo, nulla vestra admonitione,
+vos quae in hoc rectam habetis fidem,
+rectam operationem, possitis a sopore contemplativae
+vitae ad vigilias activae vitae excitare Mariam
+virginem, nisi quando voluerit ex divina inspiratione
+et concipere et parere. <hi>Per capreas</hi> autem
+intelligitur fides; quia, sicut capreae acutum habent
+visum, sic fides habet primum intuitum intelligendi
+Deum. Per cervum qui est majus et robustius
+animal, figuratur perfecta operatio. Vel sic: <hi>Adjuro vos,</hi> 
+ inhibeo vos <hi>per capreas cervosque camporum,,</hi> 
+id est si vultis imitari patriarchas et prophetas,
+<pb ed="PL" n="68B"/>
+qui hoc praedixerunt et praeintellexerunt, <hi>ne suscitetis neque evigilare faciatis dilectam</hi> 
+ quoadusque <hi>ipsa velit.</hi> 
+ Virgo intelligens hanc Dei ordinationem
+congaudens dilecto suo, ait:</p>
+<p>
+            <emph> <hi>Vox dilecti mei.</hi> </emph>
+          </p>
+<p>Quasi diceret: Haec ordinatio facta est a dilecto
+meo, id est a Dei Filio, ut et me praeeligeret et specialiter
+diligeret, ut conciperem sine concupiscentia,
+parerem sine poena. Et hoc est quod sequitur:</p>
+<p>
+            <emph> <hi>Ecce iste venit saliens in montibus, transiliens
+colles.</hi> </emph>
+          </p>
+<p>Montes patriarchae, colles prophetae, in quibus
+salit Christus; quia ipsi annuntiaverunt adventum
+ejus, passionem, descensum ad inferos, resurrectionem,
+<pb ed="PL" n="68C"/>
+ascensum in coelum. Omnia haec quasi
+quidam saltus fuerunt, qui tamen transiliit omnes.
+Quia veniens in mundum plus fecit et docuit quam
+omnes retro patriarchae et prophetae. Unde David:
+ « Velociter currit sermo ejus <note>(Psal. CXLVII)</note>. » </p>
+<p>
+            <emph> <hi>Similis est dilectus meus capreae, hinnuloque cervorum.</hi> </emph>
+          </p>
+<p> <hi>Similis capreae</hi> dicitur secundum divinitatem. Asserunt
+namque hi quibus peritia medicinae est, inesse
+huic animali inter viscera humorem quemdam,
+qui caliginem depellit oculorum, et obtusiones quoque
+visus exacuit. Merito ergo capreae comparatur;
+quia non solum ipse videt Patrem, sed videri ab his
+facit quorum visus ipse creavit. <hi>Hinnulo cervorum</hi> 
+comparatur, quia secundum carnem, filius est antiquorum
+<pb ed="PL" n="68D"/>
+patrum, qui cervorum nomine designantur.
+Et vere similis est hinnulo cervorum, quia ipse assumpsit
+carnem humanam; unde sequitur:</p>
+<p>
+            <emph> <hi>En ipse stat post parietem nostrum, aspiciens per
+fenestras, prospiciens per cancellos.</hi> </emph>
+          </p>
+<p>Paries noster dicitur caro nostra, quae inter nos et
+Deum est posita, quae impedit ne Deum possimus perspicaciter
+comprehendere: sed quasi umbraliter et
+per speculum et in aenigmate <note>(I Cor. XIII)</note>. Quandiu
+enim positi sumus in ergastulo carnis, impedit caro
+nostra ne intuitus nostrae mentis possit dirigi ad comprehendendum
+solem divinitatis. Juxta hunc parietem
+stat Filius Dei non in pariete, quia etsi assumpsit carnis
+<pb ed="PL" n="69A"/>
+veritatem, non tamen carnis concupiscibilitatem;
+etsi naturam, non tamen culpam. Unde legitur esse
+factus non in carnem peccatricem, sed in carnis
+peccatricis similitudinem <note>(Rom. VIII)</note>. Unde David
+de Christo loquens tanquam de ligno, ait:  « Et
+erit tanquam lignum quod plantatum est, »  non in
+decursibus, sed  « secus decursus aquarum <note>(Psal.
+I)</note>. »  Quia, cum per aquas significatur humana natura,
+non in fluxu humanae naturae incarnatus est
+Christus tanquam ad culpam; sed secundum decursum
+humanae naturae, quia et defectum poenae
+assumpsit et veritatem naturae, quia habuit saccum
+et non sacci vitium. Et eleganter dicitur stare non
+jacere <emph>16</emph> quia nos miseri non juxta parietem
+stamus, sed in ipso pariete, et ipso obruimur; quia
+<pb ed="PL" n="69B"/>
+in carne manentes et poena et culpa obruimur. Christus
+vero existens in carne, vere in ea stetit, quia
+nulla illecebrarum carnis eum a rectitudine movit.
+Ipse autem post passionem respexit per fenestras
+et cancellos. Fenestrae ampliores sunt, cancelli strictiores.
+Per fenestras ergo intelligitur manifesta
+doctrina, quae minoribus a Christo proposita est.
+Per cancellos altior et obscurior doctrina, quae majoribus
+est oblata. Unde Christus apostolis ait:
+ « Vobis datum est nosse mysteria regni Dei <note>(Matth.
+XIII)</note>. »  Sic ergo Christus per Incarnationem stetit
+post parietem nostrum, prospiciens per fenestras
+et cancellos, id est majora et minora revelans discipulis
+et maxime gloriosae Virgini. Consequenter
+pro genere humano passionem sustinuit; cui passioni
+<pb ed="PL" n="69C"/>
+maxime compassa Maria Virgo. Consequenter
+per resurrectionem consolatus est matrem. Unde
+mater Virgo in hunc modum introducitur loquens
+de filio:</p>
+<p>
+            <emph> <hi>En dilectus meus loquitur mihi.</hi> </emph>
+          </p>
+<p>Et nota quoniam mater Christi super omnia filium
+suum diligebat, eum emphatice dilectum suum
+vocat, dicens: <hi>Dilectus meus loquitur mihi,</hi> post
+resurrectionem in hunc modum mihi solatium praestans.</p>
+<p>
+            <emph> <hi>Surge, propera, amica mea, columba mea, formosa
+mea, et veni.</hi> </emph>
+          </p>
+<p> <hi>O amica mea</hi> per fidem, <hi>columba mea</hi> per simplicitatem,
+<pb ed="PL" n="69D"/> <hi>formosa mea</hi> 
+ per virtutum decorem! <hi>surge</hi> 
+a dolore, <hi>et veni</hi> ad me habitura consolationem.</p>
+<p>
+            <emph> <hi>Jam enim hiems transiit, imber abiit et recessit.</hi> </emph>
+          </p>
+<p> <hi>Hiems transiit,</hi> id est gelicidium infidelium recessit; <hi>imber abiit et recessit,</hi> 
+ id est, inundatio tentationis
+recessit a mentibus apostolorum.</p>
+<p>
+            <emph> <hi>Flores apparuerunt in terra nostra.</hi> </emph>
+          </p>
+<p>Id est caro nostra per resurrectionem et immortalitatem
+refloruit.</p>
+<p>
+            <emph> <hi>Tempus putationis advenit,</hi> </emph>
+          </p>
+<p>Id est amputationis, quia omnis superfluitas infirmitatum
+<pb ed="PL" n="70A"/>
+a me amputata est, et omnis infidelitas a
+cordibus apostolorum.</p>
+<p>
+            <emph> <hi>Vox turturis audita est.</hi> </emph>
+          </p>
+<p>Per turturem quae, ut dictum est, inconsolabiliter
+dolet amisso pari, figuratur Maria Magdalene, quae
+maxime doluit viduata viro spirituali, id est Christo;
+cujus vox in terra nostra, id est Judaeae audita fuit,
+quando resurrectionem annuntiavit:</p>
+<p>
+            <emph> <hi>Ficus protulit grossos suos, vineae florentes odorem
+dederunt.</hi> </emph>
+          </p>
+<p>Synagoga, quae <hi>ficus</hi> dicitur, apostolos <hi>protulit</hi> 
+per fidem; quia de ea generati, dulcissimus cibus
+doctrinae effecti sunt, et suo exemplo aliarum nationum
+gentes ad florem credulitatis provocant. <hi>Vineae florentes odorem dederunt,</hi> 
+ id est fideles in
+<pb ed="PL" n="70B"/>
+primitiva Ecclesia post resurrectionem, florentes
+in virtutibus, dederunt odorem bonae opi ionis. Et
+ideo:</p>
+<p>
+            <emph> <hi>Surge, amica mea, soror mea, et veni, columba
+mea in foraminibus petrae, in caverna maceriae.</hi> </emph>
+          </p>
+<p> <hi>O amica mea</hi> per fidem, <hi>sponsa mea</hi> per dilectionem
+Dei, et <hi>columba mea</hi> per dilectionem Christi.
+Hoc enim genus avium gregatim volare solet,
+quod significat supernam dilectionem. <hi>Surge</hi> ad
+gaudia a dolore, <emph>17</emph> <hi>et veni</hi> ad me jam glorificatum.
+Tu dico gaudens et exsultans <hi>in foraminibus petrae,</hi> 
+id est jam laeta de vulneribus Christi, quibus petra
+Christi perforata est. Quasi diceret: Tu quae
+prius dolebas de amaritudine passionis, jam gaudens
+<pb ed="PL" n="70C"/>
+vides ex ea processisse generis humani redemptionem
+et meam glorificationem. Unde sequitur, <hi>in caverna maceriae,</hi> 
+ quantum ad lateris perforationem.
+Caverna enim amplior solet esse foramine,
+unde per foramina perforationes manuum et pedum
+Christi figurantur, per cavernam vero ejusdem lateris
+apertio significatur. Christus autem dicitur petra
+propter firmitatem; maceria vero, quia ex multis
+lapidibus, id est fidelibus perficitur quantum ad
+spirituale corpus, id est Ecclesiam.</p>
+<p>
+            <emph> <hi>Ostende mihi faciem tuam, sonet vox tua in auribus
+meis.</hi> </emph>
+          </p>
+<p> <hi>Ostende mihi faciem tuam;</hi> sicut mater desiderabat
+filium videre, ita filius matrem aspicere, nec
+solum intueri, sed etiam colloqui. Unde sequitur:
+<pb ed="PL" n="70D"/> <hi>Sonet vox tua in auribus meis.</hi> 
+ Et ideo desidero vocem:</p>
+<p>
+            <emph> <hi>Vox enim tua dulcis, et facies tua decora.</hi> </emph>
+          </p>
+<p>Solet humilium et maxime virginum vox esse
+benigna et dulcis. Cujus vox majorem dulcedinem
+habet, et quantum ad exteriorem sonum, et quantum
+ad interiorem intellectum, quam illius quae
+fuit inter omnes humillima et specialius sigillo virginitatis
+signata? Quasi diceret: Audivi tempore
+meae passionis vocem tuae conquestionis, volo audire
+in resurrectione vocem tuae congratulationis.
+<pb ed="PL" n="71A"/>
+Nec tantum gaudeo auditu, sed etiam visu, quia et
+facies tua decora. Credimus sanctam et gloriosam
+Virginem et exteriori facie fuisse pulchram, sed
+maxime specie virtutum fuisse decoratam. Et quia
+multae haereses contra Christum et contra ejus matrem
+emerserunt, quae per ipsam Virginem interemptae
+sunt, additur:</p>
+<p>
+            <emph> <hi>Capite nobis vulpes parvulas, quae demoliuntur
+vineas.</hi> </emph>
+          </p>
+<p>Per vulpes, quae sunt fraudulenta animalia et in
+speluncis terrae habitantia, intelliguntur haeretici;
+per vineas, Ecclesiae intelliguntur. Has itaque vineas
+haeretici quantumcunque possunt demoliuntur.
+In hoc enim quod Christo et ejus matri derogant,
+fidem Ecclesiae demoliri laborant. Possunt
+<pb ed="PL" n="71B"/>
+ergo esse verba fidelium ad Christum et ad Virginem: <hi>capite nobis,</hi> 
+ id est destruite ad nostram utilitatem, <hi>vulpes,</hi> 
+ id est haereticos, <hi>parvulas,</hi> propter
+imbecillitatem; quia, licet contra Ecclesiam nitantur,
+tamen infirmantur. <hi>Quae demoliuntur vineas,</hi> 
+id est fidei ecclesiasticae detrahunt:</p>
+<p>
+            <emph> <hi>Nam vinea nostra floruit.</hi> </emph>
+          </p>
+<p>Dum adhuc esset tenera, id est nova Ecclesia et
+quasi in flore posita, maxime contra eam saevierunt
+tam persecutione manifesta, quam perversa calliditate.
+Et notandum est quod sive pluraliter vineae,
+sive singulariter dicatur vinea: una est Ecclesia.
+Et quasi Virgo vocem filii audisset, tanquam loqueretur
+de ipso ad alios, ait:</p>
+<p>
+            <emph> <hi>Dilectus meus mihi, et ego illi.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="71C"/> <hi>Dilectus meus mihi</hi> loquitur vocans me ad se: <hi>et
+illi</hi> sum obediens.</p>
+<p>
+            <emph> <hi>Qui pascitur inter lilia.</hi> </emph>
+          </p>
+<p>Id est qui delectatur in virginitate et humilitate
+mea. Lilium propter candorem sui significat virginitatem;
+et quia crescit in vallibus, humilitatem.</p>
+<p>
+            <emph> <emph>18</emph> <hi>Donec aspiret dies.</hi> </emph>
+          </p>
+<p>Id est donec me in coelum assumpta, mihi dies
+aeternae beatitudinis illucescat.</p>
+<p>
+            <emph> <hi>Et inclinentur umbrae.</hi> </emph>
+          </p>
+<p>Id est tam corporis quam animae infirmitas in me
+pereat. Et quia Virgo mater nimio desiderio affectabat
+filii resurrectionem, ait:</p>
+<p>
+            <emph> <hi>Revertere: similis esto, dilecte mi, capreae hinnuloque
+<pb ed="PL" n="71D"/>
+cervorum.</hi> </emph>
+          </p>
+<p> <hi>O dilecte mi,</hi> qui ad nos venisti per carnem, <hi>revertere</hi> 
+per resurrectionem. Et sic similis esto capreae
+quantum ad agilitatem et subtilitatem, quam
+humana natura Christi assumpsit in resurrectione,
+hinnuloque cervorum quantum ad humanae naturae
+innovationem. Quasi diceret: Depone vetustatem
+poenae, et assume novitatem immortalitatis et gloriae.
+Et sic per hoc quod dicitur: <hi>Similis esto hinnulo
+cervorum,</hi> significatur resurrectio. Unde et
+Psalmus qui agit de resurrectione, inscribitur pro
+aurora matutina <note>(Psal. XXI)</note>.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="72A"/> <hi>Super montes Bethel.</hi> </emph>
+          </p>
+<p>Similis, inquam, esto in hoc existens <hi>super montes
+Bethel,</hi> id est in hoc superans montes alios
+quod primus resurrexisti et tua auctoritate. Tu enim
+es  « primogenitus ex mortuis primitiae dormientium <note>(Coloss. I)</note>,
+sive resurgentium. Montes sancti dicuntur
+propter virtutum eminentiam; et Bethel <hi>domus Dei</hi> 
+ interpretatur; quia sanctos inhabitat
+Deus per gratiam <note>(I Cor. XV)</note>. Unde legitur quod
+thronus Dei est anima justi. Ideo autem dico revertere,
+quia affecto reditum tuum per resurrectionem;
+unde ex nimio affectu te quaesivi:
+</p>
+        </div>
+
+<div type="textpart" n="3">
+          <head>CAPITULUM III.</head>
+<p>
+            <emph> <hi>In lectulo per noctes quaesivi quem diligit anima
+mea, quaesivi et non inveni.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="72B"/>Hoc est manifestum in Maria Magdalene, quae
+frequenter,  « dum adhuc essent tenebrae, ivit ad
+sepulcrum <note>(Joan. XX)</note>, et cum non inveniret corpus
+Jesu in diversis locis coepit illum quaerere; et ad
+ultimum invenit, cum Christum apparentem ei hortulanum
+putavit, dicens:  « Si tu sustulisti eum,
+dicito mihi ubi posuisti eum, et ego eum tollam <note>(ibid.)</note>.
+»  Et postmodum cognoscens eum esse Christum,
+ait:  « Raboni, »  sicut evangelica testatur
+Historia. A simili posset intelligi de gloriosa Virgine,
+quod frequenter ad sepulcrum fuerit, quod
+cum magna diligentia eum quaesierit, Christusque
+ei apparuerit. Sed hoc certum non habemus ex
+evangelica lectione. Sed quamvis ita non fuerit,
+forte potest tamen introduci illa loquens ad exprimendum
+<pb ed="PL" n="72C"/>
+nimium virgineae mentis affectum. Lectus
+autem intelligitur sepulcrum, in quo requievit
+corpus Dominicum, quod dicitur ratione originis
+esse Virginis; quia corpus est quod in sepulcro
+quievit, quod Christus de virginea carne assumpsit.
+Per noctes igitur, id est per multas tribulationes
+quas de amarissima dilecti filii passione sustulerat,
+et potissimum mortis Christi triduo quaesivit
+per desiderium quem diligebat anima sua, ne
+scilicet desolatam nimium matrem de sua nece sine
+penitus Paracleto, id est consolatore desereret.
+Quasi cum Propheta diceret:  « Quaesivi qui simul
+contristaretur et non fuit, et qui consolaretur et
+non inveni <note>(Psal. LXVIII)</note>. »  Hic igitur primo in lectulo
+<pb ed="PL" n="72D"/>
+quaesivit et non invenit. Lectus est in quo
+solent fessa diurna fatigatione corpora quiescere:
+per quem eleganter quies mentis designatur, in qua
+Deus quaerendus est. Sed quia <emph>19</emph> pro istius vitae
+statu hujusmodi quies exigua est et angusta, non
+in lecto, sed in lectulo dilectum quaesivisse perhibetur.
+Per lectum etiam non absurde domus illa in
+arce Sion sita, in qua Christus cum discipulis supremam
+coenam celebravit, significatur, in quam
+post ipsius Christi passionem gloriosa Virgo sese
+recepisse perhibetur, quaerens per crebra suspiria
+et sancta desideria quem diligebat anima sua, ibique
+<pb ed="PL" n="73A"/>
+loca illa venerabatur, venerandoque ore cordis
+osculabatur, in quibus dilectum filium vel cum
+discipulis accubuisse, vel in eorumdem pedum lotione
+prostratum fuisse, aut alicubi resedisse imaginari
+poterat. Sed quid per hujusmodi pia devotionis
+obsequia quam dilectum requirebat? Sed minime
+invenit, quia ex his consolationem non recepit.
+Ait igitur:</p>
+<p>
+            <emph> <hi>Surgam, et circuibo civitatem per vicos et plateas,
+quaeram quem diligit anima mea.</hi> </emph>
+          </p>
+<p>Nec factum est satis ardenti illi gloriosae Virginis
+desiderio ut in lectulo, domo scilicet, illa dilectum
+quaereret, in qua Filium mansisse et quam sanctis
+consecrasse mysteriis cognoverat, sed etiam surgens
+abiit; ut per vicos et plateas civitatis quaereret,
+<pb ed="PL" n="73B"/>
+dum etiam loca sancta in quibus passus fuerat
+devota veneratione percurrebat. Aiunt enim ipsam
+Virginem gloriosam post Filii passionem sedula devotione
+loca passionis suae perlustrasse; ut, donec
+assumeretur ad requiem, in his qualemcunque reciperet
+consolationem. Sed quia perfecte illa eam
+non potuerunt consolari, idcirco recte subjungit:</p>
+<p>
+            <emph> <hi>Quaesivi illum, et non inveni.</hi> </emph>
+          </p>
+<p>Est enim pie praesupponendum, quod quemadmodum
+Virgo gloriosa etiam ante Christi conceptionem
+crebra angelorum visitatione fruebatur; ita
+sibi fuisse concessum post Christi passionem, per
+quos utique consolaretur, de quibus dixisse videtur:</p>
+<p>
+            <emph> <hi>Invenerunt me vigiles, qui custodiunt civitatem.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="73C"/>Per vigiles custodientes civitatem eleganter significantur
+angeli sancti, qui Ecclesiam et fideles
+quosque custodiunt.</p>
+<p>Vigilant siquidem et solliciti sunt circa electos;
+ut retrahant eos a malo, et ad bonum excitent, ac
+unumquemque de salute propria sollicitum reddant.
+Sicut ait Apostolus:  « Administratorii sunt
+spiritus in ministerium missi, propter eos qui haereditatem
+capiunt salutis <note>(Hebr. I)</note>. »  Et quasi venerint
+illi ad Virginem consolandam, quae pro dilecti
+Filii absentia tristi premebatur dolore et angustia,
+in quo statu ab eis est inventa. Sed non de
+aliis sermonem recepit, non aliam quam de praesentia
+Filii voluit consolationem, ad eos ita inquiens:</p>
+<p>
+            <emph>
+              <pb ed="PL" n="73D"/> <hi>Num quem diligit anima mea, vidistis?</hi> </emph>
+          </p>
+<p>Quasi diceret: Non vos quaero, sed Filium; non
+creaturas, sed Creatorem; non angelos, sed angelorum
+Dominum. Num eum vidistis? procul dubio
+sciebat, quod sancti angeli beata Dei visione fruantur,
+et per amorem ipsius et desideria non ignorent.
+Unde indebitum arbitrabatur, ut ipsi Deum
+videant, et se visionis illius, quem tam magnopere
+desiderat, expertem relinquant.</p>
+<p>
+            <emph> <hi>Paululum cum pertransissem eos, inveni quem diligit
+anima mea.</hi> </emph>
+          </p>
+<p>Non enim statim post ascensionem Christi, assumpta
+<pb ed="PL" n="74A"/>
+est gloriosa Virgo; sed paululum, quantum
+ad brevitatem praesentis vitae, dimissa est in
+terris; ubi nihilominus desideriorum gressus non
+in angelica figere voluit visione semper ad eum
+tendens, in quo solo ejus poterat animus requiescere.
+Unde factum est ut tandem voti compos
+fieret: et ad optatam dilecti visionem assumeretur.
+Et hoc est quod dicitur: <hi>Paululum cum pertransissem
+eos, inveni quem diligit anima mea,</hi> inde congrue
+sequitur:</p>
+<p>
+            <emph> <emph>20</emph> <hi>Tenui illum, nec dimittam, donec introducam
+cum in domum matris meae, et in cubiculum genitricis
+meae.</hi> </emph>
+          </p>
+<p> <hi>Tenui</hi> eum per praesentiam, <hi>nec dimittam</hi> eum,
+quin cum eo praesentialiter habitem; <hi>donec introducam,</hi> 
+<pb ed="PL" n="74B"/>
+id est introductum videam illum <hi>in domum
+matris meae,</hi> id est in empireum coelum, ubi habitat
+Ecclesia triumphans, quae est mater Ecclesiae
+militantis. Unde quasi exponendo additur; <hi>et in cubiculum
+genitricis meae,</hi> id est empireum coelum. Et
+dicitur cubiculum Ecclesiae triumphantis, quia ibi
+est requies nostrae mentis. Vel per matrem et genitricem
+intelligitur Ecclesia de gentibus et Judaeis
+de qua descendit Virgo origine carnis. Hujus autem
+jam domus erat empireum coelum per spem,
+in futuro per speciem. Itaque Christus resurrexit,
+et post resurrectionem in coelum ascendit. Sed si
+Mater Virgo resurrexerit et in carne in coelum ascenderit,
+vel quando resurrexerit vel ascenderit,
+incertum est. Ideo monet Christus filias Jerusalem,
+<pb ed="PL" n="74C"/>
+id est Ecclesias, quod de resurrectione gloriosae
+Virginis nunquam definiant, vel de ejusdem resurrectionis
+tempore, quod a patriarchis, prophetis et
+apostolis distinctum non est. Et hoc est quod sequitur.</p>
+<p>
+            <emph> <hi>Adjuro vos, filiae Jerusalem, per capreas cervosque
+camporum, ne suscitetis neque evigilare faciatis dilectam,
+donec ipsa velit.</hi> </emph>
+          </p>
+<p> <hi>O filiae Jerusalem,</hi> id est Ecclesiae, <hi>adjuro vos per
+capreas cervosque camporum,</hi> id est in hoc imitantes
+antiquos modernosque doctores, <hi>ne suscitetis neque
+evigilare faciatis dilectam</hi> meam, id est non firmiter
+asseratis tanquam ex auctoritatibus certum Virginem
+a mortis somno suscitatam vel excitatam; <hi>donec
+<pb ed="PL" n="74D"/>
+ipsa velit.</hi> Quasi dicat: Hoc reservatum est voluntati
+Virginis, quae divinae voluntati est consona, ut
+sciri velit se esse suscitatam. Unde quando velit
+hoc revelari vel non revelari, in hujus assumptione
+ex persona supernorum civium admirans
+Spiritus sanctus, ait:</p>
+<p>
+            <emph> <hi>Quae est ista quae ascendit per desertum, sicut virgula
+fumi ex aromatibus myrrhae, et thuris, et universi
+pulveris pigmentarii?</hi> </emph>
+          </p>
+<p>Bene quasi virgula fumi, quia gracilis et delicata,
+quia divinis extenuata disciplinis, et concremata
+intus in holocaustum incendio pii amoris et desiderio
+charitatis. <hi>Ut virgula,</hi> inquit, <hi>fumi ex aromatibus;</hi> 
+<pb ed="PL" n="75A"/>
+nimirum quia multis erat repleta virtutum
+odoribus; manans ex ea fragrabat suavissimus odor
+etiam spiritibus angelicis. Ascendebat autem de
+deserto praesentis saeculi virga de radice Jesse olim
+exorta. Sed morabantur electorum animae prae gaudio
+quaenam esset quae etiam meritorum virtutibus,
+angelorum vinceret dignitatem. Sicut superni cives
+admirantur Virginem assumptam in coelis; ita fideles
+in Ecclesia Dei eam collaudant in terris, dicentes:</p>
+<p>
+            <emph> <hi>En lectulum Salomonis sexaginta fortes ambiunt
+ex fortissimis Israel.</hi> </emph>
+          </p>
+<p>Salomon <hi>pacificus</hi> interpretatur, et ideo significat
+Christum qui est verus pacificus, qui reformavit
+pacem inter gentilem et judaeum, inter hominem
+<pb ed="PL" n="75B"/>
+et Deum, inter hominem et angelum. Cujus
+lectulus est Virgo gloriosa, quia in ea recubuit
+Christus humanitate assumpta. Hunc lectulum ambierunt
+sexaginta fortes. Per hos fortes intelligitur
+bonorum operum universalitas, quae sunt
+fortia contra daemones vel vitia. In sexagenario
+quippe numero senarius et denarius <emph>21</emph> continentur.
+Sexies enim decem vel decies sex sunt
+sexaginta. Per senarium opera misericordiae, quae
+in Evangelio leguntur, intelliguntur. Per denarium
+vero, decem praecepta legis significantur. Et
+ideo per sexaginta perfectissima opera exprimuntur;
+quae undique lectulum Salomonis, id est beatam
+Virginem munierunt sui exercitatione et intentione.
+<pb ed="PL" n="75C"/>
+Quae per fortes et electos ex fortissimis Israel
+figurantur; quia semper virgo Maria meliora et
+fortiora opera habuit, quae ad sui custodiam deputavit.
+Tenere autem gladios dicuntur propter defensionem
+et munitionem quibus Virginem defendunt
+et muniunt. Propterea dicitur:</p>
+<p>
+            <emph> <hi>Omnes tenentes gladios et ad bella doctissimi, uniuscujusque
+ensis super femur suum propter timores nocturnos.</hi> </emph>
+          </p>
+<p> <hi>Uniuscujusque ensis super femur suum,</hi> id est super
+carnalia opera vel contra delectationes erat
+uniuscujusque boni operis defensio; quia ipsa Virgo
+ita bonis operibus et cogitationibus cor firmaverat,
+quod fluxum carnalis voluptatis, quae per femur
+intelligitur, omnino exstinguebat. <hi>Propter timores
+<pb ed="PL" n="75D"/>
+nocturnos,</hi> id est ad depellendas tentationes, quae
+debent timeri, et in nocte praesentis vitae solent
+fieri. Et post lectulum Salomonis, qui sic munitus
+erat:</p>
+<p>
+            <emph> <hi>Ferculum fecit sibi rex Salomon de lignis Libani.</hi> </emph>
+          </p>
+<p>Ad litteram ferculum dicitur sedes a sedendo,
+quia fert sedentem. Unde et thronus judicis potest
+dici ferculum. Per hoc <hi>ferculum</hi> quod <hi>fecit sibi Salomon,</hi> 
+figuratur humana natura veri Salomonis, id
+est veri pacifici Christi, scilicet. Hanc fabricatus est
+<pb ed="PL" n="76A"/>
+Christus in utero virginali carnem sumendo de
+Virgine, et effigiendo in corpus humanum animamque
+creatam infundendo corpori. Hanc humanam
+naturam fecit <hi>de lignis Libani,</hi> id est de purissimis
+substantiis anima videlicet et corpore. Anima enim
+Christi immunis fuit ab omni peccato, ejusque caro.
+Libanus mons est Phoenicis, cujus arbores et proceritate,
+et durabilitate, et pulchritudine praeeminent.
+Unde per ligna Libani intelliguntur partes humanae
+naturae Christi; quia de excellentiori genere
+sumptae sunt, et munditia pulchrae et durabilitate
+perpetuae. Haec humana Christi natura eleganter
+dicitur ferculum; quia, ea mediante, Filius Dei delatus
+est in mundum, et in ea tanquam in throno
+suo residens judicabit mundum. Et hujus ferculi</p>
+<p>
+            <emph>
+              <pb ed="PL" n="76B"/> <hi>Columnas ejus fecit argenteas, reclinatorium aureum,
+ascensum purpureum.</hi> </emph>
+          </p>
+<p>Columnae istae dona Spiritus sancti significant,
+quibus quasi quibusdam columnis innixa est anima
+Christi. De his columnis legitur in libro Sapientiae
+in hunc modum:  « Sapientia aedificavit sibi domum,
+et excidit in ea columnas septem <note>(Prov. IX)</note>. » 
+Quae columnae fuerunt argenteae, id est praedicatione
+et operatione Dei splendidae. Et <hi>reclinatorium fecit
+aureum,</hi> id est animam in qua recubuit, plenam
+gratiarum et omni sapientia praeditam. <hi>Ascensum
+purpureum,</hi> id est passionem quam ascendendo in
+cruce sustinuit, et cujus merito in coelum ascenditur,
+<pb ed="PL" n="76C"/>
+quae per ascensum significatur. Quae dicitur
+purpurea; quia caro Christi per eam fuit purpurata,
+purpura enim sanguinis colorem repraesentat.
+Omnia ista</p>
+<p>
+            <emph> <emph>22</emph> <hi>Media charitate constravit propter filias Jerusalem.</hi> </emph>
+          </p>
+<p>Id est, constituit charitate in medio posita; quia
+charitas est quasi mediatrix et forma aliarum virtutum.
+Ipsa enim quasi in medio virtutum posita,
+caeteras illuminat et informat et ad omnes aequaliter
+se habet. Et hoc <hi>propter filias Jerusalem.</hi> Jerusalem
+enim dicitur mens animae Christi; Jerusalem
+enim <hi>visio pacis</hi> interpretatur, unde mens illa visio
+pacis eleganter dicitur, quia,  « pacem quae exsuperat
+omnem sensum <note>(Philipp. IV)</note> »  experiebatur. Hujus
+<pb ed="PL" n="76D"/>
+Jerusalem virtutes filiae sunt, quia a mente
+procedunt. Est ergo sensus: Charitas in medio posita
+est ad illuminandum et informandum circumstantes
+animae virtutes, quae procedunt ex mente.
+Nec solum ferculum dicitur humana Christi natura,
+verum etiam diadema; quia in humana natura habito
+in morte triumpho, meruit Christus coronari
+et ad dexteram Dei Patris sedere. Est ergo quasi
+vox virginis adolescentulis dicens:</p>
+<p>
+            <emph> <hi>Egredimini, filiae Sion, et videte regem Salomonem
+in diademate, quo coronavit eum mater sua, in die
+desponsationis illius, et in die laetitiae cordis ejus.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="77A"/> <hi>O filiae Sion,</hi> quae Deum speculari vultis (Sion
+enim <hi>speculatio</hi> interpretatur), <hi>egredimini</hi> a carnali
+sensu ad spiritualem: <hi>et videte regem Salomonem,</hi> 
+id est intelligite verum pacificum Christum, <hi>in diademate,</hi> 
+id est in humana natura, qua <hi>coronavit eum
+mater sua</hi> Virgo Maria. Coronavit, inquam, quia
+non reddidit eum deturpatum macula originalis
+culpae, sicut matres filios suos.</p>
+<p>Sed potius coronavit, id est sine virili semine
+gloriose concepit, et nobili carne indutum peperit.
+Videte eum, dico, <hi>in die desponsationis illius,</hi> id est
+in clara consideratione incarnationis ejus, quando
+desponsavit Virginem non solum per unionem spirituum,
+<pb ed="PL" n="77B"/>
+verum etiam et naturarum. Et ideo hic
+incarnatio dicitur desponsatio, quia fuit quasi
+quoddam conjugium et inenarrabile gaudium. Unde
+sequitur: <hi>Et in die laetitiae cordis ejus,</hi> quia haec
+incarnatio fuit summa cordis Virginis exsultatio.
+</p>
+        </div>
+
+<div type="textpart" n="4">
+          <head>CAPITULUM IV.</head>
+<p>
+            <emph> <hi>Quam pulchra es amica mea, quam pulchra es [et
+decora]!</hi> </emph>
+          </p>
+<p>Ad vocem sponsae laudantis respondet sponsus,
+laudans et dicens: <hi>Quam pulchra es, amica mea,</hi> 
+exterius per exercitium actionis; <hi>quam pulchra es
+et decora,</hi> interius per subtilitatem contemplationis.
+Et hoc est, quod repetitione pulchritudinem ejus
+commendat:</p>
+<p>
+            <emph>
+              <pb ed="PL" n="77C"/> <hi>Oculi tui columbarum absque eo quod intrinsecus
+latet.</hi> </emph>
+          </p>
+<p>Oculos columbarum habet Virgo Maria; quia spe
+coelestium sublimata nec terrenum vel caducum
+concupiscit. Similiter omnia videt, nullus aliquid
+rapit, quae cum sit pulchra exterius per simplicitatem
+et munditiam operis, interius tamen ubi
+nemo videt, nisi solus Deus <note>(quia homo videt in facie,
+Deus autem in corde <hi>[I Reg. XVI]</hi> )</note>, ibi multo
+pulchrior est. Et hoc est quod ait: <hi>Absque eo quod
+intrinsecus latet;</hi> latet quidem hominibus, Deo autem
+patet. Unde est illud:  « Quod oculus non vidit,
+nec auris audivit, etc. <note>(I Cor. II)</note>. »  Adhuc
+prosequitur Christus laudem Virginis gloriosae in
+hunc modum:</p>
+<p>
+            <emph>
+              <pb ed="PL" n="77D"/> <emph>23</emph> <hi>Capilli tui sicut grex caprarum, quae ascenderunt
+de monte Galaad [apparuerunt de Galaad].</hi> </emph>
+          </p>
+<p>Capilli subtiles sunt, et eminentes, et caput ornantes.
+Haec sunt cogitationes Virginis subtiles
+per contemplationem, eminentes per divinum amorem,
+exornantes caput, id est mentem, a mente
+habentes originem, sicut capilli a capite. Caput
+autem eleganter significat mentem, quia sicut
+caput praeeminet et praeest omnibus membris, sic
+mens praeest cogitationibus universis. Est ergo sensus: <hi>Capilli tui,</hi> 
+ id est cogitationes tuae, <hi>sicut grex
+<pb ed="PL" n="78A"/>
+caprarum, quae ascenderunt de monte Galaad.</hi> Idem
+comparabiles sunt motibus contemplationum; quia
+ad contemplationes tales cogitationes pertinent. Eleganter
+autem modi contemplandi per capreas significantur.
+Sicut enim capreae, quae in montibus pascuntur
+subtiliter intuentur; ita tales motus in coelestibus
+delectantur et coelestia speculantur. Nec
+vacat a ratione quod sequitur: <hi>Quae ascenderunt de
+monte Galaad.</hi> Non enim descendunt ad inferiora,
+sed ascendunt ad superiora, et hoc de multiplicis
+testimonii altitudine auctoritatis sacrae Scripturae.
+Galaad enim interpretatur <hi>acervus testimonii.</hi> Multae
+enim auctoritates talibus contemplationum motibus
+ attestantur.</p>
+<p>
+            <emph> <hi>Dentes tui sicut greges tonsarum, quae ascenderunt
+<pb ed="PL" n="78B"/>
+de lavacro.</hi> </emph>
+          </p>
+<p>Per dentes significantur exercitia, quae Virgo habuit
+in sacra Scriptura Per quae ipsa sacra Scriptura
+quodammodo atteritur, et ita comestibilis, id
+est intelligibilis redditur, et sic in stomachum
+mentis trajicitur. Hi <hi>dentes</hi> sunt <hi>sicut greges tonsarum.</hi> 
+Per tonsas intelliguntur intellectus sacrae Scripturae,
+a carnali intellectu alieni. Quia, sicut oves
+tonsae superfluitatem velleris deponunt, ita spirituales
+intellectus carnalis intelligentiae superfluitatem
+exuunt. Et sic dentes, comparabiles sunt gregibus
+tonsarum, quia exercitia in sacra Scriptura
+ad illos intellectus pertinent, qui simplices sunt non
+perversi et superfluitate carnalis intelligentiae exuti.
+<pb ed="PL" n="78C"/>
+Competenter autem additur: <hi>quae ascenderunt de
+lavacro.</hi> Per lavacrum intelligitur mentis purgatio
+ab amore et cogitatione terrenorum, a qua procedunt
+mundae et mere spirituales Scripturarum intelligentiae.
+Vel per lavacrum baptismus intelligitur, in
+quo baptizatis vis spiritualia intelligendi confertur.</p>
+<p>
+            <emph> <hi>Omnes gemellis fetibus, et sterilis non est inter
+eas:</hi> </emph>
+          </p>
+<p>Quia a talibus intellectibus procedunt duo modi
+intelligendi, qui sunt quasi duo fetus spiritualis intelligentiae,
+allegoricus scilicet et moralis. <hi>Et sterilis
+non est inter eas;</hi> quia nullus talis intellectus est
+infructuosus.</p>
+<p>
+            <emph> <hi>Sicut vitta coccinea labia tua.</hi> </emph>
+          </p>
+<p>Per labia, quae sunt instrumenta loquendi, significatur
+<pb ed="PL" n="78D"/>
+exterior Virginis locutio vel admonitio, quae
+erat veluti <hi>vitta coccinea;</hi> quia sicut vitta coccinea
+exterius repraesentat rubeum colorem et crines circumligat,
+sic verba Virginis ad memoriam reducebant
+passionem Christi et praedicabant, ut auditores
+disciplina timoris Domini cogitationes astringerent
+et coercerent. Unde sequitur</p>
+<p>
+            <emph> <hi>Eloquium tuum dulce:</hi> </emph>
+          </p>
+<p>Quia quantum Deus homines dilexerit etiam verbis
+ostendebat, et quae coelestia praemia Deus suis
+promittebat.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="79A"/> <emph>24</emph> <hi>Sicut fragmen mali punici, ita genae tuae.</hi> </emph>
+          </p>
+<p>Malum punicum rubicundum habet corticem intus
+et multitudine granorum plenum est: et bene
+malum granatum vocatur et punicum dicitur. Per
+genas, quae magis quam caetera membra apparent,
+significatur repraesentatio Dominicae passionis, quam
+gerebat in corpore carnis mortificatione. Unde et
+malo punico comparatur. In mortificatione ergo
+carnis quasi rubor exterius apparet, quantum ad
+memoriam passionis. Cum vero quanta utilitas nostrae
+redemptionis inde provenit, et quomodo per passionem
+Christi homo non solum a peccatis justificari,
+sed etiam quod divinum consortium meruit,
+advertebat; quasi candidum erat quod intrinsecus
+latebat, et hoc est quod sequitur:</p>
+<p>
+            <emph>
+              <pb ed="PL" n="79B"/> <hi>Absque eo quod intrinsecus latet.</hi> </emph>
+          </p>
+<p>Quia multa spiritualia in Virgine fuerunt, quae
+hominibus latebant, Deo autem patebant. Sequitur:</p>
+<p>
+            <emph> <hi>Sicut turris David collum tuum, quae aedificatur cum
+propugnaculis.</hi> </emph>
+          </p>
+<p>Per collum quod solemus humiliare cum aliquid
+a nobis fertur, quo etiam mediante caput membris
+unitur, Virginis humilitas designatur, quae in alios
+exemplo transmutatur; quia specialiter Christo
+uniebatur. Haec erat <hi>sicut turris David,</hi> id est sicut
+humilitas Christi per David significatur; humilitas
+enim quam Christus gessit in carne fuit firmitas,
+et munimentum, et refugium aliorum. <hi>Quae</hi> aedificata
+fuit <hi>cum propugnaculis.</hi> Propugnacula hujus turris
+<pb ed="PL" n="79C"/>
+sunt obedientia, patientia, abstinentia, quae ipsam
+humilitatem muniunt.</p>
+<p>
+            <emph> <hi>Mille clypei pendent ex ea, omnis armatura fortium.</hi> </emph>
+          </p>
+<p>Innumera defensionis praesidia, quibus Virginis
+vallatur humilitas et defenditur, hoc est <hi>omnis armatura
+fortium,</hi> id est patientium, qui fortes sunt contra
+insultus tribulationum.</p>
+<p>
+            <emph> <hi>Duo ubera tua, sicut duo hinnuli capreae gemelli, qui
+pascuntur in liliis, donec aspiret dies et inclinentur
+umbrae.</hi> </emph>
+          </p>
+<p>Ut dictum est superius, <hi>duo ubera</hi> Mariae virginis
+intelliguntur duo rivuli charitatis quibus dilexit
+Christum: unus quo dilexit eum tanquam
+<pb ed="PL" n="79D"/>
+Deum, alius quo dilexit eum tanquam hominem.
+Qui dicuntur <hi>hinnuli capreae,</hi> id est fetus Christi
+per capream significati, qui et in Christo defixi
+fuerunt, et a Christo processerunt. Christus
+autem per capream intelligitur propter velocitatem
+ascensionis et transcursum vitae mortalis, quam veloci
+cursu superavit. Isti autem <hi>gemelli</hi> dicuntur;
+quia simul isti duo motus ab uno fonte charitatis
+oriuntur. <hi>Qui pascuntur in liliis,</hi> id est informantur
+castitate mentis et corporis. <hi>Donec aspiret dies,</hi> id
+<pb ed="PL" n="80A"/>
+est veniat vel oriatur Christus, qui est verus dies
+et Sol justitiae, <hi>et inclinentur umbrae,</hi> id est transeant
+moeroris nubila. Nec ponitur hic exclusive hoc adverbium <hi>donec,</hi> 
+ ut intelligantur isti motus charitatis
+duraturi in Virgine usque in diem judicii et non ultra,
+sed potius inclusive ponitur, ut sit sensus: <hi>donec
+aspiret dies,</hi> etc. Id est semper, juxta illud:  « Donec
+ponam inimicos tuos scabellum pedum tuorum <note>(Psal. CIX)</note>.
+»  Et quia talis et tanta est virgo
+Maria dicit Christus:</p>
+<p>
+            <emph> <emph>25</emph> <hi>Vadam ad montem myrrhae et ad collem thuris.</hi> </emph>
+          </p>
+<p> <hi>Vadam</hi> per carnis assumptionem et internam
+aspirationem <hi>ad montem myrrhae et ad collem thuris,</hi> 
+id est ad gloriosam Virginem, quae est mons
+propter virtutum celsitudinem, et myrrhae propter
+<pb ed="PL" n="80B"/>
+carnis mortificationem. Quae etiam comparatur colli
+thuris, quia suavem Deo orationum odorem offerebat;
+et se ipsam per sanctarum meditationum
+studia gratum Deo sacrificium praestabat. Et quasi
+Christus ad Virginem veniens loqueretur, sequitur:</p>
+<p>
+            <emph> <hi>Tota pulchra es, amica mea, et macula non est
+in te.</hi> </emph>
+          </p>
+<p> <hi>Tota pulchra es,</hi> id est in corpore et in anima, <hi>amica mea</hi> 
+ per gratiam et per opera; <hi>et macula non
+est in te</hi> venialis et criminalis. Quia nullum credimus
+in Virgine ante et post conceptum fuisse peccatum.
+Et quia <hi>tota pulchra es et macula non est in
+te,</hi> ideo jam digna regiis amplexibus.</p>
+<p>
+            <emph> <hi>Veni de Libano, sponsa mea, veni de Libano, veni.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="80C"/> <hi>Veni de Libano, sponsa mea, veni de Libano,</hi> id est
+de candidatione et dealbatione virtutum. Et nota
+quod Christus vocat eam ter, ad significandum quod
+per fidem, spem et charitatem vocavit Deus Virginem,
+et vocat eam in fide Trinitatis. Et mecum
+gaudentem in patria, multi in Ecclesia constituti
+beatitudine te coronabunt et laudabunt, de
+quorum gratia et gloria mirabili sequitur:</p>
+<p>
+            <emph> <hi>Coronaberis de capite Amana, de vertice Sanir
+et Hermon, de cubilibus leonum, de montibus pardorum.</hi> </emph>
+          </p>
+<p>Amana mons est Ciliciae, qui et Taurus dicitur,
+et interpretatur <hi>Deus vigiliarum.</hi> Deus autem vigiliarum
+diabolum exprimit, qui  « circuit quaerens
+quem devoret <note>(I Petr. V)</note>. »  Sanir et Hermon montes
+<pb ed="PL" n="80D"/>
+sunt Judaeae, in quibus leones et pardi feruntur
+habitare. Sanir <hi>nocturna avis</hi> interpretatur. Per
+Sanir nocturnae insidiae daemonum notantur. Per
+hos autem montes, saeculi potentes reges scilicet
+et principes intelliguntur; quia veluti monte, superbia
+extolluntur. Et malignis spiritibus quasi
+leonibus et pardis in se cubilia praebent. Maligni
+enim spiritus leones dicuntur per superbiam, pardi
+per ferocitatem, vel etiam propter mille artes nocendi;
+quia pardus varium animal est. De his ergo
+<pb ed="PL" n="81A"/>
+montibus coronatur Virgo gloriosa: quando principes
+saeculi convertuntur ad fidem, et recipiuntur
+in aeternam beatitudinem, et cedunt in Virginis societatem
+et laudem. De vertice horum montium
+coronatur, quando principibus subjectis catholicae
+fidei, illa ab his honoratur et glorificatur in
+Christo. Et quia praedictis insignita est donis subjungitur:</p>
+<p>
+            <emph> <hi>Vulnerasti cor meum, soror mea sponsa.</hi> </emph>
+          </p>
+<p>More amantium loquitur, <hi>soror mea</hi> per gratiam, <hi>sponsa</hi> 
+ per dilectionem.</p>
+<p>
+            <emph> <hi>Vulnerasti cor meum in uno oculorum tuorum.</hi> </emph>
+          </p>
+<p>Repetitio, confirmatio est. <hi>In uno oculorum tuorum,</hi> 
+quasi dicat: Cum tota sis pulchra, o Virgo, et
+cum te ob multa diligam; praecipue <emph>26</emph> tamen nitor
+<pb ed="PL" n="81B"/>
+et puritas contemplativae vitae, quae in te est,
+me delectat. Per duos oculos virginis Mariae significantur
+duae vitae; contemplativa et activa. Illa
+felicior, ista fecundior; illa expeditior, ista implicita;
+illa simplex, ista multiplex; illa una, ista
+multimoda. Hoc confirmans Christus in Evangelio,
+ait:  « Martha, Martha, sollicita es, et turbaris
+erga plurima; porro unum est necessarium.
+Maria optimam partem elegit, quae non auferetur
+ab ea <note>(Luc. X)</note>. » </p>
+<p>
+            <emph> <hi>Et in uno crine colli tui.</hi> </emph>
+          </p>
+<p>Ut supradictum est, per collum intelligitur humilitas
+vel obedientia, per crinem cogitatio. Ad significandum
+ergo quod cogitationes, quae ex humilitate
+<pb ed="PL" n="81C"/>
+procedunt ad obediendum, Deo placent. Nec mirum
+si vulnerasti, quia:</p>
+<p>
+            <emph> <hi>Quam pulchrae sunt mammae tuae, soror mea
+sponsa!</hi> </emph>
+          </p>
+<p>Mammas ad fecunditatis benedictionem, ubera
+vero ad virginitatis gloriam respicere opinantur.
+In matribus enim mammae, in virginibus ubera appellantur.
+Mammae ergo in Virgine notant fecunditatem;
+ubera utriusque virginitatis, corporis scilicet
+et mentis, felicitatem; unde dicitur:</p>
+<p>
+            <emph> <hi>Pulchriora sunt ubera tua vino,</hi> </emph>
+          </p>
+<p>Id est omni carnali voluptate.</p>
+<p>
+            <emph> <hi>Et odor unguentorum tuorum super omnia aromata.</hi> </emph>
+          </p>
+<p>Id est bona fama virtutum, super omnem inanem
+<pb ed="PL" n="81D"/>
+gloriam.</p>
+<p>
+            <emph> <hi>Favus distillans labia tua, sponsa</hi>.</emph>
+          </p>
+<p>Quia in ore, et in corde, et in carne habuit Christum
+in humanitate latentem: in ore, quia nil
+aliud praedicavit; in corde, quia nil aliud dilexit;
+in carne, quia nil aliud concepit.</p>
+<p>
+            <emph> <hi>Mel et lac sub lingua tua.</hi> </emph>
+          </p>
+<p>Adhuc loquitur Christus ad Virginem. Mel et lac
+Deus et homo. Mel divinitas, lac humanitas. Mel
+<pb ed="PL" n="82A"/>
+de rore coeli venit, quia divina natura super omnia
+est; lac deorsum exprimitur, quia natura humana
+deorsum assumpta est.</p>
+<p>Quid est <hi>mel et lac sub lingua tua?</hi> Hoc est Verbum
+Patris et homo sub carne tua. Sub lingua,
+quia verbum sub lingua et non super linguam absconditum
+est; ideo lac non caro sub lingua tua,
+et tamen caro de carne; quia de carne patria
+caro secunda; de carne veteri, caro nova; de
+carne purganda, hostia caro. Ideo <hi>mel et lac sub
+lingua tua;</hi> quia in carne tua Deus et homo, et sub
+carne tua Deus et homo.</p>
+<p>
+            <emph> <hi>Et odor vestimentorum tuorum sicut odor thuris.</hi> </emph>
+          </p>
+<p>Id est, opinio spiritualium bonorum quibus vestiris
+<pb ed="PL" n="82B"/>
+et ornaris ut corpus vestimentis, est ita suavis
+et delectabilis <hi>sicut odor thuris</hi> corpori.</p>
+<p>
+            <emph> <hi>Hortus conclusus, soror mea sponsa, hortus conclusus,
+fons signatus.</hi> </emph>
+          </p>
+<p> <hi>Hortus</hi> deliciarum in quo non rosae patientiae,
+nec lilia virginitatis desunt, in quo rosa Dominici
+corporis et sanguinis, in quo lilium castitatis. <hi>Conclusus;</hi> 
+quia utrobique clausus studio bonae intentionis
+et consideratione rationis. <hi>Hortus conclusus</hi> 
+est <hi>soror mea sponsa;</hi> quia valle charitatis signatus,
+ne irrumpere possit malignus. <hi>Conclusus,</hi> quia
+angelorum custodia circumseptus. <hi>Soror mea</hi> per
+dilectionem, <hi>sponsa</hi> per naturarum unionem. <hi>Hortus
+conclusus,</hi> hic ideo <emph>27</emph> repetitur, ut perfectio
+<pb ed="PL" n="82C"/>
+Virginis in actione et contemplatione notetur. Vel
+in duplici virginitatis specie, convenit horto, ut
+sit aequalis septus, satus, distinctus, rectus et
+uber. Aequalis, ut rigetur; septus, ut servetur;
+satus, ut fructificet; distinctus, ut delectet; rectus,
+ut capiat aerem; uber, ut praebeat copiam. Et tu,
+Virgo Dei genitrix, fuisti uber copia plenitudinis,
+fons in quo ineffabilis misericordiae fluentum, in
+quo gratiarum omnium irriguum. <hi>Fons</hi> qui in sinu
+suae pietatis recipit lacrymarum nostrarum profluvium. <hi>Signatus</hi> 
+ fidei sigillo, evangelicae veritatis signaculo,
+et virginitatis pessulo; ita ut nec haeretici
+vel daemones in te fidem vel Evangelii veritatem
+possint infirmare.</p>
+<p>
+            <emph> <hi>Emissiones tuae paradisus malorum punicorum cum
+<pb ed="PL" n="82D"/>
+pomorum fructibus.</hi> </emph>
+          </p>
+<p> <hi>Emissiones tuae,</hi> id est operationes a te procedentes
+sunt <hi>paradisus,</hi> id est delectabiles; quia in mentibus
+fidelium delicias pariunt. <hi>Paradisus</hi> enim
+Graece, Hebraice dicitur <hi>eden,</hi> quod Latine interpretatur <hi>hortus deliciarum.</hi> 
+ Et non solum paradisus,
+sed et <hi>malorum punicorum.</hi> Malum punicum exterius
+rubeum est, in uno cortice multitudinem habet
+granorum; ita in Virgine multitudo bonarum operationum,
+<pb ed="PL" n="83A"/>
+intra fidem Dominicae passionis tenetur
+inclusa. <hi>Cum pomorum fructibus.</hi> Per fructus vero
+pomorum, honestae et pudicae Virginis locutiones
+significantur, ex quibus in mentes fidelium fructus
+informationis processit. Unde sequitur:</p>
+<p>
+            <emph> <hi>Cypri cum nardo, nardus et crocus, fistula et cinnamomum,
+cum universis lignis Libani, myrrha et
+aloe, cum omnibus primis unguentis.</hi> </emph>
+          </p>
+<p>Id est, diversae virtutum species in te fragrant,
+quas istae species aromaticae significant. Cyprus
+arbor est aromatica, semen simile habens coriandro,
+sicut de manna dicitur; et significat vitam
+coelestem, id est virginitatem. <hi>Nardus</hi> vero unguentum
+est pretiosum; et significat veram charitatem,
+quae caeteris virtutibus praeeminet. <hi>Crocus</hi> aurei coloris
+<pb ed="PL" n="83B"/>
+est, et significat divinam sapientiam. <hi>Fistula</hi> 
+arbuscula brevis, quae cassia dicitur, et significat
+humilitatem et patientiam. <hi>Cinnamomum</hi> cortex
+dulcissimus est, et significat internae contemplationis
+dulcedinem. <hi>Cum universis lignis Libani,</hi> id est
+cum omnibus aliis virtutibus quae aliquod robur habent
+et spiritualiter mentem dealbant. <hi>Myrrha</hi> significat
+carnis mortificationem propter sui amaritudinem. <hi>Aloe</hi> 
+ quae miri odoris est, significat bonam opinionem. <hi>Cum omnibus primis unguentis,</hi> 
+ quasi diceret:
+Hae virtutes sunt in Virgine cum aliis donis Spiritus
+sancti. Enumeratis arboribus et aromatibus,
+quae sunt in paradiso mentis virgineae, ostenditur
+quo fonte talis agricultura irrigetur: ut aeterno
+virore succrescat nec arescat.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="83C"/> <hi>Fons hortorum, puteus aquarum viventium, quae
+fluunt impetu de Libano.</hi> </emph>
+          </p>
+<p>Quasi diceret: Merito, o Virgo, tali decore arborum
+et aromatum decoraris; quia in te est fons
+saliens in vitam aeternam. Qui <hi>fons puteus</hi> est, id
+est inexhaustibilis et profundus propter scientiae
+profunditatem. Nec tamen ex te <hi>fluunt</hi> aquae vivae;
+sed ex <hi>Libano,</hi> id est Christo qui omnium virtutum
+decore candidatus est et dicit: Si quis sitit veniat
+ad me et bibat; et de ventre ejus fluent aquae vivae.
+Unde Apostolus:  « Ego plantavi, Apollo rigavit,
+Deus autem incrementum dedit <note>(I Cor. III)</note>. » </p>
+<p>
+            <emph> <emph>28</emph> <hi>Surge, aquilo, et veni, auster, perfla hortum
+meum, et fluent aromata illius.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="83D"/>Aquilo ventus est frigidissimus, auster calidus,
+ideo per aquilonem terrores et minae designantur
+vel ipse diabolus. Per austrum Spiritus sanctus significatur.
+Et hoc est, quod dicit sponsus, quia in
+terra plantavi hortum meum et multis arboribus
+ consevi. O tu, <hi>aquilo,</hi> id est tu daemon, qui
+cuncta quae perflare poteris frigida reddis; <hi>surge,</hi> 
+id est procul recede ab horto meo. Vel surge, hoc
+est insurge et oppugna Mariam quantum potes, quae
+quanto magis impugnatur, tanto amplius augetur
+et crescit. Et tu, <hi>auster,</hi> id est sancte Spiritus, qui
+calide flas et germinare facis; <hi>veni</hi> et obumbra
+Virginem protectione virtutum. Et <hi>perfla hortum
+<pb ed="PL" n="84A"/>
+meum,</hi> id est eamdem Virginem, quae dicitur hortus
+praedictis rationibus. Et meus; quia tuo flatu,
+qui et meus est et non sua virtute, germinabit bona
+opera. Unde sequitur: <hi>et fluent aromata illius,</hi> id
+est bona opera, quae suaviter redolent. Audiens
+sponsa sponsum dicentem ut auster veniret et perflaret
+hortum suum, quasi diceret: Auster jam venit,
+et perflavit hortum, fluunt aromata, idcirco
+opto ut,</p>
+</div>
+
+<div type="textpart" n="5">
+          <head>CAPITULUM V.</head>
+<p>
+            <emph> <hi>Veniat dilectus meus in hortum suum, et comedat
+fructum pomorum suorum.</hi> </emph>
+          </p>
+<p> <hi>Veniat,</hi> id est visitet, <hi>et comedat,</hi> id est gratanter
+recipiat <hi>fructum pomorum suorum,</hi> id est fructuosa
+opera mea. Sponsus cognoscens sponsam, adventum
+<pb ed="PL" n="84B"/>
+ejus exoptare dicit consolando eam,</p>
+<p>
+            <emph> <hi>Veni in hortum meum, soror mea sponsa.</hi> </emph>
+          </p>
+<p> <hi>O soror mea sponsa,</hi> olim veni in te, quae es hortus
+meus; nunc veni ad me, qui hortus tuus sum;
+veni ad me per ascensionem, qui veni ad te per
+carnis assumptionem. <hi>Veni,</hi> inquam, <hi>in hortum,</hi> id
+est, in coelestem paradisum; quae est hortus deliciarum,
+quae est vita aeterna.</p>
+<p>
+            <emph> <hi>Messui myrrham meam cum aromatibus meis.</hi> </emph>
+          </p>
+<p>Id est, omnem poenalitatis amaritudinem praescidi
+cum operibus actionis.</p>
+<p>Quia Christus immortalis factus praecidit a se
+opera activae vitae, intentus contemplativae.</p>
+<p>
+            <emph> <hi>Comedi favum [meum] cum melle meo.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="84C"/>Id est, animam quae separata fuit per mortem a
+carne, per resurrectionem iterum incorporavi. Quod
+eleganter figuratur per favum, quia sicut favus est
+mel latens in cera; ita anima Christi latuit in carnis
+cellula. Et hoc cum melle; quia et corpus animavi,
+cujus corporis animatio, et animae incorporatio, et
+utriusque glorificatio, fuerunt tibi summa dulcedo.</p>
+<p>
+            <emph> <hi>Bibi vinum meum cum lacte meo.</hi> </emph>
+          </p>
+<p>Id est, asperitates superavi passionum cum corporalis
+cibi indigentia. Per lac, quod est cibus puerorum
+et quo indigent parvuli, significatur corporalis
+cibi indigentia, quae in Christo per resurrectionem
+est absorpta; sicut omnis alia infirmitas. Quod
+totum figuratum est, per hoc quod Christus suscitatus
+<pb ed="PL" n="84D"/>
+a mortuis comedit piscem assum et favum, et
+bibit vinum <note>(Luc. XXIV)</note>.</p>
+<p>
+            <emph> <emph>29</emph> <hi>Comedite, amici, et bibite, et inebriamini, charissimi.</hi> </emph>
+          </p>
+<p>A simili, vos, <hi>amici</hi> mei, in horto aeternae beatitudinis
+delectantes, <hi>comedite</hi> panem qui de coelo
+descendit <note>(Joan. VI)</note>; non in sacramento, sed in re. <hi>Et bibite</hi> 
+ aquam vivam, quae coelestem paradisum
+irrigat. <hi>Et inebriamini</hi> coelesti gaudio, <hi>charissimi,</hi> 
+per veram dilectionem; ut inebriati ab ubertate
+domus Dei et torrente voluptatis potati dicatis:
+ « Calix tuus inebrians quam praeclarus est <note>(Psal.
+XXII)</note>. »  Cum superius mentio fieret de ascensione
+<pb ed="PL" n="85A"/>
+Christi consequenter revertitur auctor ad carnis assumptionem
+more prophetali. Mos enim prophetarum
+est, ut cum modo loquuntur de praesentibus
+et futuris, statim revertantur ad praeterita, prout
+Spiritus sanctus tangebat eorum corda. Inducitur
+ergo Virgo loquens secundum statum ante incarnationem,
+in quo vacans contemplationi exuerat
+omnem curam saecularem. Ait ergo:</p>
+<p>
+            <emph> <hi>Ego dormio, et cor meum vigilat.</hi> </emph>
+          </p>
+<p> <hi>Ego dormio</hi> a saeculari cura, <hi>et cor meum vigilat</hi> 
+in contemplatione. Sed dum contemplationi vacarem:</p>
+<p>
+            <emph> <hi>Vox dilecti mei pulsantis:</hi> </emph>
+          </p>
+<p>Id est per angelum adventum suum per incarnationem
+ad me annuntiantis, a me audita in hunc
+<pb ed="PL" n="85B"/>
+modum.</p>
+<p>
+            <emph> <hi>Aperi mihi, soror mea, amica mea, columba mea
+immaculata mea.</hi> </emph>
+          </p>
+<p> <hi>Aperi mihi</hi> per humilitatem et obedientiam, ut veniam
+in te per incarnationem. Quia ex humilitate
+et obedientia congruam se reddidit Virgo, ut in ea
+incarnaretur Dei sapientia. Aperi, inquam, sponsa <hi>amica mea</hi> 
+ futura, per carnis contubernium; <hi>amica
+mea,</hi> per praesentem dilectionem; <hi>columba mea,</hi> per
+simplicitatem; <hi>immaculata mea,</hi> per virginitatem.
+De hac apertione dicit Isaias:  « Aperiatur terra, et
+germinet Salvatorem <note>(Isa. XLV)</note>. »  Quid est ergo
+quod Dominus ad Ezechielem testatur:  « Porta haec
+clausa erit et non aperietur? »  <note>(Ezech. XLIV.)</note> Aperta
+<pb ed="PL" n="85C"/>
+quidem fuit Domino, sed non viro, sicut ibidem ad
+ipsum dicitur:  « Vir non transibit per eam; quoniam
+Dominus Deus Israel ingressus est per eam <note>(ibid.)</note>;
+»  Aperietur autem Domino, non virginalis
+integritas corporis, quia sicut Ezechiel post praedicta
+subdidit:  « Haec clausa erit ipsi etiam principi <note>(ibid.)</note>;
+»  sed aperietur porta auris et porta cordis;
+quia videlicet intravit per aurem Virginis Verbum
+incarnandum, et exivit clausa porta corporis incarnatum.
+Ad hoc autem volo ad te venire per incarnationem;
+ut a Patre secundum hominem accipiam
+gratiarum plenitudinem, et de mea plenitudine instillet
+abundantia gratiae. Unde sequitur:</p>
+<p>
+            <emph> <hi>Quia caput meum plenum est rore, et cincinni mei
+guttis noctium.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="85D"/> <hi>Caput</hi> Christi Deus, qui plenus <hi>rore</hi> dicitur; quia
+de eo omnis gratia coelestis emanat in Christum, et
+de Christo in Virginem. Unde sequitur, <hi>et cincinni
+mei,</hi> id est cogitationes tuae quas dico meas, quia
+a me sunt et ad me tendunt, plenae sunt <hi>guttis noctium,</hi> 
+id est obscura et profunda sapientia repletae
+sunt; quae cincinni dicuntur; quia non lapsae et dissolutae
+fluunt, sed vinculo timoris Dei et amoris colligantur.
+Ad hoc respondens Virgo ait:</p>
+<p>
+            <emph> <hi>Exspoliavi me tunica, quomodo induar illa?</hi> </emph>
+          </p>
+<p>Hoc est quod legitur in Evangelio:  « Quomodo
+fiet istud, quoniam virum non cognosco <note>(Luc. I)</note>, » 
+<pb ed="PL" n="86A"/>
+id est propositum non cognoscendi habeo? Quasi
+diceret: Omnem curam conceptus et partus abjeci,
+divinae voluntati exposita, quomodo curam adhibebo
+conceptui et partui? Exui curam saecularem; <emph>30</emph> 
+ quomodo resumam illam?</p>
+<p>
+            <emph> <hi>Lavi pedes meos, quomodo inquinabo illos?</hi> </emph>
+          </p>
+<p> <hi>Lavi pedes meos,</hi> id est affectus meos purgavi ab
+omni saeculari cura et concupiscentia, <hi>quomodo coinquinabo
+illos,</hi> quantum ad opinionem illorum qui
+putabant me ex concupiscentia concepisse? Sed
+jam intelligo concipiendi modum.</p>
+<p>
+            <emph> <hi>Dilectus meus misit manum suam per foramen, et
+venter meus intremuit ad tactum ejus.</hi> </emph>
+          </p>
+<p> <hi>Dilectus meus misit manum suam,</hi> id est ostendit
+mihi opus misericordiae suae, <hi>per foramen,</hi> id est
+<pb ed="PL" n="86B"/>
+per occultam inspirationem, quomodo sola sancti
+Spiritus inspiratione conciperem. <hi>Et venter meus
+intremuit ad tactum ejus,</hi> id est memoria mea exsultavit
+ad talem revelationem.</p>
+<p>
+            <emph> <hi>Surrexi, ut aperirem dilecto meo.</hi> </emph>
+          </p>
+<p>Id est statim obedivi, dicens:  « Ecce ancilla Domini,
+fiat mihi secundum verbum tuum <note>(Luc. I)</note>, » <hi>ut</hi> 
+ per humilitatem et obedientiam <hi>aperirem dilecto
+meo.</hi> Et tunc Spiritus sanctus supervenit in me,
+et virtus Altissimi obumbravit mihi <note>(ibid.)</note>. Per
+quam</p>
+<p>
+            <emph> <hi>Manus meae stillaverunt myrrham:</hi> </emph>
+          </p>
+<p>Id est opera mea perfecerunt mortificationem vitiorum.
+Et hoc est quod sequitur:</p>
+<p>
+            <emph>
+              <pb ed="PL" n="86C"/> <hi>Digiti mei pleni sunt myrrha probatissima.</hi> </emph>
+          </p>
+<p>Id est opera mea discreta facta sunt cum carnis
+mortificatione a Deo probata. Et sic:</p>
+<p>
+            <emph> <hi>Pessulum ostii mei aperui dilecto meo</hi> </emph>
+          </p>
+<p>Ostium dicitur fides vel obedientia, per quam
+Christus intrat ad hominem, mediante gratia. <hi>Pessulum</hi> 
+ ergo <hi>ostii mei</hi> Christo <hi>aperui,</hi> cum et
+obedivi et credidi.</p>
+<p>
+            <emph> <hi>At ille declinaverat atque transierat.</hi> </emph>
+          </p>
+<p> <hi>At ille</hi> distulit intrare, sed jam inclinaverat se.
+Tunc Christus se inclinavit, quando per incarnationem
+ « exinanivit se formam servi accipiens <note>(Phil.
+II)</note>. »  <hi>Atque transierat</hi> veniens de sinu Patris in
+uterum Virginis. In hoc autem transitu sic assumpsit
+quod non erat, quod non reliquit quod erat.
+<pb ed="PL" n="86D"/>
+Et sic:</p>
+<p>
+            <emph> <hi>Anima mea liquefacta est, ut [dilectus] locutus
+est.</hi> </emph>
+          </p>
+<p>Id est Filius Dei me spiritualiter animans atque
+vivificans, liquefactus est, id est exinanitus per
+carnis infirmitatem, qui etiam propter unionem
+voluntatis et spiritus, anima Virginis est nuncupatus,
+juxta quod et illud posset legi:  « Et tuam
+ipsius animam pertransibit gladius <note>(Luc. II)</note>, »  id
+est ipsum qui est anima tua per dilectionem, pertransibit
+gladius. Vel <hi>anima mea liquefacta est,</hi> id
+est divino igne calefacta, et quae prius minus capax
+<pb ed="PL" n="87A"/>
+erat et aliquantum dura ad comprehendendum incarnationis
+modum, liquefacta est, id est mollita
+et capax reddita ad intelligendum <hi>ut dilectus locutus
+est</hi> mihi per angelum; vel postquam Christus se
+Verbum univit carni meae, id est carni illi quam de
+me assumpsit.</p>
+<p>
+            <emph> <emph>31</emph> <hi>Quaesivi, et non inveni illum: vocavi, et non
+respondit mihi.</hi> </emph>
+          </p>
+<p>Et quamvis anima mea liquefacta sit ad intelligendum,
+tamen in Scripturis <hi>quaesivi,</hi> id est inquisivi
+plenius incarnationis modum. <hi>Et non inveni
+illum</hi> ad plenum. <hi>Vocavi</hi> illum per internam devotionem
+ut revelaret, <hi>et non respondit mihi</hi> plenarie.</p>
+<p>
+            <emph> <hi>Invenerunt me custodes qui custodiunt civitatem.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="87B"/>Id est, prophetae et alii antiqui Patres, qui per
+sacram doctrinam custodierunt sollicite Ecclesiam,
+et ei sollicite providerunt.</p>
+<p>
+            <emph> <hi>Percusserunt me, et vulneraverunt me.</hi> </emph>
+          </p>
+<p> <hi>Percusserunt me,</hi> amore divino, <hi>et vulneraverunt</hi> 
+gladio verbi Dei in suis Scripturis.</p>
+<p>
+            <emph> <hi>Tulerunt pallium meum mihi custodes murorum.</hi> </emph>
+          </p>
+<p>Id est, abstulerunt a me velamen ignorantiae patriarchae
+et prophetae. Et quia in sacris Scripturis
+summa intentione studebat Virgo, ut notitiam haberet
+de Christo, ideo sequitur:</p>
+<p>
+            <emph> <hi>Adjuro vos, filiae Jerusalem, si inveneritis dilectum
+meum, ut nuntietis ei, quia amore langueo.</hi> </emph>
+          </p>
+<p>Quasi diceret: O sancti Patres, hoc requiro firmiter
+<pb ed="PL" n="87C"/>
+a vobis, id est a Scripturis vestris, ut intelligam
+ea quae de Christo dixistis; <hi>quia</hi> erga eum <hi>amore langueo.</hi> 
+ Ita a sanctis Patribus, id est a Scripturis
+eorum inquirebat Virgo Christi notitiam;
+sed quia plura fuerunt ei revelata de Christo quam
+Patribus, inde dicitur quosdam evangelistas Virginem
+docuisse plura de Christo. Sequitur:</p>
+<p>
+            <emph> <hi>Qualis est dilectus tuus ex dilecto, o pulcherrima
+mulierum?</hi> </emph>
+          </p>
+<p>Quasi dicerent sancti Patres: Tu quaeris a nobis
+notitiam Christi; sed potius a te inquirere debemus,
+quae es ejus specialis secretaria, Mater et filia.
+Et hoc est, <hi>o pulcherrima mulierum.</hi> Quae est pulcherrima,
+nisi illa quae est  « in mulieribus benedicta? » <note>(Luc. I.)</note> </p>
+<p>
+            <pb ed="PL" n="87D"/>Imo super omnes mulieres gratia plena, Mater
+intacta plena Deo, Mater et Virgo. <hi>Qualis est dilectus,</hi> 
+id est Filius tuus quem speciali amore diligis,
+de te natus secundum carnem, et <hi>ex dilecto,</hi> 
+id est Deo Patre secundum divinitatem? Et ut magis
+insinuarent Virginem pleniorem habere de Christo
+notitiam vel scientiam quam se, repetitur interrogatio
+cum additur:</p>
+<p>
+            <emph> <hi>Qualis est dilectus tuus ex dilecto, quia sic adjurasti
+nos?</hi> </emph>
+          </p>
+<p>Et nota quod superius Virgo dicitur pulcherrima
+<pb ed="PL" n="88A"/>
+mulierum, hic vero simpliciter dicitur; ad significandum
+quod non solum fuit super mulieres
+pulchra; venum etiam super choros angelorum. Et
+quia creditur Virgo multos de Filii incarnatione
+docuisse. Sequitur Virginis responsio:</p>
+<p>
+            <emph> <hi>Dilectus meus candidus et rubicundus, electus ex
+millibus.</hi> </emph>
+          </p>
+<p> <hi>Candidus,</hi> id est virgo et sine peccato;  « qui
+peccatum non fecit, nec inventus est dolus in ore
+ejus <note>(I Petr. II)</note>. »  <hi>Et rubicundus,</hi> id est sanguine
+aspersus; quia  « lavit nos a peccatis nostris in sanguine
+suo <note>(Apoc. I)</note>. »  <hi>Electus ex millibus,</hi> quia solus
+ex multitudine fidelium dignus fuit audire:
+ « Hic est Filius meus dilectus <note>(Matth. III)</note>. »  <emph>32</emph> Singularis
+enim gratia homo Christus in humani generis
+<pb ed="PL" n="88B"/>
+massa refulsit, quia proposuit Deus salvare
+genus humanum; et ipse est  « Mediator Dei et
+hominum <note>(I Tim. II)</note>, »  de quo David:  « Non
+est qui faciat bonum, non est usque ad unum <note>(Psal. XIII)</note>.
+» </p>
+<p>
+            <emph> <hi>Caput ejus aurum optimum.</hi> </emph>
+          </p>
+<p>Caput sponsi Deus, quod auro comparatur optimo;
+quia, sicut aurum omnibus metallis pretiosius
+est, ita Deus omnibus bonis a se factis praecellit,
+unde Dominus:  « Nemo bonus nisi solus
+Deus <note>(Luc. XVIII)</note>. »  <hi>Caput</hi> ergo sponsi <hi>aurum optimum</hi> 
+est; quia Dei bonitas ineffabilis est, omnium
+rerum transcendens bonitatem, quia nihil bonum
+nisi participatione hujus boni.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="88C"/> <hi>Comae ejus sicut elatae palmarum, nigrae quasi
+corvus.</hi> </emph>
+          </p>
+<p> <hi>Elatae palmarum</hi> sunt rami productiores, interdum
+autem rosei coloris crispantes, et semper ad
+alta tendentes, et nunquam virorem suum amittentes.
+Tales ergo comas dicit Sponsi sui esse virgo
+Maria, crispas scilicet et rutilas. <hi>Comae</hi> ergo <hi>ejus,</hi> 
+id est adhaerentes sibi elatis palmarum comparantur;
+quia fidelium multitudines et virore fidei gaudent,
+et ad aeterna gaudia desideranda extolluntur,
+atque dulcedinem supernae suavitatis degustant. Et
+semper victoriosi per palmam significantur, quod
+fortes erga adversa existant. Qui quanto justiores
+sunt, tanto in oculis suis peccatores sibi et contemptibiles
+esse videntur. Unde sequitur: <hi>Nigrae
+<pb ed="PL" n="88D"/>
+quasi corvus.</hi> Quia multitudines fidelium memores
+sunt suae fragilitatis; et nihil se boni ex se ipsis
+habere noverunt.</p>
+<p>
+            <emph> <hi>Oculi ejus sicut columbae super rivulos aquarum,
+quae lacte sunt lotae, et resident juxta fluenta plenissima.</hi> </emph>
+          </p>
+<p>Doctores Ecclesiae <hi>oculi</hi> sunt sancti Spiritus, qui
+positi in altiori gradu provident Ecclesiae, ne quid
+haereticae pravitatis se interserat, et illuminant eam.
+Qui columbis propter simplicitatem et innocentiam
+comparantur. Hae <hi>columbae super rivos aquarum resident,</hi> 
+<pb ed="PL" n="89A"/>
+ut ab accipitre sibi praecaveant, quia sancti
+doctores, aqua doctrinae perfusi, securi sunt a
+maligno, et sedent super rivos Veteris Testamenti:
+a quo emanant rivi, id est expositiones et sententiae: <hi>et</hi> 
+ etiam <hi>juxta fluenta plenissima,</hi> id est juxta sancti
+Evangelii doctrinam copiosam, in qua auditores
+plenius quam in Veteri Testamento instruuntur.</p>
+<p>
+            <emph> <hi>Genae illius sicut areolae aromatum, consitae a pigmentariis.</hi> </emph>
+          </p>
+<p> <hi>Genae</hi> sponsi sunt, qui verecundantur de peccatis
+suis et aliorum. Et quia per eos teritur cibus aliis
+et transfundunt auditoribus de sanctis Scripturis
+masticare et ruminare poterant. Quae genae areolis
+comparantur, quia sicut areolae aromatum optime
+<pb ed="PL" n="89B"/>
+compositae et ordinatae, aspectum intuentium delectant,
+eisque odorem suum propinant propter
+multitudinem herbarum aromaticarum; ita illi qui
+sunt genae sponsi, redolent Deo ex multitudine bonorum
+operum, sive sint praedicatores sive auditores. <hi>Areolae</hi> 
+ quod est diminutivum posuit propter
+humilitatem. <hi>Consitae,</hi> id est bene firmatae et locatae <hi>a pigmentariis,</hi> 
+ id est a suis plantatoribus. Pigmentarii
+isti, id est plantatores, apostoli sunt et prophetae,
+quorum alteri futura haec omnia, alteri jam
+facta descripserunt.</p>
+<p>
+            <emph> <emph>33</emph> <hi>Labia ejus lilia distillantia myrrham primam.</hi> </emph>
+          </p>
+<p>Id est, illi qui aperiunt secreta illius, sunt lilia,
+id est suaviter redolentia. <hi>Lilia,</hi> inquam, <hi>distillantia
+<pb ed="PL" n="89C"/>
+myrrham primam,</hi> id est sui mortificationem
+non ad oculum, et non fictam. In hoc loco virgines
+in Ecclesia designantur: nulli enim magis secreta
+coelestia pandebantur quam sanctae Virgini.</p>
+<p>
+            <emph> <hi>Manus illius tornatiles aureae, plenae hyacinthis.</hi> </emph>
+          </p>
+<p>Supradicta membra habet hujusmodi. At <hi>manus,</hi> 
+quae non multum valent in praedicatione, sed sunt
+fortes in operatione et eleemosynarum elargitione:
+hi tales sunt <hi>tornatiles,</hi> id est tornati et purgati a
+vitiis; ut nihil superflui relinquatur in eis.</p>
+<p> <hi>Manus,</hi> inquam, <hi>aureae,</hi> id est divina sapientia
+repletae. Ille vero sapiens est, etsi scientia careat
+litterarum, qui laborat et operatur ut tribuat necessitatem
+patienti <note>(Eph. IV)</note>. Manus ergo sponsi in
+<pb ed="PL" n="89D"/>
+sancta Ecclesia sunt boni operatores. <hi>Plenae hyacinthis;</hi> 
+hyacinthus lapis est aerii coloris. Quid
+ergo in hyacinthis, nisi spes et desiderium coeleste
+accipitur? Manus ergo sponsi hyacinthis plenae
+sunt; quia boni operatores opera sua ad coelum
+dirigunt, nihil inde nisi coelestia sperantes.</p>
+<p>
+            <emph> <hi>Venter ejus eburneus, distinctus sapphiris.</hi> </emph>
+          </p>
+<p>In membris humani corporis nihil ventre fragilius,
+nihil tenerius, ideoque per ventrem fragiliores,
+in sancta Ecclesia et minus potentes accipiuntur,
+sicut sunt rustici et idiotae; et tamen sunt
+<pb ed="PL" n="90A"/>
+eburnei, id est frigidi et casti. Ebur enim est os
+elephantis, quod animal dicitur castissimum et frigidae
+naturae. In sancta itaque Ecclesia simpliciores
+et minus scientes, castiores et continentiores esse
+solent. <hi>Venter,</hi> inquam, <hi>distinctus sapphiris.</hi> Sapphirus
+est lapis crocei coloris, et significat beatam
+spem; quia qui venter sunt sponsi, pro spe
+aetherea operantur bona quae faciunt.</p>
+<p>Nec ille venter plenus dicitur, sed <hi>distinctus sapphiris,</hi> 
+ita scilicet, ut inter sapphiros appareat eboris
+candor; quia sic coelestia appetunt, ut inde terrena
+non derelinquant, quia per haec ad illa ista
+perveniunt.</p>
+<p>
+            <emph> <hi>Crura illius columnae marmoreae, quae fundatae
+sunt super bases aureas.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="90B"/> <hi>Crura</hi> sponsi, portatores sunt nominis ejus, ut
+sancti praedicatores, qui Christum portant per mundum
+et annuntiant coram regibus et principibus
+et aliis qui fortes sunt et recti; quia resistunt vitiis
+et concupiscentiis hujus vitae, qui sunt fundati <hi>super bases aureas,</hi> 
+ id est sententias prophetarum
+et apostolorum, qui firmae bases dicuntur; quia
+nulla arte et nulla disputatione humanae sapientiae,
+vel altitudine cassati. Et aureae sunt, quia divina
+sapientia et doctrina refulgent; nihil in rebus saecularibus
+auro pretiosius; nihil divina sapientia
+melius et charius per omnia convenienti et concordi.</p>
+<p>
+            <emph> <hi>Species ejus ut Libani, electus ut cedri.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="90C"/>Libanus est mons mirae pulchritudinis in ornatu
+et speciositate arborum et nemorum; sic et dilectus
+meus cum omnibus membris suis in omni
+ornatu et convenientia decorus et candidus
+est.</p>
+<p>
+            <emph> <emph>34</emph> <hi>Guttur illius suavissimum, et totus desiderabilis</hi> </emph>
+          </p>
+<p>Huc usque de pulchritudine et convenientia corporis
+sponsi peroravit sponsa, nunc de divinitate
+ejus pauca intulit. Per guttur quippe omnem escam,
+sive dulcis sit sive amara degustamus; ita divinae
+subtilitas intelligentiae omnia cordis interiora discutit
+et examinat. Unde recte per sponsi <hi>guttur</hi> divinitas <hi>illius</hi> 
+ intelligitur, quod <hi>suavissimum</hi> dicitur,
+quia omnem dulcedinem divina dulcedo superat.
+<pb ed="PL" n="90D"/>
+Unde sequitur: <hi>Et totus desiderabilis;</hi> quia omne
+desiderium exsuperat, in quem desiderant angeli
+prospicere <note>(I Petr. I)</note>.</p>
+<p>
+            <emph> <hi>Talis est dilectus meus, et ipse est amicus meus,
+filiae Jerusalem.</hi> </emph>
+          </p>
+<p>Ecce descripsi vobis illum, de quo quaesistis qualis
+esset, et ideo, quia <hi>talis est amicus meus,</hi> est
+in vera dilectione. Et quia sancti Patres de Christo
+a Virgine instructi sunt adhuc ad ipsius Christi
+investigationem in hunc modum ad ipsam loquuntur:</p>
+<p>
+            <emph>
+              <pb ed="PL" n="91A"/> <hi>Quo abiit dilectus tuus, o pulcherrima mulierum?
+quo declinavit dilectus tuus, et quaeremus eum
+tecum?</hi> </emph>
+          </p>
+<p>Quare Christus specialiter dilectus Virginis dicatur,
+et quare ipsa mulierum pulcherrima, superius
+expositum est. Sed nota quod dicitur <hi>abiit.</hi> 
+Abire longius ire est. Abit ergo, quando inquirentibus
+se multum tarde advenire videtur. Declinat,
+cum citius ad se quaerentes redit. Sed abit et declinat
+ad tempus; ut majus ad se quaerendum desiderium
+excitet. Bene autem dicitur <hi>quaeremus eum
+tecum:</hi> quia, sine gloriosae Virginis fide, qui Christum
+quaerit, errare potest, proficere non potest.
+Ad hoc respondet Virgo, dicens:
+</p>
+        </div>
+
+<div type="textpart" n="6">
+          <head>CAPITULUM VI.</head>
+
+<pb ed="PL" n="91B"/>
+<p>
+            <emph> <hi>Dilectus meus descendit in hortum suum ad areolam
+aromatum, ut pascatur in hortis et lilia colligat.</hi> </emph>
+          </p>
+<p>Hortus Christi dicitur humana natura, in quam
+Christus specialiter abiit, quando eam sibi univit et
+in eam declinavit, quando se ipsum humiliando
+exinanivit <note>(Phil. II)</note>. Humana enim Christi natura
+plenam et perfectam habuit de Deo scientiam,
+quam Christus quasi hortum sibi praeparavit et
+excoluit, quam virtutum germinibus consevit, quam
+merito suae custodiae ab incursu malignorum
+spirituum defendit. Et bene <hi>in hortum suum</hi> descendisse
+dicitur, nam in horto sepeliri voluit, et
+<pb ed="PL" n="91C"/>
+primo Mariae Magdalenae in horto apparuit <note>(Joan.
+XIX et XX)</note>. Descendisse autem dicitur, quia de superioribus
+in hortum, quem humili loco plantaverat,
+venit. <hi>Ad areolam aromatum;</hi> anima Christi
+areola intelligitur, quae disciplina coelesti exculta
+est et diligenter composita; <hi>ut pascatur in hortis,</hi> id
+est ut sanctorum studiis delectetur. <hi>Et lilia colligat,</hi> 
+id est a sanctis castitatem et sanctitatem recipiat.
+Et quia dilectus meus pascitur in hortis:</p>
+<p>
+            <emph> <hi>Ego dilecto meo, et dilectus meus mihi.</hi> </emph>
+          </p>
+<p> <hi>Ego dilecto meo</hi> gratam mansionem praeparo; <hi>et
+dilectus meus mihi</hi> coeleste praemium vel gratiam
+perfectorum. Et quia ipse in me habitat, et me in
+se habitare facit, sicut ipse ait:  « Ego in vobis et
+vos in me <note>(Joan. XIV)</note>. » </p>
+<p>
+            <emph>
+              <pb ed="PL" n="91D"/> <hi>Qui pascitur inter lilia.</hi> </emph>
+          </p>
+<p>Id est non curat nisi sanctos innocentia albos,
+candidos castitate, redolentes bona opinione. Christus <emph>35</emph> 
+ Virgini reddens vicem commendationis,
+ait:</p>
+<p>
+            <emph> <hi>Pulchra es, amica mea, suavis et decora, sicut
+Jerusalem.</hi> </emph>
+          </p>
+<p> <hi>Pulchra es</hi> fide, <hi>suavis</hi> spe, <hi>decora</hi> charitate, <hi>sicut
+Jerusalem.</hi> Jerusalem interpretatur <hi>pacis visio.</hi> Quid
+igitur verius Jerusalem quam gloriosa Virgo, in
+qua pax pectoris et pax aeternitatis? Haec est arca
+<pb ed="PL" n="92A"/>
+Noe in qua pacatae sunt bestiae, quia in ea non
+fuerunt cogitationes inordinatae.</p>
+<p>
+            <emph> <hi>Terribilis ut castrorum acies ordinata.</hi> </emph>
+          </p>
+<p>Quia in vita, multis freta virtutibus, et in morte
+angelorum vallata agminibus. Et sicut terribilis
+facta est suis virtutibus haereticorum interimens
+errores, daemonum suggestiones repellens, etiam
+in assumptione, eorumdem angelorum fulta est
+praesidiis et sanctorum coronata choris. Et ne Virgo
+crederet in praesenti per Scripturarum investigationem
+et evangelicam contemplationem se plenarie
+comprehendere Deum, ait Christus:</p>
+<p>
+            <emph> <hi>Averte oculos tuos a me, quia ipsi me avolare
+fecerunt.</hi> </emph>
+          </p>
+<p>Licet pulchra, licet amica mea sis, tamen <hi>averte
+<pb ed="PL" n="92B"/>
+oculos tuos a me,</hi> quasi diceret: Ego dedi tibi
+oculos columbinos, quibus me intueri et arcana
+Scripturarum valeres penetrare, sed cave ne illos
+intendere ad me videndum plenarie velis in praesenti
+vita, quia in praesenti non potes. Unde dicit
+ad Moysen:  « Non enim videbit me homo et vivet <note>(Exod. XXXIII)</note>.
+»  Quando vero assumpta ad me perveneris,
+tunc me, aperta visione, videbis. Quod
+autem dicitur, <hi>quia ipsi me avolare fecerunt,</hi> non
+putandum quod Deus quaerentes se deserat, et ab
+illis recedat, cum ipse praecipiat:  « Quaerite et invenietis <note>(Matth. VII)</note>;
+»  sed ita accipiendum est,
+quia quanto magis quisque divinitatem Dei perscrutari
+voluerit, eo amplius intelliget quod inscrutabilis
+et incomprehensibilis sit. Et hoc est quod
+<pb ed="PL" n="92C"/>
+Psalmista ait:  « Accedet homo ad cor altum, et
+exaltabitur Deus <note>(Psal. LXIII)</note>, »  quia quantus
+sit comprehendi non potest. Et quamvis plenarie
+me videre non possis, tamen</p>
+<p>
+            <emph> <hi>Capilli tui sicut grex caprarum, quae apparuerunt
+de Galaad.</hi> </emph>
+          </p>
+<p> <hi>Capilli tui,</hi> id est cogitationes tuae quae procedunt
+a spirituali capite, id est a mente, sunt <hi>sicut grex
+caprarum,</hi> id est sicut motus contemplationis, qui
+per capras figurantur, ut superius dictum est. <hi>Quae
+apparuerunt de monte Galaad;</hi> quia tales motus de
+eminentia humanae conditionis procedunt, et multiplex
+testimonium veritati asserunt.</p>
+<p>
+            <emph> <hi>Dentes tui sicut greges ovium, quae ascenderunt de
+<pb ed="PL" n="92D"/>
+lavacro.</hi> </emph>
+          </p>
+<p>Id est, exercitia tua in sacris Scripturis sunt <hi>sicut greges ovium,</hi> 
+ id est pertinent ad spirituales
+intellectus, qui per oves figurantur, propter simplicitatem
+et puritatem. <hi>Quae ascenderunt de lavacro;</hi> 
+quia tales intellectus a carnali intelligentia
+purgati, ab imaginibus defaecati, ascenderunt ad
+contemplationem Dei.</p>
+<p>
+            <emph> <hi>Omnes gemellis fetibus, et sterilis non est in eis.</hi> </emph>
+          </p>
+<p>Quia tales intelligentiae etiam bonam concipiunt
+intentionem, et honestam pariunt actionem; unde
+<pb ed="PL" n="93A"/>
+et sequitur: <hi>Et sterilis non est in eis,</hi> in bonis scilicet
+operibus.</p>
+<p>
+            <emph> <emph>36</emph> <hi>Sicut cortex mali punici, sic genae tuae absque
+eo quod intrinsecus latet [occultis tuis].</hi> </emph>
+          </p>
+<p>In genis diximus superius significari castam Virginis
+verecundiam; in cortice mali punici intelligimus
+memoriam passionis Christi. <hi>Genae</hi> ergo Virginis
+erant <hi>sicut cortex mali punici,</hi> quia ipsa non
+erubescebat crucem Christi. Unde Apostolus:  « Nolite
+erubescere crucem Christi, neque me vinctum ejus <note>(II Tim. I)</note>.
+»  Et haec quidem magna sunt quae in aperto
+sunt; sed maxima illa quae sunt intrinsecus, hoc est,
+quae in futuro Virgini sunt reservata. Et quamvis multae
+sunt animae sanctae quae mihi spiritualiter adhaerent,
+tamen una est quam specialius diligo propter simplicitatem
+<pb ed="PL" n="93B"/>
+et virtutum perfectionem; hanc intelligo
+gloriosam Virginem, et hoc est quod ait:</p>
+<p>
+            <emph> <hi>Sexaginta sunt reginae, et octoginta concubinae, et
+adolescentularum non est numerus.</hi> </emph>
+          </p>
+<p> <hi>Reginae</hi> sunt doctores Ecclesiae, qui merito fidei
+et scientiae amplexibus aeterni Regis digni sunt et
+spirituales filios Deo pariunt, et se ipsos bene regunt.
+Audi reginam bene se regentem et filios Deo
+parturientem:  « Filioli, inquit, quos iterum parturio,
+donec Christus formetur in vobis <note>(Gal. IV)</note>. » 
+Bene quidem per sexagenarium reginae istae designantur,
+qui ex denario et senario multiplicatus
+perficitur. Per denarium decem praecepta legis, per
+senarium operis perfectio designatur, quia sex
+diebus opera sua perfecit Deus <note>(Gen. I)</note>. <hi>Et octoginta
+<pb ed="PL" n="93C"/>
+concubinae.</hi> Concubinae sunt, qui non sunt
+casti, id est qui non vera et sola dilectione Dei
+annuntiant Evangelium; sed propter terrena lucra
+aut pro humana laude. Sed mirum est cur per
+octogenarium numerum hoc tale designatur, cum
+hic numerus perfectissimus in omnibus divinae
+Scripturae locis inveniatur, illi autem imperfecti et
+pravi comprobantur. Ideo puto quod licet imperfecti
+sint, perfectionem tamen in vultu per hypocrisim
+ostendunt et ore, qui, cum sint nequissimi,
+alios tamen per Evangelium generant ad perfectionem,
+de quibus Salvator:  « Attendite a falsis prophetis,
+etc. »  <note>(Matth. VII)</note>. « Ipse quoque Satanas
+transfigurat se in angelum lucis <note>(II Cor. XI)</note>. »  <hi>Et
+<pb ed="PL" n="93D"/>
+adolescentularum non est numerus.</hi> Adolescentulae
+jam in Christo renatae, quae deposita primi hominis
+vetustate in Christo renovatae sunt necdum nubiles
+necdum toro regis aptae; quia necdum ad praedicationem
+de Christo pervenerunt. <hi>Quarum non est
+numerus;</hi> quia non est numerus animarum in
+Christo credentium, sed soli Deo cognitus. Et quamvis
+tot sint reginae, tot concubinae, tot adolescentulae;
+tamen</p>
+<p>
+            <emph> <hi>Una est columba mea, perfecta mea, una est matris
+suae, electa genitrici suae.</hi> </emph>
+          </p>
+<p> <hi>Una est columba mea</hi> speciali simplicitate, <hi>perfecta
+mea</hi> virtutum plenitudine; <hi>una est</hi> filia scilicet
+<pb ed="PL" n="94A"/> <hi>matris suae, electa genitrici suae,</hi> 
+ videlicet Synagogae,
+de qua descendit Christus secundum carnem; et
+ideo mater ejus dicitur. Haec specialis fuit virgo
+Maria inter omnes dignissima, inter omnes unica,
+inter omnes benedicta.</p>
+<p>
+            <emph> <hi>Viderunt eam filiae Sion, et beatissimam praedicaverunt,
+reginae et concubinae laudaverunt eam.</hi> </emph>
+          </p>
+<p> <hi>Filiae Sion,</hi> id est animae sanctae, quae jam per
+fidem et spem sunt in speculatione, <hi>viderunt eam
+et beatissimam praedicaverunt.</hi> Non beatam dixerunt,
+sed beatissimam praedicaverunt, quae Dei Filium
+genuit, quae virgo permansit, humilitate praedita,
+virginitate beata, reverentia laudabilis, obedientia
+spectabilis. Et nota quod superius vocavit adolescentulas
+eas quas modo vocat filias. <hi>Sion reginae,</hi> 
+<pb ed="PL" n="94B"/>
+ut superius dictum est, vocantur doctores Ecclesiae,
+qui suae praedicationis praeconio Virginem laudant,
+beatissimam praedicant, filias Sion ad ejus imitationem
+invitant. <hi>Et concubinae laudaverunt eam.</hi> 
+Concubinae, ut dictum est, dicuntur illi qui intuitu <emph>37</emph> 
+ favoris humani, vel terreni emolumenti Dei
+gloriam praeconantur, nec laudes Virginis Matris
+silent laudantes in hunc modum:</p>
+<p>
+            <emph> <hi>Quae est ista, quae progreditur quasi aurora consurgens?</hi> </emph>
+          </p>
+<p>Quantae dignitatis est, quae cum tanto honore et
+cum tanta gloria progreditur, ut merito suae pulchritudinis
+aurorae comparetur? <hi>Progreditur,</hi> inquam,
+de virtute in virtutem <hi>
+              <note>(Psal. LXXXIII)</note> quasi
+aurora,</hi> quia sicut aurora solem super terram lucentem
+<pb ed="PL" n="94C"/>
+mundo inducit, sic virgo Maria quasi coelestis
+aurora Solem justitiae mundo parit. Aurora
+solem antecedit, sed ipsa tamen a solis virtute procedit;
+sic Virgo veri luminis praevia, id est Solis
+justitiae est praenuntia; sed tamen ab ipso spirituali
+gratia est illuminata. Et vere <hi>quasi aurora consurgens,</hi> 
+id est tota simul surgens; quia tota fuit sancta
+et corpore et spiritu splendens.</p>
+<p>
+            <emph> <hi>Pulchra ut luna, electa ut sol.</hi> </emph>
+          </p>
+<p>Nam sicut luna noctem irradiat, ita haec exemplo
+nos illuminat, Solem justitiae pariendo, tenebras
+nostrae ignorantiae eliminat. Et sicut luna illuminatur
+a sole, sic Virgo illustratur veri solis claritate.
+Et sicut <hi>pulchra</hi> est <hi>ut luna,</hi> imo plus quam luna,
+<pb ed="PL" n="94D"/>
+quia luna aliquando deficit, ista semper proficit;
+luna decrescit, ista semper crescit; luna aliquam
+in se habet maculam, ista nullam, ideo <hi>electa ut
+sol,</hi> qui in se nullum habet defectum luminis. Sicut
+sol omnibus mundanis antefertur, sic ista omnibus
+creaturis praefertur et ipsum verum solem
+imitari nititur vivendo in omni humilitate, mansuetudine,
+justitia et sanctitate. Et sicut sol sui
+cursus solitas non mutat habenas, sic beata Virgo
+propositum, quod semel arripuit, non mutavit.</p>
+<p>
+            <emph> <hi>Terribilis ut castrorum acies ordinata.</hi> </emph>
+          </p>
+<p>Quibus terribilis? Principibus tenebrarum, diabolo
+et angelis ejus. Hos terret et pungit, et pro
+<pb ed="PL" n="95A"/>
+suorum famulorum erectione saepe improbos reprimit
+et retundit malignantium insultus. <hi>Terribilis,</hi> 
+inquam, haereticis, quos tua virtute confundis, et
+perfidis, quorum errores a tuis delectationibus
+avertis. <hi>Ut castrorum acies ordinata,</hi> id est ita fide,
+spe et dilectione munita, ut nullis tentationibus inimici
+valeat penetrari. Nota quod reginae vocaverunt
+eam auroram, lunam et solem, et ordinatam ut
+castrorum aciem, Christus autem vocat hortum
+suum, dicens:</p>
+<p>
+            <emph> <hi>Descendi in hortum meum, ut viderem poma convallis.</hi> </emph>
+          </p>
+<p>Quasi diceret: Quia talis est Virgo jam humanatus
+sum in virginalis uteri thalamo. Hic est
+hortus in quo spirant virtutum aromata, in quo
+<pb ed="PL" n="95B"/>
+redolent patientiae rosaria. Hic est hortus fructibus
+redundans, copiis exuberans, flore virginitatis vernans,
+quem non venti tangit austeritas, ubi mollioris
+aurae gratia indesinenter aspirat, et vernalis
+amoenitas allicit intuentes. Et nota quod, ubi habemus
+in littera nostra <hi>meum,</hi> quidam codices
+habent <hi>nucum,</hi> quod eleganter convenit Virgini gloriosae.
+Nux quippe habet amarum corticem, testam
+duram, nucleum dulcissimum; ita Virgo mater exterius
+habuit carnis infirmitatem et duram testam,
+id est fidei firmam constantiam, et virginitatis
+perseverantiam, et dulcissimum nucleum Christum
+quia mundo parit Christum, ex quo data est nobis
+dulcedo aeternae beatitudinis. Sic ergo Christus descendit
+<pb ed="PL" n="95C"/>
+in Virginem per incarnationis suae humilitatem,
+ut videret, hoc est videre faceret <hi>poma convallis,</hi> 
+id est <emph>38</emph> fructus qui in humilitate condiuntur.
+Dicitur autem Deus aliquid videre, id est aliquid
+videri facere, juxta quod ad Abraham dictum
+est:  « Ego cognovi, »  id est alios cognoscere feci,
+ « quod timeas Deum <note>(Gen. XXII)</note>. » </p>
+<p>
+            <emph> <hi>Et inspicerem si floruisset vinea, et germinassent
+mala punica.</hi> </emph>
+          </p>
+<p>Id est, considerarem quomodo Ecclesia per orbem
+diffusa in virtutibus floret, et illos sollicite inspicerem
+qui jam maturi sunt ad perferenda martyria.
+Haec enim omnia magnam vigilantiam, et sollicitudinem,
+et dilectionem quam habet erga Ecclesiam
+commendant.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="95D"/> <hi>Nescivi, anima mea conturbavit me propter quadrigas
+Aminadab.</hi> </emph>
+          </p>
+<p>Ita Christus venit in carnem et de me assumpsit
+carnem, dicit Virgo, sed antequam veniret in me, <hi>nescivi</hi> 
+ ipsum scilicet venturum in me. Sciebam
+ipsum nasciturum de virgine, sed qua nesciebam.
+Et hoc est quod dicit <hi>nescivi</hi> Filium Dei, scilicet
+de me nasciturum ante angeli adventum; unde et ad
+sermonem ipsius angeli: <hi>Anima,</hi> inquit, <hi>mea conturbavit
+me,</hi> quia cogitabam qualis esset ista salutatio.
+<pb ed="PL" n="96A"/>
+Hoc est quod in Evangelio legitur. « Quae cum audisset
+turbata est in sermone ejus et cogitabat qualis
+esset ista salutatio <note>(Luc. I)</note>. »  Et hoc <hi>propter quadrigas
+Aminadab.</hi> Nota quatuor fuisse per quae
+Christus venit in virginem Mariam, humilitas,
+charitas, misericordia, prudentia. Venit enim in
+summa humilitate Filius Dei ad Virginem, ut tanta
+esset humilitas in Redemptore, quanta fuerat superbia
+in primo peccatore. Tanta enim fuit superbia
+in primo parente, ut se erigeret contra suum
+Creatorem; tanta humilitas in Dei Filio, quod se
+inclinaverit usque ad miseriae carnis nostrae assumptionem <note>(Phil. II)</note>.
+Mulier prima voluit se
+aequare Deo, se humilem Dei ancillam professa
+est gloriosa Virgo. Similiter ex summa charitate
+<pb ed="PL" n="96B"/>
+Filius Dei inclinavit se. Quae enim est major charitas,
+quam Filium Dei venire in mundum ut redimeret
+servum, ut sanaret aegrotum? Similiter
+summa pietas et misericordia incarnavit Filium
+Dei. Quae enim major pietas et misericordia quam
+Deum se exinanire et servi formam accipere <note>(ibid.)</note>,
+quam opificem opus suum eripere de lacu faecis et
+miseriae <note>(Psal XXXIX)</note>. Et summa etiam prudentia
+fuit, quod se Dei sapientia incarnavit, ut homo hominem
+redimeret. Haec quatuor humilitas, charitas,
+misericordia, prudentia, fuerunt quasi quaedam
+quadrigae per quam incarnatus venit ad nos Dei
+Filius. Haec autem quatuor admirata est Virgo in
+sermone angelico, humilitatem, charitatem, misericordiam
+<pb ed="PL" n="96C"/>
+et prudentiam, quae Christus exhibuit
+nobis cum carnem assumpsit in virginali utero.
+Hae autem dicuntur quadrigae Aminadab, id est
+Christi. Aminadab pronepos fuit Judae patriarchae,
+per quem generatio Christi contexitur, qui interpretatur <hi>populi mei spontaneus.</hi> 
+ Et significat Christum
+qui populo suo spontaneus fuit, quia, cum
+esset Deus, se ipsum pro ipso tradidit. Sed quasi
+ad Virginem turbatam in sermone suo respondeat
+angelus, sequitur:</p>
+<p>
+            <emph> <hi>Revertere, revertere, Sunamitis [Sulamitis], revertere,
+revertere, ut intueamur te.</hi> </emph>
+          </p>
+<p> <hi>Revertere</hi> ad te:  « Ne timeas, invenisti enim gratiam
+apud Dominum <note>(Luc. I)</note>. »  <hi>Revertere</hi> ad Scripturas,
+ut de Scripturis quae dico intelligas. « Quia
+<pb ed="PL" n="96D"/>
+ecce concipies in utero, et paries Filium, et vocabis
+nomen ejus Emmanuel <note>(ibid.)</note>. »  Et quae prius fuisti <hi>Sunamitis,</hi> 
+ id est captiva sub onere legis (Sunamitis
+enim <hi>captiva</hi> interpretatur), revertere ad libertatem
+evangelicae dignitatis. Et quae ignoras hujus
+conceptionis speciem, ab hac ignorantia revertere
+ad modi concipiendi cognitionem. « Spiritus »  enim
+ « sanctus superveniet in te et virtus Altissimi
+obumbrabit tibi <note>(ibid.)</note>. »  <hi>Ut intueamur te</hi> <emph>39</emph> non
+solum per scientiam vel gratiam, verum etiam per
+<pb ed="PL" n="97A"/>
+incarnationis praesentiam. Vel possunt esse verba
+sanctorum spirituum assumptionem Virginis desiderantium.
+Quod dicitur <hi>revertere, revertere,</hi> quasi
+dicant: Primo <hi>revertere</hi> a captivitate mundi, quia
+captivitati mundi non debes subjici, per quam captivi
+a captivitate sua sunt soluti. Secundo <hi>revertere</hi> 
+ab onere sive corruptione carnis, quia sicut
+immunis es a corruptione peccati, sic ad immortalitatem
+transire debes absorpta mortalitate per gratiam
+Dei. Tertio <hi>revertere</hi> ad libertatem filiorum
+Dei <note>(Rom. VI)</note>, quia sicut nunquam regnavit peccatum
+in tuo mortali corpore, sic digna es perfrui
+eadem spiritus libertate in carne virginali qua
+fruuntur in spirituali scientia angeli, ab ipsa sui
+creatione sive potius confirmatione. Quarto <hi>revertere
+<pb ed="PL" n="97B"/>
+ut intueamur te,</hi> a dignitate angelorum ad superexcellentiam
+jam beatificatorum spirituum.
+Quia sicut in faciem Filii tui desideramus prospicere,
+sic in specie et pulchritudine tua vultus defigere
+volumus, et luce vultus tui illustrari omnibus
+modis satagimus. Et quasi Christus, haec loquens,
+sermonem dirigeret ad Spiritum sanctum, sequitur:
+</p>
+        </div>
+
+<div type="textpart" n="7">
+          <head>CAPITULUM VII.</head>
+<p>
+            <emph> <hi>Quid videbis in Sunamite, nisi choros castrorum?</hi> </emph>
+          </p>
+<p>Chori castrorum sunt conventus virtutum, quae
+in Virgine ordinantur, quibus Virgo contra vitia
+daemones et haereticos munitur. Et nota quod chori
+sunt canentium, castra vero pugnantium. In Virgine
+<pb ed="PL" n="97C"/>
+ergo fuerunt chori canentium quantum ad
+consonantiam virtutum, castra vero pugnantium
+secundum quod Virgo circumsepta et sanctis disciplinis
+instructa vitiorum et daemonum repellebat
+insultus. Et adhuc ad Virginem Christus sermonem
+dirigens, ait:</p>
+<p>
+            <emph> <hi>Quam pulchri sunt gressus tui, in calceamentis,
+filia principis!</hi> </emph>
+          </p>
+<p>Gressus tui, gloriosa Virgo, sunt nobilitas, virginitas,
+fecunditas; nobilitas generis, integritas carnis
+et mentis, fecunditas prolis. Calceamenta sunt
+affectus, effectus, profectus, excessus; affectus in
+meditationibus, effectus in operationibus, profectus
+in desideriis, excessus in gaudiis. Tu autem es
+principalis filia principis, Dei videlicet qui est
+<pb ed="PL" n="97D"/>
+Princeps principum et Dominus dominantium, quia
+te specialiter per gratiam genuit, specialiter informavit;
+ita tamen Dei filia, quod et ejus Mater
+intacta. Vel per pedes et gressus intelliguntur
+mentales affectus, qui omnino purgati fuerunt et
+decorati in incarnatione Christi. Per calceamenta
+figuratur incarnatio divina.</p>
+<p>Calceamentum enim solet fieri de pelle mortui
+animalis, nec tota pellis cedit in calceamentum
+hominis; sed potius pars pellis. Humana autem
+natura mortificata erat per poenas et culpam.</p>
+<p>Hanc pellem humanae poenae assumpsit Christus
+<pb ed="PL" n="98A"/>
+quantum ad naturae substantiam, sed non totam
+quantum ad naturae circumstantiam, quia ita assumpsit
+poenam, quod non culpam. Sic ergo quasi
+calceamentum applicuit, quando humanam naturam
+assumpsit. Prosequens autem pulchritudinem
+Virginis, ait:</p>
+<p>
+            <emph> <hi>Juncturae femorum [feminum] tuorum, sicut monilia.</hi> </emph>
+          </p>
+<p>Femora solent esse generationis signa. Junctura
+autem femorum nihil aliud intelligitur, quam concordia
+duarum fecunditatum quae fuerunt in Virgine:
+una mentis, altera ventris. Et haec junctura
+fuit sicut monile, id est habuit secum comitem duplicem,
+virginitatem <emph>40</emph> carnis et virginitatem
+mentis. Per monile solet notari castitas. Monile
+<pb ed="PL" n="98B"/>
+enim solet apponi pectori ad ornandum, et in
+castitatis signum; unde dicitur monile, id est monens
+castitatem. Est ergo sensus: <hi>Juncturae femorum
+tuorum sicut monilia,</hi> id est sicut tu praedita es
+duplici fecunditate, ita duplici virginitate.</p>
+<p>
+            <emph> <hi>Quae fabricata sunt manu artificis.</hi> </emph>
+          </p>
+<p>Id est, Dei omnipotentis cujus largitate omnis
+virtus collata est Virgini, vel <hi>manu artificis,</hi> id est
+Filio Dei. Ipse enim est manus Dei Patris, per
+quem fecit et saecula <note>(Hebr. I)</note>.</p>
+<p>
+            <emph> <hi>Umbilicus tuus crater tornatilis, nunquam indigens
+poculis.</hi> </emph>
+          </p>
+<p>Sicut in viro vis concupiscendi sedem habet in
+lumbis, sic in femina vis concupiscendi in umbilico. <hi>Umbilicus</hi> 
+ etiam est in medio ventris. Per
+<pb ed="PL" n="98C"/>
+umbilicum igitur Virginis, intelligitur vis intelligendi,
+qua Deum dilexit scilicet charitas. Haec
+in Virgine fuit quasi crater; quia, ea mediante,
+Virgo mundo laetitiae vinum propinavit, de quo dicitur:
+ « Calix meus inebrians quam praeclarus est <note>(Psal. XXII)</note>.
+»  Et alibi:  « Vinum laetificat cor hominis <note>(Psal. CIII)</note>.
+»  Et bene <hi>crater tornatilis</hi> dicitur,
+quia torno facilius operamur. Et ipsa Virgo, sine
+omni difficultate, sine omni illecebra, sine omni
+carnis angustia, concepit et peperit. <hi>Nunquam indigens
+poculis.</hi> Minus dicit et plus significat, id est,
+plenus poculis, quia in mundo propinant vinum
+dilectionis, vinum salutis, vinum laetitiae, poculum
+vitae. Nec mirum si umbilicus tuus talis est, quia,</p>
+<p>
+            <emph>
+              <pb ed="PL" n="98D"/> <hi>Venter tuus sicut acervus tritici, vallatus liliis.</hi> </emph>
+          </p>
+<p>Eleganter venter Virginis comparatur acervo
+tritici, quia de ipso processit granum frumenti,
+quod cadens in terram et mortuum, multiplicem
+fructum attulit <note>(Joan. XII)</note>; ex quo processit in Ecclesia
+Dei multiplicata seges fidelium et credentium. <hi>Venter,</hi> 
+ inquam, <hi>vallatus liliis,</hi> quia etsi
+plenus fecunditate, decoratus tamen virginitate.</p>
+<p>
+            <emph> <hi>Duo ubera tua, sicut duo hinnuli capreae gemelli.</hi> </emph>
+          </p>
+<p> <hi>Duo ubera</hi> Virginis possunt intelligi caro et
+anima ipsius, quia caro ab omni concupiscentia
+mundata et virginitate decorata; et anima virtutum
+<pb ed="PL" n="99A"/>
+deliciis referta in quibus (quia Christus delectatus
+est) fuerunt ei quasi ubera a quibus contraxit
+specialiter et jucunditatis et dilectionis pabula.
+Illa fuerunt quasi <hi>hinnuli capreae.</hi> Caprea
+Christus est, quia sicut animal illud perspicuitate
+intuitus insignitur et in altis commoratur, sic Dei
+Filius in coelestibus habitat, et omnia sua sapientia
+penetrat. Hujus duo hinnuli sunt corpus et anima
+Christi; quia sicut hinnuli a caprea procedunt nec
+ab ea recedunt, imo etiam comitantur ejusque
+uberibus lactantur, sic caro Christi ab ipso Christo
+formata animaque creata ipsum sequuntur euntem
+in coelum, et ab uberibus divinitatis ejus delectabiliter
+pascuntur. Praeter haec omnia</p>
+<p>
+            <emph> <hi>Collum tuum sicut turris eburnea.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="99B"/>Id est, doctrina tua qua instruxisti evangelistas,
+fuit firma et in nullo vacillans, in nullo dubitans,
+simpliciter docens, nihil falsitatis admiscens, et
+in omni sanctitate et sanctimonia docens. Ebur
+enim castitatem et munditiam in Scripturis significat.
+Similiter</p>
+<p>
+            <emph> <emph>41</emph> <hi>Oculi tui sicut piscinae in Hesebon, quae sunt
+in porta filiae multitudinis.</hi> </emph>
+          </p>
+<p>Oculi Virginis dicuntur vita contemplativa, et vita
+activa, in quarum altera scilicet activa, videt quid
+agendum; in altera videlicet contemplativa, quid
+diligendum. Istae comparantur piscinis; quia et
+Virginem spirituali refectione satiant, et a macula
+peccati liberant. Hae sunt <hi>in Hesebon,</hi> id est <hi>in cingulo
+moeroris:</hi> haec enim est interpretatio hujus
+<pb ed="PL" n="99C"/>
+nominis. Virgo enim quantum ad activam vitam
+vallatur cingulo moeroris, pro diuturnitate laboris
+et miseriae, et quantum ad contemplativam pro dilatione
+patriae. <hi>Quae piscinae sunt in porta filiae multitudinis.</hi> 
+Sancta Ecclesia recte dicitur multitudinis
+filia, quia numerositatem gentium quotidie
+colligit. Haec porta est fides vel lavacrum baptismi,
+per quod patet aditus in Ecclesiam Dei. In porta
+ergo filiae multitudinis sunt istae piscinae; quia per
+fidem Ecclesiae comparantur praedictae vitae. A
+simili:</p>
+<p>
+            <emph> <hi>Nasus tuus sicut turris Libani, quae respicit
+contra Damascum.</hi> </emph>
+          </p>
+<p>Per nasum figuratur Virginis discretio, qua
+<pb ed="PL" n="99D"/>
+discernebat fetorem vitiorum ab odore virtutum.
+Hinc comparatur turri Libani, quia tanquam
+turris defendebat ab incursibus malignantium.
+Et bene turri Libani similis dicitur. Libanus enim <hi>candidatio</hi> 
+ interpretatur, quia eam candore virginitatis
+venustabat et contra vitia defendebat. Haec
+contra Damascum respicere dicitur. Damascus enim <hi>sanguinis potus</hi> 
+ vel <hi>sanguinis oculus</hi> interpretatur,
+ideo significat voluptates et illecebras carnis, per
+<pb ed="PL" n="100A"/>
+quod insinuatur quod discretio Virginis contraria
+erat voluptatibus et illecebris.</p>
+<p>
+            <emph> <hi>Caput tuum ut Carmelus, et comae capitis tui sicut
+purpura regis juncta canalibus.</hi> </emph>
+          </p>
+<p>Carmelus qui et Chermel dicitur mons est, et
+interpretatur <hi>cognitio circumcisionis</hi> et significat
+Christum qui vera circumcisione fideles suos ab
+omnibus vitiis circumcidere novit. Et est caput
+Virginis, cujus comae sunt omnes fideles. Quae <hi>comae</hi> 
+ tinctae sunt <hi>sicut purpura regis,</hi> quia sanguine
+veri regis decorantur. <hi>Juncta canalibus.</hi> Per purpuram
+Christi passio, per canales corda nostra
+significantur. Quia, sicut per canales aqua decurrere
+solet, ita per corda nostra compunctio ex recordatione
+passionis Christi. Jungitur itaque purpura
+<pb ed="PL" n="100B"/>
+regis, id est passio Christi canalibus, id est
+humilibus cordibus nostris, quando ipsis intimis
+cordibus nostris vera charitate Christo passo compatimur,
+quia, si compatimur, et conregnabimus <note>(II Tim. II)</note>.
+Et ideo:</p>
+<p>
+            <emph> <hi>Quam pulchra es et quam decora, charissima, in
+deliciis!</hi> </emph>
+          </p>
+<p> <hi>Quam pulchra es</hi> exterius per activam vitam, <hi>et
+quam decora</hi> interius per contemplativam! <hi>charissima</hi> 
+in deliciis, id est in dilectione Dei et proximi;
+quia</p>
+<p>
+            <emph> <hi>Statura tua assimilata est palmae, et ubera tua
+botris.</hi> </emph>
+          </p>
+<p>Palma horridam quamdam radicem habet, asperum
+corticem, roboris firmitatem, stipitis proceritatem,
+<pb ed="PL" n="100C"/>
+pulchra in culmine, delectabilis in flore,
+dulcis in fructificatione. Solet etiam deferri in signum
+victoriae. Statura ergo Virginis gloriosae, <emph>42</emph> 
+id est processio vitae ejus assimilatur palmae. Ipsa
+enim processit de radice horrida, id est de peccatrice
+Synagoga tanquam de spina rosa. Asperum
+habuit corticem, quia quantum ad saecularem honorem
+fuit firma, quantum ad divitias temporales,
+paupercula; sed firmitatem habuit roboris per constantiam
+mentis. Erecta fuit in stipite, quia ad coelum
+suspensa animi intentione.</p>
+<p>Pulchra in culmine, in virginitatis et humilitatis
+celsitudine, delectabilis in flore; quia sine concupiscentia
+concepit florem campi, et lilium convallium.
+<pb ed="PL" n="100D"/>
+Dulcis in fructificatione, quia sine poena
+peperit mundi Redemptorem. Haec nobis proponitur
+in signum victoriae et exemplum, ut, sicut ipsa vicit
+mundum, peccatum, diabolum, ita et nos vincamus
+juxta posse nostrum. <hi>Et ubera tua botris,</hi> quia, ut
+superius diximus, ubera Mariae dicuntur virginitas
+et humilitas, in quibus delectatus est Christus:
+quae nobis proposita sunt ad informandum et instruendum
+ut sequamur vestigia ejus. Et comparantur
+<pb ed="PL" n="101A"/>
+botris: quia botrus in flore parit odorem,
+in fructu dulcedinem. Calefacit etiam et reficit: sic
+virginitas et humilitas Virginis fragrant odore bonae
+opinionis, fructum dulcedinis propinant, calefaciunt
+in amorem, et reficiunt ad spiritualem satietatem.
+Et sicut descendi in te palmam, ita ascendam
+in palmam, id est crucem. Loquitur ergo ad sponsam
+de passione sua, et revelat ei consilium suum
+quod ab aeternis temporibus erat apud Patrem dispositum,
+quod Virgini celare noluit. Et hoc est
+quod ait: <hi>Dixi,</hi> id est aeternaliter et incommutabiliter
+statui. <hi>Ascendam in palmam,</hi> id est in crucem.
+Palmam dicit, quia signum triumphale est contra
+omnem potestatem inimici. <hi>Et apprehendam fructum
+ejus.</hi> Fructus palmae illius totus mundus dignoscitur
+<pb ed="PL" n="101B"/>
+esse per crucem redemptus: unde idem Salvator
+ait:  « Si exaltatus fuero a terra, omnia traham ad
+me ipsum <note>(Joan. XII)</note>. »  Et hoc est quod dicitur:</p>
+<p>
+            <emph> <hi>Dixi, ascendam in palmam, et apprehendum fructus
+ejus.</hi> </emph>
+          </p>
+<p>Unde et sequitur:</p>
+<p>
+            <emph> <hi>Et erunt ubera tua, sicut botri vineae.</hi> </emph>
+          </p>
+<p>Postquam Christus passus est, et per resurrectionem
+et ascensionem et sancti Spiritus missionem
+dilatata est fama nominis Christi: ubera Virginis,
+id est humilitas et virginitas emiserunt odorem
+bonae opinionis; Virginis imitatores exemplo reficiendo,
+et ad amorem ejus inflammando. Vel duo
+ubera dicuntur duo brachia charitatis, quibus Christum
+dilexit Virgo, quae in passione fuerunt quasi
+<pb ed="PL" n="101C"/>
+botri; quia dilectio Virginis in passione Filii magis
+flagravit per apparitionem, et eam sobrie inebriavit
+per dolorem. Et tunc:</p>
+<p>
+            <emph> <hi>Et odor oris tui sicut odor malorum.</hi> </emph>
+          </p>
+<p>Id est, fama et opinio operum tuorum erunt <hi>sicut
+odor malorum:</hi> quia veniet ad maturitatem, et
+aliis exhibebunt suavissimum odorem.</p>
+<p>
+            <emph> <hi>Guttur tuum sicut vinum optimum.</hi> </emph>
+          </p>
+<p>Id est, meditatio tua in Scripturis per quam formatur
+verbum sanctae institutionis, et spiritualis
+cibus sacrae Scripturae trajicitur in stomachum
+mentis; est <hi>sicut vinum optimum,</hi> id est comparatur
+vino optimo; quia et sobrie inebriat et a curis temporalium
+liberat. Cum haec diceret Christus, quasi
+<pb ed="PL" n="101D"/>
+verba interrumperet, sequitur:</p>
+<p>
+            <emph> <emph>43</emph> <hi>Dignum dilecto meo ad potandum, labiisque
+et dentibus illius ad ruminandum.</hi> </emph>
+          </p>
+<p>Quia meditatio mea in Scripturis ita placet Deo <hi>dilecto meo,</hi> 
+ sicut alicui placet poculum odore et
+sapore, <hi>labiisque et dentibus illius ad ruminandum.</hi> 
+Per labia doctores, et per dentes praedicatores intelliguntur,
+qui in sacra Scriptura suam habent
+meditationem. Nec absurdum est, quia cum vinum
+potetur et non ruminetur quod magis ad cibum
+quam ad potum pertinet. Nam sancti doctores spirituale
+<pb ed="PL" n="102A"/>
+vinum ruminant, quando spiritualia praecepta
+diligenter inquirunt, et crebra meditatione
+investigant atque invicem conferunt. Sic ergo vinum
+optimum propino dilecto meo. Et hoc est quod
+sequitur:</p>
+<p>
+            <emph> <hi>Ego dilecto meo, et ad me conversio ejus.</hi> </emph>
+          </p>
+<p> <hi>Ego dilecto meo</hi> propino sanctae meditationis poculum, <hi>et ad me conversio ejus</hi> 
+ per adjutorium; quia
+sine eo nihil facere possum. Et quia meditatio mea
+in sacra Scriptura nullum habet vigorem sine inspiratione
+tua, ideo,</p>
+<p>
+            <emph> <hi>Veni, dilecte mi, egrediamur in agrum.</hi> </emph>
+          </p>
+<p> <hi>Veni</hi> ad me per sacrae Scripturae revelationem,
+et sic <hi>egrediamur in agrum,</hi> id est in sacrae Scripturae
+scrutinium. Et nota quod eleganter sacra
+<pb ed="PL" n="102B"/>
+Scriptura ager dicitur, quia sicut in agro pullulat
+florum diversitas, herbarum varietas; sic in sacra
+Scriptura sententiarum pluralitas. Sententia illa
+quae ad castitatem monet, lilii tenet imaginem; quae
+ad martyrii patientiam, rosae gerit similitudinem;
+quae ad poenitentiam, violae repraesentat speciem.</p>
+<p>
+            <emph> <hi>Commoremur in villis.</hi> </emph>
+          </p>
+<p> <hi>Commoremur in villis,</hi> id est in obscuris libris
+diligens adhibendo studium, ut ex fumo eliciamus
+lucem, ex nocte solem, ex obscuro splendorem.
+Eleganter autem villae obscuros libros sacrae Scripturae
+significant; quia, sicut in villis non est frequens
+strepitus hominum, nec tantus tumultus civium,
+quantus in urbibus et civitatibus; sic in
+obscuris sacrae Scripturae locis non tanta perstrepit
+<pb ed="PL" n="102C"/>
+garrulitas hominum quam in apertis locis. Obscura
+enim sacrae Scripturae loca longe sunt relegata a
+vulgari intellectu, et sic:</p>
+<p>
+            <emph> <hi>Mane surgamus ad vineas, videamus si floruit vinea,
+si flores fructus parturiunt, si floruerunt mala punica.</hi> </emph>
+          </p>
+<p> <hi>Mane surgamus ad vineas,</hi> id est ad spiritum a
+littera surgentes, ab historia ad mysticum sensum,
+accedamus ad sacras Scripturas; in quibus virent
+frondes historiae, redolet flos allegoriae, satiat
+fructus tropologiae. Et hoc <hi>mane,</hi> id est per diluculum
+spiritualis intelligentiae. Et sic <hi>videamus,</hi> id
+est experiamur, hoc est me experiri facias, <hi>si floruit
+vinea,</hi> id est sacra Scriptura in me per allegoricum
+sensum. <hi>Si flores fructus parturiunt,</hi> per moralem
+<pb ed="PL" n="102D"/>
+intellectum; quia, sicut post florem sequitur
+fructus, sic moralis intellectus post allegoricam
+interpretationem ad nostri informationem. <hi>Si floruerunt
+mala punica.</hi> Malum punicum exterius habet
+corticem, interius continet granorum plenitudinem.
+Haec est sacra Scriptura, quae exterius repraesentat
+corticem litterae, interius continet fecunditatem <emph>44</emph> 
+ spiritualis intelligentiae. Malum ergo
+punicum in mente floret, quando hominem spe
+aeternae beatitudinis sacra Scriptura ad patientiam
+ monet. Robur enim et rubeum quod exterius
+<pb ed="PL" n="103A"/>
+malum punicum demonstrat, tolerantiam passionum
+designat.</p>
+<p>
+            <emph> <hi>Ibi dabo tibi ubera mea.</hi> </emph>
+          </p>
+<p>Id est, in ipsa meditatione Scripturae manifestabo
+duplicem charitatem, qua te diligo secundum
+quod Deus es, et secundum quod homo. Ex frequenti
+enim sacrae Scripturae meditatione inardescit
+charitas; ibi enim invenitur quod nobis contulit
+Christus secundum quod Deus et secundum
+quod homo.</p>
+<p>
+            <emph> <hi>Mandragorae dederunt odorem suum in portis
+nostris.</hi> </emph>
+          </p>
+<p>Quid per mandragoras, herbam scilicet medicinalem
+et odoriferam, nisi perfectio virtutum gloriosae
+Virginis intelligitur? Quae dum exempla bonorum
+<pb ed="PL" n="103B"/>
+operum circumquaque per bonam famam
+tribuit, quasi odorem quo aegroti sanantur, aspergit.
+Et hoc <hi>in portis,</hi> id est in virtutibus, quae sunt
+portae ad vitam. Nec solum <hi>mandragorae dederunt
+odorem suum,</hi> sed et</p>
+<p>
+            <emph> <hi>Omnia poma nova et vetera, dilecte mi, servavi
+tibi.</hi> </emph>
+          </p>
+<p>Hoc est, praecepta vel sententias vel promissa
+Novi et Veteris Testamenti <hi>servavi tibi,</hi> id est ad
+nomen tuum et in te per te implenda esse intellexi.
+Scio enim omnia quae in Veteri Testamento
+annuntiata sunt, non nisi tua auctoritate posse
+impleri. Per poma autem sacrarum Scripturarum
+sensus intelliguntur, qui dum a sanctis Patribus ad
+nos perveniunt et creduntur, quasi quemdam odorem
+<pb ed="PL" n="103C"/>
+per intellectum pariunt et mentem spiritualiter
+ reficiunt. Ergo, o Christe, tu qui modo es in
+sinu Patris, assume formam hominis.</p>
+</div>
+
+<div type="textpart" n="8">
+          <head>CAPITULUM VIII.</head>
+<p>
+            <emph> <hi>Quis mihi det te fratrem meum sugentem ubera
+matris meae, ut inveniam te foris?</hi> </emph>
+          </p>
+<p>Sed <hi>quis mihi det te fratrem meum,</hi> id est, quis
+afficere poterit, ut particeps meae naturae existens
+frater appelleris; <hi>te,</hi> inquam, <hi>sugentem ubera matris
+meae,</hi> hoc est assumentem omnia, quae humanae
+naturae sunt absque peccato nisi Deus Pater? Mater
+Virginis Synanoga dicitur, de qua descendit et
+Christus. Sugere ergo ubera Matris virginis est sugere
+ubera Synagogae. Introducitur autem hic virgo
+<pb ed="PL" n="103D"/>
+Maria loquens secundum statum, in quo erat quando
+respondens angelo, ait:  « Ecce ancilla Domini, fiat
+mihi secundum verbum tuum <note>(Luc. I)</note>. »  Et quis
+etiam det <hi>ut inveniam te solum foris,</hi> id est ut agnoscam
+in humana natura incarnatum de mea substantia?
+Quasi enim Deus intus erat cum in sinu
+Patris latebat; sed foris inventus est, cum se
+mundo visibilem praebuit.</p>
+<p>
+            <emph> <hi>Et deosculer te, et jam me nemo despiciat.</hi> </emph>
+          </p>
+<p> <hi>Deosculer te,</hi> id est multum delecter in te et tu
+delecteris in me: <hi>et nemo jam me despiciat,</hi> sicut
+prius, <emph>45</emph> antequam venires in me. Quia ante Filii
+<pb ed="PL" n="104A"/>
+Incarnationem nullius momenti esse videbatur; sed
+post conceptionem et partum in magno honore est
+habita; non solum ab hominibus sed etiam ab angelis;
+quia inter mulieres benedicta, imo super
+choros angelorum exaltata. Et cum in carne veneris.</p>
+<p>
+            <emph> <hi>Apprehendam te, et ducam in domum matris meae.</hi> </emph>
+          </p>
+<p> <hi>Apprehendam te,</hi> id est summa dilectione amplectar, <hi>et ducam in domum matris meae.</hi> 
+ Mater Virginis
+Synagoga est; cujus Synagogae domus et cubiculum
+vetus est lex in qua habitat. In hanc ergo
+domum sive cubiculum introducit eum Virgo Maria:
+quando omnia quae de eo in Veteri Testamento
+scripta sunt diligenter considerat et intelligit veraciter
+in Christo completa. Et hoc est quod sequitur:</p>
+<p>
+            <emph>
+              <pb ed="PL" n="104B"/> <hi>Ibi me docebis et dabo tibi poculum ex vino conditum,
+et mustum malorum granatorum meorum.</hi> </emph>
+          </p>
+<p> <hi>Ibi,</hi> id est in Veteri Testamento <hi>docebis me,</hi> id
+est aperies mihi sensum ut intelligam omnia quae
+in lege, prophetis et psalmis scripta sunt de te. <hi>Et
+dabo tibi poculum ex vino conditum.</hi> Poculum vino
+conditum dedit virgo Maria Christo, quando Novum
+Testamentum consonare Veteri intellexit in ipso.
+Et quasi vino poculum condivit; quia dulcedinem
+Evangelii testimoniis legis quae aspera est, ut robustius
+teneatur, tingendam esse cognovit. Et praeterea
+dabo tibi <hi>mustum malorum granatorum meorum,</hi> 
+id est praedicto modo ad te referam spiritualem
+intelligentiam in me ferventem per crebram meditationem.
+<pb ed="PL" n="104C"/>
+Et bene mysticum sensum; mustum vocat
+quod adeo ferventissimum est, ut omnem sordem
+nimio fervore a se excoquat. Quia spiritualis intelligentia
+legis Mosaicae a se litteralem sensum quasi
+faecem eliminat. Et ideo quia ejus gratiam et ineffabilem
+dulcedinem sentio, jam terrena omnia postpono,
+ipsam etiam vitam carnis pro ejus amore
+contemno, et ad ejus beatitudinem videndam totis
+desideriis anhelo. Virgo enim menti suae ea quae
+videbat supposuit, et ea quae non videbat omni
+conatu et universis cogitationibus appetiit, quae
+tanto desiderio coelestia sectabatur, ut omnia visibilia
+pro nihilo reputaret mentem suam coelestibus
+desideriis occupans.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="104D"/> <hi>Laeva ejus sub capite meo, et dextera illius amplexabitur
+me.</hi> </emph>
+          </p>
+<p>Ista ergo laevam sub capite habebat, quia mente
+erecta ad beatitudinem vitam praesentem sub se
+portabat. Et dextera Christi eam amplexabatur,
+quia ex omni parte coelestis eam dilectio tuebatur.
+Et quia Virgo in contemplatione erat dum veniret,
+evangelistas Christus admonet ne Virginem a somno
+contemplationis excitantes ab ea quaerant quae
+gessit Christus in carne, nisi quando ipsa illis voluerit
+revelare. Fuit enim tempus quando Virgo
+contemplationi vacavit, fuit tempus quando multa
+<pb ed="PL" n="105A"/>
+de gestis Christi apostolis revelavit. Et hoc est quod
+dicitur:</p>
+<p>
+            <emph> <emph>46</emph> <hi>Adjuro vos, filiae Jerusalem, ne suscitetis, neque
+evigilare faciatis dilectam, donec ipsa velit.</hi> </emph>
+          </p>
+<p>Et quia tanti meriti fuit Virgo, eam assumptam
+in coelum laudant cum admiratione exercitus coelestium
+spirituum in hunc modum:</p>
+<p>
+            <emph> <hi>Quae est ista quae ascendit de deserto, deliciis affluens,
+innixa super dilectum suum?</hi> </emph>
+          </p>
+<p>Descendit Virgo in desertum, ascendit per desertum,
+ascendit super desertum, <hi>ascendit de deserto.</hi> 
+Descendit in desertum, per nativitatem; ascendit
+per desertum, progrediendo de virtute in virtutem <note>(Psal. LXXXIII)</note>;
+ascendit super desertum, omnem
+mundanorum contemnens sublimitatem; ascendit
+<pb ed="PL" n="105B"/>
+de deserto, in aeternam beatitudinem. Et hoc est
+quod hic dicitur: <hi>Quae est ista,</hi> id est quanti meriti,
+quantae dignitatis, <hi>quae ascendit de deserto,</hi> id est
+de mundo in coelum; <hi>deliciis affluens,</hi> id est multis
+virtutibus insignita? <hi>Innixa super dilectum suum,</hi> 
+quia Christo per dilectionem adhaerens et in solius
+Christi auxilio confidens de largitate ab exsilio
+ad patriam transfertur. Unde vero accipit illa ut ab
+infimis ad superiora, a deserto ad regnum ascendere
+possit, manifestat dilectus cum subdit:</p>
+<p>
+            <emph> <hi>Sub arbore malo suscitavi te.</hi> </emph>
+          </p>
+<p>Arborem enim non malam, sed malum vocat
+Christus crucem suam, propter aeternae beatitudinis
+fructum, quem per crucem Virgo mater accepit, et
+<pb ed="PL" n="105C"/>
+cum ipsa caeterae fideles animae, sed illa plenius.
+At propter bonum odorem crucis Christi in omnes
+gentes, et quia illa gloriosa malum sustinuit,
+de qua superius dictum est: <hi>Sicut malus inter ligna
+silvarum; sic dilectus meus inter filios.</hi> </p>
+<p>
+            <emph> <hi>Ibi corrupta est mater tua:</hi> </emph>
+          </p>
+<p>Scilicet sub ipsa cruce per incredulitatem corrupta
+est Synagoga, de qua secundum carnem descendit
+Virgo Maria. Unde et sequitur:</p>
+<p>
+            <emph> <hi>Ibi violata est genitrix tua.</hi> </emph>
+          </p>
+<p> <hi>Genitrix tua,</hi> id est eadem Synagoga <hi>ibi violata
+est</hi> a diabolo. Vel sic: <hi>Sub arbore malo suscitavi
+te,</hi> id est sub me qui dicor arbor malus praedictis
+rationibus, <hi>suscitavi te,</hi> id est ad virtutum plenitudinem
+exaltavi, per hoc quod in te et ex te incarnatus
+<pb ed="PL" n="105D"/>
+sum, exaltata es super choros angelorum. <hi>Ibi corrupta est mater tua,</hi> 
+ id est in me Synagoga
+peccavit. Et hoc est quod sequitur: <hi>ibi violata est.</hi> 
+Et quia exaltavi te, ideo:</p>
+<p>
+            <emph> <hi>Pone me ut signaculum super cor tuum, ut signaculum
+super brachium tuum.</hi> </emph>
+          </p>
+<p>Signaculum dicitur cujus sigillum vel forma vel
+imago solet cerae imprimi ut cera recipiat formam
+sigilli, ut secreta celentur ignotis, aperiantur notis.
+Sic Virgo Maria Christum cor suum posuit ut
+<pb ed="PL" n="106A"/>
+signaculum; quia ipsi per imitationem conformata <emph>47</emph> 
+ est ejusque gratia consignata. Unde legitur:
+ « Signatum est super nos lumen vultus tui, Domine,
+dedisti laetitiam in corde meo <note>(Psal. IV)</note>. »  Hoc autem
+fuit incognitum diabolo: et cognitum angelo. <hi>Et pone me ut signaculum super brachium tuum,</hi> 
+ id
+est in omnibus operibus tuis memor eris mei. Super
+cor Virginis et super brachium dilectus, ut signaculum
+ponitur, quia in cogitationibus et in actionibus
+Virgo Maria filium imitabatur. Per cor enim
+cogitatio, et per brachium operatio significatur. Et
+ideo hoc facis:</p>
+<p>
+            <emph> <hi>Quia fortis est ut mors, dilectio.</hi> </emph>
+          </p>
+<p>Quia sicut mors separat animam a corpore, et
+jam nihil concupiscere in praesente vita homini licet,
+<pb ed="PL" n="106B"/>
+ita dilectio, qua Virgo Christum dilexit, totam
+Virginem huic mundo mortificavit, et insensibilem
+reddidit, soli Christo viventem, et mundo mortuam.
+Et vere dilectio illa fortis est in Virgine, quia</p>
+<p>
+            <emph> <hi>Dura sicut infernus, aemulatio.</hi> </emph>
+          </p>
+<p>Id est, dilectionis exsecutio et effectus, est dura
+sicut infernus. Quia quemadmodum infernus eos,
+quos semel recipit nunquam dimittit; ita, postquam
+charitas in Virgine venit, nunquam eam dimisit.
+Nec mirum, inquit, si dilectio tua tantae sit fortitudinis,
+quia</p>
+<p>
+            <emph> <hi>Lampades ejus, lampades ignis atque flammarum.</hi> </emph>
+          </p>
+<p> <hi>Lampades,</hi> id est ardores et compunctiones dilectionis
+illius sunt <hi>lampades ignis et flammarum,</hi> 
+<pb ed="PL" n="106C"/>
+quia lucem boni exempli aliis effundunt. Lampades
+ergo dilectionis praecordia sunt Virginis, in quibus
+velut in vasis dilectio habitabat. Ergo <hi>lampades</hi> 
+erant <hi>ignis,</hi> quia intus ardebat per amorem; <hi>et lampades
+flammarum,</hi> quia exterius lucebat per operationem.
+Lampades, inquam, sunt sicut flammatus
+ignis, quod potest per hoc probari, quoniam</p>
+<p>
+            <emph> <hi>Aquae multae non potuerunt [poterunt] exstinguere
+charitatem, nec flumina obruent illam.</hi> </emph>
+          </p>
+<p> <hi>Multae aquae,</hi> id est minae persecutorum vel blandimenta
+saeculi vel tribulationes, quae per aquas significantur, <hi>non potuerunt exstinguere charitatem,</hi> 
+ quae
+est inter me et te. <hi>Nec flumina,</hi> id est impetuosae
+persecutiones obruent illam dilectionem. Quamvis
+enim persecutores corpus occidant, animam tamen
+<pb ed="PL" n="106D"/>
+non possunt occidere <note>(Matth. X)</note>. Tantae ergo dignitatis,
+ut dicum est, existit dilectio tua, etsi non
+tantam debet unusquisque habere, quod</p>
+<p>
+            <emph> <hi>Si dederit homo omnem substantiam domus suae
+pro dilectione, quasi nihil despiciet eam [eum</hi> ]:</emph>
+          </p>
+<p>Quia omnis substantia hujus mundi vilis est, et
+quasi arena exigua in comparatione dilectionis. Et
+hinc est quod electi non solum substantiam suam,
+verum etiam se ipsos ad mortem pro dilectione
+Christi tradiderunt. Hucusque locutus est Christus
+<pb ed="PL" n="107A"/>
+de Virgine secundum statum post incarnationem,
+nunc loquitur de eadem secundum statum quem
+habuit ante tempus incarnationis. Et introducitur
+loquens ad angelos de mittendo nuntio ad Virginem,
+et de incarnatione celebranda in Virgine. Ait
+ergo:</p>
+<p>
+            <emph> <emph>48</emph> <hi>Soror nostra parvula [parva] est, et ubera non
+habet.</hi> </emph>
+          </p>
+<p>Virgo Maria parvula est humilitate, parvula aetate
+secundum aliquos, qui dicunt eam fuisse tredecim
+ annorum, quando Dei Filius ad eam misit
+angelum; parvula etiam terrenae possessionis modicitate, <hi>parvula</hi> 
+ opinione. <hi>Et ubera non habet,</hi> id est
+non est fecunda per conceptionem. Vel adhuc non
+habet tanta ubera quanta est habitura videlicet
+<pb ed="PL" n="107B"/>
+charitatis, hoc est adhuc non habet tantam dilectionis
+plenitudinem quantam habitura est post
+incarnationem ad diligendum me Deum et hominem.</p>
+<p>
+            <emph> <hi>Quid faciemus sorori nostrae, in die quando alloquenda
+est?</hi> </emph>
+          </p>
+<p>Ista interrogatio non est ignorantis, sed dispensatoria.
+Novit enim quid facturus sit Deus. <hi>Quid,</hi> 
+ait angelus, <hi>faciemus sorori nostrae?</hi> id est, Virgini
+Mariae, quae soror dicitur Christi, ratione humanae
+naturae, secundum quam Virgo quodammodo erat
+futura soror Christi, quia in humana natura ei conveniens;
+erat etiam soror angelorum, quantum ad
+spiritualis gratiae participium, in qua Christus futurus
+<pb ed="PL" n="107C"/>
+erat similis Mariae et angelicae naturae; <hi>in die
+quando alloquenda est,</hi> id est quo tempore Gabriel
+archangelus eam est allocuturus.</p>
+<p> <hi>Si murus est, aedificemus super eam propugnacula
+argentea.</hi> </p>
+<p>Id est, si firmum propositum habet virginitatem
+servandi, quam Deo vovit: (quod quidem habet) <hi>aedificemus super eam propugnacula argentea,</hi> 
+ id est
+instruamus eam in scientiis divini eloquii, ut credat
+de se nasci Filium Dei juxta auctoritates
+divini verbi: si observaverit virginitatem carnis et
+animi.</p>
+<p>
+            <emph> <hi>Si ostium est, compingamus illud tabulis cedrinis.</hi> </emph>
+          </p>
+<p> <hi>Si ostium est,</hi> id est si mihi per fidem et obedientiam
+et humilitatem praebuerit aditum ad se ut
+<pb ed="PL" n="107D"/>
+incarner de ipsa; <hi>compingamus illud tabulis cedrinis,</hi> 
+id est instruamus eam in sacris Scripturis, ut
+intelligat de se esse dicta, quae a prophetis de Virgine
+sunt praedicta. Et quasi ad hoc respondeat,
+sequitur:</p>
+<p>
+            <emph> <hi>Ego murus, et ubera mea sicut turris, ex quo facta
+sum coram eo quasi pacem reperiens.</hi> </emph>
+          </p>
+<p> <hi>Ego</hi> sum <hi>murus,</hi> id est firmum habeo propositum
+virginitatis, hoc est, quod in Evangelio legitur:
+ « Quomodo fiet istud, quoniam virum non cognosco <note>(Luc. I)</note>?
+»  id est propositum non cognoscendi habeo.
+<pb ed="PL" n="108A"/> <hi>Et ubera mea sicut turris,</hi> 
+ id est humilitas et
+virginitas mea immobiliter me custodiunt, et in me
+immobiles sunt. <hi>Ex quo facta sum coram illo quasi
+pacem reperiens,</hi> id est ex quo in me humilitatem et
+virginitatem habui, in quibus maxime Christo et
+angelis placui, quia similia similibus gaudent. Et
+nota quod eleganter ait <hi>quasi pacem reperiens,</hi> ad
+designandum quod in mundo non est vera pax,
+sed quasi pax et umbra pacis. Unde Christus discipulis
+ait:  « Pacem meam do vobis <note>(Joan. XIV)</note>, » 
+id est, pro futuro, sed modo relinquo vobis pacem,
+id est pacis reliquias. Nec mirum si ita me munit
+Christus; quia Ecclesiam suam ab initio munivit
+Christus, et prius in Abel justo. Et hoc est quod
+sequitur:</p>
+<p>
+            <emph>
+              <pb ed="PL" n="108B"/> <emph>49</emph> <hi>Vinea fuit pacifico, in ea quae habet populos,
+tradidit eam custodibus.</hi> </emph>
+          </p>
+<p> <hi>Vinea fuit pacifico,</hi> id est Ecclesia conjuncta est
+Christo, quam Christus tanquam vinitor pacificus
+excoluit redimendo a peccatis, informando virtutibus,
+delectando in ejus fructibus, id est bonis operibus.
+Et quod fuerit pacificus apparet in ea pace,
+quae tenet populos, quia nisi esset pacificus, nec
+dum pax esset in terra inter hominem et angelum.
+Per hunc enim pacificata sunt quae in coelis, et quae
+sunt in terra <note>(Col. I)</note>. Vel ad vineam, id est Ecclesiam
+potest referri quod dicitur, <hi>quae habet populos,</hi> 
+quia de Ecclesia sunt populi ad fidem conversi; et
+eam non reliquit Christus negligenter, sed <hi>tradidit
+<pb ed="PL" n="108C"/>
+eam custodibus,</hi> id est praedicatoribus apostolis et
+eorum successoribus, et etiam angelis qui eam semper
+custodiunt.</p>
+<p>
+            <emph> <hi>Vir affert pro fructu ejus mille argenteos.</hi> </emph>
+          </p>
+<p>In quantum vinitor ille pacificus eam excoluit
+et operandi facultatem et mercedem habendi pacem
+tradidit, quod <hi>vir,</hi> id est ille non mollis sed fortis, <hi>affert pro fructu ejus</hi> 
+ remunerationem promissam
+Ecclesiae; <hi>mille argenteos,</hi> id est universam substantiam
+suam. Mille enim argentei significant omnia
+quae in hoc mundo possideri possunt. Millenarius
+enim numerus pro summa perfectione ponitur.
+Vir ergo affert mille argenteos pro fructu, quia
+sancti viri omnia relinquunt et pauperibus erogant,
+ut aeternam mercedem consequantur. Et verum est
+<pb ed="PL" n="108D"/>
+quod dicis, o Virgo, quia,</p>
+<p>
+            <emph> <hi>Vinea mea coram me est.</hi> </emph>
+          </p>
+<p>Id est cum ea sum usque ad consummationem
+saeculi.</p>
+<p>
+            <emph> <hi>Mille tui pacifici</hi> [pacifice], <hi>et ducenti his qui custodiunt
+fructus ejus.</hi> </emph>
+          </p>
+<p>Ac si diceret: O Virgo Maria, certa es de mercede
+aeterna, quia <hi>mille pacifici tui.</hi> Per millenarium significatur
+perfectio; per hoc quod dicitur <hi>pacifici,</hi> 
+significatur aeterna remuneratio, in qua est vera
+pax. Per mille ergo pacificos, perfecta Virginis remuneratio
+<pb ed="PL" n="109A"/>
+insinuatur, huic duplex corona in corpore
+et in anima cum fructu aeternae vitae in coelo
+reservatur, quod per ducentos significatur. Adhuc
+loquens ad Virginem ait Christus:</p>
+<p>
+            <emph> <hi>Quae habitas in hortis, amici auscultant.</hi> </emph>
+          </p>
+<p>Quasi diceret: In multis pulchritudinem tuam
+laudavi. In hac autem ultima allocutione hoc te
+moneo:</p>
+<p>
+            <emph> <hi>Fac me audire vocem tuam.</hi> </emph>
+          </p>
+<p>Id est orationem tuam, quia de quacunque tribulatione
+clamaveris ad me, exaudiam te. Et hoc est,
+o Virgo Maria, quae habitas in hortis, in horto Ecclesiae,
+scilicet corporaliter et in horto virtutum
+germinantium in vitam aeternam spiritualiter. In
+<pb ed="PL" n="109B"/>
+horto qui Christus est per amorem, et in horto vitae
+aeternae per spem, consequenter habitatura per speciem. <hi>Fac me audire vocem tuam,</hi> 
+ id est ad me dirige
+vocem tuam ut eam adimpleam, quia inordinate
+orare non potes. Et hoc ideo quia auscultant amici
+tui, id est angeli qui te diligunt et custodiunt, semper
+parati renuntiare mihi verba tua, cogitationes
+et opera. Et quia monuerat Christus ut post suam
+ascensionem Virgo ad ipsum suam dirigeret orationem
+ut colloqueretur ei corde et voce, quod postea
+Virgo consentiens Christi ascensioni ait:</p>
+<p>
+            <emph> <emph>50</emph> <hi>Fuge, dilecte mi, et assimilare capreae hinnuloque
+cervorum super montes aromatum.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="110A"/>Mira exhortatione Christus exhortatur Virginem
+ut instet orationi, ut possit audire vocem ipsius,
+et ipsa hortatur eum ut fugiat, sed magna est mysterii
+consequentia. Nam cum superius praedicta sit
+Christi nativitas cum dixit: <hi>Quis det te fratrem
+meum,</hi> etc. Et ejus passio ubi dictum est: <hi>Sub arbore
+malo suscitavi te;</hi> nunc consequenter hortatur
+Mater Filium ut fugiat, id est velocissime ad Patrem
+per ascensionem redeat. Et est sensus: Jubes me
+orationi insistere, scilicet secundum quod disposuisti,
+cui dispositioni contraire nolo. <hi>Fuge,</hi> id est
+completo incarnationis et passionis mysterio ad
+coelum revertere, ut jam non te hominem, sed sicut
+Deum semper cogitare et orare incipiam; tunc
+enim audies vocem meam. Verumtamen ne me in
+<pb ed="PL" n="110B"/>
+praesenti, tua visitatio deserat, digneris me crebro
+per majoris gratiae infusionem revisere, teque mihi
+videndum saepius praebe. Et hoc est quod dicit: <hi>Similis esto capreae hinnuloque cervorum super montes
+aromatum. Sicut capreae hinnulique cervorum</hi> 
+ indomita
+animalia hominum consortium refugiunt,
+tamen crebrius in montibus videntur. Sic et tu post
+ascensionem tuam licet invisibilis sis, dignare mihi
+per majora dona gratiae tuae apparere. Et hoc <hi>super
+montes aromatum,</hi> id est in eminentiis virtutum. <hi>Montes aromatum</hi> 
+ dicuntur excellentiae virtutum
+coelesti conversationi proximae et rectae operationis
+odore et fama longe lateque diffusae.</p>
+<p>
+            <emph> <hi>Expositionis Alani de Insulis, in Cantica canticorum, ad laudem Deivarae Virginis Mariae ad preces
+prioris Cluniacensis editae finis</hi>.</emph>
+</p>
+</div>
+      </div>
+</div></body></text></TEI>

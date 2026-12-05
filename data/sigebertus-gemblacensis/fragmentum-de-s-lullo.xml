@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum de S. Lullo</title>
+      <author><persName>Sigebertus Gemblacensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Sigebertus Gemblacensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">160</biblScope>
+        <biblScope unit="column" from="833" to="833"/>
+        <idno type="mlat-text">10709</idno>
+        <idno type="mlat-source">SigGem.FrDeSLu</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1360/5672/10709"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p> <hi>Litem de jurisdictione monasterii Fuldensis Lullum inter et Sturmium abbatem intercessisse, nec contentioni
+bilem defuisse, ut fit in similibus causis, pronum est credere. Et dum Sturmius jura monasterii sui a Romanis
+pontificibus concessa, regum auctoritate munita, strenue propugnat, exorta inter se suosque dissensione,
+pars Lullo metropolitano blandiri, crimina Sturmio affingere. Quae ille dum nimis credulus (quod vitium in
+homines commotos facile cadit) ad regem defert, invidiae notam apud Sturmii amicos et laudatores retulit, et
+forsitan ob hanc causam male audiit apud Adrianum papam. Verum longe aliter de hoc facto sensit anonymus
+Gemmelacensis, Vitae Lullanae scriptor, quem Sigebertum, ejus loci monachum, esse suspicor, qui exposita
+translatione corporis S. Bonifacii in Fuldense monasterium, haec subdit:</hi> </p>
+<p>His rebus bene ex sententia gestis, archiepiscopus omnem operam suam in locum ipsum intendit. Verum
+ea longe aliter quam ipse spe conceperat, cessere. Nam Sturmio quidam nomine tunc praeerat monasterio
+<pb ed="PL" n="833"/>
+vir excellentis ingenii ac praedicandae sanctitatis, sed vehementis nimium ac ferocis naturae. Is animum
+fratrum sollicitabat, commonens hanc pontificis Lulli circa se gratiam aliorsum spectare quam ipsi opinarentur.
+His atque hujusmodi sermonibus a beato Lullo animos fratrum alienavit, et nihil suspicanti non
+mediocrem invidiam conflavit. Praeterea non mediocri taedio jam viri Dei afficiebatur animus, cum videret
+tot tantosque labores suos incassum effluere, beneficiis invidiam non exstingui; extremae vero dementiae
+esse, huic loco tantas rerum impensas sine fructu insumere, quibus alio in loco perenne devotionis suae
+monumentum possit exstruere. Locus autem erat in silva Buchoniae, cui Herollofelt nomen indidit posteritas,
+habitationi monachorum peropportunus. In hoc abbas Sturmio, tempore quo primo ad solitariam
+silvestremque vitam cum fervore spiritus praecipitem agebat, consederat, ac erutis arbustis parvas sibi fratrisbusque
+cellulas opere impolito construxerat, novemque annos jam ibi evolverat. Sed beatum Bonifacium,
+licet amoenus loci situs alliceret et aquae opportunitas, offendit tamen latus contiguum Saxonibus, qui adhuc
+paganis ritibus tenebantur, et plerumque in Christiana loca caedes hominum et depopulationes agrorum
+non modicas dabant. Ut igitur hanc incommoditatem evaderent, altius in Bochoniam tendentem locum,
+quo nunc Fuldense monasterium conspicitur, occupaverunt. Locus autem Herveldensis tradente
+beato Bonifacio in proprium cessit sancto Lullo, qui jam tunc forsitan construendi illic monasterii desiderium
+animo conceperat. In hunc ergo locum omnes copias suas dedit, ac opere egit succisis profusius arbustis,
+ut amplioris monasterii fratribus laxans spatium, ipsumque cultoribus aedificiis exstruere aggressus
+sit, brevique tempore Herveldense nomen in immensum gloriae ac magnitudinis culmen evasit. Cum autem
+beatus Lullus ab exordio jacti fundamenti ecclesiam monasterii beatis apostolis Simoni et Thadaeo attitulasset,
+angelica in somnis voce est admonitus, ut corpus beati Wicberti eo transferret.
+
+</p>
+        </div>
+      </div></body></text></TEI>

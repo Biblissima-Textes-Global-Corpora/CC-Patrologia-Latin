@@ -1,0 +1,1059 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita S. Richarii</title>
+      <author><persName>Angelrannus S. Richarii Centulensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Angelrannus S. Richarii Centulensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">141</biblScope>
+        <biblScope unit="column" from="1423" to="1438C"/>
+        <idno type="mlat-text">9845</idno>
+        <idno type="mlat-source">AnSRiCe.ViSRi2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1798/4816/9845"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p>Post Alcuinum <note>(De Vita S. Richarii.--Vide inter Opera Alcuini, Patrolog. t. CI, col. 681)</note> adducimus
+Ingelramnum seu Angelramnum nusquam editum, primum monachum, deinde abbatem Centulensem ineunte
+saeculo XI, qui <hi>praecipiente sibi venerabili suo quondam magistro, domno scilicet Fulberto Carnotensi
+episcopo <note>(inquit Hariulfus in Chron. lib. IV, cap. 8)</note> almiflui confessoris Christi Richarii Vitam, ab antiquis
+compendiose descriptam, versu heroico jocundiorem fecit, nihil pene extrinsecus addens, sed eumdem sensum
+per omnia repraesentans.</hi> Ingelramnus carmen suum divisit in libros quatuor. In primo purum putum Alcuinum
+(si metri formam excipias) exhibuit, ut capita capitibus conferenti perspectum erit. Cur vero Ratbertum,
+si forte de Richario scripserat, praetermisisset? In secundo ac tertio libris Miracula S. Richarii ab
+vetusto auctore exarata, in quarto Relationem S. Richarii versibus reddidit.</p>
+<p> S. Richarium VI Kalend. Maii memorat praeter Wandalbertum Usuardus his verbis: <hi>In pago Pontivo</hi> 
+S. Richarii <hi>presbyteri et confessoris.</hi> Pontivensium regio, vulgo <hi>le Ponthieu,</hi> tractus est Picardiae intra fines
+Ambianensium, Morinorum, et Neustrianorum, cujus tractus caput Abbavilla, <hi>Abbeville,</hi> a qua duabus
+leucis orientem versus distat Centula seu Centulum oppidulum, ubi Centulense monasterium, utrumque
+nunc S. Richarii ( <hi>Scint-Riquier</hi> ) nomine insignitum, ad Scarduonem rivulum, quem loci incolae vulgari
+nomine <hi>la rivière aux Cardons</hi> appellant. Magna fuit quondam istius coenobii dignitas, praecipue a tempore
+S. Angilberti abbatis, qui in suo coenobio <hi>monachos trecentos, centumque pueros inibi erudiendos,</hi> ac Laudem
+perennem instituit <note>(HARIULFUS in Chron., lib. II, c. 11)</note>. Illic floruere abbates dignitate ac religione praestantissimi,
+S. Angilbertus Caroli Magni gener, qui tres ecclesias Laudi perpetuae <note>(Ibid., c. 8)</note>, primam in
+honorem S. Salvatoris ac S. Richarii, alteram S. Mariae, tertiam in honorem S. Benedicti consecravit;
+Nithardus, Angilberti filius ac successor, aut certe Ludovici, si Petavio in Syntagmate Nithardi credimus;
+Helizachor, post Helricum <hi>abbas sanctissimus;</hi> post Ribbodonem Ludovicus <hi>ex regali prosapia oriundus;</hi> 
+Hruodolfus <hi>gloriosissimi regis Caroli,</hi> Calvi scilicet, <hi>avunculus;</hi> atque (ut taceamus Heligaudum ex comite
+monachum et abbatem, ac Guelfonem <hi>abbatem sanctissimum</hi> ) Karlomannus ipsius gloriosissimi regis Caroli
+filius. Paulo post regimen Karlomanni dirutum est a barbaris coenobium; cui restaurato post Ingelardum
+Corbeiae monachum praefuit Ingelramnus rebus pie ac praeclare gestis, imo et prophetiae dono clarus; ac
+Gervinum virum sanctitate eximium habuit successorem <note>(ibid., lib. III, c. 22)</note>. Caeteros mittimus ac monachos
+pietate insignes, in his Ansegisum ad Nicolaum papam a Carolo Calvo legatum <note>(ibid., c. 14 et 20)</note>,
+Hieremiam, qui postea Senonensium antistes fuit, et Odelgerum monachum, quem Hariulfus in lib. IV,
+cap. 10, magnopere commendat. Caeterum hodie quoque non ignobile est S. Richarii monasterium Centulense
+a nostris inhabitatum et excultum, cujus primordia a B. Richario circa annum 625 jacta esse credimus.
+ S. Benedicti regulam illic a primordiis aut certe non multo post viguisse ex eo constat quod Centulensi
+monasterio praefuerit tertio loco Coschinus, abbas Gemmeticensis coenobii, quod instituto Benedictino
+ab origine addictum fuisse ex SS. Filiberti et Aicadri abbatum Actis perspicuum est.
+</p>
+        </div>
+      <div type="textpart" n="2">
+        <head>INCIPIT VITA.</head>
+
+<pb ed="PL" n="1423"/>
+<l>
+<pb ed="PL" n="1423A"/>Vita Patris sancti versu descripta Richari,</l>
+<l rend="indent">Ipsius famulus quam sibi composuit</l>
+<l>Abba Ingelramnus, necnon miracula plura</l>
+<l rend="indent">Vita acta gessit quae per eum Dominus.</l> 
+<l>Solers, o lector, quamvis sint schemate vili,</l>
+<l rend="indent">Ne pigeat nostros versiculos legere.</l> 
+<l>Plurima perpendes fuerint quae digna flagellis:</l>
+<l rend="indent">Attamen utile in his invenies aliquid.</l> 
+<l>Cum vitium agnosces, ipse emendare memento,</l>
+<l rend="indent">Utile pertracta quo utilis ipse fias.</l> 
+<l>Ingenito Patri, genitae sit gloria Proli,</l>
+<l rend="indent">Sit sancto amborum gloria Spiritui.</l> 
+<p>
+          <emph>INGELRAMNUS SCHOLASTICUS FULBERTO EPISCOPO</emph>
+        </p>
+<p>Dono totius prudentiae, divinae scilicet atque humanae,
+debriato sufficienter et sobrie, FULBERTO praeceptori
+<pb ed="PL" n="1423B"/>
+et domino INGELRAMNUS, monachus ipsius
+scholasticorum vilissimus, ad quam vocamur Divinitatis
+cognitionem.</p>
+<p>Super nostro profectu quem amplius te gaudere
+oporteat, qui nobis ut aggrediamur grandia, paterno
+affectu sollicitudinem impendere non cessas? Nos
+tamen dediti pigritiae, quod utile sapiamus aliquid,
+vixdum valemus promere. Unde fit ut quia ut lucretur
+talentum expendere nolumus, nedum mereamur
+audire <hi>Euge</hi> delectabile, cum inutili servo subimus
+damna defossae pecuniae. Nostris denique culpis
+promerentibus agitur, quod praepeditus pluribus
+negotiis minus te praebes nostris aspectibus. Qua
+in re licet tuae sanctitatis non minuatur constantia,
+nostra tamen juste punitur negligentia: ut qui proferenda
+<pb ed="PL" n="1424A"/>
+occultamus, his quae opus sunt scire careamus.
+Quod vitium taciturnitatis formidans incurrere,
+non parvae materiae mihi pondus imposui, videlicet
+Vitam S. Richarii describere metrice: in qua
+quomodo fuerat edita rhetorico stylo diligenter et
+lucide, nihil addere vel minuere decrevi, metro duntaxat
+scriptoris dicta rependens. Quod ut facerem,
+non me fingendi nova constrinxit impossibilitas, verum
+persuasit imitatio carminis quorumdam venerabilium
+ex Divinitate canentium: qui refugientes
+ad inventiones novas, sacrae Scripturae simpliciter
+repraesentavere sententias. Quorum labor meo judicio
+nequaquam deputandus est super alienum fundamentum
+aedificatio, sed magis divinorum miraculorum
+officiosissima recitatio. Singulis igitur principiis
+<pb ed="PL" n="1424B"/>
+quatuor librorum quos edidi, singulos prologos
+inserui, ob hoc solum ut in his postularem veniam
+mihi poetae novo, cum invenirentur multa quae
+possent adnotari vitio. Quod opusculum quia tuo
+labore faciente confinxi, tuae correctioni devovi; neque
+id passus sum proferre palam, donec tui favoris
+dignaretur clementia. Ergo munus oblatum suscipere
+ne renue; aures pias inutili carmini commodare
+ne refuge, ut in hoc etiam laudis tuae cumulus
+accrescat, dum futura noverit aetas habuisse te
+discipulos alicujus utilitatis idoneos. Quod si impetrare
+mereor, id negotii nostris conscholasticis
+manda: sunt etenim digni illorum quidam, quorum
+auctoritati praebeatur credulitas.</p>
+
+
+<div type="textpart" n="1">
+          <head>PROLOGUS PROPOSITIONIS.</head>
+
+<pb ed="PL" n="1423sq"/>
+<l>
+<pb ed="PL" n="1423C"/>Expendit quoties devotio Christicolarum</l>
+<l>In sanctis laudes: quis laudatur nisi Christus?</l> 
+<l>Nempe quid ipsius dono fecere refertur.</l> 
+<l>Ecclesiastica laus quapropter continuari</l>
+<l>Debet, et assiduus fieri concentus in hymnis,</l>
+<l>Non tantum vocis, verum modulamine cordis.</l> 
+<l>Haec equidem Domino sanctisque placere probatur.</l> 
+<l>Utile praeterea sanctorum scribere gesta.</l> 
+<l>Namque beatorum dum transit vita per aures</l>
+<l>Corporeas, animus divino ardescit amore,</l>
+<l>Ac se deposito consortem tegmine carnis</l>
+<l>Exoptat, quorum miratur lucida facta.</l> 
+<l rend="indent">Vitam Richarii quapropter scribere sancti</l>
+<l>Aggredior metro, quo illi qui carmine gaudent</l>
+<l>
+<pb ed="PL" n="1423D"/>Hanc habeant: prosam quos plus delectat habere,</l>
+<l>Illam quam nostri quondam fecere priores.</l> 
+<l rend="indent">Nec solum scribam vivens quae mira peregit.</l> 
+<l>Quin etiam postquam projecit pondera carnis,</l>
+<l>
+<pb ed="PL" n="1424C"/>Longo sed spatio sancti caruit quia claustrum</l>
+<l>Scriptorum studio; quamvis perplura patrasset,</l>
+<l>Ac si non fuerint, omnino facta silentur.</l> 
+<l>At postquam ingenii nostri scintilla reluxit,</l>
+<l>Gratia quam Domini succenderat omnipotentis,</l>
+<l>Pastor praefatus fecit miracula si qua,</l>
+<l>Juxta quod potui, curavi tradere chartis.</l> 
+<l>Pondera et ut nostri fierent majora libelli,</l>
+<l>Haec illis junxi quae industria prisca notavit.</l> 
+<l>Nec cupidus laudis (mens est mihi conscia testis)</l>
+<l>Hoc opus incoepi: cupiens sed scire futuros</l>
+<l>Pastorem nostrum tales habuisse clientes,</l>
+<l>Qui, etsi imperfecte, sapuerunt ludere versu.</l> 
+<l rend="indent">Sed tres antiquo quia sunt in codice libri,</l>
+<l>
+<pb ed="PL" n="1424D"/>Hunc numerum metrum contendit reddere nostrum:</l>
+<l>Quas etiam metas illi noscuntur habere,</l>
+<l>Me dare constitui quos sum scripturus et ipsis.</l> 
+<l>Insuper ex multis memorans miracula pauca.</l> 
+<l>
+<pb ed="PL" n="1425A"/>Quae sancti meritis nostris sunt gesta diebus,</l>
+<l>Aggredior librum reliquis superaddere quartum.</l> 
+<l>Non bene compositos notet et ne forte quis illos,</l>
+<l>
+<pb ed="PL" n="1426A"/>In studio memet fateor cum fingere coepi,</l>
+<l>Ternos annorum nondum implevisse dierum.</l> 
+</div>
+
+<div type="textpart" n="2">
+          <head>PROLOGUS INVOCATIONIS.</head>
+
+<pb ed="PL" n="1425"/>
+<l>
+<pb ed="PL" n="1425Asq"/>Auctor perpetuae lucis largitor et index,</l>
+<l>Aeternum tibi qui Natum ingenitus genuisti,</l>
+<l>Per quem fecisti quidquid subsistit in orbe,</l>
+<l>Perlustras totum sancto qui Flamine mundum,</l>
+<l>Quem credunt cuncti retinet quos ordo fidelis;</l>
+<l>Sic personarum distinctum nomine terno,</l>
+<l>Simplex ut Deitas maneat tibi semper et una;</l>
+<l>
+<pb ed="PL" n="1425B"/>Monstras antiquis typica qui lege beatis</l>
+<l>Quae reserat sumens Jesus de Virgine carnem;</l>
+<l>Menti infunde meae donum coeleste benignus,</l>
+<l>Osque reple laude, ut possim cantare decenter</l>
+<l>Quae per Richarium gessisti mira beatum.</l> 
+<l>Sicut enim errorem sequitur cui tu via non es;</l>
+<l>Sic quisquam sine te poterit nil dicere de te.</l> 
+<l>Voce quidem novi te commonuisse prophetae</l>
+<l>Dilatetur ut os, quia sis implere paratus.</l> 
+<l>Ad succlamandum quapropter praeparo linguam:</l>
+<l>Da gustare mihi quam sis bonus atque suavis,</l>
+<l>Ut valeam pastus tanta dulcedine verbum</l>
+<l>Eructare bonum, canere et magnalia regis</l>
+<l>Cuncta gubernantis, qui nos de fauce leonis</l>
+<l>Eripuit tetri, cujus pietate soluti</l>
+<l>
+<pb ed="PL" n="1425C"/>A vinclis mortis, coeli super astra levamur.</l> 
+<l>Nutu namque tuo coelum volvuntur et astra,</l>
+<l>Tendit ad alta ignis, terrarum pondus ad ima,</l>
+<l>In mare cunctarum cursus festinat aquarum:</l>
+<l>Omnia claudit hiems, solvuntur et omnia vere,</l>
+<l>Aestatis fervor terrarum semina siccat,</l>
+<l>Decutit arboribus fructus autumnus honorem:</l>
+<l>Noscitur atque nihil naturae in rebus haberi,</l>
+<l>Quod praeceptorum contemnat jussa tuorum.</l> 
+<l>Errores cunctos da me vitare nocivos,</l>
+<l>Ut pateat, duce te, semper mihi semita vitae.</l> </div>
+<div type="textpart" n="3">
+          <head>I. <hi>Quod sanctum patres genuerunt religiosi.</hi> </head>
+<l>Si quis Francorum studiose gesta priorum</l>
+<l>Scrutatus fuerit, discet bellando frequenter</l>
+<l>
+<pb ed="PL" n="1425D"/>Primos barbaricas reges superasse catervas;</l>
+<l>Sicque Dagobertus regnum tenuisse quiete,</l>
+<l>Dici ut pacificus posset Salomonque secundus.</l> 
+<l>Ipse manu larga populis popularia dona</l>
+<l>Praebuit, et dignum Christi servis famulatum.</l> 
+<l>Pluribus inque locis terrae coepere coloni</l>
+<l>Tunc aedes fundare sacras, et relligiosus</l>
+<l>Accrevit Domino populus. Quo tempore fulgens</l>
+<l>Lucifer astriferas sicut resplendet in auras,</l>
+<l>Claruit in villa claris e patribus ortus,</l>
+<l>Laribus a centum fuerat quae Centula dicta,</l>
+<l>Charum Richarius cunctis et amabile pignus:</l>
+<l>In quo nobilitas generis nec sola refulsit,</l>
+<l>
+<pb ed="PL" n="1426Asq"/>Moribus in sanctis permansit denique constans,</l>
+<l>Ut laicus vitae gereret praesagia sanctae.</l> </div>
+<div type="textpart" n="4">
+          <head>II. <hi>Arripuit callem quibus erudientibus arctum.</hi> </head>
+<l>Tunc et Pontivus meruit splendescere pagus</l>
+<l>Forte sacerdotum radians fulgore duorum:</l>
+<l>Nomen majoris quorum fuerat CAIDOCUS,</l>
+<l>Egregios meritis quos misit Hibernia nobis.</l> 
+<l>
+<pb ed="PL" n="1426B"/>Ex ipsis populus temnens audire salutem,</l>
+<l>Non recipit digne, digno nec tractat honore,</l>
+<l>Sed magis a propriis coepit depellere metis.</l> 
+<l>Quorum crudelis sanctum violentia movit</l>
+<l>Richarium, et justos rapiens a plebe feroci</l>
+<l>Hospitium tribuit, tenuit, fovitque benigne,</l>
+<l>Disponente Deo, quo salvarentur utrique.</l> 
+<l>Succensusque diu divino lumine lychnus</l>
+<l>Nec claudi valuit, radios sed in ampla tetendit.</l> 
+<l>Namque peregrinos postquam suscepit in aedem,</l>
+<l>Ipsis corporeos sumptus largitur ab ipsis</l>
+<l>Sollicitus vitae capiens compendia sanctae.</l> 
+<l>Nec tellus sterilis percepit semina verbi:</l>
+<l>Sed menti inseruit, carnis quod sumpsit ab aure,</l>
+<l>Quamplura et Christi portavit ad horrea grana.</l> </div>
+<div type="textpart" n="5">
+          <head>III. <hi>Qualiter exactae deflevit crimina vitae.</hi> </head>
+
+<pb ed="PL" n="1426C"/>
+<l>Sic quoque magniloquum sancta ratione virorum</l>
+<l>Coelestique simul tactus spiramine sanctus,</l>
+<l>Mente pia propriae pandit peccamina vitae;</l>
+<l>Atque juventuti si quid vitiosa voluptas</l>
+<l>Contulerit culpae, lacrymarum flumine tersit,</l>
+<l>Hospitiumque Deo quia sub specie famulorum</l>
+<l>Praestitit, ipsius fuit a pietate receptus.</l> 
+<l rend="indent">Extunc sumpsit enim primordia relligionis,</l>
+<l>More et apostolico postponens posteriora</l>
+<l>Prudenter sese rapiebat in anteriora:</l>
+<l>Versiculique memor Psalmistae vaticinantis,</l>
+<l>Qui transire refert a virtute ad virtutem</l>
+<l>Electos, Dominum ut quivisset adire deorum.</l> </div>
+<div type="textpart" n="6">
+          <head>IV. <hi>Quod pollens multa est factus virtute sacerdos.</hi> </head>
+
+<pb ed="PL" n="1426D"/>
+<l>Post se carnali tantum frenavit ab esca,</l>
+<l>Ut corpus potius nutriret quam satiaret</l>
+<l>Lassatum longis jejunis robore panis</l>
+<l>Conjuncti cineri, lacrymis aucto quoque potu.</l> 
+<l>Hocque cibo tentus, carnem servire coegit</l>
+<l>Spiritui, pugnans aeris nec perculit auras,</l>
+<l>Sed corpus fregit, sub servitiumque redegit:</l>
+<l>Doctrinae Christi lator ne forte futurus,</l>
+<l>A quoquam ex aliquo posset reprobarier actu.</l> 
+<l rend="indent">His igitur multisque aliis profectibus auctus,</l>
+<l>Sancta sacerdotis sic ad fastigia venit:</l>
+<l>Christum ut qui promptus fuerat per plura referre,</l>
+<l>
+<pb ed="PL" n="1427A"/>Congruus hoc tanto quo non caruisset honore,</l>
+<l>Hunc famulus Christi fructu pietatis adornat,</l>
+<l>Hunc praeceptorum geminum donavit honore,</l>
+<l>Hunc quae sunt Domini demonstrans amplificavit:</l>
+<l>Cultor et ut sapiens divino vomere sulcans,</l>
+<l>Sentes peccati de Christi vulsit agello,</l>
+<l>Atque salutiferum roravit mentibus imbrem.</l> </div>
+<div type="textpart" n="7">
+          <head>V. <hi>Quod prior implevit quae alios facienda docebat.</hi> </head>
+<l>Quo fuso, pietas Domini nec defuit alma:</l>
+<l>Quippe fidem nostrae fecit succrescere gentis</l>
+<l>Unde Dei servus charus cunctis et amandus</l>
+<l>Exstitit et merito. Quoniam non dignus honore</l>
+<l>Esset, mellifluo qui quod sermone docebat,</l>
+<l>Praevius hoc sacro monstrabat signifer actu?</l> 
+<l>Si quid et a populo doctrinae in stipe recepit,</l>
+<l>
+<pb ed="PL" n="1427B"/>Illud egenorum delegit sumptus ut esset.</l> 
+<l rend="indent">Quin etiam vitae venturae ductus amore</l>
+<l>Decrevit lucem non sollicitare sequentem.</l> 
+<l>Creditor o felix, o vir recolende per aevum,</l>
+<l>Dum praestas parvum, coeli qui regna lucraris!</l> 
+<l>Denique solamen miseris, tectum peregrinis</l>
+<l>Exhibuit, viduis tutor fuit atque pupillis;</l>
+<l>Ut Job pes claudis, oculus quoque lumine demptis.</l> </div>
+<div type="textpart" n="8">
+          <head>VI. <hi>Quod miseros fovit, rigidos dureque domavit</hi> </head>
+<l>Nec despexit opem laceris conferre leprosis:</l>
+<l>Sed promptus lavacris ipsorum membra refovit,</l>
+<l>Intrat in haec etiam post illos ipse lavandus.</l> 
+<l>Quidque Propheta pio quondam praeceperat ore,</l>
+<l>Frangere qui panem jubet esurientibus, atque</l>
+<l>In tectum Christi conducere mandat egenos,</l>
+<l>
+<pb ed="PL" n="1427C"/>Ille Deo plenus surda non sumpsit ab aure.</l> 
+<l>Nec sibi conjunctis tantum solatia carnis,</l>
+<l>Sed recreans animos, impendit verba salutis:</l>
+<l>Et solabatur sicut pietate misellos,</l>
+<l>Dura sic domuit sub conditione superbos.</l> 
+<l>Nec foris humanus valuit devincere terror,</l>
+<l>Interius Christi quem perlustraverat ardor.</l> 
+<l>Non fuit a vento quae turbaretur arundo,</l>
+<l>Posset ut ullius lingua fallente reflecti:</l>
+<l>Semper sed solide sistens bonitatis in arce,</l>
+<l>Humano sese tempsit reprehendier ore.</l> 
+<l>Sic Domino plebem, et Domini sibi junxit amorem.</l> </div>
+<div type="textpart" n="9">
+          <head>VII. <hi>Quod tribuit, sibi nil retinens, oblata misellis.</hi> </head>
+<l rend="indent">Hujus et a populo sancti devotio sancta</l>
+<l>
+<pb ed="PL" n="1427D"/>Postquam conspicitur, colitur, veneratur, amatur,</l>
+<l>Donatur donis. In eum [ <hi>lege</hi> in eo] dilectio duplex</l>
+<l>Sed quoniam fuerat, partim dispersit egenis</l>
+<l>Haec eadem, partim captos ex hisque redemit.</l> 
+<l rend="indent">Namque diabolicis alios erroribus actos</l>
+<l>In culpam, solvit vitae documenta ministrans.</l> 
+<l>Mundanis dominis retributo et munere digno</l>
+<l>Plures servili positos sub lege redemit,</l>
+<l>Ut possent animae primi gaudere salute,</l>
+<l>Ferre jugum Domini fieret leve atque secundis</l>
+        </div>
+<div type="textpart" n="10">
+          <head>VIII. <hi>More prophetarum implevit quod Spiritus illum.</hi> </head>
+<l>Nec solum divina docens in partibus istis</l>
+<l>Innotuit magnus, clari sed solis ad instar</l>
+<l>Oceani glaucis qui mox ut surgit ab undis</l>
+<l>Depellit radiis terrae vestigia noctis,</l>
+<l>
+<pb ed="PL" n="1428A"/>Promptus ad indoctos satagit transire Britannos,</l>
+<l>Illustrans patriam variis erroribus atram.</l> 
+<l>In qua per spatium dum longi temporis ipse</l>
+<l>Stat non segnis in his quae sunt divina docendis;</l>
+<l>Illius in mentem fertur venisse repente,</l>
+<l>Servos in patria quosdam quia liquerat ista</l>
+<l>Nondum libertos ex consuetudine factos.</l> 
+<l>Ad socios, inquit, se hoc percutiente dolore:</l>
+<l>Heu! nos solliciti dum festinamus ad istos,</l>
+<l>Servili proprios sub conditione legatos</l>
+<l>Liquimus in patria, novi cito quos morituros.</l> 
+<l>Littus quapropter quam festinanter adite,</l>
+<l>Undas atque maris certatim carpite remis,</l>
+<l>Mittentesque manum famulos absolvite nostros.</l> 
+<l rend="indent">Haud secus ac jussit patrantes rite ministri</l>
+<l>
+<pb ed="PL" n="1428B"/>In patriam veniunt sancti sanosque clientes</l>
+<l>Inveniunt, donant ac libertatis honore.</l> 
+<l>Qui facti ingenui, revoluto tempore parvo.</l> 
+<l>Dixerat ut sanctus, ponunt habitacula carnis</l>
+<l>Ingens o Domini quanta est clementia Christi!</l> 
+<l>Qui famuli in mentem saevit pietatis amorem,</l>
+<l>Finem servorum monstravit quique propinquam.</l> 
+<l>Huic ne de propriis periisset opus miserantis,</l>
+<l>Nec gravitatis onus morientibus imposuisset.</l> 
+<l>Extunc qui nullum sub se retinere volebat,</l>
+<l>Sed sibi subjectos studuit dissolvere cunctos,</l>
+<l>In propriis durus ne censeretur haberi,</l>
+<l>Externis mitem qui se praebere parabat:</l>
+<l>Quodque salute lucrum collegerat ex aliorum,</l>
+<l>Per pietatis opus posset cumulare suorum.</l> </div>
+<div type="textpart" n="11">
+          <head>IX. <hi>Quam fuerit constans rediens a parte Britannum.</hi> </head>
+
+<pb ed="PL" n="1428C"/>
+<l>Doctrinae agresti qui postquam pabula plebi</l>
+<l>Contulit, ad patriam properat remeare relictam:</l>
+<l>Messoris cupidi morem ne forte sequendo,</l>
+<l>Quaerere in alterius gaudet dum praemia messe,</l>
+<l>Perderet ipse manu propria quam severat ipsam.</l> 
+<l rend="indent">Christi et in obsequiis tanto flagravit anhelus,</l>
+<l>Quanto diem prope cognovit sibi muneris esse.</l> 
+<l>Denique jejunans vires carnis macerabat,</l>
+<l>Afflixit semet vigilans, munivit et orans,</l>
+<l>Consolidavit spe, fidei praecinxit et armis,</l>
+<l>Nullius atque malis motus maledicta rependit.</l> 
+<l>Non sprevit quemquam, nullum decepit adulans.</l> 
+<l>Scilicet ut vitae callem prior ingrederetur</l>
+<l>
+<pb ed="PL" n="1428D"/>Actu, quem plures sancto sermone docebat.</l> 
+<l>Sic galea tectus, cinctus gladioque salutis,</l>
+<l>Undique justitiae circumdatus atque lorica,</l>
+<l>Sanctae etiam fidei tutus munimine scuti,</l>
+<l>Ad bellum vivax antiquum vadit in hostem,</l>
+<l>Illius ac pellens ardentia tela frequenter</l>
+<l>Vicit, et Ecclesiae Christi spolia ampla reduxit</l>
+<l>Ipsi tanto magis hosti metuendus iniquo,</l>
+<l>Utilis humanis quantum meruit fore [esse] causis,</l>
+<l>Nam sibi non solum, sed multis subveniebat.</l> 
+<l>Denique multorum juste celebratur ab ore,</l>
+<l>Multos per Christum qui defendebat ab hoste:</l>
+<l>Cujus virtutum non tanti est dicere gesta,</l>
+<l>Quanti quae fuerit virtus cognoscere tanta,</l>
+<l>Multam qua plebem Domino dum vivit adunat.</l> 
+<l>
+<pb ed="PL" n="1429A"/>Indoctos etenim coelesti pascere pane</l>
+<l>Ne quisquam dubitet, signo quod praevalet omni.</l> 
+<l>Quamvis dum tempus, dum convenientia rerum</l>
+<l>Poscunt effectus non deesset mira operandi,</l>
+<l>Vir sanctus Domino quae concedente peregit.</l> </div>
+<div type="textpart" n="12">
+          <head>X. <hi>Orans tentantem se quod prostraverit hostem.</hi> </head>
+<l>Denique sustinuit tentatus ab hoste ruborem,</l>
+<l>Quem Domini pietas in laudis vertit honorem.</l> 
+<l>Visens subsidio quamdam suffultus equino</l>
+<l>Matronam, sancta sub relligione pudicam,</l>
+<l>In cujus vitae qui postquam pectora sanctae</l>
+<l>Dogmata transfudit, disponit forte reverti.</l> 
+<l>At mulier nati deportans membra pusilli</l>
+<l>Insequitur sanctum, quatenus benediceret illum,</l>
+<l>De fontis sacra quem jam susceperat unda.</l> 
+<l>
+<pb ed="PL" n="1429B"/>A sanctoque Dei jam vix infante recepto,</l>
+<l>Antiquo insidias hoste exercente vetustas,</l>
+<l>Dentibus infremuit sonipes, pedibusque relaxis</l>
+<l>Vertitur in rabiem, curritque, salitque, meatque.</l> 
+<l>Quod cernens, stupidos genitrix avertit ocellos,</l>
+<l>Interitum pueri videat ne forte ruentis.</l> 
+<l>Ast utriusque timens damnum vulgus famulorum,</l>
+<l>Non fletus, planctus, luctus emittere cessat.</l> 
+<l>Petrum cunctantem sed quae suscepit in undis,</l>
+<l>Dum cecidit puerum conservat dextera Christi.</l> 
+<l>Munera namque precum postquam porrexit in altum</l>
+<l>Vir Domini, illaesus puer incolumisque repente</l>
+<l>Ad terram venit, vector datur atque quieti,</l>
+<l>Et mater laetis prolem amplexatur in ulnis:</l>
+<l>
+<pb ed="PL" n="1429C"/>Ad decus et famuli Dominus sic transtulit hostis</l>
+<l>Fraudes, ac humili doctrix fuit ala superba.</l> 
+<l>Denique nullius voluit conscendere posthaec</l>
+<l>Dorsa ferocis equi, potius sed mitis aselli:</l>
+<l>Nempe tenens, mortem properat dum sumere Vita,</l>
+<l>Isto quod vili fuerit gestamine vecta.</l> 
+<l>Causa doctrinae sic dum loca plura peragrat,</l>
+<l>Sedulus huic sancto lator suffecit asellus.</l> 
+<l>Et quocunque sui gressus vestigia flexit,</l>
+<l>Aut resonat Christo sancto modulamine psalmos,</l>
+<l>Illius aut verbum doctrinae auditur ab ore.</l> 
+<l>Nec mirum lingua Christum si praedicat ipse,</l>
+<l>A cujus sobria modicum nec mente recessit:</l>
+<l>Per quem consuluit miseris, durusque superbis</l>
+<l>Exstitit, angorem solans clementer eorum;</l>
+<l>
+<pb ed="PL" n="1429D"/>Inque crepans rigide mores compresserat horum.</l> </div>
+<div type="textpart" n="13">
+          <head>XI. <hi>Quod fama motus hunc visit rex Dagobertus.</hi> </head>
+<l>Tempore nam quodam sancti rumore coactus</l>
+<l>Militis atque sui cujusdam Giselemari</l>
+<l>Suggestu, partes praefatus venit in illas</l>
+<l>Rex Dagobertus, famulum Dominique revisit,</l>
+<l>Se cupiens hominis precibus committere tanti.</l> 
+<l>Quem sacer egregius gemino dignatur honore:</l>
+<l>Roborat hunc sanctae sancto signamine dextrae</l>
+<l>Corrigit audacter passus nescire verenter,</l>
+<l>Suadens mundanam penitus contemnere pompam,</l>
+<l>Credulus ac linguis discat non esse dolosis:</l>
+<l>Nonque caducorum gradibus gauderet honorum,</l>
+<l>Sed magis Aeterni formidet posse potentis,</l>
+<l>Illius atque suo maneat laus semper in ore:</l>
+<l>
+<pb ed="PL" n="1430A"/>Sedulus ac teneat, quia nulla potentia mundi est,</l>
+<l>Quae dum magna viget, tenuis vacuatur ut umbra:</l>
+<l>Instar et exiguae gignunt quam flumina spumae</l>
+<l>Labitur, ad modicum si flat tentatio venti.</l> 
+<l>Immo pati tractet magnos tormenta potenter,</l>
+<l>Cuique datur multum, multum quaeretur ab illo</l>
+<l>Qui vix atque Deo rationem reddere pro se</l>
+<l>Sufficit, ex multis quo pacto ferre valebit?</l> 
+<l>Ut praesit potius quam subdi quisque vereri</l>
+<l>Idcirco debet. Nam qui subjectus habetur</l>
+<l>Pro se portabit solo pondus rationis:</l>
+<l>At contra regni qui sublimatur honore,</l>
+<l>Ante Deum proprio, multorum et fasce premetur.</l> 
+<l rend="indent">Haec sobriam regis penetrat correctio mentem,</l>
+<l>Utque suus fiat poscit conviva sacerdos.</l> 
+<l>
+<pb ed="PL" n="1430B"/>Norma qui Christi fretus convivia mundi</l>
+<l>Non aspernantis, doctrinae occasio nasci</l>
+<l>Ex hoc ut posset, regalem venit ad aulam,</l>
+<l>Occupat atque diem totam cum nocte sequente,</l>
+<l>Vitae coelestis praebens epulantibus escas.</l> 
+<l>Cujus et in tantum mulsit constantia regem,</l>
+<l>Quaedam de proprio censu ut concederet illi,</l>
+<l>Unde Dei templo posset lucere lucerna:</l>
+<l>Omnino justum reputans, ut sicut ab illo</l>
+<l>Illustratus erat divino lumine, templum</l>
+<l>Munere visibili Domini illustraret et ipse.</l> </div>
+<div type="textpart" n="14">
+          <head>XII. <hi>Quod vitare volens homines deserta petivit.</hi> </head>
+<l>Pluribus a populis quia vir Domini veneratur,</l>
+<l>Aspectus hominum vitare exinde volebat:</l>
+<l>
+<pb ed="PL" n="1430C"/>Ut dum terrenos cautus devitat honores,</l>
+<l>Contemplaretur secum coelestia tantum.</l> 
+<l>Mundum deseruit mundus, eremumque cupivit,</l>
+<l>Ad cultum Domini quo posset liber haberi,</l>
+<l>Contemplativos et quo decerpere fructus,</l>
+<l>Dum tenet activos ad quos non segnis anhelat,</l>
+<l>Pertractans Dominum partem laudasse Mariae,</l>
+<l>Optima quod fuerit, quod non raperetur ab illa.</l> 
+<l rend="indent">Hoc memorans, vitam contendit adire remotam,</l>
+<l>Quo rimaretur coelestia sola frequenter.</l> 
+<l>Tradidit Ecclesiam nec non quam fecerat ipse</l>
+<l>Sub cura alterius procuratoris habendam.</l> 
+<l>Cui Giselmarus divinae legis amator</l>
+<l>Editus et clara Maurontus stirpe parentum,</l>
+<l>Terras et silvas regis collata potestas</l>
+<l>
+<pb ed="PL" n="1430D"/>Cui tunc servandi fuerat, tribuere manendi</l>
+<l>In silva loculum devoti Chrisciacense.</l> 
+<l>Qui post Maurontus divino ductus amore,</l>
+<l>Armis depositis habitum sumpsit monachilem.</l> </div>
+<div type="textpart" n="15">
+          <head>XIII. <hi>Quod templum in loculo sibi concesso aedificavit.</hi> </head>
+<l>Quo vero in loculo sancto magale pararunt</l>
+<l>Praefati heroes, jecit fundamina templi</l>
+<l>Sanctus, et nanc, uno tantum comitante ministro,</l>
+<l>Ingreditur cellam vili nimium strue factam,</l>
+<l>Congrue quo vitae fieret habitatio sanctae:</l>
+<l>Qui temnit mundum decernens, esse superbum</l>
+<l>Delicias mundi si conspiciatur habere.</l> 
+<l>Duriter ac sese tam mortificavit ibidem</l>
+<l>Orans et vigilans, jejunia crebraque solvens (persolvens,)</l>
+<l>
+<pb ed="PL" n="1431A"/>Ut vix juncturis haererent ossa relaxis,</l>
+<l>Difficile et trepidos baculo custode movebat</l>
+<l>Gressus: ac scandens animi conamine mundum,</l>
+<l>Semper mente pia tractat coelestia sola.</l> 
+<l>Huic alienus erat seclo, Christoque propinquus.</l> 
+<l>Illum pugnabat contra, expugnabat et illum,</l>
+<l>Qui laetabatur quondam quod vicerit Adam,</l>
+<l>Aspipedem super incedens simul et basiliscum,</l>
+<l>Antiqui caput assidue contriverit hostis.</l> 
+<l>Despiciens terram coeli suspirat ad aulam,</l>
+<l>Per scalamque Jacob jugiter scandebat ad illam:</l>
+<l>Atque per angustum qui ducit ad aethera callem,</l>
+<l>Continuis precibus munivit iter venerandum.</l> 
+<l rend="indent">Nec stricturae eremi lucis clausere columnam:</l>
+<l>Amplo quin etiam radians fulgore refulsit.</l> 
+<l>
+<pb ed="PL" n="1431B"/>Quare multigenis plures angoribus acti</l>
+<l>Ad sanctum coivere virum, quos ipse benigne</l>
+<l>Suscipiens, sanare precum studuit medicinis:</l>
+<l>Et quo quisque fuit morbo vexatus, ad ipsum</l>
+<l>Accedens, sanus propriam remeavit ad aedem.</l> </div>
+<div type="textpart" n="16">
+          <head>XIV. <hi>Cum famulo sanctus loquitur de morte futura.</hi> </head>
+<l>Ast ego virtutes hujus non promere cunctas</l>
+<l>Proposui, vitae sed tantum insignia sanctae:</l>
+<l>Ne nimium tardae dum judicor esse loquelae,</l>
+<l>Quae egit multorum signorum fama tepescat.</l> 
+<l>Spiritus hoc praesens seclum quo fine reliquit</l>
+<l>Dicere jam satis est, doctis haec ipsa relinquens.</l> 
+<l rend="indent">Namque diem noscens carnis qua ponere tegmen</l>
+<l>Deberet, longi munus capere atque laboris;</l>
+<l>Accersit famulum sibi qui fuerat Sinobardum,</l>
+<l>
+<pb ed="PL" n="1431C"/>Quem sic demulcens affatur voce paterna:</l>
+<l>O fili, propriam carnem cito cerno ruendam,</l>
+<l>Quemque diu cupii conspectum regis adibo.</l> 
+<l>Vas quo condatur corpus sed perge parare,</l>
+<l>Non nimio cultu, sed carnis ut exigit usus,</l>
+<l>Tempus adusque illud quo conservetur ibidem,</l>
+<l>Quo incorruptelam sumet corruptio cuncta.</l> 
+<l>Teque para semper toto conamine, frater,</l>
+<l>Quae mihi nunc instat tibi quo cum venerit hora,</l>
+<l>Hoc fragile absque metu possis deponere corpus.</l> 
+<l>Ipse viam gradior tellus quam tota tenebit.</l> 
+<l>Subveniat mihi nunc Christi clementia tantum,</l>
+<l>Eruat atque modo tetri de fauce leonis,</l>
+<l>Olim morte sua qui me subtraxit ab illa.</l> 
+<l>
+<pb ed="PL" n="1431D"/>Et qui praesentis tribuit solamina vitae,</l>
+<l>Largiter ipse mihi concedat dona futurae.</l> 
+<l rend="indent">Haec Pater: at fletus famulum solvebat amarus</l>
+<l>Sponte pia tamen ipsius praecepta secutus,</l>
+<l>Invento ligno, finditque, cavatque, paratque,</l>
+<l>Utque valet, satagit membris aptare paternis:</l>
+<l>Quodque opus effecit, moestus plorando rigavit</l>
+<l>Pene prius lacrymis implens quam corpore Patris.</l> 
+<l rend="indent">Interea a famulo sancti dum jussa fiebant,</l>
+<l>Languoris gravior sanctum decoxerat angor,</l>
+<l>Et vix in gelido permansit corpore fletus.</l> 
+<l>Os tamen a precibus Christi nec laude repressit.</l> 
+<l>Dumque salutiferam divini corporis escam</l>
+<l>Sumeret, assiduis fundens rogitamina verbis,</l>
+<l>Sexto dum Maias mundum celebrare Kalendas</l>
+<l>
+<pb ed="PL" n="1432A"/>Cernebat Phoebus, transivit ad aethera sanctus:</l>
+<l>Quem servus posuit vivens ubi jusserat ipse.</l> 
+<l>Sed mirum dictu! peragit dum funera Patris</l>
+<l>Discipulus, subito se subripiente sopore</l>
+<l>Obdormivit, claram quasi traheretur in aulam,</l>
+<l>Vidit et in visu, pulchram nimioque decore,</l>
+<l>Quaeque etiam rutili vincebat lumina solis;</l>
+<l>In qua Richarium cernens habitare beatum,</l>
+<l>Audivit vocem ipsius sibi talia fantem:</l>
+<l>En, frater, qualem Christus mihi contulit aedem,</l>
+<l>Pro vili charam, fulgentem pro tenebrosa,</l>
+<l>Pro fumi plena tanto fulgore coruscam.</l> 
+<l>Qui postquam somno fuit experrectus ab illo,</l>
+<l>Laetior obsequium compleverit exsequiarum,</l>
+<l>Disponente Deo, talis tam grandis ut angor</l>
+<l>
+<pb ed="PL" n="1432B"/>Soletur famuli, et monstretur gloria sancti.</l> 
+<l>A famulo sanctus sicut retuli sepelitur,</l>
+<l>Qua Christi regis servibat maxime votis.</l> 
+<l rend="indent">Nec diuturna quidem post intervalla fuere,</l>
+<l>Abbas cum monachis quos Centula fundus habebat</l>
+<l>Ocioaldus, vir non parvae relligionis</l>
+<l>Quod venit, sancti corpus tulit atque Richari</l>
+<l>Idibus Octobris, posuitque ubi nunc requiescit.</l> 
+<l>In quo saepe loco miranda Deo tribuente</l>
+<l>Fiunt, sancta fides orantum quo patefiat,</l>
+<l>Ac meritis cujus fuerit sacer ille sciatur,</l>
+<l>Psalmista utque canit, Christus laudetur in illo.</l> </div>
+<div type="textpart" n="17">
+          <head>XV. <hi>Quidam contractus fit sanus sancti apud antrum.</hi> </head>
+<l>Contractus membris fidei sed robore fortis,</l>
+<l>
+<pb ed="PL" n="1432C"/>Quidam saepe rogans sancti veniebat ad antrum.</l> 
+<l>Hic subito loculo discedens sanus ab illo</l>
+<l>Glorificat Dominum, quod sic suffultus abibat.</l> 
+<l>Nec tamen hic solus meruit sentire juvamen,</l>
+<l>Quin etiam multi similis quos gratia visit.</l> </div>
+<div type="textpart" n="18">
+          <head>XVI. <hi>Quod sancti meritis solvuntur vincla reorum.</hi> </head>
+<l>Quidam constricti vinclis vinctique catenis</l>
+<l>Per callem templo vicinum forte Richari</l>
+<l>Deducebantur: quod mox a longe videre</l>
+<l>Ut possunt, clamant: Christi nos solve sacerdos.</l> 
+<l>Ferrea tunc meritis rumpuntur vincula sancti.</l> </div>
+<div type="textpart" n="19">
+          <head>XVII. <hi>Frater salvatur, plures cum peste peribant.</hi> </head>
+<l>Sed quid perpessus fuerit de fratribus unus</l>
+<l>Sancti Richarii, nunc exigit ordo referre.</l> 
+<l>Crudelis quondam clades multos perimebat</l>
+<l>
+<pb ed="PL" n="1432D"/>Indigenas terrae, dira qua denique clade</l>
+<l>Sancti percutitur Richari e fratribus unus:</l>
+<l>Qui licet exitium mortis pro clade timeret,</l>
+<l>Vitam sub tanto didicit sperare patrono.</l> 
+<l>Ergo ad mausoleum fratrum comitante caterva</l>
+<l>Sancti confugit velut ad solatia certa.</l> 
+<l>Dumque preces ibi cunctorum funduntur ab ore,</l>
+<l>Qui fuerat passus, gaudet discedere sanus.</l> </div>
+<div type="textpart" n="20">
+          <head>XVIII. <hi>Vox exhortantis nexa est in fine livelli.</hi> </head>
+<l>Colligat auditor quid nostra fides mereatur,</l>
+<l>Intercessorem si nobis, quaerimus illum,</l>
+<l>Tam cito corporeos qui assuevit pellere morbos,</l>
+<l>Nam meritum sancti monstrant miracula gesta,</l>
+<l>Cernitur atque sequens vitam signare priorem:</l>
+<l>Quodque fuit sanctus, narrat post funera virtus.</l> 
+<l>
+<pb ed="PL" n="1433A"/>En pauper Christi, fratrum perpende caterva,</l>
+<l>Ipsius consors est factus divitiarum:</l>
+<l>Qui ante oculos hominum despectus et esse cupivit,</l>
+<l>Anglorum [Angelorum] socias nunc gaudet habere cohortes:</l>
+<l>Quique in praesenti mundo vitavit honores,</l>
+<l>Laetatur, coelum meruit qui jure perenni.</l> 
+<l rend="indent">Cunctorum dignus quapropter honore videtur,</l>
+<l>Cunctorum Domino mitis qui semper adhaesit.</l> 
+<l>Expedit et nobis prae cunctis hunc venerari,</l>
+<l>Illius membris qui cernimur esse propinqui:</l>
+<l>Ut quos nutrivit divini semine Verbi,</l>
+<l>Noverit haeredes sibimet succedere dignos.</l> 
+<l>Illi nec tantum sancto laudatio nostra,</l>
+<l>
+<pb ed="PL" n="1433B"/>Illius quantum confert imitatio nobis.</l> 
+<l>Denique plus gaudet si quis bonus illum imitatur,</l>
+<l>Quam si clamoso vacuus quis praedicat ore.</l> 
+<l rend="indent">
+<pb ed="PL" n="1434A"/>Unde Patres sancti fratresque cohorsque fidelis.</l> 
+<l>Festum devoti qui tanti Patris adistis,</l>
+<l>Ut sitis digni studium exercere laboris,</l>
+<l>Ipsius precibus vestri quo vota rogatus</l>
+<l>Conscendant summi solii fastigia regis;</l>
+<l>Spirituali vos ipsos ornate decore,</l>
+<l>In vobis duplex vigeat dilectio semper,</l>
+<l>Assidue ac maneat spei fideique lucerna</l>
+<l>Quamque Patres sancti normam docuere secuti,</l>
+<l>Ipsis in coelo ut possitis consociari.</l> 
+<l>Utque jubet Paulus mundi nocitura negantes,</l>
+<l>Contenti justo, saeclo vivatis in isto,</l>
+<l>Adventum Domini spectantes spemque beatam,</l>
+<l>Qui nos a vinclis mortis moriendo redemit,</l>
+<l>Exutos culpa populum ut faceret sibi gratum,</l>
+<l>
+<pb ed="PL" n="1434B"/>Gloria cui par est cum Patre et Flamine sancto.</l> 
+<l rend="indent">Sit satis haec sancti de vita pauca tulisse,</l>
+<l>Jam labor exposcit primum finire libellum.</l> 
+</div>
+      </div>
+
+<div type="textpart" n="3">
+        <head>LIBRI II CAPITULA.</head>
+<div type="textpart" n="1">
+          <head>PROLOGUS. <hi>In eo nihil singulare continetur: de scriptore miraculorum haec habentur.</hi> </head>
+<pb ed="PL" n="1433Bsq"/>
+<l>Quae quia rhethoricus scriptor numerosa videbat,</l>
+<l>Cura fuit geminos illi facere inde libellos.</l> 
+<list>
+<item>CAP. I. Villae Sidrudis quaedam narratio mira.</item>
+<item> II. De quadam tilia in villa quid contigit ipsa.</item>
+<item> III. Erupit sancti meritis quod fons in eadem.</item>
+<item> IV. Sanatur sancti mulier Burgundio vino.</item>
+<item> V. Contrahitur quaedam meretrix, sanatur et ipsa.</item>
+<item> VI. Pessima cujusdam miseri piscatio furis.</item>
+<item> VII. Femina contractis manibus sanatur utrisque.</item>
+<item> VIII. Qui fur non fuerat quidam pro fure tenetur.</item>
+          </list>
+
+<pb ed="PL" n="1434Bsq"/>
+<p>
+            <emph>
+              <note>( <hi>Hic apud Anonumum inseritur contractae feminae
+curatio.</hi> )</note>
+            </emph>
+<list>
+<item> IX. Ex utero matris sanatur caeca puella.</item>
+<item> X. Fratres Danorum tollunt formidine sanctum.</item>
+<item> XI. Dum referunt sanctum, sanatur languidus unus.</item>
+<item> XII. Nec non hydropicus reditu salvatur et ejus.</item>
+<item> XIII. Unius pueri refovetur debile corpus.</item>
+<item> XIV. De quodam caeco contracto et corpore toto.</item>
+<item> XV. Donatur visu quaedam muliercula caeca.</item>
+<item> XVI. Cujusdam vincti rumpuntur vincula ferri.</item>
+<item> XVII. Luditur illusor quidam dum pervenit ad nos.</item>
+<item> XVIII. Erigitur sancti in festo contracta puella.</item>
+<item> XIX. Altera peste pari quaedam fit sana puella.</item>
+            </list>
+</p>
+</div>
+      </div>
+
+<div type="textpart" n="4">
+        <head>CAPITULA LIBRI III.</head>
+<div type="textpart" n="1">
+          <head>PROLOGUS.</head>
+<pb ed="PL" n="1433C"/>
+<p>
+            <emph>
+              <note>( <hi>Nihil habet notatu dignum.</hi> )</note>
+            </emph>
+<list>
+<item>CAP. I. In visu vidit mulier paupercula sanctum.</item>
+<item> II. Sanctus furantem quemdam increpat atque flagellat.</item>
+<item> III. In sancti festo moritur muliercula texens.</item>
+<item> IV. Erigitur quaedam misere contracta puella.</item>
+<item> V. Ad sanctum ductus donatur lumine caecus.</item>
+<item> VI. Quidam contractus toto fit corpore sanus.</item>
+<item> VII. Salvatur quidam a misero cruciatu oculorum.</item>
+            </list>
+
+<pb ed="PL" n="1434C"/>
+<list>
+<item> VIII. Solvitur unius hominis contractio dira.</item>
+<item> IX. Quidam sanatur cunctos per corporis artus.</item>
+<item> X. Fit sanus cui damnarat contractio laevam.</item>
+<item> XI. Cujusdam erigitur contracta sinistra puellae.</item>
+<item> XII. Laetatur quaedam salva muliercula dextra.</item>
+<item> XIII. Contracti pueri sanatur debile corpus.</item>
+<item> XIV. Eloquium recipit primaevo a tempore mutus.</item>
+<item> XV. Contractus puer in cunis salvatur et unus.</item>
+<item> XVI. Danus corrigitur divino jure superbus.</item>
+            </list>
+          </p>
+<p>
+            <emph>
+              <pb ed="PL" n="1433"/>( <hi>Miracula superioribus indicata capitulis, ab Ingelramno descripta, hic praetermittimus, cum praeter metri
+formam nihil habeant diversum ab iis quae narrat auctor primarius <note>(apud MABILL. saec. II Bened., pag. 222)</note>
+              </hi>. <hi>Addidit Ingelramnus librum quartum de relatione corporis S. Richarii et miraculis exinde consecutis, quem
+librum ex saeculo V Benedictino statim exhibemus.</hi> 
+)</emph>
+
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="5">
+        <head>LIBER QUARTUS SIVE <hi>Relatio S. Richarii abbatis ex Sithiensi monasterio in Centulense.</hi> <note>(Ex ms. codice Centulensi et Aprili Bollandiano.)</note>
+        </head>
+<div type="textpart" n="1">
+          <head>I. <hi>Metrice Richarii descripta relatio sancti.</hi> </head>
+<pb ed="PL" n="1433D"/>
+<l>Hactenus antiqui retinet quae pagina libri</l>
+<l>Carmine prout valui cecini miracula sancti</l>
+<l>
+<pb ed="PL" n="1434D"/>Hinc ea complectar proprius quae vidit ocellus.</l> 
+<l>Ingenio validus, magnis opibus quoque fultus</l>
+<l>Arnulfus patriam possedit marchio nostram.</l> 
+<l>
+<pb ed="PL" n="1435A"/>Hanc etiam fraude ut per plura solebat adeptus,</l>
+<l>Transtulit hinc sanctum, cupiens tam nobile lucrum</l>
+<l>Cum quisdam sanctis propriae regionis habere.</l> 
+<l>Hic jam longaevus deponens tegmina carnis,</l>
+<l>Filius ut nati jussit fieri suus haeres,</l>
+<l>Praesentabat avum proprio qui nomine tantum.</l> 
+<l>Post regem primus regni tunc jura tenebat.</l> 
+<l>Vir humilis cunctis, cunctis pius atque benignus,</l>
+<l>Filius Hugonis Magni, dux inclytus Hugo:</l>
+<l>Postea regali qui sublimatus honore</l>
+<l>Rexit Francorum miro moderamine regnum.</l> 
+<l>Hic graviter tolerans fraudem supra memoratam,</l>
+<l>Restituit patriae quaecunque erepta fuere.</l> 
+<l>Utque magis celebris fieret regressio sancti,</l>
+<l>
+<pb ed="PL" n="1435B"/>Praecipit immensam populi glomerare catervam.</l> 
+<l>Nec solum nostrae convenit concio terrae:</l>
+<l>Quin etiam ex multis facta est collectio Francis:</l>
+<l>Relliquias sancti posthaec mandat sibi reddi.</l> 
+<l>Accipiens cujus praecepta puer memoratus</l>
+<l>Efficitur moestus tanto pretio cariturus.</l> 
+<l>Sed reputans si despiciat non esse salubre</l>
+<l>Reddidit invitus, veritus ne forte coactus.</l> 
+<l>Jam tandem praeclara dies illuxerat orbi,</l>
+<l>Qua debet fieri tam grata receptio sancti.</l> 
+<l>Procedunt partes, gaudentes et lacrymantes.</l> 
+<l>Namque illi tradunt quod semper habere volebant,</l>
+<l>Isti suscipiunt sine quo nec vivere curant.</l> 
+<l>
+<pb ed="PL" n="1435C"/>Postea primores populi jurare rogantur,</l>
+<l>Quidquam ut non desit penitus de corpore sancti.</l> 
+<l>Quo facto, nostri festinavere reverti.</l> 
+<l>O memoranda dies, o lux votive colenda,</l>
+<l>Fines dignatur patrios qua visere sanctus!</l> 
+<l>Hujus laetitiam vix enarrare diei</l>
+<l>Sufficiet quisquam, quisquam vix gaudia tanta,</l>
+<l>Adventus sancti quae concutiebat ubique.</l> 
+<l>Ad quascunque etenim venit processio villas,</l>
+<l>Obvia cunctorum procedit turba colonum,</l>
+<l>Ac prae laetitia gemitus ad sidera jactant.</l> 
+<l>Ante sed ad templum, quantum est spatium prope leugae,</l>
+<l>Quam pervenissent, dux jam praefatus equino</l>
+<l>Descendens dorso, nudis incedere plantis</l>
+<l>
+<pb ed="PL" n="1435D"/>Incipit, et propriis scapulis portare feretrum,</l>
+<l>Et secum plebis qui visi nobiliores.</l> 
+<l>Illud tamque diu portat lacrymis madefactus,</l>
+<l>Altari donec gaudens proprio imposuisset.</l> 
+<l>
+<pb ed="PL" n="1436A"/>Sed jam divina quid sit virtute peractum</l>
+<l>Perpendat lector. Sancti meritis sociatis</l>
+<l>Haec quam praedixi facta est regressio sancti</l>
+<l>Tempore quo plenis campus flavescit aristis.</l> 
+<l>Sed tot militibus quae sufficerent quia tecta</l>
+<l>Non fuerant, cultos sese sparsere per agros.</l> 
+<l>Dicere quis poterit fuerit quam diruta messis</l>
+<l>Pene omnis, pedibus dum conculcatur equorum</l>
+<l>Pars quaedam, quaedam dum pars depascitur ore?</l> 
+<l>Usta est pars etiam stabilita ardente culina</l>
+<l>Partibus in multis, cocta radicitus herba.</l> 
+<l>Tandem discedunt, nuda tellure relicta.</l> 
+<l>Mira loquar: paucis transactis fere diebus,</l>
+<l>Ecce incredibilis coepit succrescere messis</l>
+<l>Fructifera, ac demum cum tempus et hora metendi</l>
+<l>
+<pb ed="PL" n="1436B"/>Instaret, totos videas flavescere campos,</l>
+<l>Ac si nil damni regio perpessa fuisset.</l> 
+<l>Haec cernens meritis patrata fuisse Richari,</l>
+<l>Ad laudes Domini populus se contulit omnis.</l> 
+</div>
+
+<div type="textpart" n="2">
+          <head>II. <hi>Quod lapsi in puteum vixerunt vir mulierque.</hi> </head>
+<l>In sancti mirum fuit et virtutibus illud,</l>
+<l>Ipsius festum quia plebs dum multa adiisset,</l>
+<l>Forte secus templi introitum puteus fuit, ex quo</l>
+<l>Jamdudum laticis penitus defecerat unda,</l>
+<l>Os cujus veteri fuerat de vimine clausum.</l> 
+<l>Ignari super hunc dum vadunt vir mulierque,</l>
+<l>Ipsius in magnum lapsi cecidere profundum.</l> 
+<l>Quis dubitaret eos mortis discrimen obisse?</l> 
+<l>
+<pb ed="PL" n="1436C"/>Cernuntur tamen a putei convalle reducti,</l>
+<l>Non solum vivi, toto sed corpore sani.</l> 
+</div>
+
+<div type="textpart" n="3">
+          <head>III. <hi>Quod vescens quidam piscis glutivit aristam.</hi> </head>
+<l>Exercebat ovans ex consuetudine Palmas</l>
+<l>Plebs Domini, quidam sumens cum clericus escam</l>
+<l>Cum monachis, ortus non vili stirpe parentum,</l>
+<l>Unius incautus piscis glutivit aristam.</l> 
+<l>Angorem cujus sentiscens vespere facto</l>
+<l>Tentat rejicere hanc valeat si forte vomendo.</l> 
+<l>Sed quia non potuit, gravior fit luce sequenti.</l> 
+<l>Tertia namque dies praetendit deteriora,</l>
+<l>Ac demum in quarta tractat de morte futura,</l>
+<l>Disponens etiam fuerant quae congrua visa.</l> 
+<l>Abbas et fratres veniant se visere mandat:</l>
+<l>Quis ad se ingressis tantum de morte locutus,</l>
+<l>
+<pb ed="PL" n="1436D"/>Poscit cum monachis sepeliri quo mereatur.</l> 
+<l>Pro Domini Coena, quinta sed luce verenda</l>
+<l>Hunc sancti ad templum deducit turba parentum</l>
+<l>
+<pb ed="PL" n="1437A"/>Tempore quo fratres celebrant solemnia missae:</l>
+<l>Suffultusque viris dextra laevaque duobus,</l>
+<l>Jam ferme exspirans sanctam conscendit ad aram.</l> 
+<l>Cui postquam imposuit quosdam pro munere libros,</l>
+<l>Nititur ut valuit retro deflectere gressum.</l> 
+<l>Sed vix conversus nutu tangente superno</l>
+<l>Sensit aqua tepida perfundi corpore toto</l>
+<l>Semet, et exclamat quia nil angoris habebat.</l> 
+<l>Ex hoc nos etiam tanquam de morte reducto</l>
+<l>Laetamur, Domino porrectis laudibus alto.</l> 
+</div>
+
+<div type="textpart" n="4">
+          <head>IV. <hi>De fabro templi tecto qui corruit alto.</hi> </head>
+<l>Ingelvinus erat lignorum caesor apud nos,</l>
+<l>Qui templi solitus sarcire ruentia tecta,</l>
+<l>Ardua praesumens etiam conscendere plura.</l> 
+<l>
+<pb ed="PL" n="1437B"/>Hic Paschae in feriis templi campanar adivit</l>
+<l>Signi disruptum funem religare rogatus</l>
+<l>Injuncto officio sibimet sed rite peracto</l>
+<l>Conatur tecti quoddam obturare foramen.</l> 
+<l>Sed deceptus spe qua se bene posse tenere</l>
+<l>Credidit, a celso dilapsus culmine templi</l>
+<l>Concidit, ac penitus horrendam mortem obiisset,</l>
+<l>Parietis in partem nisi vis divina tulisset:</l>
+<l>Cujus porrecti lapides sic forte fuere,</l>
+<l>Ut per circuitum posses incedere templi</l>
+<l>Tutius utque per hos valuisset figere gressus,</l>
+<l>Desuper adjunctum munimen erat podiorum, etc.</l> 
+</div>
+
+<div type="textpart" n="5">
+          <head>V. <hi>Quod vixit templum scandens insana puella.</hi> </head>
+<l>Unius in rabiem fuerat mens versa puellae,</l>
+<l>Quae sensu pravo stimulante errabat ubique.</l> 
+<l>
+<pb ed="PL" n="1437C"/>Haec villae triviis peragratis tempore noctis,</l>
+<l>Dum matutinos vigiles essemus ad hymnos,</l>
+<l>Ut mos est, portas templi aspiciens patefactas,</l>
+<l>Intrat vociferans ac frendens horrida verba.</l> 
+<l>Ad vocisque sonum torquens vestigia nostrae,</l>
+<l>Offendit scalam quae transmittebat ad alta.</l> 
+<l>Ejus per gradus conscendere nescia coepit:</l>
+<l>Sed postquam ipsius coepit contingere summum</l>
+<l>Per porrectarum sic discurrendo petrarum</l>
+<l>Fracturas, sicut mos est, incessit amentum.</l> 
+<l>
+<pb ed="PL" n="1438A"/>Cui dubium est illam mortis subiisse ruinam</l>
+<l>Quod tamen et fecit, mortis nec damna subivit.</l> 
+<l>Quin etiam vadens ac discurrendo pererrans,</l>
+<l>Venit ad introitum cochleae qua culmina templi,</l>
+<l>Alta petebantur, quam longa est scandit et ipsam.</l> 
+<l>Post haec quid fecit, cujusquam dicere lingua</l>
+<l>Vix dum sufficiet. Non cessat denique voces</l>
+<l>Edere terrificas, per gyrum et currere templi.</l> 
+<l>Nullus et a quanto fuerit servata periclo.</l> 
+<l>Cognoscet penitus, nisi qui loca viderit ipsa.</l> 
+<l>Nos vero stupidi et formidine sollicitati</l>
+<l>Ipsius casu ne templum pollueretur.</l> 
+<l>Sed nondum fuerat quia tempus et hora loquendi</l>
+<l>Astanti turbae certatim significare</l>
+<l>Coepimus, ascendant, rapiant, secumque reducant.</l> 
+<l>
+<pb ed="PL" n="1438B"/>Nemo sed insanam praesumpsit tangere sanus.</l> 
+<l>Sponte sua tandem gressus rediit per eosdem.</l> 
+</div>
+
+
+
+
+
+
+
+<div type="textpart" n="6">
+          <head>VIII. <hi>Quod sancti in festo pluviae cessaverit unda.</hi> </head>
+          <head>IX. <hi>Praedones sancti nequeunt accendere lignum.</hi> </head>
+<l>Est quodam in pago Ambianense vocatus</l>
+<l>Mons Desiderii, vicus cui subjacet unus,</l>
+<l>Ecclesia est cujus sancti sub honore dicata.</l> 
+<l>Contra hoc castellum bellum coepere Royenses:</l>
+<l>Pluribus et villis populatis, vicus aditur,</l>
+<l>Qui, sicut dixi, templum sancti retinebat.</l> 
+<l>Hunc furia accensi praedones aggrediuntur,</l>
+<l>Non dubitaturi templum violare profani.</l> 
+<l>Forte secus templi sed stabat cereus aram:</l>
+<l>
+<pb ed="PL" n="1438C"/>Hunc praesumentes rapere, asportant abeuntes.</l> 
+<l>Sed postquam ad proprias sedes potuere reverti,</l>
+<l>Quam secum tulerant tentant accendere ceram:</l>
+<l>Appositum sibi sed prorsus sic reppulit ignem,</l>
+<l>Ac si in materiam lapidum conversa fuisset.</l> 
+<l>Quod rursum tentant, rursumque frustra laborant.</l> 
+<l>Poenitet hoc pacto sancti violasse secreta</l>
+<l>Illos, ac celeres templo sublata remittunt.</l> 
+<l>Haec a nonnullis sic gesta fuisse feruntur,</l>
+<l>Externus quamvis nobis locus ille fuisset.</l> 
+
+</div>
+</div>
+    </div></body></text></TEI>

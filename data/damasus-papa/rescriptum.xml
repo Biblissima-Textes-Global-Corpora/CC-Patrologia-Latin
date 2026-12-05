@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Rescriptum</title>
+      <author><persName>Damasus papa</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Damasus papa</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">130</biblScope>
+        <biblScope unit="column" from="5C" to="6D"/>
+        <idno type="mlat-text">9323</idno>
+        <idno type="mlat-source">DamPap.Rescri2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/942/4296/9323"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Rescriptum</head>
+<p>
+          <pb ed="PL" n="5C"/>Beatissimo fratri et coepiscopo AURELIO DAMASUS.</p>
+<p>Scripta sanctitatis tuae debita veneratione suscepimus,
+in quibus sitire venerationem ac prudentiam
+tuam apostolica instituta (ut dignum erat) cognovimus.
+Qua de re quaedam ex his quae petisti misimus, et
+quaedam adhuc cum iterum miseris, mittere cupimus.
+Nullum tamen a beati Petri principis apostolorum
+fine praedecessorum nostrorum praetermisimus,
+de quorum statutis aliquid tibi per Ammonium presbyterum
+et Felicem diaconum sub certis signaculis
+non mitteremus. Quae te et custodire optamus, et
+aliis praedicanda ac publicanda mandamus, ut ab
+omnibus inviolate debita veneratione custodiantur,
+et inviolate serventur, atque ab omnibus futuris
+temporibus diligenter venerentur, quia violatores
+voluntarie canonum graviter a sanctis Patribus judicantur,
+et a Spiritu sancto (cujus instinctu ac dono
+dictati sunt) damnantur, quoniam blasphemare Spiritum
+sanctum non incongrue videntur, qui contra
+eosdem sanctos canones non necessitate compulsi,
+<pb ed="PL" n="5D"/>
+sed libenter, ut praefixum est, aliquid proterve
+agunt, aut loqui praesumunt, aut facere volentibus
+sponte consentiunt. Talis enim praesumptio manifeste
+unum genus est blasphemantium Spiritum sanctum,
+<pb ed="PL" n="6C"/>
+quoniam, ut jam praelibatum est, contra eum
+agit cujus impulsu et gratia iidem sancti editi sunt
+canones. Diabolica vero nequitia plerosque subtiliter
+fallere solet, et ita quorumdam imprudentiam per
+similitudinem pietatis saepissime illudit, ut pro salutaribus
+nocitura persuadeat. Idcirco norma sanctorum
+canonum qui sunt Spiritu Dei conditi, et totius
+reverentia consecrati, fideliter a nobis est scienda, et
+diligenter tractanda, ne quovis modo sanctorum Patrum
+statuta absque inevitabili necessitate (quod absit)
+transgrediamur, sed fidelissime per ea gradientes,
+cum eis qui eos instinctu condiderunt divino
+mercedis gloriam, et laboris cumulum eorum meritis
+auxiliante Domino habere mereamur. His itaque rite
+deliberatis, et ad ecclesiarum vestrarum notitiam
+nostra deliberatione perlatis, parere vos eorumdem
+sanctorum canonum regulis summopere convenit, ne
+in aliquo eis obviare quorumdam ignavia faciat, sed
+vestra sapiens et sana doctrina quae cupit vos per
+omnia placere Deo illis cohaeredes et comparticipes
+<pb ed="PL" n="6D"/>
+coelestis regni in sedibus fideles cooperatores ostendat.
+Data XVI Kalend. Junii, Gratiano et Ciritio IV
+consulibus.
+
+</p>
+      </div>
+</div></body></text></TEI>

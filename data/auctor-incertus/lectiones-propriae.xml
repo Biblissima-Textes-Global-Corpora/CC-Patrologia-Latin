@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Lectiones propriae</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1845">1845</date>
+        <biblScope unit="volume">20</biblScope>
+        <biblScope unit="column" from="317A" to="318B"/>
+        <idno type="mlat-text">7071</idno>
+        <idno type="mlat-source">AucInc.LecPro</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/516/7071"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>DIE II DECEMBRIS. <hi>In Festo Sancti</hi> 
+ CHROMATII <hi>episcopi Aquileiensis.</hi> 
+<pb ed="PL" n="317A"/> 
+LECTIO IV.
+</head>
+<p>CHROMATIUS una cum Eusebio non
+tam natura quam morum aequalitate germano, a
+teneris annis Aquileiensi clero ascriptus est. Egregiis
+ornatus moribus, totum se Deo atque ecclesiasticis
+studiis consecravit, in quibus ita profecit,
+ut inter Aquileienses clericos doctrina et sanctitate
+emineret: ad quorum privatam gloriam, ut
+scribit sanctus Hieronymus, publica haec accessit
+et aperta confessio, quod per eos ab urbe Aquileiensi
+Ariani dogmatis virus exclusum fuit. Presbyter
+a sancto Valeriano ordinatus, in ejus locum
+suffectus est, atque a sancto Ambrosio consecratus
+<pb ed="PL" n="317B"/>
+fuisse perhibetur.</p>
+<p>
+            <emph>LECTIO V.</emph>
+          </p>
+<p>Factus episcopus, Nicaenam fidem,
+et disciplinam ecclesiasticam acerrime defendit.
+Origenianos errores ab omni tam Orientis, quam
+Occidentis Catholicorum synodo proscriptos,
+pari et ipse sententia cum sancto Anastasio Romano
+Pontifice damnavit: exortisque inde simultatibus
+inter eumdem doctorem maximum, et
+<pb ed="PL" n="318A"/>
+Rufinum presbyterum, ut finis silentio imponeretur,
+diligentissime curavit. Sed piam sanctissimi
+Praesulis sollicitudinem in primis agnovit
+sanctus Joannes Chrysostomus, cujus causam
+apud Honorium Imperatorem tanta fide ac religione
+defendendam suscepit, ut sinceram illius
+ac ferventem erga se charitatem demiratus Chrysostomus;
+datis ad eum litteris, vehementer gratulatus sit.</p>
+<p>
+            <emph>LECTIO VI.</emph>
+          </p>
+        <p>Sacrarum Litterarum studium caeteris,
+quae pastore digna sunt, muneribus adjunxit
+semper; vir, Beati Hieronymi sententia, episcoporum <hi>(LXXXII)</hi> 
+ sanctissimus, atque doctissimus.
+Ejus potissimum hortatu idem Sanctus Doctor
+Hebraea volumina latino sermone transtulit, ac
+<pb ed="PL" n="318B"/>
+Prophetarum libros commentariis illustravit,
+quorum aliquot CHROMATII nomine inscripsit.
+Tractatus et ipse edidit in Evangelium Matthaei,
+eruditione ac pietate insignes. Denique cum Aquileiensem
+Ecclesiam annos duodeviginti sanctissime
+rexisset, ad coelestem vitam quarto Nonas
+Decembris migravit.
+</p>
+</div>
+</div></body></text></TEI>

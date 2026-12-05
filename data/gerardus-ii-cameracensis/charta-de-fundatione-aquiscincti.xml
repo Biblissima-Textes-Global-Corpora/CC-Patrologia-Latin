@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta de fundatione Aquiscincti</title>
+      <author><persName>Gerardus II Cameracensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Gerardus II Cameracensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">150</biblScope>
+        <biblScope unit="column" from="1382" to="1382"/>
+        <idno type="mlat-text">10344</idno>
+        <idno type="mlat-source">GeIiCa.ChDeFuA</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1982/5310/10344"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta de fundatione Aquiscincti</head>
+
+<p>GERARDUS secundus, Cameracensium Dei gratia
+episcopus, omnibus Christi fidelibus, aeternam beatitudinem.</p>
+<p>Duo milites, parochiani nostri, genere et divitiis
+praeclari, Valterus scilicet et Sicherus, mundanae
+militiae cingulum deponentes, omnem hujus mundi
+proprietatem contemnentes, theoricam vitam sequi
+spoponderunt, seque et sua omnia Deo dedentes,
+ipsi solum in perpetuum deservire promiserunt,
+locumque qui Aquicinctus dicitur elegerunt; ecclesiam
+inibi volentes restaurare, quam a S. Gerdanio,
+in eodem loco eremiticam vitam ducente, audierant
+quondam aedificatam fuisse. Hoc autem consilium
+Valterus scilicet ac Sicherus, Valterus per matrem,
+<pb ed="PL" n="1382"/>
+Sicherus per uxorem, confirmatum Ansello aperuerunt.
+Ipse vero Ansellus insulam illam Aquicinii,
+et arundinetum pertinens ad eam, et villam quae
+Vedretum dicitur, eidem insulae contiguam, quae a
+nobis in beneficium tenebat, in manu mea reddidit,
+et ego ea in jus perpetuum donavi ecclesiae ipsius
+Aquicinii. Signum Widonis archidiaconi. S. Widrici
+arch. S. Anselli. S. Vilardi, Johannis, Fulconis,
+Ingebrandi, Huberti, Wlferi, Alardi, S. Vualteri
+Castellani Duacensis, S. Clarebaldi. Actum est hoc
+anno ab Incarnat. Domini 1079, indict. XI, anno
+Henrici regis XXVI, praesulatus vero domini Gerardi
+II, Cameracensis episcopi IV.
+
+</p>
+      </div>
+</div></body></text></TEI>

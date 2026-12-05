@@ -1,0 +1,2262 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Gesta Alberonis archiepiscopi</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">154</biblScope>
+        <biblScope unit="column" from="1299" to="1338B"/>
+        <idno type="mlat-text">10501</idno>
+        <idno type="mlat-source">AucVar.GeAlAr</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/5466/10501"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>PRAEFATIO.</head>
+<p> <hi>Cum archiepiscoporum Treverensium historia Gestorum continuatione usque ad Meginheri obitum descripta
+esset, Alberonis viri illustris, fortis atque ingeniosi tempora secuta sunt, quae ecclesiam penuria depressam nova
+gloria extulerunt, et Treverensibus magnas in rebus publicis imperii Germanici gerendis partes contulerunt.
+Ideo mirum esse nequit, quod plures in ejus laude canenda et scribenda versati sunt, alter episcopo nisi fallor
+vivo, alter sub Hillino Alberonis successore</hi>. <hi>Primus carmine hexametro archiepiscopi Vitam usque ad</hi> 
+A. C. 1145 <hi>descripsit, mox strictius, mox uberius de rebus publicis et ecclesiasticis locutus, sed ubique eorum
+quae narranda duxit bene gnarus, quippe qui in urbe Treverensi vixisse et pleraque suis oculis auribusve percepisse
+videatur. Etiam chartas quasdam adhibuit totamque narrationem Gestis antiquis quasi breve supplementum
+addidit</hi>.</p>
+<p> <hi>Altius Baldericus rem aggressus est, cum aliquot post Alberonis mortem annis hujus Vitam narranaam
+susciperet. Ipse tunc magister erat scholarum, ab ipso Alberone a. 1147 in hoc munus evocatus. Natus enim
+in dioecesi Leodiensi, villa Florinensi, ad papae Eugenii curiam se applicuerat. Quem cum, papa in Galliam
+profecto, in urbe Parisiensi  « causas dicentem et saepe apposite perorantem » , ut ipse narrat, Albero audivisset,
+secum Treverim adduxit, et scholae ecclesiae S. Petri praefecit</hi>. <hi>Inde ab hoc tempore archiepiscopo
+familiaris fuit eumque in itineribus nonnunquam comitatus est</hi>, <hi>ita ut res ab illo postea gestas
+bene perspectas haberet, et tam veritatis studio quam Alberonis amore ut eas posterorum memoriae commendaret
+induci posset. Vixit pluribus annis post sub Hillino archiepiscopo, et, vel ipsius vel aliorum chartis,
+<pb ed="PL" n="1299"/>
+annis 1152, 1154, 1156 et 1157 nominatur; a. 1156 ecclesiae S. Simeonis praepositus erat</hi>. <hi>Postea vero
+nemo ejus mentionem fecit</hi>.</p>
+<p> <hi>Insigne vero scientiae et ingenii testimonium Wibaldus abbas Stabulensis Balderico dedit, cum hic scholam
+Treverensem regere coepisset</hi>; <hi>neque Baldericus opere suscepto et finito bonam opinionem fefellisse judicandus
+est. Sermonem magis floridum quam siccum judicaveris, hinc inde poetarum Horatii et Ovidii locis
+exornatum</hi>, <hi>et ipse auctor se veterum scriptorum laudes aemulari apertis verbis dicit</hi>. <hi>Neque tamen
+fines rerum scriptori constitutos egressus esse videtur, sed plerumque apte et simpliciter quae gesta sunt
+enarravit. Praefatione brevi sed concinna lectoribus veri amorem probavit, et quamvis archiepiscopi laudes
+non tacere sed viri egregii res admiratione dignas celebrare voluerit, neutiquam tamen partium studio se
+abripi passus est. Primis, nisi fallor, annis Friderici imperatoris pacificis et quietis de lite regni et ecclesiae,
+qua Albero valde implicatus fuerat, integre judicavit, et regis Alberoni infensi epistolam narrationi inseruit</hi>;
+ <hi>postea quae minus comperta habuit aperte professus</hi>, <hi>ubi vero monumenta fide digna recipere
+potuit haec secutus est. Pluribus locis Balderici narratio cum Gestis illis metricis ita convenit, ut
+alter altero usus esse videatur</hi>. <hi>Sed uterque semper etiam propria habet, et quum poeta ille jam ante
+Balderici adventum libro finem dederit, Baldericus vero multo sit uberior et copiosior</hi>, <hi>hunc illius carmen
+vidisse quidem sed nonnisi paucis locis adhibuisse putarim. Post a. 1145 hic scriptos fontes nullos habuit,
+et hac potissimum libri parte propter rerum copiam et fidem magni est faciendus.</hi> </p>
+<p> <hi>Utrumque librum poetae et Balderici scriptor ille Treverensis penes se habuit, qui in cod. S. Mathiae, Trever.
+n. 1341 supra</hi> C1 <hi>nominato, Gestis brevem continuationem usque ad a. 1152 adjecit, sed praecipue Baldericum
+presso pede secutus est. Postea poeta diu latuit, Baldericus vero a Browero aliisque lectus, ab Hontheimio 
+ <note>(Prodr. II, p. 767)</note> et Wyttenbachio <note>(tom. I, p. 217 sqq.)</note> editus est.</hi> </p>
+<p> <hi>Gesta metrica in cod. Vindobonensi Hist. prof. N. 1069, supra</hi> B1., <hi>primus Pertzius invenit, eoque flagitante V.
+cl. Chmel descripsit; cujus exemplar huic editioni parandae fundamentum fuit.</hi> </p>
+<p> <hi>Codex Treverensis n. 1387 (IV), olim fortasse S. Mariae ad Martyres membr., s.</hi> XII <hi>ex., qui octo
+quaternionibus et 3 foliis constat, et elegantius quam diligentius scriptus est, Balderici Gesta Alberonis continet.
+Quem a. 1840 in bibliotheca Treverensi cum editis accurate contuli, et nunc erroribus correctis quam
+fidelissime exprimendum curavi. Singulari quodam folio voluminis initio archiepiscopi imago cernitur, hac
+inscriptione addita:</hi> Domnus Albero archiepiscopus Trevirorum. <hi>Ex hoc codice descriptus est alter chartaceus
+saec.</hi> XVI, <hi>nunc N. 1388 (1281) indicatus. quem in libro edendo prorsus seponendum duxi.</hi> </p>
+<p> <hi>Kiliae pridie Kalendas Maias a.</hi> 1847.</p>
+<p>
+          <emph>G. WAITZ.</emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>GESTA METRICA AUCTORE ANONYMO.</head>
+<l> <hi>Non valeo lingua gestis depromere digna</hi> </l>
+<l> <hi>Hujus pontificis; sed pauca rogatus amicis</hi> </l>
+<l> <hi>Digero sermone ceu vix queo justiciore.</hi> </l>
+<l> <hi>Musa fave, mendosa cave, cum plura revolvas.</hi> </l>
+<l> <hi>Pastor age, dic presul ave, cum pauca resolvas.</hi> </l>
+<l>
+<pb ed="PL" n="1301A"/>Ortus erat celebri vir de regione Metensi;</l>
+<l>Post et in ecclesia puer est nutritus in illa</l>
+<l>Inque inventute per regni climata late</l>
+<l>Claruit. Et Romae jam tunc diffusus ubique</l>
+<l>Error magnus erat, quia papam cesar habebat</l>
+<l>Fraude dolo captum, sic juramenta coactum,</l>
+<l>Ut nunquam sese banniret, iniqua dedisse.</l> 
+<l>Sed fedus ruptum, cogentibus ecclesiarum</l>
+<l>Principibus, grande belli succenderat ignem.</l> 
+<l>Paxque negata bonis fuit omnibus ecclesianis,</l>
+<l>Ecclesiae nati fuerant qui sic vocitati;</l>
+<l>Cedibus ac predis intentis Heinriciadis,</l>
+<l>Sic appellatis Heinrici nomine regis.</l> 
+<l>Hec jam de parte quadam perstrinximus ante;</l>
+<l>Quare non esse liquet hec replicare necesse.</l> 
+<l>
+<pb ed="PL" n="1301B"/>Tunc de quo loquimur velut insuperabile robur</l>
+<l>Creverat Albero, cepitque patescere clero;</l>
+<l>Primum cesarianis, post magnatibus ipsis</l>
+<l>Innotuit, crebro contraria multa gerendo.</l> 
+<l>Nec non pontificem propria de sede Metensem</l>
+<l>Adelberonem, non equa sibi sapientem,</l>
+<l>Officioque suo fecitque carere sepulchro.</l> 
+<l>Cui successorem sanctum primo Theogerum,</l>
+<l>Hinc Stephanum fieri, spreto satis imperiali</l>
+<l>Obtinuit jure. Qua causa rege furente,</l>
+<l>Mandatum multis ejus de funere mortis;</l>
+<l>Quod multis gratum fuit, et satis insidiatum</l>
+<l>Romam pergenti seu per regnum gradienti.</l> 
+<l>Evasit vero mortis vicinia crebro.</l> 
+<l>
+<pb ed="PL" n="1301C"/>Sepe per infestos veluti paraliticus hostes,</l>
+<l>Impositus carro, juncto protractus asello,</l>
+<l>Transiit inmunis, sibi preduce paupere quovis.</l> 
+<l>Nam commentato facies superoblita fuco</l>
+<l>Hunc abscondebat; agapes quoque suscipiebat</l>
+<l>Illorum qui se meditabantur jugulare.</l> 
+<l>Sic Romam, sic ibat eo quocumque volebat.</l> 
+<l>Et contempnentes papae decreta Metenses</l>
+<l>Taliter angebat, quod nullus eos sepelibat</l>
+<l>Defunctos, donec se plebs vesana novisset</l>
+<l>Romanae sedi numquam debere reniti.</l> 
+<l rend="indent">Hic igitur nactus Trevirorum pontificatus</l>
+<l>Sedem, jam dictum Stephanum nunc ante Metensem,</l>
+<l>Hactenus adversum tribus his metropolitanis</l>
+<l>
+<pb ed="PL" n="1301D"/>Nostris, Brunoni, Godefrido vel Meginhero,</l>
+<l>Forte resistentem, sibi nec parere volentem,</l>
+<l>Ut voluit tandem parere coegit eundem.</l> 
+<l>Ceperat inde rei propriae sic consiliari,</l>
+<l>Banno refrenans a predis compatriotas;</l>
+<l>Et per episcopium tendens acies oculorum,</l>
+<l>Undique corrasit sibi quod mens utile suasit.</l> 
+<l rend="indent">Vers. 55.</l>
+<l>
+<pb ed="PL" n="1302A"/>Et nec cenobiis propriis hac parte pepercit;</l>
+<l>Et minus Eucharii dicto de nomine Christi,</l>
+<l>Quod nimis attrivit nimium nimiumque gravavit.</l> 
+<l>Hinc ad cenobium Maximini repetendum</l>
+<l>Intendens animum, magnarum pondera rerum</l>
+<l>Aggreditur, et regis ad Italiam properantis</l>
+<l>Lotarii comitatur iter, totumque per annum</l>
+<l>Illius obsequium numquam defessus agebat.</l> 
+<l>Tam papae quam regis ibi fit carus honori,</l>
+<l>Cisalpinarum legatus et ecclesiarum</l>
+<l>Efficitur, redituque suo corpus Megenheri</l>
+<l>Quondam pontificis et decessoris abinde</l>
+<l>Transtulit, inque domo sancti Petri tumulavit.</l> 
+<l rend="indent">Mox nimium durae subeunt discrimina curae.</l> 
+<l>
+<pb ed="PL" n="1302B"/>Quippe suum castrum quod nomine dicitur Ararum,</l>
+<l>Dum fuerat peregre, pervasum fraude latronum;</l>
+<l>Mors quoque Lotarii regis diffusa per urbes.</l> 
+<l>His consternatus, tacitus paulisper agebat;</l>
+<l>Sed confortatus animum viresque trahebat,</l>
+<l>Miliciamque suam populum cives Trevirorum</l>
+<l>Aggregat in castrum, circumdedit obsidione,</l>
+<l>Post paucosque dies, sed non sine sanguine, cepit;</l>
+<l>Et sibi vicinum Nanterum nomine clarum.</l> 
+<l>Preterea missis hic circumquaque ministris,</l>
+<l>Pontifices et primores collegit in unum</l>
+<l>Quo fluit in Renum Mosella decus fluviorum,</l>
+<l>Et quem predixi Counradum nomine regem</l>
+<l>Constituitque suis hunc rebus honorificavit</l>
+<l>
+<pb ed="PL" n="1302C"/>Et sumptu; mox hunc ad Aquis castrum properantem,</l>
+<l>Ut, ceu mos veterum constat, benediceret illum,</l>
+<l>Prosequitur; sed non quoquam procedere quivit</l>
+<l>Hac re velle suum, quia presul Coloniensis</l>
+<l>Hoc interrupit, proprii dicens fore juris</l>
+<l>Ungeret ut regem. Cujus si quis rationem</l>
+<l>Considerare velit, citius cognoscere quibit,</l>
+<l>Quod rationis inops numquam subsistere possit.</l> 
+<l>Claret enim cunctis, quoniam primas Treberensis</l>
+<l>Omnibus ecclesiis Gallorum Germaniaeque</l>
+<l>Presideat jure, quo summa negotia quaeque</l>
+<l>Disponat. Sicut legimus, cum mortuus esset</l>
+<l>Lotharius, quondam rex falso, sed verus adulter</l>
+<l>
+<pb ed="PL" n="1302D"/>Existens, Treberis cum nullus episcopus esset,</l>
+<l>Thietgaudus quoniam presul peregrinus obisset:</l>
+<l>Qui tunc presul erat Adventius ille Metensis</l>
+<l>In vice primatis Karolum--quasi tercius illo</l>
+<l>Nomine pollebat--statuit regemque sacravit.</l> 
+<l>Sed forsan dicent, quod eorum presul obisset</l>
+<l>Tunc, etiam quod nos verum fore non reprobamus.</l> 
+<l rend="indent">Vers. 103.</l>
+<l>
+<pb ed="PL" n="1303A"/>At sibi subjectis vicis ejus jura licebat</l>
+<l>Ocius implere, sibi lex si prisca favisset,</l>
+<l>Quam modo divitiis calcant fastuque moderni,</l>
+<l>Ut, quia pauperior est hec sedes Treberensis,</l>
+<l>Propterea sit et inferior locupletibus illis.</l> 
+<l>Hec modo sufficiant. Albero tamen satagebat</l>
+<l>Regis ad obsequium pre cunctis esse paratus</l>
+<l>Rex quoque pre reliquis hunc semper honore colebat,</l>
+<l>Ejus consiliis crebro feliciter usus,</l>
+<l>Precipue quando Saxones arma movendo</l>
+<l>Viribus inmensis hunc infestare parabant.</l> 
+<l>Quo sumptu magno veniens et milite multo,</l>
+<l>Obtinuit laudis palmamque suae probitatis.</l> 
+<l>Hoc mediante tamen per pacis condicionem</l>
+<l>
+<pb ed="PL" n="1303B"/>Omissum bellum, populusque domum remeavit.</l> 
+<l rend="indent">Pro quibus ac aliis ab eodem tam bene gestis,</l>
+<l>Et quia non juste subtracta fuit Treberensi</l>
+<l>Ecclesiae, quondam de cujus proprietate</l>
+<l>Et fundo vere legitur constructa fuisse,</l>
+<l>Ut testamenta referunt sub nomine regum</l>
+<l>Qui Dagobertus Pipinus Karolusque fuerunt,</l>
+<l>Hanc abbatiam Maximini nomine dictam</l>
+<l>Rex sibi restituit, Petro per eumque beato.</l> 
+<l>Sed monachi, pulso paucis abbate Gerhardo</l>
+<l>Ante diebus, ei mox quendam substituerunt,</l>
+<l>Ignotum prorsus persona, religione;</l>
+<l>Hunc et distracto templi duxere metallo</l>
+<l>Vestibus atque sacris, Romanis hisque coemptis,</l>
+<l>Hunc ab apostolico mercedibus obtinuerunt</l>
+<l>
+<pb ed="PL" n="1303C"/>Abbatem fieri de more sibique sacrari.</l> 
+<l>Et confirmatum banno metropolitani</l>
+<l>Exemptum juri libertatemque tueri,</l>
+<l>Acriter exposcunt, exultantesque reducunt,</l>
+<l>Huncque suae sedi superimposuere latenter.</l> 
+<l>His certaminibus pertransiit integer annus.</l> 
+<l rend="indent">Quo grandis facto crevit metropolitano</l>
+<l>Cura, quod hec tanta sibi vis illata fuisset</l>
+<l>Contemptusque gravis ab eis quos semper amavit</l>
+<l>Romanis, quorum sese virtute putavit</l>
+<l>Omnes qui vellent se ledere vincere posse.</l> 
+<l>Sed quid ad hec ageret? Ne castrum rumperet illud,</l>
+<l>Quae sibi detulerant papae mandata vetabant;</l>
+<l>Introitusque suisque sibi non jure negatus.</l> 
+<l>
+<pb ed="PL" n="1303D"/>Ipse tamen cives ad talia bella furentes</l>
+<l>Crebro minis precibusque suis ab eis revocavit.</l> 
+<l>Motus preterea sua quod legatio spreta</l>
+<l>Esset ab ecclesiis hic presulibusque quibusdam,</l>
+<l>Omnibus impensis Romam festinus adivit,</l>
+<l>Expositisque viae causis, papaque favente,</l>
+<l>Obtinuit quae tunc voluit, victorque redivit.</l> 
+<l rend="indent">Vers. 153.</l>
+<l>
+<pb ed="PL" n="1304A"/>Atque sui voti compos effectus, ut illud</l>
+<l>Cenobium semper sibi successoribus atque</l>
+<l>Esset subjectum, per apostolicumque sigillum</l>
+<l>Hac re firmatam referens pro munere cartam.</l> 
+<l rend="indent">Sed graviora malis sunt orta prioribus exin.</l> 
+<l>Nam monachis factum fuerat presentibus istud.</l> 
+<l>His et apostolicus jussit metropolitani</l>
+<l>Dictis parere, simul abbati per eosdem</l>
+<l>Ecclesiae donum demandans suscipiendum</l>
+<l>Nutu pontificis sedisque manu Treberensis.</l> 
+<l>Sed cum decreto Romano presule spreto,</l>
+<l>Rursum conspirant huic introitumque negabant;</l>
+<l>Ob cujus meriti rem sunt anathematizati.</l> 
+<l>Sed querens veniam de banno solvitur abbas.</l> 
+<l>At monachi magnum super hoc fecere tumultum,</l>
+<l>
+<pb ed="PL" n="1304B"/>Et comitem castri Lucelenburhc antea dicti,</l>
+<l>Qui defensoris nomen susceperat horum</l>
+<l>Pontificique fidem juraverat auxiliumque,</l>
+<l>Cum septingentis corruptum pene talentis,</l>
+<l>Fraude doloque fide prima vel federe rupto,</l>
+<l>Efficiunt promtum quo bella moveret et arma</l>
+<l>Qui veluti nostis ut crudelissimus hostis,</l>
+<l>Cedibus ac predis capturis pluribus actis,</l>
+<l>Sacra profanavit, villas ac templa cremavit.</l> 
+<l>Heu pudet armatas acies hostemque superbum</l>
+<l>Ad portam Martis sanctique fores Symeonis</l>
+<l>Clavigero celi contraria signa tulisse!</l> 
+<l>Non locus hic muro sed vili prelia vallo,</l>
+<l>Hostilemque manum perpauci sustinuere.</l> 
+<l>Non tamen inmunis de clade superfuit hostis,</l>
+<l>
+<pb ed="PL" n="1304C"/>Sed majore sui dampno multatus adivit.</l> 
+<l>Vidimus ad pontem vesani presulis agmen</l>
+<l>Igne furens, in tecta ruens, et fana profanans.</l> 
+<l>Aula Dei matris, quam quondam rex Dagobertus</l>
+<l>Condidit, irrupta flammisque voracibus usta,</l>
+<l>Sanctorum thecas, quas reperit hic super aras,</l>
+<l>Districto gladio miles occidit avarus,</l>
+<l>Par habuitque solum factorem reliquiasque.</l> 
+<l>Vidimus impleri quod ab Ezechiele refertur,</l>
+<l>Quod violaturus hoc emissarius esset</l>
+<l>Archanum Domini <note>(Ezech. VII, 22)</note>. Sed non impune patratum</l>
+<l>Hoc scelus. Ut villas aliquantas ecclesiasque</l>
+<l>Hostis combussit et plures urere jussit,</l>
+<l>
+<pb ed="PL" n="1304D"/>Presul eum cum milicia post terga secutus</l>
+<l>Occupat, et multis ex ejus agmine captis,</l>
+<l>Pluribus occisis, aliquantis debilitatis,</l>
+<l>Accelerare fugam Domino miserante coegit.</l> 
+<l>Jam fuerat quintus hujus certaminis annus,</l>
+<l>Expulsique loco sunt illi maximi juste,</l>
+<l>Suffectique sibi monachi sunt religiosi;</l>
+<l rend="indent">Vers. 203.</l>
+<l>
+<pb ed="PL" n="1305A"/>Quis a pontifice preponitur abba Sigerus</l>
+<l>Qui prius electus ab apostolicoque sacratus,</l>
+<l>Post anatematizatus estque reconciliatus.</l> 
+<l>Ista sub autumpno sunt prelia gesta bienni;</l>
+<l>Quos hiemes validi venti pluviaeque fuere</l>
+<l>Cum magno plebis dampno gemituque secuti;</l>
+<l>Jamque putabatur pax parta quiesque futura.</l> 
+<l rend="indent">Sed secus hoc cessit, quia castrum forte remansit</l>
+<l>Predicti comitis, quod abest tria milia nobis,</l>
+<l>Nomine Butolicum  quod presulis agmine dudum</l>
+<l>Obsessum fuerat, sed ab obsidione solutum,</l>
+<l>Cum presul comitis premeret tergum fugientis.</l> 
+<l>Sed castellani dederant se vel sua paci;</l>
+<l>
+<pb ed="PL" n="1305B"/>Inque fuga belli comes hanc laudare coactus.</l> 
+<l>Ut vero patuit paulo post fraude doloque</l>
+<l>Rupit, eamque sui violarunt cedibus, igni.</l> 
+<l>Sic vulgus miserum patrio de limite pulsum,</l>
+<l>Profugus atque vagus perit in diversa rotatus;</l>
+<l>Quique remanserunt operi nullo studuerunt;</l>
+<l>Tantum cura fuit illis ut ab hoste laterent.</l> 
+<l>Jam pecus abductum regio vastataque circum,</l>
+<l>Agricolae raptis annum flevere juvencis;</l>
+<l>Cessit cultura terrae per Belgica rura.</l> 
+<l>Hoste malum faciente, minus Deus est operatus;</l>
+<l>Namque pecus, quod ab hoste metus vel terror abegit,</l>
+<l>Nocte lupus laniando ferus vastator ademit.</l> 
+<l>Qui prope nos fluvius est Kylia nomine dictus</l>
+<l>
+<pb ed="PL" n="1305C"/>Teque Mosella petit, momenti tempore crevit,</l>
+<l>Imbribus effusis tectis domibusque solutis,</l>
+<l>Omne genus pecoris vel alitis intro repertum</l>
+<l>Cumque viris pueros mulieres atque puellas</l>
+<l>Pertulit, absorptos famae majoris in amnem.</l> 
+<l>Interea Treveri curarum pondere pressi,</l>
+<l>Talibus insueti bellis intendere nisi,</l>
+<l>Aggrediuntur opus sine muro. Namque patebat</l>
+<l>Urbs, nisi pontificis quam quondam cura Brunonis</l>
+<l>Fecit ad australem longo munimine plagam.</l> 
+<l>Vallo circumdant vel muro menia firmant,</l>
+<l>Custodes vigilesque locant vel lapsa restaurant;</l>
+<l>Arma parant, sociosque vocant, hostemque fatigant.</l> 
+<l>Qui nimis elatus spoliis rebusque secundis</l>
+<l>
+<pb ed="PL" n="1305D"/>Jam sibi cessuram gentem speraverat omnem.</l> 
+<l>Sed facies rerum conversa vices dedit illis;</l>
+<l>Cum Treveri crebris excursibus hoc repetentes,</l>
+<l>Nobilibus horum captis gladioque peremptis,</l>
+<l>Acceptas clades his cladibus equiparabant.</l> 
+<l rend="indent">Mox ubi temperie prodibant gramen et herbae,</l>
+<l>Presul, corraso quod in ecclesiis fuit auro</l>
+<l rend="indent">Vers. 251.</l>
+<l>
+<pb ed="PL" n="1306A"/>Preterea quicquid tunc reperit in cruce magna</l>
+<l>Quam quondam felix Ekebertus contulit illic,</l>
+<l>Rursum Butolicum toto conamine castrum</l>
+<l>Aggreditur; sed difficile cepit licet illud,</l>
+<l>Quod non fida sibi sociorum pectora sensit,</l>
+<l>Qui castellanos, jam quos angustia panis</l>
+<l>Dedere cogebat, clam pane dato retinebant;</l>
+<l>Et cui tormenti quod vulgo manga vocatur</l>
+<l>Credita cura fuit, jaciendi cessit ab arte,</l>
+<l>Quod seductus erat mercedibus accipiendis.</l> 
+<l>Tandem cum cura, cum sollicitudine summa,</l>
+<l>Post mortes hominum multas fusosque cruores,</l>
+<l>Undique conclusi, vetiti dandis alimentis,</l>
+<l>Jam desperati meditantur deditionem,</l>
+<l>Egressumque petunt cum rebus sospite vita.</l> 
+<l>
+<pb ed="PL" n="1306B"/>Annuit his presul et conductum dedit illis.</l> 
+<l rend="indent">Tum vero quidam de principibus Trevirorum,</l>
+<l>Qui modicae fidei multum prius impediebant</l>
+<l>Pontificem, sed clam castellanosque juvabant,</l>
+<l>Orant ut salvum donetur hoc sibi castrum.</l> 
+<l>Cumque notum Treviris foret hoc sermonibus istis,</l>
+<l>Infremuere nimis, et vociferatio grandis</l>
+<l>In castris oritur passim magnusque tumultus,</l>
+<l>Armaque diripiunt. <hi>Hoc si castrum,</hi> modo dicunt,</l>
+<l> <hi>Permaneat salvum, cur nos obsedimus illud?</hi> </l>
+<l> <hi>Cur tocies domibus nostris natisque relictis</hi> </l>
+<l> <hi>Nocte dieque vias transivimus atque timores?</hi> </l>
+<l> <hi>Esuriemque, sitim, pluvias solisque calores,</hi> </l>
+<l> <hi>Vulnera, livores, et mille pericula, mortes,</hi> </l>
+<l>
+<pb ed="PL" n="1306C"/> <hi>Impensas, studium, curas estusque laborum</hi> </l>
+<l> <hi>Incassum tulimus, nichil hac si parte lucramur.</hi> </l>
+<l> <hi>Hoc manet effugium cuivis de gente latronum.</hi> </l>
+<l> <hi>Exulat hic tutus qui grassator populorum.</hi> </l>
+<l> <hi>Hoc urbi nostrae fuit, hoc patribus inimicum,</hi> </l>
+<l> <hi>Hoc vetuitque viam tam nobis quam peregrinis.</hi> </l>
+<l> <hi>Hic fusus sanguis noster, nostrique propinqui</hi> </l>
+<l> <hi>Et socii pariter hic mortibus occubuerunt.</hi> </l>
+<l> <hi>Sed magis ite viri, jam solvite vincula colli,</hi> </l>
+<l> <hi>Dum vacat, a cervice jugum deponite durum!</hi> </l>
+<l> <hi>Quod quantum premat ignotum, quia venit in usum;</hi> </l>
+<l> <hi>Sed mox depositum concedet grande levamen.</hi> </l>
+<l> <hi>Nec quid quisque comes dicat vel quid velit aut dux</hi> </l>
+<l> <hi>Cernite; sed vestrae faciem cognoscite turbae.</hi> </l>
+<l> <hi>Sunt multo plures qui nos et nostra sequentur</hi> </l>
+<l>
+<pb ed="PL" n="1306D"/> <hi>Signa, vel adversos qui fortiter ense repellent.</hi> </l>
+<l> <hi>Est rerum dominus presul, qui nostra juvabit</hi> </l>
+<l> <hi>Vota suo nutu, si lingua forte tacebit.</hi> </l>
+<l>Sic exhortati scandunt fastigia montis</l>
+<l>Agmine condenso, victisque viam tribuentes,</l>
+<l>Portarum cunctos aditus et muros occupavere.</l> 
+<l>Nec mora, subjecto clam lato menibus igne,</l>
+<l rend="indent">Vers. 302.</l>
+<l>
+<pb ed="PL" n="1307A"/>Exultat presul, gemit hostis, fumigat omnis</l>
+<l>Mons, unaque die capit hec contentio finem.</l> 
+<l rend="indent">Octobri mense medio fere pretereunte,</l>
+<l>Autumni causa diffusis civibus extra,</l>
+<l>Hi castellani pulsi munimine tali,</l>
+<l>Cum duce prelato spargunt ignes iterato,</l>
+<l>Nec piget infestis ad pontem currere signis.</l> 
+<l>Protinus intenta bellis urbana juventa;</l>
+<l>Sed non consulte sine consilio sapiente</l>
+<l>Obvia ferratis fit nuda pedesque tyrannis.</l> 
+<l>Precipiti cursu vesani presidis agmen</l>
+<l>In raros agitur cuneos sternitque fugatque.</l> 
+<l>Hic equites pauci fuerant primoque fugati,</l>
+<l>Et pedites miseri mortes et vulnera passi</l>
+<l>Sunt, reliqui portis fugere pericula clausis.</l> 
+<l>
+<pb ed="PL" n="1307B"/>Mane sequens totum valdeque fuit nebulosum;</l>
+<l>Custos non aderat pontis, portaeque patebant.</l> 
+<l rend="indent">Vers. 319.</l>
+<l>
+<pb ed="PL" n="1308A"/>Hostis tum letus de prosperitate priori,</l>
+<l>Advolat, et portis urbem cepisset apertis,</l>
+<l>Ni de canonicis quidam foret obvius illi;</l>
+<l>Qui clamore suo paucis sibi consociatis,</l>
+<l>Hunc celeri cursu foribus clausis repulisset.</l> 
+<l>Sed spargens ignes, cunctas ibi subruit edes;</l>
+<l>Hincque secutus eos quos diximus antea cives,</l>
+<l>Hos confiscavit villamque solotenus ussit.</l> 
+<l>Presul enim regem conduxit in hanc regionem,</l>
+<l>Et turres et castra petit, comitemque coartat,</l>
+<l>Et sibi commissa privavit eum comitiva;</l>
+<l>Quam de principibus regnique fidelibus uni</l>
+<l>Subdidit, haut quia nec diu multo post obit ille,</l>
+<l>Et redeunt rursum beneficia grata priori.</l> 
+<l>
+<pb ed="PL" n="1308B"/>Sed tamen hec presul concessit corde benigno,</l>
+<l>Letus in hoc bellum jam finivisse cruentum.</l> 
+<l rend="indent">Vers. 385.</l>
+<p>
+          <emph>
+            <pb ed="PL" n="1307"/>EXPLICIT.</emph>
+</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>GESTA ALBERONIS ARCHIEPISCOPI AUCTORE BALDERICO.</head>
+<p>
+          <pb ed="PL" n="1307C"/>Alberonis Trevirorum archiepiscopi facta et dicta
+memorabilia narraturus, rem aggredior apud posteros
+minus fidei habituram quam miraculi. In qua
+re, scias, lector, nec laudi nec vituperationi me studere,
+sed veritati.
+
+        </p>
+        <div type="textpart" n="1">
+            <head>1.</head>
+          <p>
+ Ammiramur quosdam magna fecisse, sed
+multorum favore et auxilio atque cooperatione;
+quemadmodum principes gentium, qui existentes
+paternorum regnorum heredes et successores, subditarum
+gentium armis suum dilataverunt imperium,
+ut Alexander, Julius, Augustus, Karolus et
+plerique alii, qui materiam magnam suis factis prebuerunt
+antiquis hystoriarum scriptoribus. Hic autem
+singulariter in hoc exstat ammirandus, quod
+solus homo atque privatus, immo etiam adhuc pauper,
+<pb ed="PL" n="1307D"/>
+maximas res perfecit. Cum enim adhuc in prima
+juventute nulla fulgeret dignitate aecclesiastica
+vel seculari, pro libertate aecclesiae, solus inter
+omnes Metenses, imperialis majestatis culmini se
+opposuit. Ea tempestate, qua regnum et sacerdotium
+gravissimo dissidebant scismate--quod in
+diebus Gregorii papae septimi, qui priori nomine
+Hildebrandus dicebatur, atque Heinrici tercii imperatoris
+ceptum, per tempora Urbani Paschalis apostolicorum
+usque ad tempora Calixti papae perduravit--iste
+homo novus cepit miles mirabilibus ingenii
+<pb ed="PL" n="1308C"/>
+atque consilii sui armis esse aecclesiae sanctae
+defensor. Ut autem plenius atque planius intelligas
+quae et qualia et qualiter et ad quid homo iste perfecerit
+in defensione aecclesiae contra imperatoris
+injuriam, predicendum michi videtur, quae et qualis
+fuerit causa hujus scismatis. A tempore Karoli imperatoris
+usque ad tempora Heinrici imperatoris
+tercii reges ob sua merita, quia suis beneficiis ampliabant
+et defensabant aecclesias, ex concessione
+Romanorum pontificum investituras episcopatuum
+dabant et ecclesiarum providentiam gerebant; Heinricus
+autem tercius, cujus, ut speramus, propter
+pleraque bona opera valde magna, tecta sunt peccata,
+nimis fuit infamatus de venditione episcopatuum.
+Unde praedictus papa septimus Gregorius investituras
+<pb ed="PL" n="1308D"/>
+episcopatuum eidem regi conabatur auferre.
+Quod cum perficere non posset, coegit tamen
+eum firmiter promittere quod eos omnes expelleret a
+suis sedibus episcopos quos precio sciret intrasse, et
+de cetero precio nulli episcopatum dare. Quam rem
+cum predictus imperator aggrederetur, tantum incurrit
+fere omnium odium episcoporum, quod contra
+ipsum regem Gregorio papae adheserunt et eum
+cum domino papa excommunicaverunt. Multi autem
+ex cardinalibus regi adheserunt, et de clero
+Romanorum atque de populo. Quorum contra papam
+<pb ed="PL" n="1309A"/>
+Hildebrandum plurima exstant scripta mordacia.
+Hic autem Henricus filius erat Conradi
+imperatoris. Cujus filius Henricus, qui dicebatur
+senior, paternae heres discordiae cum Romanis pontificibus,
+imitando patrem gravabat in tantum quosdam
+episcopos, quod eorum machinatione et Romani
+pontificis auctoritate a filio suo Henrico regno
+pulsus est, LIIIIº regni sui anno, et paulo post Leodii
+defunctus est. Cui cum in regnum successisset
+Henricus filius ejus junior, jam post Gregorium,
+Urbano papa defuncto, sedebat apostolicae memoriae
+Pascalis papa, qui quod dominus Gregorius VII<hi rend="superscript">u</hi>
+            <hi rend="superscript">s</hi>
+ceperat zelo Dei succensus perficere volebat. Cum
+enim Henricus junior ad consecrationem imperialem
+Romam venisset, unctionem ei papa denegabat,
+<pb ed="PL" n="1309B"/>
+nisi cederet a jure quod in vestituris episcopatuum
+videbatur habere. Quae res quem eventum habuerit,
+ex epistola a rege Heinrico Roma redeunte per universum
+regnum transmissa <note>( <hi>an.</hi> 1111)</note> perpendi potest.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ <hi>Heinricus Dei gratia Romanorum imperator
+augustus, omnibus Christi et ecclesiae fidelibus.
+Notum esse volumus dilectioni et discrecioni vestrae,
+ea quae inter nos et dominum illum Paschalem erant,
+quomodo incepta, tractata ac peracta sint; scilicet de
+conventione inter me et ipsum, de traditione Romanorum
+in me et meos, ut audita intelligat, intellecta
+examinet, examinata dijudicet. Igitur cum in eo totus
+essem ut me ad ecclesiae utilitatem et ipsius votum,
+si justum esset, componerem</hi>, <hi>cepit dilatationem
+et exaltationem regni supra omnes antecessores
+<pb ed="PL" n="1309C"/>
+meos studiose promittere, subdole tamen quomodo
+regnum et ecclesiam a statu suo scinderet tractare.
+Quod facere sic aggressus est. Regno nostro</hi>, <hi>jam a Karolo 300 et eo amplius annis et sub sexaginta
+tribus apostolicis investituras episcopatuum et abbatiarum
+eorundem auctoritate et privilegiorum confirmatione
+tenenti, absque audientia auferre volebat;
+et cum per nuncios nostros quereretur, quid de nobis
+fieret omnibus his ablatis, in quo regnum nostrum
+constaret, quoniam fere omnia antecessores nostri ecclesiis
+concesserunt et tradiderunt, subjunxit:  « Fratres
+aecclesiae decimis et oblationibus suis contenti
+sint; rex vero omnia predia et regalia, quae a Karolo
+et Lodoyco, Ottone et Heinrico aecclesiis collata sunt,
+sibi et successoribus suis recipiat et detineat. »  Ad
+<pb ed="PL" n="1309D"/>
+haec cum nostri responderent: nos quidem nolle violentiam
+ecclesiis inferre, ne ista subtrahendo tot sacrilegia
+incurrerem</hi>,
+ <hi>et sui sacramento pro ipso firmaverunt,
+dominica</hi> Esto mihi in Deum, <hi>se omnia haec
+cum justicia et auctoritate sub anathemate confirmare
+<pb ed="PL" n="1310A"/>
+et corroborare; nostris itidem firmantibus, si hoc,
+uti premissum est, complesset--et quod tamen nullo
+modo posse fieri sciebant--, me quoque investituras
+ecclesiarum, uti querebat, refutaturum, sicut in carta
+conventionis plenius poteritis videre. De traditione
+vero in nos et in nostros sic res se habet. Vix portas
+civitatis ingressi sumus, cum nostris infra menia secure
+vagantibus, quidam vulnerati, alii vero interfecti,
+omnes vero spoliati aut capti sunt. Ego tamen
+quasi pro levi causa non motus, bona et tranquilla
+mente usque ad januas beati Petri cum processione
+perveni. Ubi, ut ostenderem nullam Dei disturbationem
+ex velle nostro procedere, in cunctorum
+astantium oculis et auribus hoc decretum promulgavi:
+ « Ego Heinricus Dei gratia Romanorum imperator
+<pb ed="PL" n="1310B"/>
+augustus, confirmo Deo et sancto Petro, omnibus
+episcopis, abbatibus et omnibus ecclesiis, omnia
+quae antecessores mei reges et imperatores eis concesserunt
+vel tradiderunt; et quae illi pro spe aeternae
+retributionis obtulerunt Deo, ego peccator pro timore
+terribilis judicii ullo modo subtrahere recuso. »  Hoc
+decreto et subscripto, petii ab eo, ut sicut in carta
+conventionis ejus scriptum est mihi adimpleret. Haec
+carta conventionis ejus ad me</hi>:  « <hi>Domnus
+papa precipiet episcopis presentibus in die coronationis
+regis, ut dimittant regalia regi, et regno quae ad
+regnum pertinebant tempore Karoli, Lodoyci, Ottonis
+et Heinrici, et aliorum predecessorum ejus, et scripto
+firmabit sub anathemate, ne eorum presentium vel
+absentium quisquam vel successores eorum intromittant
+<pb ed="PL" n="1310C"/>
+se vel invadant eadem regalia, id est civitates,
+ducatus, marchias, comitatus, monetas, theloneum,
+marchatum</hi>, <hi>advocatias, omnia jura centurionum,
+id est villicorum, curtes et villas quae regni
+erant, cum omnibus pertinentiis suis, miliciam et
+castra; nec ipse regem et regnum super his ulterius
+inquietabit, et privilegio sub anathemate confirmabit
+ne posteri sui amplius inquietare presumant
+Regem benigne et honorifice suscipiet, et more predecessorum
+ejus catholicorum scienter non subtracto,
+coronabit; et ad tenendum cum his omnibus officii
+sui auxilio juvabit. Si domnus papa haec regi
+non adimpleverit, ego Petrus Leonis juro, quod cum
+tota potentia mea tenebo me ad dominum regem.
+Obsides autem, nisi effugerint, reddemus altera die
+<pb ed="PL" n="1310D"/>
+post coronationem regis. Si per papam remanserit ut
+non coronetur, similiter reddemus. Die dominico
+cum rex ad processionem venerit, obsides dabo Gracianum
+filium meum, et filium Wizonis filii mei,
+vel filium sororis meae, si eum habere potuero. »  Haec
+<pb ed="PL" n="1311A"/>
+sunt sacramenta:  « Ego Petrus Leonis juro vobis,
+quia domnus papa proximo die dominico adimplebit
+regi, quod in carta conventionis scriptum est. » 
+Hec sunt sacramenta ex nostra parte:  « Ego comes
+Herimannus. Ego comes Godefridus. Ego comes Fridericus.
+Ego Folmarus. Ego Adalbertus cancellarius
+juro vobis, quia domnus rex proxima quarta vel
+quinta feria ita principes jurare faciet et obsides dabit,
+sicut in carta conventionis scriptum est. »  Cum
+ergo supradictae postulationi insisterem, scilicet ut
+cum justicia et auctoritate promissam michi conventionem
+firmaret, universis in faciem ejus resistentibus
+et decreto suo planam heresim inclamantibus, scilicet
+episcopis, abbatibus, tam suis quam nostris, et omnibus
+ecclesiae filiis, hoc, si salva pace ecclesiae dici potest,
+<pb ed="PL" n="1311B"/>
+privilegium proferre voluit:  « Paschalis episcopus,
+servus servorum Dei, dilecto filio Heinrico regi
+ejusque successoribus. Et divinae legis institutione
+sanctitum est et sacris canonibus interdictum, ne sacerdotes
+curis secularibus occupentur, neve ad comitatum,
+nisi dampnatis eruendis aut pro aliis qui
+injuriam patiuntur, accedant. Unde et apostolus Paulus:
+ « Secularia, inquit, judicia si habueritis, contemptibiles
+qui sunt in aecclesia illos constituite ad judicandum. » 
+In regni autem vestri partibus episcopi
+vel abbates adeo curis secularibus occupantur, ut comitatum
+assidue frequentare et miliciam exercere cogantur;
+quae nimirum aut vix aut nullo modo sine rapinis,
+sacrilegiis, incendiis, aut homicidiis exhibentur.
+Ministri enim altaris ministri curiae sunt facti,
+<pb ed="PL" n="1311C"/>
+quia civitates, ducatus, marchias, monetas, theloneum,
+curtes et cetera ad regni servicium pertinentia a regibus
+acceperunt. Unde etiam mos aecclesiae intolerabilis
+inolevit, ut electi episcopi nullo modo consecrationem
+acciperent, nisi prius per manum regiam investirentur.
+Qua ex causa et symoniacae heresis pravitas
+et ambitio nonnumquam tanta prevaluit, ut nulla
+electione premissa episcopales cathedrae invaderentur,
+aliquando etiam vivis episcopis investiti sunt. His et
+aliis plurimis malis, quae per investituram plerumque
+contingerent, predecessores nostri, Gregorius VII<hi rend="superscript">u</hi>
+            <hi rend="superscript">s</hi>
+et Urbanus II<hi rend="superscript">u</hi>
+            <hi rend="superscript">s</hi>, felicis memoriae pontifices, excitati,
+collectis frequenter conciliis episcopalibus, investituras
+illas manus laicae dampnaverunt; et si qui clericorum
+<pb ed="PL" n="1311D"/>
+per eam obtinuissent ecclesias, deponendos, datores
+quoque earum comunione privandos percensuerunt,
+juxta illud apostolicorum kanonum capitulum,
+quod ita se habet:  « Si quis episcopus, seculi potestatibus
+usus, ecclesiam per ipsos optineat, deponatur
+et segregetur, omnesque qui illi communicant. »  Quorum
+vestigia subsequentes, et nos eorum sententiam
+episcopali concilio confirmavimus. Tibi itaque, fili karissime,
+Heinrice rex, et nunc per officium nostrum
+Dei gratia Romanorum imperator, et regno regalia dimittenda
+<pb ed="PL" n="1312A"/>
+precipimus, quae ad regnum pertinebant manifeste
+tempore Karoli, Lodoyci et ceterorum predecessorum
+tuorum. Interdicimus etiam et sub anathematis 
+ districtione prohibemus, ne quis episcoporum
+vel abbatum, presentium vel futurorum, eadem regalia 
+ invadat, id est civitates, ducatus, marchias,
+comitatus, monetas, theloneum, mercatum, advocatias,
+jura centurionum, et curtes quae regni erant, cum
+pertinentiis suis, miliciam et castra, nec se deinceps,
+nisi per gratiam regis, de ipsius regalibus intromittat.
+Sed nec posteris nostris liceat, qui post nos in apostolica
+sede successerint</hi>, <hi>aut te aut regnum super
+hoc inquietare negotio. Porro aecclesias cum oblationibus
+Dei, hereditariis possessionibus, quae ad regnum
+manifeste non pertinebant, liberas manere decernimus,
+<pb ed="PL" n="1312B"/>
+sicut in die coronationis tuae omnipotenti Domino
+in conspectu totius aecclesiae promisisti. Oportet
+episcopos curis secularibus expeditos curam suorum
+agere populorum, nec ecclesiis suis abesse diutius. Ipsi
+enim pervigilant juxta apostolum Paulum, quasi racionem
+pro animabus eorum reddituri.</hi> » </p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ Ut autem ex tenore epistolae perpendere potes,
+o lector, res ista ad finem non est perducta, sed efficientibus
+his qui cum rege erant tanta ex hac re
+discrevit discordia, quod inter regis exercitum et
+Romanos acriter ad gradus Sancti Petri pugnatum
+est, et rex papam captivum usque Viterbum adduxit
+et quosdam cardinales. Ubi rex, ut dicitur, cum in
+aecclesia respiceret picturas, videns Jacob luctantem
+<pb ed="PL" n="1312C"/>
+cum angelo, domino papae eandem quoque demonstravit
+picturam, dicens exemplo Jacob: <hi>Non dimittam
+te, nisi benedixeris mihi <note>(Gen. XXXII, 26)</note>
+          </hi>,
+Tandemque a coacto domino papa non solum unctionem
+imperialem extorsit <note>( <hi>Apr.</hi> 13)</note>, immo etiam juramenta,
+quod numquam in eum excommunicationis
+sententiam proferret. Quod cum ipse dominus
+papa, ut vir Dei timorem habens, firmiter observaret,
+prelati tamen ecclesiarum, vicem pii patris dolentes,
+a communione imperatoris abstinuerunt. Hinc
+imperator contra aecclesias, hinc aecclesiae contra
+imperatorem.--Sed fortassis, o lector! verbis me
+deridebis Horatii, dicendo:
+</p>
+          <l rend="indent"> <hi>Amphora cepit</hi> </l>
+<l> <hi>Institui; vergente rota, cur urceus exit?</hi> </l>
+          <p>
+<pb ed="PL" n="1312D"/> <note>(De art. poet. v. 21.)</note> 
+hoc significans, quod cum Alberonis promiserim
+gesta narrare, ad Romanorum pontificum atque regum
+facta me transtulerim. Sed ego tibi ejusdem
+verbis Horatii facile respondeo:
+</p>
+          <l> <hi>Nec primum medio, medium nec discrepat imo.</hi> </l>
+          <p> <note>(Ib., V. 152.)</note> 
+Tunc enim dominus Albero, Metensis clericus, solus
+inter omnes, immo contra omnes Metenses, domino
+papae astitit, vivacique arte et consilio multa ad honorem
+<pb ed="PL" n="1313A"/>
+et utilitatem domini papae et ad libertatem
+universalis aecclesiae intrepidus peregit. Unde et regiae
+indignationis severissimos motus contra se incitavit,
+quos mirandis artibus saepissime evasit.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Cum enim rex nullam ecclesiis eligendi pontifices
+permitteret libertatem, in Metensi quoque civitate,
+expulso de sede venerabili viro Popone episcopo,
+quendam nobilem virum Alberonem nomine
+sua voluntate constituit episcopum; quem dominus
+Albero predictus, sepe Romam eundo, deponi fecit
+tandemque excommunicari, et in excommunicatione
+defunctum extra ecclesiam sepeliri, apostolicisque
+apicibus civitatem interdici fecit a divinis, ita
+quod etiam sepultura defunctis negabatur. Litteras
+autem domini papae interdicti sententiam continentes
+<pb ed="PL" n="1313B"/>
+cum nemo Mettim timore crudelissimae mortis
+auderet afferre, ipse clericali toga linea se induit,
+et peplo muliebri caput et vultum involvit, et cappa
+de griseio panno se super induit, atque in specie peregrinae
+mulieris, tanquam thus ad altare ferens, litteras
+domini papae altari imposuit. Indeque revertens,
+canonicos, quos in ipsa ecclesia beati Stephani
+vidit, ad se convocavit, et quod litteras domini papae
+in altari acciperent et reverenter legerent indixit.
+Illi autem, cum jam eum recognoscere inciperent,
+furere et constrepere, et sonitu campanae populum
+civitatis in eum concitare accelerabant. Ipse vero,
+antequam ipsum possent comprehendere, in equum,
+quem ante fores aecclesiae preparaverat, velocissimum
+ascendit et cursu citissimo auffugit. Quem
+<pb ed="PL" n="1313C"/>
+cum homines civitatis illius, equites et pedites, usque
+ad villam quae dicitur Arkenzei insequerentur,
+ipse forti equo in quo sedebat transnatavit Mosellam
+fluvium, et usque Rozeium castrum, in patrimonio
+ipsius episcopi Poponis situm, ad dominum suum
+pervenit. Consimili arte insidias regis multotiens
+evasit.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ Rex enim ipsi Romam eunti omnes vias obstruxerat,
+et de morte ipsius omnibus fidelibus suis
+preceperat. Adversarium enim et inimicum regni
+eum publice pronunciaverat; ipse autem transfigurando
+se in diversas formas, per medios hostes
+transibat incognitus. Aliquando enim servos
+suos suis vestibus induebat, et ipse servili habitu
+illis ministrabat, equos procurabat, cenam preparabat,
+<pb ed="PL" n="1313D"/>
+calciamenta detrahebat, reliquias servorum comedebat;
+aliquando inter mendicos ut mendicus
+ibat, aliquando cum mercatoribus, tanquam merces
+ferens; atque innumeris aliis modis se transformabat,
+non solummodo vestes mutando, immo etiam
+vultum, capillos, barbam fuco colorando. Dicitur
+quoque, quod ego tamen nescio, quod aliquando regi
+<pb ed="PL" n="1314A"/>
+et exercitui ejus, formam simulans contracti et sedens
+in asino, occurrit, et ab regina quinque solidos
+in elemosinam accepit. Additur quoque, sed ego
+nescio, quod in eodem itinere longius regis comitatus
+processum, sub specie mendici regis sub mensa
+locatus, audierit plurima ipsum regem cum regina
+et cum aliis suis fidelibus ocioso animo loquentem
+de his quae contra papam machinatus erat, atque
+inter cetera de insidiis contra ipsum dominum Alberonem
+dispositis recitantem, et quot et quae
+viae ipsi Romam tendenti essent interclusae. Quas
+regis insidias sic premunitus cum omnes evasisset,
+Romam perveniens, reginae remandavit multas et
+magnas gratias pro accepto ab ipsa beneficio; ipsum
+enim se esse mandavit, cui quinque solidos sedenti
+<pb ed="PL" n="1314B"/>
+in asino dedisset. Cumque rex ipsum Romam pervenisse
+intellexisset, non solum per terras, sed per
+mare quoque insidias illi preparavit, ne quo modo
+rediens evadere posset. Quod nec ipsum dominum
+Alberonem latuit; unde ipse Roma revertens cum
+Pisas venisset, sciens quod rex Pisanis quoque de
+morte ejus mandasset, portum navium non audebat
+per se ipsum adire, ne forte ab his qui preparati
+erant insidiatores ibi expectaretur; sed servus ejus
+pro se atque pro socio tanquam adhuc venturo navem
+conduxit. Die autem qua navis conducta a littore
+solvenda erat, servus ejus cum rebus suis navem
+ascendit; ipse autem intrare navem non audebat, eo
+quod plurima turba in portu ad spectaculum staret,
+inter quos etiam insidiatores suos esse timebat. Unde
+<pb ed="PL" n="1314C"/>
+alio loco in preparata navicula piscatoris mare
+ascendit, et vix eo die navem precedentem consecutus
+est. Quam cum ascendere vellet, lapsus est in
+mare, et aliquandiu natans in equore, fune de
+puppe dejecto, tandem vix est attractus in navem.
+Qui cum in sero, siccatis vestibus, cum nautis
+comederet, ceperunt pulcherrimas manus ejus considerare
+et ex hoc perpendere quod homo plebeius
+non esset. Coacti autem idem fuerant nautae a Pisanis
+fidem dare quod nullum ferentem litteras
+apostolici in navem suam reciperent. Unde et dicebant
+Alberoni se velle loculos ejus respicere, ne
+forte litteras contra dominum imperatorem deferret;
+et referebant ei qualiter mandatum super hac
+re a Pisanis accepissent fidemque dedissent. Ipse
+<pb ed="PL" n="1314D"/>
+vero dominus Albero litteras absconderat in pixide
+eburnea serata, quam Tirio panno honeste involverat,
+tanquam rem sacram; dicebatque esse sanctorum
+reliquias, quas de transmarinis partibus afferret;
+addebat quoque, illorum suffragio, cum in
+mari fluctuarat, se a periculo liberatum. Unde illi
+conterriti, reverentiam sacrae rei exhibentes, aperire
+<pb ed="PL" n="1315A"/>
+non audebant. Sic hec et multa alia exasit pericula.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ In episcopatu Argentinensi quadam vice, dum
+regalium insidias sibi sciret in via qua iturus erat
+preparatas, nec aliorsum jam declinare posset, clipeo
+et lancea et vestibus militaribus se adornans,
+forti sedens equo, per medium eorum ferebatur
+festinus, requirens subito ab eis, si Alberonem Metensem
+diabolum transeuntem ibi vidissent. Rex
+enim ad capiendum illum subito misisset ipsum,
+maledicebatque ei dicens: <hi>Tam malas horas det ei
+Deus, sicut ego habui tota nocte insequendo illum.</hi> 
+Sic mille artibus insidias regis eludere solebat.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>7.</head>
+          <p>
+ Metenses vero tempore hujus discordiae domum
+ejus, quam in civitate eorum habebat, bis destruxerant,
+bonis suis distractis. Sed ipse quoque bis
+<pb ed="PL" n="1315B"/>
+compulit eos eandem reedificare et ablata restituere.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>8.</head>
+          <p>
+ Tandem defuncto supradicto Popone episcopo
+<note>( <hi>an.</hi> 1120)</note>, alium quoque absque voluntate regis
+fecit Metenses habere episcopum, quendam
+mirae sanctitatis virum. Qui cum consecratus esset
+in episcopum, non est in civitate receptus, sed infra
+paucos dies ad eternae civitatis habitaculum translatus
+est. Post quem eos fecit habere episcopum Stephanum
+nomine, fratrem Rainaldi comitis de Monzon.
+Hoc amore comitis Rainaldi putabatur fecisse. Nam
+ipsi duo unum par amiciciae esse videbantur. Unde
+etiam tempore predictae discordiae castrum suum
+Monzon ei commodaverat, ut guerram Metensibus
+<pb ed="PL" n="1315C"/>
+inde inferret. Ex quo castro quodam tempore latenter
+intrans civitatem, in domum cujusdam viduae
+declinavit. Maneque facto subito equum ascendens,
+per plateas sese ostentabat. Quo cognito, clamor
+per totam civitatem exorsus est, et quicumque equos
+habebant, ipsum persequuti sunt longe extra civitatem.
+Comes vero Rainaldus milites, sicut condixerant
+ipse et dominus Albero, in insidiis tenebat, et
+insultum in Metenses faciens, plurimos ex eis cepit.
+Contigit vero postea, comitem Rainaldum Metensibus
+confederari, acceptis muneribus, quae excecant
+etiam corda sapientum, et defecit ab amicicia domini
+Alberonis. Quod ipse dominus Albero indigne
+ferens, minas graves in faciem ejus contra eum
+perculit, manifeste predicens quod magnum dedecus
+<pb ed="PL" n="1315D"/>
+ex hac re ipsi esset proventurum, jubensque
+subito coram comite equos insellari, ad regem properando
+pervenit Heinricum, in cujus gratiam plenarie
+noviter redierat, et multa loquendo effecit,
+<pb ed="PL" n="1316A"/>
+quod ipse rex Monzon pervenit; et cum illud obsedisset,
+noctanter fugiens comes Baris evasit. Rex
+autem Monzon relinquens, Barim multo milite
+circundat, et dum comitem ad dedicionem compulisset,
+captivum eum adduxit. Sed tandem
+multis precibus flexus dominus Albero, eum liberum
+et absolutum reduxit; et deinde amicicia
+eorum, quae ad horam fuerat dissoluta, tam constanti
+firmitate consolidata, quod nullus casus sed
+neque mors eam dissolvere potuit.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>9.</head>
+          <p>
+ Igitur dominus Albero jam in his diebus multum
+creverat dignitatibus et reditibus; primicerius
+enim jam factus fuerat Metensis aecclesiae et archidiaconus
+et prepositus Sancti Arnualis. Archidiaconatum
+quoque in aecclesia Virdunensi adeptus
+<pb ed="PL" n="1316B"/>
+fuerat, et in Tullensi ecclesia, de qua oriundus
+fuerat, archidiaconus et prepositus Sancti Gangulfi
+erat. Originem, inquam, habebat ex episcopatu
+Tullensi, nobilibus quidem parentibus. In
+quo episcopatu etiam, antequam a Treverensibus
+eligeretur, in patrimonio suo, quod Monasteriolum
+dicebatur, abbatiam construxerat, in qua regulares
+kanonicos magnae religionis et sanctitatis
+viros collegit. Vocaturque claustrum Bellus Campus.
+Nostris enim temporibus nemo majori
+intentione studuit religiosos viros et litteratos circa
+se attrahere et eos diligere et suis beneficiis largiter
+honorare. Hospitalis quoque supra vires semper
+exstitit, et extraneos quosque dulciter et humane
+tractare solebat.
+<pb ed="PL" n="1316C"/>
+</p>
+        </div>
+<div type="textpart" n="10">
+          <head>10. </head>
+          <p>
+His ita se habentibus, contigit eum eligi ad
+archiepiscopatum Partonopolensem temporibus
+Lotharii regis et imperatoris secundi <note>( <hi>an.</hi> 1126)</note>;
+quem omnibus modis abnegans, suis effecit ingeniis,
+quod dominus Norbertus, vir famosae religionis,
+ecclesiam eandem regendam suscepit. Ejusdem
+quoque imperatoris temporibus cum Alberstadensem
+ venisset ecclesiam, clerici ejusdem civitatis jam
+ad sedem vacantem ut episcopum eligerent convenerant,
+et cum, studiis diversis existentibus,
+voluntates eorum in nullam possent convenire personam,
+audientes talem et tantum advenisse virum,
+omnes unanimiter convenerunt in ipsum. Quod
+cum ipse percepisset, relicto prandio, quod jam
+<pb ed="PL" n="1316D"/>
+preparatum ipsi fuerat in domo cujusdam venerabilis
+personae, Conradi camerarii, quem rex Heinricus
+excecari fecerat tempore predicti scismatis,
+cum jam sui manus abluere cepissent ituri ad prandium,
+<pb ed="PL" n="1317A"/>
+ex inproviso equum ascendit suosque se subito
+sequi precepit; et sic aufugit. Tandem, sedente
+domino papa Innocentio, regnante Lothario, Treverenses
+clerici, contra voluntatem omnium laicorum,
+eum elegerunt in archiepiscopum <note>( <hi>an.</hi> 1131)</note>.
+Qualiter autem electio facta fuerit, ex tenore subscriptae
+epistolae, quam clerus domino Innocentio
+ papae transmisit, perpendere poteris. Est autem
+haec epistola:
+</p>
+          <p> <hi>Beatissimo catholicae aecclesiae pontifici, personae
+Treverensis aecclesiae devotum obedientiae et servicii
+famulatum. Non te latet, pater reverende, qualiter
+aecclesia Treverensis jam per biennium proprio pastore
+viduata est. Nosti etiam, quod dominum Brunonem,
+quem unanimiter elegeramus, habere non
+<pb ed="PL" n="1317B"/>
+potuimus; sed nos modo, labores et mala quae interim
+sustinuimus supersedentes, novas angustias et
+pericula tibi denunciamus, finemque illorum per tuae
+paternitatis auxilium quam primum obtinere desideramus.
+Sane cum rex esset in civitate nostra <note>(Apr.)</note>,
+et cum eo dominus Albanensis, episcopi quoque Metensis
+et Tullensis, et provinciae nostrae barones, facto
+conventu ad eligendum pastorem, quinque nominavimus,
+ut facilius per concordiam unus illorum ab
+omnibus eligeretur. His nominatis, barones et omnes
+laici a nobis pro capiendo consilio in partem secedentes,
+moxque ad nos reversi, nullum de quinque sibi
+prenominatis, sed omnes uno ore Gebehardum illum
+Wirzeburgensem petierunt; et quamvis nos illum
+<pb ed="PL" n="1317C"/>
+justam reprobationis rationem ostenderemus,
+tamen clamando, tumultuando, usque adeo in ea
+peticione perseveraverunt, quod plerique fratres nostri
+illis concordare ceperunt. Sic ea die infecto negocio
+dimissus est conventus. Postea vero nos pauci, non
+nostris viribus contra tantam multitudinem satis confisi,
+ab episcopis, Albanensi videlicet et Mettensi,
+consilium quesivimus, et tandem sic nos et causam
+nostram in manu et consilio eorum posuimus, ut de
+quacumque persona ipsi consulerent, dummodo illa
+tibi, pater, accepta foret, et dominus rex eam investire
+vellet, illam nos eligeremus. Quid plura? Loquuti
+sunt regi; deinde ad nos reversi, ut dominum Alberonem
+Metensis ecclesiae primicerium eligeremus,
+consuluerunt; et hunc domino regi placere ejusque
+<pb ed="PL" n="1317D"/>
+favorem nobiscum in hoc fore dixerunt. Hac igitur
+fiducia animati, dum ad faciendam electionem conveniremus,
+palatinus comes, qui est aecclesiae nostrae
+advocatus, ceterique nobiles et populus, ubi intentionem
+nostram persenserunt, facta turba et tumultu, penitus
+nos disturbaverunt, et tunc omnes dominum Godefridum</hi> 
+<pb ed="PL" n="1318A"/>
+ , <hi>ecclesiae nostrae prepositum, qui
+primus de quinque erat nominatus, sibi dari petierunt.
+Sed nos, quia, ut supra dictum est, obligati eramus,
+eorum peticioni satis facere rennuentes, electionem usque
+ad discessum regis et baronum distulimus. Nam in presentia
+eorum primicerium eligere nequaquam audebamus.
+Tunc rex discedens diem nobis Mogontiae denominavit,
+ibijudicio episcoporum se negocium nostrum velle
+tractare affirmans. Interea nos pauci, videlicet prepositus
+majoris domus, decanus, duo archidiaconi, prepositus
+Sancti Paulini, magister scolarum, custos, et alii 4
+kanonici majoris domus, in choro nostro convenimus,
+et dominum Alberonem sub [ea</hi> ] <hi>quidem spe elegimus,
+videlicet si tibi, domine pater, placeret, et si
+dominus [rex</hi> ] <hi>eum, ut nobis episcopi Albanensis
+<pb ed="PL" n="1318B"/>
+et Metensis promiserant, dono sui juris investire vellet.
+Sciebamus enim et adhuc vere scimus, iram et
+furorem laicorum nullo modo, nullo ingenio, nisi regia
+potestate et gratia, posse sedari. Quod autem ad
+electionem non plures fratres vocavimus, causa fuit
+timor quo timebamus cives nostros, qui, si forte rescissent,
+in jugulos nostros irruissent; et de quorundum
+fratrum nostrorum assensu minus sperabamus,
+quoniam prius eos timore mortis, ut credimus, territos,
+laicis favisse videramus, et tamen adhuc tunc 
+ plerique ad se delatam a nobis electionem benigna
+mente et verbis receperunt. Postea vero, ubi Moguntiam
+die statuto venimus</hi>, <hi>et electionem factam
+domino regi representavimus, ille gratia laicorum
+immutatus, non sperata benignitate nos audivit,
+<pb ed="PL" n="1318C"/>
+nec causam nostram manu tenuit, et tandem a domino
+Albanensi promissionis supradictae commonitus,
+coram omnibus episcopis et principibus qui presentes
+erant, numquam se domino Albanensi vel
+Metensi promisisse testatus est quod aliquam de eligenda
+illa persona bonam voluntatem habuisset, nisi
+per assensum et concordiam omnium tam laicorum
+quam clericorum fieri potuisset. Sic confusi et frustrati
+ab eo recedentes, ubi domum venimus, omnem
+fere clerum, preter nos qui electionem feceramus, a
+nobis discordantem invenimus; et quotiens eos alloquimur
+et confortare temptamus, claustrorum destructionem,
+prebendarum suarum direptionem et ipsius vitae
+periculum nobis pretendunt, et omnium istorum
+<pb ed="PL" n="1318D"/>
+malorum nullum se invenire conclamant remedium.
+Majestatis igitur tuae provoluti pedibus, per caritatem
+Jhesu Christi obsecramus, ut cito regis favorem,
+quem dominus Albanensis et Metensis nobis promiserant,
+acquiras; alioquin vero restat ut vel primum
+electum nostrum dominum videlicet Brunonem</hi> 
+<pb ed="PL" n="1319A"/> <hi>nobis reddas, vel, salva tuae paternitatis gratia, aliam
+nobis necessario incumbit eligere personam, in qua et
+cleri et populi vota concordent. Non equidem tam nos
+movent mala quae ipsi sustinemus vel sustinenda exspectamus,
+quam frequens fratrum nostrorum, clericorum,
+monachorum, sanctimonialium, orphanorum
+et viduarum ejulatio et querimonia, qua se omnibus
+periculis culpa nostra expositos misere conqueruntur.</hi> </p>
+        </div>
+<div type="textpart" n="11">
+          <head>11.</head>
+          <p>
+ Ut autem ex tenore hujus epistolae perpendere
+potes, laici, tam liberi quam ministeriales,
+electioni hujus personae se opposuerunt; inter quos
+Lodoycus quidam burgravius, id est prefectus urbis,
+homo de familia aecclesiae, omnium clericorum, qui
+huic electioni contradicere nolebant, domos irrupit,
+<pb ed="PL" n="1319B"/>
+et omnia bona eorum rapuit; immo, quod crudelius
+est, excellentiores tocius aecclesiae clericos et
+altioribus dignitatibus decoratos Metim ad requirendum
+electum properantes apud pontem Conchis
+per insidias ceperunt, et equis et vestibus ablatis,
+horrendum dictu! nobiles personas etiam diris ictibus
+atque percussionibus perturbaverunt. Sed neque
+pigrum est nomina eorum memoriae commendare,
+qui pro libertate aecclesiae defendere conantibus.
+Hii autem fuerunt viri strenui et in tribulatione probati
+et in fide constantes: Godefridus majoris domus
+prepositus, Folmarus decanus, Arnulfus
+archidiaconus, (Theodericus et Bolso archidiaconi,
+dominus quoque Hillinus, adhuc eo tempore
+subdiaconus, qui proximo loco predicto
+<pb ed="PL" n="1319C"/>
+domino Alberoni in sedem archiepiscopalem successit,
+et dominus Bruno, tunc Confluentinus prepositus,
+postea vero Coloniensis archiepiscopus, frater
+comitis Adolfi de Monte, quem ejus tribulationis
+tempore Treverenses, antequam dominum Alberonem
+denominassent, in archiepiscopum omnes unanimiter
+elegerant. Sed ipse multo labore a domino
+Innocentio papa absolutionem impetravit, quasdam
+latentes causas pretendens. Dicebatur autem quod
+ambitione dicioris, licet dignitate minoris, episcopatus,
+hunc noluerit oblatum honorem recipere.
+Quod etiam ipse postea satis fecit probabile. Parvo
+enim interposito tempore, ipse in Francia ad
+studium existens, cum Colonienses quendam Godefridum
+<pb ed="PL" n="1319D"/>
+Xanctensem prepositum communi cleri et
+populi consensu elegissent, hac fama comperta, statim
+reversus est, et eandem cassari cum fecisset
+electionem, eundem accepit episcopatum. <note>( <hi>an. 1131,
+Dec.</hi> 25.)</note>
+        </p>
+        </div>
+<div type="textpart" n="12">
+          <head>12.</head>
+          <p>
+ His itaque hoc modo se habentibus, contigit
+aput Remensem civitatem colligi concilium, cui presidebat
+dominus Innocentius papa secundus ( <hi>an 1131.
+<pb ed="PL" n="1320A"/>
+Octob.</hi> ); ad quod concilium predictus dominus Albero
+atque clerici Treverenses diversis studiis convenerunt:
+isti enim ut electum suum eis reluctantem
+coactione domini papae obtinerent nitebantur; ille
+vero absolvi ab hoc onere et dignitates atque ecclesiastica
+beneficia, quae propter inobedientiam suam
+amiserat, recuperare laborabat. Predictus enim dominus
+Innocentius papa, cum post ejus sepius
+iteratam jussionem hoc onus declinaret, eum ab omni
+officio et beneficio ecclesiastico suspendit. In hoc
+itaque concilio dominus papa rapi sublimem eum
+precepit, atque pluviali indutum inter archiepiscopos
+collocari, ducensque Viennam, et adhuc pro
+absolutione laborantem in archiepiscopum consecravit.
+Hujus rei fama cum ad Treveros pervenisset,
+<pb ed="PL" n="1320B"/>
+Lodoycus predictus burgravius conjurationem fecit,
+quod, si umquam dominus Albero civitatem Trevirorum
+intraret, morti eum traderent; et ipse Lodoycus
+juramento tali addidit, quod ipse futurus
+esset primus qui in illum irrueret. Causa autem
+propter quam predictus Lodoycus in tantum se opponebat
+domino Alberoni, hoc erat: dominum Godefridum
+ archiepiscopum suis artibus in tantum
+sibi subegerat, quod dicebat se in beneficio tenere palatium
+atque omnes reditus episcopales in illud deferendos,
+et quod ipse pascere deberet episcopum
+cum suis capellanis, et cetera omnia ad episcopatum
+pertinentia de suo esse beneficio; ad episcopum
+autem dicebat pertinere missas et ordinationes
+clericorum et consecrationes ecclesiarum celebrare;
+<pb ed="PL" n="1320C"/>
+sui vero juris dicebat esse, terram regere omniaque
+in episcopatu disponere et miliciam tenere. Unde
+per singulos dies ad prandium episcopi sextarium
+vini et duos sextarios cervisiae amministrabat; ipse
+vero cum multitudine hominum in mensa sua,
+quasi magnus princeps, cotidie epulabatur splendide,
+stipatus caterva militum ubique incedebat, et
+omnibus modis toti terrae principabatur. Inde evenit
+quod tantum predictus episcopus odium omnium
+incurrit clericorum, eo quod ipse, spernens
+consilia et familiaritatem totius cleri, soli laico totum
+se dedisset, quod ad depositionem ejus ceperunt
+laborare. Ipse autem paupertate oppressus,
+coram adversariis suis succubuit. Predictus
+<pb ed="PL" n="1320D"/>
+enim Lodoycus non tantum pecuniam, sed omnem
+quoque sapientiam et rationem ejus exhauserat; in
+utroque enim deficiebat, ut fieri assolet, quotiens
+aliquis, qui publicis utilitatibus invigilare debet,
+tanquam ignavus inerti desidia torpere volens, omnem
+curam et sollicitudinem suam in alium proicit,
+nec de se nec de alio volens esse sollicitus. Dicitur
+enim in proverbio: <hi>Manticam clienti committas,
+<pb ed="PL" n="1321A"/>
+sed prudentiam consilii tui penes te ipsum reserva.</hi> 
+Ob similem quoque causam Hildericus rex Francorum
+a regno depositus est, et ei cui ipse commiserat
+regendum datum est, Pipino scilicet majori
+domus, domino papa Adriano approbante. Et quoniam
+Alberonem virum acris ingenii et in omnibus
+providum et sibi non futurum obnoxium presciebat
+Lodoycus, et quia non ferre dominum sed dominari
+didicerat, ideo ipsi opponebat. Sed visne hujus rei
+audire finem? audi:
+</p>
+          <l> <hi>Nec juga taurus amat; quae tamen odit, habet.</hi> </l>
+          <p> <note>(OVID. Am. III, 11, v. 36.)</note> 
+Hac enim conjuratione comperta, dominus Albero
+archiepiscopus, cum prius, tanquam episcopalis officii
+onus subterfugiens, sese a commissa sibi civitate
+<pb ed="PL" n="1321B"/>
+subtraheret, nunc haud aliter quam fluvius,
+qui obice clausus cum prius silenti tractu quietus
+incederet, obstaculi quasi indignans obpositionem,
+strepitu tumultuanti undisque spumantibus littora
+fatigat claustraque disrumpit, ut vir inexpugnabilis
+et inperterritus, collecto multo milite, Treverim
+adiit. Cui clerici ad Albam portam cum sollempni
+processione obviantes, honorifice cum hymnis
+et laudibus studio magno eum susceperunt. Lodoycus
+vero et sui conjurati similiter ei occurrentes,
+cum vidissent eum tam magna manu militum
+stipatum, obstupescentes et mente confusi, pacem
+statim simulaverunt et inter omnes primus Lodoycus
+ad salutandum blanda et humili voce ad dominum
+suum festinavit, et ad ejus osculum accessit.
+<pb ed="PL" n="1321C"/>
+</p>
+        </div>
+<div type="textpart" n="13">
+          <head>13. </head>
+          <p>
+Pretereundum non est quod cum dominus
+Albero archiepiscopus venisset Aquisgrani ad curiam
+imperatoris <note>( <hi>An. 1132, Apr.</hi> )</note>, Lotharius rex
+noluit eum investire regalibus, eo quod ante recepisset
+consecrationem episcopalem, quam suam requisivisset
+investituram; et omnino, ut credebatur,
+rex se ei opposuisset, nisi quod ipsum talem virum
+esse sciebat, qui facile totum orbem sui imperii contra
+ipsum commoveret; unde et levem satisfactionem
+ab ipso recepit. Cum enim ex comuni consilio
+principum juramentum regi obtulisset, quod non
+ad diminutionem sui honoris hoc factum esset, sed
+a domino papa coactus ad consecrationem accessisset,
+dominus rex juramentum ei remisit, et regalia
+sceptro regni ei concessit. In eadem quoque
+<pb ed="PL" n="1321D"/>
+curia Lotharingiae ducem Symonem, fratrem regis,
+excommunicatum pronunciavit, et in die
+sancto paschae, dum legeretur evangelium, eum
+exire aecclesiam compulit. <note>( <hi>An. 1132, Apr.</hi> 10.)</note>
+        </p>
+        </div>
+<div type="textpart" n="14">
+          <head>14.</head>
+          <p>
+ Nec hoc silentio dandum, quod, cum acceptis
+regalibus Treverim intraturus esset, inter omnes
+<pb ed="PL" n="1322A"/>
+reditus episcopales non potuit tantum reperiri unde
+prima die posset ei servicium preparari. Omnia
+enim ad episcopatum pertinentia aut oppignerata
+erant, aut predictus Lodoycus et sui conjurati ea
+se in beneficio tenere dicebant. Eapropter dominus
+archiepiscopus aliquid contra paupertatem providens,
+a domino papa Innocentio impetraverat, quod
+reditus ecclesiasticos, quos ante episcopatum tenuerat,
+per spacium trium annorum ei tenere concessit.
+Cumque vinum et annonam suam et cetera ad victum
+suum pertinentia secundum antiquam consuetudinem
+in palatium deferrent, predictus Lodoycus
+omnia includens, non nisi quantum sibi
+placebat, sicut cum antecessoribus suis consueverat,
+ei per singulos dies distribuebat; cetera vero
+<pb ed="PL" n="1322B"/>
+ipse cum suis expendebat. Quod cum domnus archiepiscopus
+aliquandiu tolerasset, ille Lodoycus in
+tantum patientia ejus abusus est, quod quadam die
+in postmeridiano, cum extranei quidam ad curiam
+venissent archiepiscopi, et ipse, ut consuetum est,
+curiis juberet propinari, et cum venissent ministri
+ejus ad palatium pro vino, procurator Lodoyci respondit
+se nichil dare illis, nisi domnus Lodoycus
+preciperet. Haec et his similia cum sepe passus esset,
+tandem visum est ei hoc malum intolerabile.
+Eapropter Palaciolum, Julii Cesaris castrum, juxta
+civitatem situm, eo tempore situ et vetustate dirutum
+et inhabitabile, multis sumptibus restruxit, et
+victualia sua illuc deferri jussit; et tunc sarcasmum
+talem protulit: <hi>Nunc habeat Lodoycus suum palatium.</hi> 
+<pb ed="PL" n="1322C"/>
+Postea vero per triennium mansionem ibi faciens,
+studium suum ad hoc omnino adhibuit, ut
+redditus episcopales absolutos faceret, et curiam
+Humahc pro 300 marcis redemit, quam predecessor
+ejus dominus Meinerus invadiaverat; et cetera
+fere omnia ad episcopatum pertinentia domnus
+Albero redemit, a domino Godefrido archiepiscopo
+aut invadiata aut in beneficium data. Tandem Lodoycus
+vacuum suis sumptibus servans palacium,
+ad tantam devenit humilitatem, quod nudis pedibus
+in laneis Palaciolo ad pedes se provolvit archiepiscopi,
+misericordiam petens et palatium resignans.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>15.</head>
+          <p>
+ His diebus dominus archiepiscopus multa colligendo
+factus est valde habundans in rebus, et cotidie
+<pb ed="PL" n="1322D"/>
+succrescens, ad quedam magna quae mente gerebat
+preparationem faciebat. Abbatiam enim sancti
+Maximini, ex antiquis privilegiis aecclesiae suae
+in fundo beati Petri sitam et de jure antiquo ad
+suam pertinere dispositionem intelligens, omnino
+animum apposuit, quomodo eam de potestate regis
+<pb ed="PL" n="1323A"/>
+eriperet et suae aecclesiae restitueret. Propter quod
+in expedicionem Italicam cum rege Lothario profectus
+est <note>( <hi>an.</hi> 136)</note> cum centum militibus secundum
+estimationem, sed secundum veritatem cum
+sexaginta septem; pulsoque Rogerio rege Sicelio de
+finibus Apuliae, quam occupaverat, dataque ea Reinaldo
+duci, et recuperatis beati Petri regalibus, cum
+imperator reverteretur, in valle Tridentina communi
+mortalium sorte in fata lapsus est. Ipse autem
+dominus archiepiscopus a domino papa Innocentio
+legacionis officio decoratus cum reverteretur
+<note>( <hi>an.</hi> 137)</note>, ad montem Romaricum perveniens,
+audivit, fama referente, quod comes Otto de Reneka
+ex acie regis ab Italia mandaverat fratribus duobus
+Guarnero et Johanni de Nantersburch, quod
+<pb ed="PL" n="1323B"/>
+castrum suum Arraz per insidias caperent, et hoc
+effectui fore mancipatum. Cumque post multos labores
+quietem sperasset, et nunc denuo videret tot
+tantasque sibi imminere curas, animum viriliter
+contra adversa obfirmans, per coronam suam juravit
+se nunquam barbam suam rasurum, nisi et
+suum castrum Arraz prius recuperasset, et illorum
+fratrum, Guarneri scilicet et Johannis, Nantersburch
+destruxisset. Colligens quoque omnes Tullensis et
+Metensis terrae principes, cum magna milicia Treverim
+pervenit, et utrumque castrum, Arraz scilicet
+et Nantersburch, simul obsidione cinxit, et Nantersburch
+destructo atque Arraz recuperato, cum triumpho
+magno Treveris reversus est. Taciturnitati quoque
+denegandum videtur quod predictus dominus
+<pb ed="PL" n="1323C"/>
+Albero ab eadem expeditione revertens, predecessoris
+sui archiepiscopi Meineri reliquias Parmae per
+vim abstulit, et Treverim secum attulit. Praedictus
+enim dominus Meinerus Conradum, postea regem,
+cum Lothario esset superpositus, ut vir magnanimus
+excommunicavit. Unde pro negociis aecclesiae
+suae ipsum Romam properantem idem dominus Conradus,
+postea rex, cepit, et Parmae pro magna pecunia
+loco pignoris posuit. Ubi etiam in carcere defunctus
+est. Idem autem Conradus, tunc
+superpositus rex, in predicta expedicione Lothario
+regi reconciliatus est, et domino Alberoni archiepiscopo,
+quia penes eum regni videbat robur et mentem
+existere, sese familiaritate magna et servitio adjunxit;
+<pb ed="PL" n="1323D"/>
+et tanta tunc conjuncti sunt amicicia, quod
+<pb ed="PL" n="1324A"/>
+post obitum Lotharii imperatoris omni studio domnus
+Albero elaborans, contradicentibus fere omnibus
+regni principibus, eum in regnum sublimari.
+. . . . Effecit enim sua magna industria, quod
+dux Fridericus, frater Conradi regis, et Bochus
+Wangionum episcopus, cum ipso Conrado ad colloquium
+Confluentiam convenerunt <note>( <hi>an.</hi> 1138)</note>. Ad
+quod colloquium Coloniensis archiepiscopus Arnulfus
+occurrit; et tandem post multa consilia dominus
+Alberto archiepiscopus Conradum in regem elevavit
+<note>( <hi>Mart.</hi> 7)</note>, et Aquasgrani cum magna deducens multitudine,
+regali unctione confirmavit in regnum
+<note>( <hi>Mart.</hi> 13)</note>. Postea cum Saxones cum duce
+Heinrico, Lotharii regis genero, diem et locum
+Conrado regi Heresvelde prescripsissent ut belli discrimine
+<pb ed="PL" n="1324B"/>
+decernerent utrum recte regnare inciperet
+nec ne, et dominus archiepiscopus se venturum
+cum 20 militibus cum promisisset: quingentos adduxit
+milites, et triginta vini carratas et immensam
+copiam victualium secum advexit, carris fere opinione
+infinitis. Ibi Albertus junior, tunc Magontinus
+episcopus, omnimodis laborabat, ut ad majorem
+discordiam hoc malum excresceret. Ipse autem dominus
+Albero Dei adjutorio elaboravit, quod in pace
+ab invicem separati sunt, cum tamen multa milia
+magno odio ad pugnandum convenissent. Ipse vero
+archiepiscopus Albero, omnibus in pace compositis,
+singulis principibus singulas misit vini carratas, et
+maxime Saxonibus. Et notanda in hac re subtilitas
+ingenii domini Alberonis. Perpendit enim plus conferre
+<pb ed="PL" n="1324C"/>
+ad victoriam atque ad accendendos animos virorum
+vini copiam et aliorum victualium quam
+multa milia famelicorum.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>16.</head>
+          <p>
+ His ita peractis, abbatiam sancti Maximini
+pro hoc atque aliis servitiis a rege Conrado accepit.
+Patronatum enim predictae aecclesiae, quem
+rex longo tempore tenuerat, ipsi rex restituit. Hac
+re per famae volatilem auram comperta, monachi,
+qui tunc temporis in ecclesia predicta valde enormiter
+vixerant, omne argentum et aurum, quod in
+diebus illis in monasterio illo multum habundabat
+in textis tabulis, imaginibus variisque ornamentis,
+lapidesque preciosos et gemmas, ante reditum
+archiepiscopi colligentes, comiti de Namuco, qui eo
+<pb ed="PL" n="1324D"/>
+tempore terram de Luzelenburch tenebat, dederunt,
+<pb ed="PL" n="1325A"/>
+ut arma auxiliaria eis ferret, et quia advocatus
+esset ecclesiae, dominium archiepiscopi et potestatem
+ab eis suis viribus removeret. Nunc opus est
+animis; nunc sese nobis insuperabilis offert
+materia, et quae non meum dissolutum stilum, sed
+magnum quempiam requirat poetam. Quis enim dictis
+equare possit fortia facta hujus viri Alberonis
+atque suorum contra tirannum predictum, arte,
+ferro, flamma, fame atque inexplicabilibus Martis
+casibus per septem annos decertantium? Haec viribus
+Homeri sufficiens esset materia, si tamen ipse
+materiae sufficeret. Quod si singulorum hinc inde
+facta virorum inclita et in Martiis congressionibus
+varios belli eventus et nunc horum nunc illorum cedentium
+vel inpellentium diversas fortunas poetica
+<pb ed="PL" n="1325B"/>
+vellem arte simulare, vel secundum hystoricorum
+peritiam, singula callida narratione renovando, tanquam
+ea ante oculos videas fieri, tibi, o lector, representem:
+aut oneri, quod verum est, succumberem,
+aut non impar Virgilio vel Stacio, Tito Livio
+ vel Josepho invenirer. Quod si etiam sufficerem,
+non esset tibia tanti. Minus enim esset
+hoc opere, propter quod fit, opus. Sed nec puto,
+eum solum, qui hoc bene perficeret, minus laudandum
+quam omnes eos quorum gesta proprie expressisset.
+Sed nunc nichil aliud a me expectes, nisi
+quod summatim singula perstringam, ne penitus
+eterna oblivione deleantur.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>17.</head>
+          <p>
+ Eo igitur tempore, cum vacaret ecclesia sancti
+Maximini pastore, elegerunt monachi abbatem monacum
+<pb ed="PL" n="1325C"/>
+quendam de ecclesia Leodicensi, fratrem
+quorundam qui consiliarii erant comitis Namucensis,
+ideo ut illorum consiliis acrius in furorem
+suum comes cotidie accenderetur. Quem
+Romam magnis sumptibus ducentes, contra voluntatem
+archiepiscopi a domino papa innocentio benedici
+fecerunt in abbatem; et ammiratae sunt
+turbae de tam subita rerum mutatione, scilicet quod
+Romana aecclesia talem tantumque virum tam graviter
+molestavit, qui tot labores totque pericula pro
+ipsa sustinuerat, et qui tam nuper in tanta gratia
+apostolicae sedis exstiterat, qui et pro papa Innocentio
+Lothario regi in tantum se opposuerat in
+expedicione supra dicta, quod ipse archiepiscopus
+et rex ab invicem non sereno animo discesserant
+<pb ed="PL" n="1325D"/>
+.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>18.</head>
+          <p>
+ Preterea tempore hujus guerrae quae erat
+inter archiepiscopum et comitem, fratres de ecclesia
+<pb ed="PL" n="1326A"/>
+Confluentina eum quoque infestare ceperunt. Prepositum
+enim contra [ejus] voluntatem elegerunt,
+virum nobilem dominum Lodoycum de
+Ysenburch; cum quo Romam magnis expensis
+pergentes, litteras apostolicas retulerunt domino
+archiepiscopo suae voluntati contrarias. Quas cum
+domino archiepiscopo in sinodo residenti obtulissent,
+ipse ex animi commotione ipsas in terram
+dejecit. Unde apud dominum papam Innocentium
+accusatus, ab ipso est vocatus ad diem prescriptum.
+Et cum ad diem non venisset, episcopali est officio
+suspensus. Haec mala omnia venerunt simul super
+illum, et de omnibus his liberavit eum Dominus.
+Romam enim veniens effecit, quod abbas Sancti
+Maximini obedientiam ei promisit et juramento ei
+<pb ed="PL" n="1326B"/>
+fidelitatem fecit et electionem Confluentinorum cassavit
+<note>( <hi>an.</hi> 1140)</note>. His absolutis, ad comitem redeamus.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>19.</head>
+          <p>
+ Comes itaque in principio hujus discordiae ex
+inproviso, antequam domino suo fidelitatem contradixisset,
+cum mille quingentis militibus Treverensi
+appropinquat civitati; et Treviri non erant
+premuniti, nec vallo nec muro adhuc cincti, et
+longa pace bello dissueti, et ipse archiepiscopus
+aberat, in curia regis existens. Potuissetque civitatem
+tunc multum gravasse, si Deus hoc malum non
+avertisset. Sed comes Fridericus de Vianna
+tunc forte fortuitu erat in civitate, et occurrens
+Namucensi, multis persuasionibus eum redire fecit,
+demonstrans magnam fore ipsi et perpetuam infamiam,
+<pb ed="PL" n="1326C"/>
+si quid tale contra dominum suum committeret,
+antequam dominio suo renunciasset; presertim
+contra majestatem regiam hoc fore, si archiepiscopo
+ex mandato regis in curia comoranti malum aliquod
+inferret. Reversus autem a curia archiepiscopus
+omnibus modis ad pacem cepit laborare et comitem
+a cepto revocare furore. Ille autem per episcopatum
+incendia, rapinas, cedes exercebat. Tandem archiepiscopus
+cepit sese defendere. Et quia nunc ad
+finem propero, multa pertransiens, summam gestorum
+hanc colligo.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>20.</head>
+          <p>
+ Rodolfi montem bis cinxit et secunda
+obsidione destruxit, castrum scilicet, quod omnibus
+modis insuperabile videbatur. Novum castrum, quod
+Mercurii mons dicitur, edificavit, timens ne
+<pb ed="PL" n="1326D"/>
+Namucensis montem illum occuparet, quod quasi in
+corde terrae suae erat. Mandersceat castrum,
+natura loci munitissimum, cepit et usque ad obitum
+<pb ed="PL" n="1327A"/>
+suum retinuit. Gerlandam, Zolveram
+cepit, et 30 munitiones comitis Namucensis aut
+cepit aut destruxit. Epternacum quoque cepit, in
+quo comes militiam tenere solebat. Sed inter primam
+et secundam Rodulfi montis obsidionem bello congressi
+sunt archiepiscopus et comes in aperto
+campo. Quod tale fuit. Cum primo archiepiscopus
+Rodolfi montem obsedisset, comes Palaciolum
+invasit, et ignem in ecclesiam sanctae Mariae injiciens,
+municionem quoque archiepiscopi cremare
+sperabat. Quae fama cum ad archiepiscopum pervenisset,
+obsidione soluta, tota nocte properavit cum
+milicia sua, ut inproviso hosti superveniens, inopinato
+terrore concusso suas vires ostenderet. Comes
+vero per exploratores ejus presentiens adventum
+<pb ed="PL" n="1327B"/>
+archiepiscopi, in fugam conversus, nocte illa in
+villam episcopi Witelich se recepit; equos et homines
+reficere volens, et nichil repperiens, villam
+totam concremavit; et inde transiens, cum juxta
+abbatiam quae Claustrum dicitur pausare vellet
+et panem frangeret--famelicus enim erat--, exercitus
+archiepiscopi jam sibi inminere prenunciabatur; et
+ipse velociter cum suis fugam arripiens, cuidam de
+fratribus ad se vocato per adjurationem contestans
+injunxit, ut archiepiscopo se insequenti hec verba
+referret: <hi>Deus non meliorem diem vel noctem ei,</hi> 
+scilicet archiepiscopo, <hi>concedat, quam duos dies et
+duas noctes continue habui. Qui cum duobus diebus
+jejunaverim, etiam tertio die pauxillo panis me vellem
+<pb ed="PL" n="1327C"/>
+refocillare, ab eo non sum permissus.</hi> Consequens
+ergo archiepiscopus comitem, cum eo pugnam
+acrem commisit. Comesque terga vertens, beneficio
+velocis equi vix aufugit, suorum plurimis captis,
+multis etiam cesis. Indeque archiepiscopus ad
+Rodolfi montem revertens, ut supra dictum est,
+destruxit <note>( <hi>an.</hi> 1144?)</note>. Tandem comes omnibus
+viribus deficiens, per regem Conradum, in expeditionem
+Jerosolimitanam tunc iturum, aput Spiram,
+gratiam domini archiepiscopi magno labore multisque
+conatibus requisivit, et cum magna difficultate
+impetravit; jurisjurandi religione confirmans, quod
+pro hac causa contra ecclesiam Treverensem de
+cetero arma nullatenus ferret, et quod Rudolfi
+montem nec reedificaret nec reedificari permitteret,
+<pb ed="PL" n="1327D"/>
+et quod Mandersceat nunquam per vim vel extorsionem
+aliquam repeteret <note>( <hi>an. 1146, Dec.,
+1147, Jan.</hi> )</note>. Epternacum vero et cetera castra sive
+<pb ed="PL" n="1328A"/>
+municiones ejus domnus archiepiscopus comiti
+reddidit, et de beneficiis, quae in casamento comes
+plurima tenuerat ab ecclesia Treverensi, archiepiscopus
+ea reddidit quae tempore hujus discordiae suis
+non dederat fautoribus. Sicque et abbatiam obtinuit
+et de comite gloriosam victoriam. Post hoc alia
+quoque multa perfecit.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>21.</head>
+          <p>
+ Arraz enim castrum suum comes Fridericus
+de Vianna, cum unius turris custos ab archiepiscopo
+esset constitutus, totum sibi usurpaverat, et
+rapinas multas in flumine Mosella exercebat. Quod
+iterum recuperans, comitem Fridericum inde ejecit.
+Post hec omnia multum exhaustus propter
+magnas et varias expensas quas in guerra fecerat,
+pacem de cetero habuit; quia post hec nemo bello
+<pb ed="PL" n="1328B"/>
+ipsum lacessere attemptavit; et plurima denuo
+recolligens, palatium suum et omnia castra sua
+multo vino et omnium victualium genere implevit,
+ne, si quis eum iterum injuria aliqua provocaret,
+inparatus inveniretur.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>22.</head>
+          <p>
+ In diebus illis (1147) contigit, dominum
+Eugenium papam in Franciam venire; cui ipse
+Proviniaco cum occurrisset, pascha cum ipso
+Parisius celebravit <note>( <hi>Apr.</hi> 20)</note>, et ibi ecclesiae suae
+privilegia et de primatu aecclesiae suae et de abbatia
+sancti Maximini renovando roboravit; ibique
+a domino papa et a rege Franciae Lodoyco atque a
+comite Theobaldo valde decentibus donis
+honoratus est. Indeque recessurus, dominum papam
+<pb ed="PL" n="1328C"/>
+ad domum suam invitavit. Clericum quoque quendam
+Baldricum nomine, juvenem etate, de
+episcopatu Leodicensi ex castello Florinensi
+ortum, cum audivisset in curia domini papae causas
+dicentem et sepe apposite perorantem, secum a
+Parisius Treverim adduxit, et magistrum scolarum
+in domo sancti Petri constituit; et quamdiu vixit,
+valde eum carum et familiarem habuit. Nec longo
+interjecto tempore predictus rex Franciae et filius
+Theobaldi comitis Heinricus transitum habuerunt
+per villam sancti Arnualis; quod domnus
+archiepiscopus presciens, servitium utrique seorsum
+tam grande et tam magnificum transmisit, quod
+ipsis nec prescientibus ex inproviso dum offerretur,
+valde sunt ammirati.
+<pb ed="PL" n="1328D"/>
+</p>
+        </div>
+<div type="textpart" n="23">
+          <head>23. </head>
+          <p>
+Eodem vero anno, dominica qua cantatur. Ad
+te levavi, domnus papa Eugenius Treverim venit,
+sicut invitatus a domino archiepiscopo fuerat, et
+<pb ed="PL" n="1329A"/>
+sabbato <note>( <hi>Nov.</hi> 29)</note> ante predictam dominicam in
+ecclesia sancti Eucharii honorifice hospitatus est.
+In ipsa autem dominica <note>( <hi>Nov.</hi> 30)</note> cum maxima
+veneratione a clero et populo cum inconsuetae
+processionis ornatu atque recordabili sollempnitate
+in templum est introductus, conducentibus
+eum a dextris domno Alberone, a sinistris
+vero Arnulfo Coloniensium archiepiscopo, precedentibus
+vero multis episcopis Germaniae, Belgicae,
+Franciae, Angliae, Burgundiae, Lonbardiae, Tusciae,
+et ex omni natione quae sub celo est. Sed nec
+cardinales enumerare piget, qui cum domino papa
+Eugenio Treverim venerunt. Viri enim fuere
+vultu, habitu, gestu, scientia, moribus honorabiles,
+et pro sua magna honestate immortali recordatione
+<pb ed="PL" n="1329B"/>
+digni. Haec autem eorum sunt nomina, quae melius
+in libro vitae utinam scripta sint: episcopi
+cardinales: Albericus Hostiensis, Himerus Tusculanus;
+presbiteri: Guido Summanus, Haribertus
+S. Anastasiae, magister Guidodens, vir valde litteratus,
+legum et juris peritus, Julius S. Marcelli,
+Hugo Novariensis, magister Hubaldus, Gislebertus
+S. Marci, Johannes Papiro; ex diaconis autem: vir
+nobilis genere Ottavianus, et moribus nobilior, honestate
+et liberalitate notandus, specialis amator
+Theutonicorum, Guido Cremensis, vir alti sanguinis
+valdeque curialis et honestus dulcique eloquio; Odo
+Bone case, mansuetissimus homo, ex Romanis ortus
+nobilibus, omnibus affabilis et pius; Johannes quoque
+S. Mariae novae, vir dulcissimae affabilitatis,
+<pb ed="PL" n="1329C"/>
+sanctimonia morumque exornatione decoratus; Gregorius
+quoque S. Angeli, vir ingenii vivacis, promptus
+et expeditus ad omnia quae honestati et ecclesiae
+Dei utilitati conveniunt. Quid dicam de Jacincto,
+qui omnem jacinctum splendore suae virtutis vincebat,
+qui eloquii sui dulcedine omnes in amorem sui
+trahebat, quem audire atque videre, honestatem
+discere erat? Sed nec Guidonem tacebo Pisanum,
+virum prudentissimum et breviloquio notabilem.
+His omnibus archiepiscopus per duodecim ebdomadas
+continue largitus est necessaria in tanta habundantia,
+quod ipsi quoque fatebantur, copiam pleno
+cornu venisse ad ipsos. Quid referam de supervenientibus
+archiepiscopis, episcopis, abbatibus, archidiaconibus,
+<pb ed="PL" n="1329D"/>
+prepositis, ducibus, comitibus, ad
+domnum papam Treverim venientibus, quorum ne
+unum quidem largitatis reliquit immunem? Natalis
+Domini sollempnitatem tunc Treveris celebratam
+quis ita dictis explicare queat, ut, tu, qui non
+videris, intelligere vel imaginari possis? Quam putas
+pompam processionis in die sancto fuisse, cum dominus
+papa cum nacco equitans, precedentibus
+cardinalibus et episcoporum multitudine, in equis
+albo coopertis, ad ecclesiam sancti Paulini processit,
+<pb ed="PL" n="1330A"/>
+indeque revertens, missarum sollempnia cum
+tanta populi frequentia peregit, quod in tota sancti
+Petri aecclesia nec spacium pedis vacuum reperire
+posses. Quid si dicerem, qualiter in die sancto, sollempni
+peracto officio, ex una parte domnus papa
+cum suis cardinalibus, et ex obposita parte domnus
+archiepiscopus cum illis qui illuc convenerant episcopis,
+infulati in mensis ex adverso oppositis residebant?
+Qua arte aliquis tot et tantas computare
+queat expensas? Dicerem quidem, quod ante domini
+papae adventum, domum quae papae dicitur, tria
+habentem intersticia secundum altitudinem, infra
+sex ebdomadas construxit, et domum quae Jerusalem
+dicitur fere destructam reparavit. Sed quamvis
+taceam, res ipsa loquetur et in memoriam revocabit.
+</p>
+        </div>
+<div type="textpart" n="24">
+          <head>24. </head>
+<p>
+            <pb ed="PL" n="1330B"/>Nunc ad hoc transeo, quod dominus papa
+Eugenius a Treveris recedens, Remis celebraturus
+concilium mediante quadragesima pervenit <note>( <hi>an. 1148,
+Mart.</hi> 17)</note>. Ad quod concilium domnus archiepiscopus
+Albero tam magnifice pervenit, quod omnium
+oculos in se et ora aperuit. In camerula autem
+de corio facta, lineo panno intrinsecus decenter
+obducta, inter duos ferebatur equos, quod cunctis
+visu erat mirabile. Senectute enim jam laborabat,
+longisque fractus deficiebat laboribus. In hoc igitur
+concilio prior in ordine cunctis residens episcopis,
+relegi de primatu sedis suae plurima fecit privilegia
+super omnem Belgicam, Galliam atque Germaniam.
+Quibus auditis, Remensis archiepiscopus non mediocriter
+<pb ed="PL" n="1330C"/>
+turbatus est. Unde et homines illius cum
+hominibus suis turbationem facientes, aliquos ex eis
+vulneraverunt. Quod ipse dominus archiepiscopus
+Albero valde ferens indigne, minabatur, Ivodio
+se sessurum et Remensem vastaturum episcopatum.
+Tandemque ad hunc finem res est perducta, quod
+Remensis archiepiscopus cum Suessionensi ad hospicium
+pervenit et homines qui hanc culpam commiserant
+in ejus potestatem dedit.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>25.</head>
+          <p>
+ Eodem anno mense Septembrio cum palatinus
+Herimannus castrum Tris occupasset et edificiis
+firmasset, Otto comes de Reneca castrum predictum
+cum terra attinenti huic archiepiscopo et
+ecclesiae suae dedit, ut ipse illud recuperaret. Quapropter
+<pb ed="PL" n="1330D"/>
+castrum predictum obsedit. Palatinus autem
+collectis omnibus viribus suis ad liberandum
+castrum venit; ad introitum silvae, quae castro
+adjacet, castra metatus est. Archiepiscopus vero ex
+opposita parte, acie instructa equitum peditumque,
+per tres dies ejus prestolabatur adventum. Illic videres
+galeas nitentes, loricas splendore diem superantes,
+clipeos coruscho sole circumpositos montes
+illustrantes. O quam intrepidos vultus virorum conspiceres!
+Quam impacienter moram hostis tardantis
+<pb ed="PL" n="1331A"/>
+ferebant! Quae preludia militum cerneres pugnam
+simulantium in armis! Quam brevi spacio equum
+ferocem circumferri videres! Quales militum obviationes
+in equis, quali hastas fragore discindi perspiceres!
+Quales audires clamores horum insequentium,
+illorum terga vertentium! Qua arte simulatam
+attenderes fugam, quam subitas modo fugientium
+reflexiones, et precipiti cursu versam fortunam
+eorum qui jam sequebantur terga impellentium! Ibi
+notares milites modo condensatos, modo subito sese
+aperire, incursantemque hostem ingeniose quasi cedendo
+in sinum recipere, reflexisque cornibus eum
+concludere; mille ibi artes, mille fallendi modos
+discere dabatur. Interim archiepiscopi explorator
+copias palatini perscrutatus advenit, qui illum jam
+<pb ed="PL" n="1331B"/>
+adventantem et ad pugnam paratum prenuntiat.
+Tunc videres senem illum, jam toto defectum corpore,
+acies peditum ordinare, equites militari arte
+disponere, notos ex nomine singillatim appellare, de
+ignotis qui sint ita interrogare, ut ex ipsa interrogatione
+non solummodo noticiam, immo etiam familiaritatem
+tanti principis sibi adquisivisse viderentur.
+Tunc exhortatoriam orationem, tenens
+crucem archiepiscopalem in manibus, cepit ad armatas
+acies tali modo facere: <hi>O vos amici beati
+Petri! O sanctae defensores ecclesiae! qui hodie pro
+Deo atque pro justicia mortalia corpora vestra hostili
+gladio opposuistis, nunc veniat vobis in mentem beatus
+Petrus, cujus milites hodie existitis; credatis eum
+cum magna sanctorum caterva invisibilibus clipeis
+<pb ed="PL" n="1331C"/>
+hodie vos protegere; certi estote de victoria. Respicite
+hoc signum crucis, hoc, inquam, signum terribile adversariis
+Jhesu Christi. Hec est crux, in qua Herimannus
+comes palatii mihi juravit fidelitatem, die
+illa qua advocatum ecclesiae nostrae ipsum constitui,
+die qua illas vires illamque potentiam ei contuli per
+quam modo me infestat. Tunc predixi ei in hac cruce
+esse de ligno Domini, in quo ille, cujus hec sacrosancta
+refulget imago, de hoste humani generis triumphavit,
+multorumque sanctorum venerabiles reliquias
+in hac cruce indicavi contineri. Ipse vero palatinus
+tenens manum super hanc sanctam imaginem juratus
+est michi in haec verba:  « Hunc Dominum, hunc pro
+nobis crucifixum, do vobis, domine archiepiscope,
+<pb ed="PL" n="1331D"/>
+fidejussorem, et juro vobis per ejus virtutem, quod
+nunquam aliquid contra vos faciam, et quod in omnibus
+vestris necessitatibus cunctis viribus meis omnique
+potentia mea vobis fideliter assistam. »  Nunc
+ergo sciatis omnes quod hunc fidejussorem, Christum
+scilicet dominum, in hac sua sacra imagine portabo
+ante illum, ingeram eum oculis illius, hunc sui juramenti
+testem illi demonstrabo. Sed nunc, o fideles
+Jhesu Christi, qui vitam et sanguinem vestrum pro
+defensione ecclesiae suae offertis, preparate corda
+vestra Domino, mundate conscientias vestras, et quia
+non vacat ut singillatim faciatis confessiones, generalem
+michi pastori vestro facite peccatorum vestrorum
+<pb ed="PL" n="1332A"/>
+confessionem; et ego, potestate a Deo nobis tradita,
+faciam vobis per officium nostrum indulgentiam
+et remissionem omnium delictorum vestrorum, ut, si
+quis hodie ex hac temporali et incerta vita evocatur,
+transeat ad meliorem vitam, scilicet aeternam.</hi> Tunc
+cum accepisset omnium communem confessionem,
+indulgentia facta et absolutione, benedictionem super
+eos faciens, ita omnes animavit, quod nec in
+uno signum timiditatis apparuit. Ipse vero archiepiscopus
+vexillum comiti Namucensi commisit, crucem
+autem propriis gestabat manibus. Haec cum ita
+se <choice><sic>habereut</sic><corr>haberent</corr></choice>, palatinusque per exploratores rescisset
+se non sufficere ad committendam pugnam contra
+acies ita animatas, misit legatos ad archiepiscopum,
+et verba precantia mandat; et ut cito ad finem veniam,
+<pb ed="PL" n="1332B"/>
+hoc impetravit, ut sui qui erant in castro illesi
+abirent, et de castro suo archiepiscopus suam
+expleret voluntatem.</p>
+        </div>
+<div type="textpart" n="26">
+          <head>26.</head>
+          <p>
+ Nunc de moribus ejus et consuetudinibus
+pauca narrare michi libet; alienos enim in omnibus
+gerendis et valde inusitatos mores habebat. Corpore
+tardus et opere et sermone erat. Omnia diutissime
+pertrahebat; nunquam vel admodum raro properando
+aliquid agebat, sed omnibus tantam moram innectebat,
+quod gravis valde et morosus omnibus videbatur
+et tedium tam suis quam alienis inferebat; et
+cum pro nimia sua tardatione res quelibet, quam
+incepturus erat, desperata esset, tamen optato fine
+terminabatur. Nec in ambulando, nec in equitando,
+<pb ed="PL" n="1332C"/>
+nec in dormiendo, nec in vigilando aliorum hominum
+consueta tenebat. In ambulando ad manus trahebatur;
+sciaticus enim erat; et propter eandem
+infirmitatem strepas in arcu sellae, cum equitaret,
+pendentes habebat, et jambam sinistram super collum
+equi tenebat, quod cum morbi coactione faceret,
+ab aliis pro raritate facere videbatur. Noctu in consiliis
+sive in collationibus esse solebat usque ad conticinium
+sive ad galli cantum, sepe quoque usque
+in diluculum, dormiebatque sepissime usque ad
+duas diei horas. Ad mensam post horam consuetam
+tarde accedebat, et diu valde in ea demorabatur,
+disputando et conferendo valde hylariter cum clericis
+suis de sacris scripturis et sanctorum patrum
+sententiis. Magnam enim multitudinem religiosorum
+<pb ed="PL" n="1332D"/>
+et litteratorum secum habere solebat. In sacris
+mysteriis altaris plus quam homo videbatur, ad
+quae nunquam sine lacrimis et maxima conpunctione
+accedebat. Pontificalibus enim ornamentis indutus,
+angelus Domini videbatur; angelico enim
+vultu relucebat, et tanta devotione celestia illa tractabat
+sacramenta, quod cum in secretis moraretur,
+contemplatione et oratione coelos penetrare videretur.
+Cum sermonem ad populum faceret, tunc quia
+tardus erat in sermone, tunc quia Gallica lingua natus
+in Teuthonica non erat expeditus, tunc quia
+nimis profunda tractabat, explicare vix poterat ea
+quae ceperat. In proverbiis et similitudinibus fere
+<pb ed="PL" n="1333A"/>
+omnia dicebat; quorum supra omnes qui in nostram
+venerunt noticiam homines copiam tenebat.
+Elemosinas quam largissime et cotidie faciebat. Phisionimiam
+admodum sciebat, adeo ut diversorum
+aspectu vultuum secreta discerneret mentium et
+morum. Ad regales curias quando veniebat, spectaculum
+omnibus erat; solus admiratione dignus videbatur;
+comitatus et expensae magnificentia omnes
+alios principes obscurabat; joconda loquutione et
+hylarissima proverbiorum suorum interpositione
+tam regem quam principes letificare solebat. Novissimus
+et diu exspectatus ad curiam vel ad quelibet
+veniebat colloquia, ultimusque recedebat; nunquam
+in singulis conventibus, nisi auditis aliis, suum aperiebat
+consilium. Ego Baldricus, qui hanc scriptiunculam
+<pb ed="PL" n="1333B"/>
+feci, uni curiae interfui, quam Francovordium
+petiit sub rege Conrado cum 40 navibus
+cameratis, exceptis liburnis et honerariis atque coquinariis
+ratibus. In qua curia 8 comites et ducem
+Lotharingiae Matheum atque Heinricum ducem de
+Lenburgo secum habuit, clericorumque atque militum
+multitudinem tantam, quod omnibus qui videbant
+ammirationem faciebat. Magistrum quoque Jarlandum
+Bisintinum et magistrum Teodericum
+Carnotensem, duos fama et gloria doctores
+nostri temporis excellentissimos, secum in sua ducens
+navali cammenata, in illorum disputatione et
+collatione valde delectatus est, et a curia domum
+reversus, decentibus donis largiter honoratos ad
+propria letos remisit. Hoc tamen nescio an memoria
+<pb ed="PL" n="1333C"/>
+sit dignum, quod cum a predicta reverteretur
+curia, ideo quoniam Moguntinos exosos habebat atque
+forsitan suspectos, civitati illorum appropinquans,
+vexilla singulis ex navibus erigi, milites in
+clipeis auro fulgentibus, loricis, galeis, argentum
+nitore superantibus, ostentare sese precepit; tubis
+et cornibus armorumque strepitu et horrisono
+virorum concentu adventans totam permovit civitatem.
+Illic ex tota urbe homines concurrere, mulieres
+conclamare, et quasi urbs jam capienda
+foret, undique tumultum atque pavorem conspiceres.</p>
+        </div>
+<div type="textpart" n="27">
+          <head>27.</head>
+          <p>
+ Tandem finem narrationi facturus, de fine et
+transitu et testamento ejus pauca dicam. Confluentiae
+<pb ed="PL" n="1333D"/>
+in epiphania Domini curiam magnam tenuerat,
+et treugas inter comitem de Molbach et comitem
+de Zeina acceperat <note>( <hi>an. 1152, Jan.</hi> 6)</note>. Hii
+pro Bunnensi comitatu diu guerram ad invicem habuerant,
+quibus hinc inde fere omnis inferioris regionis
+nobiles favebant, terramque omnem vastaturi
+<pb ed="PL" n="1334A"/>
+erant, si ipse suo consilio non intervenisset.
+Hoc enim in consuetudine habebat, frequenter suffraganeos
+suos et principes ac nobiles de provincia
+sua congregare, et stipendia largiter illis amministrare,
+et pro statu ecclesiae et pace patriae cum ipsis
+tractare. Et quod nunc dicere ceperam, statim
+post epiphaniam febris acutae diris ardoribus accensus,
+et plereusis passione constrictus, de vita
+dubitare incipiens, viros religiosos, abbatem Sanctae
+Mariae de Sprinkenebarch Richardum, abbatem
+Sancti Eucharii Bertolfum, et plerosque alios
+convocavit; factaque omnium peccatorum confessione,
+oleo unctus est secundum beati Jacobi institucionem,
+et sacrosanctum corpus Christi sumpturus,
+magnae fidelitatis et verae ac catholicae fidei significativa
+<pb ed="PL" n="1334B"/>
+verba protulit. Sic enim magnanimus heros,
+catholicus pastor, memoranda voce exorsus est: <hi>Audite, fratres mei karissimi. Vos abbates et viros
+religiosos ideo convocavi, ut in presenti ecclesia et in
+universali in fine mundi ex sanctis angelis et hominibus
+congreganda ecclesia testes michi meae verae fidei
+assistatis, et oratione vestra, ut hec fides me salvet
+adjuvetis. Hoc quod presens cerno in specie panis
+credo esse verum Christi filii Dei corpus, quod in virginali
+alvo Mariae intemeratae virginis, obumbrante
+ipsam Spiritu sancto, sicut manet in presenti, unitum
+est verbo Dei, vero Filio Patris altissimi, quod pro
+nobis in cruce temporali morte ab anima derelictum
+est; anima vero descendente ad inferos, divinitatis
+consortio in sepulcro non est destitutum, sicut nec
+<pb ed="PL" n="1334C"/>
+anima in inferno, secundum quod David de ipso testatur
+dicens:  « Quoniam non derelinques animam
+meam in inferno, nec dabis sanctum tuum videre corruptionem <note>(Psal. XV, 10)</note>
+          </hi>;
+»  <hi>hoc, inquam, corpus illud
+est Christi, quod tertio die redivivum, anima redeunte
+ad ipsum, confractis divina qua utebatur virtute tartareis
+claustris, ereptisque a diabolica potestate fidelibus
+prioris seculi, de sepulchro resurrexit, de cetero
+immortale et inpassibile, quale et in caena ante passionem,
+manibus sacris se ipsum tenens, in tali panis
+specie discipulis edendum distribuit, dans impatibile,
+tamen adhuc passurus, docensque illos hujus sacramenti
+mysteria celebrare. Hoc, inquam, corpus est
+Christi, quod post resurrectionem per quadraginta
+dies discipulis apparuit visibile atque tangibile, et tamen
+<pb ed="PL" n="1334D"/>
+incorruptibile, secundum voluntatis suae potentiam,
+qua omnia quecumque voluit fecit. Hoc est vere
+glorificatum et ineffabiliter gloriosum corpus, quod
+apostolis videntibus mirabiliter assumptum est in gloria,
+sedetque Dominus cum Domino, Filius cum Patre
+<pb ed="PL" n="1335A"/>
+a dextris suis, idem in sinu Patris, in unitate
+scilicet essentiae. Hoc sacrum et venerabile corpus,
+possum vere dicere cum centurione, non sum dignus
+ut intret sub tectum meum <note>(Matth. VIII, 8; Luc. VII,
+6)</note>
+          </hi>. <hi>Rogo tamen, o bone Jhesu, qui dignatus es domum
+Zachei intrare, penetrale quoque et secretum animae
+meae habitaculum digneris introire, et sana animam
+meam, quia peccavi tibi; et qui jam ad me venisti per
+hanc fidem, visita me per inhabitantem gratiam, et
+in hac fide sumo vitam pro vita, quemadmodum tu
+dixisti:  « Panis quem ego dedero caro mea est pro
+seculi vita <note>(Joan. VI, 52)</note>
+          </hi> » , <hi>ut sit mihi viaticum in
+vitam eternam, amen.</hi> Et cum sumpsisset corpus Domini,
+accipiens calicem, ait: <hi>O piissime et serenissime
+pater, tuam ego peccator precor hodie benignissimam
+<pb ed="PL" n="1335B"/>
+majestatem, ut per hoc verum sacrificium
+corporis et sanguinis domini nostri Jhesu Christi, per
+hoc inestimabile mysterium redemptionis humanae salutis
+aeternae, quod offert tibi ecclesia tua sancta, in
+fide vera, in propiciatione pia, in sanguine filii tui,
+placatus sis michi et propicius, et ita vere, ut haec
+credo esse verum corpus filii tui ex sacro munere doctrinae
+ejus, ita vere hodie parcas, michi et auferas
+iniquitatem meam, et non [intres</hi> ] <hi>in judicium
+mecum, sed in veritate hujus fidei deduc me in semita
+recta in vitam eternam, amen.</hi> </p>
+        </div>
+<div type="textpart" n="28">
+          <head>28.</head>
+          <p>
+ Scias autem, o lector, quod, si non eadem
+verba, mentem tamen et sententiam suorum protuli
+verborum. Nunc quale ordinaverit testamentum,
+<pb ed="PL" n="1335C"/>
+quam brevius potero, explicabo. Thure curiam,
+quam ipse pecunia emit a comite Wilhelmo de
+Glisberch, fratribus dedit ecclesiae sancti Petri Treverensis,
+ut in anniversario ejus refectionem inde
+habeant; et patrimonium suum Sule, curiam Bredal
+ecclesiae predictae contulit tali dispositione, ut
+crux inaurata, quam tempore predictae guerrae decrustaverat,
+de reditibus ejus repararetur, et quedam
+ornamenta quae obpigneraverat restituerentur,
+et deinceps perpetuo jure in usus fratrum cederet.
+Obiit autem octavo decimo Kalendas Februarii.
+Et licet communi mortalium sorte in fata lapsus sit,
+non tamen communi hominum fortuna funeratus est.
+Confluentiae enim cum obisset, exta ejus in Claustro
+ juxta parietem quae respicit ad septentrionem
+<pb ed="PL" n="1335D"/>
+humata sunt et lapide texta marmoreo; corpus vero
+myria et aloe et aromatibus conditum a medico suo
+peritissimo Philippo Lonbardo, qui et urinae suae inspectione
+mortem ejus tribus diebus ante predixerat,
+pontificalibus adornatum vestibus, Treveris allatum
+est cum magno comitatu. Palatinus enim
+comes Herimannus atque plerique barones inferioris
+regionis cum magno comitatu funus ipsius
+<pb ed="PL" n="1336A"/>
+prosequuti sunt. Deinde cum Treverim pervenisset,
+clerus et populus ad pontem processit illi in obviam,
+et per singula monasteria singulis diebus deportatus
+est celebri cum processione, donec dierum numerus
+monasteriorum complevit numerum; et per singulos
+dies procerum augebatur numerus, de tota provincia
+ad exequias ejus confluentium. Veneruntque,
+comperto ejus obitu, suffraganei ejus episcopi, Stephanus
+Metensis, Heinricus Tullensis, Albero Virdunensis,
+et Jordanus presbiter cardinalis Romanae
+ecclesiae, qui tunc Mettis omnium abbatum superioris
+Lotharingiae conventum adunaverat, qui etiam
+simul cum ipso ad ejus venerunt exequias. Tantoque
+honore communique luctu tocius provinciae undecimo
+ab obitu ejus die tumulatus est, quod omnes
+<pb ed="PL" n="1336B"/>
+qui aderant confessi sunt se tam honorabiles
+exequias nunquam vidisse. Sepulturam vero habet
+in ecclesia beati Petri a latere meridionali, juxta
+altare beati Stephani. Et quod notandum, quotiens
+predictam intrabat ecclesiam dum viveret, in eodem
+loco in quo nunc habet sepulturam orare solebat.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>29.</head>
+          <p>
+ Domine Jhesu Christe, splendor patris et sapientia
+et virtus, qui tua ineffabili dignatione resplenduisti
+in forma humana, ut nos miseros peccatores
+liberares tuae nobiscum socialis conversationis consortio
+a diabolica [potestate], reluceat hodie lux
+tuae claritatis Alberoni, veri sacrificii sacerdoti secundum
+ordinem Melchisedech, qui frequenter in
+<pb ed="PL" n="1336C"/>
+sacra fide obtulit patri tuo corpus tuum venerabile
+et sacrosanctum, quod tuae ecclesiae in pignus tui
+amoris a patre postulanti dedisti. Cum enim pater
+tuus synagogae [diceret]: <hi>Nunquid sanguinem
+hyrcorum aut vitulorum ego potabo? <note>(Psal. XLIX, 13.)</note>
+          </hi> 
+Et hec David audiens et quasi devotus verna patri
+tuo alludens, in beneplacito tuo patris tui ad gratiam
+loquens responderet: <hi>Sacrificium et oblationem
+noluisti <note>(Psal. XXXIX, 7; Hebr. X, 5)</note>
+          </hi>; et cum pater
+tuus consentire videretur, voluntatem ejus et tuam
+presentiens, in tua persona dixit, immo tu in persona
+illius dixisti: <hi>Ecce venio <note>(Hebr. X, 7)</note>
+          </hi>. Et ipsa
+tua ecclesia repudiari videns veteris ritum sacrificii,
+cum tibi videret non placere carnes hyrcorum
+aut vitulorum, quae tibi synagoga offerebat, anxia
+<pb ed="PL" n="1336D"/>
+quid tibi posset offerre in laudem et recognitionem
+pro omnibus tuis beneficiis, cotidie dicebat: <hi>Quid
+retribuam Domino pro omnibus quae retribuit michi? <note>(Psal. CXV, 12.)</note>
+          </hi> 
+ Tum tu mirabili compassione corpus
+aptasti tibi, et dedisti sponsae tuae, amicae tuae, columbae
+tuae, aecclesiae scilicet tuae, ut patri tuo illud sacrificaret.
+Unde et ipsa exultans dicit: <hi>Calicem salutaris
+accipiam, et nomen Domini invocabo <note>(Psal. CXV, 13)</note>
+          </hi>.
+<pb ed="PL" n="1337A"/>
+Ergo in virtute hujus sacrificii claritatem vultus tui
+et requiem eternam tribuere dignare ei, Domine,
+qui vivis et regnas Deus per omnia secula, amen!
+</p>
+          <l> <hi>Albero maxime vir, flet Roma, flet undique Trevir,</hi> </l>
+<l rend="indent"> <hi>Tanto, tam miro, te moriente viro.</hi> </l>
+<l> <hi>Trevir pastorem, flet Roma ruisse rigorem,</hi> </l>
+<l rend="indent"> <hi>Dogmaque justiciae, lumen et ecclesiae.</hi> </l>
+<l> <hi>Magnus eras magnis, par parvis, meta tyrannis,</hi> </l>
+<l rend="indent"> <hi>Gloria divitibus, portio pauperibus.</hi> </l>
+<l> <hi>Castra tyrannorum subvertens, castra bonorum</hi> </l>
+<l rend="indent"> <hi>Plurima condideras, largus et hospes eras,</hi> </l>
+<l> <hi>Largus et humanus. Compleverat ordine Janus</hi> </l>
+<l rend="indent"> <hi>Octo decemque dies. Mors tibi sit requies!</hi> </l>
+<p>Hi decem versus continentur in epitaphio
+domni Alberonis Trevirensis archiepiscopi, scripti
+<pb ed="PL" n="1337B"/>
+aureis litteris in cupreis lamminis.</p>
+<p>Infra arcum:
+<l> <hi>Belgica Roma, tuum decus et tua gloria perpes,</hi> </l>
+<l rend="indent"> <hi>Hic jacet, eternus qui tibi vivit honor.</hi> </l>
+<l> <hi>Albero, lux orbis, decus urbis, gloria cleri,</hi> </l>
+<l rend="indent"> <hi>Ornatus patriae, splendor et ecclesiae,</hi> </l>
+<l> <hi>Parte minore sui jacet hic, majore superstes:</hi> </l>
+<l rend="indent"> <hi>Mens etenim superest, fama perhennis erit.</hi> </l>
+<l> <hi>O quam magnus homo quam parvo clauditur antro!</hi> </l>
+<l rend="indent"> <hi>Laudibus et meritis non minor orbe fuit.</hi> </l>
+<l> <hi>Huic speciale fuit, non vinci, vincere, victis</hi> </l>
+<l rend="indent"> <hi>Parcere, larga manus non habuisse parem.</hi> </l>
+<l> <hi>Hic vir, hic est, cui primati sua subdere colla,</hi> </l>
+<l rend="indent">
+<pb ed="PL" n="1338A"/> <hi>Germani Belgae non habuere nimis.</hi> </l>
+<l> <hi>Treveris alma per hunc major, tibi Roma Quirites</hi> </l>
+<l rend="indent"> <hi>Transmisit, cives fecit et esse tuos.</hi> </l>
+<l> <hi>Hucque caput mundi veniens, hic esse cor orbis</hi> </l>
+<l rend="indent"> <hi>Non negat, et nomen Roma secunda tuum.</hi> </l>
+<l> <hi>Janus bis novies solem produxerat orbi,</hi> </l>
+<l rend="indent"> <hi>Cum tantam lucem sustulit aecclesiae.</hi> </l>
+<l> <hi>Quod solum restat, dic, lector, supplice mente:</hi> </l>
+<l rend="indent"> <hi>Albero, sit tibi lux, sit tibi vita Deus,</hi> </l>
+<l> <hi>Qui velut e specula, toto spectabilis orbe,</hi> </l>
+<l rend="indent"> <hi>Treveris evexit nomen ad astra tuum,</hi> </l>
+<l> <hi>Fortia confundens, et ferrea virga superbis.</hi> </l>
+<l rend="indent"> <hi>Et quia vas figuli frangere doctus eos</hi>,</l>
+<l> <hi>Turbine quem nullo potuit fortuna minorem</hi> </l>
+<l rend="indent"> <hi>Reddere, qui major cum premeretur erat;</hi> </l>
+<l>
+<pb ed="PL" n="1338B"/> <hi>Ille, domus Domini, mons montibus altior, alte</hi> </l>
+<l rend="indent"> <hi>Transiliens colles, vallibus umbra suis,</hi> </l>
+<l> <hi>Cum jam bis novies solem revocasset ad ortum</hi> </l>
+<l rend="indent"> <hi>Janus, in occasu stella serena jacens,</hi> </l>
+<l> <hi>Albero:  « Mors, inquid, nichil est michi, namque resurget</hi> </l>
+<l rend="indent"> <hi>Congaudens animae glorificanda caro.</hi> » </l>
+Et hoc est epitaphium super reliquias ejus Confluentiae:
+<l> <hi>Officio merito presul venerandus utroque</hi> </l>
+<l rend="indent"> <hi>Albero condidit hoc, heu! cor et exta solo.</hi> </l>
+<l> <hi>Posce Deum, lector, vir ut tibi sorte sequendus</hi> </l>
+<l rend="indent"> <hi>Inveniatur ibi, pax ubi vera tibi.</hi> </l>
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

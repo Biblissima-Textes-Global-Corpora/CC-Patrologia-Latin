@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium</title>
+      <author><persName>Donus papa</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Donus papa</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">87</biblScope>
+        <biblScope unit="column" from="1153C" to="1154C"/>
+        <idno type="mlat-text">8270</idno>
+        <idno type="mlat-source">DonPap.Epitap6</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1338/3259/8270"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium</head>
+
+<l>
+<pb ed="PL" n="1153C"/>Pastorem magnum laudis pia praemia lustrant</l>
+<l rend="indent">Qui functus Petri hac vice summa tenet.</l> 
+<l>Effulgit tumulis nam praesul Honorius istis</l>
+<l rend="indent">Cujus magnanimum nomen honorque manet.</l> 
+<l>Sedis apostolicae meritis nam jura gubernans</l>
+<l rend="indent">Dispersos revocat, optima lucra refert:</l>
+<l>Utque sagax animo divino in carmine pollens</l>
+<l rend="indent">Ad vitam pastor ducere novit oves.</l> 
+<l>Histria nam dudum saevo sub scismate fessa,</l>
+<l rend="indent">Ad statuta Patrum teque monente redit</l>
+<l>Judaicae gentis sub te est perfidia victa</l>
+<l rend="indent">Sic unum Domini reddis ovile pium.</l> 
+<l>
+<pb ed="PL" n="1154C"/>Adtonitum patriae sollers sic cura movebat</l>
+<l rend="indent">Optata ut populis esset ubique quies.</l> 
+<l>Quem doctrina potens quem sacrae regula vitae</l>
+<l rend="indent">Pontificum pariter sanxit habere decus</l>
+<l>Sanctiloqui semper in te commenta magistri</l>
+<l rend="indent">Emicuere tui tanquam fecunda nimis</l>
+<l>Namque Gregorii tanti vestigia justi</l>
+<l rend="indent">Dum sequeris cupiens et meritumque geris</l>
+<l>Aeternae lucis Christo dignante perennem</l>
+<l rend="indent">Cum Patribus sanctis posside jamque diem</l>
+<l>His ego epitaphiis merito tibi carmina solvi</l>
+<l rend="indent">Quod Patris eximii sim bonus ipse memor.</l> 
+
+</div>
+</div></body></text></TEI>

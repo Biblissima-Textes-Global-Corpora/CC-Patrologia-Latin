@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Donatio</title>
+      <author><persName>Leotaldus Matisconensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Leotaldus Matisconensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">133</biblScope>
+        <biblScope unit="column" from="841D" to="844A"/>
+        <idno type="mlat-text">9417</idno>
+        <idno type="mlat-source">LeoMat.Donati3</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1663/4388/9417"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Donatio</head>
+<p>
+          <pb ed="PL" n="841D"/>Sacrosanctae ecclesiae in honore beatorum apostolorum
+Petri et Pauli fundatae, in pago Matisconensi
+<pb ed="PL" n="842D"/>
+in villa Cluniaco, quam dominus Odo abbas ad regendum
+habere videtur. Ego Leotaldus, Dei gratia
+<pb ed="PL" n="843A"/>
+comes Matisconensis, nec non et uxor mea Ermengardis,
+pro Dei amore et aeterna retributione, ut
+pius Deus animas nostras et parentum nostrorum
+Alberici atque Tholosanae, Manassei et Ermengardis,
+nec non Geraldi amici nostri, seu omnium fidelium
+Christianorum tam vivorum quam et defunctorum
+liberare dignetur de poenis inferni. Pro ipso
+amore cedimus atque donamus ad ipsam casam Dei
+aliquid ex rebus nostris in pago Lugdunensi in villa
+Dardanico super fluvium Sillia, quaesitum est
+inquirendum, cum omnibus appenditiis et servientibus
+supermanentibus, quidquid ibi visi sumus habere
+totum ad integrum ad ipsam Dei casam ad stipendium
+<pb ed="PL" n="844A"/>
+fratrum ibidem Deo jugiter servientium. Si
+quis vero donationem istam contradixerit, iram Dei
+incurrat, et auri libras quatuor componat, et donatio
+ista firma permaneat stipulatione subnixa S. Leotaldi,
+S. Ermengardis, qui donationem istam fieri et rogaverunt
+firmare; S. Gaufredi comitis, S. Nardoyni,
+S. Leodegarii, S. Racherii, S. Geraldi, S. Gothofredi,
+S. Gosberti, S. Iwicheranni, S. Mayoli,
+S. Odeylardi, S. Alberici, S. Ardradi, S. Wichardi,
+S. Adalgarii, S. Bononis. Data per manum Berardi
+die Mercurio II Kal. April. anno 12 regnante Rodulpho
+rege.
+</p>
+</div>
+</div></body></text></TEI>

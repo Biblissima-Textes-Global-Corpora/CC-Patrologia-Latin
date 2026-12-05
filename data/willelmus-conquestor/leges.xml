@@ -1,0 +1,4184 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Leges</title>
+      <author><persName>Willelmus Conquestor</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Willelmus Conquestor</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">149</biblScope>
+        <biblScope unit="column" from="1293" to="1348D"/>
+        <idno type="mlat-text">10319</idno>
+        <idno type="mlat-source">WilCon.Leges2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1972/5286/10319"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart3" delim="."/></citeStructure></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><head>I.<note>(Edidit SELDEN in notis ad Eadmeri <hi>Historiam novor.</hi> Opp. S. Anselmi ed. 1675, append., p. 114.)</note>
+        </head>
+        <div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p>Vetusti Ecclesiae Lichfeldiensis Chronici ms. auctor:  « Anno, inquit, Willelmus regni sui quarto apud
+Londonias consilio baronum suorum fecit summoniri per universos Angliae comitatus, omnes nobiles,
+sapientes, et sua lege eruditos, ut eorum leges et consuetudines audiret. Et licet idem rex Willelmus leges
+Northfolkiae et Suffolkiae, Grantbrigiae et Deirae (ubi quondam maxima pars Danorum et Norwegensium
+inhabitabant) prius magis approbaverat, et eas per totum regnum observari praeceperat, pro eo quod omnes
+antecessores ejus et fere omnes barones Normanniae, Norwegenses exstitissent, et quod de Norwegia
+olim venissent: sed postea, ad preces communitatis Anglorum, rex acquievit, qui deprecati sunt quatenus
+permitteret sibi leges proprias et consuetudines antiquas habere in quibus vixerant patres eorum et ipsi in
+eis nati et nutriti sunt, scilicet leges sancti regis Edwardi. Et ex illo die magna auctoritate veneratae, et per
+universum regnum corroboratae et conservatae sunt, prae caeteris regni legibus, leges regis Edwardi. Quae
+quidem prius inventae et constitutae fuerant tempore regis Edgari avi sui. Verumtamen post mortem ipsius
+regis Edgari usque ad coronationem sancti regis Edwardi, quod tempus continet annos LXVII, praedictae
+leges sopitae sunt et penitus praetermissae; sed postquam rex Edwardus in regno fuit sublimatus, consilio
+baronum Angliae, legem LXVII annis sopitam excitavit, excitatam reparavit, reparatam decoravit, decoratam
+confirmavit, et confirmata vocata est lex sancti regis Edwardi, non quod ipse prius adinvenisset eam,
+sed cum praetermissa fuisset et oblivioni penitus dedita a morte avi sui regis Edgari, qui prius inventor
+ejus fuisse dicitur, usque ad sua tempora, videlicet LXVII annis. Unde, per praeceptum regis Willelmi
+electi sunt de singulis totius Angliae comitatibus XII viri sapientiores, quibus jurejurando injunctum fuit
+coram rege Willelmo ut quoad possent, recto tramite neque ad dexteram neque ad sinistram declinantes,
+legum suarum et consuetudinum sancita patefacerent, nihil praetermittentes, nihil addentes, nihil praevaricando
+mittentes [ <hi>al.,</hi> mutantes]. Aldredus autem Eboracensis archiepiscopus qui regem Willelmum coronaverat,
+et Hugo Londoniensis episcopus, per praeceptum regis, scripserunt propriis manibus omnia quae
+praedicti jurati dixerunt. A legibus namque sanctae matris Ecclesiae sumentes exordium, qui [ <hi>al.,</hi> quia] per
+eam rex et regnum solidum subsistendi habent fundamentum, leges et libertates et pacem ipsius concionati
+sunt dicentes: <hi>Omnis clericus,</hi> »  etc., uti legimus apud Rogerum Hovedenum in Annalibus Henrici
+secundi, ubi digressio est de Norwegiae regibus. Et totidem ferme verbis eadem quae hic transcripsimus,
+occurrunt apud eumdem Rogerum.</p>
+<p>Atqui auctoris Lichfeldiensis et Hovedeni in hisce discrimen haud adeo contemnendum erat, ut ideo
+negligenda essent quae habet ille nondum editus, quod eadem eisdem pene syllabis hic, qui publici juris
+factus est, narraverit. Qui utrumque perpenderit, id fateatur necesse est. Sequitur vero in auctore
+Lichfeldiensi pars aliqua duntaxat earumdem legum quas interserit Hovedenus. Atque ejusmodi pars etiam
+apud Henricum Knightonium, canonicum Leycestrensem, scriptorem non indiligentem, qui nondum in
+lucem prodiit, reperitur. Triplo autem plures sunt quas Hovedenus habet quam aut Leycestrensis aut
+Lichfeldiensis. Apud hosce vero nulla est quae in Hovedeno non comperta. Vetusti sane, fateor, sunt et
+Lichfeldiensis et Leycestrensis et Hovedenus auctores. Atque de aliis nonnullis qui eadem de hac re tradidere,
+idem dicendum. Sed eorum neminem, ante aliquot a Willelmo saecula elapsa scripsisse palam est,
+neque interpolationem evasisse leges illas apud Hovedenum. Nam in capite de tributo Danico, Willelmi
+regis junioris fit mentio. Et qualisnam fides (in re adeo vetusta ac viros neque rebus civilibus neque studiis
+forensibus satis occupatos plerumque fugiente) scriptoribus hujusmodi recentioribus adhibenda sit, etsi
+statuere minime ausim, diligentius tamen inquiri velim. Recentiores voco dum Ingulpho abbati Crowlandiensi
+<pb ed="PL" n="1293"/>
+eos compono, qui in hac re testium non tam facile princeps merito dicendus est, quam solus forsan
+cui par sit ut credamus. Etenim non solum oculatus ille Normannici in Anglia imperii initiorum testis
+erat, verum etiam in aula apud Willelmum regem ad jura coenobii sui stabilienda, assiduam navavit
+operam, in qua per virorum, qui rebus tum civilibus, tum forensibus exercitari, consuetudinem legum
+Willelmi, hoc est Edwardi regis a Willelmo firmatarum, Normannico idiomate conscriptarum, atque ab
+iis, quas recentiores illi habent, multum discrepantium, exemplar nactus, Crowlandiam secum detulit,
+atque ad Historiae suae calcem adjecit. Quo Willelmi anno hoc fecerit, diserte non explicat ipse. Sed liquido
+constat tempus fuisse post annum ejusce XV aut circiter; quod ideo observatu dignum est, quoniam legum
+illarum apud recentiores quos diximus et recensitio et confirmatio anno Willelmi IV tribuuntur, cum
+tamen alias, easque plurimum dissidentes, decennio et amplius postea, eodem lemmate eodemque nomine
+insignes, circumlatas et pro genuinis ac solis quibus regis et ordinum auctoritas antea accesserat, habitas
+fuisse (si Ingulpho credas) sit exploratissimum.</p>
+<p>Unde forsan elevanda fides eorum qui praeter hasce, alias nobis temere obtrudunt. Tametsi enim singularia
+plurium annorum sancita Willelmum auctorem agnoscere potuissent, haud tamen ita verisimile est
+nec a quoquam narratur, aut iteratam esse legum Edwardi sub Willelmo recensitionem, aut plusquam
+unam fuisse eorum sive recognitionem sive confirmationem. Quod si plures forte essent, id interim plane
+statuendum foret, postremae maximam, ne dicam solius, rationem habendam esse. Annum autem regis
+XV praeteriisse cum Ingulphus exemplar suum in aula Londiniis nactus est, inde satis novimus, quod
+diplomati Crowlandensi coenobio tunc temporis impetrato atque edita ejus historia reperto, testis sit Willelmus
+episcopus Dunelmensis, qui ante annum salutis 1081 seu XV Willelmi regis minime suffectus erat et
+earum forte erat genuinum exemplar legum quae IV anno auctoritate publica et recensitae et firmatae fuerant.
+Nam fieri potest, nec veri est dissimile, recentiores illos, tametsi notho legum exemplari, saltem
+interpolato, decepti fuerint, verum nihilominus recensionis et confirmationis annum, utpote forsan decantatum,
+fideliter et didicisse et narrasse. Sed vero ipsum Ingulphum audiamus. « Attuli, inquit, eadem
+vice mecum Lundoniis in meum monasterium leges aequissimi regis Edwardi, quas dominus meus inclytus
+rex Willelmus authenticas esse, et perpetuas per totum regnum Angliae ( <hi>ita codex ms.</hi> ) inviolabiliterque
+tenendas sub poenis gravissimis proclamarat et suis justitiariis commendarat eodem idiomate quo editae
+sunt, ne per ignorantiam contingat nos vel nostros aliquando, in nostrum grave periculum, contraire et
+offendere ausu temerario regiam majestatem, ac in ejus censuras rigidissimas improvidum pedem ferre
+contentas saepius in eisdem, hoc modo. »  Quae verba finiunt editam ejus Historiam, adjectis tantummodo a
+V.  C. Henrico Savilio editore: <hi>Videtur hic leges Edwardi inseruisse quae desunt.</hi> Atqui certo scimus nos
+eum ibi eas inseruisse; quod non solum ex ipso Historiae autographo, Crowlandiae in agro Lincolniensis
+etiamnum servato, constat, sed etiam ex recentiori quo usi sumus exemplari ante annos CC aut circiter
+exarato. Inde, quatenus tum per librarii et incuriam et inscitiam, tum per mucidam sermonis et obsoleti
+et depravatissimi scabritiem licuit, eas statim exhibemus, ejusmodi Latinitate quam usurparunt veteres
+apud nos jurisconsulti, calente prelo, festinanter donatas, verbum scilicet verbo plerumque reddidimus,
+et barbara phrasi, sed materiei maxime idonea, quidquid intelligebamus potius interpretari voluimus quam
+in puriorem sermonem transferre, qui obscuritati hujusmodi non tam lucem afferret quam ut saepius fit
+tenebras offunderet. Neque fere reperitur quispiam, nisi a foro et medii temporis historia nimium sit alienus,
+cui barbara haec Latinitas non sit intellecta. Nitidiora vero Caesarei juris vocabula hisce aptare, interpretem,
+Justinianum potius legisse ostenderet, quam propriam Normannici idiomatis vim aperiret. Neque
+tamen omnia quae transferre hic ausus sum, me satis assecutum esse omnino persuasum habui, et perspicacioribus
+libenter compluria reliqui. Nam autographo destitutus quod interea nancisci impense et volebam
+et nitebar; sed frustra nolui me conjecturarum nugis ultra torquere, sed ubi prorsus fugiebat (uti
+saepe) Normannicae dictionis significatio, in ipsa versione eam, variato charactere, retinui. Mallem enim
+me palam inscientiae reum confiteri, quam in crassissimis tenebris oculorum aciem incassum obtendere.
+Et apud peritiores conjectores, qui hujusmodi rebus, otio abundantes, delectantur, vicem, dum festino,
+cotis forsan obtinebo exsors licet ipse secandi.</p>
+</div>
+      <div type="textpart" n="2">
+        <head><note type="editorial" xml:lang="fr">Ces sont les Leis et les Coustumes que li Reis Villiam grantut [ <hi>al.,</hi> grantat] a tut le Peuple de Engleterre, après le Conquest de la Terre. Ice les meismes que les Reis Edward sun Cosin tint devant lui.</note></head>
+<div type="textpart" n="1">
+          <head>I.</head>
+<pb ed="PL" n="1293-2"/>
+          <p> <hi>Co est a saveis, Pais a Saint Yglise.
+De quel forfait que home out fait en
+cel tens, et il pout venir a Saint
+Yglise; out pais de vie et de membre.
+E se alquons meist main en
+celui qui la Mere Yglise requirit,
+se ceo fust v Abbeie [al.,</hi> V Evesque], <hi>v Yglise de Religion, rendist ce [al.,</hi> 
+ceo] <hi>que il i avereit pris, e cent sols
+de forfait: et de Mer Yglise de
+Paroisse xx. sols: et de Chappele
+<pb ed="PL" n="1295"/>
+x. sols. E que ensy aint [al.,</hi> enfraiant] <hi>la pais le Rei en</hi> 
+ Merchenelae <hi>cent sols les amendes, altresi de</hi> 
+Heinfare <hi>et de avveit purpensé.</hi> </p>
+        </div>
+<div type="textpart" n="2">
+          <head>II.</head>
+<p> <hi>Icee plaiz afierent a la Coroune
+le Rei. Et se alquens, v quens, uxvost
+[al.,</hi> V Prevost], <hi>meffeist as
+homes de sa baillie, e de ço fuist
+atint de la Justice li Roi, forfait
+fuist a double de ce comme altre
+fust forfait.</hi> </p>
+        </div>
+<div type="textpart" n="3">
+          <head>III.</head>
+<p> <hi>E que en Danelae fruisse la pais
+le Roi, vii vinz livrerez e iv. les
+amendes: e les forfais le Roi qui
+afierent al Vescunte xl. sols en
+Merchenelae, e l. sols en Vvest. Sexenelae.
+E al frans home qui aueit
+Sac, e Soc, e Tol, e Tem, e Infangenetheof,
+se il est emplaidé, et
+seit mis en forfait en le Countè
+afiere il forfait a oes le Vescunte
+xl. ores en Denelae, e de altre
+home, qui cest franchise non ad,
+xxxij. ores. De ces xxxij ores arat
+li Vescunte a oes le Roi x. ores: e
+cil qui li plait aurat de remied
+[al.,</hi> derepied] <hi>vers lui xij. ores: e
+le Seignur en ki fin il maindra, x.
+ores: ço est en Denelae.</hi> </p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+<p> <hi>Co est la custume en Merchenelae:
+se alquens est apeled de
+larcim, v de roberie, e seit plevi devenir
+à justice, e il seit fuie dedenz,
+son plege si avera de iv. meis e i.
+jour de quer le: e se il le put truver,
+si jurad seidodzime de main,
+que al ure que il le plevi, Laren nel
+sot, ne per lui ne seut [al.,</hi> fust] <hi>est
+fui, ne aveir nel pot, dunc rendra le
+chatel, e xx. sols pur la test, e iv.
+den. al ceper, e une maille pur la
+besche, e xl. sols al Rei. En Vest-Sexenelae
+cent solz al clamur pur
+la test e iv livreres al Rei. E en
+Denelae le forfait viij. Livreres, les
+<pb ed="PL" n="1297"/>
+xx. solz pur la test, et les vij. livres
+al Rei. E s' il pot dedens un an iv
+[al.,</hi> i] <hi>jurs trover le larun e amener
+a la justice, si li rendra les xx.
+sols, k' is aurad ont, e smert [al.,</hi> e
+si ert] <hi>fainte la justice de larun.</hi> </p>
+        </div>
+<div type="textpart" n="5">
+          <head>V.</head>
+<p> <hi>Cil ky prendra Larum sanz suite
+e sans cri, que cil en leist a qui il
+aurad le damage fait, et vienge
+poit apres, si est raisun que il dange</hi> X. <hi>solz de Hengvvite, efin face la
+justice a la primereine devise sans
+le congé a la justice, si est forfait
+de</hi> XL. <hi>solz.</hi> </p>
+        </div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+<p> <hi>Cil qui aveir escut, v Chivalz, v
+Buefs, v Vaches, v Porcs, v Berbz,
+que est Forfengend Engleis
+apeled, cil qil cla [al.,</hi> l' a], <hi>durra al
+gros. s. al Provost aveir the [al.,</hi> 
+aveic, i. cum] <hi>Lestussun</hi> VIII. <hi>den.
+iatant n' i ait meis qu' il ont cent al
+maille ne durrad que</hi> VIII. <hi>deniers,
+et pur un Porc</hi> IIII. <hi>den. et pur un
+Berbz</hi> I. <hi>den. e isi tres que üit pur
+chascun</hi> IIII. <hi>deniers de iatant n' i
+aurad, ne durrad que oit den. et
+durra vvage, e truverad plege. Que
+si altre veinged apres dedenz l' an e
+un jour pur l' aveir demander, qu' il
+i ait a droit en la Curt, celuy de
+que il avoit escus.</hi> </p>
+        </div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+<p> <hi>Altresi de aver en direz, e de altre
+treveure; seit mustred del treis
+pars del veisined, que il eit testimonie
+de la troveure: si alquens vienge
+apres pur clamer la iose [al.,</hi> chose], <hi>duist [al.,</hi> 
+ doinst] <hi>vvage, et trosse
+[al.,</hi> trove] <hi>pleges, que se altre clamur
+l' aveir dedanz l' an è un jour,
+qui il l' ait a droit en la Curt celui
+qui l' averad troved.</hi> </p>
+        </div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+
+<pb ed="PL" n="1299"/>
+<p> <hi>Si home occit altre, e il sei
+counsaunt, e il dénie faire les amendes:
+durra de sa manbote al seignor
+pur le franc home</hi> X. <hi>solz la vvere
+dol Thein</hi> XX. <hi>li en Merchenelae e
+en Vvest-Sexenelae: e la vvere del
+Vilain C. solz en Merchenelae, e
+ensement en Vvest-Sexenelae.</hi> </p>
+        </div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+<p> <hi>De la vvere primerament renarat
+l' um de halt Sainc à la vidue e as
+orphanins</hi> X. <hi>solz: e le surplus
+orphanins e les Parens departent
+entr' els.</hi> </p>
+        </div>
+<div type="textpart" n="10">
+          <head>X.</head>
+<p> <hi>En la vvere purra il rendre
+Chival qui ad sa cuille pur</hi> XX. <hi>solz: et tor pur</hi> 
+ X. <hi>solz: e iter pur</hi> 
+v. <hi>solz.</hi> </p>
+        </div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+<p> <hi>Si home fait plaie a altre, e il
+denie otrei fair les amendes: primerement
+li rende sun le chefe; e li
+plaiez jurraz sur sentez, qui pur
+mes [al.,</hi> mains] <hi>nel pot fair, ne pur
+haur [al.,</hi> hair] <hi>si chier nel fist de
+sarbote cho est de la dulor.</hi> </p>
+        </div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+<p> <hi>Si la plaie lui venit a vis descuvert
+[al.,</hi> descueuvert], <hi>al polz
+[al.,</hi> pels] <hi>tote veie</hi> IV. <hi>deniers, et de
+tanz os cum hom trarad de la plaie,
+al os tote veie</hi> IV. <hi>den. pois acordement
+si li metir ad avant honours
+[al.,</hi> seignours. <hi>Hic divino] qui si il
+li ont ço qu' il ad fait a lui, se son
+queur li purportast, et son conseil
+li donast, prendreit de lui ce qu' il
+offre a lui.</hi> </p>
+        </div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+<p> <hi>Si ço avent qui alquon colpe [al.,</hi> cope] <hi>le poin a altre,</hi> V <hi>le pied, si
+ti rendra demi vvere, suluc [al.,</hi> selonc] <hi>ço q' il est: més del pochier
+rendrad la meité de la main. Del
+dei apres le polcier,</hi> 
+ XV. <hi>solz de solt
+<pb ed="PL" n="1301"/>
+Engleis, ço est quer [f.</hi> quarante: <hi>nam in lege Salica solidus</hi> 
+ XL. <hi>denariorum
+fuit] deniers: de lunc
+dei</hi> XVI. <hi>solz, de l' altre qui ported
+l' anel</hi> XVII. <hi>solz: del petit dei</hi> V. <hi>solz, de l' ungle, si il colpe, de
+cascun</hi> 
+ V. <hi>sols de solt Engleis: a
+l' ungte de petit dei</hi> IV. <hi>den.</hi> </p>
+        </div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+<p> <hi>Ki altri espouse purgist, si forfait
+la vvere vers sun Seignour.</hi> </p>
+        </div>
+<div type="textpart" n="15">
+          <head>XV.</head>
+<p> <hi>Altresi qui faus jugement fait,
+pert sa vvere, si il ne pot prover
+sor Saintz qui mels nel sot juger.</hi> </p>
+        </div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+<p> <hi>Si home apeled altre de larcin,
+et il sot francz home, et il ait ond
+[al.,</hi> onk] <hi>ca verre testimonie de
+lealté, s' en escoudirad per plein
+serment: et altre qui blasmed ait
+ested, per serment nomed: ço est a
+savoir qu' a corte homes leals per
+non, si il aver les pot, si s' en escouriad
+sei dudzime de main: et si
+aveir nes pot, si se defende per iüis,
+e li apeleur jurra sur lui jur [al.,</hi> 
+sur] <hi>set homes només, qui pur haur
+[ab.,</hi> hair] <hi>nel fist ne pur altre chose,
+si pur son dreit non purchaçer.</hi> </p>
+        </div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+<p> <hi>E si alcons est apelez de Muster
+fruisser,</hi> V <hi>de chambre, et il n' eit
+esté blamed en arer, s' en escoudit
+per</hi> XLII. [ <hi>al.,</hi> XLIV] <hi>leals [al.,</hi> escondit
+per XII. leals] <hi>homes nomez sei
+dudzime main: e s' il eit altrejée [al.,</hi> 
+altrefiée] <hi>ested blamed, s' en escoudied
+[al.,</hi> escondiet] <hi>a tres dubles,
+çeo a savoir per</hi> XLVIII [ <hi>al.,</hi> XXXVI] <hi>homes leals nomès, sei trentesiste
+mein: e s' il aveir nes pot, aut a ta
+inisse a treis dubles, si co il doust
+a treis du plein [al.,</hi> 
+ dublein] <hi>serment
+è s' il en arer larcin amended,
+<pb ed="PL" n="1303"/>
+alt a l' euve: li Archevesque [al.,</hi> et
+li Archevesque) <hi>avera de forfature</hi> 
+XL. <hi>sols en Merchenelae, è lui
+Evestres [al.,</hi> li Eveskes] XX. <hi>sols, e
+li Quenz</hi> XX. <hi>sols, e li Baron</hi> X. <hi>solz,
+è li Vilain</hi> XL. <hi>deniers [al.,</hi> denir].</p>
+        </div>
+<div type="textpart" n="18">
+          <head>XVIII.</head>
+<p> <hi>Franc home qui ad aver champester
+trente deniers vailaunt, deit
+doner le dener saint Pere. Le Seignur
+pur</hi> IV. <hi>den. que il dourad, si
+erunt quites ses Bordiers, e ses Boner
+e ses Serianz. Li Burgeis qui ad en
+sonn propre chatel demi marc vailant,
+deit dener seint Pere [al.,</hi> donner
+le dener S. Pere]. <hi>Qui en Denalae
+Franc home est; e il avera demi
+marc en argent vailant de aver
+champestre, si deuera doner le dinier
+Seint Pere [al.,</hi> durad daner le dener
+saint Pere], <hi>E per le dener qui li
+Seignur durrat, si erent quietes
+çeals qui meinent en son demainer
+[al.,</hi> demain].</p>
+        </div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+<p> <hi>Ki purgist femme per forze, forfait
+ad les membres. Ki abate
+femme a terre, pur faire lui force,
+la multe al Seignur</hi> X. <hi>solz. S' il la
+purgiste, forfait est de membres.</hi> </p>
+        </div>
+<div type="textpart" n="20">
+          <head>XX.</head>
+<p> <hi>Ki renent le dener Seint Pere, le
+dener prendra [al.,</hi> rendra] <hi>per la
+justice de seint Eglise, è</hi> XXX. <hi>den.
+forfait. E se il en est plaide de la
+justise le Rei, le forfait à l' Evesque</hi> 
+XXX. <hi>den. e al Rei</hi> XL. <hi>solz.</hi> </p>
+        </div>
+<div type="textpart" n="21">
+          <head>XXI.</head>
+<p> <hi>Si elquuns creve l' oil al altre per
+aventure quelque seit, si amendrad</hi> LXX. <hi>solz del solz Engleis. E si la
+purvele [al.,</hi> purnelle] <hi>i est remis
+[al.,</hi> remes], <hi>si ne rendra lui que la
+meité.</hi> </p>
+        </div>
+<div type="textpart" n="22">
+          <head>XXII.</head>
+<p> <hi>De releife al Cunte, que al Rei
+<pb ed="PL" n="1305"/>
+afiert</hi> VIII. <hi>chivats selez e enfrenez,
+les</hi> IV. <hi>habers, e</hi> IV. <hi>hommes [al.,</hi> 
+haume, <hi>ut inf. n. 24], e</hi> IV. <hi>Esens,
+e</hi> IV. <hi>Launces, e</hi> IV. <hi>Espes; les altres</hi> 
+IV. <hi>Chaceurs, e Palfreis a freins et
+a chevestres.</hi> </p>
+        </div>
+<div type="textpart" n="23">
+          <head>XXIII.</head>
+<p> <hi>De relief a Barun,</hi> IV. <hi>Chivals
+enselez è enfrenès, e</hi> II. <hi>Halbers, e</hi> 
+II. <hi>Hammes, e</hi> II. <hi>Escus, e</hi> II. <hi>Launces, e</hi> 
+ II. <hi>Espes: e les altres</hi> 
+II. <hi>un Chaceur, e un Palefrei a
+freins e a chevestres.</hi> </p>
+        </div>
+<div type="textpart" n="24">
+          <head>XXIV.</head>
+<p> <hi>De relief a Vavasour a son lige
+Signur, deite [al.,</hi> deit] <hi>estre quite
+per le cheval son peipe [al.,</hi> pere, <hi>vel</hi> 
+peiré] <hi>tel qu' il aveit a jour de sa
+mort, e per son Halbert, e per son
+Haume, e per son Escud, e per sa
+Lance, e per s' espe, s' il fust desapeilé
+[al.,</hi> de sa pareille], <hi>qu' il ne out
+ne Chival ne les armes per</hi> c. <hi>solz.</hi> </p>
+        </div>
+<div type="textpart" n="25">
+          <head>XXV.</head>
+<p> <hi>De eivers deins aveir kil voldra
+clamer emblet, e il volge douer
+vvage e trover plege a porsuir son
+apel, dunt li scuverad a celui qu' i
+auverad entremeins nomer son guarant
+s' ul [al.,</hi> s' il] <hi>l' ad; e s' il ne
+l' ad dunt nomerad son Heuvelborh,
+è ses testimonies, è ait les a jur è a
+terme, s' il les ad, v s' il les pot aver:
+è li enterceur liveriad en guage sei
+siste main, è li altre le metirad en
+la main son warant, v a son Heuvelborh,
+è il ait testimonies que il
+l' aeharad [al.,</hi> acharad] <hi>al marthied
+[al.,</hi> marchied] <hi>in [al.,</hi> li] <hi>Rei, è
+qu' il ne set son warant, en [al.,</hi> ne] <hi>le plege vif ne mort: çoo jurad od
+ses testimonies per plein serment:
+si perdra son Chatel, si il testimonient
+qui il Huvelborh enpust [al.,</hi> 
+enprist]: <hi>è s' il ne pot aveir guarant
+ne testimonie, si perdrad, e
+pur soldrad pert sa werre vers son
+Seigneur, ço est en Merchenelae è
+en Denelae, è en Vuest-Sexenelae.
+Ne vochere mie son Seignor warrant
+iceo qui seit mis en guage, è
+on Denelae meitre en vele; dissi la
+qui il seit derained: è s' il pot prover
+<pb ed="PL" n="1307"/>
+qui ceo soit de sa nurture per
+treis parts son vigued [al.,</hi> vicined], <hi>se il aver ad deregned. Kar puis
+lei serment li est jugied, ne l' en pot
+pas puis lever par lo jugement de
+Engleterre.</hi> </p>
+        </div>
+<div type="textpart" n="26">
+          <head>XXVI.</head>
+<p> <hi>De murdre freceis [al.,</hi> se cis] <hi>occist,
+è les homes del hundred nel
+prengent è amenent a la justice dedenz
+les oit jours, per mustrer pur
+qui il la fait, sin rendront le
+murdre</hi> XLVII. <hi>Marcs.</hi> </p>
+        </div>
+<div type="textpart" n="27">
+          <head>XXVII.</head>
+<p> <hi>Si home volt derainer covenant
+de terre vers son Seignor, per ses
+Pers de la tenure meismes, qui il
+apelerad a testimonies, les cuverad</hi> (conviendra) <hi>derainer. Kar per
+estranges nel purra pas derainer.</hi> </p>
+        </div>
+<div type="textpart" n="28">
+          <head>XXVIII</head>
+<p> <hi>Home qui plaide en Curt, a qui
+Curt qui co [al.,</hi> quicon] <hi>seit, fors
+là où le cors le est esti [al,</hi> f. la Rei
+est], <hi>è home li mettid sur qu' il ait dit
+chose, qui il ne voille coinistre, se
+il ne pot derainer per</hi> II. <hi>entendable
+homme del plaidant el veant qui il
+ne l' aura dit, recovered a sa parole</hi>.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>XXIX.</head>
+<p> <hi>De relief a vilain, le meillur aveir
+qu' il avera, v Chival, v Buf, v Vache,
+donrad a son Seignor de Releïf, et
+puis si serait euz les Vilains en
+franc plege.</hi> </p>
+        </div>
+<div type="textpart" n="30">
+          <head>XXX.</head>
+<p> <hi>De iij chemins, ço est a saveir,
+Vvatlingstrete, et Ermingstrete, et
+Fos: Ki en alcun de ces chemins
+occit home qui seit errant per le
+pais, u asalt, si enfreint le pais le
+Roi.</hi> </p>
+        </div>
+<div type="textpart" n="31">
+          <head>XXXI.</head>
+
+<pb ed="PL" n="1309"/>
+<p> <hi>Si larecin est troved, en qui terre
+qui ceo seit, et le Laron ouesque, le
+Seignor de la terre et la feme averunt
+la meited del aveir a Laron, e
+les chalejurs [al.,</hi> chalengeurs] <hi>lor
+chatel, se il le trovent, e la bor
+merted [al.,</hi> et la foi, meitted], <hi>s' il
+est trové dedanz Sache et Soche,
+s' il perdra la feme, et le Seignor
+l' avered.</hi> </p>
+        </div>
+<div type="textpart" n="32">
+          <head>XXXII.</head>
+<p> <hi>De Strevvarde de chescon des
+hides de Hundred un home dedenz
+la feste de seint Michell, et le seint
+Martin, et Vvardireve, si aura xxx.
+hides quites per son travaile et si
+avers trespassent, perilot, vel denient
+vvatter [al.,</hi> devientent wattez], <hi>e il
+ne pussent mustrer ne cri ne force
+qui l' on fust faite, si rendisent
+l' aveir.</hi> </p>
+        </div>
+<div type="textpart" n="33">
+          <head>XXXIII.</head>
+<p> <hi>Cil qui custivent [al.,</hi> cultivent] <hi>la
+terre ne deit l' um travailer, se de
+louer diotre [al.,</hi> dreit.] <hi>cense, non
+ne leist a seignurage de partir les
+cultivurs de leur terre, pur tant cum
+il pussent le dreit seirvise faire. Les
+naïfs ki departet de sa terre, ne devient,
+cartre faut naïverie querre
+[al.,</hi> et denient naïvere, les faut
+querre], <hi>qui il ne facent leur droit
+service, que apend à leur terre. Li
+naïfs ki departet de sa terre, dunt
+il est nez, e vent a autrui terre, nuls
+nel retenget, ne li, ne ses chatels;
+enz le facent venir arer a faire son
+servise, tel cum a li apend. Si les
+seinurages ne facent altri gainnys
+venis a lor terre, la justice le facet.</hi> </p>
+        </div>
+<div type="textpart" n="34">
+          <head>XXXIV.</head>
+<p> <hi>Nullui ne toille a son senior son
+dreit servise, pur nul relais qui il li
+ait fait en arere.</hi> </p>
+        </div>
+<div type="textpart" n="35">
+          <head>XXXV.</head>
+<p> <hi>Si feme est jugée à mort, v a defacum
+[al.,</hi> defaction] <hi>des membres,
+ki seit enceintée, ne faced l' um justice
+desquele seit délivrée.</hi> </p>
+        </div>
+<div type="textpart" n="36">
+          <head>XXXVI.</head>
+
+<pb ed="PL" n="1311"/>
+<p> <hi>Si home mort sans devise, si departent
+les enfans l' érite entre sei
+per yvvel.</hi> </p>
+        </div>
+<div type="textpart" n="37">
+          <head>XXXVII.</head>
+<p> <hi>Si le pere truitet sa file en avulterie
+en sa maison, v en la maison
+de son gendre, ben li laust oure [al.,</hi> ocire] <hi>l' avultere.</hi> </p>
+        </div>
+<div type="textpart" n="38">
+          <head>XXXVIII.</head>
+<p> <hi>Si home enpuissuned attre, seit
+occis, v permanablement eissillé. Lo
+jettài vos chosez por cause de mort,
+et de eo [al.,</hi> ceo] <hi>ne me poez emplaider:
+kar leist a faire damage a
+altre pur pour de mort, quant parele
+ne pot eschaper. E si de ço me
+mescez qui pur pour de mort nel
+feisse de ço mespriorai, e les choses
+qui sunt remises en le nef, seient
+departis en comune, sulun les chatels.
+E si alcun iothed les chatels
+fors de la nef senz busun, s' il rendet.</hi> </p>
+        </div>
+<div type="textpart" n="39">
+          <head>XXXIX.</head>
+<p> <hi>Dous sunt parceners d' un crichet,
+e est l' un emplaidé sanz l' altre, et
+per sa folie si pert, ne dit [al.,</hi> deit] <hi>per ço l' altre estre perdant, ki present
+ne fud [al.,</hi> 
+ fust]: <hi>Kar iose
+juge entre eus, ne fors juge pas les
+altres ki ne sunt a present.</hi> </p>
+        </div>
+<div type="textpart" n="40">
+          <head>XL.</head>
+<p> <hi>Cil qui tenent lur terre a cense,
+soit lur droit releif a tant cum a
+cense est d' un an.</hi> </p>
+        </div>
+<div type="textpart" n="41">
+          <head>XLI.</head>
+<p> <hi>Ententivement se purpensent cil
+qui les jugementz unt à faire, qut si
+jugent, cum desirent, quant il dient:</hi> Dimitte nobis peccata nostra, <hi>et
+nous dsendum [al.,</hi> desendons <hi>vel</hi> 
+desendun] <hi>qui l' um Christien fors
+de la terre ne vende</hi>, <hi>n' en surchetut
+en pais um ne vvart l' um, qui l' um
+l' amne ne perde, qui Du rachatat
+de sa vie. Ki tort elevera, v faus
+jugement fra per curruz ne per hange,
+<pb ed="PL" n="1313"/>
+v per aveir, seit en forsaunre
+[al.,</hi> forfactur] <hi>le Rei de xl. solz, s' il
+ne pot aleier qui plus dreit fait [al.,</hi> 
+faire] <hi>nel sont [al.,</hi> sout] <hi>si perde sa
+franchise, si al Rei nel pot rachater
+a son plaisir. E s' il est en Denelae,
+seit forfait de Laxlite, si alaier ne
+se pot, qui il melz faire ne solt. E
+qui dreite lei, et dreite jugement refuserad,
+seit forfait envers celi ki
+dreit ço est a aveir, si ço est envers
+li Rei, vj. livres; si ço est envers
+cunte, xl. sols: si ço est en Hundred,
+xxx. solz. E envers tous icons
+[al.,</hi> iceus] <hi>ki curt unt en Engleterre,
+ço est al solz Engleis. E en Denelae
+qui dreit jugement refuserad, sait
+en la mercie de Laxlite; e ne face
+bon [al.,</hi> l' un] <hi>plainte a Rei d' ici qui
+l' un li seit de faili el Hundred, v
+el Conté.</hi> </p>
+        </div>
+<div type="textpart" n="42">
+          <head>XLII.</head>
+<p> <hi>Ne prenge hum nam mil [al.,</hi> n' il <hi>vel</hi> 
+ nul] <hi>en Conté ne de fors, d' ici
+qu' il ait tres fois demand dreit el
+Hundred vel Conté: e s' il a la tiers
+fiée ne pot dreit aveir, alt al Conté,
+e le Conté l' en a sete [al.,</hi> aeséne] <hi>le
+quart jura: e se cili de fait [al.,</hi> 
+defaut] <hi>de ki il se claime, duut
+prenge congé qui il pusse nam prendre
+pur le son lum e pref.</hi> </p>
+        </div>
+<div type="textpart" n="43">
+          <head>XLIII.</head>
+<p> <hi>Ne nul achat le vailiant de iv.
+den. de mort, vif, sans testimonie
+ad iv. hommes, v de burt [al.,</hi> burg] <hi>v de vile: e le [al.,</hi> se] <hi>l' um
+le chalange, e il vent, ait testimonie;
+si n' ad nul vvarant, rende l' um
+al un [al.,</hi> um] <hi>son chatel, e le forfait
+ait Ki aver le deit: e si testimonie
+ad, si cum nous evis [al.,</hi> 
+deviz] <hi>desunes [al.,</hi> desures], <hi>voest
+[al.,</hi> ço est] <hi>les treis foiz, et a la
+quart feiz le derainet, v il le rende.</hi> </p>
+        </div>
+<div type="textpart" n="44">
+          <head>XLIV.</head>
+<p> <hi>Aus ne semble pas raison, qui
+l' um face pruvance sur testimonie
+ki conussent ço que entre [al.,</hi> emble] <hi>est, e qui nul nel prust devant
+<pb ed="PL" n="1315"/>
+le terme de vj. meis, apres ço qui
+l' aveir fu emblé.</hi> </p>
+        </div>
+<div type="textpart" n="45">
+          <head>XLV.</head>
+<p> <hi>E al [al.,</hi> cil] <hi>qui est redte, e
+testimoniet de leautè, et le plait
+trez foiz eschuit, e al quart mustrent
+li sumenour de ses treis defautes,
+uncore le mande l' um qui il
+plege truse [al.,</hi> truve], <hi>e vienge a
+a dreit: e s' il ne volt, si ne uit
+l' um vif v mort, si prenge l' um
+quanque il ad, e si rende l' um al
+chalangeur sun chatel, e li Sire ait
+la meité, del remanant, et le Hundred
+la meité Et si nul parent
+n' ami cette justise deforcent, seient
+forfeit envers li Rei de vj. lib. e
+quergent [al.,</hi> querent] <hi>le larun n' en
+qui poesté il seit trové, n' eit Vvarant
+de sa vie, ne per defensed plait
+n' ait mes recovrer.</hi> </p>
+        </div>
+<div type="textpart" n="46">
+          <head>XLVI.</head>
+<p> <hi>Nul ne receit hom <choice><sic>ultre</sic><corr>ultro</corr></choice> iij.
+nuiz, si til [al.,</hi> cit] <hi>ne li comand
+od qui il fust aniz [al.,</hi> venit].</p>
+        </div>
+<div type="textpart" n="47">
+          <head>XLVII.</head>
+<p> <hi>Ne nuls ne lait sun hum de li
+partir, plus qu' il est reté.</hi> </p>
+        </div>
+<div type="textpart" n="48">
+          <head>XLVIII.</head>
+<p> <hi>E ki larun encontre, sanz [al.,</hi> 
+saus] <hi>qui a acient li leit aler, si
+l' amende a la vailance de larun,
+v se n' espurge per plener lei qui il</hi> 
+laron nel sout. E ki le cri orat, e
+sursera, la surcise li Rei amend,
+v s' en espurget.</p>
+        </div>
+<div type="textpart" n="49">
+          <head>XLIX.</head>
+<p> <hi>Echascun Seniour eit son Seriant,
+v sun plege, qi si net reté qui ait a
+dreit el Hundret.</hi> </p>
+        </div>
+<div type="textpart" n="50">
+          <head>L.</head>
+<p> <hi>Si est ascons qui blamet seit, de
+<pb ed="PL" n="1317"/>
+dinz [al.,</hi> et dinz] <hi>le Hundred iv. humesleretent,
+sei xii. main s' espurget,
+e si il seut suist [al.,</hi> s' enfuist] <hi>deduz la chalange, li Sires rende
+sunnvere, e si l' un chalange le Seignour,
+qui par le seut seil alé, si
+s' escudie sei vj. main: e s' il ne pot
+[al.,</hi> 
+ vot], <hi>envers li Rei l' ament, e
+cil soit vilage.</hi> </p>
+</div>
+      </div>
+
+<div type="textpart" n="3">
+        <head>Hae sunt Leges et Consuetudines quas Willelmus Rex concessit universo Populo Angliae post subactam Terram. Eaedem sunt quas Edwardus Rex, cognatus ejus, observavit ante eum.</head>
+<div type="textpart" n="1">
+          <head>I. <hi>De Asylorum Jure et Immunitate Ecclesiastica</hi> </head>
+<pb ed="PL" n="1293-3"/>
+          <p>Scilicet, Pax sanctae Ecclesiae
+cujuscunque forisfacturae quis reus
+sit hoc tempore, et venire potest
+ad sanctam Ecclesiam: pacem
+habeat vitae et membri. Et si quis
+injecerit manum in id quod Mater
+Ecclesia postulaverit, sive sit Abbatia,
+sive Ecclesia Religionis,
+reddat id quod abstulerit, et centum
+solidos nomine Forisfacturae.
+Et de Matrice Ecclesia Parochiali
+<pb ed="PL" n="1295sq"/>
+xx. solidos. Et de Capella x. solidos.
+Et secundum pacem Regis in
+Legibus <hi>Merciorum</hi> centum solidis
+emendet: similiter de <hi>Heinfare,</hi> 
+et de insidiis praecogitatis.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>II. <hi>De Hominum Regis privilegio.</hi> </head>
+<p>Haec placita spectant ad Coronam
+Regis. Et si qui male fecerint
+hominibus illius Ballivae et de
+hoc sit attinctus per Justitiam Regis,
+Forisfactura sit dupla illius
+quam alius quispiam Forisfecerit.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>III. <hi>De Pacis publicae violatoribus.</hi> </head>
+<p>Et qui in <hi>Danorum</hi> Lege violaverit
+pacem Regis, cxliv. libris
+emendet; et Forisfacturae Regis
+quae spectant ad Vicecomitem xl.
+solidi in <hi>Merciorum</hi> lege, et l.
+soli i in Lege <hi>Vvest-Saxonum.</hi> Et
+de Libero homine qui habet <hi>Sac</hi> 
+et <hi>Soc</hi> et <hi>Tol</hi> et <hi>Tem</hi> et <hi>Infangenetheof</hi> 
+et implacitatus fuerit et
+ad Forisfacturam positus in comitatu,
+pertinet Forisfactura ad opus
+Vicecomitis, xl Orae in Danorum
+Lege, et de alio homine qui ejusmodi
+libertatem non habet, Orae
+xxxij. De his xxxij, oris habebit
+Vicecomes ad usum Regis oras
+decem, et is qui eum implacitaverit
+habebit in remedium versus
+eum oras xij, et Dominus cujus
+finibus manserit X. Oras. Haec est
+Danorum Lex.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV. <hi>De Latrocinii reo, et fidejussore qui morum ejus periculum in se susceperat.</hi> </head>
+<p>Haec est consuetudo in <hi>Merciorum</hi> 
+lege; si quis appellatus fuerit
+de latrocinio, seu de furto et plegiatus
+fuerit venire ad Justitiam,
+et fugerit, Plegius ejus habebit iv
+menses et unum diem ad eum quae
+rendum, et si possit eum invenire,
+Juret se duodecima manu, quod
+tempore quo eum plegiavit Latro
+non fuerat, neque per eum esset
+quod fugerit, nec eum prehendere
+possit. Tunc reddat catallum, et
+xx. solidos pro capite, et iv. denarios <hi>al ceper,</hi> 
+ et unum obolum <hi>pur la besche,</hi> 
+ et xl. solidos Regi.
+In <hi>Vvest-Saxonum</hi> Lege c. solidos
+<pb ed="PL" n="1297sq"/>
+ad clamorem pro capite et iv. libras
+Regi. In Lege Danorum, Forisfactura
+est viij. librae, XX. solidi
+pro capite, et vij. librae Regi.
+Et si is potest intra annum et iv.
+dies invenire Latronem et eum
+aminare ad Justitiam, redhibebunt
+el viginti solidos quos acceperint,
+et fiat justitia de Latrone.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>V. <hi>De Latronis prehensione.</hi> </head>
+<p>Si quis prehenderit Latronem
+absque secta et absque clamore,
+atque eum ei cui damnum factum
+est dimiserit, et venerit postea,
+rationi conveniens est ut det ille X.
+solidos pro Hengwite, et finem
+faciat Justitiae <hi>a la primereine
+devise</hi> absque licentia Justitiae,
+Forisfactura est XL. solidi.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>VI. <hi>De Animalium redemptione.</hi> </head>
+<p>Is qui Averium replegiaverit
+scilicet aut Equum, aut Bovem,
+Vaccam, aut Porcum, aut Ovem
+(quod forfengen Anglice dicitur) <hi>cil qil cla</hi> 
+ dabit <hi>al Gros. s.</hi> Praeposito
+habere the Lestussum VIII.
+denarios, nec tamen <hi>ait meis quil
+ont cent al maille</hi> non dabit plusquam
+VIII. denarios, et pro Porco
+IV. denarios, et pro Ove denarium
+i. <hi>e isitres que vit</hi> uniquique IV.
+denarios, nihilhominus neque
+habebit nec dabit plusquam VIII.
+denarios, et dabit vadios, et inveniet
+plegios se, si aliquis venerit
+ad probationem intra annum et
+diem ut Averium petat, salvum
+exhibiturum in Curia id quod replegiaverit.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>VII. <hi>De Rebus forte inventis.</hi> </head>
+<p>Similiter de Averio <hi>Endirez</hi> et
+alia re inventa. Ostendatur tribus
+partibus Vicineti, ut testimonium
+habeat de inventione. Si aliquis
+veniat ad probationem ad rem
+clamandam, det vadios et inveniat
+plegios se si alius quispiam clamaverit
+Averium, intra annum et
+diem, salvum exhibiturum in Curia
+id quod invenerit.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>VIII. <hi>De Homicidio et Capitis aestimatione seu</hi> Wera.</head>
+
+<pb ed="PL" n="1299sq"/>
+<p>Si quis alium occiderit, et sic
+reus confitens, et emendare negaverit,
+det de suo manbote Domino
+pro libero homine X. solidos, et
+pro servo XX. solidos. Wera <hi>Thani</hi> 
+XX. librae in <hi>Merciorum</hi> Lege, et
+in <hi>Vvest-Saxonum.</hi> Et Wera Villani
+C. solidi in <hi>Merciorum</hi> lege, atque
+etiam in <hi>Vvest-Saxonum.</hi> </p>
+        </div>
+<div type="textpart" n="9">
+          <head>IX. <hi>Quibus Capitis aestimatio seu</hi> Wera <hi>solvenda.</hi> </head>
+<p>Quod ad Weram attinet, primo
+reddat is qui est de halt sanguine
+Viduae et Orphanis X. solidos, et
+quod superest Parentes et orphani
+inter se dividant.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>X. <hi>Animalium aliquot valor, in Capitis aestimatione censenda.</hi> </head>
+<p>In Wera reddere poterit quis
+Equum non Castratum pro XX.
+solidis, et Taurum pro X. solidis,
+et <hi>iter</hi> pro v. solidis.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>XI. <hi>De Percussore.</hi> </head>
+<p>Si quis alium percusserit, et
+negaverit ultra emendare, primo
+reddat <hi>sun le chefe</hi> et plagas, juret
+super sancta quod aliter non potuit
+facere nec pro <hi>haur si chier</hi> nec
+fecit <hi>desarbote cho est de la dulor.</hi> </p>
+        </div>
+<div type="textpart" n="12">
+          <head>XII. <hi>De vulnere indito.</hi> </head>
+<p>Si plaga <hi>lui vient a vis descuvert
+el polz tote veie</hi> IV. denarios, et de
+omni osse quod quis traxerit ex
+plaga, osse toto viso IV. denarios.
+postea <hi>acordement si li metir ad
+avant honours que si illiont,</hi> id quod
+ei fecit si cor suum ei suggesserit,
+et consilium suum ei donaverit, accipiat
+ab eo quod ei obtulerit.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>XIII <hi>Membrorum praecisorum aestimatio.</hi> </head>
+<p>Si acciderit ut quis pugnum cujuspiam
+absciderit aut pedem,
+reddat ei medietatem Werae secundum
+id quod est. Sed pro pollice
+reddat medietatem manus. Pro
+digito qui pollici proximus XV. solidos,
+<pb ed="PL" n="1301sq"/>
+de solido Anglicano, hoc est, <hi>quer</hi> 
+ denarios. Pro digito longo XVI.
+solidos. Pro altero qui portat annulum
+XVII solidos. Pro digito minimo
+V. solidos. Si unguem quis cuiquam
+praeciderit, V. solidis de solido Anglicano
+emendet, et pro ungue
+digiti minimi, IV. denariis.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>XIV. <hi>De Adulterio.</hi> </head>
+<p>Qui desponsatam alteri vitiaverit
+forisfaciat Weram suam Domino
+suo.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>XV. <hi>De Judice corrupto.</hi> </head>
+<p>Etiam qui falsum tulerit judicium,
+Weram suam perdat, nisi
+tactis Sacrosanctis ( <hi>Evangeliis</hi> )
+probare poterit se melius judicare
+non potuisse.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>XVI. <hi>De Purgatione illius qui Furti reus est.</hi> </head>
+<p>Si quis alterum apellet de Latrocinio
+et is sit liber homo, et
+habeat <hi>ond <choice><sic>caverre</sic><corr>cavere</corr></choice></hi> testimonium
+de legalitate purget se per plenum
+sacramentum, et alter qui infamis
+ante fuerat <hi>per serment nomed,</hi> 
+videlicet XIV. homines legales <hi>per
+non</hi> si is habere eos poterit se purget
+duodecima manu, et si habere
+non possit se defendat <hi>per
+iuis</hi> et Appellator jurabit <hi>sur lui
+jur set</hi> homines <hi>nomes</hi> quod propter <hi>haur</hi> 
+ non fecit nec propter aliam
+causam quam quis jus suum persequeretur.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>XVII. <hi>De eo qui Templum aut domum fregerit.</hi> </head>
+<p>Et si quis appellatus fuerit de
+fractione Monasterii aut Cubiculi,
+neque fuerit antea infamis <hi>enarer</hi> 
+se purget per XLII legales homines <hi>nomes</hi> 
+ se duodecima manu, et si
+alias infamia notatus fuerit, purget
+se <hi>a tres dulles,</hi> videlicet per XLVIII.
+homines legales <hi>nomes</hi> se trigesima
+sexta manu, et si illos habere
+nequierit eat <hi>a le ivise a treis dubles
+si coil doust a treis</hi> de pleno
+sacramento, et si <hi>il enarrer larcin
+amanded alt allevve</hi> Archiepiscopus
+habebit de forisfactura XL. solidos
+<pb ed="PL" n="1303sq"/>
+in <hi>Merciorum</hi> Lege, et Episcopus
+XX. solidos, et Comes XX. solidos,
+et Baro X. solidos, et Villanus XL.
+denarios.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>XVIII. <hi>De Denariis</hi> sancti Petri, <hi>seu Vectigali Romano.</hi> </head>
+<p>Liber homo qui habuerit averia
+campestria XXX denariis aestimanda,
+dabit denarium <hi>sancti Petri.</hi> Pro
+IV. denariis quos donaverit Dominus,
+quieti erunt Bordarii ejus et
+ejus <hi>Boner,</hi> et ejus Servientes. <hi>Burgensis</hi> 
+ qui de propriis Catallis
+habet id quod dimidia Marca aestimandum
+est, det denarium <hi>sancti
+Petri.</hi> Qui in Lege <hi>Danorum</hi> est
+liber homo, et habet averia campestria
+quae dimidia marca in
+argento aestimantur, debet dare
+denarium sancto Petro. Et per denarium
+quem donaverit Dominus,
+erunt quieti ii qui resident in suo
+Dominico.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>XIX. <hi>De Muliere vi compressa et pudicitia luctamine tentata.</hi> </head>
+<p>Qui foeminam vi oppresserit,
+forisfacit membra sua. Qui prostraverit
+foeminam ad terram et ei
+vim inferat, multa ejus Domino est
+X. solidi. Si vero eam compresserit,
+forisfacit. membra.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>XX. <hi>De iis qui vectigal</hi> Romanum <hi>seu</hi> sancti Petri <hi>non pendunt.</hi> </head>
+<p>Qui negaverit denarium sancti
+Petri, eum pendat per justitiam
+sanctae Ecclesiae et XXX. denarios
+forisfacturae. Et si de ea re est
+implicitatus per justitiam Regis,
+forisfaciat Episcopo XXX. denarios,
+et Regi XL solidos.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>XXI. <hi>De Oculo effosso.</hi> </head>
+<p>Si quis alteri oculum effoderit
+infortunio quocunque, emendet
+LXX solidis solidorum Anglicanorum.
+Et si <hi>la purvele</hi> restituatur,
+dimidium duntaxat reddatur.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>XXII. <hi>De Relevio</hi> seu <foreign xml:lang="greek">εἰσθεικτικῷ</foreign> <hi>Comitis.</hi> </head>
+<p>De Relevio Comitis, quod ad
+<pb ed="PL" n="1305sq"/>
+Regem pertinet VIII. equi cum
+sellis et fraenis, IV. Loricae, IV.
+galeae, et IV. scuta, et IV. lanceae,
+et IV. enses, et aliae res IV. equi
+venatorii, et palafredi cum fraenis
+et capistris.</p>
+        </div>
+<div type="textpart" n="23">
+          <head>XXIII. <hi>De Relevio Baronis.</hi> </head>
+<p>De Relevio Baronis, IV. Equi
+cum sellis et fraenis ornati, et Loricae
+II. et II. Hammes et Scuta II.
+et II. Hastae et II. Enses, et <hi>les
+altres</hi> II. <hi>un chaceur</hi> et unus Palfredus
+cum fraeno et capistro.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>XXIV. <hi>De Vavasoris Relevio.</hi> </head>
+<p>De Relevio Vavasoris ad ligium
+suum Dominum. Quietus esse debet
+per equum <hi>son peip</hi> talem qualem
+habuerit tempore mortis suae, et
+per Loricam suam et <hi>per son
+Haume,</hi> et per scutum suum, et
+per hastam suam, et per ensem
+suum, et si adeo fuerit inermis ut
+nec equum habuerit nec arma,
+per centum solidos.</p>
+<p>
+            <emph>
+              <note>( <hi>Adeo me caecutire hic fateor, ut nec
+lemma adjicere possim.</hi> )</note>
+            </emph>
+</p>
+        </div>
+<div type="textpart" n="25">
+          <head>XXV.</head>
+<p> <hi>De eivers deins aver Kil</hi> velit
+calumniare, <hi>emblet,</hi> et ille vult
+dare vadios et invenire plegios ad
+prosequendum appellum suum,
+tunc <hi>liscuverad</hi> illi quod <hi>il auverad
+entremenis nomer</hi> warrantum suum
+si eum habuerit, et si non habuerit
+eum, nominabit suum Heuvelborh,
+et testes suos, et habebit eos
+ad diem, et ad terminum si eos
+habeat aut eos habere poterit, et <hi>li entreceur liuverad</hi> 
+ in vadium se
+sexta manu, et alter ponat in manum
+sui warranti <hi>v a son Heuvelborth,</hi> 
+et habeat ille testes quod <hi>il
+lacharad al marthied in Rei,</hi> et
+quod ille non <hi>set</hi> suum warrantum
+in plegio <hi>vif ne mort coo jurad od</hi> 
+testes suos per plenum Sacramentum
+perdat catallum suum si is
+testimonium perhibeat quod Heuvelborth <hi>enpust,</hi> 
+ et si non poterit
+habere warrantum nec testem,
+perdat et pro <hi>soldrad</hi> perdat Weram
+suam Domino suo. Hoc obtinet
+in <hi>Merciorum</hi> jure, et in <hi>Danorum,</hi> 
+et in <hi>West-Saxonum.</hi> Non
+vocabit Dominum suum ad Warrantum
+de hoc quod ponitur in
+<pb ed="PL" n="1307sq"/>
+vadio, et <hi>ou</hi> Danlae <hi>meite en vele
+dissi la</hi> quod is sit <hi>dereined,</hi> et si
+potest probare quod hoc sit de <hi>sa nurture,</hi> 
+ per tres partes <hi>son vigued
+se il aver ad deraigned.</hi> Nam
+post Sacramentum <hi>li est jugied:</hi> 
+inde non potest postea <hi>lever</hi> per
+judicium Angliae.</p>
+        </div>
+<div type="textpart" n="26">
+          <head>XXVI. <hi>De ceturia mulcta, ubi reus homicidii judicio non sistitur.</hi> </head>
+<p>De <hi>Murdre freceis occist,</hi> et homines
+hundredi non prehendunt
+et minant ad Justitiam infra VIII.
+dies ut ostendat ob quam causam
+fecerit, reddant <hi>le murdre</hi> XLVII.
+Marcas.</p>
+        </div>
+<div type="textpart" n="27">
+          <head>XXVII. <hi>De clientis actione versus Dominum.</hi> </head>
+<p>Si quis vult <hi>derainer</hi> conventionem
+de terra sua versus Dominum
+suum per pares suos de tenura,
+ipsos quos appellaverit ut testes
+sint <hi>lescuverad derainer.</hi> Nam per
+extraneos non potest <hi>dereiner.</hi> </p>
+        </div>
+<div type="textpart" n="28">
+          <head>XXVIII. <hi>De. . . . . .</hi> </head>
+<p>Qui placitat in Curia, cujuscunque
+curia sit, excepto ubi <hi>le cors
+le est esti e home li mettid</hi> super eo
+quod dixerit, rem quam nolti confiteri,
+si non potest <hi>derainer</hi> per
+II. intelligentes homines qui interfuerunt
+placito et videntes quod
+non dixerit, <hi>recovered à sa parole.</hi> </p>
+        </div>
+<div type="textpart" n="29">
+          <head>XXIX. <hi>De Colonorum Relevio.</hi> </head>
+<p>De Relevio Villani. Melius animal
+quod habuerit id (sive Equus
+sit, sive Bos, sive Vacca) donabit
+Domino suo pro Relevio, et postea <hi>si seraitz cuz les Villain</hi> 
+ in franco
+plegio.</p>
+        </div>
+<div type="textpart" n="30">
+          <head>XXX. <hi>De viis publicis.</hi> </head>
+<p>De tribus viis, videlicet, <hi>Vvatlingstrete</hi> 
+et <hi>Ermingstrete</hi> et <hi>Fosse.</hi> 
+Qui in aliqua harum viarum hominem
+itinerantem sive occiderit
+sive insilierit, is pacem Regis
+violat.</p>
+        </div>
+<div type="textpart" n="31">
+          <head>XXXI. <hi>De Latrone, cum latrocinio seu</hi> <foreign xml:lang="greek">ἐπαυτοφόρῳ</foreign> <hi>prehenso.</hi> </head>
+
+<pb ed="PL" n="1309sq"/>
+<p>Si latrocinium sit inventum in
+cujuscunque terra sit et latro simul,
+Dominus terrae et uxor ejus
+habebunt medietatem bonorum Latronis,
+et <hi>les chalieurs lor chatel se
+ille trouvent et labor merted,</hi> si repertum
+sit intra <hi>Sache</hi> et <hi>Soche</hi> 
+perdat Uxor, et Dominus habebit.</p>
+        </div>
+<div type="textpart" n="32">
+          <head>XXXII. <hi>De . . . . . .</hi> </head>
+<p> <hi>De Strevvarde</hi> de unaquaque Hidarum
+Hundredi unus homo intra
+festum S. <hi>Michaelis</hi> et <hi>Martini,</hi> et <hi>Uvardireve</hi> 
+ habebit XXX. hidas quietas
+pro labore suo, et si averia
+moriantur <hi>perilot vel devient water</hi> 
+et non possit ostendere nec clamorem
+nec vim quae facta fuerit, reddat
+averia.</p>
+        </div>
+<div type="textpart" n="33">
+          <head>XXXIII. <hi>De Colonis et Glebae Ascriptitiis.</hi> </head>
+<p>Eos qui <hi>custivent</hi> terram non debet
+quis molestare praeterquam de
+eorum <hi>diotre</hi> censu. Nec licet <hi>a
+seignurage</hi> discedere Cultores de
+terra sua, quin rectum servitium
+suum facere possint. Nativi qui
+discedunt a terra sua non debent <hi>cartre faut naivire quere</hi> 
+ quae non
+faciunt rectum servitium quod spectat
+ad terram suam. Nativum qui
+discedit a terra unde est nativus
+et venit ad alteram, nullus eum
+retineat nec catalla ejus, sed redire
+cogatur ut faciat servitium suum
+tale quod ad eum spectat. Si <hi>les
+seignurages</hi> non faciunt <hi>altri gainnys</hi> 
+venire ad terram suam, Justitia
+id faciat.</p>
+        </div>
+<div type="textpart" n="34">
+          <head>XXXIV. <hi>Ne quis Domino suo debitas praestationes subtrahat.</hi> </head>
+<p>Nemo Domino suo subtrahat rectum
+servitium suum, propter nullam
+remissionem quam ei antea
+fecerit.</p>
+        </div>
+<div type="textpart" n="35">
+          <head>XXXV. <hi>De Foemina gravida quae capitali supplicio damnatur.</hi> </head>
+<p>Si morti damnata si aut membrorum
+mutilationi foemina in utero
+gestans, de ea non fiat justitia priusquam
+parturierit.</p>
+        </div>
+<div type="textpart" n="36">
+          <head>XXXVI. <hi>De Intestatorum bonis</hi> </head>
+
+<pb ed="PL" n="1311sq"/>
+<p>Si quis intestatus obierit, liberi
+ejus haereditatem aequaliter dividant.</p>
+        </div>
+<div type="textpart" n="37">
+          <head>XXXVII. <hi>De adultera a patre deprehensa.</hi> </head>
+<p>Si pater deprehenderit filiam in
+adulterio in domo sua seu in domo
+generi sui, bene licebit ei <hi>oure,</hi> 
+[lege forsan <hi>occire</hi> ] occidere adulterum.</p>
+        </div>
+<div type="textpart" n="38">
+          <head>XXXVIII. <hi>De Jactu, velut ad Legem Rhodiam.</hi> </head>
+<p>Si quis <hi>en puissuned</hi> alterum sit
+occisus aut per <hi>manhablement eissille,</hi> 
+ego jecero res tuas de navi
+ob metum mortis, de hoc non potes
+me implacitare. Nam licet alteri
+damnum inferre ob mortis metum
+quando periculum evadere non potest,
+et si de hoc me <hi>mesces</hi> quod
+ob metum mortis <hi>nel feisse de co
+mespriorai</hi> et ea quae in navi restant
+dividantur in communi secundum
+Catalla, et si quis jecerit Catalla
+extra navim, quando necessitas non
+exegerit, ea restituat.</p>
+        </div>
+<div type="textpart" n="39">
+          <head>XXXIX. <hi>De Judicio in socium absentem.</hi> </head>
+<p>Duo sunt participes unius <hi>Crichet,</hi> 
+et unus eorum implacitatus
+fuerit absque altero, qui negligentia
+sua perdit; non inde debet
+damnum cedere alteri qui absens
+fuit. Nam quod judicatum est inter
+eos non debet praejudicare iis qui
+absentes fuerunt.</p>
+        </div>
+<div type="textpart" n="40">
+          <head>XL. <hi>De Relevio eorum qui clientes censum pendunt.</hi> </head>
+<p>Eorum qui Fundum suum tenent
+ad Censum, sit rectum Relevium
+tantum quantum census annuus est.</p>
+        </div>
+<div type="textpart" n="41">
+          <head>XLI. <hi>De Judiciis.</hi> </head>
+<p>Caute prospiciant ii quibus cura
+incumbit judicia facere, ut judicent
+uti petunt quando dicunt: <hi>Dimitte
+nobis debita nostra,</hi> et prohibemus
+ne homo Christianus extra terram
+non vendat <hi>nen surchetut en paisumnevvart
+lum</hi> quod homo animam
+suam non perdat quam Deus vita
+sua redemit, qui injuriam <hi>eslevera</hi> 
+aut falsum judicium <hi>fra pur curruz
+ne pur hange v pur aveir</hi> sit in forisfactura
+<pb ed="PL" n="1313sq"/>
+Regis de xl. solidis. <hi>S' il
+ne pot aleier</hi> quod plus recti facere <hi>nel sont si perde sa Franchise si al
+Rei nel pot rachater s son plaisir.</hi> 
+Et si sit in <hi>Danorum</hi> Lege sit Forisfactura
+de Lahslite <hi>sil alaier ne
+se pot</hi> quod melius facere non <hi>solt</hi> 
+et quod rectam legem et rectum
+judicium recusaverit, sit Forisfactura
+erga illum cui jus hoc pertinuerit;
+si sit erga Regem vj. librae,
+si sit erga Comitem xl. solidi, si
+sit in Hundredo XXX. solidi, et erga
+omnes <hi>i cons</hi> qui Curiam habent
+in Anglia <hi>co eit</hi> ad solidos Anglicanos.
+In <hi>Danorum Lege</hi> qui rectum
+judicium recusaverit, sit is in misericordia
+de suo <hi>Lahstite</hi> nec bene
+faciat querelam Regi de hoc quod
+quis ei defecerit in Hundredo aut
+in Comitatu.</p>
+        </div>
+<div type="textpart" n="42">
+          <head>XLII. <hi>De Pignore, quod</hi> Namium <hi>vocant, capiendo.</hi> </head>
+<p>Non capiat quis Namium aliquod
+in Comitatu nec per vim usque
+dum ter rectum petierit in Hundredo
+aut in Comitatu, et si ad
+tertiam vicem rectum non potest
+habere, eat ad Comitatum et Comitatus
+praefigat ei diem quartum
+et si <hi>cili de fait de ki il se claime
+dunt prenge conge</hi> ut possit Namium
+capere <hi>pur le son lum et pref.</hi> </p>
+        </div>
+<div type="textpart" n="43">
+          <head>XLIII. <hi>Ne quis rem aliquam emat sine testibus</hi> </head>
+<p>Nemo emat quantum iv. denariis
+aestimatur; neque de re mortua
+neque de viva, absque testimonio
+iv, hominum aut de burgo aut
+de villa: et si quis rem vendicat et <hi>il vent</hi> 
+ habeat testimonium; si
+nullum habeat Warrantum, respondeat
+alteri Catallum suum et forisfacturam
+habeat, qui habere
+debet, et si testimonium habeat ut
+jam diximus, <hi>voest</hi> tribus vicibus
+vice quarta <hi>le deremet et il le
+rende.</hi> </p>
+        </div>
+<div type="textpart" n="44">
+          <head>XLIV. <hi>De ::::::</hi> </head>
+<p>Praeterea Rationi consonum non
+videtur ut quis <hi>face pruvance sur
+testimonie ki conusens co que entre
+est, et que nul nel prust devant le
+<pb ed="PL" n="1315sq"/>
+terme</hi> vj. mensium postquam <hi>que
+l' aveir su emble.</hi> </p>
+        </div>
+<div type="textpart" n="45">
+          <head>XLV. <hi>De Vadimonio deserto</hi> </head>
+<p> <hi>E-al qui est redte e testimoniet
+deleaute et le plait trezfoiz</hi> vicibus <hi>eschui,</hi> 
+ et ad quartam vicem ostendat
+summonitor de tribus defaltis,
+nihilominus <hi>le mande lum</hi> ut plegium
+inveniat et veniat ad jus, et
+si nolit, si non viderit hominem
+vivum aut mortuum, capiat quantum
+habet et reddat petenti catallum
+suum et Dominus habeat medietatem
+residui, et Hundredum
+medietatem. Et si nemo <hi>parent
+nami ceste justise deforcent seint
+forfeit envers le Rei de vj. lib. et
+quergent le larun nen ki poeste il
+seit trove, neit Vvarant de sa vie,
+ne per defensed plait nait mes recovrer.</hi> </p>
+        </div>
+<div type="textpart" n="46">
+          <head>XLVI. <hi>De Hospitibus.</hi> </head>
+<p>Nemo alium recipiet ultra iij.
+noctes, <hi>si til ne li command od qui
+fust aniz.</hi> </p>
+        </div>
+<div type="textpart" n="47">
+          <head>XLVII. <hi>De Famulis.</hi> </head>
+<p>Nemo hominem suum a se discedere
+patiatur postquam rectatus
+fuerit.</p>
+        </div>
+<div type="textpart" n="48">
+          <head>XLVIII. <hi>De . . . . . .</hi> </head>
+<p>Et qui Latronem <hi>en contre e
+sanz qui a acient li leit aler si la
+mend a la vailence de larun, v se
+n' espurge per plener lei</hi> quod Latro
+non sit <hi>e ki le cri orat e sursera, la
+sursise li Rei amend, ou sen espurget.</hi> </p>
+        </div>
+<div type="textpart" n="49">
+          <head>XLIX. <hi>De . . . . . .</hi> </head>
+<p>Quilibet etiam Dominus habeat
+servientem suum aut plegium suum <hi>qi,</hi> 
+ si non rectatus fuerit, habeat
+ad rectum in Hundredo.</p>
+        </div>
+<div type="textpart" n="50">
+          <head>L. <hi>De . . . . . .</hi> </head>
+<p>Si quis intra Hundredum incusatus
+<pb ed="PL" n="1317-2"/>
+fuerit et IV. homines, <hi>le
+retent,</hi> se duodecima manu purget,
+et si <hi>il seut suist deduz la chalenge,</hi> 
+Dominus reddat Weram suam <hi>e si
+lun chalenge, le Seignour que per
+le seut seit aler si se purget</hi> duodecima
+manu, et si non posset,
+emendet versus Regem et sit utlagatus.</p>
+</div>
+      </div>
+
+<div type="textpart" n="4">
+        <head> <hi>Has Regis Willelmi Leges Latine sic reddidit vir Clar. Carolus du Frêne Dom. du Cange, Quaestor Regius.</hi> </head>
+<div type="textpart" n="1">
+          <head>I.</head>
+<pb ed="PL" n="1294"/>
+          <p> Scilicet pax sanctae Ecclesiae,
+quodcunque forisfactum quis
+fecerit hactenus, et venire potest
+ad sanctam Ecclesiam, pacem
+habeat vitae et membri. Et si quis
+injecerit manum in eum qui Matrem
+Ecclesiam requisierit, si ea
+sit vel abbatia, vel Ecclesia religionis,
+reddat eum quem ceperit,
+et centum solidos pro forisfactura:
+et de Matre Ecclesia Parochiali XX
+<pb ed="PL" n="1296"/>
+solidos: et de Capella X solidos.
+Et qui infringit pacem Regis in
+Lege Merciorum, centum solidorum
+sint emendae, similiter de <hi>Heinfare,</hi> 
+ et de insidiis praecogitatis.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>II.</head>
+<p>Haec placita spectant ad Coronam
+Regis. Et si quis sive Comes,
+sive Praepositus malefecerit hominibus
+suae Ballivae, et de hoc sit
+attinctus sive convictus, per justitiam
+Regis, forisfactura sit dupla
+illius quam alius quispiam forisfecerit.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>III.</head>
+<p>Et qui in Danorum Lege Pacem
+Regis fregerit, cxliv. libris emendet:
+et forisfacturae Regis quae
+spectant ad Vicecomitem, xl.
+solidi in Merciorum Lege, et l. solidi
+in Lege West-Saxonum. Et de
+libero homine qui habet <hi>Sac</hi> et <hi>Soc, Tol</hi> 
+ et <hi>Tem,</hi> et <hi>Infangentheof,</hi> 
+si implacitatus fuerit, et in forisfactura
+positus in Comitatu, pertinet
+forisfactura ad usum Vicecomitis
+xl. Orae in Danorum Lege,
+et de alio homine cui hujusmodi
+libertatem non habet, vxxij. orae.
+De his xxxij. oris habebit Vicecomes
+ad usum Regis X. oras: et is
+qui placitum contra cum ditationatus
+fuerit, xij. oras: et Dominus
+in cujus finibus manserit, X. oras.
+Hoc in Danorum Lege obtinet.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+<p>Hoc est consuetudo in Merciorum
+Lege, si quis appellatus fuerit
+de Latrocinio, seu de Robaria
+(furto) et plegiatus fuerit (seu plegium
+dederit) de stando juri, et
+fugerit exinde, plegius ejus habebit
+iv. menses et unum diem ad
+eum quaerendum: et si possit eum
+invenire, jurabit duodecima manu
+quod ea hora qua illum plegiavit,
+Latronem esse non scivit, neque
+per eum fuit quod fugerit, neque
+eum prehendere potuit: tunc reddet
+catallum, et XX. solidos pro
+capitali, et iv. denarios cippario
+( <hi>seu custodi carceris</hi> ) et Malliam,
+<pb ed="PL" n="1298"/> <hi>seu mea ailiam,</hi> 
+ pro <hi>ta besche,</hi> et xl:
+solidos Regi: in West-Saxonum
+lege c. solidos ad clamorem pro
+capite, et iv. libras Regi. Et in
+Danorum lege forisfactura est viij.
+librae, XX solidi pro Capitali, et vij
+librae Regi: et si is potest intra
+annum et iv. dies invenire Latronem,
+et eum ad justitiam adducere
+reddentur ei XX. solidi
+quos exsolverat, et fiat justitia de
+Latrone.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>V.</head>
+<p>Qui Latronem prehenderit absque
+secta et absque clamore et in
+ejus potestatem tradiderit cui damnum
+factum est, et venerit postea,
+rationi conveniens est ut det illi
+X. solidos de Hengwita, et finem
+faciat justitiae ad primam divisam
+( <hi>seu ad primum placitum</hi> ), absque
+licentia justitiae estque forisfactus
+de XL. solidis.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+<p>Qui averium recuperaverit, vel
+Equum, vel Bovem, vel Porcum
+aut Berbicem, quod <hi>Forfengem</hi> 
+Anglice dicitur, is qui illud habuerit
+dabit ad Grossos solidum Praeposito
+habere <hi>the lestussun</hi> VIII
+denarios, et si non tot sint, ut in
+malliam centum computentur, dabit
+tantum VIII denarios, pro Porco
+iv. denarios, et pro Berbin I. denarium:
+et sic usque ad octo pro
+singulis quatuor denariis, et si tot
+non fuerint, dabit tantum VIII denarios,
+et dabit vadium, et inveniet
+plegium. Quod si alius postea
+venerit intra annum et diem, et
+averium repetat, ad rectum habeat
+in Curia eum, a quo averium recuperatum
+fuerit.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+<p>Et de averio, ita dicendum de
+alia re quavis inventa. Ostendatur
+tribus partibus vicineti, ut testimonium
+habeat de inventione. Si
+aliquis postea venerit ad rem clamandam,
+seu repetendam det vadium,
+et inveniat plegios, qui si
+alius intra annum et diem averium
+clamaverit, ad rectum habiturum
+in curia eum qui rem invenerit
+spondeant.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+
+<pb ed="PL" n="1300"/>
+<p>Si quis alium occiderit, et consenserit,
+et emendare denegaverit,
+dabit de sua Manbota Domino pro
+libero homine X. solidos, et pro
+servo XX. solidos. Wera Thani XX.
+librae in Merciorum lege, et in
+West-Saxonum lege: et Wera
+villani C. solidi in Merciorum lege
+et in West-Saxonum lege.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+<p>De Wera primo reddetur de alto
+sanguine, viduae et orphanis X
+solidi: et quod superest orphani et
+parentes inter se dividant.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>X.</head>
+<p>In Wera reddere poterit quis
+Equum qui testiculos habet pro
+XX. solidis: et taurum pro X. solidis,
+et verrem pro V. solidis.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+<p>Si quis alteri plagam fecerit, et
+ultra emendare denegaverit, primo
+ei reddat suum capitale: et plagatus
+jurabit super sancta, quod pro
+minori (emenda) non potest facere,
+nec pro odio cariorem (vel majorem)
+fecerit de sarbota, id est de
+dolore.</p>
+<p>
+            <emph>
+              <note>( <hi>Lingua Saxon.</hi> Sag <hi>est dolor;</hi> 
+Bota, <hi>emendatio.</hi> )</note>
+            </emph>
+</p>
+        </div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+<p>Si plaga ei inflicta fuerit ita ut
+appareat, pro pelle totius IV. denarios
+(dabit) et de tot ossibus
+quae ex plaga extrahentur, pro
+quolibet osse toties IV. denarios
+(dabit). Quod si coram superioribus
+dominis pactum initum fuerit, de
+plaga quae alio ei facta fuerit, si
+cor suum id ei suggesserit, et
+consilium suum ei donaverit, accipiet
+ab eo quod sibi oblatum
+fuerit.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+<p>Si acciderit ut quis pugnum
+cujuspiam absciderit aut pedem,
+reddet ei medietatem werae, secundum
+quod id est: sed de pollice
+reddet medietatem manus. Pro
+digito qui pollicem subsequitur,
+<pb ed="PL" n="1302"/>
+XV. solidos solidorum Anglicanorum,
+hoc est quadraginta denariorum.
+Pro longo digito, XVI. solidos:
+pro altero qui portat annulum, XVII.
+solidos: pro digito minimo, V.
+solidos: de ungue si praecidatur,
+de quolibet V. solidos solidorum
+Anglicanorum: et pro ungue minimi
+digiti, IV. denarios</p>
+        </div>
+<div type="textpart" n="14">
+          <head>XIV.</head>
+<p>Qui sponsam alterius vitiaverit,
+forisfacit weram suam erga Dominum
+suum.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>XV.</head>
+<p>Similiter qui falsum judicium
+fecerit, weram suam perdit, nisi
+praestitio super sancta sacramento
+probare possit, se melius judicare
+non scisse.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>XVI.</head>
+<p>Si quis alterum appellet de Latrocinio,
+et is sit liber homo, et
+aliquando habuerit verum testimonium
+de legalitate, excondicet
+(i <hi>excusabit</hi> ) se per planum sacramentum:
+et qui infamatus ante
+fuerit, per sacramentum nominatum:
+videlicet ex curia hominum
+legalium parium, si eos habere
+potuerit, excondicet; seu purgabit
+se duodecima manu: et si eos
+habere non potuerit, defendet se
+per judicium ( <hi>ita purgationem vulgarem
+vocat</hi> ), et appellans jurabit
+super se et septem homines nominatos,
+quod propter nullum odium
+id fecerit; nec propter ullam aliam
+causam quam ut jus suum persequeretur.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>XVII.</head>
+<p>Si quis appellatus fuerit de Monasterii
+vel Ecclesiae infractione,
+vel camerae, et neque antea fuerit
+infamatus, excondicet seu purget
+se per XII. homines legales nominatos,
+se duodecima manu. Et si
+aliquando infamatus fuerit, purget
+se cum ter iterato testium numero,
+videlicet per XLVIII. homines legales
+nominatos se XXXVI. manu: et si
+illos habere non potuerit, eat ad
+judicium ter iteratum, quemadmodum
+debuerat ad ter iteratum
+sacramentum. Et si antea latrocinium
+<pb ed="PL" n="1304"/>
+emendaverit, eat ad aquam.
+Archiepiscopus habebit de forisfactura
+XL. solidos in Merciorum
+lege, et Episcopus XX. solidos, et
+Comes XX. solidos, et Baro X.
+solidos, et Villanus XL. denarios.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>XVIII</head>
+<p>Liber homo qui habuerit in averiis
+campestribus trigenta denarios,
+debet dare denarium sancti
+Petri. Pro IV. denariis quos dabit
+Dominus, quieti erunt Bordarii
+ejus, et ejus bonnarii, et ejus servientes.
+Burgensis qui dimidiam
+marcam habet in propriis catallis,
+debet dare denarium sancti Petri.
+Qui in lege Danorum est liber
+homo et habet averia campestria
+valoris dimidiae marcae in argento,
+dare debebit denarium sancti Petri.
+Et per denarium quem Dominus
+donaverit, quieti erunt ii qui <choice><sic>mannent</sic><corr>manent</corr></choice>
+in suo dominico.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>XIX.</head>
+<p>Qui foeminam vi oppresserit,
+forisfecit sua membra. Qui prostraverit
+foeminam ad terram, ut
+vim ei inferat, multa ejus Domino
+est X. solidos: si vero eam compresserit
+forisfactus est de membris.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>XX.</head>
+<p>Qui denegaverit denarium sancti
+Petri, reddet denarium per
+justitiam sanctae Ecclesiae, et praeterea
+XXX. denarios pro forisfactura.
+Et si de ea re implacitatus
+fuerit per justitiam Regis forisfactura
+Episcopo erit XXX. denarios,
+et Regi XL. solidos.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>XXI.</head>
+<p>Si quis alteri oculum effoderit
+quocunque casu, emendabit LXX.
+solidis solidorum Anglicanorum:
+et si pupilla remanserit, dimidium
+tantum ei dabitur.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>XXII.</head>
+<p>De relevio Comitis quod ad
+<pb ed="PL" n="1306"/>
+Regem pertinet, VIII. Equi Ephippiati
+et fraenis ornati, IV. Loricae,
+et IV Hammes, et IV. Scuta, et IV.
+Hastae, et IV. Enses, <hi>les altres</hi> IV. <hi>chaceurs</hi> 
+ et Palfredi cum fraenis et
+capistris.</p>
+        </div>
+<div type="textpart" n="23">
+          <head>XXIII.</head>
+<p>De relevio Baronis IV. equi cum
+sellis et frenis, et II. Loricae, et II.
+galeae, et II. scuta, et II. lanceae,
+et II. enses: et II. aliae res, unus
+equus venatorius, et unus Palafredus
+cum fraenis et capistris.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>XXIV.</head>
+<p>De relevio Vavasoris ad ligium
+suum dominum, quietus esse debet
+per equum sui patris, talem qualem
+habuerit tempore mortis suae,
+et per ejus loricam, et per ejus
+galeam, et per ejus scutum, et per
+ejus lanceam, et per ejus ensem:
+nisi adeo fuerit rebus omnibus
+destitutus, ut nec habuerit equum
+vel arma pro centum solidis.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>XXV.</head>
+<p>Si quis velit calumniari seu repetere
+averia sua furto subrepta,
+et is velit dare vadium, et invenire
+plegios ad prosequendum appellum
+suum, tunc necesse erit ei qui ea
+habuerit, nominare suum warantum,
+si habuerit, et si non habuerit,
+tunc nominabit suum <hi>Heuvelborh,</hi> 
+<note>(i. <hi>Fidejussores</hi> )</note> et testes,
+et eos habebit ad diem et ad
+terminum, si eos habuerit, aut habere
+potuerit: et intertrator dabit
+in vadium se sexta manu, et alter
+ponet in manum sui warranti, vel
+sui <hi>Heuvelborh,</hi> et habeat ille testes,
+quod ea (averia) emit in Mercato
+Regis, et quod non scit suum warantum,
+nec plegium vivum nec
+mortuum. Id jurabit cum suis
+testibus per planum sacramentum.
+Perdet vero suum catallum, si ii
+in testimonio dicunt, quod <hi>Heuvelborh</hi> 
+cepit. Et si non poterit
+habere warantum, nec testem,
+perdet et pro. . . . . perdet weram
+suam erga suum Dominum. Hoc
+obtinet in Merciorum, Danorum,
+et West-Saxonum legibus. Non vocabit
+Dominum suum ad Warantum
+<pb ed="PL" n="1308"/>
+de hoc quod positum fuerit in vadio,
+et in Danorum lege, ponere
+velit, donec disrationatus fuerit,
+et si possit probare, quod ea (averia)
+sint de sua nutritura, per tres
+partes sui vicineti, si averium
+disrationaverit. Nam ex quo sacramentum
+ei judicatum et delatum
+est, non potest amplius illud levare
+per judicium Angliae.</p>
+        </div>
+<div type="textpart" n="26">
+          <head>XXVI.</head>
+<p>Si quis aliquem murdro occiderit,
+et homines Hundredi eum non
+prehendant, et adducant ad justitiam
+intra octo dies ut ostendant a
+quo murdrum factum est, reddent
+pro murdro xlvij. Marcas.</p>
+        </div>
+<div type="textpart" n="27">
+          <head>XXVII.</head>
+<p>Si quis velit disrationare conventionem
+de terra erga Dominum
+suum, per pares ejusdem tenurae,
+quos ad testes appellabit, erit
+disrationandus: nam per extraneos
+non poterit disrationari.</p>
+        </div>
+<div type="textpart" n="28">
+          <head>XXVIII.</head>
+<p>Qui placitat in Curia, cujuscunque
+Curia illa sit, praeterquam ea
+ubi corpus Regis est, et aliquis ei
+imponat, quod rem quampiam
+dixerit, quam agnoscere nolit, si
+non potest eum disrationare per
+duos intelligibiles homines qui
+interfuerunt placito et viderunt
+quod non dixerit, recurretur ad
+ejus sacramentum.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>XXIX.</head>
+<p>De Relevio Villani, melius averium
+quod habuerit, sive Equum,
+sive Bovem, sive Vaccam, donabit
+Domino suo pro relevio: et postea
+habebitur Villanus in franco plegio.</p>
+        </div>
+<div type="textpart" n="30">
+          <head>XXX.</head>
+<p>De tribus viis, videlicet Watlingstrete,
+et Ermingstrete, et Fosse.
+Qui in aliqua harum viarum
+hominem per patriam errantem
+occiderit, vel adsalierit, is pacem
+Regis infringit.</p>
+        </div>
+<div type="textpart" n="31">
+          <head>XXXI.</head>
+
+<pb ed="PL" n="1310"/>
+<p>Si latrocinium inventum fuerit in
+cujuscumque terra sit, et latro
+simul, Dominus terrae et uxor ejus
+habebunt medietatem bonorum Latronis,
+et clamatores, <hi>seu qui res
+suas repetunt,</hi> sua catalla, si ea invenerint,
+et medietatem suam, si
+inventus fuerit intra Sacam et Socam,
+perdet uxor, et Dominus habebit.</p>
+        </div>
+<div type="textpart" n="32">
+          <head>XXXII.</head>
+<p>De <hi>Strewarde</hi> de unaquaque Hidarum
+Hundredi quilibet homo intra
+festum sancti Michaelis et sancti
+Martini, et Wardireve, habebit
+XXX. hidas quietas pro labore suo,
+et si averia, seu animalia, moriantur,
+vel periclitentur, vel labe
+aliqua infecta sint, et non possit
+ostendi, clamorem vel vim factam
+fuisse, reddantur averia.</p>
+        </div>
+<div type="textpart" n="33">
+          <head>XXXIII.</head>
+<p>Qui colunt terram non debent
+molestari, praeterquam de eorum
+recto censu. Nec licet Dominus cultores
+de terra sua dimittere, quamdiu
+possunt rectum servitium facere.
+Nativi qui discedunt a terra
+sua, et denegant nativitatem, requirendi
+sunt, ut faciant rectum
+suum servitium, quod spectat ad
+terram suam. Nativum qui discedit
+a terra unde natus est, et in alterius
+terram venit, nullus retineat,
+nec eum nec ejus catalla: sed redire
+cogatur ad faciendum suum
+servitium quale ad eum spectat.
+Et si Domini non faciant alios cultores
+venire, in eorum terram,
+justitia id faciat.</p>
+        </div>
+<div type="textpart" n="34">
+          <head>XXXIV.</head>
+<p>Nemo Domino suo subtrahat rectum
+servitium suum, propter ullam
+remissionem quam ei antea fecerit.</p>
+        </div>
+<div type="textpart" n="35">
+          <head>XXXV.</head>
+<p>Si foemina morti damnata sit,
+aut membrorum diffactioni, seu
+mutilationi, et gravida sit, de ea
+non fiat justitia, priusquam enixa
+fuerit.</p>
+        </div>
+<div type="textpart" n="36">
+          <head>XXXVI.</head>
+
+<pb ed="PL" n="1312"/>
+<p>Si quis intestatus obierit, liberi
+ejus haereditatem ex aequo divident.</p>
+        </div>
+<div type="textpart" n="37">
+          <head>XXXVII.</head>
+<p>Si pater deprehenderit filiam in
+adulterio in domo sua, seu in domo
+generi sui, bene licebit ei adulterum
+occidere.</p>
+        </div>
+<div type="textpart" n="38">
+          <head>XXXVIII.</head>
+<p>Si quis alterum impotionaverit,
+interficiatur, vel perpetuo exilio
+damnetur. Ego jecero res tuas (de
+navi) ob metum mortis, de hoc non
+potes me implacitare. Nam licet
+alteri damnum inferre ob mortis
+metum, quando aliter periculum
+vitari non potest. Et si de hoc
+probaveris, quod ob metum mortis
+id non fecerim, de hoc me misprenderem,
+et ea quae in navi remanent,
+dividantur in communi
+secundum Catalla: Et si quis jecerit
+Catalla extra navim, nulla exigente
+necessitate, ea restituet.</p>
+        </div>
+<div type="textpart" n="39">
+          <head>XXXIX.</head>
+<p>Duo sunt participes unius Cricheti,
+et unus eorum implacitatur
+absque altero, et per negligentiam
+suam perdit, non debet propterea
+alter perdere, qui praesens non fuit:
+nam res inter eos judicata non forisjudicat
+alios qui praesentes non
+fuerunt.</p>
+        </div>
+<div type="textpart" n="40">
+          <head>XL.</head>
+<p>Eorum qui tenent terram suam
+ad censum, sit rectum relevium
+tantum quantum annuus census
+est.</p>
+        </div>
+<div type="textpart" n="41">
+          <head>XLI.</head>
+<p>Caute prospiciant, quorum est
+judicia facere, ut judicent, quemadmodum
+capiunt, cum dicunt: <hi>Dimitte nobis peccata nostra.</hi> 
+ Statuimus
+igitur ne quis hominem
+Christianum extra terram vendat,
+ac praesertim in ea patria ubi non
+cavetur ne anima perdatur, quam
+Deus vita sua redemit. Qui injuriam
+excitaverit, vel falsum judicium
+fecerit ira vel odio, vel data
+<pb ed="PL" n="1314"/>
+pecunia, sit in forisfactura Regis
+de xl. solidis, si non potest se allegiare
+(seu purgare) quod plus
+recti facere non scivit, libertatem
+suam perdat, nisi eam a Rege redimere
+potuerit ad ejus beneplacitum.
+Et si sit in Danorum Lege,
+sit forisfactus de Lahstite, si allegiare
+se non possit, se melius facere
+non scivisse. Et qui rectam
+legem et rectum judicium recusaverit,
+sit forisfactus erga eum ad
+quem jus hoc pertinuerit: si sit
+erga Regem, vj. libris, si erga Comitem
+xl. libr. si in Hundredo
+XXX. solid. et erga omnes illos qui
+Curiam habent in Anglia, id est
+ad solidos Anglicanos. Et in Danorum
+lege qui rectum judicium
+recusaverit, sit in misericordia de
+suo <hi>Lahlite,</hi> nec querelam Regi
+fiat, de eo quod quis ei defecerit
+in Hundredo, nec in Comitatu.</p>
+        </div>
+<div type="textpart" n="42">
+          <head>XLII.</head>
+<p>Nemo Namium capiat neque in
+Comitatu, neque extra ( <hi>Comitatum</hi> )
+donec ter rectum petierit in Hundredo,
+vel in Comitatu: et si ad
+tertiam vicem rectum non potest
+habere, eat ad Comitatum, et Comitatus
+assignet ei diem quartum;
+et si is deficiat de quo se clamat,
+tunc facultatem accipiat namium
+capiendi pro sua utilitate et proficuo.</p>
+        </div>
+<div type="textpart" n="43">
+          <head>XLIII.</head>
+<p>Nemo emat quantum iv. denariis
+aestimatur neque de re mortua,
+neque de viva, absque testimonio
+iv. hominum aut de burgo, aut
+de villa: et si clametur, veniat, et
+habeat testes: si nullum Warantum
+habet, reddat homo homini
+suum Catallum, et forisfacturam
+habeat qui habere debet: et si
+testes habeat, uti diximus supra,
+scilicet tribus vicibus, et ad quartam
+vicem eum disrationet, vel
+rem reddat.</p>
+        </div>
+<div type="textpart" n="44">
+          <head>XLIV.</head>
+<p>Non videtur rationi consentaneum
+ut probatio fiat per testes
+qui rem ablatam cognoscant, et ut
+quis probet, vel probationem faciat,
+<pb ed="PL" n="1316"/>
+ante terminum vj. mensium,
+postquam res ablata et subrepta
+fuit.</p>
+        </div>
+<div type="textpart" n="45">
+          <head>XLV.</head>
+<p>Ille vero qui rectatus est, et
+testimonium habet de legalitate, et
+ter placitum deseruit, et in quarta
+vice tres ejus defaltas ostendunt
+summonitores: adhuc ab eo petitur,
+ut plegium inveniat et ad
+rectum veniat: et si nolit, si non
+visus fuerit vivus aut mortuus,
+capiatur quidquid habet, et reddatur
+clamatori seu petenti, et Dominus
+habeat medietatem residui,
+et Hundredus medietatem. Et si
+nullus parens vel amicus hanc
+justitiam deforciant, sint forisfacti
+erga Regem de vj. libris, et quaerant
+latronem, et in cujuscumque
+potestate inventus fuerit, non habeat
+Warantum de vita sua, nec
+possit in posterum pro defensione
+sua placitum recuperare.</p>
+        </div>
+<div type="textpart" n="46">
+          <head>XLVI.</head>
+<p>Nemo alium recipiat ultra iij.
+noctes, nisi is aliter jubeat cum
+quo venit.</p>
+        </div>
+<div type="textpart" n="47">
+          <head>XLVII.</head>
+<p>Nemo hominem suum a se discedere
+patiatur, ex quo rectatus
+fuerit.</p>
+        </div>
+<div type="textpart" n="48">
+          <head>XLVIII.</head>
+<p>Et qui in Latronem incurrit,
+eumque salvum gratis dimittit,
+emendam solvat ad valorem Latronis,
+vel per plenariam legem
+se expurget, quod latronem esse
+nescivit. Et qui clamorem audiet,
+et supersedebit, supersisam Regis
+emendet, vel se expurget.</p>
+        </div>
+<div type="textpart" n="49">
+          <head>XLIX.</head>
+<p>Quilibet etiam Dominus habeat
+suum servientem, vel suum plegium,
+cum quo si rectatus fuerit,
+eat ad rectum in Hundredo.</p>
+        </div>
+<div type="textpart" n="50">
+          <head>L.</head>
+<p>Si is qui accusatur absconsus
+<pb ed="PL" n="1318"/>
+est, et ad Hundredum a iv. hominibus
+rectatur, duodecima manu
+se expurget. Et si post clamorem
+aufugiat, Dominus reddat suam
+Weram. Et si clametur Dominus,
+quod ex sua scientia excesserit,
+se excondicat se vi. manu: quod
+si non potest, emendam solvat
+Regi, et sit utlagatus.</p>
+</div>
+      </div>
+
+<div type="textpart" n="5">
+        <head>SELDENUS LECTORI.</head>
+
+<pb ed="PL" n="1317-3"/>
+<p>Neque praeter Ingulphum quis leges hasce tradidit; neque praeter hasce, aliquem omnino quae illius aevi
+idiomate Gallico seu Normannico conscribitur, exstare puto; cum interim memoriae sit traditum, Willelmum
+idioma illud, utpote vernaculum, nascentique imperio velut magis fidele, in Anglia propagari et
+populare fieri impense desiderasse, idque sancito jussisse. Missis quae historici de ea re habent, Robertum
+Holkotium, virum, ut aevum suum tulit, doctissimum, testem adhibeo. <hi>Narrant historiae <note>(ita scribit ille
+ad librum Sapientiae, cap. XI)</note> quod cum Willelmus dux Normannorum regnum Angliae conquisivisset, deliberavit
+quomodo linguam Saxonicam posset destruere et Angliam et Normanniam in idiomate concordare, et
+ideo ordinavit quod nullus in curia regis placitaret nisi in Gallico, et iterum quod puer quilibet ponendus ad
+litteras, addisceret Gallicum, et per Gallicum Latinum; quae duo usque hodie,</hi> inquit, <hi>observantur.</hi> Floruit
+autem Robertus iste sub Edwardo III, cujus regni anno vicesimo quarto, saeviente peste abreptus est. Vide
+Stat. 36, Ed. 3, cap. 15. Atqui complures aliae, vetustis schedis Willelmo regi tributae (praeter eas Edwardo
+regi accepto, latas) reperiuntur, quarum hasce subjungere etiam visum est tam quod apud Rogerum
+Howedenum ex mutilo nimium exemplari obtrusae sint, aut librariorum injuria decurtatae, tum quod Willelmi
+Lambardi codicem de priscis Anglorum legibus (ubi editae quidem sunt, nec tamen undequaque
+exemplari quo utor consonae) etiam studiosis rarissime occurrere certo sciam.</p>
+<p>
+          <pb ed="PL" n="1317A"/>WILLELMUS, Dei gratia, rex Anglorum, dux Normannorum,
+omnibus hominibus suis Franciae et
+Angliae, salutem.
+</p>
+      </div>
+
+<div type="textpart" n="6">
+        <head>LI. <hi>De religione et pace publica.</hi> </head>
+<p>Statuimus in primis super omnia, unum Deum
+per totum regnum nostrum venerari, unam fidem
+Christi semper inviolatam custodiri, pacem, et securitatem,
+et concordiam, judicium et justitiam
+inter Anglos et Normannos, Francos et Britones
+Walliae et Cornubiae, Pictos et Scotos Albaniae. Similiter
+inter Francos et Insulanos, provincias et
+patrias quae pertinent ad coronam et dignitatem,
+defensionem et observationem, et honorem regni
+<pb ed="PL" n="1317B"/>
+nostri, et inter omnes nobis subjectos per universam
+monarchiam regni Britanniae firmiter et inviolabiliter
+observari. Ita quod nullus alii foris faciat in
+nullo super foris facturam nostram plenam.</p>
+</div>
+
+<div type="textpart" n="7">
+        <head>LII. <hi>De fide et obsequio erga regem.</hi> </head>
+<p>Statuimus etiam ut omnes liberi homines foedere
+et sacramento affirment quod intra et extra universum
+regnum Angliae (quod olim vocabatur regnum
+Britanniae) Willelmo suo domino fideles esse volunt
+terras et honores illius fidelitate ubique servare
+cum eo, et contra inimicos et alienigenos defendere.</p>
+</div>
+
+<div type="textpart" n="8">
+        <head>LIII. <hi>De Normanni seu Francigenae caede.</hi> </head>
+
+<pb ed="PL" n="1318A"/>
+<p>Volumus autem et firmiter praecipimus ut omnes
+homines, quos nobiscum adduximus aut post nos
+venerint, sint sub protectione et in pace nostra per
+universum regnum praedictum; et si quis de illis
+occisus fuerit, dominos ejus habeat intra v. dies
+homicidam ejus si poterit; sin autem, incipiat persolvere
+nobis XLVI marcas argenti quandiu substantia
+domini illius perduraverit. Ubi vero dominus
+defecerit, totus hundredus in quo occisio facta est
+communiter solvat quod remanet.</p>
+</div>
+
+<div type="textpart" n="9">
+        <head>LIV. <hi>De Jure Normannorum qui ante adventum Willelmi, cives fuerant Anglicani.</hi> </head>
+<p>Et omnis Francigena qui tempore Edwardi propinqui
+nostri fuit in Anglia particeps consuetudinum
+Anglorum, quod ipsi dicunt <hi>Anhlote et Anscote</hi> persolvat
+secundum legem Anglorum.</p>
+</div>
+
+<div type="textpart" n="10">
+        <head>LV. <hi>De clientelari seu feudorum jure, et ingenuorum immunitate.</hi> </head>
+<p>Volumus etiam ac firmiter praecipimus et concedimus,
+ut omnes liberi homines totius monarchiae
+regni nostri praedicti habeant et teneant terras suas
+et possessiones suas bene et in pace, libere ab omni
+exactione injusta, et ab omni tallagio: ita quod
+nihil ab eis exigatur vel capiatur; nisi servitium
+suum liberum quod de jure nobis facere debent et
+<pb ed="PL" n="1319A"/>
+facere tenentur; et prout statutum est eis et illis a
+nobis datum et concessum jure haereditario in perpetuum
+per commune consilium totius regni nostri
+praedicti.</p>
+</div>
+
+<div type="textpart" n="11">
+        <head>LVI. <hi>De nocturnis custodiis.</hi> </head>
+<p>Statuimus etiam et firmiter praecipimus ut omnes
+civitates, et burgi, et castella, et hundredi et wapentachia,
+totius regni nostri praedicti singulis
+noctibus vigilentur et custodiantur in gyrum pro
+maleficiis et inimicis prout vicecomes et Aldermanni,
+et praepositi et caeteri ballivi et ministri nostri melius
+per commune consilium ad utilitatem regni providebunt.</p>
+</div>
+
+<div type="textpart" n="12">
+        <head>LVII. <hi>De mensuris et ponderibus.</hi> </head>
+
+<pb ed="PL" n="1319B"/>
+<p>Et quod habeant per universum regnum mensuras
+fidelissimas et signatas, et pondera fidelissima et
+signata sicut boni praedecessores statuerunt.</p>
+</div>
+
+<div type="textpart" n="13">
+        <head>LVIII. <hi>De clientum seu vassalorum praestationibus.</hi> </head>
+<p>Statuimus etiam et firmiter praecipimus ut omnes
+comites, et barones, et milites, et servientes, et universi
+liberi homines totius regni nostri praedicti
+habeant et teneant se semper bene in armis et in
+equis, ut decet et oportet, et quod sint semper
+prompti et parati ad servitium suum integrum nobis
+explendum et peragendum cum semper opus affuerit,
+secundum quod nobis de feodis debent et tenementis
+suis de jure facere, et sicut illis statuimus per
+<pb ed="PL" n="1319C"/>
+commune consilium totius regni nostri praedicti, et
+illis dedimus et concessimus in feodo jure haereditario.
+Hoc praeceptum non nostrum sit violatum ullo
+modo super forisfacturam nostram plenam.</p>
+</div>
+
+<div type="textpart" n="14">
+        <head>LIX. <hi>Ut jura regia illaesa servare pro viribus conentur subditi.</hi> </head>
+<p>Statuimus etiam et firmiter praecipimus ut omnes
+liberi homines totius regni praedicti sint fratres conjurati
+ad monarchiam nostram et ad regnum
+nostrum pro viribus suis et facultatibus contra inimicos
+pro posse suo defendendum et viriliter servandum,
+pacem et dignitatem coronae nostrae integram
+observandam, et ad judicium rectum et justitiam
+<pb ed="PL" n="1319D"/>
+constanter omnibus modis pro posse suo sine
+dolo et sine dilatione faciendam. Hoc decretum
+sancitum est in civitate London.</p>
+</div>
+
+<div type="textpart" n="15">
+        <head>LX. <hi>Ne venditio et emptio fiat, nisi coram testibus et in civitatibus.</hi> </head>
+<p>Interdicimus etiam ut nulla viva pecunia vendatur
+aut ematur nisi intra civitates, et hoc ante tres
+fideles testes, nec aliquam rem vetitam sine fidejussione
+et warranto, quod si aliter fecerit solvat et
+persolvat, et postea forisfacturam.</p>
+</div>
+
+<div type="textpart" n="16">
+        <head>LXI. <hi>De emptoriis, et jure urbium pagorumque notae melioris.</hi> </head>
+<p>Item nullum mercatum vel forum sit nec fieri
+<pb ed="PL" n="1320A"/>
+permittatur nisi in civitatibus regni nostri, et in
+burgis, et in murovallatis, et in castellis, et in locis
+tutissimis, ubi consuetudines regni nostri, et jus
+nostrum commune et dignitatis coronae nostrae quae
+constituta sunt a bonis praedecessoribus nostris deperiri
+non possunt nec desiderari nec violari, sed
+omnia recte et in aperto et per judicium et justitiam
+fieri debent. Et ideo castella, et burgi, et civitates
+sita sunt et fundantur et aedificantur, scilicet, ad
+tuitionem gentium et populorum regni, et defensionem
+regni, et idcirco observari debent cum omni
+libertate et integritate et ratione.</p>
+</div>
+
+<div type="textpart" n="17">
+        <head>LXII. <hi>De purgatione forensi in judiciis publicis.</hi> </head>
+<p>Decretum est etiam ut [ <hi>al. ad.</hi> si]. Francigena appellaverit
+<pb ed="PL" n="1320B"/>
+Anglum de perjurio aut murdro, furto,
+homicidio, <hi>Ran</hi> quod dicunt apertam rapinam, quae
+negari non potest Anglus se defendat per quod melius
+noverit, aut judicio ferri et duello. Si autem
+Anglus infirmus fuerit, invemat alium qui pro eo
+faciat. Si quis eorum victus fuerit, inveniat alium
+qui pro eo faciat. Si quis eorum victus fuerit,
+emendet regi XL solid. Si autem Anglus Francigenam
+appellaverit et probare voluerit judicio aut
+duello, volo tunc Francigenam purgare se sacramento
+non fracto [non ferro <hi>apud Hovedenum.</hi> ]</p>
+</div>
+
+<div type="textpart" n="18">
+        <head>LXIII. <hi>Firmantur leges Edwardi regis.</hi> </head>
+<p>Hoc quoque praecipimus ut omnes habeant et
+<pb ed="PL" n="1320C"/>
+teneant legem Edwardi regis in omnibus rebus,
+adauctis his quas constituimus ad utilitatem Anglorum.</p>
+</div>
+
+<div type="textpart" n="19">
+        <head>LXIV. <hi>De justitiae publicae fidejussoribus.</hi> </head>
+<p>Omnis homo qui voluerit se teneri pro libero sit
+in plegio ut plegius eum habeat ad justitiam si quod
+offenderit; et si quisquam evaserit, talium videant
+plegii ut solvant quod calumniatum est, et purgent
+se quia in evaso nullam fraudem noverint. Requiratur
+hundredus et comitatus (sicut antecessores statuerunt)
+et qui juste venire debent et noluerunt, summoneatur
+semel; et, si secundo non veniunt, accipiatur
+unus bos, et si tertio, alius bos; et si quarto,
+reddatur de rebus hujus hominis quod calumniatum
+<pb ed="PL" n="1320D"/>
+est quod dicitur Ceapgyld, et insuper regis forisfactura.</p>
+</div>
+
+<div type="textpart" n="20">
+        <head>LXV. <hi>De servis et eorum manumissione.</hi> </head>
+<p>Et prohibemus ut nullus vendat hominem extra
+patriam. Si quis vero velit servum suum liberum
+facere, tradet eum vicecomiti per manum dextram
+in pleno comitatu, et quietum illum clamare debet
+a jugo servitutis suae per manumissionem, et
+ostendat ei liberas vias et portas, et tradat illi libera
+arma, scil. lanceam, et gladium; deinde liber homo
+efficitur.</p>
+</div>
+
+<div type="textpart" n="21">
+        <head>LXVI. <hi>De servis.</hi> </head>
+<p>Item si servi permanserint sine calumnia per
+<pb ed="PL" n="1321A"/>
+annum et diem in civitatibus nostris, vel in burgis
+in muro vallatis vel in castris nostris, a die illa
+liberi efficiuntur, et liberi a jugo servitutis suae sint
+in perpetuum.</p>
+</div>
+
+<div type="textpart" n="22">
+        <head>LXVII. <hi>De suppliciorum modo.</hi> </head>
+<p>Interdicimus etiam ne quis occidatur vel suspendatur
+<pb ed="PL" n="1322A"/>
+pro aliqua culpa, sed evernantur [ <hi>al.,</hi> eruantur]
+oculi et abscidantur pedes, vel testiculae, vel
+manus, ita quod truncus remaneat vivus in signum
+proditionis et nequitiae suae. Secundum enim quantitatem
+delicti debet poena maleficiis infligi. Ista
+praecepta non sint violata super forisfacturam nostram
+plenam. Testibus, etc.</p>
+</div>
+
+<div type="textpart" n="23" subtype="editorial-note">
+          <head>NOTA.</head>
+
+<pb ed="PL" n="1321"/>
+<p>Schedae autem, quae in hisce eruendis usui erant; leges etiam De examine forensi suppeditarunt, quarum
+exemplar correctius habetur apud Joannem Bramptonum abbatem Jornallensem ms., qui, diligentissimus
+alioquin rerum nostrarum, maxime autem legum vetustiorum indagator, Willelmum alias, praeter
+hasce, statuisse non memorat. Earum apud abbatem hunc hujusmodi lemma est, et hujusmodi stylus.</p>
+</div>
+      <div type="textpart" n="24">
+        <head>INSTITUTIONES SIVE LEGES REGIS WILLELMI.</head>
+
+<pb ed="PL" n="1321B"/>
+<p>WILLELMUS, Dei gratia rex Anglorum, omnibus ad
+quos scriptum hoc perveniat salutem et amicitiam.
+Mando et praecipio per totam Anglicam nationem
+custodiri.</p>
+<div type="textpart" n="1">
+          <head>LXVIII. <hi>De examine forensi.</hi> </head>
+<p>Si Anglicus homo compellet aliquem Francigenam
+per bellum de furto vel homicidio vel aliqua re pro
+qua bellum fieri debeat vel judicium inter duos
+homines, habeat plenam licentiam hoc faciendi. Et
+si Anglicus bellum nolit, Francigena compellatus
+adlegiet se jurejurando contra eum per suos testes
+secundum legem Normanniae.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>LXIX. <hi>De eodem.</hi> </head>
+<p>Item si Francigena compellat Anglicum per bellum
+de eisdem rebus, Anglicus plena licentia defendat se
+<pb ed="PL" n="1322B"/>
+per bellum, vel per judicium si magis ei placeat. Et
+si uterque sit invalidus et nolit bellum vel non
+posset, quaerat sibi legalem defensionem.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>LXX. <hi>De eodem.</hi> </head>
+<p>Si Francigena victus fuerit, persolvat regi LX sol.
+Et si Anglicus nolit se defendere per bellum vel
+per testimonium, adlegiet se per Dei judicium.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>LXXI. <hi>De examine forensi.</hi> </head>
+<p>De omnibus utlagariae rebus rex instituit ut Anglicus
+se purget ad judicium. Et si Anglicus appellet
+Francigenam de utlagaria et hoc super eum in
+veritate velit, defendat se Francigena per bellum.
+Et si Anglicus non audeat enim probare per bellum,
+defendat se Francigena pleno juramento non in
+verborum observantiis.</p>
+</div>
+      </div>
+
+
+<div type="textpart" n="25">
+        <head>II. Concilium Juliobonense quod a Willelmo Anglorum rege cum episcopis et proceribus Normanniae apud Juliam Bonam celebratum est in festivitate Pentecostes, anno Christi 1080, Gregorii VII papae anno VIII, Philippi Francorum regis XX.<note>(LABB. <hi>Concil.,</hi> X, 391.-- <hi>Exstat in tabulario regio authenticum illius exemplar in membranis, quod vidimus: habetur quoque in pluribus mss. et apud Ordericum Vitalem lib.</hi> V <hi>Historiae ecclesiasticae,</hi> etc.)</note>
+        </head>
+        <pb ed="PL" n="1323"/>
+        <head>TITULI CANONUM.</head>
+        <p>
+
+<pb ed="PL" n="1323A"/>
+<list>
+<item> VII. <hi>De crimine quod presbyter in forestis regis vel</hi>
+          </item>
+</list>
+<list>
+<item> I. <hi>Ut pax Dei firmiter teneatur, ejusque infractores
+ab episcopis coercantur.</hi> </item>
+<item>lI. <hi>Ut de incestis matrimoniis juxta canones judicent
+episcopi.</hi> </item>
+<item> III. <hi>De judicio clericorum qui de vetito feminarum
+contubernio accusantur.</hi> </item>
+<item>lV. <hi>Quod laicus partem in reditibus ecclesiae habere
+non debeat, et quale inde servitium reddere liceat
+presbytero.</hi> </item>
+<item> V. <hi>Ut episcopi a presbyteris praeter justos reditus
+nihil exigant.</hi> </item>
+<item> VI. <hi>Ut archidiaconi quotannis presbyterorum suorum
+vestes, calices et libros visitent.</hi> </item>
+        </list>
+
+<pb ed="PL" n="1323B"/>
+baronum ejus commisit episcopus recognoscet. 
+<item> VIII. <hi>Ut de singulis domibus cerae denerata matri
+ecclesiae quotannis per presbyteros offeratur.</hi> </item>
+<item> IX. <hi>Ne laicus presbyterum det vel adimat ecclesiae
+nisi ex consensu episcopi.</hi> </item>
+<item> X. <hi>De coemeteriis quae sunt in civitatibus, capellis et
+burgis, vel in maceriis.</hi> </item>
+<item> XI. <hi>De coemeteriis villarum.</hi> </item>
+<item> XII. <hi>De presbyteris quorum ecclesiae donantur monachis
+vel canonicis.</hi> </item>
+<item> XIII. <hi>De justitiis et consuetudinibus episcopalibus.</hi> </item>
+
+</p>
+      </div>
+
+<div type="textpart" n="26">
+        <head>PRAEFATIO.</head>
+
+<pb ed="PL" n="1324A"/>
+<p>Anno Incarnationis Domini 1080, papatus domini
+Grogorii papae VII octavo, Francorum rege regnante
+Philippo, Anglorum rege Willelmo gubernante Normanniam,
+in festivitate Pentecostes, sub ejusdem
+regis praesentia, praesente Rothomagensi archipraesule
+Willelmo, congregatis etiam episcopis et abbatibus,
+consulibus quoque et caeteris Normanniae
+principibus, celebratum est apud Lillebonam [Juliam
+Bonam seu Juliobonam ( <hi>Lillebonne</hi> )] concilium, in
+quo serenissimi regis Willelmi providentia praescriptorum
+fidelium suorum consilio diffinivit.</p>
+</div>
+
+<div type="textpart" n="27">
+        <head>CANONES.</head>
+<div type="textpart" n="1">
+          <head>I.</head>
+<p>Ut pax Dei, quae vulgo dicitur trevia, sicut ipse
+<pb ed="PL" n="1324B"/>
+eam initio constituerat, firmiter teneatur, et per
+singulas paroecias dictis excommunicationibus renovetur.
+Qui vero eam observare contempserint,
+vel aliquatenus fregerint, episcopi, secundum quod
+prius statutum est, eos judicando justitiam faciant.
+Si quis autem episcopo suo inde inobediens fuerit,
+domino in cujus terra habitat episcopus hoc demonstret,
+et ille eum subdet episcopali justitiae. Quod si
+et dominus facere contempserit, regis vicecomes
+inde per episcopum requisitus, omni remota excusatione
+faciat.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>II.</head>
+
+<pb ed="PL" n="1325A"/>
+<p>De his qui de parentela sua uxores tenent, et
+uxores parentum suorum, episcopi canonicam justitiam
+exsequantur. Rex enim nullum inde sustinet
+vel tuetur, sed potius episcopos adjuvando admonet
+ut lex Dei firmiter teneatur.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>III.</head>
+<p>Presbyteri, diaconi, subdiaconi et omnes canonici
+et decani, nullam omnino feminam habeant. Quod
+si posthac aliquis eamdem culpam visus fuerit
+incurrisse, si per ministros episcopi prius inde fuerit
+accusatus, in curia episcopi se purgabit. Si vero
+paroecianorum vel dominorum aliquis eum accusaverit,
+habeat accusatus inducias, ut cum episcopo
+possit loqui; et si purgare se voluerit in eadem
+<pb ed="PL" n="1325B"/>
+paroecia cui servit, praesentibus parochianis pluribus
+ante ministros episcopi et coram judicio se
+purgabit. Si vero se purgare non potuerit, ecclesiam
+perdat irrecuperabiliter. Hoc autem rex praedictus
+statuit, non perenniter episcopis suis debitam auferendo
+justitiam: sed quia eo tempore episcopi
+minus quam convenisset inde fecerant, donec ipse
+eorum videns emendationem eis redderet pro benefacto,
+quod tunc de manu eorum temporaliter tulerat
+pro commisso.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>IV.</head>
+<p>Nullus laicus in reditibus altaris, vel in sepultura,
+vel in tertia parte decimae aliquid habeat, nec
+pecuniam pro horum venditione vel donatione aliquatenus
+habeat. Nec presbyter inde servitium
+<pb ed="PL" n="1325C"/>
+faciat, nisi legationem domini sui portet, ita ut
+eadem die ad ecclesiam revertatur et ad orationes,
+per Normanniam solummodo, victum domini sui
+habens, si dominus voluerit secum vadet; servitium
+ecclesiae presbyter interim curet.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>V.</head>
+<p>Presbyteri ab episcopis vel ab eorum ministris
+praeter justos reditus episcopi, vi vel minis dare
+nihil cogantur. Propter eorum feminas nulla pecuniae
+emendatio exigatur.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>VI.</head>
+<p>Archidiaconi per archidiaconatus suos semel in
+anno presbyterorum suffraganeorum suorum vestimenta,
+et calices, et libros videant, designatis ab
+episcopo in unoquoque archidiaconatu solummodo
+<pb ed="PL" n="1325D"/>
+tribus locis, ubi vicini presbyteri ad haec monstranda
+convocentur. Quo enim archidiaconus ad
+haec videnda venerit, a presbyteris conveniunt
+triduo, si expedit, victum habeat sibi quinto.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>VII.</head>
+<p>Si presbyter satisfactionem fecerit de forestis
+regis, vel baronum ejus, nullam emendationem inde
+habebit episcopus.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>VIII.</head>
+<p>Presbyteri semel in anno circa Pentecosten cum
+processionibus suis ad matrem ecclesiam veniant,
+et de singulis domibus cerae deneratam, vel idem
+valens, ad illuminandam ecclesiam altari offerant.
+Quod qui facere noluerit, a presbytero per ministerium
+<pb ed="PL" n="1326A"/>
+suum cogatur hoc solvere sine emendatione
+pecuniae.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>IX.</head>
+<p>Laicus presbyterum non det vel adimat ecclesiae,
+nisi ex consensu praesulis. Quem tamen, si rejiciendus
+est, episcopus non repellat; et si repellendus
+est non retineat.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>X.</head>
+<p>In coemeteriis ecclesiarum quae sunt in civitatibus,
+vel in castellis, vel in burgis, quidquid episcopi
+tempore Rodberti comitis, et Willelmi regis ejus
+consensu habuerunt, episcopi habeant. In coemeteriis
+vero quae in marchis sunt, si guerra fuerit, et
+aliqui ad habitandum ibi faciant mansionem, dum
+guerra duraverit, et ipsi propter guerram in atrio
+<pb ed="PL" n="1326B"/>
+manserint, nullam forisfacturam ab eis habebit
+episcopus, nisi quam habuisset, antequam ad atrium
+confugissent. Cum autem pax facta fuerit, qui
+propter guerram fugerant, de atrio exire cogantur,
+aut episcopalibus legibus supponantur. Qui vero in
+praedictis coemeteriis antiquius manserunt, in antiqua
+quietudine permaneant.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>XI.</head>
+<p>Ecclesiae villarum quantum coemeteriis habuerunt
+tempore Rodberti comitis, vel quantum habuerunt
+usque ad istud concilium, tantum habeant; et in eis
+eas consuetudines habeant episcopi, quas tempore
+Rodberti comitis vel Willelmi regis ejus consensu
+habuerunt, nisi episcopi aliquam quietudinem fecerint
+<pb ed="PL" n="1326C"/>
+concedente rege Willelmo. Si post concilium
+intra villam aliqua nova ecclesia sit, faciat episcopus
+coemeterium consideratione dominorum et parochianorum
+ejusdem ecclesiae. Si vero extra villam
+nova fiat ecclesia, indeque habebit quinque perticas
+coemeterii.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>XII.</head>
+<p>Si donatur monachis ecclesia, presbyter qui
+ejusdem tenet ecclesiam honorifice teneat quidquid
+de eadem ecclesia haberet antequam monachi eam
+haberent; et tanto melius, quanto sanctioribus
+associatur hominibus: eo autem mortuo, vel aliquatenus
+deficiente, abbas idoneum quaerat presbyterum,
+et episcopo eum per se vel per nuntium
+suum ostendat. Quem, si recipiendus est, episcopus
+<pb ed="PL" n="1326D"/>
+recipiat. Si vero presbyter cum monachis religiose
+vivere voluerit, videat ut ecclesia, quam episcopali
+licentia intravit, honeste tractetur, tam in vestimentis
+quam libris et caeteris ecclesiae serviendae
+necessariis, secundum ejusdem ecclesiae facultatem.
+Quod si presbyter cum monachis vivere noluerit,
+tantum ei det abbas de bonis ecclesiae, unde et bene
+vivere, et ecclesiae servitium convenienter valeat
+adimplere. Quod si abbas facere noluerit, ab episcopo
+convenienter cogatur ut faciat. Presbyter
+vero episcopo suo juste sit subditus, et episcopales
+reditus persolvat. Quae vero superabundant, in
+usus monasterii sui abbas habeat. Hoc idem in
+ecclesiis canonicorum observetur.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>XIII.</head>
+
+<pb ed="PL" n="1327A"/>
+<p>Violatio ecclesiae et atrii, sicut superius determinatum
+est, et commissa pro quibus divinum
+officium remanet, episcopis per pecuniam emendentur.
+Assultus in itinere ecclesiae similiter. Si
+quis iratus persequitur alium in atrium vel in
+ecclesiam, similiter.</p>
+<p>Si clericus arat vel aedificat in atrio sine pontificali
+licentia, similiter. Si clericus raptum fecerit, vel
+furtum, vel aliquem percusserit aut vulneraverit,
+vel occiderit, aut duellum sine licentia episcopi
+susceperit, aut nannum fecerit, aut assultum fecerit,
+aut aliquid injuste saisierit, aut incendium fecerit,
+aut manu pastus ejus, aut habitator atrii, similiter.
+Si clericus adulterium fecerit aut incestum, similiter.
+<pb ed="PL" n="1327B"/>
+Si presbyter de ministerio suo satisfecerit,
+similiter. Presbyteri qui ad synodum venire neglexerint,
+similiter; et qui synodum et circadam
+statutis terminis non reddiderint, similiter. Si clericus
+coronam suam dimiserit, similiter. Si monachus
+vel monacha, qui sunt sine regula, habitum
+suum dimiserint, similiter. Si presbyter treviae Dei
+infractores et latrones sine licentia episcopi excommunicaverint,
+similiter.</p>
+<p>Si erraticum habens quod vulgo weidif dicitur,
+venerit in curiam sacerdotis vel clerici, qui in
+atrio maneant, vel in eleemosyna ejusdem ecclesiae,
+ut in atrio episcopi erit. Si quid per contemptionem
+in domo presbyteri, vel clerici, vel in atrio sacerdotis,
+vel eorum manu pasto relictum fuerit, episcopi
+<pb ed="PL" n="1327C"/>
+erit. Si quid in ecclesia vel in atrio inveniatur
+vel relinquatur, episcopi erit.</p>
+<p>Si quis presbyterum aut monachum aut monacham
+assalierit aut percusserit aut ceperit, aut
+occiderit, aut eorum domos in atrio incenderit,
+similiter emendabit. Si quis adulterium aut incestum
+fecerit aut cum matrina, vel commatre, vel
+cum filiola coierit, similiter. Si quis uxorem suam,
+vel si qua virum suum sine judicio praesulis reliquerit,
+similiter. Qui mortuos consulunt, vel maleficia
+tractant, similiter: qui intentum sibi crimen
+<pb ed="PL" n="1328A"/>
+inficians ferri judicio convincitur, excepta Dei
+trevia, similiter. Qui justitiae resistens excommunicari
+se patitur, similiter.</p>
+<p>Parochianorum crimina episcopo pertinentia, ubi
+consuetudo fuit, episcoporum judicio examinentur.
+Si contradictio judicationis facta fuerit, ante episcopum
+diffiniatur. Si furti judicium judicatum
+fuerit, ante matrem Ecclesiam terminetur. Si plana
+lex facienda erit, ibi fiat ubi placitum prius fuit In
+parochia episcopi sine licentia ejus nullus audeat
+praedicare.</p>
+<p>Qui praedictas culpas inciderit, si sponte ad
+poenitentiam venerit, poenitentia ei pro quo qualitate
+criminis injungatur, et pecunia nullatenus exigatur.</p>
+<p>
+            <pb ed="PL" n="1328B"/>Si laicus in atrio raptum fecerit, episcopo emendabit:
+si vero alibi fecerit, quomodocunque faciat,
+episcopus nihil habebit.</p>
+<p>Has consuetudines episcopi habeant in illis locis
+in quibus eas tempore Rodberti comitis vel Willelmi
+regis ejus concessione hactenus habuerunt.
+Quae vero quieta fuerunt, eam quietudinem habeant
+quam huc usque solide tenuerunt. In his omnibus
+justitiis et consuetudinibus rex sibi retinet quod
+hucusque habuit.</p>
+<p>Si presbyter domini sui judicium contradixerit de
+ecclesiastica causa, et eum in curiam episcopi eundo
+injuste fecerit fatigare, decem solidos emendabit
+domino suo.</p>
+<p>
+            <pb ed="PL" n="1328C"/>Si episcopi aliquid quod hic non sit scriptum, in
+regis curia possint monstrare se habuisse tempore
+Rodberti comitis vel Willelmi regis ejus concessione,
+rex eis non tollet quin habeant: tantummodo
+illud nullatenus saisiant, donec in curia ejus monstrent
+quod habere debeant. Similiter etiam laicis
+propter hoc scriptum rex nihil tollit, quod in curia
+regis monstrare possint episcopos non debere
+habere. Tantummodo episcopos inde non dessaisiant
+donec in curia regis monstratum sit quod
+episcopi inde habere non debeant</p>
+<p>
+            <emph> <hi>In manuscripto exemplari synodo Juliobonensi praemittitur synodale decretum de pace quae
+vulgo Dei trevia dicitur, et quae die Mercurii incipit, constitutum a Guillelmo seniore rege
+Anglorum et duce Normannorum, et episcopis Normanniae.</hi> </emph>
+          </p>
+<p>
+            <pb ed="PL" n="1327D"/>Fratres in Domino charissimi, in pace quae vulgo
+dicitur trevia Dei, et quae a die Mercurii sole
+occidente incipit, et die Lunae sole nascente finit,
+haec quae dicam vobis promptissima mente dehinc
+in antea debetis observare. Nullus homo nec femina
+hominem nec feminam usquam assaliat, nec vulneret,
+nec occidat, nec castellum, nec burgum, nec
+villam in hoc spatio quatuor dierum et quinque
+noctium assaliat, nec depraedetur, nec capiat, nec
+ardeat ullo ingenio, aut violentia, aut aliqua fraude.
+Quod si aliquis, quod absit! illam, non tenendo quae
+praecipimus, infregerit, si non XXX annorum spatio
+poenitentiam in exsilio fecerit, et antequam ab
+<pb ed="PL" n="1328D"/>
+episc. exeat, quidquid fecit contra pacem emendaverit,
+a Domino Deo excommunicamus, et a tota
+christianitate sit separatus. Quicunque vero illi
+aliqua in re communicaverit scienter, aut consilium
+sive adjutorium dederit, aut ullum colloquium, nisi
+ut ad poenitentiam veniat, et, ut dictum est, ab hoc
+episc. exeat, habuerit, similiter sit excommunicatus,
+donec ad emendationem venerit. Quod si ille sanctae
+pacis violator miserrimus, postquam accepta poenitentia
+XXX annorum, ubi exsulat moriatur, nullus
+Christianorum praesumat illum visitare, aut corpus
+a loco in quo jacuerit tollere, nec quidquam ex
+substantiae suae bonis accipere. Praeterea, fratres,
+<pb ed="PL" n="1329A"/>
+hanc pacem et treviam Dei de terris aut de bestiis,
+insuper de rebus omnibus quae habere possunt
+tenebitis. Quod si quis aut aliquam bestiam, aut
+etiam obolum sive vestimentum in ista pace tulerit
+alieni, sit excommunicatus, donec ad emendationem
+veniat. Quod si ad emendationem voluerit venire,
+primum reddat quod rapuit, aut tantum quanti
+erat pretii quod rapuit. Dehinc VII annis poeniteat
+infra episcop. Si autem moriatur priusquam satisfaciat
+et poenitentiam sumat, non sepeliatur, nec
+a loco quo obiit moveatur, nisi pro illo parentes
+ejus satisfecerint ei cui injuriam fecit. Ceterum in
+hac pace nullus nisi rex aut comes hujus patriae
+caballicationes aut hostilitatem faciat, et quicunque
+in caballicatione aut hostilitate regis fuerit, in hoc
+<pb ed="PL" n="1330A"/>
+episc. nihil plusquam sibi ac suis equis necessaria
+ad victum accipiant; mercatores autem et omnes
+homines qui ab aliis regionibus per vos transierint,
+pacem habeant a vobis. Hanc etiam Dei treviam
+ab initio adventus Domini usque ad octavas Epiphaniae
+et a capite jejunii usque ad octavas paschae,
+et a diebus Rogationum inchoantibus usque ad
+octavas Pentecostes per omnes dies tenebitis. Qui
+hanc pacem observaverint, pro illis preces agendo
+benedicant, illos vero qui infregerint aut qui
+infractoribus concesserint maledicant. Si quis autem
+se pacem nescienter dixerit infregisse, prius sacramentum
+faciat, calidumque judicii ferrum portet,
+septem annis poeniteat.
+</p>
+        </div>
+      </div>
+
+
+<div type="textpart" n="28">
+        <head>III. Normannorum antiquae consuetudines et justitiae, in concilio apud Lillebonam, anno 1080 celebrato, confirmatae.<note>(MARTEN. <hi>Anecdot.</hi> tom. IV, col. 117, <hi>ex ms. S. Michaelis in Periculo maris.</hi> )</note>
+        </head>
+        <pb ed="PL" n="1329"/>
+        <head>I.</head>
+
+<pb ed="PL" n="1329B"/>
+<p>Haec est justitia quam rex Willelmus, qui regnum
+Angliae acquisivit, habuit in Normannia, et hic
+scripta est, sicut Robertus comes Normanniae et
+Willelmus rex Angliae, filii ejus et haeredes praedicti
+regis fecerunt recordari et scribi per episcopos et
+barones suos eadem die XV Kalendas Augusti. Et haec
+est justitia domini Normanniae, quod in curia sua, vel
+eundo ad curiam, vel redeundo de curia nullus homo
+gardam habuit de inimico suo: et si aliquis de inimico
+suo in via curiae vel in curia forisfecerit; ita quod
+ipse sciret quod ille cui malum fecit ad curiam iret
+vel inde rediret: si probatus inde fuerit, et dominus
+Normanniae habuit suam pecuniam et corpus
+ejus ad suam justitiam faciendam, et terram suam
+<pb ed="PL" n="1329C"/>
+perdidit; ita quod nec ipse nec aliquis de parentibus
+suis eam clamare potuit; et si defendere potuerit
+quod scienter hoc non fecisset, per pecuniam
+fuit in misericordia domini Normanniae sine perditione
+terrae.</p>
+</div>
+
+<div type="textpart" n="29">
+        <head>II.</head>
+<p>Et in via exercitus, et in exercitu, et octo diebus
+ante motum determinati exercitus, et octo diebus
+post exercitum, si aliquis foris fecerit: habuit inde
+dominus Normanniae eamdem justitiam quod de
+forisfacto curiae suae; nec infra praescriptos terminos
+exercitus alicui licuit vammum capere: et si
+cepit, per pecuniam emendabit in misericordia domini
+Normanniae. Et si in exercitu, vel in curia, vel
+in via curiae vel exercitus, mislata evenerit, quae pro
+<pb ed="PL" n="1329D"/>
+praecedenti ira facta non fuerit; et in ea vulneratus
+vel occisus fuerit aliquis: ille cujus culpa hoc
+factum est, secundum mensuram forisfacti emendabit.</p>
+</div>
+
+<div type="textpart" n="30">
+        <head>III.</head>
+
+<pb ed="PL" n="1330B"/>
+<p>Nulli licuit in Normannia fossatum facere in planam
+terram, nisi tale quod de fundo potuisset terram
+jactare superius sine scabello. Et ibi nulli licuit
+facere palicium, nisi in una regula: et id sine propugnaculis
+et alatoriis. Et in rupe et in insula nulli
+licuit facere fortitudinem, et nulli licuit in Normannia
+castellum facere.</p>
+</div>
+
+<div type="textpart" n="31">
+        <head>IV.</head>
+<p>Et nulli licuit in Normannia pro calumnia terrae
+domum vel molendinum ardere, vel aliquam vastationem
+facere, vel praedam capere.</p>
+</div>
+
+<div type="textpart" n="32">
+        <head>V.</head>
+<p>Nulli licuit in Normannia fortitudinem castelli
+sui vetare domino Normanniae; et si ipse eam in
+<pb ed="PL" n="1330C"/>
+manum suam voluerit habere; et si dominus Normanniae
+filium, vel fratrem, vel nepotem baronis
+sui, qui non esset miles, voluit habere obsidem de
+portanda fide: nullus sibi contradicere potuit.</p>
+</div>
+
+<div type="textpart" n="33">
+        <head>VI.</head>
+<p>Nulli licuit in Normannia in forestis ipsius domini
+hominem assalire, vel insidias ponere.</p>
+</div>
+
+<div type="textpart" n="34">
+        <head>VII.</head>
+<p>Nulli licuit inimicum quaerendo, vel vammum
+capiendo, vexillum vel loricam portare, vel cornu
+sonare, neque cembellum mittere postquam insidiae
+remanerent, neque hominem damnare de membris
+suis sine judicio; nisi in tali actu et forisfacto inventus
+est pro quo membrum perdere debuisset, et
+<pb ed="PL" n="1330D"/>
+ibidem perdidisset, et nisi per judicium curiae domini
+Normanniae de hoc quod ad eum pertinet; vel
+judicio curiae baronum de hoc quod ad barones
+pertinet.</p>
+</div>
+
+<div type="textpart" n="35">
+        <head>VIII.</head>
+
+<pb ed="PL" n="1331A"/>
+<p>Nulli liceat in Normannia haufare facere, vel
+incendium, vel raptum mulieris, vel vammum capere,
+quin fieret inde clamor apud eum qui clamorem
+inde habere debuit. Et si haec facta fuerint,
+dominus Normanniae habuit inde quod habere debuit
+in illis locis in quibus habere debuit; et barones
+inde habuerunt quod ad eos pertinuit in illis
+locis in quibus habere debuerant.</p>
+</div>
+
+<div type="textpart" n="36">
+        <head>IX.</head>
+<p>Nulli licuit in Normannia mercatorem disturbare
+pro aliquo anteriori forisfacto. Et si aliquis fecit,
+de corpore suo fuit in misericordia domini Normanniae.</p>
+</div>
+
+<div type="textpart" n="37">
+        <head>X</head>
+<p>
+          <pb ed="PL" n="1331B"/>Nulli licuit in Normannia monetam facere extra
+monetarias domos Rothomagenses et Bajocenses: et
+illam mediam argenti et ad justum pensum, scilicet
+<pb ed="PL" n="1332A"/>
+VIII solidorum in helmarc. Et si aliquis alibi
+fecerit monetam, vel ibi fecerit monetam falsam;
+de corpore suo fuit in misericordia domini Normanniae.
+Et si aliquis extra praedictas domos facere
+monetam, vel in praedictis domibus fecit facere
+falsam, terram suam et pecuniam forisfecit.</p>
+</div>
+
+<div type="textpart" n="38">
+        <head>XI.</head>
+<p>Haec autem quae superius scripta sunt, quia magis
+necessaria sunt; remanet autem multum extra
+hoc scriptum de justitia monetae et reliquis justitiis
+Normanniae; sed propter hoc quod non scribitur, ut
+praedictus comes Robertus et Willelmus de justitia
+quam pater corum habuit, neque barones de hoc
+quod habuerunt tempore regis Willelmi, nulli licuit
+<pb ed="PL" n="1332B"/>
+pro guerra hominem capere vel redimere, nec de
+bello vel conflictu pecuniam portare, vel arma, vel
+equum ducere.</p>
+</div>
+
+
+<div type="textpart" n="39">
+        <head>IV. Incipiunt leges sancti Edwardi regis quas in Anglia tenuit, quas WILLELMUS, haeres et cognatus suus, confirmavit</head>
+        <pb ed="PL" n="1331"/>
+        <head>TITULI LEGUM ECCLESIASTICARUM.</head>
+
+<pb ed="PL" n="1331C"/>
+<list>
+<item> I. <hi>De clericis et possessionibus eorum.</hi> </item>
+<item> II. <hi>De temporibus et diebus pacis regis.</hi> </item>
+<item> III. <hi>De justitia sanctae Ecclesiae.</hi> </item>
+<item> IV. <hi>De universis tenentibus de Ecclesia.</hi> </item>
+<item> V. <hi>De reis ad ecclesiam fugientibus.</hi> </item>
+<item> VI. <hi>De fractione pacis Ecclesiae.</hi> </item>
+<item> VII. <hi>De decimis Ecclesiae reddendis de ovibus et
+porcellis.</hi> </item>
+<item> VIII. <hi>De apibus, et aliis multis minutis decimis.</hi> </item>
+<item> IX. <hi>De his qui ad judicium ferri vel aquae judicati
+sunt per justitiam regis.</hi> </item>
+<item> X. <hi>De denario sancti Petri, quod Anglice dicitur
+Romescot.</hi> </item>
+        </list>
+
+<pb ed="PL" n="1331D"/>
+<list>
+<item> XI. <hi>Quid sit danegeldum, et qua occasione sit constitutum.</hi> </item>
+<item> XII. <hi>De multimoda pace regis,</hi> etc. <hi>Item de manbota
+archiepiscopi, episcopi,</hi> etc.</item>
+<item> XIII. <hi>De thesauris in terra absconditis et inventis.</hi> </item>
+<item> XIV. <hi>Quid sit regis officium, et de Carolo et Pippino
+fratre</hi> [leg. <hi>filio] ejus exemplum.</hi> </item>
+<item> XV. <hi>De baronibus qui suas habent curias et consuetudines.</hi> </item>
+<item> XVI. <hi>De sacha.</hi> </item>
+<item> XVII. <hi>De soca.</hi> </item>
+<item> XVIII. <hi>De thol.</hi> </item>
+<item> XIX. <hi>De theam.</hi> </item>
+<item> XX. <hi>De infangthefe.</hi> </item>
+<item>XXI <hi>De Judaeis.</hi> </item>
+<item> XXII. <hi>Decretum regis de usurariis.</hi> </item>
+        </list>
+
+</div>
+
+<div type="textpart" n="40">
+        <head>PRAEFATIO.</head>
+
+<pb ed="PL" n="1332C"/>
+<p>Post acquisitionem Angliae Willelmus rex quarto
+anno regni sui, consilio baronum suorum, fecit
+submoneri per universos Angliae consulatus, Anglos
+nobiles, sapientes, et sua lege eruditos, ut eorum
+leges, et jura, et consuetudines ab ipsis audiret.
+Electi igitur de singulis totius patriae comitatibus
+viri duodecim, jurejurando primum coram rege
+confirmaverunt ut quoad possent recto tramite
+incedentes, nec ad dextram nec ad sinistram divertentes,
+legum suarum et consuetudinum sancita
+patefacerent, nihil praetermittentes, nihil addentes,
+nihil praevaricando mutantes. A legibus igitur sanctae
+matris Ecclesiae sumentes exordium, quoniam per
+<pb ed="PL" n="1332D"/>
+eam rex et regnum, solidum subsistendi habent
+fundamentum, leges, libertates, et pacem ipsius
+concionati sunt, dicentes:</p>
+</div>
+
+<div type="textpart" n="41">
+        <head>I.</head>
+<p>Omnis clericus, et etiam scholaris, et omnes eorum
+res et possessiones, ubicunque fuerint, pacem
+Dei et sanctae Ecclesiae habeant.</p>
+</div>
+
+<div type="textpart" n="42">
+        <head>II.</head>
+<p>Ab Adventu Domini usque ad octavas Epiphaniae
+pax Dei et sanctae Ecclesiae per omne regnum. Similiter
+a Septuagesima usque od octavas Paschae.
+Item ab Ascensione Domini usque ad octavas Pentecostes.
+Item omnibus diebus quatuor temporum.
+Item omnibus Sabbatis ab hora nona, et tota die
+sequenti, usque ad diem Lunae. Item vigiliis sanctae
+Mariae, sancti Michaelis, sancti Johannis Baptistae,
+<pb ed="PL" n="1333A"/>
+apostolorum omnium, et sanctorum quorum solemnitates
+a sacerdotibus Dominicis annuntiantur diebus,
+et omnium sanctorum in Kalendis Novembris:
+semper ab hora nona vigiliarum, et subsequente
+solemnitate. Item in parochiis in quibus dedicationis
+dies observatur. Item in parochiis ecclesiarum ubi
+propria festivitas sancti celebratur. Et si quis devote
+ad celebrationem sancti adveniat, pacem habeat
+eundo, et subsistendo, et redeundo. Item omnibus
+Christianis ad ecclesiam causa orationis euntibus
+pax in eundo et redeundo sit eis. Similiter ad
+dedicationes, ad synodos, ad capitula venientibus,
+sive submoniti sint, sive per se quid agendum habuerint,
+sit summa pax. Etiam si excommunicatus
+aliquis absolvendi causa ad episcopum confugerit,
+<pb ed="PL" n="1333B"/>
+absolutus, eundo et redeundo pacem Dei et sanctae
+Ecclesiae habeat. Quod si aliquis ei forisfecerit,
+episcopus inde justitiam faciat. Verumtamen si quis
+arrogans pro episcopi justitia emendare noluerit,
+episcopus regi notum faciat. Rex autem constringat
+malefactorem, ut emendet cui forisfecerit, scilicet
+primum episcopo, deinde sibi: et sic erunt duo
+gladii, et gladius gladium juvabit.</p>
+</div>
+
+<div type="textpart" n="43">
+        <head>III.</head>
+<p>Ubicunque regis justitia, vel cujuscunque sit,
+placita tenuerit, si missus episcopi veniens illuc
+apparuerit causam sanctae Ecclesiae, ipsa primitus
+terminetur. Justum est enim ut ubique Deus praecaeteris
+honoretur.</p>
+</div>
+
+<div type="textpart" n="44">
+        <head>IV.</head>
+<p>
+          <pb ed="PL" n="1333C"/>Quicunque de ecclesia aliquid tenuerit, vel in
+fundo ecclesiae mansionem habuerit, extra curiam
+ecclesiasticam coactus non placitabit, quamvis forisfecerit:
+nisi, quod absit! in curia ecclesiastica
+rectum defecerit.</p>
+</div>
+
+<div type="textpart" n="45">
+        <head>V.</head>
+<p>Ubicunque reus vel noxius ad ecclesiam, praesidii
+causa confugerit: ex quo atrium ecclesiae tenuerit,
+a nemine insequente nullatenus apprehendatur, nisi
+per pontificem vel ministros ejus. Quod si fugiendo,
+domum sacerdotis, vel curiam ejus intravit, eamdem
+securitatem et pacem habeat, quam et apud
+ecclesiam: dum tamen domus sacerdotis et curia
+ejus, in fundo ecclesiae consistant. Hic si latro vel
+<pb ed="PL" n="1333D"/>
+raptor est, quod male cepit, si ad manum est, reddat:
+et si illud penitus exstirpaverit, et de suo proprio
+unde reddat habuerit, in integrum ei cui damnum
+intulit restituat. Quod si more solito latro
+taliter egerit, et forte fortuito ad ecclesiam et sacerdotum
+domos frequenter evaserit: ablatione
+restituta, provinciam forisjuret, nec redeat: et
+si forte reditum fecerit, nullus eum hospitari praesumat,
+nisi a rege data licentia.</p>
+</div>
+
+<div type="textpart" n="46">
+        <head>VI.</head>
+<p>Si quis vero sanctae pacem Ecclesiae violenter
+infregerit, episcoporum est justitia. Quod si nocens
+sententiam eorum diffugiendo vel arroganter contemnendo
+despexerit, clamor de eo deferatur ad
+regem post quadraginta dies: et regis justitia mittet
+<pb ed="PL" n="1334A"/>
+eum per vadimonium, et plegios, si habere
+poterit, usque dum Deo primitus, regi et ecclesiae
+postea satisfaciat. Qui si infra triginta et unum
+dies, sive per amicos aut notos, sive per justitiam
+regis inveniri non poterit, utlagabit eum rex verbo
+oris sui. Si vero postea repertus fuerit, et retineri
+possit, vivus reddetur, vel caput ejus, si se defenderit:
+lupinum enim gerit caput a die utlagationis
+suae, quod Anglice <hi>Wulfesheofod</hi> dicitur. Et haec
+est lex communis et generalis de omnibus utlagatis.</p>
+</div>
+
+<div type="textpart" n="47">
+        <head>VII.</head>
+<p>De omni annona, decima garba Deo debita est,
+et ideo reddenda. Et si quis gregem equarum habuerit,
+<pb ed="PL" n="1334B"/>
+pullum reddat decimum; qui unam tantum
+vel duas habuerit, de singulis pullis singulos denarios.
+Similiter qui vaccas plures habuerit, decimum
+vitulum; qui unam vel duas, de vitulis singulis
+obolos singulos. Et qui caseum fecerit, det Deo
+decimum; si vero non fecerit, lac decimo die.
+Similiter agnum decimum, vellus decimum, caseum
+decimum, butyrum decimum, porcellum decimum.</p>
+</div>
+
+<div type="textpart" n="48">
+        <head>VIII.</head>
+<p>De apibus vero similiter decima commodi, quin
+etiam de bosco, de prato, de aquis, et molendinis,
+parchis, vivariis, piscariis, virgultis, hortis, et negotiationibus,
+et omnibus rebus quas dederit dominus,
+decima pars ei reddenda est, qui novem
+partes simul cum decima largitur. Qui eam detinuerit,
+<pb ed="PL" n="1334C"/>
+per justitiam episcopi et regis, si necesse
+fuerit, ad redditionem arguatur. Haec enim beatus
+Augustinus praedicavit et docuit: et haec concessa
+sunt a rege, et baronibus, et populo. Sed postea
+instinctu diaboli multi eam detinuerunt, et sacerdotes
+locupletes negligentes non curabant inire laborem
+ad persequendas eas, eo quod sufficienter
+habebant suae necessaria vitae. Multis enim in locis
+modo sunt tres vel quatuor ecclesiae, ubi tunc temporis
+una tantum erat, et sic coeperunt minui.</p>
+</div>
+
+<div type="textpart" n="49">
+        <head>IX.</head>
+<p>Die illo quo judicium fieri debet, veniat illuc
+minister episcopi cum clericis suis, et similiter
+justitia regis cum legalibus hominibus provinciae
+<pb ed="PL" n="1334D"/>
+illius, qui videant et audiant, ut aeque omnia fiant:
+et quos dominus per misericordiam suam, non per
+merita salvare voluerit, quieti sint et libere recedant:
+et quos iniquitas culpae, non dominus damnaverit,
+justitia regis de ipsis justitiam faciat. Barones
+vero qui suam habent curiam de suis hominibus,
+videant ut sic de eis agant, quatenus erga
+Deum reatum non incurrant, et regem non offendant.
+Et si placitum de hominibus aliorum baronum
+oritur in curiis suis, adsit ad placitum regis justitia,
+quoniam absque ea placitum finiri non licet. Si qui
+barones judicia non habent, in Hundredo, ubi placitum
+habitum fuerit, ad propinquiorem ecclesiam,
+ubi judicium regis erit, determinandum est, salvo
+jure baronum illorum.</p>
+</div>
+
+<div type="textpart" n="50">
+        <head>X.</head>
+
+<pb ed="PL" n="1335A"/>
+<p>Omnis qui habuerit triginta denariatus vivae pecuniae
+in domo sua, de suo proprio, Anglorum lege,
+dabit denarium sancti Petri; et lege Danorum, dimidiam
+marcam. Iste vero denarius debet submoneri
+in solemnitate apostolorum Petri et Pauli, et
+colligi ad festivitatem quae dicitur, Ad vincula, ita
+ut ultra illum diem non detineatur. Si quispiam
+detinuerit, ad justitiam regis clamor deferatur,
+quoniam denarius hic eleemosyna regis est: justitia
+vero faciat denarium reddere, et forisfacturam
+episcopi et regis. Quod si quis plures domos habuerit,
+de illa ubi residens fuerit in festo apostolorum
+Petri et Pauli denarium reddat.</p>
+</div>
+
+<div type="textpart" n="51">
+        <head>XI.</head>
+<p>
+          <pb ed="PL" n="1335B"/> Danegeldi redditio propter piratas primitus
+statuta est: patriam enim infestantes, vastationi ejus
+pro posse suo insistebant. Ad eorum quidem insolentiam
+reprimendam, statutum est danegeldum
+annuatim reddi, scilicet duodecim denarios de unaquaque
+hida totius patriae, ad conducendos eos
+qui piratarum irruptioni resistendo obviarent. De
+hoc quoque danegeldo libera et quieta erat omnis
+ecclesia, et etiam omnis terra quae in proprio dominio
+ecclesiae erat, ubicunque jacebat, nihil prorsus
+in hac tali redditione persolvens, quia magis in
+ecclesiae confidebant orationibus, quam in armorum
+defensionibus. Hanc itaque tenuit Anglorum
+Ecclesia libertatem usque ad tempora Willelmi
+regis junioris, qui Rufus vocabatur, donec eodem
+<pb ed="PL" n="1335C"/>
+a baronibus Angliae auxilium requirente, ad Nortmanniam
+retinendam de Roberto fratre suo, cognomento
+Curtechose, Jerusalem proficiscente, concessum
+est ei, non lege statutum tamen, neque
+firmatum, sed hac necessitatis causa, ex unaquaque
+hida sibi dari quatuor solidos, ecclesia non excepta.
+Dum vero collectio census fieret, proclamabat
+sancta Ecclesia, suam reposcens libertatem: sed nihil
+profecit.</p>
+</div>
+
+<div type="textpart" n="52">
+        <head>XII.</head>
+<p>Pax regis multiplex est. Illa enim data manu sua,
+quam Angli vocant <hi>cynninger honde sealde grith:</hi> alia,
+die quo primum coronatus est, quae dies tenet octo:
+in Natali Domini, dies octo; in Paschate, dies octo;
+in Pentecoste, dies octo, etc. <hi>infra.</hi> Mambote vero
+<pb ed="PL" n="1335D"/>
+(id est compensatio domino persolvenda pro homine
+suo occiso) Anglorum lege, regi, et archiepiscopo,
+tres marcas de hominibus eorum propriis:
+sed episcopo ejusdem comitatus, et consuli, et dapifero
+regis, viginti solidos, baronibus autem aliis,
+decem solidos, <hi>etc.</hi> </p>
+</div>
+
+<div type="textpart" n="53">
+        <head>XIII.</head>
+<p>Thesauri de terra regis sunt, nisi in ecclesia vel
+in coemeterio inveniantur. Et licet ibi inveniatur,
+aurum regis est, et medietas argenti: et medietas,
+<pb ed="PL" n="1336A"/>
+ecclesiae ubi inventum fuerit, quaecunque ipsa fuerit,
+vel dives, vel pauper.</p>
+</div>
+
+<div type="textpart" n="54">
+        <head>XIV.</head>
+<p>Rex autem qui vicarius summi regis est, ad hoc
+est constitutus ut regnum terrenum, et populum
+Domini, et super omnia sanctam veneretur Ecclesiam
+ejus, et regat, et ab injuriosis defendat, et maleficos
+ab ea evellat et destruat, et penitus disperdat.
+Quod nisi fecerit, nec nomen regis in eo constabit:
+verum, testante papa Joanne, nomen regis perdit.
+Cui Pippinus et Carolus filius ejus necdum reges,
+sed principes, sub rege Francorum stulto scripserunt,
+quaerentes si ita permanere deberent Francorum
+reges solo regio nomine contenti. A quo
+responsum est: illos decet vocari reges, qui vigilanter
+<pb ed="PL" n="1336B"/>
+defendunt et regunt Ecclesiam Dei, et populum
+ejus, imitati regem Psalmographum dicentem: <hi>Non habitabit in medio domus meae qui facit
+superbiam,</hi> 
+ etc. <note>(Psal. C)</note>.</p>
+</div>
+
+<div type="textpart" n="55">
+        <head>XV.</head>
+<p> Archiepiscopi, episcopi, comites, barones,
+et omnes qui habent sacham, et socam, thol, team
+et infangthefe: etiam milites suos et proprios servientes,
+scilicet dapiferos, pincernas, camerarios,
+coquos, pistores, sub suo friborgo habeant. Et
+item isti suos armigeros, vel alios sibi servientes
+sub suo friborgo. Quod si cui forisfacerent, et clamor
+vicinorum de eis assurgeret, ipsi tenerent
+eos rectitudini in curia sua: illi dico qui haberent
+<pb ed="PL" n="1336C"/>
+sacham, et socam, thol, et theam, et infangthefe.</p>
+</div>
+
+<div type="textpart" n="56">
+        <head>XVI.</head>
+<p>Sacha est, quod si quilibet aliquem nominatim
+de aliquo calumniatus fuerit, et ille negaverit, forisfactura
+probationis vel negationis, si evenerit, sua
+erit.</p>
+</div>
+
+<div type="textpart" n="57">
+        <head>XVII.</head>
+<p>Socha est, quod si aliquis quaerit aliquid in terra
+sua, etiam furtum, sua est justitia, si inventum fuerit,
+an non.</p>
+</div>
+
+<div type="textpart" n="58">
+        <head>XVIII.</head>
+<p>Thol (quod nos dicimus <hi>telonium</hi> ) est, scilicet
+quod habeat libertatem vendendi et emendi in terra
+sua.</p>
+</div>
+
+<div type="textpart" n="59">
+        <head>XIX.</head>
+<p>
+          <pb ed="PL" n="1336D"/>Theam, quod si quispiam aliquid interciet super
+aliquem, et interciatus non poterit warrantum suum
+habere, erit forisfactura sua, et justitia similiter de
+calumniatore, si defecerit.</p>
+</div>
+
+<div type="textpart" n="60">
+        <head>XX.</head>
+<p>Omnis enim qui habet sacha et socha, thol et
+them, et infangdthefe, praedictas videlicet consuetudines:
+justitia cognoscentis latronis sua est, de
+homine suo, si captus fuerit super terram suam. Illi
+vero qui non habent has consuetudines, coram justitia
+<pb ed="PL" n="1337A"/>
+regia rectum faciant in hundredis, vel in wapentachiis,
+vel in scyris.</p>
+</div>
+
+<div type="textpart" n="61">
+        <head>XXI.</head>
+<p>Sciendum quoque quod omnes Judaei, ubicunque
+in regno sunt, sub tutela et defensione regis ligea
+debent esse: nec quilibet eorum alicui diviti se
+potest subdere sine regis licentia. Judaei enim, et
+omnia sua, regis sunt. Quod si quispiam detinuerit
+eos, vel pecuniam eorum, perquirat rex, si vult,
+tanquam suum proprium.</p>
+</div>
+
+<div type="textpart" n="62">
+        <head>XXII.</head>
+
+<pb ed="PL" n="1338A"/>
+<p>Usurarios quoque defendit rex Edwardus, ne remaneret
+aliquis in toto regno suo. Et si quis inde
+convictus esset quod fenus exigeret, omni substantia
+propria careret, et postea pro exlege haberetur.
+Hoc autem asserebat ille rex, se audisse in curia
+regis Francorum, dum ibidem moraretur, quod
+usura summa radix omnium vitiorum est.</p>
+</div>
+
+<div type="textpart" n="63">
+        <head>LEGES ALIAE EDWARDI REGIS NORTMANNICO IDIOMATE CONSCRIPTAE.</head>
+<div type="textpart" n="1">
+          <head>TITULI LEGUM ECCLESIASTICARUM.</head>
+<pb ed="PL" n="1337Asq"/>
+<list>
+<item> I. <hi>De pace sanctae Ecclesiae, et asyli jure eidem concesso.</hi> </item>
+<item> II. <hi>De eo qui monasterium, seu ecclesiam, vel domum
+fregerit.</hi> </item>
+          </list>
+
+<pb ed="PL" n="1338Asq"/>
+<list>
+<item> III. <hi>De denario sancti Petri (seu</hi> Romescot) <hi>pendendo.</hi> </item>
+<item> IV. <hi>De renuentibus sancti Petri denarium pendere,</hi> </item>
+<item> V. <hi>De intestatorum bonis.</hi> </item>
+          </list>
+</div>
+<div type="textpart" n="2">
+          <head>PRAEFATIO.</head>
+
+<pb ed="PL" n="1337"/>
+<p><note type="editorial" xml:lang="fr">
+            <pb ed="PL" n="1337B"/>Ces sont les leis et les custumes que le reis
+William grauntat à tut le puple de Engleterre, apres
+le conquest de la terre: iceles meismes que le reis
+Edoward son cosin tint devant lui.</note></p>
+<p>
+            <pb ed="PL" n="1338B"/> <hi>Hae sunt leges et consuetudines quas Willelmus
+rex concessit universo populo Angliae, post terrae acquisitionem: ipsae scilicet eaedem quas rex Edwardus
+consanguineus ejus ante ipsum custodivit</hi> </p>
+        </div>
+<div type="textpart" n="3">
+          <head>LEGES ECCLESIASTICAE.</head>
+<div type="textpart" n="1">
+            <head>I.</head>
+<pb ed="PL" n="1337Bsq"/>
+<p>Ceo est a saveir: Pais à saint Yglise, de quel forfait
+que home ont fait on cel tems, et il pout venir à saint
+Yglise out pais de vie et de membre. E se alquons meist
+main en celui qui la mere Yglise requireit, se ceo
+fust u evesques, u abbeie, u Yglise de religion, rendist
+ceo que il iavereit pris, e cent sols de
+forfait, e de mer Yglise de paroisse XX. solz. e de
+chappele X solz; e que enfraiant la pais le rei in
+<pb ed="PL" n="1337C"/>
+Merchenelae, cent solz les amendes, altresi de
+heinfare, e de aweit purpensed.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>II.</head>
+<p>Et si alquons est apelez de muster fruisser, u de
+chambre, e il neit ested blamed enarer, sen escondit
+per xii leals homes nomez sei dudzime mein, e sil
+est alre fiee ested blamed, sen escondied a treis
+dubles, ceo à saveir, per xlviij [XXXVI] homes leals,
+nomes sei trentesiste mein: e sil aver nes pot
+aut à la ivise à treis dubles si coil doust à treis
+du blein [ <hi>l.</hi> dublein] serment, e sil enarer'  larcin
+amended alt al ew, li arcevesque averad de forfaiture
+XL solz en Merchenlae, e li evesques XX solz
+<pb ed="PL" n="1337D"/>
+e li quenz XX solz, e le baron X sols, e li vilain xl.
+denir.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>III.</head>
+<p>Franc home qui ad aver champestre XXX deniers
+vailaunt, deit doner le dener seint Pere. Le seignur
+pur iiii. den. que il dourad, si erunt quites ses
+bordiers, et ses boner, et ses serianz. Li burgeis
+qui ad en son propre chatel demi marc vailant, deit
+doner le dener seint Pere. Qui en Denelae francz
+home est, et il averad demi marc en argent vailant
+<pb ed="PL" n="1339A"/>
+de aveir champestre, si devrad doner le dener
+seint Pere: et par le dener qui li seignur
+durrat, si erent quites ceals qui meinent en son
+demaine.</p>
+          </div>
+<div type="textpart" n="4">
+            <head>IV.</head>
+<p>Qui renent le dener seint Pere, le dener rendra
+per la justice de seint Yglise, e XXX den. forfait. e
+si il en est plaidé de la justice le rei, le forfait al
+evesque XXX den. e al rei xl solz.</p>
+          </div>
+<div type="textpart" n="5">
+            <head>V.</head>
+<p>Si home mort sans devise, si departent les enfans
+l' erite entre sei per uwel.</p>
+          </div>
+<div type="textpart" n="6">
+            <head>I.</head>
+
+<pb ed="PL" n="1338Bsq"/>
+<p> <hi>Intelligendum est: Pax sanctae ecclesiae de quocunque
+reatu quis hoc tempore sit culpabilis, et venire
+potest ad sanctam ecclesiam, pacem habeat vitae
+et membri. Et si quis manum ei injecerit, qui matrem
+ecclesiam quaesierit, sive episcopi fuerit ecclesia, sive
+abbatiae, sive ecclesia religionis, restituat quod abstulerit,
+et mulctae nomine centum solidos, matrici etiam
+ecclesiae parochiali viginti solidos, et capellae decem
+<pb ed="PL" n="1338C"/>
+solidos. Et qui pacem regiam violaverit, centum solidis
+emendet lege Merciorum, similiter de heinfare, et de
+insidiis praecogitatis.</hi> </p>
+          </div>
+<div type="textpart" n="7">
+            <head>II.</head>
+<p> <hi>Et si quis appellatus fuerit de fractione monasterii,
+seu ecclesiae, vel cubiculi; nec fuerit retro defamatus,
+ipse abneget cum xii. legalibus hominibus, quos vocant,
+duodecima sua manu; et si alia vice increpatus
+fuerit, tunc hoc neget triplicato numero, videlicet
+XXXVI. legalibus hominibus quos vocant, tricesima
+sexta sua manu: et si hos habere nequierit, eat</hi> à la
+ivise <hi>triplicatum, sicut debuit ad triplicatum sacramentum:
+et si alias de latrocinio composuerit, eat ad
+judicium aquae. Archiepiscopus habebit de forisfactura
+xl. solidos, in Merciorum lege, et episcopus XX. solidos,
+<pb ed="PL" n="1338D"/>
+et comes XX. solidos, et baro X. solidos, et villani
+xl. denarios.</hi> </p>
+          </div>
+<div type="textpart" n="8">
+            <head>III.</head>
+<p> <hi>Liber homo qui habuerit 30 denariorum valorem
+in averiis campestribus, debet dare sancti Petri denarium.
+Pro iiii denariis quos dominus dederit, quieti
+erunt bordarii sui, etiam bonerii et servientes sui.
+Burgensis qui in propriis suis bonis valorem possidet
+dimidiae marcae, tenetur dare sancti Petri denarium.
+Qui Danorum lege liber est, et in campestribus animalibus
+<pb ed="PL" n="1340A"/>
+valere aestimatur dimidiam marcam argenti,
+tenetur dare sancti Petri denarium: et per denarium
+quem dominus dederit, quieti erunt qui in suo degunt
+dominico.</hi> </p>
+          </div>
+<div type="textpart" n="9">
+            <head>IV.</head>
+<p> <hi>Qui negaverit denarium sancti Petri, eum reddat
+per justitiam sanctae ecclesiae, et mulctae nomine
+XX. den. et si in jus vocatus fuerit a justitia
+regis, episcopo luat XXX denariis, et regi xl solidis.</hi> </p>
+          </div>
+<div type="textpart" n="10">
+            <head>V.</head>
+<p> <hi>Si quis intestatus obierit, liberi ejus hereditatem
+aequaliter dividant.</hi> </p>
+</div>
+        </div>
+      </div>
+
+
+<div type="textpart" n="64">
+        <head>V. <hi>Statuta antiqua in quibus Angliae totius regni comitia ordinantur.</hi> <note>(Apud ACHERIUM <hi>Spicilegii,</hi> tom. XII, pag. 557.)</note>
+        </head>
+        <pb ed="PL" n="1339"/>
+        <head> <hi>MODUS TENENDI PARLIAMENTUM.</hi> </head>
+
+<pb ed="PL" n="1339B"/>
+<p>Hic describitur modus quomodo parliamentum regis
+Angliae et Anglicorum suorum tenebatur tempore
+regis Eduardi [III] filii regis Etheldredi; qui
+quidem modus recitatus fuit per discretiores regni
+coram WILLELMO duce Normanniae et Conquestore,
+et rege Angliae ipso Conquestore haec praecipiente,
+et per ipsum approbatus et suis temporibus, ac
+etiam temporibus successorum suorum regum Angliae
+usitatus.</p>
+<div type="textpart" n="1">
+          <head>CAP. I. <hi>Summonitio parliamenti.--Summonitio parliamenti praecedere debet primum diem parliamenti per quadraginta dies.</hi> </head>
+<p>Ad parliamentum summoneri et venire debent
+ratione tenurae suae omnes et singuli archiepiscopi,
+<pb ed="PL" n="1339C"/>
+abbates, priores et alii majores clerici, qui tenent
+per comitatum vel baroniam ratione hujusmodi tenurae,
+et nulli minores, nisi eorum praesentia et eventus
+aliunde quam pro tenuris suis requiratur, ut sint
+de consilio regis, vel eorum praesentia necessaria
+vel utilis reputetur ad parliamentum: et illis tenetur
+rex ministrare sumptus et expensas suas de veniendo
+et morando ad parliamentum. Nec debent
+ejusmodi clerici minores summoneri ad parliamentum,
+sed rex talibus peritis mittere brevia sua rogando
+quod ad parliamentum suum interessent.</p>
+<p>Item rex facere solebat summonitiones suas archiepiscopis,
+episcopis et aliis exemptis personis,
+ut abbatibus, prioribus, decanis et aliis ecclesiasticis
+personis, qui habent jurisdictiones per hujusmodi
+<pb ed="PL" n="1339D"/>
+exemptiones et privilegia separatim, quod ipsi pro
+quolibet decanatu et archidiaconatu Angliae per ipsos
+decanatus et archidiaconatus eligi facerent duos
+peritos et idoneos procuratores de proprio archidiaconatu,
+ad veniendum et interessendum ad parliamentum,
+ad illud subeundum, allegandum, et faciendum
+idem quod facerent omnes et singulae personae
+<pb ed="PL" n="1340B"/>
+ipsorum decanatuum et archidiaconatum, si
+ibidem personaliter interessent.</p>
+<p>Et quod hujusmodi procuratores veniant cum
+warantis suis, duplicatis sigillis superiorum suorum
+signatis, quod ipsi ad hujusmodi procurationem
+clerici missi sunt; quarum litterarum una liberabitur
+clericis de parliamento ad irrotulandum, et alia
+residebit penes ipsos procuratores? et sic sub istis
+duobus generibus summoneri debet totus clerus ad
+parliamentum.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>CAP. II. <hi>De laicis.</hi> </head>
+<p>Item summoneri et venire debent omnes et singuli
+comites et barones, et eorum pares, scilicet illi qui
+habent terras et reditus ad valentiam comitatus
+vel baroniae integrae, videlicet viginti feoda unius
+<pb ed="PL" n="1340C"/>
+militis, quolibet feodo computato ad viginti libratas,
+quae faciunt quadringentas libratas in toto vel ad
+valentiam unius baroniae integrae, scilicet XIII feoda,
+et tertiam partem unius feodi militis, quolibet feodo
+computato ad viginti libratas, quae faciunt CCCC marcas:
+et nulli minores laici summoneri nec venire
+debent ad parliamentum ratione tenurae suae, nisi
+eorum praesentia aliis de causis fuerit utilis vel necessaria
+ad parliamentum, et tunc de illis fieri debet,
+sicut dictum est de minoribus clericis, qui
+ratione tenurae suae ad parliamentum venire minime
+tenentur.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>CAP. III. <hi>De baronibus portuum.</hi> </head>
+<p>Item rex tenetur mittere brevia sua custodi quinque
+<pb ed="PL" n="1340D"/>
+portuum, quod ipse eligere faciat, et de quolibet
+portu per ipsum portum duos idoneos et peritos
+barones ad veniendum et interessendum ad parliamentum
+suum, ad respondendum, subeundum, allegandum
+[ <hi>f.</hi> allocandum] et faciendum idem quod
+baroniae suae, ac si ipsi de baronibus illis omnes et
+singuli personaliter interessent ibidem, et quod
+barones hujusmodi veniant cum warantis suis duplicatis
+<pb ed="PL" n="1341A"/>
+sigillis communibus portuum suorum signatis,
+quod ipsi rite ad hoc electi et attornati sunt et missi
+pro baroniis illis: quarum una liberabitur clericis
+de parliamento, et alia residebit penes ipsos barones;
+et cum hujusmodi barones portuum licentia
+obtenta de parliamento recessum fecerant, tunc
+solebant habere breve de magno sigillo custodis quinque
+portuum, quod ipse rationabiles sumptus et
+expensas suas hujusmodi baronibus habere faceret
+de communitate portus illius, a primo die quo versus
+parliamentum venerint usque ad diem quo ad
+propria redierunt.</p>
+<p>Facta etiam expressa mentione in brevi illo de
+mora quam fecerint ad parliamentum, de die quo
+venerint, et licentiati fuerint redeundi; et solebat
+<pb ed="PL" n="1341B"/>
+fieri aliquando in brevi, quantum hujusmodi
+barones capere debent de communitatibus illis per
+diem, scilicet aliqui plus, aliqui minus secundum
+personarum habilitates, honestates, et respectus,
+nec solebat poni per duos barones per diem ultra
+viginti solidos, habito respectu ad illorum moras,
+labores et expensas: nec solent hujusmodi expensae
+in certo reponi per curiam pro quibuscumque personis
+sic electis et missis pro communitatibus, nisi
+personae ipsae fuerint honestae et bene se habentes in
+parliamento.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>CAP. IV. <hi>De militibus.</hi> </head>
+<p>Item rex solebat mittere brevia sua omnibus vicecomitibus
+Angliae, quod eligi facerent quilibet de
+suo comitatu per ipsum comitatum duos milites idoneos,
+<pb ed="PL" n="1341C"/>
+et honestos et peritos, ad veniendum ad parliamentum
+suum eodem modo quo dictum est de
+baronibus portuum, et de warantis suis eodem
+modo, sed pro expensis duorum militum de uno
+comitatu non solet poni ultra unam marcam per
+diem.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>CAP. V. <hi>De civibus.</hi> </head>
+<p>Eodem modo solebat mandari majori et vicecomitibus
+Londoniarum, et majori et baillivis vel majori
+et civibus Eborum [ <hi>id est</hi> Eboraci], et aliarum civitatum,
+quod ipsi pro comitatu civitatis suae eligerent
+duos idoneos, honestos et peritos cives ad veniendum
+et interessendum ad parliamentum, eodem modo
+quo dictum est de baronibus quinque portuum, et
+militibus comitatuum, et solebant cives esse pares
+<pb ed="PL" n="1341D"/>
+et aequales cum militibus comitatus in expensis,
+veniendo, morando et redeundo.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>CAP. VI. <hi>De burgensibus.</hi> </head>
+<p>Item eo modo solebat, et debet mandari ballivis
+et probis hominibus burgorum, quod ipsi ex se et
+pro se eligant duos idoneos, honestos et peritos
+burgenses ad veniendum et interessendum ad parliamentum
+eodem modo quo dictum est de civibus, sed
+duo burgenses non solebant percipere pro expensis
+suis per unum diem ultra decem solidos, et aliquando
+ultra dimidiam marcam, et solebat taxari per
+curiam secundum magnitudinem et potestatem
+burgi, et secundum honestatem personarum missarum.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>CAP. VII. <hi>De principalibus clericis parliamenti.</hi> </head>
+
+<pb ed="PL" n="1342A"/>
+<p>Item duo clerici principales parliamenti sedebant
+in medio justitiariorum irrotulantes omnia placita et
+<choice><sic>nogotia</sic><corr>negotia</corr></choice> parliamenti, et sciendum quod illi duo clerici
+non sunt subjecti quibuscunque justitiariis, nec est
+aliquis justitiarius Angliae in parliamento, nec habent
+per se recorda in parliamento, nisi quatenus
+assignata vel data fuit eis nova potestas in parliamento
+per regem et pares parliamenti, ut quando
+assignati sunt cum aliis sectatoribus parliamenti ad
+audiendum et terminandum diversas petitiones et
+querelas in parliamento correctas [ <hi>f.,</hi> porrectas], et
+sunt illi duo clerici immediate subjecti regi et parliamento
+suo in communi, nisi forte unus justitiarius
+vel duo assignentur eis ad examinanda et emendanda
+<pb ed="PL" n="1342B"/>
+eorum irrotulata: et cum pares parliamenti assignati
+sunt ad audiendum et examinandum aliquas petitiones
+specialiter per se, tunc cum ipsi fuerint unanimes
+et concordes in judiciis suis reddendis super
+ejusmodi petitionibus, tunc recitabunt, et processu
+super eisdem habito, et reddant judicia in pleno
+parliamento, ita quod illi duo clerici principaliter
+irrotulent omnia placita, et omnia judicia in principali
+rotulo parliamenti, et eosdem rotulos liberent
+ad thesaurarium regis antequam parliamentum licentietur.
+Ita quod omni modo sint illi rotuli in thesaurario
+ante recessum parliamenti, salvo tandem
+eisdem clericis inde transcripto sive contrarotulo si
+id habere velint.</p>
+<p>Isti duo clerici nisi sint in alio officio cum rege, et
+<pb ed="PL" n="1342C"/>
+feoda capiant de eo, ita quod inde honeste vivere
+poterint, de rege capiant per diem unam marcam
+cum expensis suis per aequales portiones, nisi sint
+ad mensam domini regis, tunc capiant praeter mensam
+suam per diem, dimidiam marcam per aequales
+portiones per totum parliamentum.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>CAP. VIII. <hi>De quinque clericis.</hi> </head>
+<p>Item rex assignabit quinque clericos peritos et
+approbatos, quorum primus ministrabit et serviet
+episcopis, secundus procuratoribus cleri, tertius
+comitibus et baronibus, quartus militibus comitatuum,
+quintus civibus et burgensibus; et quilibet
+eorum nisi sit cum rege, et capiat de eo talia feoda
+et vadia quod inde honeste possit vivere, capiet de
+<pb ed="PL" n="1342D"/>
+rege per diem duos solidos, nisi sint ad mensam
+domini regis, tunc capiant per diem duodecim denarios.
+Qui clerici scribent eorum dubitationes, et
+responsiones quas faciunt regi et parliamento; et
+intererunt ad sua consilia ubicunque eos habere
+voluerint; et cum ipsi vacaverint uvabunt clericos
+principales ad irrotulandum.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>CAP. IX. <hi>De casibus et Judiciis parliamenti.</hi> </head>
+<p>Cum briga, dubitatio, vel casus difficilis sive pacis
+vel guerrae emergat in regno, vel extra, referatur et
+recitetur casus ille in scriptis, in pleno parliamento:
+et tractetur et disputetur ibidem inter pares parliamenti,
+et, si necessarium sit, injungatur per regem
+seu ex parte regis, si non rex intersit, cuilibet graduum
+parium quod quilibet gradus per se, et liberetur
+<pb ed="PL" n="1343A"/>
+casus ille clerico suo in scripto, et in certo loco
+recitare faciant coram eis casum illum, ita quod
+ipsi ordinent et considerent coram se qualiter melius
+et justius procedi poterit in causa illa sicut ipsi.
+Pro persona regis, et eorum propriis personis, ac
+etiam pro personis eorum quorum personas ipsi
+repraesentant; et velint coram Deo respondere, et
+suas responsiones et avisamenta reportent in scriptis;
+ut omnibus eorum responsionibus et avisamentis,
+consiliis et avisamentis hinc inde auditis, secundum
+melius et sanius consilium procedatur: et ubi
+saltem major pars parliamenti concordat, ut si per
+discordiam inter eos et regem et aliquos magnates,
+vel forte inter ipsos magnates, pax regni infirmetur,
+vel populos, vel patriam, ita quod videtur regi et
+<pb ed="PL" n="1343B"/>
+ejus consilio quod expediens sit, quod negotium illud
+tractetur et emendetur per considerationem omnium
+parium regni sui, vel si per guerram rex et regnum
+tribulentur, vel si casus difficilis coram cancellario
+Angliae emergat, seu difficile coram justitiario fuerit
+reddendum, et hujusmodi.</p>
+<p>Et si forte in hujusmodi deliberationibus omnes
+vel saltem major pars concordare non valeant, tunc
+comes senescallus, comes constabularius, et comes
+marescallus, vel duo eorum eligent viginti quinque
+personas de omnibus paribus regni, scilicet duos
+episcopos, tres procuratores pro toto clero, duos
+comites, et tres barones, quinque milites comitatuum,
+quinque cives et burgenses, qui faciunt viginti
+<pb ed="PL" n="1343C"/>
+quinque, et illi viginti quinque possunt eligere
+ex se ipsis duodecim, et condesecendere in eis, et
+ipsi duodecim sex, et condescendere in eis, et ipsi
+sex adhuc tres et condescendere in eis, et illi tres
+in paucioribus condescendere non possunt, nisi obtenta
+licentia a domino rege; et si rex consentiat
+in tres possunt, in duos, et de illis duobus alter potest
+in alium descendere [ <hi>f.</hi> condescendere], et ita
+demum stabit sua ordinatio supra totum parliamentum,
+et ita condescendendo a viginti quinque personis
+usque ad unam personam solam, nisi numerus
+major concordare valeat et ordinare; tandem sola
+persona, ut est dictum, pro omnibus ordinabit, quae
+cum se ipsa discordare non potest, salvo domino
+rege, et ejus consilio, quod ipsi hujusmodi ordinationes
+<pb ed="PL" n="1343D"/>
+postquam scriptae fuerint, et examinare, et
+emendare valeant, si hoc facere sciant, et velint; ita
+quod hoc ibidem tunc in pleno parliamento, et de
+consensu parliamenti et non retro parliamentum
+fiat.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>CAP. X. <hi>De negotiis parliamenti.</hi> </head>
+<p>Negotia pro quibus parliamentum est, debent deliberari
+secundum Kalendar parliamenti, et secundum
+ordinem petitionum liberatarum et affilitarum
+[ <hi>gal. enfilées</hi> ], nullo habito respectu ad quorumcunque
+personas, sed qui prius proposuit, prius
+agat.</p>
+<p>In Kalendari parliamenti rememorari debent omnia
+negotia parliamenti sub isto ordine: 1. de
+guerra, si guerra sit, et de aliis negotiis personas
+<pb ed="PL" n="1344A"/>
+regis et reginae et suorum liberorum tangentibus;
+2. de negotiis communibus regni et de legibus statuendis
+contra defectus legum originalium, judicialium,
+et exsecutoriarum; post judicia reddita, quae
+sunt maxime communia negotia; tertio debent rememorari
+negotia singularia, et hoc secundum ordinem
+petitionum filatarum ut praedictum est.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>CAP. XI. <hi>De diebus et horis ad parliamentum.</hi> </head>
+<p>Parliamentum non debet teneri diebus Dominicis;
+sed aliis cunctis diebus, illo die semper excepto, et
+aliis tribus, scilicet, Omnium Sanctorum, et Animarum,
+et Nativitatis sancti Joannis Baptistae, potest
+teneri: et debet singulis diebus inchoari hora media
+prima, qua hora rex tenetur parliamento interesse,
+<pb ed="PL" n="1344B"/>
+et omnes pares parliamenti debent teneri occulto
+loco. In diebus festivis parliamentum debet inchoari
+hora prima propter divinum servitium.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>CAP. XII. <hi>De gradibus parium.</hi> </head>
+<p>Rex est caput, principium et finis parliamenti, et
+ita non habet parem in suo gradu, et ita ex rege
+solo est primus gradus; secundus gradus est ex archiepiscopis,
+episcopis, abbatibus, prioribus per
+baroniam tenentibus; tertius gradus est de procuratoribus
+cleri; quartus de comitibus, baronibus et
+alii magnatibus et proceribus tenentibus ad valentiam
+comitatus et baroniae, sicut praedictum est
+in titulo de laicis; quintus est de militibus com.
+[comitibus]; sextus de civibus et burgensibus. Et ita
+<pb ed="PL" n="1344C"/>
+est parliamentum ex sex gradibus. Sed sciendum
+est quod licet aliquis dictorum graduum post regem
+absentet, dum tamen omnes praemoniti fuerint per
+rationabilem summonitionem parliamenti, nihilominus
+censetur esse plenum.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>CAP. XIII. <hi>De modo parliamenti.</hi> </head>
+<p>Ostensa primo forma qualiter cuilibet et a quanto
+tempore summonitio parliamenti fieri debet, et qui
+venire debent per summonitionem, et qui non; secundo
+dicendum est qui sunt qui ratione officiorum
+suorum venire debent et interesse tenentur per totum
+parliamentum sine summonitione. Unde advertendum
+est quod duo clerici principales parliamenti,
+clerici per regem et ejus consilium, et alii clerici
+<pb ed="PL" n="1344D"/>
+secundarii, de quibus et quorum officiis dicetur specialius
+post; et principalis clamator Angliae cum
+subclamatoribus suis, et principalis ostiarius Angliae;
+quae duo officia, scilicet officium clamatoriae
+et ostiariae, solebant ad unum et idem pertinere.
+Isti officiarii tenentur interesse primo die. Cancellarius
+Angliae, thesaurarius, camerarius, et barones
+de Scaccario, justitiarii, omnes clerici et milites
+regis, una cum servientibus ad placita regis, qui
+sunt de consilio regis tenentur interesse secundo die,
+nisi rationabiles excusationes habeant, ita quod interesse
+non possent; et tunc mittere debent bonas
+excusationes.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>CAP. XIV. <hi>De inchoatione parliamenti.</hi> </head>
+<p>Dominus rex sedebit in medio majoris banci, et
+<pb ed="PL" n="1345A"/>
+tenetur interesse primo sexto die parliamenti, et
+solebant cancellarius, thesaurarius et barones de
+Scaccario justitiarii recordare defalta [ <hi>Gal., défauts</hi> ],
+facta in parliamento sub ordine qui sequitur. Primo
+die vocabuntur burgenses et cives totius Angliae;
+quo die si non veniant, amerciabitur [ <hi>id est</hi> multabitur]
+burgensis ad centum marcas, et civitas ad
+centum libras. Secundo die vocabuntur milites comitatuum
+totius Angliae; quo die si non veniant,
+amerciabitur comitatus unde sunt ad centum libras.
+Tertio die parliamenti vocabuntur barones quinque
+portuum; et postea barones, et postea comites;
+unde si barones quinque portuum non veniant,
+amerciabitur baronia illa ad centum marcas, et comes
+ad centum libras; eodem modo fiet de illis qui
+<pb ed="PL" n="1345B"/>
+sunt pares comitibus et baronibus scilicet qui habent
+terras et reditus ad valorem unius comitatus,
+vel unius baroniae, ut praedictum est in tit. de summonitione.
+Quarto die vocabuntur procuratores
+cleri, quo die si non veniant, amerciabuntur episcopi
+sui pro quolibet archidiaconatu qui defaltum
+fecerit ad centum marcas. Quinto die vocabuntur
+decani, priores, abbates, episcopi, demum archiepiscopi;
+qui si non veniant, amerciabitur quilibet
+archiepiscopus ad centum libras, episcopus tenens
+integram baroniam ad centum marcas, et eodem
+modo de abbatibus, prioribus, etc. Primo die debet
+fieri proclamatio, primo in aula, sive monasterio,
+seu aliquo loco publico ubi parliamentum tenetur,
+et postmodum publice in civitate vel villa illa,
+<pb ed="PL" n="1345C"/>
+quod omnes illi qui petitiones et querelas liberare
+velint ad parliamentum, quod illis deliberentur a
+primo die parliamenti in quinque dies proxime sequentes.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>CAP. XV. <hi>De praedicatione ad parliamentum.</hi> </head>
+<p>Unus archiepiscopus, vel magnus clericus, discretus
+et facundus clericus per archiepiscopum in
+cujus provincia parliamentum tenetur, praedicare
+debet uno istorum primorum quinque dierum parliamenti
+in pleno parliamento, et in praesentia regis;
+et hoc quando parliamentum pro majori parte
+fuerit adjunctum et congregatum, et in servitio suo
+consequenter subjungere toti parliamento, quod
+ipsi cum eo humiliter Deo supplicent et ipsum adorent
+<pb ed="PL" n="1345D"/>
+pro pace et tranquillitate regis et regni, prout
+dicetur specialius in sequenti titulo de pronuntiatione
+ad parliamentum.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>CAP. XVI. <hi>De pronuntiatione in parliamento.</hi> </head>
+<p>Post praedicationem debet cancellarius Angliae,
+vel capitalis justitiarius Angliae, ille scilicet qui tenet
+placita coram rege, vel alius idoneus, honestus
+et facundus justitiarius, vel clericus per ipsum cancellarium
+et capitalem justitiarium electus, pronuntiare
+causas parliamenti; primo in genere, et postea
+in specie stando. Et inde sciendum est quod omnes
+de parliamento, (quicunque fuerit dum loquitur)
+stabunt, rege excepto, ita quod omnes de parliamento
+audire valeant eum qui loquitur, et si obscure
+<pb ed="PL" n="1346A"/>
+dicat, vel ita basse loquitur, dicat iterato, et loquatur
+altius, vel loquatur alius pro eo.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>CAP. XVII. <hi>Loquela regis post pronuntiationem.</hi> </head>
+<p>Rex post pronuntiationem pro [ <hi>f.</hi> in] parliamento
+rogare debet clericos et laicos nominando omnes
+eorum gradus, scilicet archiepiscopos, episcopos,
+abbates, priores, archidiaconos, procuratores, et
+alios de clero, comites, barones, cives, burgenses,
+et alios laicos ut ipsi diligenter, studiose et concorditer
+laborent ad pertractandum et deliberandum
+negotia parliamenti, prout majus et principalius
+hoc ad Dei voluntatem primo, et postea ad ejus
+et eorum honores et commoda fore intelligent et
+sentient.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>CAP. XVIII. <hi>De absentia regis in parliamento.</hi> </head>
+<p>
+            <pb ed="PL" n="1346B"/>Rex tenetur omnimodo personaliter interesse
+parliamento, nisi per corporalem aegritudinem detineatur,
+et tunc potest tenere cameram suam, ita
+quod non jaceat extra manerium vel saltem villam
+ubi parliamentum tenetur, et tunc debet mittere pro
+XII personis de majoribus et melioribus qui summoniti
+sunt ad parliamentum, scilicet duobus episcopis,
+duobus comitibus, duobus baronibus, duobus militibus
+comitatuum, duobus civibus, et duobus burgensibus
+ad videndum personam suam ad testificandum statum
+suum, et in eorum praesentia committere debet
+archiepiscopo loci, senescallo et capitali justitiario
+suo, quod ipsi conjunctim et divisim inchoent et
+continuent parliamentum nomine suo facta in commissione
+<pb ed="PL" n="1346C"/>
+illa expressa mentione adhuc de causa
+absentiae suae, quae sufficere debet, et monere caeteros
+nobiles et magnates de parliamento, una cum
+negotio et testimonio dictorum duodecim parium
+suorum. Causa est quod solebat clamor et murmur
+esse in parliamento pro absentia regis, quia res
+damnosa et periculosa est toti communitati parliamenti,
+et etiam regni, cum rex a parliamento absens
+fuerit; nec se absentare debet, nec potest duntaxat
+nisi in casu supradicto.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>CAP. XIX. <hi>De loco et sessionibus in parliamento.</hi> </head>
+<p>Primo, ut praedictum est, rex sedebit in medio
+loco majoris banci; ex parte ejus dextra sedebit
+archiepiscopus Cantuariensis, et ex parte ejus sinistra
+archiepiscopus Eborum, et post illos statim
+<pb ed="PL" n="1346D"/>
+episcopi, priores linealiter semper tali modo inter
+praedictos gradus et eorum loca, quod nullus sedeat
+nisi inter suos pares; et ad hoc tenetur senescallus
+Angliae prospicere, nisi rex alium assignaverit. Ad
+pedem ejus dextrum sedebunt cancellarius Angliae,
+et capitalis justitiarius Angliae, et socii sui, et eorum
+clerici qui sunt de parliamento, et ad pedem
+ejus sinistrum thesaurarius, camerarius, et barones
+de Scaccario, justitiarii de banco, et eorum clerici,
+si qui sunt de parliamento.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>CAP. XX. <hi>De ostiario parliamenti.</hi> </head>
+<p>Ostiarius principalis parliamenti stabit infra
+magnum ostium monasterii, aulae vel alterius loci
+ubi parliamentum tenetur, et custodiet ostium,
+<pb ed="PL" n="1347A"/>
+ita quod nullus intret parliamentum nisi qui . . ..
+. . debet ad parliamentum, vel vocatus fuerit
+propter negotium quod prosequitur in parliamento;
+et oportet quod ostiarius ille habeat cognitionem
+personarum quae ingredi debent, si necesse sit habere
+plures.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>CAP. XXI. <hi>De clamatore.</hi> </head>
+<p>Clamator parliamenti stabit extra ostium parliamenti,
+et ostiarius denuntiabit sibi clamationes
+suas. Rex solebat mittere servientes suos ad arma,
+ad standum per magnum spatium extra ostium parliamenti
+ad custodiendum ostium, ita quod nulli
+impressiones nec tumultus facerent circa ostium
+per quod parliamentum ingreditur, sub poena captionis
+corporum suorum; quia de jure ostium parliamenti
+<pb ed="PL" n="1347B"/>
+non debet claudi, sed per ostiarium, et
+servientes regis ad arma custodiri.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>CAP. XXII. <hi>De stationibus loquentium.</hi> </head>
+<p>Omnes pares parliamenti sedebunt, et nullus stabit
+( <hi>hic deest aliquid</hi> ). . . sed quando loquitur et
+loquetur, ita quod quilibet de parliamento eum
+audire valeat. Nullus intrabit parliamentum, nec
+exiet de parliamento, nisi per unum ostium, et
+quandocunque loquitur rem aliquam quae deliberari
+debet per parliamentum, stabunt omnes loquentes:
+causa est, ut audiatur a paribus, quia omnes pares
+sunt judices et justitiarii.</p>
+        </div>
+<div type="textpart" n="23">
+          <head>CAP. XXIII. <hi>De auxilio regis.</hi> </head>
+<p>Rex non solebat petere auxilium de regno suo
+nisi pro guerra instante, vel ad filios suos milites
+<pb ed="PL" n="1347C"/>
+faciendos vel filias suas maritandas, et tunc debent
+hujusmodi auxilia peti in pleno parliamento, et in
+scriptis cuilibet gradui parium parliamenti liberari,
+et in scriptis responderi. Et sciendum quod si
+hujusmodi auxilia concedenda sunt, oportet ut
+omnes pares parliamenti consentiant. Et intelligendum
+est quod duo milites qui veniunt ad parliamentum
+pro comitatu, majorem vocem habent in
+parliamento in concedendo et contradicendo quam
+major comes Angliae; et eodem modo procuratores
+cleri unius episcopatus majorem vocem habent in
+parliamento, si omnes sint concordes, quam episcopus
+ipse et hoc in omnibus quae per parliamentum
+concedi, negari vel fieri debent. Et hoc patet,
+<pb ed="PL" n="1347D"/>
+quod rex potest tenere parliamentum cum communitate
+regni sui absque episcopis, comitibus et baronibus,
+dummodo tamen summoniti sint ad parliamentum,
+licet nullus episcopus, comes vel baro
+ad summonitiones suas veniat; quia olim nec fuerat
+episcopus, nec comes, nec baro, et adhuc tunc
+reges tenuerunt parliamenta sua, sed aliter est e
+contra, licet communitates, cleri et laici summoniti
+essent ad parliamentum, sicut de jure debent,
+et propter aliquas causas venire nollent, ut si praetenderent
+<pb ed="PL" n="1348A"/>
+quod dictus rex non regeret eos sicut
+deberet, et assignarent specialiter in quibus eos
+non rexerat, tunc parliamentum non esset omnino,
+licet archiepiscopi, episcopi, comites et barones et
+omnes eorum pares cum rege interessent. Et ideo
+oportet omnia quae affirmari vel infirmari, concedi
+vel negari, vel fieri debent per parliamentum, per
+communitatem parliamenti concedi, quae est ex
+tribus gradibus sive generibus parliamenti, scilicet
+ex procuratoribus cleri, militibus comitatuum, civibus
+et burgensibus, qui repraesentant totam communitatem
+Angliae, et non le magnatibus; quia
+quilibet eorum est pro sua propria persona ad parliamentum,
+et pro nulla alia.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>CAP. XXIV. <hi>De partitione parliamenti.</hi> </head>
+<p>
+            <pb ed="PL" n="1348B"/>Parliamentum dispartiri non debet, dummodo aliqua
+petitio pendeat indiscussa, vel ad minus antequam
+non sit determinata responsio, et si rex contrarium
+permittat, perjurus est. Nullus solus de
+paribus parliamenti recedere potest, nec debet de
+parliamento recedere, nisi obtenta inde licentia de
+rege et omnibus suis paribus, et hoc in pleno parliamento,
+et quod de hujusmodi licentia fiat rememoratio
+in rotulo parliamenti. Etsi aliquis de paribus
+durante parliamento infirmaverit, ita quod ad
+parliamentum venire non valeat, tunc per triduum
+mittit excusatores ad parliamentum; qua die si non
+venerit, mittuntur ei duo de paribus suis ad videndam
+et testificandam hujusmodi infirmitatem; et si
+<pb ed="PL" n="1348C"/>
+sit suspicio, jurent illi duo pares quod veritatem
+inde dicent; et si comperiatur quod finxerat se,
+amerciabitur tanquam pro defalta, et si non finxerat
+se, attornet aliquem sufficientem coram eis ad interessendum
+ad parliamentum pro se, nec sanus excusari
+potest, si sit sanae memoriae.</p>
+<p>Departitio parliamenti ita usitari debet: punctus
+peti debet et publice proclamari in parliamento, et
+infra palatium parliamenti; si sit aliquis qui petitionem
+liberaverit ad parliamentum, cui nondum sit
+responsum; quod si nullus reclamet, supponendum
+est quod cuilibet medetur, vel saltem quatenus potest
+de jure respondetur, et tunc primo, videlicet
+cum nullus qui petitionem suam ea vice exhibuerit,
+reclamet, parliamentum vestrum licentiabimus.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>CAP. XXV. <hi>De transcriptis recordorum in parliamento.</hi> </head>
+
+<pb ed="PL" n="1348D"/>
+<p>Clerici parliamenti non negabunt cuiquam transcriptum
+processus sui, sed liberabunt illud cuilibet
+qui illud petierit; et capient semper pro decem lineis
+unum denarium, nisi forte facta fide de impotentia,
+in quo casu nihil capient. Rotuli de parliamento
+continebunt in latitudine decem pollices. Parliamentum
+tenebitur in quo loco regni regi placuerit.
+</p>
+</div>
+      </div>
+</div></body></text></TEI>

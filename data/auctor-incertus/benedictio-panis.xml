@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Benedictio panis</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">85</biblScope>
+        <biblScope unit="column" from="1035D" to="1036D"/>
+        <idno type="mlat-text">8226</idno>
+        <idno type="mlat-source">AucInc.BenPan</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/3220/8226"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Benedictio panis</head>
+<p>
+          <pb ed="PL" n="1035D"/>V\. Adjutorium nostrum in nomine Domini. R\.
+Qui fecit celum et terram. V\. Sit nomen Domini
+benedictum. R\. Ex hoc nunc et usque in seculum.
+V\. Domine exaudi orationem meam. R\. Et clamor
+meus ad te veniat.</p>
+<p> <hi>Dicat Presbyter.</hi> Dominus sit semper vobiscum.
+R\. Et cum spiritu tuo.</p>
+<p>Oremus. <hi>Oratio.</hi> </p>
+<p>Benedic Domine creaturam istam panis: sicut benedixisti
+quinque panes in deserto: ut omnes qui ex
+eo gustaverint: tam corporis quam anime recipiant
+<pb ed="PL" n="1036D"/>
+sanitatem. Per Dominum nostrum Jesum Christum
+Filium tuum. Qui tecum vivit et regnat in unitate
+Spiritus Sancti Deus. Per omnia semper secula seculorum.
+R\. Amen.</p>
+<p> <hi>Dicat Presbyter.</hi> Dominus sit semper vobiscum.
+ <hi>Respondeat Chorus.</hi> 
+ Et cum spiritu tuo.</p>
+<p>
+          <emph> <hi>Benedictio.</hi> </emph>
+        </p>
+<p>Benedictio Dei Patris omnipotentis + et Filii +
+et Spiritus Sancti + descendat et maneat super hanc
+creaturam panis. R\. Amen.</p>
+<p> <hi>Et statim aspergat aquam benedictam.</hi> 
+
+</p>
+      </div>
+</div></body></text></TEI>

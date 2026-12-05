@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Praeceptio quarta</title>
+      <author><persName>Theodoricus imperator</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Theodoricus imperator</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">72</biblScope>
+        <biblScope unit="column" from="1117B" to="1118B"/>
+        <idno type="mlat-text">7989</idno>
+        <idno type="mlat-source">TheImp.PraQua</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1238/2989/7989"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Praeceptio quarta</head>
+<p>
+          <pb ed="PL" n="1117B"/>Domitori orbis, praesuli et reparatori libertatis,
+senatui urbis Romae, Flavius Theodoricus Rex.</p>
+<p>Pervenit ad nos, patres conscripti, de ecclesiae
+missa utilitate suggestio, et nostrae mansuetudinis
+grata sacri coetus vestri ordinatio corda pulsavit. Et
+licet post venerabilem synodum ad hujusmodi decreta
+vestri sufficiat ordinatio sola judicii, tamen pro
+vestra hujusmodi praesentibus oraculis dedimus consolatione
+responsum; ut nulli fas sit Ecclesiae cujuslibet
+antistiti sub qualibet alienatione de proprietate
+contractus usum fructum plane suum cui salva
+voluerint [ <hi>Al.,</hi> voverint] aequitate praestabunt. Neque
+<pb ed="PL" n="1118B"/>
+enim frustrari sola pontificis voluntate vel cleri peregrinis
+debita omnibus vel statui Ecclesiae res delata.
+Quid enim tam profanum, quam ut hac largientis
+parte violetur arbitrium? Dum quod ad ecclesiam
+quisque voluit pertinere, privatae [prave] sive vindicent
+per usufructuariae personae contractum. Ergo si
+quis scelestis ausibus interdicta praesumpserit, et
+ultra usumfructum retinere cupit, episcopo vel clero
+largiente, alienata res protinus cum fructibus a venerando
+praesule vindicetur. Et caetera. Data V Idus
+Martias Ravennae, Venantio v. c. consule <note>( <hi>anno
+Christ.</hi> 507)</note>.
+
+</p>
+      </div>
+</div></body></text></TEI>

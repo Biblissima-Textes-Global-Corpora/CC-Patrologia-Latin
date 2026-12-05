@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Libellus fidei</title>
+      <author><persName>Phoebadius Aginensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Phoebadius Aginensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1845">1845</date>
+        <biblScope unit="volume">20</biblScope>
+        <biblScope unit="column" from="49B" to="50C"/>
+        <idno type="mlat-text">7095</idno>
+        <idno type="mlat-source">PhoAgi.LibFid</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/991/539/7095"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Libellus fidei</head>
+<p>
+          <pb ed="PL" n="49B"/>Credimus unum Deum, Patrem omnipotentem,
+et unum unigenitum Filium ejus Deum et Dominum
+Salvatorem nostrum, et Spiritum sanctum Deum:
+non tres Deos Patrem et Filium et Spiritum sanctum,
+sed unum Deum esse confitemur. Non sic unum
+Deum, quasi solitarium, nec eumdem, qui ipse
+sibi Pater sit, ipse et Filius; sed Patrem verum,
+qui genuit Filium verum, ut est Deus de Deo, lumen
+de lumine, vita ex vita, perfectum de perfecto,
+totum a toto, plenum a pleno; non creatum, sed
+genitum; non ex nihilo, sed ex Patre, unius substantiae
+cum Patre: Spiritum vero sanctum Deum,
+non ingenitum, neque genitum; non creatum, nec
+factum; sed Patris et Filii, semper in Patre, et Filio 
+coaeternum. Veneramur tamen unum Deum: quia
+<pb ed="PL" n="49C"/>
+ex uno Patre totum quod Patris est, natus est Filius
+Deus; et in Patre totum quod inest, totum genuit
+Filium. Pater Filium generans non minuit, nec amisit
+plenitudinis suae deitatem: totum autem quod
+Deus Pater est, id esse et Filium ab eo natum, certissime
+tenentes. Cum Spiritu sancto unum Deum
+piissime confitemur JESUM CHRISTUM Dominum nostrum,
+Dei Filium, per quem omnia facta sunt, quae
+in coelis et quae in terra, visibilia et invisibilia:
+propter nostram salutem descendit de coelo; qui
+<pb ed="PL" n="50B"/>
+numquam desierit esse in coelo: natus de Spiritu
+sancto ex virgine Maria. Verbum caro factum non
+amisit quod fuerat, sed coepit esse quod non erat.
+ Non demutatum sed permanentem etiam hominem
+natum, non putative, sed vere; non aerium, sed corporeum;
+non phantasticum, sed carneum; ossa, sanguinem,
+sensum et animam habentem; ita verum
+Deum et verum hominem intelligimus: ita verum
+hominem verum Deum fuisse nullo modo ambigimus.
+Confitendum est hunc eumdem Dominum nostrum
+JESUM CHRISTUM adimplesse legem et prophetas,
+passum sub Pontio Pilato, crucifixum secundum
+Scripturas, mortuum et sepultum secundum Scripturas,
+tertia die a mortuis surrexisse, assumptum
+in coelos, sedere ad dexteram Patris; inde venturum
+<pb ed="PL" n="50C"/>
+judicare vivos et mortuos exspectamus. In hujus
+morte et sanguine mundatos remissionem peccatorum
+consecutos; resuscitandos nos ab eo in his
+corporibus et in eadem carne qua nunc sumus; sicut
+et ipse in eadem carne qua natus est et passus et
+mortuus, resurrexit: et animas cum hac carne vel
+corpora nostra ab eo, aut vitam aeternam, praemium
+boni meriti, aut sententiam pro peccatis aeterni supplicii
+recepturos.
+</p>
+</div>
+</div></body></text></TEI>

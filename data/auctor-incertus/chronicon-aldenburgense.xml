@@ -1,0 +1,829 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Chronicon Aldenburgense</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">174</biblScope>
+        <biblScope unit="column" from="1451" to="1470C"/>
+        <idno type="mlat-text">11037</idno>
+        <idno type="mlat-source">AucInc.ChrAld</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5998/11037"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>PRÉFACE.</head>
+<p>
+          <emph>SITUATION D' OUDENBURG, ATTILA L' ASSIEGE EN 453, S. URSMAR Y FONDE DES EGLISES.</emph>
+        </p>
+<p>
+          <pb ed="PL" n="1451"/> <hi>Oudenburg, aujourd' hui simple village de la Flandre occidentale, situé entre Bruges, Ostende et Nieuport,
+près de la jonction des canaux qui unissent ces trois villes, fut dans des temps reculés, une place forte qui passait
+pour la capitale de oe pays. La Chronique dont nous publions maintenant le texte inédit, nous apprend qu' elle
+fut assiégée par Attila, roi des Huns, dans l' invasion qui eut lieu, selon nos historiens les plus accrédités, vers
+l' an 453 de l' ère chrétienne. Ce désastre fit perdre à Oudenburg son ancienne splendeur, sans lui enlever sa prééminence
+sur les bourgs de la contrée, car vers la fin du septième siècle, S. Ursmar, qui parcourut toute la
+Flandre en apôtre, y fonda deux églises célebres. Vers le milieu du neuvième siècle, on voyait encore les ruines
+de ses anciennes fortifications, que Baudouin le Chauve, comte de Flandre, donna vers cette époque aux habitants
+de Bruges pour batir et fortifier leur ville. C' est aux pieux cénobites d' Oudenburg que nous devons ces
+souvenirs; eux seuls ont conservé l' histoire de ces temps obscurcis par les âges</hi> </p>
+<p>
+          <emph>S. ARNOULD, APOTRE DE LA FLANDRE, FONDE LE MONASTERE EN 1083.</emph>
+        </p>
+<p> <hi>S. Arnould, Flamand d' origine, élevé sur le siége épiscopal de Soissons par ses vertus et ses mérites,
+fut envoyé en Flandre par Grégoire VII, pour pacifier cette province, vers le milieu du</hi> XI<hi rend="superscript">e</hi> <hi>siècle; par
+ses travaux apostoliques, sa prudence et sa douceur, il ranima la foi et fit revivre la paix au sein des populations
+troublées par les dissensions civiles. Dès l' année 1056, il avait substitué aux églises bâties en bois
+par S. Ursmar, une église bâtie en pierre, dont les matériaux furent tirés des anciennes ruines de la ville;
+et il eut le bonheur de fonder en 1083</hi>, <hi>une abbaye de religieux de l' ordre de S. Benoît, qui fut chargée de
+desservir l' église et de maintenir dans la ville d' Oudenburg et dans les environs, l' esprit de foi et de ferveur,
+qu' il avait ranimé par son zèle. La première communauté fut formée de six religieux de l' abbaye d' Afflighem,
+en Brabant, et de quatre religieux de l' abbaye de Flurs, située en France. Malgré la vicissitude des temps,
+<pb ed="PL" n="1453"/>
+qui obligea quelquefois les religieux à fuir les murs de leur monastère, cette fondation subsista jusqu' à l' année
+1797; elle fut alors enveloppée dans la suppression générale des établissements religieux de la Belgique.</hi> </p>
+<p>
+          <emph>MONUMENTS HISTORIQUES DE CETTE MAISON.</emph>
+        </p>
+<p><note type="editorial" xml:lang="fr"> <hi>Le monastère d' Oudenburg possédait autrefois trois monuments historiques principaux, dont la connaissance
+est parvenue jusqu' à nous; d' abord la petite</hi> Chronique anonyme <hi>que nous publions ici, et qui fut écrite
+au</hi> XI<hi rend="superscript">e</hi> <hi>siècle; en second lieu, une</hi> Grande Chronique, <hi>rédigée en 1458, par les soins d' Anianus</hi> XXVI<hi rend="superscript">e</hi> <hi>abbé
+du monastère, et dont nous avons l' original en mains; en troisième lieu des</hi> Annales d' Oudenburg, <hi>écrites
+par George Cabiliauw religieux du couvent vers le milieu du</hi> XV<hi rend="superscript">e</hi> <hi>siècle.</hi> </note></p>
+<p>
+          <emph>ANNALES DE G. GABILIAUW.</emph>
+        </p>
+<p> <hi>Jusqu' ici, il nous a été impossible de découvrir les écrits de George Cabiliauw: peut-être ont-ils passé en Angleterre,
+avec tant d' autres monuments précieux; peut-être sont-ils ensevelis dans des archives encore inexplorées;
+peut-être ont-ils péri dans la tourmente révolutionnaire. Voici, au reste, les témoignages qui nous certitifient
+leur existence. Sanderus, dans sa</hi> Flandria illustrata, <hi>tome I, page 5, colon. 1641, après avoir allégué
+l' opinion de plusieurs auteurs, qui cherchent l' étymologie du mot</hi> Flandria, <hi>dans le nom du prince Flandbert,
+qui régna sur notre pays, ajoute aussitôt:</hi> In eadem plane sententia est GEORGIUS CABELLAVIUS, Annalium
+Aldenburgensium, quae in eodem coenobio mss. servantur, auctor, quam non insolidis rationibus probat. <hi>Le même auteur, dans sa description du Franc de Bruges, page 318, édit. citée, dit que le souvenir de George
+Cabiliauw était encore récent; voici ses paroles:</hi> 
+ Patrum memoria vixit, et Annales monasterio latino sermone
+contexuit.</p>
+<p> <hi>Valerius Andreas a connu ces Annales, et il parle de leur contenu et de leur auteur en ces termes:</hi> Georgius
+Cabilliau, monachus Aldenburgensis in Flandria, ordinis Sancti Benedicti, scripsit historiam urbis et abbatum
+Aldenburgensium, quae ibid. ms. legitur. Orditur autem a prima civitatis illius aedificatione, ac
+destructione ejusdem ab Atthila et Northmannis, deducitque usque ad annum CICICLXX.</p>
+<p> <hi>Nous avons découvert par hasard, dans une feuille volante qui servit autrefois de brouillon à la rédaction du
+catalogue des abbés d' Oudenburg, l' époque précise où vécut George Cabiliauw. Parmi les notes qui se rapportent
+à l' administration de Gaspar de Bovincourt,</hi> XXXVII<hi rend="superscript">m</hi>
+          <hi rend="superscript">e</hi> <hi>abbé, qui gouverna le monastère de l' année 1569 à
+l' année 1577, nous lisons:</hi> Ten dien tyde, waer alhier dese religieusen: Adrianus de Gruytere, prior; Aegidius
+Sauvin, GEORGIUS CABILIAUW, Adrianus David, Melchior Everaert, presbyteri; et Petrus Wilsoets,
+subdiaconus. <hi>Cette époque s' accorde parfaitement avec l' indication plus générale de Sanderus, qui écrivait
+avant l' année 1641, que George Cabiliauw,</hi> patrum memoria vixit.</p>
+<p><note type="editorial" xml:lang="fr"> <hi>Si le volume de ces Annales a été détruit, sa perte est bien à regretter, car puisé dans les archives du monastère,
+il contenait sans doute des faits et des détails historiques, dont maintenant le souvenir est perdu
+peut-être à jamais. Estimons-nous heureux néanmoins d' avoir dérobé au torrent rongeur des années, les deux
+chroniques qui ont échappé comme par miracle à une destruction presque inévitable.</hi> </note></p>
+<p>
+          <emph>SORT DES DEUX CHRONIQUES.</emph>
+        </p>
+<p> <hi>Un heureux hasard permit qu' au moment de la dispersion des religieux en 1797, on trouvât moyen d' emporter
+ces deux précieux volumes. Après la mort de ses confrères, le P. Bouten les reçut en partage; ce religieux,
+par un excès de zèle, s' engagea dans le schisme des Stévenistes et vécut hors de la communion de son
+évêque, passant de village en village pour soutenir ses adeptes, jusqu' à ce que la mort vint le frapper, dans une
+ferme des environs d' Ypres, où il avait déposé ses livres et ses papiers. Un ecclésiastique appelé sur les lieux
+voulut bien examiner le dépôt, après sa mort: les livres jugés mauvais furent détruits, les autres vendus. Le
+cultivateur héritier du P. Bouten, céda la grande chronique originale, de 210 folios en parchemin, avec plusieurs
+miniatures assez soignées, pour la somme de trois francs; mais comme la Vie de S. Arnould, qui est
+suivie de la chronique dont nous publions ici le texte, avait perdu la moitié de sa couverture séculaire, d' un
+demi-pouce d' épaisseur, et avait subi la dent des rats, elle ne trouva pas d' acheteurs. On la déposa à Ypres
+dans la maison d' un honnête chaudronnier, chez qui je pus l' acquérir pour une somme assez modique. J' appris
+depuis que des mss. de moindre format, en papier, avaient été détruits comme insignifiants; il m' a été impossible
+d' en découvrir les restes.</hi> </p>
+<p>
+          <emph>GRANDE CHRONIQUE COMPILÉE PAR ANIANUS</emph>
+        </p>
+<p><note type="editorial" xml:lang="fr"> <hi>La grande chronique rédigée, ou plutôt compilée par Anianus, est précédée d' une introduction chronologique
+et géographique, et suivie du catalogue des souverains pontifes, des principaux souverains de l' Europe, des
+évéques du pays, et des abbés du monastère: cette liste nous fournit une esquisse historique de la maison; elle
+n' est pas sans intérêt, après la perte des Annales de G. Cabiliauw, qui entrait sans doute dans des détails plus
+étendus.</hi> </note></p>
+<p><note type="editorial" xml:lang="fr"> <hi>Le célèbre Charles de Visch, religieux de l' abbaye des Dunes, a fort bien remarqué, à la page 145 de ses
+notes mss. conservées aujourd' hui dans les archives du séminaire de Bruges, qu' Anianus doit beaucoup à
+<pb ed="PL" n="1455"/>
+Brandon, religieux des Dunes, dont la chronique encore inédite, sera publiée, nous l' espérons, par la commission
+royale d' histoire.</hi> </note></p>
+<p><note type="editorial" xml:lang="fr"> <hi>On ne peut disconvenir qu' Anianus n' ait suivi presque pas à pas les traces de Brandon: cependant le parallèle
+que j' ai fait de quelques récits, me porte à croire que le compilateur d' Oudenburg avait sous les yeux
+plusieurs historiens, que Brandon a copiés servilement: car il ajoute quelquefois des détails que Brandon a
+supprimés. Nous parlerons plus amplement de cette Chronique, lorsque nous la mettrons sous presse, avec les
+autres monuments relatifs à l' abbaye d' Oudenburg, que nous rassemblerons ou par nos recherches personnelles,
+ou par les soins de nos amis. Nous observerons seulement ici, que Sanderus, page 318, édit. cit., et
+Valerius Andreas, page 59 des ouvrages cités plus haut, se trompent lorsqu' ils affirment que l' abbé Anianus
+rédigea une chronique universelle depuis l' origine du monde, jusqu' à l' année 1457; car cette chronique commence
+à la naissance du Sauveur et se termine à l' année 1400. L' inscription de la table des matières en tête
+de la chronique, porte en toutes lettres que le volume fut écrit l' année</hi> 1458.</note></p>
+<p><note type="editorial" xml:lang="fr"> <hi>La grande Chronique contient à peu près en entier la petite Chronique que nous publions ici, mais morcelée,
+et distribuée aux différentes époques qu' elle touche. Cette copie nous a été utile pour fixer quelques leçons
+douteuses.</hi> </note></p>
+<p><note type="editorial" xml:lang="fr">
+          <emph>DE LA PETITE CHRONIQUE. ELLE A ÉTÉ CONNUE DE NOS HISTORIENS.</emph>
+        </note></p>
+<p> <hi>La petite Chronique dont nous publions ici pour la première fois le texte, est sans contredit, un des monuments
+les plus curieux de notre histoire, et peut-être la pièce la plus ancienne rédigée en forme historique. Il
+parait indubitable, par son contenu, qu' elle a été écrite, l' année 1083, ou bien peu de temps après. L' auteur
+répète plusieurs fois, qu' il a été témoin des faits qu' il raconte; il vit encore debout l' ancienne église bâtie en
+bois par S. Ursmar; il vit bâtir la nouvelle église en pierre, commencée par S. Arnould, en 1056; il assista,
+en 1070, à la dédicace de la même église; en 1081, il redouta les effets d' une tempête effroyable, qui faillit
+renverser le clocher de l' église; il raconte la fondation du monastère, qui eut lieu en 1083, et c' est ici le fait
+le plus récent de la chronique: elle n' en contient aucun, qui soit postérieur à l' année 1083. On se persuadera
+facilement que l' auteur n' a guère pu différer au delà de cette année, d' écrire sa chronique, vu son grand âge,
+si l' on réfléchit qu' en 1056, environ 30 ans avant la fondation du monastère, il avait sans doute déjà atteint
+ou dépassé l' âge mûr, puisqu' il avait remarqué et conservé dans sa mémoire des détails minutieux, qu' un jeune
+homme ne remarque pas. J' ajouterai encore qu' au Nº VIII de sa chronique, il assure avoir reçu le témoignage
+des fidèles, qui vivaient sous le règne d' Arnould le Jeune; or, ce prince mourut l' année 989: il est donc évident,
+qu' en 1083, notre auteur avait atteint un grand âge, et qu' il n' a pu différer longtemps la rédaction de
+sa Chronique.</hi> </p>
+<p><note type="editorial" xml:lang="fr"> <hi>Ce monument n' est pas resté inconnu à nos principaux historiens. Olivier Vredius en parle dans sa</hi> Flandria
+Ethnica, <hi>page 491, édit. Brug. 1650, et dans sa</hi> Flandria Christiana, <hi>page 161; Meyer, dans ses</hi> Annales
+Flandriae, <hi>à l' année 453: L' Espinoy, dans ses</hi> Recherches des Antiquités et noblesse de Flandres, <hi>chap.</hi> 
+ V; <hi>D' Oudegherst, dans ses</hi> Annales, <hi>pages 3 et 13, édit. Lesbroussart, 1789. Cependant, si l' on
+excepte Vredius et Meyer, il est permis de croire que ces écrivains citaient notre chronique sans l' avoir lue, et
+sur l' autorité d' autrui, comme semble l' indiquer d' ailleurs la méprise de Sanderus et de Valerius Andreas,
+observée plus haut. Au reste, les courts extraits qu' ils en donnent sont insuffisants pour la faire
+connaître.</hi> </note></p>
+<p>
+          <emph>DU MS. DE LA PETITE CHRONIQUE.</emph>
+        </p>
+<p> <hi>Disons un mot du ms. sur lequel nous publions le texte de ce précieux monument. Notre Chronique ne forme
+pas un volume séparé; elle a été copiée sur quelques feuilles de parchemin libres, entre la vie de saint Arnould,
+fondateur du monastère d' Oudenburg, et l' ouvrage d' Hugo, prieur de Saint-Laurent, intitulé:</hi> De claustro
+animae. <hi>On peut consulter sur cet auteur, beaucoup lu au moyen âge,</hi> OUDIN, De scriptoribus ecclesiasticis, <hi>tome</hi> 
+ II, <hi>col. 1107, édit. Lips. 1722. La Vie de saint Arnould a été écrite par Lisiard, un de ses successeurs
+sur le siége de Soissons, en l' année 1114, et publiée avec de notables retranchements, par Surius, au 15 août.
+Ces deux ouvrages réunis forment un grand volume in-folio de la plus belle écriture, qui servait autrefois de
+lectionnaire pour l' office du saint fondateur. Entre ces deux ouvrages se trouve insérée notre chronique,</hi> <gap reason="lacuna"/><hi> <hi>très-petite écriture, qui semble appartenir aux premières années du</hi> 
+ XIV<hi rend="superscript">e</hi> <hi>siècle.</hi> </hi>
+        </p>
+<p>
+          <emph>DE L' AGE DE CE MS.</emph>
+        </p>
+<p> <hi>Il paraîtà peu près certain que la vie de S. Arnould et l' écrit d' Hugo, ont été copiés à Oudenburg, avant
+l' année 1278, par Jean De Biervliet,</hi> XIV<hi rend="superscript">m</hi>
+          <hi rend="superscript">e</hi> <hi>abbé du monastère, dont il est fait mention en ces termes dans
+le catalogue des abbés, que nous publions ci-après:</hi> Joannes De Biervliet, religiosus hujus monasterii, cujus
+scriptura adhuc viget, rexit annis XXIX, et obiit anno Domini 1307. <hi>Nous avons ici trois points importants:
+la patrie de cet abbé, sa célébrité acquise par sa belle écriture, enfin l' estime et l' usage que l' on faisait de
+<pb ed="PL" n="1457"/>
+ses manuscrits, indiqués dans le mot</hi> Viget. <hi>Or, ces trois caractères se retrouvent dans le ms. dont il est
+question. D' abord la patrie, car le copiste termine le volume par cette épigraphe:</hi> 
+<l>Qui me scripsit ita, monachus fuit, atque levita,</l>
+<l>De Biervliet natus; sit pro mercede beatus.</l>
+        </p>
+<p> <hi>Ensuite l' art d' écrire: car l' écriture est d' une beauté et d' une régularité remarquables; enfin l' usage fréquent
+qu' on faisait de ce ms. dans le monastère, attesté par les inscriptions, écrites à différents chapitres ou
+à la marge:</hi> Lectio prima, secunda, tertia. <hi>Je pourrais alléguer encore les dégradations et la couleur de certaines
+feuilles, qui résultent évidemment d' une manipulation fréquente.</hi> </p>
+<p><note type="editorial" xml:lang="fr"> <hi>Jean de Biervliet gouverna le monastère depuis l' année 1278, jusqu' à sa mort en 1307. Il est très vraisemblable
+que revêtu de cette dignité, et tout occupé des devoirs qu' elle impose, il n' eut plus guère le temps de vaquer
+à la transcription des livres, et qu' il écrivit par conséquent ce volume avant l' année 1278. L' épigraphe
+que j' ai citée vient à l' appui de cette assertion, car Jean De Biervliet n' était que lévite, j' entends diacre,
+lorsqu' il termina ce manuscrit. Ce volume fut donc un ouvrage de sa jeunesse. On peut affirmer sans témérité
+que la petite chronique fut ajoutée au volume après l' année 1278, et peut-être au commencement du quatorzième
+siècle, après la mort de Jean De Biervliet: car l' écriture cursive et resserrée de notre ms. a une
+analogie frappante avec le caractère des diplomes de Gui de Dampierre, que l' on trouve en grand nombre aux
+archives du séminaire de Bruges.</hi> </note></p>
+<p>
+          <emph>DE L' ÉDITION DE LA PETITE CHRONIQUE.</emph>
+        </p>
+<p> <hi>Pour conserver à notre chronique sa couleur de vétusté, nous suivrons l' orthographe du ms., excepté en ce
+qui concerne la ponctuation et les majuscules: car il est très-défectueux sous ce double rapport. Les notes et
+éclaircissements que nous y avons ajoutés ont pour but d' en faciliter la lecture ou de confirmer ses récits. Nous
+examinerons à part dans une dissertation qui sera ajoutée au volume, si les doutes de Vredius et de De Bast
+sur les dévastations d' Attila en Flandre, sont bien fondés; nous croyons pouvoir démontrer que le démenti
+donné par ces grands hommes à notre chronique, n' est pas basé sur des preuves solides.</hi> </p>
+<p>
+          <emph>VIE ABRÉGÉE DE S. ARNOULD. CATALOGUE DES ABBÉS.</emph>
+        </p>
+<p> <hi>Notre Chronique est suivie d' une chronique plus courte, qui contient un simple résumé de la vie de S. Arnould
+et de la fondation du monastère; nous l' avons trouvée dans la grande chronique, placée à la tête du
+catalogue des abbés, dont elle forme une espèce de préliminaire. Comme le catalogue des abbés renferme une
+histoire abrégée du monastère, depuis son établissement jusqu' à nos jours, nous n' avons pas hésité à l' insérer
+dans ce volume, afin que ces trois pièces réunies nous offrissent la suite des faits historiques qui concernent
+Oudenburg, depuis l' année 453 où elle fut dévastée par Attila, jusqu' à la mort du dernier abbé, en</hi> 1803.</p>
+<p>
+          <emph>DIPLOMES TROUVÉS PAR M. VAN DE PUTTE.</emph>
+        </p>
+<p><note type="editorial" xml:lang="fr"> <hi>M. Van De Putte, membre de la</hi> Société d' Émulation pour l' Histoire et les Antiquités de la Flandre
+occidentale, <hi>par ses recherches actives, a réuni un assez grand nombre de diplômes concernant l' ancienne
+abbaye d' Oudenburg, et il a eu la complaisance de m' en offrir une copie, mais comme ces pièces sont d' une
+certaine étendue, et ont plus d' homogénéité avec les extraits que nous donnerons de la grande chronique,
+nous les réserverons pour cette seconde publication. Afin de compléter l' histoire de cette célèbre abbaye, nous
+y ajouterons les pièces déjà publiées par Miraeus dans le 3<hi rend="superscript">e</hi> volume de ses</hi> Opera diplomatica.</note></p>
+<p>
+          <emph>RÉSUMÉ GÉNÉRAL DE LA CHRONIQUE.</emph>
+        </p>
+<p> <hi>L' ordre des temps n' est pas scrupuleusement gardé dans notre chronique; nous en donnerons ici un résumé
+général, qui pourra tenir lieu de table des matières.</hi> 
+<list>
+<item>1056</item>
+<item>1049</item>
+<item>1054</item>
+<item>1056</item>
+<item>453</item>
+<item>690</item>
+<item/>
+<item/>
+<item>989</item>
+<item/>
+<item>1056</item>
+          </list>
+
+<pb ed="PL" n="1459"/>
+<table>
+<row>
+              <cell> <hi>Nº I. Récapitulation des principales époques du monde, jusqu' à l' année.</hi> </cell>
+              <cell/>
+            </row>
+<row>
+              <cell> <hi>II. Conduite de S. Léon IX au concile de Rheims, en</hi> </cell>
+              <cell>1070</cell>
+            </row>
+<row>
+              <cell> <hi>III. Mort de S. Léon IX, qui eut lieu en.</hi> </cell>
+              <cell>1081</cell>
+            </row>
+<row>
+              <cell> <hi>IV. Souverains régnants en.</hi> </cell>
+              <cell>1083</cell>
+            </row>
+<row>
+              <cell> <hi>XIX. Splendeur de la ville d' Oudenburg, sa situation, sa destruction, ses malheurs depuis
+l' année</hi> </cell>
+              <cell>1087</cell>
+            </row>
+</table>
+        </p>
+<p><note type="editorial" xml:lang="fr"> <hi>Je m' estime heureux de pouvoir joindre cette publication à la collection de monuments que la</hi> Société
+d' émulation pour l' histoire et les antiquités de la Flandre occidentale <hi>commence à publier, afin de reconnaître
+au moins par cette faible coopération, l' honneur qu' elle a bien voulu me faire en m' associant à ses
+travaux.</hi> </note></p>
+<p>
+          <emph> <hi>Louvain, le 4 février</hi> 1840.
+J.-B. MALOU.</emph>
+</p>
+</div>
+
+
+<div type="textpart" n="2">
+        <head>CHRONICON ALDENBURGENSE AUCTORE ANONYMO.</head>
+        <pb ed="PL" n="1459sq"/>
+        <head>I.</head>
+
+<pb ed="PL" n="1459A"/>
+<p>Ab Adam usque ad diluvium, anni duo milia ducenta
+quadraginta duo. A diluvio usque ad Abraham,
+anni nongenta quadraginta duo: Ab Abraham usque
+ad nativitatem Domini nostri Jesu-Christi, anni duo
+milia et quindecim. Sic fuit ab Adam usque ad Dominum
+Christum, anni quinque milia centum nonaginta
+novem. Et sic a principio mundi usque ad
+passionem D. N.  J. C. quinque milia anni sunt cc
+XVI. A passione Domini usque ad initium edificationis
+templi sancti Petri apostoli Aldenburgensis,
+anni M L VI. Ceptum est autem opus predicti templi
+ab oriente prefate urbis, VII Kal. Maii, feria V, indictione
+IX, epacta I, et concurrente I, pontificatum
+agente romane ecclesie papa Leone, cujus temporibus,
+<pb ed="PL" n="1460A"/>
+antea circiter septimum annum sancta
+exstitit synodus Remensis. In qua ipse presidens,
+Spiritu sancto revelante, episcoporum et abbatum
+ibidem consedentium actus, mores et vitam
+liquido omnibus patefecit.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>II.</head>
+<p>Primo igitur unumquemque secundum Domini
+praeceptum inter se ipsum solum humiliter corripiens,
+deinde sub duobus vel tribus ydoneis testibus,
+postea in commune permanentes, publice coram
+omni concilio increpare non neglexit. In ipso
+ergo sancto concilio quam plurima decreta Domino
+accepta, que hactenus universali Ecclesie perstant
+proficua, apostolica auctoritate jubendo, confirmavit.</p>
+</div>
+
+<div type="textpart" n="4">
+        <head>III.</head>
+
+<pb ed="PL" n="1461A"/>
+<p>Qui beatissimus pontifex Leo post initium constructionis
+prefati templi sancti Petri, sequenti
+anno, XVIII Kal. Maii, feria II, circa meridiem feliciter
+migravit a seculo; et in ipsa hora transitus
+sui a corpore, non solum Rome, ubi corpus ejus
+jacuit, verum etiam in toto orbe terrarum, circulus
+eximie claritatis hominibus apparuit in celo, per
+spatium fere medie hore, Domino fortasse demonstrante,
+quod ipse coronam inter diligentes se percipere
+dignus esset in coelo.</p>
+</div>
+
+<div type="textpart" n="5">
+        <head>IV.</head>
+<p>Ultimo anno imperatoris Henrici ceptum est
+opus supradicti templi S. Petri apostoli, regnante
+alio Henrico rege Francorum, nec non Eduvardo
+<pb ed="PL" n="1461B"/>
+beatissimo rege Anglorum; Baltguino insulano
+ regionem totius Flandrie et maximum et
+partem Gallie laudabiliter illo tempore gubernante.</p>
+</div>
+
+<div type="textpart" n="6">
+        <head>V.</head>
+<p>Igitur presul Ursmarus sanctitate preclarus, dum
+Flandriam ydolatrie deditam ob baptismi gratiam
+predicando perlustravit, qui vere fidei ardore
+succensus multis in locis seminabat verbum veritatis,
+et plantabat germen eterne viriditatis. Hic
+vero residens in urbe quondam nobili, sed per id
+temporis lugubri, Aldenburgh, predicabat assidue
+nomen et gloriam Jesu-Christi Domini Nostri et adventum
+ipsius et regnum ejus; cui celeste commonitione
+imperatum est ut ecclesiam in nomine Christi
+<pb ed="PL" n="1461C"/>
+sub titulo beati Petri apostoli et omnium apostolorum
+edificatam in Aldenburgh consecraret. Qui
+celesti visioni alacriter obediens in loco sibi preostenso
+basilicam ligno conditam, in Aldenburgensium
+<pb ed="PL" n="1462A"/>
+urbis affinio S. Petri patrocinio sanctissime
+consecravit. Quam virtus Altissimi signorum miraculis
+et sanitatum beneficiis in laudem sui nominis
+et ad honorem preelecti apostoli sui Petri multociens
+honorificavit. Denique S. Ursmarus celesti
+commonitione instructus, ut dictum est, hanc urbem,
+scilicet Aldenburg, pro reverentia sue dignitatis primum
+adiit, habitantesque in ea verbo sancte exhortationis
+illustravit, atque locum, in quo nunc prefatum
+S. Petri apostoli templum est constructum
+specialiter elegit, ibique ecclesiam cum omnipotentis
+Jesu-Christi Domini opitulatione edificavit, eumdemque
+locum sicut a fidelibus probatisque viris
+quam plurimis cognovimus, dedicavit. Et ideo pro
+sanctitatis ejus reverentia, ac pro benedictione locus
+<pb ed="PL" n="1462B"/>
+ille a multis religiosus et sanctus habetur. Quod
+usque hodie in eodem loco venientibus fidei oculis
+indubitanter cernere credentibus licet. In quo ipse
+presidens sollicitus plebis circum circa omnem patriam
+ cum suis comilitonibus lustravit, populumque
+non parvum verbis et exemplis per totam
+Flandriam ad veram fidem Christi convertit, atque
+ad veram matrem ecclesie ( <hi>sic</hi> ) perduxit,</p>
+</div>
+
+<div type="textpart" n="7">
+        <head>VI.</head>
+<p>Mox ergo primates hujus nobilissime urbis, ceteraque
+fidelium multitudo parrochie hujus, maximam
+terrarum quantitatem illi alacriter offerre decretabatur,
+quantenus venerabilem clericorum
+multitudinem duobus in locis posset coadunare, Dominoque,
+<pb ed="PL" n="1462C"/>
+die ac nocte, in perpetuum servire; nec
+deficerent qui regulariter sobrieque viventes sponsam
+Domini, id est Ecclesiam, sobria castitate custodirent.
+Quod ita factum est.</p>
+</div>
+
+<div type="textpart" n="8">
+        <head>VII.</head>
+
+<pb ed="PL" n="1463A"/>
+<p>Ab oriente namque hujus urbis, ut prefati sumus,
+unam in honore S. Petri apostoli ecclesiam ligno
+conditam consecravit, ibique idoneam clericorum
+congregationem delegavit. Nam principale altare et
+presbiterium, ac nonnulla pars templi beati Petri
+constructum est modo in eodem loco atrii, in quo
+ecclesia lignea a beato Ursmaro edificata fuit temporibus
+antiquis, et ab ipso sanctificata et benedicta.
+Quapropter ut predixi, a presbiterio ex utraque
+parte templi, ac deinceps usque ad orientalem terminum
+ejusdem atrii, semper viridis et amenus
+herbarum ornatibus locus ille perseverat, quamvis
+tritus ob vestigia calcantium semper videatur, et
+reliqua pars usque ad occidentem sicca et pulvere
+<pb ed="PL" n="1463B"/>
+cooperta jugiter permanens.</p>
+</div>
+
+<div type="textpart" n="9">
+        <head>VIII.</head>
+<p>Alteram vero ecclesiam beatus. Ursmarus ab aquilone
+hujus urbis in honore sancte ac perpetue virginis
+Marie edificavit, congruamque inibi clericorum
+societatem similiter constituit. Quod verum esse
+adhuc testatur terra, que in septentrionali climate
+templi sancti Petri apostoli longe lateque simul jacet,
+et adhuc ad ecclesiam pertinet, quamvis et clericis
+et pauperibus violenter sit ablata, laicisque
+secularis militie et non heredibus tota constat subjugata.
+Si vero aliqui de altera ecclesia sanctissime
+ac perpetue virginis Marie, que ut predixi, in lateribus
+aquilonis hujus urbis constructa fuerat, dubii
+fuerint, eo quod non modo domus et mansiones
+<pb ed="PL" n="1463C"/>
+plurimorum illo in climate constitute videantur,
+pro certo noverint temporibus Arnulphi comitis,
+patris Balduvini barbati, in alia parte, neque domum,
+neque mansionem alicujus constitisse; non
+solummodo duorum germanorum videlicet <hi>Wlinemari
+presbiteri et Erembaldi laici</hi>, quorum
+unus, id est Erembaldus, ab oriente illius lateris
+domum suam edificavit, frater vero ejus Wlinemarus
+ab occidente, ibique in medio atrium jam dicte
+ecclesie Sancte Marie constitisse, ab antiquis fidelibus
+procul dubio perhibetur; ubi autem iterum sepedicta
+ecclesia exstitit, ibi postea Ingelbertus clericus
+domum suam sine dubio edificavit.</p>
+</div>
+
+<div type="textpart" n="10">
+        <head>IX.</head>
+
+<pb ed="PL" n="1464A"/>
+<p>Non solum autem circa istam urbem sancto Ursmaro
+et supradictis ecclesiarum cernitoribus
+spatiosa terrarum amenitas tempore illo a fidelibus
+tradita fuerat, verum etiam multis in locis parochie
+hujus, nec non in totius Flandrie finibus; nam
+sancto Ursmaro censum atque terrarum precium
+XXV librarum denariorum persolvi in isto loco,
+a multis hujus provincie viris verissime comprobatur,
+absque prenominata terra, quam laicis secularis
+militie subjacere supradiximus. Insuper et
+carta, in qua hec notata continebantur multorum
+nomina retinebat, qui antea debitum solvere solebant.
+In atrio autem supradicte ecclesie Beate Marie
+cartularium multi sedere viderunt, qui supradictum
+<pb ed="PL" n="1464B"/>
+debitum recipiebat.</p>
+</div>
+
+<div type="textpart" n="11">
+        <head>X.</head>
+<p>Basilica ligno condita sub tempore Dagoberti regis
+Francorum, ac ipsius licentia a beato Ursmaro
+in honore beati Petri apostoli edificata, ut
+superius dictum est, diuturna stabilitate viguit longa
+etate senuit, prolixa vetustate corruit, ac demum
+post plurima annorum curricula cives Aldenburgenses
+novam ecclesiam in honorem beati Petri apostoli
+omniumque apostolorum edificare ceperunt.
+Anno autem Domini M L VI ceptum est opus prefati
+templi beati Petri apostoli, sicut habetur plenius in
+principio hujus tractatus; et ceptum est in eodem
+loco, quo prius, de lapidibus, sicut manifestum
+per miracula, que fiebant dum templum operabatur,
+<pb ed="PL" n="1464C"/>
+quod sub brevitate enarrare aggrediamur.</p>
+</div>
+
+<div type="textpart" n="12">
+        <head>XI.</head>
+<p>Post inicium constructionis ipsius templi circiter
+quintum annum, quum presbiterium perfectum esset,
+et culmo coopertum, atque inter trabes ante
+principale altare campane pependissent, arcum ante
+presbiterium a terra usque ad summum virgis sepire,
+ac culmo dependente cooperire ad pluviam et
+grandinem atque nivem depellendam ante hyemis
+tempora clerici procurabant. Quadam vero die quidam
+juvenis clericus valde simplex et devotus, nomine
+Lisgerus, nimis intente huic operi astare, manibusque
+cooperare diligenter atque hylariter studium
+<pb ed="PL" n="1465A"/>
+impendebat. Cum autem in superioribus partibus
+ejusdem arcus ex utraque parte machinamentum
+constructum esset, Lisgerus interius, aliusque
+exterius contra eum in predicto machinamento stetit,
+qui culmen tortis virgunculis ad parietem ligare
+studebat, quem virgis conseptum ante predixi, virgunculas
+vero intrinsecus per parietem immittere
+festinabat. Lisgerus eas sagaciter firmare intus ad
+parietem contendebat, eumque hec per longum temporis
+spacium contendebant, ut fecissent, incaute
+unam de viminibus Lisgerus extrahens, retrorsum
+de prescipto machinamento cum ipso cecidit, scilicet
+deorsum ad terram, ut alius magno pavore perterritus
+estimabat, qui foris stans virgulam intus
+immiserat; sed inter secundam et terciam trabem,
+<pb ed="PL" n="1465B"/>
+super jugum maxime campane, absque ulla corporis
+lesione, leviter in uno latere lapsus est. Quia
+vero illic in opere beati Petri apostoli, sicut predixi,
+devota mente et simplici corde instabat, ideo ledi
+non potuit, et quia in casu suo sanctissima apostoli
+intercessione portabatur.</p>
+</div>
+
+<div type="textpart" n="13">
+        <head>XII.</head>
+<p>Subsequente autem tempore, cum edes templi
+edificabantur in septentrionali climate, bituminis
+artifex cum suis in meridiano latere operabatur.
+Quadam vero die, puer qui ei lapides et cementum
+porrigebat, tam grave pondus lapidum machinamento,
+in quo stabant supposuit, ut vim tante molis
+ferre non prevaleret, sed fracto omni machinamento
+lapides et cementum cum magno sonitu
+<pb ed="PL" n="1465C"/>
+super terram corruerunt. Ipse autem et puer in
+unam fenestram ejusdem macerie sine ullo corporis
+detrimento inopinate devenerunt, que eis non
+prope, sed tam longe abfuit, ut si super terram
+starent, saltando vix tantum spacium attingerent,
+quod ad jussum omnipotentis Dei per merita S. Petri
+apostoli intelligit, qui divina providentia disponi
+omnia fideliter credit.</p>
+</div>
+
+<div type="textpart" n="14">
+        <head>XIII.</head>
+<p>Post hec vero transactis quinque vel sex annorum
+curriculis, quadam die custos ipsius templi
+Sygerus nomine, dum matutinis horis ultimam campanam
+ad excitandam in circuitu fidelium multitudinem
+fiducialiter resonabat, corda qua ipsam
+campanam movebat, magnam et gravissimam plancam
+<pb ed="PL" n="1465D"/>
+alti solarii ejusdem turris, super quam campane
+pendebant, incaute tetigit, que mox ei inter scapulas
+cum horribili sonitu cecidit; ita ut qui illic in
+choro astabant, ei omnia membra confracta autumarent.
+Mox, sicut postea ipsi narraverunt, presbiter
+Erembaldus et clericus Remgerus eum brachiis
+suis portantes, super lectum suum ponere non differebant.
+<pb ed="PL" n="1466A"/>
+Dum antem ipsa die matutinos psalmos
+percantassent, statim de lecto suo ita sanus atque
+incolumis surrexit, ac si nullam antea corporis lesionem
+sustinuisset.</p>
+</div>
+
+<div type="textpart" n="15">
+        <head>XIV.</head>
+<p>Alio igitur tempore, festivitate sancti Andree apostoli
+dum secundum signum ad matutinum ydem
+Sygerus resonabat, clavus, in qua nola pependit,
+casu elapsus est, atque ipsa super tectum turris,
+que lignis abietibus cooperta fuerat, magno strepitu
+cecidit, ita ut ipse et aliqui, qui astabant, tectum
+ruptum fuisse, nolamque per partes divisam fuisse
+non dubitabant. Ipso autem die quemdam puerum
+scandere fecit, partesque confracte nole colligere
+expetiit. Ascendens ergo puer super tectum prefate
+<pb ed="PL" n="1466B"/>
+turris, nolam ibi stantem ita sanam et incolumem
+repperit, ut in ea nullius fracture vestigia inveniri
+potuissent.</p>
+</div>
+
+<div type="textpart" n="16">
+        <head>XV.</head>
+<p>Dum autem hec urbs in nichilum redigebatur,
+remanente tamen montis congerie, in qua murus
+destruebatur, ubi basilica beate Marie matronicio
+ venerabatur, que tanta veneratione ab incolis
+honorabatur, quod quantum ad seculum nobiles,
+in ejus cimiterio sepeliebantur, et in atrio predicti
+oratorii sancti Petri ignobiles sepulture tradebantur.
+Interim Flandrigene famis importunitate periclitabantur,
+qui victum queritando usquequaque
+vagabantur, quorum perplures ad hanc confluentes,
+etiam pro sui copia tam hospitio quam victu carentes,
+<pb ed="PL" n="1466C"/>
+in plateis circa sepes jacendo miserabiliter
+moriebantur. Inde contigit quod quadam die in
+platea quidam mortuus inveniebatur, cui ab incolis
+hujusmodi negotii iteratione fastiditis, exequiarum
+humanitas non subministrabatur. Quem tandem
+quidam devoti in hospitium deportantes funeri
+debitum adhibendo, sacerdotem ecclesie, Godebertum
+nomine, adierunt, cui licentiam sepeliendi,
+campanasque pulsandi, ex consuetudine petierunt.
+Quibus vero sepulture, sed non nolas pro eo sonari
+deliberationem fertur dedisse, quem non noverat
+illas videlicet nolas partim empsisse. At illi hac
+prohibitione constritati, corpus ad ecclesiam deportabant,
+et vim prohibitis campanis facere non audebant.
+<pb ed="PL" n="1466D"/>
+Mox priusquam cum corpore ad ecclesiam
+pervenerunt, nole pulsari, nullo terrigena pulsante
+ceperunt, quousque corpus illud sepulture commendaverunt.</p>
+</div>
+
+<div type="textpart" n="17">
+        <head>XVI.</head>
+<p>Consecrata est autem ecclesia sancti Petri apostoli
+omniumque apostolorum, prima die mensis may
+feria V, a Ratbodone Noviomensi et Tornacensi
+<pb ed="PL" n="1467A"/>
+episcopo, anno Domini MLXX, indictione VIII, regnante
+Philippo rege Francorum anno X,
+atque Wilelmo rege Anglorum anno VII. Hec autem
+ecclesia, in loco Aldenburgense, sub honore
+sancti Petri apostoli omniumque apostolorum fundata,
+divinis miraculis frequens erat et famosa,
+quam quidam nobilis et multum locuples, nomine
+Conon, frater Everardi Tornacensis, in ratione beneficii
+de Flandrensi comiti habebat. Comes autem
+hanc eamdem ab episcopo Tornacensi tenebat.
+Hunc Cononem inflammavit timor Domini,
+suggerente fidelissima conjuge sua nomine Hasecca,
+ut ecclesiam Sancti Petri apostoli, quam terribilem
+fecerant divina miracula, immunem sui juris liberamque
+perageret, et ad laudem Dei abbatiam monachorum
+<pb ed="PL" n="1467B"/>
+instauraret.</p>
+</div>
+
+<div type="textpart" n="18">
+        <head>XVII.</head>
+<p>Ordinatione vero Dei peractum est, ut, reddente
+Conone comiti ecclesiam, quam tenebat, comes hanc
+eamdem Noviomensi ac Tornacensi episcopo, nomine
+Ratbodo, reddiderit. Ratbodus quoque episcopus
+cum Waltero archidiacono, gaudente clero et
+gaudente populo, liberam et expeditam condonavit
+episcopo Arnulpho, illique canonicam de eadem
+fecit investituram. Qui Arnulphus episcopus Suessoniensis
+primitus congregationem constituit monachorum
+.</p>
+</div>
+
+<div type="textpart" n="19">
+        <head>XVIII.</head>
+<p>Anno autem Domini millesimo octogesimo primo,
+sancta nocte Dominice Nativitatis, ortus est nothus
+<pb ed="PL" n="1467C"/>
+asperrime tempestatis, qui campanarium prefati
+templi sancti Petri compulit a suo statu declinare,
+eumque repentinum casum adeo in orientem minitare,
+ut etiam videns, non putaret subsistere eum
+ad horam, nisi providentia divina dispensaret sustentationis
+moram. Siquidem orto mane incole
+<pb ed="PL" n="1468A"/>
+ceperunt ad hoc spectaculum se coadunare, prope
+accedere, ob horribilem casus minitationem dubitantes,
+sed subitam altaris ei subjacentis quassationem
+intendentes solummodo divinam clementiam
+ad hujus periculi auxilium implorabant, in quo
+humanum adjutorium minime profuturum explorabant.
+Hec enim doloris summa; dum ita miserabiliter
+agerentur, circa gallicinium noctis precedentis
+Circumcisionis Domini, parum antequam matutine
+pulsarentur, subito favonius, more turbinis tempestuose
+surrexit, qui ipsum campanarium pristino
+statu incolumem divino concessu erexit. Ergo hunc
+restitutionis fragorem valde horribilem, vicini audientes,
+timidi etiam ne forte consueti infortunii
+aliquid accidisset, velociter ingenti pavore perterriti,
+<pb ed="PL" n="1468B"/>
+surgentes ad templum prememoratum catervatim
+concurrerunt, atque campanarium restitutum
+ita redintegratum invenerunt, ut in eo nihil
+fractum reperiebatur, neque lesum. Unde divine operationis
+munificentiam sentientes, mox campanizare
+ceperunt, Deumque in altissimis laudaverunt.</p>
+</div>
+
+<div type="textpart" n="20">
+        <head>XIX.</head>
+<p>Sinus Gallie borealis quamdam pinguem regionem
+coercet, que Flandria nuncupatur, cui scilicet
+regioni a facie aquilonis occeanus adjacet. Qui
+descendunt mare in navibus, facientes navigationem
+in aquis multis, testantur hunc occeanum contra
+aquilonem infinitum, et ab ultimis Francie oris usque
+ad terminos celi usquequaque distensum. Flandria
+vero ab effectu dicitur, tanquam flatibus vel fluctibus
+<pb ed="PL" n="1468C"/>
+diuturna. In hac Flandria antiquorum
+industria civitatem statuit munitam et fortem, ut
+res poscebat, quum juxta litus maris sita a barbaris
+insularum crebro impetebatur. Hec civitas
+quondam ab Athalo rege diu obsessa et tandem
+devicta, decorem et fortitudinem, atque urbanam
+<pb ed="PL" n="1469A"/>
+frequentiam, hostili gladio intercepta amisit
+et de sibi relictis vix parvum opidum restauravit.
+Hy ergo, qui cedem evaserant, casas in opidum
+erigere ceperunt, ob monumentum prisce glorie
+locum suum Aldenborgh appellaverunt, et
+ab antiquis teutonice nominabatur, eo quod vetustissima
+et prima in omni Flandria exstitisse dignoscebatur:
+nam Aldenburgh teutonice, latine
+vetus urbs interpretatur. Verum tempore illo urbs
+ista Aldenborgh caput totius Flandrie, et sicut
+predixi, initiis exstitit celeberrima, muris ac propugnaculis
+munitissima. Nam a partibus orientis et
+a meridiano climate, et ab occasu, et ab aquilone
+nigris et durissimis lapidibus fuerat constructa.
+Lapides namque hujus coloris et fortissimi roboris,
+<pb ed="PL" n="1469B"/>
+in omni Flandrie provincia naturaliter editi non
+possunt reperiri, nisi solummodo in Gallia, Tornacensi
+parrochia. In partibus vero aquilonis fundamentum
+quadris ac magnis lapidibus ferro et
+plumbo firmiter infixis antiqua fundaverat manus.
+Quod genus lapidum in Bononiensi provincia tantummodo
+inveniri dicitur. Habitacula quoque nonnulla
+infra murorum munimenta levibus ac non
+valde duris lapidibus constructa erant. Naturaliter
+autem hy lapides in oriente, apud Coloniensem
+provintiam repperiuntur. Vasa formosa atque pulcerrima,
+ciphi et scutelle, aliaque utensilia quam
+plurima, in illo tempore ab antiquis ingeniose formata
+atque sculpta, nostris temporibus reperta
+sunt, que modo ab ingeniosis artificibus, in auro
+<pb ed="PL" n="1469C"/>
+et argento, vix tam eleganter formari ac sculpi
+possint. Et ut laudabilior ac dignior esset urbs supradicta,
+per medium totius Flandrie, quasi in meditullio,
+fundata erat, scilicet oriente Gandensem
+et ab occidente Taruanensem parrochiam pene
+equa mensura libratam habere videbatur; contra
+<pb ed="PL" n="1470A"/>
+meridiem vero per spatium duarum leucarum, sabulosa
+terra interjacet, que illic amena et opacissima
+terminatur silva. A partibus vero aquilonis,
+optima terra Flandrie, duabus fere leucis usque
+ad litus maris extenditur. Que vero urbs turrium
+murorumque munitionibus tutissima, etiam omni
+affluentia diviciarum famosissima, patriarum,
+civitatumque sibi affinium, longe lateque dominum
+exercebat Ursmarum episcopum, ut dictum
+est, quod id ei regalis excellentia providebat. Murus
+vero tam fortis ac firmissimus extitit, ut arietibus
+destrui non posset, nisi prius lapides fundamenti
+extracti penitus auferrentur. Ut autem legentibus
+scrupulum dubietatis de predicte urbis firmissima
+constructione penitus auferam, ipse qui istum tractatum
+<pb ed="PL" n="1470B"/>
+composui et primitus scripsi, murum destruere
+oculis meis vidi, et supradictum sancti
+Petri apostoli templum ex ipsis lapidibus edificare
+procul dubio cernere merui. Verum columpne et
+parietes Tornacensibus lapidibus sunt constructe,
+capita quoque columpnarum Bononiensibus lapidibus
+adornata interseruntur. Nam antea, Balduini
+Insulani temporibus, comitis totius Frandrie, edificentia
+Brugensis urbis magna ex parte ex lapidibus
+istis constructa dignoscuntur. Quia postquam
+comes Ernaldus barbatus Bruggiam edificare cepit,
+muros hujus urbis destruere et lapides Bruggensibus
+tribuere in urbis edificium fecit, quatenus
+hac destructa, augmentaretur illa constructa. Unde
+<pb ed="PL" n="1470C"/>
+pene hec in nichilum redigebatur, remanente tantum
+montis congerie, in quo murus destruebatur.</p>
+<p>Quod si hiis, que predixi, forsitan testimonia
+vel testes a me requirantur, fateor omnes fere, qui
+in Aldenburgensi parrochia manent, mecum probabiles
+testes concurrent.
+
+</p>
+      </div>
+</div></body></text></TEI>

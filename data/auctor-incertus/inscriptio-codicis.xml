@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Inscriptio codicis</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">96</biblScope>
+        <biblScope unit="column" from="1029D" to="1032A"/>
+        <idno type="mlat-text">8565</idno>
+        <idno type="mlat-source">AucInc.InsCod</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/3547/8565"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Inscriptio codicis</head>
+<p>
+          <pb ed="PL" n="1029D"/>In nomine sancte et unique Trinitatis, in anno 788,
+quo Dominus noster Jhesus Christus pro salute mundi
+<pb ed="PL" n="1030D"/>
+nasci dignatus est; et in anno 19 regnante domno
+nostro gloriosissimo, adque excellentissimo Karolo
+<pb ed="PL" n="1031A"/>
+rege Francorum adque Langobardorum, seo multarum
+gencium, ac patricius Romanorum. Ego itaque Rachio
+humilis Christi servus servorum Dei, adque omnium
+catholicorum acsi peccator, gracia Dei vocatus
+episcopus Argentoratinxis urbis, in anno V episcopati
+mei, pro salutem anime meae remedium, vel pro
+eterne retributione, in amore Dei et sancte Mariae
+Argentoratensis urbis eclesie hec librom canonum
+<pb ed="PL" n="1032A"/>
+continentem in se doctrinam sanctorum recte vivencium
+patrum scribere jussi: omnem plenitudinem
+omnium conciliorum secundum constitucionem anticorum
+patrum, qui fuerunt congrecati ad concilium
+in Nizea civitate, hoc sunt 318 episcopi. In quo legentibus
+futura sit speculatio presens eruditio. Explicit
+prologus.
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,2689 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Excerpta ex variis tractatibus</title>
+      <author><persName>Nestorius</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Nestorius</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1846">1846</date>
+        <biblScope unit="volume">48</biblScope>
+        <biblScope unit="column" from="865" to="906D"/>
+        <idno type="mlat-text">21401</idno>
+        <idno type="mlat-source">NeMaMe.ExExVaT</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/20405/21516/21401"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>ADMONITIO.</head>
+<p>Plures sunt collectiones excerptorum ex tractatibus Nestorii. Prima et celebrior, etsi non plenior, ea est
+quam Patribus in concilio Ephesino Petrus notariorum primicerius obtulit. Altera reperitur apud Cyrillum
+in opere quod aliquando <foreign xml:lang="greek">Ἔλεγχος</foreign> dicitur, aliquando contradictio adversus Nestorium. Tertiam Ephesi a Cyrillo
+factam Marius Mercator Latinitate donavit, quam nunc primum edimus. Prima, quam Ephesinam vocare
+possumus, complectitur viginti capita; secunda, quae Cyrilliana, quadraginta tria; tertia, quam deflorationem
+Liberatus nominat, viginti duo: quamquam eadem capita diversis in collectionibus reperiuntur. Omnes
+porro collectiones Cyrillum habere auctorem, duas extremas Mercatorem interpretem, mox planum fiet.</p>
+<p>Excerpta fuerunt cuncta, ut innuit Mercator, ex codice confecto ex multis quaternionibus, arte quadam
+dispositis, quibus tamen singulis singuli tractatus non videntur contenti, ut aperte demonstratur in notis.</p>
+<p>Codex ille, cujus mentionem facit Marius, diversus certe non erat a libro cujus meminit Cyrillus cum ait <note>(Lib. I Contrad. in praef.)</note>:
+ <hi>In librum quemdam a quodam compositum incidi, in quo multi erant congesti sermones
+per elementa et velut ordine dispositi, nullaque ratio ei deerat, quominus retineri posset. At si a scriptore
+ejusmodi aliquid dictum esset quod oblivioni traditum evanesceret, forsan utique statuissem, et mihi silendum
+esse, et caeteris consulendum, ut idem facerent, ne multis aliis posterisque nostris nota essent tam absurde tamque
+imprudenter dicta. Sed quia blasphemiarum turba in eo libro congesta est, et multum adversus dogmata veritatis
+declamatum et oblatratum, quomodo non necessarium fuit propemodum, ut accingeremur, et pro salute
+lectorum certaremus, ne ullum ex ea re damnum paterentur?</hi> Eadem enim fragmenta, et in libro, et in codice
+leguntur.</p>
+<p>Immo non nemini videri potest, ne diversus quidem esse codex a libro <hi>de Incarnatione,</hi> quem Gennadius <note>(Lib. de Script. Eccles. cap. 53)</note> 
+ tradit a Nestorio scriptum pro sua haeresi sexaginta duobus sacrae Scripturae
+testimoniis refertum. <hi>Postquam Ecclesiae Constantinopolitanae pontificatu donatus est, apertum se hostem Ecclesiae,
+quem celaverat, ostendens, librum scripsit, quasi de incarnatione Domini, sexaginta</hi> [Forte <hi>quinquaginta]
+et duobus divinae Scripturae testimoniis pravo sensu suo constructum, in quo quidquid asseveraverit, in catalogo
+haereticorum demonstratur.</hi> </p>
+<p>Tres illas collectiones contulimus non sine aliquo labore, indicavimusque in quo sibi consonarent, et in
+quo dissentirent: nec enim id scire minimi est ad negotium haeresis Nestorianae momenti, ideoque omnes simul
+edendas putavimus, partim quia priores duae sunt apud Marium Mercatorem, cujus opera edimus; partim
+quia tertia suppeditat ipsamet Graeca Nestorii verba fragmentorum multorum, quae apud Mercatorem habentur
+Latine tantum.</p>
+<p>Quartam addidimus ex variis cum Cyrilli, tum aliorum scriptorum libris, ut uno prospectu quisque valeat
+haeretici sensa intueri, indeque judicare quam immerito aliqui olim, atque etiamnum quidam ausi sint dicere,
+verbo potius quam reipsa lapsum esse Nestorium, ideoque propter pervicaciam magis quam haeresim, damnationis
+sententiam tulisse.
+</p>
+        </div>
+      <div type="textpart" n="2">
+        <head>SYNODI EPHESINAE ACTIO VI. <hi>In qua continetur</hi> COLLECTIO PRIMA EXCERPTORUM EX LIBRO NESTORII <hi>Oblata Patribus Ephesinae synodi a Petro primiaerio notariorum,</hi> Interprete, ut credi potest, Mario Mercatore.</head>
+<pb ed="PL" n="865"/>
+
+
+<ab><note>
+          <div2>
+            <head>NOTA.</head>
+<p>
+              <pb ed="PL" n="865A"/> <hi>Post consulatum DD. NN. Fl. Theodosii</hi> XIII <hi>et Fl.
+Valentiniani imperatorum Augustorum</hi> XI <hi>kal. Augusti,
+qui dies est secundum Aegyptios epiphii 28, jussu augustissimorum
+piissimorumque principum synodo congregata
+in Ephesiorum metropoli, et sedentibus in episcopio
+<pb ed="PL" n="866A"/>
+reverentissimi et religiosissimi episcopi Memnonis sanctissimis
+et Deo dilectissimis episcopis Cyrillo Alexandriae
+agente etiam sanctissimi et religiosissimi episcopi Romanae
+Ecclesiae Coelestini, et Juvenale Hierosolymorum, et
+Memnone Ephesiorum, et Flaviano Philipporum agente
+<pb ed="PL" n="867A"/>
+etiam vicem Rufi sanctissimi episcopi Thessalonicae, et
+Firmo Caesareae Cappadociae primae, et Theodoto Ancyrae
+Galatiae, et Acacio episcopo Melitines, et Perigene Corinthi
+Graeciae, et Cyro Aphrodisiados Cariae, et Valerio
+Iconii, et Hesychio Parii, et Hellanico Rhodii, et
+Dinato Nicopoleos Epiri veteris, et Eutheario Dyrrachii
+Epiri novae, et Perherbio Farmuli, et Eudoxio Comatus
+Lyciae, et Sylvano Cheretaponti Phrygiae, et Vereniano
+Pergae Pamphyliae, et Amphilocio Sides, et
+Epiphanio Cratiae Honoriados, et Gregorio Cessasunthis
+Ponti Polemoniaci, et Sinicione Codron, et Iconio
+Gortinos Cretae, et Dalmatio Cyzici, et Docimesio Maroneae
+Thraciae, et Joanne Proconesi, et Daniele Coloniae
+secundae Cappadociae, et Romano Raphiae, et Pauliniano
+Majumae, et Paulo Anthedonis, et Fido Joppe, et
+<pb ed="PL" n="867B"/>
+Joanne Sycamazonis, et Theodoro Gadorum, et Letoio
+Libyadis, et Apelle Justes, et Theodoro Ariddelon, et
+Petro Parembolae, et Joanne Augustopoleos, et Saida
+Phoenus, et Rufino Gabon, et Anysio Thebarum, et Callicrate
+Naupacti, et Domnino Opuntis, et Nicia Megaron,
+et Agatocleo Coloniae, et Felice Apolloniae et Bellidis,
+et Theodoro Dodonae, et Andario Cerronesi Cretae,
+et Cyrillo Cydone Cherronesi, et Paulo Lappe, et
+Zenobio Cnosi, et Luciano Toperi Trachiae, et Nepio
+Maximianopoleos, et Secundino Lamiae, et Dione Thebarum
+Thessaliae, et Theodoro Eschinei, et Martyrio
+Listron, et Thomas Derbes, et Athanasio Parosithi, et
+Themistio Jassi, et Aphetoneto Heracliae, et Phileto
+Amyzonis, et Apella Cybirae, et Spudasio Ceramon, et
+Archelao Myndi, et Fania Arpason, et Promachio Alydon,
+<pb ed="PL" n="867C"/>
+et Philippo Pergamorum Asiae, et Maximo Cymae,
+et Dorotheo Myrinae, et Maximo Assi, et Euporo
+Pepon, et Alexandro Arcadiopoleos, et Euthico Theodosiopoleos,
+et Rodone Palaeaspoleos, et Eutropio Evason,
+et Aphobio Coloes, et Nestorio Sion, et Heracleonte
+Tralleon, et Theodoro Myses, et Theodoro
+Anineti, et Timotheo Briullon, et Theodosio Maustauron,
+et Tichico Citeron, et Eusebio Clazomenon, et
+Euthalio Colophonis, et Modesto Aneon, et Theosebio
+Prienes, et Eusebio Prienes, et Eusebio Magnesiae Sifilae,
+et Sapricio Paphi Cypri, et Zenone Curii Ceretii
+Constantiae, et Evagrio Solon, et Caesario Chorepiscopo,
+et Triboniano Aspendi Pamphyliae, et Nucetio
+Seleges, et Solone Paraliae, et Acacio Cotenon, et Nesio
+Corybrassi, et Matidiano Coracensium, et Nectario
+<pb ed="PL" n="867D"/>
+Senon, et Eutropio Ettennon, et Tariano Lyrbes, et
+Eusebio Asponon Galatiae, et Philumeno Cinnes, et
+Strategio et Eusebio Heraliae Honori, et Paralio Andrapone
+Hellespontiadis, et Sylbano Ceratapon, et
+Hermogene Rinocuroron, et Evoptio Ptolemaidos Pentapoleos,
+et Eusebio Pelusii, et Adesphio Onopheos, et
+Paulo Phravoneos, et Phoebammone Copti, et Machario
+Metelos, et Adelphio Saeos, et Macedonio Xeos, et Marino
+Heliopoleos, et Metrodoro Leonthon, et Machario
+Anteon, et Petro Oxyrinchi, et Strategio Athribidis,
+et Athanasio Parali, et Sylvano Cophriteos, et
+<pb ed="PL" n="868A"/>
+Joanne Hephestii, et Aristobulo Thmueos, et Theone
+Sethroitu, et Lampetio Casii, et Cyro Achaeorum, et
+Publio Olbiae, et Samuele Dysteos, et Zenobio Barchae
+et Tenone Theucyron, et Sopatro Septimiaces, et Eusebio
+Nilupoleos, et Heraclida Heracleos, et Chrisadrio
+Aphroditus, et Andrea Hermupoleos magni, et Sabino
+Panos, et Abraham Ostracines, et Hierace Aphnau,
+et Alypio Selae, et Alexandro Cleopatridos, et
+Isaac Tuna, et Ambone Butu, et Heracleo Thyneos, et
+Isaac Elearchiensi, et Heraclio Thamiatidos, et Theona
+Psincus, et Ammonio Panephysi, et Bessula diacono
+Carthaginis, et Arcadio et Projecto sanctissimis
+episcopis et legatis, et sanctissimo presbytero Philippo
+apostolicae sedis Romanorum et legato, Petrus presbyter
+Alexandriae et primicerius notariorum dixit:</hi> Sancta
+<pb ed="PL" n="868B"/>
+et ingens synodus vestra omnem adhibens providentiam
+rectae et apostolicae fidei et dogmatum veritatis,
+consulens autem paci et statui Ecclesiarum,
+definitionem protulit, quam prae manibus habentes,
+si videbitur sanctitati vestrae, recitabimus.</p>
+<p> <hi>Sancta synodus dixit:</hi> Definitio prolata a sancta et
+ mundana synodo percenseatur et actis praesentibus
+inseratur.
+</p>
+          </div2>
+        </note>
+</ab></div>
+<div type="textpart" n="3">
+        <head> <hi>Nicensis synodus hanc fidem exposuit.</hi> </head>
+<p>Credimus in unum Deum Patrem omnipotentem,
+omnium visibilium et invisibilium factorem. Et in
+unum Dominum Jesum Christum Filium Dei, natum
+ex Patre unigenitum, hoc est, ex Patris substantia,
+Deum de Deo, lumen de lumine, Deum verum de Deo
+<pb ed="PL" n="868C"/>
+vero, natum, non factum, ejusdem cum Patre substantiae,
+per quem omnia facta sunt quae in coelo et
+quae in terra; qui propter nostram salutem descendit,
+incarnatus et homo factus, passus, et resurrexit tertia
+die, et ascendit in coelos, venturus judicare vivos
+et mortuos. Et in Spiritum sanctum. Eos autem qui
+aiunt, Erat quando non fuerat, et antequam nasceretur
+non erat, et quod ex nihilo factus est vel ex alia
+substantia, perhibentes esse aut visibilem aut mutabilem
+Filium, anathematizat apostolica Ecclesia.</p>
+<p>Huic quidem sanctae fidei omnes convenit assentiri.
+Habet enim proprie et sufficienter ad utilitatem totius
+orbis terrarum. Quoniam vero quidam sunt qui cum
+hanc assimulent confiteri et huic assentiri, depravent
+tamen vim sententiarum et ad suum interpretentur
+<pb ed="PL" n="868D"/>
+arbitrium, et corrumpant etiam veritatem, pestilentiae
+filii et erroris, opus fuit necessario etiam sanctorum
+Patrum et orthodoxorum proferre sententias,
+quae insinuare possent quemadmodum et ipsi intellexerunt
+fidem et aliis praedicare confisi sunt; ut fieret
+manifestum omnes qui rectam et immaculatam habeant
+fidem, eo modo oportere eam intelligere et interpretari
+et praedicare.</p>
+<p> <hi>Petrus presbyter Alexandriae et primicerius notariorum
+dixit:</hi> Quoniam prae manibus habemus libros
+sanctorum et religiosissimorum Patrum et episcoporum
+<pb ed="PL" n="869A"/>
+et diversorum martyrum, excerpsimus autem ex
+his pauca capitula, si videbitur, recitabimus.</p>
+<p> <hi>Flavianus episcopus Philipporum dixit:</hi> Haec quoque
+perlecta inserantur. <hi>Et recitata sunt hoc modo.</hi> 
+</p>
+      </div>
+
+<div type="textpart" n="4">
+        <head> <hi>Petri sanctissimi episcopi et martyris ex libro de Deitate.</hi> </head>
+<p>Quoniam certe <hi>gratia et veritas per Jesum Christum
+facta est <note>(Joan. I, 17)</note>
+          </hi>; unde et gratia sumus salvati <note>(Ephes. II, 8, 9)</note> 
+ juxta apostolicum dictum. <hi>Et hoc,</hi> 
+inquit, <hi>non ex vobis, neque ex operibus, ne quis glorietur.</hi> 
+Voluntate Verbum caro factum est <note>(Joan. I, 14)</note>,
+et habitu inventum ut homo <note>(Philipp. II, 7)</note>. Non est
+tamen a Deitate destitutum. Neque enim ut a sua
+gloria et virtute desisteret: <hi>Cum esset dives, pauper
+est factus <note>(II Cor. VIII, 9)</note>
+          </hi>; sed et ut mortem pro nobis
+peccatoribus ipse sustineret: <hi>Justus pro injustis et ut
+<pb ed="PL" n="869B"/>
+nos offerret Deo, mortuus quidem carne, vivificatus autem
+spiritu <note>(I Pet. III, 18)</note>
+          </hi>. <hi>Et post alia.</hi> Unde et evangelista
+asserit veritatem dicens: <hi>Verbum caro factum
+est, et habitavit in nobis <note>(Joan. I, 14)</note>
+          </hi>. Scilicet ex quo
+angelus Virginem salutavit dicens: <hi>Ave, gratia plena,
+Dominus tecum <note>(Luc. I, 28)</note>
+          </hi>. <hi>Dominus</hi> autem <hi>tecum</hi> 
+dixit Gabriel, pro eo quod est <hi>Deus Verbum tecum.</hi> 
+Demonstrat enim id nasci in vulva et carnem futurum,
+juxta quod scriptum est: <hi>Spiritus sanctus superveniet
+in te, virtus Altissimi obumbrabit tibi; ideoque quod
+nascetur sanctum, vocabitur Filius Dei <note>(Ibid., 35)</note>
+          </hi>. <hi>Et
+porro post alia.</hi> Deus autem Verbum, viro absente,
+voluntate Dei, qui omnia facile operatur, factum est
+in vulva Virginis caro, non egens viri operatione aut
+praesentia. Viro enim efficacior fuit Dei virtus inumbrans
+<pb ed="PL" n="869C"/>
+Virgini, superveniente etiam simul Spiritu
+sancto.</p>
+</div>
+
+<div type="textpart" n="5">
+        <head> <hi>Athanasii sanctissimi episcopi Alexandriae ex libro adversus Arianos.</hi> </head>
+<p>Multi igitur sancti fuerunt et puri ab omni peccato.
+Jeremias vero et ab utero sanctificatus est; et Joannes,
+cum adhuc esset in utero, exsultavit in gaudio voce
+Mariae Theotoco <note>(Ibid., 44)</note>. Et tamen <hi>regnavit mors
+ab Adam usque ad Moysen, etiam in eos qui non peccaverunt
+in similitudinem praevaricationis Adae <note>(Rom.
+V, 14)</note>
+          </hi>. Sic quoque nihilominus manebant homines
+corruptibiles et mortales et passionum naturae suae
+capaces. Nunc vero cum Deus Verbum factum est
+homo, et sua fecit ea quae sunt propria carnis nostrae;
+jam non passiones corpus contingunt propter
+Verbum quod fuit in corpore, sed ab ipso quidem
+<pb ed="PL" n="869D"/>
+contritae sunt; homines vero non juxta suas passiones
+<pb ed="PL" n="870A"/>
+peccatores sunt et mortales, sed juxta Verbi virtutem
+resurgunt immortales et incorruptibiles et
+aeterni. Unde etiam carne nata ex Maria Theotoco,
+ipse dicitur natus qui praestat ut alii nascerentur, ut
+nostram in se generationem transferret, et nos jam
+non ut terra tantum abeamus in terram, sed ut coelesti
+Verbo conjuncti, ab eo ipso sublevemur in coelum.
+Recte igitur etiam alias corporis passiones? in
+semet transtulit; ut non ut homines, sed ut Verbo
+adhaerentes, fieremus aeternae vitae participes. Non
+enim jam juxta priorem generationem morimur in
+Adam, sed nostra generatione et omni carnali fragilitate
+translata in Verbum resurgimus ex terra,
+soluta maledictione peccati propter eum qui pro nobis
+factus est maledictio.</p>
+</div>
+
+<div type="textpart" n="6">
+        <head> <hi>Ejusdem epistola ad Epictetum.</hi> </head>
+<p>
+          <pb ed="PL" n="870B"/>Quomodo autem vel dubitare ausi sunt qui dicuntur
+esse Christiani, si Dominus qui processit ex Maria
+Filius quidem sit Dei substantia et natura, carnaliter
+vero ex semine David et ex carne sanctae
+Mariae? Qui porro adeo audaces fuerunt ut dicerent
+Christum, qui carne sit passus et crucifixus, non
+esse Dominum et Salvatorem et Deum et Filium Patris?
+Vel quomodo volunt se nominare Christianos
+qui dicunt in hominem sanctum, quemadmodum
+etiam in unumquemque prophetarum, supervenisse
+Verbum, ac non magis ipsum hominem factum cum
+corpus sumpsisset ex Maria; et alium esse Christum
+et alium Dei Verbum quod ante Mariam et ante
+saecula erat Filius Patris? Aut quomodo possunt
+esse Christiani qui dicunt aliud esse Filium et aliud
+<pb ed="PL" n="870C"/>
+Dei Verbum? <hi>Item post alia.</hi> Absit ut haec putatione
+facta esse dicamus, ut nonnulli existimarunt. Nam
+vere homine facto Salvatore, totius hominis facta
+est salus. Nam si putatione Verbum fuisset in corpore,
+juxta quod illi dicunt, putatione autem quod
+dicitur tantum phantasia quaedam est, invenietur salus
+nostra et resurrectio hominum facta per diocesin,
+non veritate, juxta scelestissimum Manichaeum.
+At vero si non per phantasiam salus nostra, nec
+corporis tantum, sed totius hominis animae et corporis
+salus est facta; humanum ergo natura quod ex
+Maria factum est juxta Scripturas et verum erat Salvatoris.</p>
+</div>
+
+<div type="textpart" n="7">
+        <head> <hi>Julii sanctissimi episcopi Romae epistola ad Prosdocium.</hi> </head>
+<p>Praedicatur autem ad consummationem fidei et incarnatus
+<pb ed="PL" n="870D"/>
+ex Virgine Maria Dei Filius, qui habitavit
+<pb ed="PL" n="871A"/>
+in hominibus, non in homine operatus. Hoc enim de
+prophetis est et apostolis. Perfectus Deus in carne,
+et homo perfectus in spiritu. Non duo filii: unus quidem
+naturalis Filius qui assumpsit hominem, alter
+vero homo mortalis assumptus a Deo, sed unus unigenitus
+in coelo, unigenitus in terra Deus.</p>
+</div>
+
+<div type="textpart" n="8">
+        <head> <hi>Felicis episcopi sanctissimi Romae et martyris ex epistola ad Maximinum episcopum et ad clerum Alexandriae Ecclesiae.</hi> </head>
+<p>De incarnatione vero Verbi et de fide, credimus in
+Dominum nostrum Jesum Christum natum ex Virgine
+Maria. Hic enim est Filius Dei aeternus et Verbum, et
+non ita homo a Deo assumptus, ut esset alius praeter
+ipsum. Neque enim hominem assumpsit Dei Filius
+ut esset alius praeter ipsum: sed cum esset Deus perfectus,
+<pb ed="PL" n="871B"/>
+factus est simul et homo perfectus, incarnatus
+ex Virgine.</p>
+</div>
+
+<div type="textpart" n="9">
+        <head> <hi>Theophili sanctissimi episcopi Alexandriae ex paschali epistola quinta.</hi> </head>
+<p>Sunt enim nunc miraculorum veterum reliquiae, ne
+parum credant quod Dei virtus potest facere ut virgo
+pariat, in qua fuit vivum Dei Verbum propter nostram
+similitudinem. Aliter enim nos alloqui proprius ipse
+non poterat; et nec ex voluptate et somno, quemadmodum
+et in aliis hominibus, corpus accipiat,
+accepit ejus consimile, natus ex Virgine, homo quidem
+apparens juxta nos et in forma servili, rebus vero
+probatur esse omnium artifex et Dominus, opera faciens
+Dei.</p>
+</div>
+
+<div type="textpart" n="10">
+        <head> <hi>Ejusdem, ex epistola paschali sexta.</hi> </head>
+<p>
+          <pb ed="PL" n="871C"/>Quemadmodum summi artificum non in pretiosa
+tantum materia vim suae artis ostendunt, sed et si in
+luto vel cera solertiam suam demonstrent, multo
+magis videntur esse laudabiles; sic etiam Deus Verbum,
+optimus, omnium artifex, vivum, efficax, qui
+ordinatione congrua cuncta composuit, non coelesti
+quadam corporis assumpta materia ad nos venit, sed
+in luto magnitudinem suae artis ostendit, corrigens
+hominem qui est fictus ex luto, ipse ex Virgine homo
+novus procedens, generationis quidem ratione dissimilis,
+aliis vero omnibus absque peccato similis nostri <note>(Hebr. IV, 15)</note>,
+natus, pannis involutus, lacte nutritus,
+<pb ed="PL" n="872A"/>
+infans in praesepio repositus, naturae nostrae
+fragilitatem sustinens propter priores causas; sed
+cum adhuc infans esset, Satanam et ejus perterrefecit
+exercitum, magos provocans ad poenitentiam, et eos
+armans ad contemptum ejus qui illos miserat regis.</p>
+</div>
+
+<div type="textpart" n="11">
+        <head> <hi>Cypriani sanctissimi episcopi ex libro de Misericordia.</hi> </head>
+<p>Multa et magna sunt, fratres charissimi, beneficia
+divina quibus in salutem nostram Dei Patris et Christi
+larga et copiosa clementia et operata sit et semper
+operetur; quod conservandis ac vivificandis nobis
+Pater Filium misit ut reparare nos posset; quodque
+Filius missus est, et hominis Filius esse voluit ut
+Dei filios faceret. Humiliavit se, ut populum qui prius
+jacebat erigeret. Vulneratus est, ut vulnera nostra
+<pb ed="PL" n="872B"/>
+curaret. Servivit, ut ad libertatem servientes extraheret.
+Mori sustinuit, ut immortalitatem mortalitas
+exhiberet.</p>
+</div>
+
+<div type="textpart" n="12">
+        <head> <hi>Ambrosii sanctissimi episcopi Mediolanensis.</hi> </head>
+<p>Si mihi non credunt, credant Apostolo dicenti: <hi>Postquam vero venit plenitudo temporis, misit Deus
+Filium suum factum ex muliere, factum sub lege 
+ <note>(Gal.
+IV, 4)</note>
+          </hi>. <hi>Filium,</hi> inquit, <hi>suum,</hi> non unum ex multis,
+non communem, sed suum. <hi>Suum</hi> cum dicit, generationis
+aeternae proprietatem significavit. Hunc postea <hi>factum ex muliere</hi> 
+ astruxit, ut factura non Divinitatis,
+sed assumptionis corporis ascriberetur. <hi>Factum ex
+muliere</hi> per carnis susceptionem, <hi>factum sub lege</hi> per
+observantiam legis. Generatio autem illa coelestis
+ante legem, ista post legem.</p>
+</div>
+
+<div type="textpart" n="13">
+        <head> <hi>Ejusdem.</hi> </head>
+
+<pb ed="PL" n="872C"/>
+<p>Sileant igitur inanes de sermonibus quaestiones,
+quoniam regnum Dei, sicut scriptum est, non in persuasione
+verbi est, sed in ostensione virtutis <note>(I Cor.
+II, 4)</note>. Servemus locutionem Divinitatis et carnis.
+Unus in utroque loquitur Filius, quia in eodem utraque
+natura est, et non in uno semper loquitur modo.
+Intende in eo nunc gloriam Dei, nunc hominis passiones:
+quia quasi Deus loquitur quae sunt divina,
+quia Verbum est; quasi homo quae sunt humana,
+quia in mea substantia loquebatur: <hi>Hic est panis
+vivus qui de coelo descedit <note>(Joan. VI, 51)</note>
+          </hi>. Panis hic
+<pb ed="PL" n="873A"/>
+caro est, sicut ipse dixit: <hi>Hic panis quem ego dabo,
+caro mea est <note>(Ibid., 52)</note>
+          </hi>. Hic est qui descendit, hic est <hi>quem Pater sanctificavit et misit in hunc mundum <note>(Joan. X, 36)</note>
+          </hi>.
+Et ipsa littera docet nos sanctificatione
+non Divinitatem eguisse, sed carnem.</p>
+</div>
+
+<div type="textpart" n="14">
+        <head> <hi>Gregorii majoris episcopi Nazianzi.</hi> </head>
+<p>Non decipiant homines nec decipiantur, hominem
+carentem sensu existimantes Dominicum, ut ipsi
+aiunt, immo vero Dominum nostrum et Deum. Non
+enim hominem a Deitate separamus; sed unum eumdemque
+affirmamus; antea quidem non hominem, sed
+Deum et filium dumtaxat et ante saecula sine corpore
+et omnibus corporalibus, postea vero et hominem
+assumptum pro salute nostra, passibilem carne, impassibilem
+Deitate, comprehensibilem corpore, incomprehensibilem
+<pb ed="PL" n="873B"/>
+Deitate, eumdem terrenum et coelestem,
+visibilem et intelligibilem, capabilem et qui
+capi non posset, ut perfectum hominem, eumdem
+etiam Deum, ut homo totus repararetur, qui cecidit
+in peccatum. Si quis Mariam non existimet Theotocon,
+procul est a Divinitate. Si quis per Virginem
+tamquam per fistulam transcurrisse ac non in ipsa
+formatum divina simul humanaque ratione, divina
+quidem quod absque viro, humana vero quod more
+partus; si quis formatum dicit hominem, postea Deum
+induisse, detestandus est. Neque enim generatio Dei
+haec est, sed generationis fuga. Si quis duos filios inducit,
+unum quidem ex Deo Patre, alterum vero ex
+matre, ac non unum eumdemque, excidat adoptione
+quae est recte credentibus promissa. Gemina enim
+<pb ed="PL" n="873C"/>
+natura Deus et homo, quia et anima et corpus. Filii
+vero non duo, nec Dei. Neque enim hic duo homines
+sunt, licet Paulus ita quod est intra hominem et quod
+est extra appellarit <note>(II Cor. IV, 16)</note>. Et si est breviter
+dicendum, aliud quidem et aliud ex quibus Salvator
+(neque enim idem est visibile et invisibile, nec temporarium
+simile est ei quod est ante tempora), non
+alius vero at alius, absit. Nam utraque in commixtione
+sunt, Deus incarnatus et homo Deitate sacratus,
+vel quoquo modo quis voluerit nominare. Aio autem
+aliud et aliud, contra quam est in Trinitate. Ibi enim
+alius et alius est, ne substantias confundamus, non
+aliud vero et aliud. Unum enim idemque tria sunt et
+similia Deitate. Si quis tamquam in propheta per gratiam
+operatum dicit, ac non per substantiam conjunctum
+<pb ed="PL" n="873D"/>
+et concretum; inanis sit divinae operationis,
+immo plenus adversae. Si quis non adorat crucifixum,
+anathema sit et inter Theoctonos numeretur. Si
+quis ex operibus consummatum aut post baptisma
+<pb ed="PL" n="874A"/>
+aut post resurrectionem ex mortuis adoptionem meruisse
+dicit juxta paganos, qui naperpapot inducunt,
+anathema sit. Quidquid enim oritur aut crescit aut
+consummatur, non est Deus, etsi propter incrementum
+quod
+paulatim fit ita dicatur.</p>
+</div>
+
+<div type="textpart" n="15">
+        <head> <hi>Basilii sanctissimi episcopi Caesareae Cappadociae primae.</hi> </head>
+<p>Neque tantum coelum et terra et aequorum latitudo,
+et quae in aquis vivunt, nec terrestria animalia,
+nec stellae, nec aer, nec horae temporum, et elementorum
+varia diversaque ordinatio, virtutis ipsius eminentiam
+probare possunt quantum quod potuerit
+Deus, qui capi non potest, absque carnis passione
+conjungi cum morte, ut nobis passione sua impassibilitatem
+donaret.</p>
+</div>
+
+<div type="textpart" n="16">
+        <head> <hi>Gregorii sanctissimi episcopi Nusae.</hi> </head>
+
+<pb ed="PL" n="874B"/>
+<p> <hi>Hoc,</hi> inquit, <hi>sentite et de vobis, quod etiam in Christo
+Filio Dei; qui cum esset in forma Dei, no rapinam
+arbitratus est ut esset aequalis Deo, sed se exinanivit
+formam servi accipiens <note>(Philipp. II, 5-7)</note>
+          </hi>. Quid in Deo
+servi forma pauperius? Quid in rege humilius quam
+ad participatum nostrae naturae pauperrimae voluntarie
+devenisse? Rex regnantium et Dominus dominantium
+servilem formam induitur. Judex omnium
+dominantibus tributum penset, ad Dominus creaturae
+deducitur in speluncam. Qui omnia comprehendit,
+coenaculi non invenit locum, sed in praesepio
+mutorum animalium projicitur. Mundus et sincerus
+humanae naturae patitur sordem, et per omnem nostram
+<pb ed="PL" n="874C"/>
+gradiens paupertatem, usque ad experimentum
+pervenit mortis. Videtis modum voluntariae paupertatis.
+Vita mortem gustare dignatur, judex adducitur
+in judicium, vitae omnium Dominus subit suffragium
+judicantis, Rex coelestium principatuum manus carnificum
+non repellit. Ad haec, inquit, exemplum humilitatis
+videat modum.</p>
+</div>
+
+<div type="textpart" n="17">
+        <head> <hi>Attici episcopi Constantinopoleos.</hi> </head>
+<p>Hodie Christus Dominus clementiae generationem
+suscepit. Nam divinae dignitatis jam antea habuerat,
+et adjecit porro clementiae. Verbum exinanitur, quod
+natura inexinanibile est. Se enim exinanivit formam
+servi accipiens <note>(Ibid., 7)</note>. Incarnabilis in carne fit.
+Nam <hi>Verbum caro factum est <note>(Joan. I, 14)</note>
+          </hi>. Qui tractari
+non potest propter incorporalem naturam, contrectatur.
+<pb ed="PL" n="874D"/>
+Qui initium non habet, fit sub initio corporali.
+Perfectus crescit, invertibilis proficit, dives in
+coenaculo fit. Qui comprehendit nubibus coelum, pannis
+involvitur. Rex ponitur in praesepio.</p>
+</div>
+
+<div type="textpart" n="18">
+        <head> <hi>Iconii episcopi.</hi> </head>
+
+<pb ed="PL" n="875A"/>
+<p>Nam quia idem est et Rex et Deus, et mortalitatem
+propter corporis dispensationem gustavit, dona
+sunt argumenta mysterii. Aurum offerunt, agnoscunt
+enim regem. Offerunt thus, Deus est enim cui offerunt.
+Adjiciunt etiam myrrham, propter eam quae est
+in mysterio mortalitatem passionis.</p>
+</div>
+
+<div type="textpart" n="19">
+        <head> <hi>Ejusdem.</hi> </head>
+<p>Nam nisi ille fuisset carnaliter procreatus, tu numquam
+fuisses spiritaliter recreatus; et nisi ille sustinuisset
+formam servilem, numquam tu adoptionis
+esses gloriam consecutus. Ideo in terram coelestis,
+ut tu terrenus recipiaris in coelum. Ideo Christus se
+evacuavit ut nos omnes ex ipsius plenitudine accipiamus <note>(Ibid., 16)</note>.
+Illius mors tua immortalitas facta
+<pb ed="PL" n="875B"/>
+est. Domini passio servi facta est altitudo. Tu vero
+beneficium in blasphemiam rapis.</p>
+</div>
+
+<div type="textpart" n="20">
+        <head> <hi>Attici episcopi Constantinopoleos.</hi> </head>
+<p> Siquidem dubium facit Unigeniti incarnatio
+et Virginis partus et communio passionum, et patibulum,
+et mors, et passio, is doceatur et sciat haec
+omnia causas fuisse salutis mundanae, sed ne haec quidem
+indigna esse divina clementia. Nam si turpe est
+Deo in habitare, turpius etiam virginem facere.
+Si vero virginem fingere contumeliam esse non
+duxit, nec habitare in ea turpitudinem judicavit. Et
+si pati malum est, passionibus liberare quantum est?
+Igitur et mortuus est immortalis morte, et mortem
+morte damnavit, et resurrexit, resurrectionem largiens
+nobis. Et haec omnia sustinet non natura Deitatis,
+<pb ed="PL" n="875C"/>
+sed assumptione carnis; Deitate quidem manens
+intactus juxta suam naturam, omnia vero perferens
+et patiens ut vitae aeternae nobis dux et auctor
+existeret.</p>
+</div>
+
+<div type="textpart" n="21">
+        <head> ACTIO DE CONFESSIONE CHARISII PRESBYTERI.</head>
+<p> Juxta piissimorum augustissimorumque principum
+Theodosii et Valentiniani congregata Ephesiorum
+metropoli ex omni prope orbe terrarum hac
+sanctissima synodo religiosissimorum episcoporum
+omnium sanctarum Ecclesiarum, et agente concilium
+et decernente ut firma maneret fides exposita per
+Spiritum sanctum a sanctis Patribus qui tunc temporis
+Nicaeae convenerant numero trecenti decem
+et octo, et disponente quae ad hanc rem pertinerent
+competentibus modis, Charisius quidam nomine presbyter
+
+<pb ed="PL" n="876A"/>
+et dispensator sanctae Ecclesiae Philadelphiae
+civitatis asseruit quosdam ex Lydia oriundos haereticos
+voluisse quidem suum errorem deponere, converti
+vero ad veritatis lumen et imbui catholicae Ecclesiae
+piis rectisque voluisse dogmatibus; deinde eos
+qui ad veritatem deducendi erant in pejorem inductos
+errorem et tamquam ex fovea in profundiorem foveam
+cecidisse. Asseruit namque Antonium et Jacobum
+habentes nomina presbyterorum de Constantinopoli
+descendisse cum epistolis commendatitiis Anastasii
+cujusdam et Photii, qui tunc temporis haeretico
+Nestorio adhaerebant, qui et ipsi nomina habebant
+presbyterorum; et cum deceat magis apostolicam et
+evangelicam fidei traditionem, quam etiam Patres
+exposuerunt qui Nicaeae convenerunt, eis praeponi
+<pb ed="PL" n="876B"/>
+qui ab errore convertuntur in veritatem et qui e tenebris
+in lucem cupiunt pervenire, obtulisse nescio
+quam impiissimorum dogmatum expositionem tamquam
+ordine symboli compositam, et ei subscribere
+illos miseros compulisse, et in hoc omnem impietatis
+excessisse mensuram. Et ut haec quae dicta sunt possint
+evidentius apparere, infra scriptus est etiam libellus
+oblatus a memorato presbytero Charisio, et
+impiae illius et pessimae fidei expositio de incarnatione
+unigeniti Filii Dei cum subscriptione etiam illorum
+qui decepti sunt.</p>
+<p>
+          <emph> <hi>Libellus Charisii.</hi> </emph>
+        </p>
+<p>Sanctissimae et Deo dilectae synodo mundanae
+quae in Ephesiorum metropolim congregata est a
+Charisio presbytero et dispensatore Ecclesiae Philadelphiae.
+<pb ed="PL" n="876C"/>
+Est quidem omnibus sapientibus exoptandum
+honorem debitum et convenientem patribus et
+maxime spiritalibus et praeceptoribus semper deferre.
+Si vero contigerit ut hi qui docere debeant, ea discentibus
+de fide garriant quae aures omnium mentesque
+laedere possint, necesse est ordinem commutare,
+et eos qui perverse docere contendant a discipulis
+magis redargui. Sed quoniam inter eos est Nestorius
+numerandus, malae suae opinionis fructus decerpsit,
+et qui de fide Christi pessime existimans et docens
+saepe quae eum docere non convenit, omnem orbem
+terrae conturbavit; adeo ut etiam pii principes censere
+cogantur hanc vestram sanctissimam synodum
+convenire, et rectae fidei dogmata confirmare: quod
+etiam sua clementia Dominus Deus indulsit ut ob supradictam
+causam vos omnes huc, Patres sanctissimi,
+<pb ed="PL" n="877A"/>
+conveniatis. Hujus causa ego ad vestrae sanctitatis
+genua provolutus affirmo, quod non solum ipse Nestorius,
+verum etiam impietatis ipsius particeps Anastasius
+et Photius presbyteri eamdem etiam in aliis
+civitatibus fidem pessimam disseminari cupientes,
+Jacobo cuidam sui simili favorem praestiterunt et praestant,
+ad colloquii societatem eum adhibentes et
+mensae, quem etiam per litteras tamquam orthodoxum
+gloriosissimis Lydiae episcopis commendarunt;
+qui talia admittit quae sanctitatem vestram, si
+ea cognoverit, commovebunt justas in eum competentesque
+poenas haec ferre, nec non etiam in eos qui
+ei patrocinantur et favent. Nam cum Philadelphiam
+civitatem Lydiae adventasset, simpliciores quosdam
+clericos decepit; et illa fide spreta quam Patres Nicaeae
+<pb ed="PL" n="877B"/>
+ediderunt, fidei alterae immo vero perfidiae subscribere
+compulit: et hoc illi simplicitate sua facere
+et subscribere hoc modo: <hi>Huic rectae fidei assentimur.</hi> 
+Quae expositio haereticae blasphemiae plenissima
+integra est cum subscriptione eorum quibus subreptum
+est; et quaeso ut ea coram vestra sanctimonia
+recitentur, ut intelligatur quomodo illi rectam fidem
+vertere conati sunt: nec non etiam litteras supra dictorum
+(recitari postulo) per quas Jacobum quidem
+haereticum, qui talia ausus est, orthodoxum esse testantur,
+me vero tamquam haereticum communicatione
+et ministerio submoverunt pietatis dogmata retinentem,
+sicut in subditis apparebit. His etenim recitatis,
+sanctitas vestra comperiet qualia sint ea quae
+illi adversum rectam fidem scelera commiserunt, quae
+<pb ed="PL" n="877C"/>
+per vestram sanctitatem penitus destruet Deus.</p>
+<p>
+          <emph> <hi>Charisii confessio.</hi> </emph>
+        </p>
+<p>Credo in unum Deum Patrem omnipotentem, Creatorem
+omnium, visibilium et invisibilium factorem.
+Et in unum Dominum Jesum Christum Filium ejus
+unigenitum, Deum de Deo, lumen de lumine, Deum
+verum de Deo vero, similis cum Patre substantiae:
+qui propter nos et nostram salutem descendit de
+coelis, incarnatus est, natus est ex sancta Virgine,
+homo factus est, crucifixus est pro nobis, mortuus
+est, resurrexit tertia die, ascendit in coelos, venturus
+judicare vivos et mortuos. Et in Spiritum veritatis
+paraclitum, similis substantiae cum Patre et Filio.
+Et in sanctam Ecclesiam catholicam, et in resurrectionem
+mortuorum, et in vitam aeternam. Ego
+<pb ed="PL" n="877D"/>
+Charisius obtuli libellum, sicut supra dictum est, et
+subscripsi manu mea.</p>
+</div>
+
+<div type="textpart" n="22">
+        <head>SYMBOLUM NESTORIANUM.</head>
+<p>Quisquis vel nunc primum instituitur ecclesiasticorum
+dogmatum scientia, vel ex quolibet haeretico
+<pb ed="PL" n="878A"/>
+errore in veritatem desiderat commigrare, eum discere
+convenit et confiteri quod: Credimus in unum
+Deum Patrem aeternum, qui neque postea coepit esse,
+sed antea et semper erat Deus, neque postea factus
+est Pater quod semper erat Deus et Pater. Credimus
+autem et in unum Filium Dei unigenitum ex substantia
+Patris, ut certe Filium, et ex substantia ejus
+cujus est et esse creditur Filius. Et in Spiritum sanctum,
+qui est ex Dei substantia: qui non est Filius,
+sed Deus per substantiam, utpote ejusdem substantiae
+cujus est Deus et Pater, ex quo est per substantiam. <hi>Nos enim,</hi> 
+ inquit, <hi>non spiritum mundi accepimus, sed
+spiritum qui est ex Deo <note>(I Cor. II, 12)</note>
+          </hi>; ab omni quidem
+creatura eum separans, Deo vero conjungens,
+ex quo est per substantiam praecipua quadam propriaque
+<pb ed="PL" n="878B"/>
+ratione praeter omnem aliam creaturam;
+quam non ex substantia sed ex causa operationis a
+Deo credimus factam. Et neque Filium putamus, neque
+per Filium essentiam cepisse. Confitemur autem
+ipsum per se Patrem perfectum sua persona, et
+Filium simili modo, et item Spiritum sanctum, salva
+manente nobis ratione pietatis, ut Patrem et Filium
+et Spiritum sanctum non tres diversas substantias
+esse credamus, sed unam eamdemque similitudinem
+Deitatis. Scire autem convenit etiam de dispensatione
+quam pro nostra salute in Domino Christo Dominus
+Deus implevit, quod Deus Verbum hominem perfectum
+assumpsit ex semine Abraham et ex David juxta
+praedicationem sanctarum Scripturarum, ejus naturae
+cujus et illi fuerant ex quorum semine erat, hominem
+<pb ed="PL" n="878C"/>
+natura perfectum, ex anima rationali et humana
+carne compositum; quem hominem nostrae naturae
+consimilem Spiritus sancti virtute in vulva Virginis
+fictum <hi>factum ex muliere, factum sub lege <note>(Gal. IV, 4)</note>
+          </hi>,
+ut omnes redimat a legis servitute, consecutos adoptionem
+quae est olim repromissa, inaestimabiliter
+sibi conjunxit, et mortem quidem experiri more hominum
+fecit, suscitavit vero a mortuis, et evexit in
+coelos, et sedere fecit ad dexteram Dei. Unde cum
+sit <hi>supra omnem principatum et potestatem et dominationem,
+et supra omne nomen nominandum, non in hoc
+tantum saeculo, sed etiam in futuro <note>(Ephes. I, 21)</note>
+          </hi>, ab
+omni creatura accepit venerationem ei tribuente. Et
+neque duos dicimus filios neque dominos, quorum
+unus Filius per substantiam Deus Verbum unigenitus
+<pb ed="PL" n="878D"/>
+Filius Patris, cui iste conjunctus, et habens filietatis
+participatum, etiam filii appellatione communicat, et
+Dominus per substantiam est Deus Verbum, cui iste
+conjunctus honori communicat. Et propterea neque
+duos dicimus filios neque duos dominos; quia cum
+<pb ed="PL" n="879A"/>
+sit manifestus is qui est per substantiam Dominus et
+Filius, inseparabilem habens cum eo conjunctionem;
+hic quoque qui pro nostra salute assumptus est, conrefertur,
+id est, <foreign xml:lang="greek">συναναφέρεται,</foreign> nuncupatione Filii et
+Domini, non quemadmodum unusquisque nostrum,
+qui per se ipsum filius est (unde et multi filii juxta
+beatum dicitur Paulum <hi>[Gal. III, 26]</hi>, sed solus is
+habens praecipuam conjunctionem ad Deum Verbum,
+filietatis dominationisque particeps, adimit quidem
+opinionem duorum filiorum et dominorum, praebet
+vero nobis conjunctionem ad Deum Verbum omnem
+habere de eo fidem et opinionem; pro quibus et venerationem,
+ utpote Dei relatio, ab omni accipit
+creatura.</p>
+<p>Unum igitur dicimus Filium et Dominum Jesum
+<pb ed="PL" n="879B"/>
+Christum, per quem omnia facta sunt; primitus quidem
+Deum Verbum intelligentes, qui est per substantiam
+Filius Dei et Dominus; deinde inducentes etiam
+assumptum filium <hi>de Nazareth, quem unxit Deus spiritu
+et virtute <note>(Act. X, 38)</note>
+          </hi>, quasi conjunctione ad
+Deum Verbum filietatis dominationisque participem;
+qui etiam secundus Adam juxta beatum Paulum vocatur <note>(I Cor. XV, 45)</note>,
+quasi ejusdem quidem naturae
+qua Adam, demonstrans autem nobis statum futurum,
+et qui tantam ab illo habet differentiam, quanta esse
+debeat inter eum qui futuri status arcana bona subministravit,
+et inter illum qui praesentium malorum
+dedit initium. Simili modo etiam secundus homo vocatur <note>(Ibid., 47)</note>,
+quasi qui secundum statum nobis
+monstrarit, quoniam prioris status princeps fuit
+<pb ed="PL" n="879C"/>
+Adam, illius mortalis et passibilis et omnium dolorum
+plenissimi, in quo etiam similitudinem ipsius
+accepimus. Secundum vero monstravit nobis Dominus
+Jesus, qui de coelis in futurum apparens, omnes
+nos in communionem suam perducet: <hi>Primus enim
+homo,</hi> inquit, <hi>est ex terra terrenus, secundus homo de
+coelo coelestis <note>(Ibid.)</note>
+          </hi>: id est, inde venturus ut nos
+omnes ad similitudinem sui perduceret. Unde infert: <hi>Qualis terrenus, tales etiam terreni; et qualis coelestis,
+tales etiam coelestes. Et sicut portavimus imaginem terreni,
+portemus et imaginem coelestis 
+ <note>(Ibid., 48, 49)</note>
+          </hi>. In
+eo apparens et in eo omnibus conspicienda qui judicandi
+sunt, occulta et invisibilis faciet judicium divina
+natura. <hi>Tempora enim ignorantiae despiciens
+Deus, nunc annuntiat hominibus ut omnes poenitentiam
+<pb ed="PL" n="879D"/>
+agant, eo quod statuit diem in qua judicaturus est orbem
+in viro quem statuit, fidem praebens omnibus, suscitans
+eum a mortuis <note>(Act. XVII, 30, 31)</note>
+          </hi>. Haec est
+<pb ed="PL" n="880A"/>
+ecclesiasticorum dogmatum assertio; et quisquis contra
+haec credat, anathema sit. Quisquis non accipit
+salutarem poenitentiam, anathema sit. Qui sanctum
+diem Paschae non facit juxta morem catholicae Ecclesiae,
+anathema sit.</p>
+<p> Budius Vinici Philadelpheus Tessarescaedecatites
+agnovi veram fidem orthodixiae, et rogavi sanctissimum
+episcopum Theophanium, et accessi ad sanctissimam
+et catholicam Ecclesiam, et anathematizo
+omnem haeresim, et maxime Tessarescaedecatitarum,
+in qua ante errabam, et assentio suprascriptae expositioni
+rectae fidei, anathematizans et eos qui non
+faciunt sanctum diem Paschae juxta morem catholicae
+et apostolicae Ecclesiae. Et juro per sanctam et homousion
+Trinitatem et per pietatem, et victoriam
+<pb ed="PL" n="880B"/>
+DD. NN. Fl. Theodosii et Fl. Valentiniani perpetuorum
+Augustorum. Et si quid ex his labefactavero,
+subjacebo legum severitati. Et recitatae mihi expositioni
+subscripsi per Esycum Philadelphium curialem,
+propterea quod litteras nescirem.</p>
+<p>Esytius Cerdanepi Philadelpheus curialis Tessarescaedecatites
+agnovi veram fidem orthodoxiae, et rogans
+accessi ad sanctam catholicam Ecclesiam; et anathematizo
+omnem haeresim, et maxime Tessarescaedecatitarum,
+et assentio suprascriptae expositioni rectae
+fidei, anathematizans et eos qui non faciunt sanctum
+diem Paschae juxta sanctam et catholicam et apostolicam
+Ecclesiam. Et juro per sanctam et homousion
+Trinitatem, et pietatem et victoriam Christi amantium
+principum Fl. Theodosii et Fl. Valentiniani perpetuorum
+<pb ed="PL" n="880C"/>
+Augustorum. Si quid autem ex his labefactavero,
+subjacebo legum severitati. Et subscripsi manu
+mea.</p>
+<p>Rufinus Philadelpheus Tessarescaedecatites agnovi
+veram fidem orthodoxiae, et rogans accessi ad sanctam
+et catholicam Ecclesiam, anathematizans omnem
+haeresim, et maxime Tessarescaedecatitarum, et
+assentio cum omni familia suprascriptae expositioni
+rectae fidei, anathematizans eos qui non faciunt sanctum
+diem Paschae juxta sanctam et catholicam et
+apostolicam Ecclesiam. Et juro per sanctam et homousion
+Trinitatem, et per pietatem et victoriam
+Christi amantium principum Fl. Theodosii et Valentiniani
+perpetuorum Augustorum. Si quid autem labefactavero,
+subjacebo cum omni familia legum severitati.
+<pb ed="PL" n="880D"/>
+Et recitata mihi expositione explicita, subscripsi
+meo arbitrio et voluntate.</p>
+<p>Eugenius Disphiladelpheus Tessarescaedecatites
+<pb ed="PL" n="881A"/>
+agnovi cum omni familia veram fidem orthodoxiae,
+et rogavi sanctissimum episcopum Theophanium, et
+accessi ad sanctissimam et catholicam Ecclesiam; et
+anathematizo omnem haeresim, et maxime Tessarescaedecatitarum,
+et eos qui non faciunt sanctum diem
+Paschae juxta sanctam et catholicam et apostolicam
+Ecclesiam. Et assentio cum omni familia suprascriptae
+expositioni rectae fidei. Et juro per sanctam et homousion
+Trinitatem, et pietatem et victoriam Christi
+amantium principum Fl. Theodosii et Fl. Valentiniani
+perpetuorum Augustorum. Si quid autem ex his
+labefactavero, subjacebo cum omni familia legum severitati.
+Recitata mihi et placita expositione, subscripsi
+manu mea.</p>
+<p>Faustinus laicus Disphiladelpheus Tessarescaedecatita
+<pb ed="PL" n="881B"/>
+agnovi veram fidem orthodoxiae, et rogavi sanctissimum
+episcopum Theophanium, et accessi ad
+sanctissimam et catholicam Ecclesiam; et anathematizo
+omnem haeresim, et maxime Tessarescaedecatitarum,
+in qua ante errabam. Et assentio suprascriptae
+expositioni rectae fidei, anathematizans etiam eos qui
+non faciunt sanctum diem Paschae juxta morem sanctae
+catholicae Ecclesiae. Et juro per sanctam homousion
+Trinitatem, et per pietatem et victoriam principum
+Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum.
+Si quid autem ex his labefactavero, subjacebo
+legum severitati. Et recitata mihi expositione,
+accessi cum omni familia, et subscripsi manu
+mea.</p>
+<p>Damalius et Alexander per manum Euprepii filii
+<pb ed="PL" n="881C"/>
+Theodori reverentissimi diaconi agnovimus orthodoxiam,
+et rogavimus sanctissimum episcopum Theophanium,
+et accessimus ad catholicam Ecclesiam,
+anathematizantes omnem haeresim, et maxime Tessarescaedecatitarum,
+in qua ante errabamus, et eos
+qui non faciunt sanctum diem Paschae juxta morem
+orthodoxorum. Et recitata nobis expositione, juravimus
+per venerabile jusjurandum sanctissimae Trinitatis,
+et per victoriam et salutem dominorum nostrorum
+Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum
+nihil ex suprascriptis labefactaturos. Et credentes
+cum familiis nostris subscripsimus.</p>
+<p>Fl. Nymphidianus Disphiladelpheus scholasticus
+omnibus dogmatibus et moribus Tessarescaedecatitarum,
+qui non admittunt dogmata orthodoxorum, renuntio,
+<pb ed="PL" n="881D"/>
+et profiteor communicare fidei orthodoxorum
+in omnibus et eam admittere.</p>
+<p>Polychronius Tatiani et Philadelpheus per manum
+Fl. Esyci Cerdaliheli Philadelphei curialis, propterea
+quod tarde scriberem, agnovi orthodoxiam; et
+<pb ed="PL" n="882A"/>
+rogans sanctissimum episcopum Theophanium, accessi
+ad catholicam Ecclesiam, anathematizans omnem haeresim
+et maxime Tessarescaedecatitarum, in qua ante
+errabam, et eos qui non faciunt sanctum diem Paschae
+juxta morem orthodoxorum. Et recitata mihi expositione,
+juravi per venerabile jusjurandum sanctissimae
+Trinitatis, et per victoriam et salutem dominorum Fl.
+Theodosii et Fl. Valentiniani perpetuorum Augustorum,
+nihil me ex suprascriptis labefactaturum. Et
+credo cum omni familia, et placent mihi omnia suprascripta.
+Polychronius mutuatus sum manum (Esycii).</p>
+<p>Eustathius Marcelli Philadelpheus aurifex Tessarescaedecatitarum,
+agnovi orthodoxiam; et rogans
+sanctissimum Theophanium episcopum, accessi meo
+arbitrio et voluntate ad sanctissimam Dei et catholicam
+<pb ed="PL" n="882B"/>
+et orthodoxorum Ecclesiam, anathematizans omnem
+haeresim, et maxime Tessarescaedecatitarum, et
+eos qui non faciunt sanctum diem Paschae juxta morem
+orthodoxorum. Et juravi per sanctam Trinitatem,
+et per pietatem Christi amantium principum Fl. Theodosii
+et Fl. Valentiniani perpetuorum Augustorum, si
+quid ex suprascriptis labefactavero, subjacere me
+legum severitati. Et subscripsi manu mea.</p>
+<p> Eutytius Disphiladelpheus agnovi orthodoxiam;
+et rogans sanctissimum episcopum Theophanium, accessi
+meo arbitrio et voluntate ad sanctissimam Dei
+et catholicam et orthodoxam Ecclesiam, anathematizans
+omnem haeresim, et maxime Tessarescaedecatitarum,
+et eos qui non faciunt sanctum diem Paschae
+juxta morem orthodoxorum. Et juravi per sanctam
+<pb ed="PL" n="882C"/>
+Trinitatem, et per pietatem Christi amantium principum
+Fl. Theodosii et Fl. Valentiniani perpetuorum
+Augustorum, si quid ex his suprascriptis labefactavero,
+subjacere me legum severitati. Et subscripsi
+manu mea.</p>
+<p>Stratonicus Emonii Philadelpheus Tessarescaedecatites
+agnovi orthodoxiam; et rogans sanctissimum
+episcopum Theophanium, accessi ad sanctam Dei catholicam
+et apostolicam Ecclesiam, anathematizans
+omnem haeresim, et maxime Tessarescaedecatitarum,
+et eos qui non faciunt sanctum diem Paschae juxta
+morem orthodoxorum. Et juravi per sanctam Trinitatem,
+et per pietatem Christi amantium principum
+Fl. Theodosii et Fl. Valentiniani perpetuorum Augustorum,
+si quid de suprascriptis labefactavero, subjacere
+<pb ed="PL" n="882D"/>
+me legum severitati. Et subscripsi per nepotem
+meum Alexandrum, propterea quod litteras nescirem.</p>
+<p>Theodoretus et Alexander et Philadelpheus subscripsimus
+per unum ex nobis Alexandrum, et agnovimus
+<pb ed="PL" n="883A"/>
+orthodoxiam; et rogantes sanctissimum episcopum
+Theophanium, accessimus ad sanctam Dei
+catholicam et apostolicam orthodoxam Ecclesiam.
+Et anathematizamus omnem haeresim, et maxime
+eorum qui non faciunt sanctum diem Paschae juxta
+morem orthodoxorum. Et juravimus per sanctam Trinitatem,
+et per pietatem et victoriam dominorum
+nostrorum Fl. Theodosii et Fl. Valentiniani perpetuorum
+augustorum, si quid de suprascriptis labefactaverimus,
+subjacere nos legum severitati. Et recitata
+nobis hac expositione, subscripsimus.</p>
+<p>Marinus Evethi per manum Neorii lectoris orthodoxorum
+agnovi orthodoxiam; et rogans sanctissimum
+episcopum Theophanium, accessi ad sanctam
+Dei catholicam et apostolicam Ecclesiam. Et anathematizo
+<pb ed="PL" n="883B"/>
+omnem haeresim, et eos qui non faciunt sanctum
+diem Paschae juxta morem orthodoxorum. Et
+juravi per sanctam Trinitatem, et per pietatem et victoriam
+dominorum nostrorum Fl. Theodosii et Fl.
+Valentiniani perpetuorum Augustorum, et juravi per
+venerabile jusjurandum si quid de suprascriptis labefactavero,
+subjacere me legum severitati. Et subscripsi.</p>
+<p>Padicius Philadelpheus subscripsi manu mea, et
+agnovi orthodoxiam; et rogans sanctissimum episcopum
+Theophanium, accessi ad sanctam Dei catholicam
+et apostolicam orthodoxorum Ecclesiam, anathematizans
+omnem haeresim, et maxime Tessarescaedecatitarum,
+et eos qui non faciunt sanctum diem Paschae
+juxta morem orthodoxorum. Et juravi per venerabile
+<pb ed="PL" n="883C"/>
+jusjurandum, si quid de suprascriptis labefactavero,
+subjacere me legum severitati. Et recitata mihi expositione,
+subscripsi manu mea.</p>
+<p>Cyriacus Philadepheus, unus de haeresi Novatianorum,
+agnovi orthodoxiam; et rogans sanctissimum
+episcopum Theophanium, accessi ad sanctam Dei
+catholicam et apostolicam Ecclesiam, anathematizans
+omnem haeresim, et maxime Catharon. Et juravi
+per venerabile jusjurandum, si quid de suprascriptis
+labefactavero, subjacere me legum severitati. Et recitata
+mihi expositione, subscripsi per Eusebium
+ Galliopistri.</p>
+<p>Eusenius Philadelpheus, nauta, agnovi orthodoxiam;
+et rogans sanctissimum episcopum Theophanium,
+accessi ad sanctam Dei catholicam orthodoxorum Ecclesiam,
+<pb ed="PL" n="883D"/>
+anathematizans omnem haeresim. Et juravi
+per venerabile jusjurandum nihil me de suprascriptis
+labefactare. Et subscripsi manu mea.</p>
+<p>
+          <pb ed="PL" n="884A"/>Diomedes habitans in vico Caccaba agnovi orthodoxiam;
+et rogans sanctissimum episcopum Theophanium,
+accessi voluntate mea ad sanctam Dei catholicam
+et apostolicam Ecclesiam orthodoxorum,
+anathematizans omnem haeresim, et maxime Tessarescaedecatitarum,
+in qua antea errabam. Et juro per
+sanctam et homousion Trinitatem, et per victoriam
+et per pietatem dominorum perseveraturum me in
+suprascriptis et nihil labefactaturum et in omnibus
+servaturum orthodoxorum fidem. Et si fuero deprehensus
+labefactans aliquid de placitis, subjacebo legum
+severitati. Et audita expositione, subscripsi manu
+mea.</p>
+<p>Julianus Disphiladelpheus agnovi orthodoxiam, et
+accessi ad sanctam Dei catholicam et apostolicam
+<pb ed="PL" n="884B"/>
+Ecclesiam, anathematizans omnem haeresim, et
+maxime Tessarescaedecatitarum. Et juravi venerabile
+jusjurandum, si quid de suprascriptis labefactavero,
+subjacere me legum severitati. Et aegrotans subscripsi
+per Martyrium lectorem.</p>
+<p> Eutychius de vico Aulacis, primus Tessarescaedecatitarum
+haereseos, agnovi veram fidem orthodoxiae;
+et rogans sanctissimum episcopum Theophanium et
+reverentissimum episcopum Jacobum et reverentissimum
+presbyterum et dispensatorem Charisium, accessi
+ad sanctam catholicam et apostolicam Ecclesiam,
+anathematizans omnem haeresim, et maxime
+Tessarescaedecatitarum, in qua ante errabam; et assentio
+suprascriptae expositioni rectae fidei, anathematizans
+eos qui non faciunt sanctum diem Paschae
+<pb ed="PL" n="884C"/>
+juxta morem catholicae et apostolicae sanctae Ecclesiae.
+Et juravi per sanctam et homousion Trinitatem,
+et per pietatem et victoriam dominorum Flavii Theodosii
+et Flavii Valentiniani perpetuorum Augustorum:
+si quid vero de suprascriptis labefactavero,
+subjacebo legum severitati. Et subscripsi manu
+mea.</p>
+<p>Patricius presbyter de vico Parazioxili per manum
+Maximi compresbyteri, eo quod litteras nescirem,
+agnovi veram fidem orthodoxiae; et rogavi religiosissimum
+episcopum Theophanium et reverentissimum
+presbyterum Charisium, et rogavi quam maturius
+communicare sanctae Dei catholicae et apostolicae Ecclesiae
+orthodoxorum; et anathematizo omnem haeresim,
+et maxime Tessarescaedecatitarum, eos qui non
+<pb ed="PL" n="884D"/>
+faciunt sanctum diem Paschae juxta morem Ecclesiae.
+Et juravi per sanctam et vivificam Trinitatem, et per
+peitatem et victoriam DD. NN. Fl. Theodosii et Fl. Valentiniani
+<pb ed="PL" n="885A"/>
+perpetuorum Augustorum, si quid de his
+labefactavero, subjacere me legum severitati.</p>
+<p>Zenon de territorio Sagari poeta Tessarescaedecatitarum
+haereseos, agnovi veram fidem orthodoxiae;
+et rogans sanctissimum episcopum Theophanium et
+reverentissimum chorepiscopum Jacobum et reverentissimum
+presbyterum et dispensatorem Charisium,
+accessi ad sanctissimam et catholicam Ecclesiam,
+anathematizans omnem haeresim, et maxime
+Tessarescaedecatitarum, in qua ante errabam. Et assentio
+ superscriptae expositioni orthodoxorum, anathematizans
+eos qui non faciunt sanctum diem Paschae
+juxta morem catholicae Ecclesiae. Et juro per sanctam
+et homousion Trinitatem, et victoriam DD. NN. Fl.
+Theodosii et Fl. Valentiniani perpetuorum augustorum.
+<pb ed="PL" n="885B"/>
+Si quid autem de suprascriptis labefactavero,
+subjacebo legum severitati. Hanc manum ei commodavi
+Flavius Palladius, quod praesens litteras nesciret.</p>
+<p>His igitur recitatis, decrevit sancta synodus aliam
+fidem nulli licere proferre vel conscribere vel componere,
+praeter illam quae constituta est a sanctis
+Patribus qui Nicaea in sancto Spiritu convenerunt:
+illos vero qui audeant fidem alienam vel
+componere vel proferre volentibus convertere ad
+agnitionem veritatis ex paganismo, sive ex Judaismo,
+sive ex aliqualibet haeresi, eos, sive episcopi sint
+aut clerici, alienos esse episcopos episcopatu, clericos
+clericatu; si vero laici sint, anathema esse. Simili
+modo si qui deprehensi forent, sive episcopi, sive
+clerici, vel laici, vel credentes vel docentes ea quae
+<pb ed="PL" n="885C"/>
+scripta sunt in expositione quae a Charisio presbytero
+prolata est de incarnatione unigeniti Filii Dei, aut
+certe scelerata et perversa Nestorii dogmata, quae
+<pb ed="PL" n="886A"/>
+etiam infra scripta sunt, eos subjacere sententiae sanctae
+et mundanae synodi; ut sit perspicuum episcopum
+quidem alienum futurum episcopatu et fore depositum;
+clericum vero simili modo a clericatu summovendum;
+si vero laicus sit, et eum fore anathema, sicut supra
+dictum est.
+</p>
+      </div>
+
+<div type="textpart" n="23">
+        <head>EXCERPTA.</head>
+<p>
+          <emph> <hi>Ex libro ipsius Nestorii, ex quaternione</hi> XVI, <hi>de
+dogmate.</hi> </emph>
+        </p>
+<p>Quoties igitur sancta Scriptura dictura est vel generationem
+Christi ex beata Virgine vel mortem,
+nusquam Deum dicit, sed aut Christum aut Jesum aut
+Dominum; quoniam haec tria naturas indicant duas,
+modo hanc, modo illam, modo utramque. Est autem
+tale quod dico. Quoties nobis generationem ex Virgine
+<pb ed="PL" n="886B"/>
+Scriptura commemorat, quid dicit? <hi>Misit Deus
+Filium suum <note>(Gal. IV, 4)</note>
+          </hi>. Non dicit: <hi>Misit Deus Verbum.</hi> 
+Sed utitur eo nomine quod naturas indicat duas.
+Quia enim Filius homo est et Deus, dicit, <hi>Misit Deus
+Filium suum factum ex muliere;</hi> ut si audieris factum
+ex muliere, pudeat etiam nomen positum quod naturas
+indicat duas, ut generatione quidem ex beata Virgine
+Filium voces. Filium enim peperit Dei Virgo <foreign xml:lang="greek">Χριστοτόκος.</foreign>
+ Quoniam vero Filius Dei duplex est in
+naturis, non peperit quidem Filium Dei, sed peperit
+hominem qui est filius propter conjunctum Filium.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XXI.</emph>
+        </p>
+<p>Vide quid accidat, haeretice. Non invideo nomen
+Virgini <foreign xml:lang="greek">Χριστοτόκῳ.</foreign> Fateor enim reverendam esse
+<pb ed="PL" n="886C"/>
+eam quae conceperit Deum, per quam transierit Dominus
+omnium, per quam justitiae sol illuxerit; sed
+porro suspicor plausum. Quomodo hoc quod dixi
+<pb ed="PL" n="887A"/> <hi>transierit?</hi> 
+ Non dixi <hi>transierit</hi> pro eo quod est natus.
+Neque enim tam cito meorum egomet obliviscor.
+Transisse Deum per Virginem <foreign xml:lang="greek">Χριστοτόκον</foreign> a Scriptura
+perdoctus sum; natum, non edoctus sum.</p>
+<p> <hi>Item post alia.</hi> Nusquam divina Scriptura Deum ex
+Virgine <foreign xml:lang="greek">Χριστοτόκῳ</foreign> asserit natum, sed Jesum Christum,
+Filium, Dominum. Haec omnes confiteamur.
+Quae enim docuit divina Scriptura qui non statim accipit,
+miser est: <hi>Surge, et accipe puerum et matrem
+ejus <note>(Matth. II, 13)</note>
+          </hi>. Haec angelorum vox est, immo
+tua. Fortasse generationem ipsius noverat archangelus: <hi>Surge et accipe puerum et matrem ejus.</hi> 
+ Non
+dixit: <hi>Surge, et accipe Deum et matrem ejus.</hi> </p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XIX.</emph>
+        </p>
+<p>
+          <pb ed="PL" n="887B"/>Quid igitur dicebamus? <hi>Ne timeas accipere Mariam
+conjugem tuam; quod enim in ea natum est</hi> (sive natum
+sive factum dixerimus, sensui nihil nocet), <hi>quod
+enim in ea natum est, ex Spiritu sancto est <note>(Matth. I,
+20)</note>
+          </hi>. Si dixerimus quod Deus Verbum natum est in
+carne. Est enim aliud simul esse cum nascente, aliud
+nasci. <hi>Quod enim in ea natum est, ex Spiritu sancto est;</hi> 
+hoc est, Spiritus sanctus creavit id quod est in ea. Viderunt
+igitur Patres, utpote scientes sanctarum Scripturarum,
+quod si eum qui incarnatus est natum dixerimus,
+invenietur Deus Verbum creatura Spiritus sancti, aut
+duos patres habens. Si vero factum dixerimus, invenietur
+Deus Verbum creatura Spiritus sancti. Fugientes
+igitur generationis dictionem, dixerunt ita: <hi>Qui descendit
+propter nostram salutem et incarnatus est.</hi> Quid
+<pb ed="PL" n="887C"/>
+est <hi>incarnatus?</hi> non conversus a Deitate in carnem.
+Quod dixerunt <hi>incarnatus ex Spiritu sancto,</hi> secuti sunt
+evangelistam. Nam cum evangelista venisset in <foreign xml:lang="greek">ἐνανθρώπησιν,</foreign>
+fugit generationem de Verbo dicere, et dixit
+incarnationem. Audi ubi: <hi>Et Verbum caro factum est <note>(Joan. I, 14)</note>
+          </hi>.
+Non dixit Verbum per carnem factum.
+Ubi enim aut apostoli aut evangelistae Filii faciunt
+mentionem, non dicunt natum ex muliere. Adverte
+quaeso ubi dicunt nomen Filii; et quod natum est ex
+muliere, dicunt natum; ubi vero Verbi faciunt mentionem,
+nemo audet dicere generationem per humanitatem.
+ Audi beatum Joannem evangelistam cum
+venisset ad Verbum et <foreign xml:lang="greek">ἐνανθρώπησιν</foreign> ejus; audi quid
+dicat: <hi>Verbum caro factum est,</hi> hoc est, assumpsit
+carnem; <hi>et habitavit in nobis,</hi> hoc est, nostram induit
+<pb ed="PL" n="888A"/>
+naturam; <hi>et habitavit in nobis, et vidimus gloriam
+ipsius</hi> Filii. Non dixit: <hi>Vidimus generationem Verbi.</hi> </p>
+<p>
+          <emph> <hi>Ex quaternione</hi> XV.</emph>
+        </p>
+<p>Ita etiam Christum secundum carnem propter conjunctionem
+quam habet cum Deo Verbo, Deum nominamus,
+scientes esse hominem qui apparet. Audi
+utraque Paulum praedicantem: <hi>Ex Judaeis,</hi> inquit, <hi>Christum secundum carnem, qui est supra omnes Deus <note>(Rom. IX, 5)</note>
+          </hi>.
+Prius hominem confitetur, deinde conjunctione
+ad Deum dicit Deum eum qui apparet, ne
+quis Christianitatem hominis putet esse cultricem.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XXVII.</emph>
+        </p>
+<p>Sed quemadmodum dicebamus Deum omnium opificem
+et Deum Mosen: <hi>Deum enim,</hi> inquit, <hi>posui te
+<pb ed="PL" n="888B"/>
+Pharao <note>(Exod. VII, 1)</note>
+          </hi>; et filium Dei, <hi>Filius enim,</hi> inquit, <hi>primogenitus mihi Israel;</hi> 
+ et quemadmodum dicimus
+christum Saul: <hi>Non enim,</hi> inquit, <hi>imponam
+manum meam super ipsum, quod christus Dominus
+est <note>(I Reg. XXIV, 7)</note>
+          </hi>; similiter et Cyrum: <hi>Haec dicit,</hi> 
+inquit, <hi>Dominus christo meo Cyro <note>(Isa. XLV, 1)</note>
+          </hi>; et
+Babylonium sanctum: <hi>Ego enim,</hi> inquit, <hi>praecipio
+ipsis sanctificatis, et ego duco ipsos <note>(Isa. XIII, 3)</note>
+          </hi>; ita
+dicimus et Dominum Christum et Deum et Filium et
+sanctum; sed communio quidem omnium similis
+est, dignitas vero non eadem.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XV.</emph>
+        </p>
+<p> <hi>Hoc autem sentite in vobis quod et in Christo Jesu,
+qui cum in forma Dei esset, se exinanivit formam servi
+<pb ed="PL" n="888C"/>
+accipiens <note>(Philipp. II, 5-7)</note>
+          </hi>. Non dicit: <hi>Hoc sentite in
+vobis quod et in Deo Verbo, quod cum in forma Dei esset,
+formam servi accepit.</hi> Sed cum dicat Christum
+quasi duarum naturarum appellationem, sine periculo
+eum et formam servi quam accepit et Deum nominavit,
+cum ea sine peccato dicatur de naturarum
+duplici et separabili ratione.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XVI.</emph>
+        </p>
+<p> <hi>Ut in nomine,</hi> inquit, <hi>Jesu omne genu flectatur coelestium
+et terrenorum et infernorum, et omnis lingua
+confiteatur quia Dominus Jesus Christus in gloria est
+Dei Patris <note>(Ibid., 10, 11)</note>
+          </hi>. Propter illum qui portavit,
+eum qui portatus est colo; propter invisibilem veneror
+eum qui apparet: numquam ab eo qui apparet
+<pb ed="PL" n="889A"/>
+Deus separatur. Ideo nec ego honorem separo. Separo
+naturas, sed unam facio venerationem.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XVII, <hi>de dogmate.</hi> </emph>
+        </p>
+<p>Erat quidem Deus Verbum et ante incarnationem
+Filius et Deus cum Patre. Sumpsit vero novissimis
+temporibus servi formam. Sed cum sit et antea Filius,
+et ita vocetur post assumptionem, non potest vocari
+divisus Filius, ne duos filios constituamus. Sed quia
+illi conjunctus est qui erat a principio Filius, quique
+ipsi conjunctus est, non potest secundum dignitatem
+filietatis, aio, non secundum naturas. Propterea
+Deus Verbum nominatur Christus, quia habet conjunctionem
+cum Christo perpetuam.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XV.</emph>
+        </p>
+<p>
+          <pb ed="PL" n="889B"/> Inconfusam igitur servemus naturarum conjunctionem,
+confiteamur in homine Deum, colamus
+quadam divina conjunctione cum Deo omnipotenti
+coadorandum hominem.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> VI.</emph>
+        </p>
+<p>Considerate et quid his continuo inferatur: <hi>Ut misericors,</hi> 
+inquit, <hi>fieret et fidelis pontifex ad Deum, qui
+in eo quod passus est ipse tentatus, potens est illi qui
+tentatur auxiliari <note>(Heb. II, 17, 18)</note>
+          </hi>. Ergo qui passus
+est, pontifex misericors. Passibile autem templum,
+non vivificus templi ejus quod passum est Deus</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XVII.</emph>
+        </p>
+<p>Ut sciatis, <hi>inquit,</hi> quanta erat conjunctio Divinitatis,
+cum etiam in infante caro Dominica cerneretur.
+<pb ed="PL" n="889C"/>
+Erat enim idem infans et infantis Dominus. Laudastis
+vocem; sed nolite eam parum curiose laudare. Dixi
+enim quod idem erat infans et habitator infantis.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> I</emph>
+        </p>
+<p>Communes enim sunt Trinitatis operationes et tantum
+substantiis dividendae. Unigeniti vero praeclara
+gloria aliquando Patri assignatur: <hi>Est enim,</hi> inquit, <hi>Pater meus qui clarificat me 
+ <note>(Joan. VIII, 34)</note>
+          </hi>; aliquando
+Spiritui, <hi>Spiritus enim,</hi> inquit, <hi>veritatis clarificabit
+me <note>(Joan. XVI, 14)</note>
+          </hi>, aliquando Christi potestati.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XVI.</emph>
+        </p>
+<p>Hic est qui dicit: <hi>Deus, Deus meus, ut quid me dereliquisti <note>(Matth. XXVII, 46)</note>
+          </hi>?
+Hic est qui tridui gustavit
+<pb ed="PL" n="890A"/>
+mortem. Adoro vero eum cum Deitate, quasi divinae
+auctoritatis cooperatorem.</p>
+<p> <hi>Et post alia.</hi> Propter illum qui portavit, eum qui
+portatus est colo, et propter occultum veneror apparentem.
+Numquam ab eo qui apparet Deus separatur.
+Ideo nec ego ab eo honorem separo. Separo naturas,
+sed unam facio venerationem. Non est Deus ipse per
+se, qui est fictus ex Spiritu; non Deus ipse per se,
+qui est sepultus in monumento. Nam si ita esset,
+essemus certe hominum mortuorumque cultores. Sed
+quia in assumpto Deus est, ex eo qui assumpsit is
+qui assumptus est, quasi assumenti conjunctus, nuncupatur
+Deus.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione tertio in haereticis, cum ae
+Spiritu diceret.</hi> </emph>
+        </p>
+<p>
+          <pb ed="PL" n="890B"/>Quomodo enim sit servus, <hi>inquit,</hi> qui cum Filio
+operatur et Patre? Et si quis requirat opera Spiritus,
+inveniet ea non distantia operibus Patris et Filii, non
+quia una Deitas dividatur, sed quia divina Scriptura
+ea quae sunt unius virtutis singulis substantiis dispertiat,
+ut Trinitatis similitudo ex temporibus operum
+coeperit. Deus <hi>Verbum factum est caro et habitavit
+in nobis <note>(Joan. I, 14)</note>
+          </hi>. Considere sibi fecit assumptum
+hominem Pater <note>(Ephes. II, 6)</note>. <hi>Dixit</hi> enim <hi>Dominus
+Domino meo, sede ad dexteram meam <note>(Ps. CIX, 1)</note>
+          </hi>.
+Ejus qui assumptus est gloriam clarificavit Spiritus: <hi>Quando enim venerit Spiritus veritatis, ipse me clarificabit <note>(Joan. XVI, 14)</note>
+          </hi>.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> VI.</emph>
+        </p>
+<p>
+          <pb ed="PL" n="890C"/>Cum de Christo diceret quod missus esset denuntiare
+captivis remissionem <note>(Luc. IV, 18)</note>, quasi Apostolus
+addidit hoc etiam et dixit: <hi>Hic qui fidelis factus
+est pontifex <note>(Hebr. II, 17)</note>
+          </hi>. Factus est enim hic,
+non perpetuo antea fuerat. Hic qui paulatim in pontificis
+profecit, haeretice, dignitatem. Audi vocem tibi
+hoc evidentius declamantem: <hi>Qui in diebus,</hi> inquit, <hi>carnis suae preces supplicationesque ad eum qui posset
+illum salvum a morte facere, cum clamore valido et lacrymis
+offerens; et exauditus pro sua reverentia, quidem
+cum esset Filius, didicit ex illis quae passus est
+obedientiam; et consummatus, factus est omnibus obtemperantibus
+sibi causa salutis aeternae 
+ <note>(Hebr. V, 7-9)</note>
+          </hi>.
+Consummatur autem id quod paulatim proficit, haeretice.
+<pb ed="PL" n="891A"/>
+ De quo etiam et Joannes in Evangeliis clamat: <hi>Jesus proficiebat aetate et sapientia et gratia 
+ <note>(Luc.
+II, 52)</note>
+          </hi>. Quibus congrue etiam Paulus dicens: <hi>Consummatus,</hi> 
+inquit, <hi>factus est obtemperantibus sibi causa salutis
+aeternae, appellatus a Deo pontifex secundum ordinem
+Melchisedech <note>(Hebr. V, 9, 10)</note>
+          </hi>.</p>
+<p> <hi>Et post alia.</hi> Pontifex, <hi>inquit,</hi> vocatur. Cur igitur
+diversa sentis Paulo? Cur impassibilem Deum Verbum
+corpore terreno commiscens, passibilem pontificem
+facis?</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> VII.</emph>
+        </p>
+<p> <hi>Unde, fratres, sanctae vocationis coelestis participes,
+considerate apostolum et pontificem confessionis nostrae
+Jesum fidelem ei qui fecit ipsum <note>(Hebr. III, 1, 2)</note>
+          </hi>.</p>
+<p> <hi>Et post alia.</hi> Cum sit igitur nobis hic solus pontifex,
+<pb ed="PL" n="891B"/>
+condolens sive cognatus et firmus, de ejus fide
+nusquam depellamini. Ipse enim nobis ex promissa
+benedictione ex semine Abrahae missus est, utpote
+pro se et suo genere corporis sacrificium offerens.
+Notandum quod confiteatur omnem pontificem sacrificio
+indigere; et cum excipiat Christum quasi non
+indigentem, in his, inquit, eum pro se offerre et
+gerere sacrificium.</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> IV.</emph>
+        </p>
+<p>Audite igitur et dicta diligenter inspicite: <hi>Qui
+manducat,</hi> inquit, <hi>carnem meam <note>(Joan. VI, 56)</note>
+          </hi>. Memento
+quod de carne dicamus, et quod non a me
+carnis nomen fingitur, ne videar illis falsus interpres. <hi>Qui manducat,</hi> 
+ inquit, <hi>carnem meam et bibit sanguinem
+meum.</hi> Numquid dixit: Qui manducat Deitatem
+<pb ed="PL" n="891C"/>
+meam, et qui bibit Deitatem meam? <hi>Qui manducat
+carnem meam, et qui bibit sanguinem meum, in me manet,
+et ego in ipso.</hi> </p>
+<p> <hi>Et post alia.</hi> Sed ad <foreign xml:lang="greek">προκείμενον</foreign> veniamus. <hi>Qui
+manducat carnem meam, et bibit sanguinem meum, in
+me manet, et ego in ipso.</hi> Mementote quod de carne
+dicamus: <hi>Sicut misit me vivus Pater <note>(Ibid., 58)</note>
+          </hi>, me
+qui appareo. Sed fortasse ego non recte interpretor.
+Videamus ex his quae sequuntur. <hi>Sicut misit me vivus
+Pater.</hi> Ille dicit de Deitate, ego de humanitate. Videamus
+qui sit pravus interpres. <hi>Sicut misit me vivus
+Pater.</hi> Haereticus dicit quod Deitatem hic misit me
+Deum Verbum. <hi>Sicut misit me vivus Pater,</hi> juxta illos, <hi>et ego vivo</hi> 
+ Deus Verbum <hi>propter Patrem.</hi> Quid
+postea? <hi>Qui manducat me, et ille vivet.</hi> Quid manducamus?
+Deitatem, an carnem?</p>
+<p>
+          <emph>
+            <pb ed="PL" n="892A"/> <hi>Ejusdem ex quaternione</hi> XVI.</emph>
+        </p>
+<p>Et tamen, <hi>inquit,</hi> si totum novum scrutatus fueris
+Testamentum, nusquam in eo invenias mortem Deo
+assignatam, sed aut Christo, aut Filio, aut Domino.
+Nam Christus et Filius et Dominus, cum de Unigenito
+a sancta Scriptura dicitur, naturas duas ostendit;
+et aliquando significat Deitatem, aliquando humanitatem,
+aliquando utrumque. Ut cum Paulus
+scribens praedicat: <hi>Cum inimici essemus, reconciliati
+sumus Deo per mortem Filii ejus <note>(Rom. V, 10)</note>
+          </hi>, humanitatem
+significat Filii. Porro cum idem dicat ad Hebraeos: <hi>Deus locutus est nobis in Filio, per quem et
+saecula fecit 
+ <note>(Hebr. I, 2)</note>
+          </hi>, Deitatem Filii significat.
+Neque enim caro fecit saecula, quae post multa saecula
+facta est.</p>
+<p>
+          <pb ed="PL" n="892B"/> <hi>Et post alia.</hi> Non Deitas fratrem habuit Jacobum;
+nec Dei Verbi denuntiamus mortem, Dominicum sanguinem
+et corpus manducantes</p>
+<p>
+          <emph> <hi>Ejusdem ex quaternione</hi> XXIII.</emph>
+        </p>
+<p>Video, <hi>inquit,</hi> populum nostrum habere ingentem
+reverentiam et ardentissimam pietatem, sed in dogmate
+ <foreign xml:lang="greek">θεογνωσίας</foreign> ignorantia labi. Id autem non esse
+crimen populi, sed, ut honeste dicamus, non habuisse
+retro doctores tempus accurate vobis dogmata
+demonstrandi.</p>
+<p>
+          <emph> <hi>Ecce hic plane confitetur neminem ante se talia populo
+praedicasse.</hi> </emph>
+<list>
+<item> Cyrillus episcopus Alexandriae subscripsi.</item>
+<item>Arcadius episcopus et legatus sedis apostolicae subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="892C"/>
+<list>
+<item>Juvenalis episcopus Jerosolymorum subscripsi.</item>
+<item>Projectus episcopus legatus sedis apostolicae subscripsi.</item>
+<item>Philippus presbyter sedis apostolicae et legatus subscripsi.</item>
+<item>Firmus episcopus Caesareae subscripsi.</item>
+<item>Theodotus episcopus Ancyrae subscripsi.</item>
+<item>Berenianus episcopus Pergeorum metropoleos subscripsi
+per Timotheum episcopum.</item>
+<item>Severus episcopus Synnandon subscripsi.</item>
+<item>Perigenes episcopus Corinthi subscripsi.</item>
+<item>Iconius episcopus Cortines Cretes subscripsi</item>
+<item>Mennon episcopus Ephesi subscripsi.</item>
+<item>Reginus episcopus Constantiae Cyprius subscripsi.</item>
+<item>Acacius episcopus Militensis subscripsi.</item>
+<item>Palladius episcopus Amasiae subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="893A"/>
+<list>
+<item>Herennianus episcopus Myron subscripsi.</item>
+<item>Valerianus episcopus Iconii subscripsi.</item>
+<item>Pius episcopus Pissinontiorum metropoleos subscripsi.</item>
+<item>Cyrus minimus episcopus Aphrodisiados subscripsi.</item>
+<item>Amphilocius episcopus Sidenorum metropoleos subscripsi.</item>
+<item>Maeonius episcopus Ecclesiae quae est Sardibus Lydiae
+subscripsi.</item>
+<item>Hellanicus episcopus Chrodisus subscripsi.</item>
+<item>Dalmatius episcopus Cizyci subscripsi.</item>
+<item>Flavianus episcopus Philipporum subscripsi.</item>
+<item>Aristonicus episcopus Laodociae subscripsi.</item>
+<item>Paralius misericordia Dei episcopus Andrapon subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="893B"/>
+<list>
+<item>Olympius episcopus Claudiopoleos subscripsi per
+episcopos Epiphanium et Thersebium.</item>
+<item>Dinastus episcopus Nicopoleos Epiricus subscripsi.</item>
+<item>Domninus episcopus civitatis Cutiae subscripsi.</item>
+<item>Eustasius episcopus civitatis Docimi subscripsi.</item>
+<item>Epiphanius episcopus Gratiae subscripsi.</item>
+<item>Gregorius episcopus Caesarasunitis subscripsi.</item>
+<item>Helladius episcopus Cadramiti subscripsi.</item>
+<item>Anisius episcopus civitatis Thebarum Graeciae subscripsi.</item>
+<item>Domninus episcopus civitatis Opunti subscripsi.</item>
+<item>Callicrates episcopus civitatis Magnerensium subscripsi.</item>
+<item>Nitius episcopus civitatis Magnarensium subscripsi.</item>
+<item>Gallinicus episcopus Apamiae subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="893C"/>
+<list>
+<item>Petrus minimus episcopus civitatis Prutes subscripsi.</item>
+<item>Euprepius episcopus Byses subscripsi.</item>
+<item>Dio episcopus civitatis Thebarum subscripsi.</item>
+<item>Perebius episcopus saltuum Thessalonicensium subscripsi.</item>
+<item>Paullus episcopus civitatis Anthedonis subscripsi.</item>
+<item>Theodorus episcopus civitatis Aninesiorum subscripsi.</item>
+<item>Eusebius episcopus Heracliae subscripsi.</item>
+<item>Joannes episcopus Lesbi Selenicatorum subscripsi.</item>
+<item>Theonas episcopus civitatis Hierbae subscripsi.</item>
+<item>Sinecion episcopus Codrinae civitatis subscripsi.</item>
+<item>Tribonianus episcopus Ecclesiae quae est in Primopoli
+subscripsi.</item>
+<item>Martyrius episcopus civitatis Illistron subscripsi.</item>
+<item>Nesius episcopus Corybrasi subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="893D"/>
+<list>
+<item>Acacius episcopus Cotennensis subscripsi.</item>
+<item>Ablabius episcopus civitatis Amorii subscripsi.</item>
+<item>Heracleon, qui et Theopanius, episcopus Traillon
+subscripsi.</item>
+<item>Philippus episcopus Pergami subscripsi.</item>
+<item>Daphnus episcopus civitatis Magnesiae Maeandri subscripsi.</item>
+<item>Eusebius episcopus Magnesiae civitatis Sipili subscripsi.</item>
+<item>Anderius minimus episcopus Cherronensis subscripsi.</item>
+<item>Paullus minimus episcopus civitatis Lampenes subscripsi.</item>
+<item>Eutropius episcopus minimus civitatis Evazon subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="894A"/>Aphonetus minimus episcopus Heracleotanorum Lamtupoleos
+<list>
+<item>Severus minimus episcopus provinciae Pisidiae civitatis
+Sozopoleos subscripsi.</item>
+<item>Silvanus episcopus civitatis Chaeretapon subscripsi.</item>
+<item>Commodus minimus episcopus Tripoleos subscripsi.</item>
+<item>Constantius episcopus civitatis Diocletianorum subscripsi.</item>
+<item>Nestorius episcopus Sponsus subscripsi.</item>
+<item>Aphobius minimus episcopus Coloe subscripsi.</item>
+<item>Phoscus episcopus civitatis quae est in Thvatireno
+subscripsi.</item>
+<item>Paullus episcopus Daldianorum subscripsi.</item>
+<item>Limenius episcopus civitatis Ettenorum subscripsi.</item>
+<item>Dorotheus episcopus civitatis Myrenes subscripsi.</item>
+<item>Theodorus episcopus Attaliae subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="894B"/>
+<list>
+<item>
+subscripsi.</item>
+<item>Spudasius minimus episcopus Cerami subscripsi.</item>
+<item>Philetus minimus episcopus Amizonis subscripsi.</item>
+<item>Docimasius episcopus civitatis Maroniae subscripsi.</item>
+<item>Ennepius episcopus civitatis Maximianupoleos subscripsi.</item>
+<item>Euthalius episcopus civitatis Colophoniae subscripsi.</item>
+<item>Lucianus episcopus civitatis Toperi subscripsi.</item>
+<item>Rufinus episcopus civitatis Gaborum subscripsi.</item>
+<item>Romanus episcopus civitatis Raphiae subscripsi.</item>
+<item>Phidus episcopus Prae subscripsi.</item>
+<item>Esicius episcopus civitatis Parii subscripsi.</item>
+<item>Timotheus episcopus civitatis Termae et Eudociados
+subscripsi.</item>
+<item>Eucharius episcopus civitatis Direci subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="894C"/>
+<list>
+<item>Evagrius episcopus civitatis Selorum Cypri subscripsi.</item>
+<item>Nectarius episcopus civitatis Nasorum subscripsi.</item>
+<item>Agathocles episcopus civitatis Caroniae subscripsi.</item>
+<item>Janes episcopus Cicazonis subscripsi.</item>
+<item>Aedesius episcopus Syndorum subscripsi.</item>
+<item>Secundianus episcopus civitatis Calamiae subscripsi.</item>
+<item>Nunechius episcopus civitatis Elegen subscripsi.</item>
+<item>Matidianus episcopus Coracessii subscripsi.</item>
+<item>Cyrillus episcopus Coelorum subscripsi per manum
+Hellesponti presbyteri.</item>
+<item>Sapritius episcopus Paphi Cypri subscripsi.</item>
+<item>Themistius minimus episcopus civitatis Hiasi subscripsi.</item>
+<item>Promachius minimus episcopus civitatis Liundorum
+subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="894D"/>
+<list>
+<item>Eudoxius episcopus civitatis Homati subscripsi.</item>
+<item>Libanius episcopus civitatis Palaeaspoleos subscripsi.</item>
+<item>Trajanus episcopus civitatis Lyrbae subscripsi.</item>
+<item>Alexander episcopus Arcadiopoleos subscripsi</item>
+<item>Theodorus episcopus Nisae subscripsi.</item>
+<item>Titius minimus episcopus civitatis Erlidetorum subscripsi.</item>
+<item>Eugenius episcopus civitatis Apolliniados subscripsi.</item>
+<item>Aetius episcopus civitatis Poeoniorum Hellesponti subscripsi.</item>
+<item>Timotheus episcopus civitatis Germae Hellesponti subscripsi.</item>
+<item>Archelaus episcopus Myndri subscripsi.</item>
+<item>Apellas minimus episcopus Cybrae subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="895A"/>
+<list>
+<item>Philadelphius minimus episcopus Gratianupoleos subscripsi.</item>
+<item>Euterius minimus episcopus Strationiceorum Lydae
+subscripsi.</item>
+<item>Joannes minimus episcopus Aureliopoleos subscripsi.</item>
+<item>Maximus minimus episcopus Cymae subscripsi.</item>
+<item>Modestus episcopus civitatis Aneatorum subscripsi.</item>
+<item>Theodosius minimus episcopus civitatis Mastauron
+subscripsi.</item>
+<item>Thomas episcopus Valentinianopoleos subscripsi.</item>
+<item>Eusebius episcopus Aspanorum subscripsi.</item>
+<item>Euporius episcopus civitatis Pepon subscripsi.</item>
+<item>Sadus episcopus Phoenus subscripsi.</item>
+<item>Rhodon episcopus Palaeaspoleos subscripsi.</item>
+<item>Domnus episcopus civitatis Orcistis subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="895B"/>
+<list>
+<item>Joannes episcopus Augustopoleos subscripsi.</item>
+<item>Petrus episcopus Parembolarum subscripsi.</item>
+<item>Necyras episcopus Gazae subscripsi.</item>
+<item>Zeno episcopus Cyri Cypris subscripsi.</item>
+<item>Evoptius episcopus Ptolomaidus Pentapoleos subscripsi.</item>
+<item>Macarius episcopus Metoliton subscripsi.</item>
+<item>Eusebius episcopus Pelusii subscripsi.</item>
+<item>Hermogenes episcopus Rinocororus subscripsi.</item>
+<item>Marinus episcopus Heliopoleos subscripsi.</item>
+<item>Joannes episcopus Ephestus subscripsi.</item>
+<item>Heraclius episcopus Thamuateos subscripsi.</item>
+<item>Theon episcopus Heracleus et Thoitus subscripsi.</item>
+<item>Solo episcopus civitatis Corallion subscripsi.</item>
+<item>Alypius episcopus civitatis Seuleus subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="895C"/>
+<list>
+<item>Macedonius episcopus Xoeos subscripsi.</item>
+<item>Petrus episcopus Oxyrinchi subscripsi.</item>
+<item>Metrodorus episcopus Leonton subscripsi.</item>
+<item>Paulus episcopus Fraboneoneos subscripsi.</item>
+<item>Amnonius episcopus Panephisi subscripsi.</item>
+<item>Publius episcopus Olbiorum subscripsi.</item>
+<item>Jaracis episcopus Aphau subscripsi.</item>
+<item>Samuel episcopus Distheos subscripsi.</item>
+<item>Sopater episcopus Libyae Septimiacae subscripsi.</item>
+<item>Isaac episcopus Tavae subscripsi.</item>
+<item>Heraclius episcopus Tineo subscripsi.</item>
+<item>Thonas episcopus Psinchus subscripsi.</item>
+<item>Cyrus episcopus Achaeorum subscripsi.</item>
+<item>Eulogius episcopus Achaeorum subscripsi.</item>
+<item>Alexander episcopus Cleopatridos subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="895D"/>
+<list>
+<item>Silvanus episcopus Copritheos subscripsi. Ego autem
+Heraclius episcopus pro eo subscripsi quod aegrotaret.</item>
+<item>Adelphius Onupheus episcopus subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="896A"/>
+<list>
+<item>Venantius episcopus Hierapoleos metropoleos subscripsi.</item>
+</list>
+<list>
+<item>Abraham episcopus civitatis Ostracines subscripsi.</item>
+<item>Athanasius episcopus Paraliae subscripsi.</item>
+<item>Adelphios episcopus Caeos subscripsi.</item>
+<item>Lampetius episcopus Casii subscripsi.</item>
+<item>Chrysaorius episcopus Aphroditus subscripsi.</item>
+<item>Amon episcopus Butus subscripsi</item>
+<item>Euthitius episcopus Theodosiopoleos subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="895D-2"/>
+ per notarium meum Theodorum.
+<item>Zenobius civitatis Barchae subscripsi.</item>
+<item>Zeno episcopus civitatis Theucyron subscripsi.</item>
+<item>Eusebius episcopus Nilupoleos subscripsi.</item>
+<item>Heraclides episcopus Heracleus ulterioris subscripsi.</item>
+<item>Marius episcopus Anteusus subscripsi.</item>
+<item>Sabinus episcopus Panosus subscripsi.</item>
+
+<pb ed="PL" n="896B"/>
+<list>
+<item>Athanasius episcopus civitatis Cepheorum subscripsi.</item>
+<item>Philumenus episcopus Cinnes subscripsi.</item>
+<item>Felix episcopus civitatis Apolloniensium subscripsi.</item>
+<item>Timotheus episcopus provinciae Scythiae civitatis Tomorum
+subscripsi.</item>
+<item>Zenobius episcopus civitatis Conosi subscripsi.</item>
+<item>Paulinianus episcopus Majumae subscripsi.</item>
+<item>Phoebammon episcopus Coptu subscripsi.</item>
+<item>Pabiscus episcopus Apollonos subscripsi.</item>
+<item>Andreas episcopus Thermupoleos subscripsi.</item>
+<item>Fanias minimus episcopus civitatis Arpason subscripsi.</item>
+<item>Theosebius episcopus civitatis Prienes subscripsi.</item>
+<item>Maximus episcopus Casiae subscripsi.</item>
+<item>Theoctistus episcopus Photiae subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="896C"/>
+<list>
+<item>Theodolus episcopus.</item>
+</list>
+<list>
+<item>Hermolaus minimus episcopus Attudeorum subscripsi.</item>
+<item>Theodorus episcopus Gadaron subscripsi manu
+Aetheri archidiaconi.</item>
+<item>Athanasius episcopus Pari insulae subscripsi.</item>
+<item>Paullus episcopus Orimnorum subscripsi.</item>
+<item>Timotheus episcopus Briulorum subscripsi.</item>
+<item>Daniel episcopus coloniae Cappadociae subscripsi.</item>
+<item>Asclepiades episcopus Trapezolitarum subscripsi.</item>
+<item>Theodorus episcopus civitatis Escinei subscripsi.</item>
+<item>Bessula diaconus Ecclesiae Carthaginensis subscripsi.</item>
+<item>Stephanus episcopus Cajupoleos Asiae subscripsi.</item>
+<item>Caesarius episcopus civitatis Arces subscripsi.</item>
+          </list>
+
+<pb ed="PL" n="895D-3"/> Ariddelon subscripsi.
+<item>Letojus episcopus Libyadis subscripsi.</item>
+<item>Aristocritus episcopus Olympi subscripsi.</item>
+
+<pb ed="PL" n="896D"/>
+<list>
+<item> Theodorus episcopus Ariddelon subscripsi.</item>
+          </list>
+        </p>
+<p>
+          <emph> <hi>Expliciunt episcoporum nomina qui interfuerunt synodo
+contra Nestorium numero</hi> CXCIII.</emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="24">
+        <head>COLLECTIO SECUNDA, Cujus hic apuo Mercatorem titulus: <hi>De diversis Nestorii libris vel tractatibus Excerpta ab episcopo Cyrillo capitula, ex Graeco a nobis, Nestorii in Latinum versa.</hi> </head>
+
+<pb ed="PL" n="897"/>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="897A"/> <hi>De codice confecto, quaternione</hi> XXVI. <hi>Inter caetera:</hi> 
+Oportet nosse nos; modo enim venio in recordationem
+concilii Nicaeni, quod nusquam ausum est
+dicere quia Verbum Deus natum est ex virgine Maria;
+ait enim: <hi>Credimus in unum Patrem omnipotentem,
+et in unum Dominum Jesum Christum.</hi> Attendite
+quia prius cum posuisset Christum, quod duarum naturarum
+conjunctionem demonstrat, non dixerunt in
+unum Deum Verbum, sed acceperunt nomen, quod
+significaret utrumque, ut non subdescendendo, cum
+audis mortem, ulla novitate turberis, et cum crucifixum
+et sepultum, tamquam Deitate ista patiente,
+non vulnereris auditu. Deinde videamus, quid illi
+subjungant: <hi>Credimus et in unum Dominum Jesum
+Christum unigenitum, qui de Deo Patre natus est, consubstantivum
+<pb ed="PL" n="897B"/>
+Patri, qui propter nos descendit, et incarnatus
+est de Spiritu sancto.</hi> Non dixerunt, quia natus
+est de Spiritu sancto. Vides quemadmodum interpretentur
+subdescendendo, quia dixerunt, hominem
+factum. Hunc, inquiunt, dicimus incarnatum, non
+mutabilitatem in carne suscipiente divina natura,
+sed inhabitationem, quam gessit in homine demonstrantes.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ <hi>Et post aliquanta in eodem.</hi> Hoc retinete, <hi>inquit,</hi> 
+quoniam praetermittentes dicere: <hi>Credimus in Deum
+Verbum Filium ejus unigenitum;</hi> dixerunt: <hi>Credimus
+in unum Dominum Jesum Christum consubstantivum
+Patri, Deum verum de Deo vero, per quem omnia facta
+sunt, qui propter nos homines et nostram salutem descendit,
+atque incarnatus est de Spiritu sancto ex Maria
+<pb ed="PL" n="897C"/>
+Virgine, et homo factus est.</hi> Nusquam dixerunt, <hi>natus est.</hi> 
+ Cur, putamus? Ut non duas nativitates introducerent
+Deitatis.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ <hi>Item in eodem post aliquanta.</hi> Volens liquido
+demonstrare, quod cum Filii nomen ponitur, non omnimodo
+verbum illud significet, quod Deus est, sed
+tamquam commune nomen introducatur. Sic enim
+Scriptura dicit: <hi>Misit Deus Filium suum factum ex
+muliere, factum sub lege <note>(Gal. IV, 4)</note>
+          </hi>. Hic quidem duas
+demonstrat naturas; quod autem tantum circa hominem
+contigit, narrat: exige certe a contentioso quis
+sub lege sit factus, Verbum Deus? nequaquam.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ <hi>Item ex codice altero, in quaternione primo, cujus
+initium tale est:</hi> Adhuc vobis multa habeo dicere. <hi>Et post aliquanta.</hi> 
+ Illic Unigeniti glorificatio aliquando
+<pb ed="PL" n="897D"/>
+quidem Patri deputatur, sicut est illud: <hi>Pater est
+meus, qui me glorificat <note>(Joan. VIII, 54)</note>
+          </hi>; aliquando
+vero Spiritui deputatur; ait enim: <hi>Spiritus veritatis
+qui me glorificabit <note>(Joan. XVI, 13)</note>
+          </hi>; nonnumquam vero
+<pb ed="PL" n="898A"/>
+Christi potentiae assignatur, sicut scriptum est: <hi>Exeuntes praedicabant Verbum ubique Domino cooperante,
+et Verbum confirmante, consequentibus eos
+signis</hi> </p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ <hi>Item in quaternione octavo de dictis Epistolae Apostoli
+ad Hebraeos.</hi> Apostoli enim nomen in Christo audientes,
+Deum Verbum male intelligunt, apostolum
+esse. Item legentes pontificis vocabulum, Deum esse
+imaginantur pontificem, mira dementia; quis enim
+apostoli officium audiens, non statim videat hominem
+demonstrari? Quis summi sacerdotis nomen audiens,
+Divinitatis naturam ad sacerdotis ministerium vocet?
+Si enim Deus pontifex est, quis erit qui officio ejus debeat
+coli? Si Deus oblaturus est sacrificia tamquam
+pontifex, nullus erit cui offerantur Deus; quid enim
+<pb ed="PL" n="898B"/>
+dignum jam Divinitate est, si tamquam inferior offerat
+sacrificia superiori?
+</p>
+          <p> <hi>Et subjungit:</hi> Unde igitur eis Deus appellandus
+pontifex visus est, qui [ <hi>Baluz.</hi> quia] sacrificio, secundum
+sacerdotii ritum, ad provectum suum omnino
+non indiget; perpetuae quippe possessor est Divinitatis: <hi>Ex hominibus nempe electus atque susceptus
+pontifex pro hominibus constituitur apud Deum,</hi> 
+ etc. <note>(Heb. V, 1)</note>.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ <hi>Et subjungit: Non angelos,</hi> inquit, <hi>apprehendit,
+sed semen Abrahae <note>(Heb. II, 16)</note>
+          </hi>. Numquid semen
+Abrahae est Deitas? Audite consequentem etiam vocem: <hi>Unde debuit per omnia fratribus similis fieri <note>(Ibid., 17)</note>
+          </hi>.
+Numquid Deitati? Quos enim Deus Verbum
+habere potuit fratres similes sui? Respice etiam
+<pb ed="PL" n="898C"/>
+quod his dictis adjungitur: <hi>Ut misericors fieret et fidelis
+pontifex ad Deum, in eo enim in quo passus est
+et ipse tentatus, potest et his qui tentantur auxilium
+ferre <note>(Ibid., 18)</note>
+          </hi>. Qui igitur passus est, ille est pontifex
+misericors; passibile autem templum est, non hic
+qui ejus vivificator est, Deus. Semen Abrahae is est,
+qui <hi>heri est, et hodie <note>(Heb. XIII, 8)</note>
+          </hi>, secundum Pauli
+apostoli vocem; non ille qui dixit: <hi>Antequam Abraham
+esset, ego sum <note>(Joan. VIII, 58)</note>
+          </hi>. Similis hic fratribus
+per omnia, qui humanae animae corporisque
+suscepit fraternitatem <note>(Hebr. II, 17)</note>, non ille qui
+dixit: <hi>Qui me videt, videt et Patrem meum <note>(Joan. XIV, 9)</note>
+          </hi>.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>7.</head>
+          <p>
+ <hi>Item in quaternione decimo nono, cum velut adversus
+Arium diceret.</hi> Et isti quidem, tametsi majore
+paterna Deitate Verbum Deum minorem delirent, non
+<pb ed="PL" n="898D"/>
+tamen novellum fatentur. Hi autem eum etiam beatae
+Mariae secundum et posteriorem esse pronuntiant, et
+temporalem matrem opifice majorem Divinitate consignant;
+quinimmo nec matrem Christi esse concedunt;
+<pb ed="PL" n="899A"/>
+si enim non hominis natura, sed Deus Verbum erat
+quem illa pariebat; quae peperit, nequaquam ejus
+mater qui natus est invenitur. Quomodo enim fiet ejus
+aliqua mater qui a natura genitricis est alienus? Quod
+si vera mater ab iis appellatur, homo ergo qui editus
+non Divinitatis natura, est siquidem proprium omnis
+est matris consubstantivum sibimet parere. Ergo non
+erit mater, quae consubstantivum sibi minime peperit;
+quae mater quia ab his dicitur, eum qui secundum
+substantiam fuit [ <hi>B.</hi> sui esset] similis, genuit.
+Quis autem secundum substantiam ejus erit similis? Is
+sine dubio qui Spiritus sancti opificio exstitit. <hi>Quod
+enim in ea natum est,</hi> inquit Scriptura, <hi>de Spiritu
+sancto est,</hi> cum quo indesinenter erat Verbum Deus
+[ <hi>Baluz. om.</hi> Verbum Deus]. Verbum Deus non est natus
+<pb ed="PL" n="899B"/>
+ex Maria, sed in illo qui ex ea natus manens. Non ex
+Virgine initium habens, sed illi qui crescendo permenses
+paulatim compositus in utero Virginis est inseparabiliter
+omni tempore sociatus. Aliud est autem dicere:
+ Ille qui natus est commanet; et aliud, illum qui
+nato commanet, hunc esse qui, ut nasceretur, mensium
+ei opus fuisset curriculo.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>8.</head>
+          <p>
+ <hi>Item ex alio tractatu, quaternione decimo quinto</hi> 
+[B. <hi>vigesimo</hi> ]. Hunc, <hi>inquit,</hi> Jesum suscitavit Deus,
+non est mortuus Deus, sed suscitavit. Apollinaris,
+audi Petri apostoli dicta, audi et tu in [ <hi>B.</hi> cum]
+Apollinari impietas Ariana. Hunc Jesum suscitavit
+Deus <note>(Act. X, 40)</note>, qui visibilis oculis apparuit; hunc
+qui ligno crucifixus [ <hi>B.</hi> confixus] est; hunc qui Thomae
+palpatus est manibus, qui ad eum clamavit: <hi>Palpate
+<pb ed="PL" n="899C"/>
+et videte</hi> [B. <hi>Palpa et vide], quia spiritus carnem
+et ossa non habet, sicut me videtis habere <note>(Luc. XXIV,
+39)</note>
+          </hi>; et his dictis discipulus credens, palpatoque eo,
+de carnis quae crucifixa est resurrectione certior factus,
+mirandorum glorificabat opificem Deum, dicens: <hi>Dominus meus et Deus meus 
+ <note>(Joan. XX, 28)</note>
+          </hi>;
+non utique illud quod palpaverat appellans Deum.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>9.</head>
+          <p>
+ <hi>Item in quaternione vigesimo nono.</hi> Paulus narrat
+et incarnatam essentiam, et incarnatae Deitatis
+post unitionem incommutabilitatem manentem, propter
+quod et scribens clamat: <hi>Hoc sentite in vobis
+quod et in Christo Jesu, qui cum in forma Dei esset
+constitutus, formam servi accepit <note>(Philipp. II, 5)</note>
+          </hi>. Sed
+accipiens Apostolus nomen hoc quod est, <hi>Christus,</hi> 
+tamquam duarum naturarum significativum vocabulum,
+<pb ed="PL" n="900A"/>
+absque periculo eum et servi formam accepisse,
+et Deum nuncupat irreprehensibiliter, his divisis quae
+ad naturam duplicem significandam dicuntur.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>10.</head>
+          <p>
+ <hi>Et post plura, in eodem libro.</hi> Nostra enim natura
+pro nobis interpellat in Christi usu tamquam vestis
+constituta, inculpabilis originis suae defensionibus
+nitens, et quia illud peccatum, qui prior figuratus
+est, totius generis exstitit causa, huic suscipiendi
+hominis, o homo, occasio fuit, ut per carnem destrueretur
+corruptio quae per carnem contigerat. Hujus
+carnis est, non Divinitatis, diei tertiae sepultura. Hujus
+pedes detenti sunt clavis; hanc sanctus Spiritus
+in utero figuravit, de hac Dominus ad Judaeos: <hi>Solvite,</hi> 
+dicebat, <hi>templum hoc, et in triduo suscitabo illud <note>(Joan. II, 19)</note>
+          </hi>.
+Numquid ego duplicem quemdam
+<pb ed="PL" n="900B"/>
+Christum solus appello, et non semetipsum, et templum
+solubile, et Deum se nuncupat suscitantem?
+Quod si Deus erat qui solvebatur, o Ariane, quod sane
+in ejus caput blasphemiarum convertatur, oportuerat
+dicere: Solvite Deum istum, et in triduo suscitabitur;
+si mortuus est Deus, si sepulturae mandatus
+est, inane illud in Evangelio dictum: <hi>Quid me quaeritis
+occidere, hominem qui verum locutus sum vobis <note>(Joan. VIII, 40)</note>
+          </hi>?
+Nunc autem ait: <hi>Quid me quaeritis
+occidere, hominem, cujus capiti spinea corona superposita
+est;</hi> hominem qui dicit: <hi>Deus, Deus meus,
+quare dereliquisti me <note>(Matth. XXVII, 46)</note>
+          </hi>? et qui triduanam
+sustinuit mortem. Adora autem hunc cum
+Deitate, tamquam divinae cooperarium auctoritatis.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>11.</head>
+          <p>
+ <hi>Item post aliquanta in eodem.</hi> Colo, <hi>inquit,</hi> 
+<pb ed="PL" n="900C"/>
+eum, tamquam omnipotentis imaginem: <hi>Exaltavit
+eum Deus, et donavit illi nomen quod est super omne
+nomen, ut in nomine Jesu Christi omne genu flectatur,
+coelestium, terrestrium et infernorum, et omnis lingua
+confiteatur quia Dominus Jesus in gloria est Dei Patris <note>(Philipp. II, 9)</note>
+          </hi>;
+propter utentem, id quo ille utitur
+adoro; propter latentem colo quod foris patet, et
+in eo qui inseparabilis est non separo dignitatem, sed
+separo naturas, et conjungo reverentiam. Non per seipsum
+Deus est quod depositurum [ <hi>Bal.</hi> depositum]
+est in sepulcro; sic enim essemus hominis, et hominis
+mortui, manifesti cultores. Sed quoniam in assumpto
+Deus ex assumente qui assumptus est tamquam
+ex assumente [ <hi>B.</hi> tamquam assumentis] conjunctus
+appellatur Deus, propterea et crucifixae carnis daemones
+<pb ed="PL" n="901A"/>
+vocabulum perhorrescunt, crucifixae carni conjunctum,
+non autem compassum scientes Deum; ideo
+et judex venturus est iste qui visibilis paruit; quoniam
+omnipotenti conjungitur Deitati.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>12.</head>
+          <p>
+ <hi>Item post multa ibidem.</hi> Non Deitatis [ <hi>Baluz.</hi> 
+Deitas], <hi>inquit,</hi> Jacobum habuit fratrem, nec Dei
+Verbi mortem nos annuntiamus, cum Dominico corpore
+et sanguine pascimur: divina natura sacrificium
+suscipit, non ipsa in sacrificio immolatur.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>13.</head>
+          <p>
+ <hi>Item tractatu alio adversus Arianos quaternione
+decimo.</hi> Quis nunc benignitatis tam immensum aspiciat
+pelagus, naturam cum suo opifice dominantem,
+et conjunctam homini Deitatem, nihil sine hoc [ <hi>Baluz.</hi> 
+hac] jubentem, nullum absque isto judicantem,
+cum eo vivorum curam in summa providentia gerentem,
+<pb ed="PL" n="901B"/>
+et cum ipso mortuos suscitantem?</p>
+        </div>
+<div type="textpart" n="14">
+          <head>14.</head>
+          <p>
+ <hi>Item ejusdem in tractatu alio codicis, quaternione
+quinto, de Scripturae sanctae loco, ubi ait: Si
+recordatus fueris quod habet frater tuus aliquid adversum
+te <note>(Matth. V, 23)</note>
+          </hi>. <hi>Qui manducat,</hi> inquit, <hi>carnem.</hi> 
+Mementote de carne esse, quod dictum est: <hi>Sicut
+misit me vivus Pater <note>(Joan. VI, 55)</note>
+          </hi>, qui visibilis sum.
+Sed forte prave interpretor dictum: ergo de consequentibus
+audiamus. <hi>Sicut me misit vivus Pater, et
+ego vivo per Patrem <note>(Ibid., v. 58)</note>
+          </hi>; ille hic Deitatem
+intelligit, ego hominem dico. Videamus quis est sanus
+[ <hi>Baluz.</hi> scaevus] interpres: <hi>Sicut misit me vivus
+Pater;</hi> hic dicit haereticus Divinitatem missam, se
+profiteri Deum Verbum dicere: <hi>Sicut misit me vivus
+Pater.</hi> Ergo et hoc secundum ipsos ita erit intelligendum:
+<pb ed="PL" n="901C"/> <hi>Et ego Deus</hi> 
+ [Baluz. <hi>Dei] Verbum vivo per
+Patrem.</hi> Post hoc enim videtur dictum: <hi>Et qui manducat
+me, et ille vivit.</hi> Quem ergo manducamus? Divinitatem,
+an carnem?</p>
+        </div>
+<div type="textpart" n="15">
+          <head>15.</head>
+          <p>
+ <hi>Item in quaternione sexto ejusdem in Judam,
+adversus haereticos.</hi> Libenter hic de illis haereticis interrogans
+requirebam, qui Deitatis et humanitatis
+naturam in unam sententiam miscendo contemperant,
+quis ille hoc loco est, qui proditur et traditur
+Judaeis? Si enim temperatio, vel admixtio utriusque
+facta est, utrum a Judaeis est tentum? An Deus Verbum?
+an humanitatis natura? Quis videtur occisus?
+cogor enim inferioribus uti sermonibus, ut fiat omnibus
+quod dicitur manifestum. In quem, dicas velim,
+ea quae gesta sunt, cadunt? Numquid in Dei naturam,
+<pb ed="PL" n="901D"/>
+quam utroque confundens, contemperare praesumis?
+Ergo Verbum Deus [ <hi>Baluz.</hi> Dei] capessibilis,
+cui nihil commune in occisione cum carne. An a Judaeis
+in occisionem ductus est? Ut quid etiam, temperatis
+jam utrisque naturis, secundum te, Scripturam
+nuper audivimus de virtute sacramenti narrantem,
+quam Dominus tradidit discipulis suis, dicens: <hi>Quia in qua nocte tradebatur, accipiens panem, gratias
+agens, fregit discipulis suis dicens: Accipite et manducate
+<pb ed="PL" n="902A"/>
+ex eo omnes, hoc est enim corpus meum 
+ <note>(I Cor.
+XI, 23)</note>
+          </hi>. Quare non dixit: Hoc [ <hi>Baluz.</hi> haec] est Deitas
+mea, quae pro nobis [ <hi>Baluz.</hi> vobis] confringetur?
+Et iterum sumptum calicem porrigens, non dixit:
+Haec Deitas mea, quae pro vobis effundetur in remissionem
+peccatorum; sed hoc magis: <hi>Hic est sanguis
+meus, qui pro vobis effundetur in remissionem peccatorum <note>(Matth. XXVI, 28)</note>
+          </hi>.
+Separa naturam, sed unitionem
+conjunge; Filium Dei Christum confitere, sed
+Filium duplicem, hominem et Deum, ut passio quidem
+humanae deputetur naturae; passionis vero absolutio,
+quae in homine qui passus est facta est, solius
+sit Deitatis.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>16.</head>
+          <p>
+ <hi>Item alibi in quaternione nono adversus Judaeos.</hi> 
+Separantes, <hi>inquit,</hi> propriam naturarum dignitatem
+<pb ed="PL" n="902B"/>
+conjunctionis unius.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>17.</head>
+          <p>
+ <hi>Item ex alio tractatu in quaternione vigesimo
+quinto.</hi> Propterea volo vos cautos favere, vel plaudere.
+Divisio non est conjunctio Deitatis, neque potentiae,
+cum Filius Christus est, in his divisio non est;
+in Deitate vero et humanitate divisio est secundum
+quod est Christus; indivisus est Filius; secundum
+quod est Filius, indivisus est; non enim habemus duos
+Christos et duos Filios, neque est apud nos primus
+Christus et secundus; neque alter et alter, neque iterum
+alter Filius, et iterum alter Filius: sed idem
+ipse, ipse Filius est duplex, non dignitate, sed natura.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>18.</head>
+          <p>
+ <hi>Item quaternione</hi> XXVI, <hi>quasi adversus Apollinarem.</hi> 
+Reverentia, <hi>inquit,</hi> duarum naturarum, unam
+<pb ed="PL" n="902C"/>
+appellamus dignitatem ejus, qui utraque conjunxit.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>19.</head>
+          <p>
+ <hi>Item alibi ex alio tractatu, in quaternione</hi> XXXII, <hi>idem de Christo inquit.</hi> 
+ De Christo [ <hi>Baluz. om.</hi> De
+Christo] tametsi dicamus templum, sed minime a
+Deitate separabile, et conjunctum Deo, totam possidens
+operationem divinam, et nunc coopificem Dei,
+et quod cum eo omnium dominetur.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>20.</head>
+          <p>
+ <hi>Item idem in tractatu alio, in id quod scriptum
+est:</hi> SI HABERE ALIQUID RECORDATUS FUERIS ADVERSUS
+FRATREM TUUM, <hi>veluti contra haereticos.</hi> Audite, <hi>inquit,</hi> 
+dictis intenti: Qui manducat, ait, carnem meam. Memento,
+quoniam de carne est quod dicitur. Numquid
+a me carnis nomen appositum est, ut me male interpretari
+querantur? Qui manducat, inquit, carnem
+meam, et bibit sanguinem meum. Numquid qui et
+<pb ed="PL" n="902D"/>
+bibit sanguinem meum, in me manet, et ego in eo?</p>
+        </div>
+<div type="textpart" n="21">
+          <head>21.</head>
+          <p>
+ <hi>Item ex alio tractatu, quaternione</hi> XXXI. Hoc
+autem dico, ut noveritis, quam superexcellens et
+summa quaedam Deitatis conjunctio existebat etiam
+in infante ipso, cum Dominica caro conspicitur. Erat
+enim ipse et infans, et infantis ipsius Dominus. Laudastis
+vocem, sed indiscusse nolo faveatis, dixi enim:
+Ipse erat infans, et infantis habitator.
+</p>
+          <p> <hi>Item ex altero codice, quaternione</hi> II, <hi>veluti contra
+<pb ed="PL" n="903A"/>
+Arianos et Macedonianos.</hi> Ampliorem, <hi>inquit,</hi> in Christum
+injuriam excogitantes, Spiritum sanctum a divina
+dissecant natura, qui ejus humanitatem figuravit
+in utero Virginis: <hi>Quod enim,</hi> inquit Scriptura, <hi>inde
+natum est, de Spiritu sancto est <note>(Matth. I, 20)</note>
+            </hi>; qui
+secundum justitiam quod figuratum est reformavit: <hi>Manifestum enim,</hi> 
+ inquit, <hi>in carne, justificatum est in
+Spiritu <note>(I Tim. III, 16)</note>
+            </hi>; qui eum terribilem et formidabilem
+daemonibus faciebat: <hi>Ego enim,</hi> inquit, <hi>in
+<pb ed="PL" n="904A"/>
+Spiritu Dei ejicio daemonia <note>(Luc. XI, 20)</note>
+            </hi>; qui ejus carnem
+templum est fabricatus: <hi>Vidi enim Spiritum,</hi> inquit, <hi>descendentem tamquam columbam et manentem
+super eum 
+ <note>(Joan. I, 32)</note>
+            </hi>; qui ei in coelum ascensionem
+donavit: <hi>Praecipiens enim,</hi> inquit Scriptura, <hi>apostolis
+quos elegit per Spiritum sanctum, elevatus in coelum
+est <note>(Act. I, 2)</note>
+            </hi>. Hic, inquam, Spiritus, qui tam magnam
+gloriam donavit, esse ab his asseritur servus</p>
+</div>
+      </div>
+
+<div type="textpart" n="25">
+        <head>COLLECTIO TERTIA, EXCERPTORUM EX VARIIS NESTORII TRACTATIBUS, <hi>S. Cyrillo in libris quinque Contradictionum</hi> </head>
+
+<pb ed="PL" n="903"/>
+<p>
+          <pb ed="PL" n="903B"/>De his quinque sancti Cyrilli Contradictionum libris
+ita scribit Photius <note>(Cod. 169)</note>: <hi>Lecti sunt sancti Cyrilli
+adversus Nestorii blasphemias libri quinque, quorum
+primus quidem calumniarum Nestorii capita decem
+refellit; alter deinde tredecim; tertius vero sex; quartus
+denique ac quintus singuli septem,</hi> etc.</p>
+</div>
+
+<div type="textpart" n="26">
+        <head> <hi>Ex libro</hi> I.</head>
+<div type="textpart" n="1">
+          <head>1.</head>
+          <p>
+ Saepe, <hi>inquit,</hi> illos rogavi: Num Deitatem dicitis
+ex sancta Virgine natam? Ad haec verba illico
+resiliunt, <hi>etc. Serm.</hi> 5.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ Vide quid consequatur, haeretice. Non invideo
+hanc vocem Christi genitrici Virgini, <hi>etc. Serm.</hi> 5.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ <hi>Ita et alibi dicit:</hi> Locutus est nobis in Filio,
+quem constituit haeredem universorum, per quem
+fecit et saecula: qui cum sit splendor gloriae, <hi>etc.
+<pb ed="PL" n="903C"/>
+Serm.</hi> 7.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Si Deus est Christus, <hi>inquit,</hi> et Christus ex
+beata Maria est ortus, cur Virgo non sit Dei genitrix? <hi>etc. Serm.</hi> 
+ 5.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ De beato Joanne Baptista praedicatur a sanctis
+angelis, implendum esse infantem Spiritu sancto, adhuc
+ex utero matris suae, <hi>etc. Serm.</hi> 5.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ Gaudeo enim, <hi>inquit,</hi> vestrum aspiciens zelum, <hi>etc. Serm.</hi> 
+ 3.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>7.</head>
+          <p>
+ Nos autem oportet quod nunc mihi venit in
+mentem advertere, etiam Nicaenam synodum nusquam
+dicere ausam Deum ex Maria genitum, <hi>etc.
+Serm.</hi> 3.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>8.</head>
+          <p>
+ Secuti sunt evangelistam; nam evangelista ubi
+ad narrandam humanationem pervenit, dicere generationem
+<pb ed="PL" n="903D"/>
+in Deo Verbo vitavit, ac posuit incarnationem, <hi>etc. Serm.</hi> 
+ 3.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>9.</head>
+          <p>
+ Tamen Divinitate certe quae major est ipsum
+Dei Verbum recentius esse nugantur, <hi>etc. Serm.</hi> 3.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>10.</head>
+          <p>
+ Dixi jam saepius: Si quis inter vos simplicior, <hi>etc. Serm.</hi> 
+ 5.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="27">
+        <head> <hi>Ex libro</hi> II</head>
+<div type="textpart" n="1">
+          <head>1.</head>
+          <p>
+ Si fide simplici Deiparam proferres, nulla esset
+apud me dictionis invidia, verbi sensum exquirentem, <hi>etc. Serm.</hi> 
+ 5.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ Ubi igitur sacrae litterae vel nativitatem Christi
+de beata Virgine exponunt, nusquam ponunt Deum,
+sed vel Christum, vel Dominum, <hi>etc. Serm.</hi> 2.
+<pb ed="PL" n="904B"/>
+</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3. </head>
+          <p>
+Misit enim, <hi>inquit,</hi> Deus Filium suum, factum
+ex muliere, factum sub lege, <hi>etc. Serm.</hi> 3.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Sed sicut dicimus Deum illum omnium conditorem,
+et Deum ipsum Mosem, <hi>etc. Serm.</hi> 2.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ Dic de assumente quod Deus sit, <hi>etc. Serm.</hi> 2.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ Ideo volo vos caute firmiterque tenere, <hi>etc.
+Serm.</hi> 2.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>7.</head>
+          <p>
+ Illa certe Unigeniti glorificatio nonnumquam
+Patri ascribitur, <hi>etc. Serm.</hi> 10.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>8.</head>
+          <p>
+ Erat quidem ille Deus Verbum, etiam antequam
+homo fieret, Filius et Deus, et consentiens
+Patri, <hi>etc. Serm.</hi> 2.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>9.</head>
+          <p>
+ Ut ergo demonstretur ipsis quoque magis quis
+hic est ab illis adoratus, <hi>etc. Serm.</hi> 11.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>10.</head>
+          <p>
+ Neque vero simplex homo est Christus, o calumniator,
+<pb ed="PL" n="904C"/>
+sed homo simul et Deus, <hi>etc. Serm.</hi> 7.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>11.</head>
+          <p>
+ Veneror ipsum ut omnipotentis divinitatis
+imaginem, <hi>etc. Serm.</hi> 7.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>12.</head>
+          <p>
+ Non est per se Deus quod est in utero formatum, <hi>etc. Serm.</hi> 
+ 7.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>13.</head>
+          <p>
+ Sed hic secundum carnem cognatus Israel, <hi>etc.,</hi> 
+ hic secundum naturam spectabilem homo, hic
+juxta Pauli vocem natus ex semine David, <hi>etc.
+Serm.</hi> 2.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="28">
+        <head> <hi>Ex libro</hi> III.</head>
+<div type="textpart" n="1">
+          <head>1.</head>
+          <p>
+ Cum enim audiunt nomen apostoli, ipsum
+Deum verbum intelligunt apostolum, <hi>etc. Serm.</hi> 6.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ Non angelos apprehendit, sed semen Abraham
+apprehendit, <hi>etc. Serm.</hi> 6</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ Semen Abraham is est qui heri et hodie, ut
+<pb ed="PL" n="904D"/>
+Paulus ait, non qui dixit: Prius quam Abraham fieret,
+ego sum, <hi>etc. Serm.</hi> 6.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Hic ille fidelis Deo factus pontifex, factus est
+enim, non ab aeterno erat, <hi>etc. Serm.</hi> 6.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ Cum igitur solus hic nobis sit pontifex misericors,
+et cognatus, et firmus, cavete ne ab ejus fide
+dimoveamini, <hi>etc. Serm.</hi> 6.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ Meministis autem prorsus eorum quae saepe dixi
+vobis, cum duas in Christo naturas distinguerem, <hi>etc.
+Serm.</hi> 2.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="29">
+        <head> <hi>Ex libro</hi> IV.</head>
+<div type="textpart" n="1">
+          <head>1.</head>
+          <p>
+ Deus Verbum factum est caro, et habitavit in
+nobis. Secum considere fecit Pater assumptam humanitatem, <hi>etc. Serm.</hi> 
+ 3.
+<pb ed="PL" n="905A"/>
+</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2. </head>
+          <p>
+Atque cooperationis hujus evidens est argumentum, <hi>etc. Serm.</hi> 
+ 10.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ Majorem, <hi>inquit,</hi> in ipsum struentes injuriam,
+et spiritum a divina natura separantes, qui humanitatem
+ejus formavit, <hi>etc. Serm.</hi> 3.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Qui manducat meam carnem, et bibit meum
+sanguinem, in me manet, et ego in eo, <hi>etc. Serm.</hi> 9.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ Dicam etiam illius scandali verba, <hi>etc. Serm.</hi> 9.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ Audi etiam hoc nomen, Domine, aliquando de
+humanitate Christi, aliquando de Divinitate ejus, aliquando
+de utroque positum, <hi>etc. Serm.</hi> 2.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>7.</head>
+          <p>
+ Cur autem etiam, ut paulo ante audiebamus, si utraque,
+ut tu opinaris, commixta sunt, Dominus noster, cum
+mysterii vim discipulis traderet, sic dicit, <hi>etc. Serm.</hi> 8.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="30">
+        <head> <hi>Ex libro</hi> V.</head>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="905B"/>Quod in nativitate ex Christi genitrice Virgine
+divina Scriptura ponat Filii nomen, declaravimus.
+Audi jam et in morte, sicubi tandem Dei nomen est
+positum, ut passibilem Deum inducamus: Cum inimici
+essemus, inquit, reconciliati sumus Deo per mortem
+Dei Verbi. <hi>Serm.</hi> 2.</p>
+        </div>
+<pb ed="PL" n="906A"/>
+
+<div type="textpart" n="2">
+          <head>2. </head>
+          <p>
+Audi etiam aliud ipsorum testimonium. Si enim
+cognovissent, numquam Dominum gloriae crucifixissent, <hi>etc. Serm.</hi> 
+ 5.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ Quod cum sim Dei forma, servi formam indui;
+quod cum sim Deus Verbum, in carne conspicior;
+quod cum universitatis sim Dominus, personam pauperis
+propter vos indui; quod cum esuriam visibiliter,
+esurientibus cibum subministro. <hi>Serm.</hi> 5.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Libenter hoc loco haereticos interrogem, qui Divinitatis
+humanitatisque naturam in unam commiscent
+essentiam, quisnam sit qui nunc a proditore Judaeis
+traditur, <hi>etc. Serm.</hi> 8.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ Hic ille, cui spinea corona circumposita fuit, <hi>etc.
+Serm.</hi> 7</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ Ideo de nostris illis primitiis cum ageret beatus
+<pb ed="PL" n="906B"/>
+Petrus, et exaltationem visibilis naturae vi Divinitatis
+factam enarraret, <hi>etc. Serm.</hi> 7.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>7.</head>
+          <p>
+ Quoniam vero si dixissent: Credimus in unum
+Deum Verbum; futurum erat ut mors divinae naturae
+tribueretur, <hi>etc. Serm.</hi> 3.
+</p>
+        </div>
+      </div>
+
+
+<div type="textpart" n="31">
+        <head>COLLECTIO QUARTA DICTORUM NESTORII DIVERSIS EX TRACTATIBUS SIVE LIBRIS, <hi>Quae in S. Cyrilli Operibus sparsa sunt.</hi> </head>
+        <pb ed="PL" n="905"/>
+        <head> <hi>Ex libro de Recta Fide ad Theodosium imperatorem.</hi> </head>
+
+<pb ed="PL" n="905Bsq"/>
+<p>
+          <pb ed="PL" n="905C"/>Hic siquidem (qui ex Deo natus) verus et naturalis
+est filius; ille vero (qui ex Virgine) aequivoce Dei
+Filius dicitur. <hi>Et paulo post iterum:</hi> Utique Dei Verbum
+non est homo, sed hominem assumpsit, quandoquidem
+unigenitus jam inde ab initio per se, Dei omnium
+opificis Filius est; homo autem, quem suscepit,
+cum natura Deus non sit, propter eum a quo assumptus
+est, qui verus Dei Filius est, eodem cum ipso
+nomine appellatur; istud vero: <hi>Nemo novit Filium
+nisi Pater,</hi> verum et naturalem Dei Patris Filium
+ostendit; illud vero Gabrielis: <hi>Ne timeas, Maria, invenisti
+enim gratiam apud Deum: et ecce concipies in
+utero, et paries Filium, et vocabis nomen ejus Jesum,</hi> 
+in hominem quadrat. <hi>Serm.</hi> 3.</p>
+</div>
+
+<div type="textpart" n="32">
+        <head> <hi>Ex epistola ad suos Constantinopoli constitutos.</hi> </head>
+<p>
+          <pb ed="PL" n="905D"/>Populi erga me studium non vulgi acclamationibus, <hi>etc. Serm.</hi> 
+ 2.</p>
+</div>
+
+<div type="textpart" n="33">
+        <head> <hi>Ex responsione ad objectiones Orientalium.</hi> </head>
+<p> <hi>Anathem.</hi> 1. Interrogavi saepe eos: Divinitatem
+notam dicitis e beata Virgine? <hi>etc. Serm.</hi> 7.</p>
+<p> <hi>Anathem.</hi> 3. Hoc sentite in vobis quod in Christo
+Jesu, qui in forma Dei existens, seipsum exinanivit, <hi>etc. Serm.</hi> 
+ 7.</p>
+<p> <hi>In altera exegesi <note>(Ibid.)</note>
+          </hi>. Ut in nomine Jesu omne
+genu flectatur, <hi>etc. Serm.</hi> 7.</p>
+<p> <hi>In altera <note>(Ibid.)</note>
+          </hi>. Dic de eo qui suscepit, quod sit
+Deus, <hi>etc. Serm.</hi> 2.</p>
+<p> <hi>Anathem.</hi> 4. Ut autem ipsum manifestius dicam, et
+ita ut omnes facilius capiant, <hi>etc. Serm.</hi> 5.</p>
+<p>
+          <pb ed="PL" n="906Bsq"/> <hi>Anathem.</hi> 7. Communes enim Trinitatis sunt operationes, <hi>etc. Serm.</hi> 
+ 10.</p>
+<p>
+          <pb ed="PL" n="906C"/> <hi>Anathem.</hi> 8. Confitemur in homine Deum; colimus
+divina conjunctione coadorandum hominem. <hi>Serm.</hi> 2</p>
+<p> <hi>Anathem.</hi> 10. Missus est ad praedicandum captivis
+remissionem, <hi>etc. Serm.</hi> 6.</p>
+<p> <hi>Anathem.</hi> 11. Audite attendentes verba, <hi>etc. Serm.</hi> 9.</p>
+</div>
+
+<div type="textpart" n="34">
+        <head> <hi>Ex responsione ad reprehensiones Theodoreti.</hi> </head>
+<p> <hi>Anathem.</hi> 6. Atque adeo passus pontifex misericors,
+non vivificator ejus passus est Deus. Et Deum Christi
+Verbum Dei nominaverit, hisque adjecerit: Erat autem
+et ipse infans, et infantis Dominus.</p>
+<p> <hi>Anathem.</hi> 9. Is qui tantam Christo gloriam contulit,
+qui eum daemonibus fecit terribilem, donavitque ei
+ad coelos ascensionem.</p>
+<p> <hi>Anathem.</hi> 10. Iste fidelis Deo factus pontifex, <hi>etc.</hi> </p>
+</div>
+
+<div type="textpart" n="35">
+        <head> <hi>Ex epistola ad Acacium Melitenensem.</hi> </head>
+
+<pb ed="PL" n="906D"/>
+<p>Deum ex Christipara Virgine processisse, ex divina
+Scriptura edoctus sum: at vero Deum ex ipsa genitum
+esse, id nusquam edoctus sum. Nusquam igitur
+divina Scriptura Deum ex Christipara Virgine genitum
+esse dicit, sed Jesum Christum, Filium, Dominum.</p>
+<p>Propterea etiam Deus Verbum nominatur Christus,
+quia perpetuam cum Christo conjunctionem habet.
+Inconfusam itaque naturarum copulam retineamus, <hi>etc. 
+ <note>(Ibid.)</note>
+          </hi> </p>
+<p>Inseparabilis est Deus a visibili. Unde honorem
+ejus, qui non separatur, non separo: separo naturas,
+sed conjungo adorationem <note>(Serm. 7, ibid.)</note>.
+</p>
+</div>
+</div></body></text></TEI>

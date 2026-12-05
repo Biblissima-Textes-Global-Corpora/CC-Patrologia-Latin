@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Constitutio Ticinensis</title>
+      <author><persName>Otto III</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Otto III</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="855A" to="856B"/>
+        <idno type="mlat-text">9725</idno>
+        <idno type="mlat-source">OttIii.ConTic</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1745/4696/9725"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>
+<pb ed="PL" n="855A"/> <hi>Incipit constitutio decretatis sacrae legis domni Ottonis
+piissimi imperatoris.</hi> </head>
+<p>Otto Dei gratia Romanorum imperator augustus,
+consulibus senatus populique Romani, archiepiscopis,
+abbatibus, marchionibus, comitibus
+et cunctis judicibus intra Italiam constitutis in perpetuum.
+Comperimus, quod episcopi et abbates ecclesiarum,
+possessionibus abutantur, et per scripta
+quibuscumque personis attribuant, et hoc non ad
+utilitatem ecclesiarum, sed pecuniae, affinitatis et
+amicitiae causa. Dumque eorum successores et pro
+domorum Dei restauratione ac pro rei publicae officio
+nostroque obsequio commonentur, suarum ecclesiarum
+praedia ab aliis detineri causantur, seque imperata
+non posse perficere, re vera demonstrant.
+<pb ed="PL" n="855B"/>
+Proinde quia status ecclesiarum Dei annullatur, nostraque
+imperialis majestas non minus patitur detrimentum,
+dum subditi nobis debita non possunt
+exhibere obsequia, constituimus et imperiali edicto
+confirmamus, ut omnia scripta, sive si libelli nomine
+sive si emphitheusis prolatum fuerit, quod de ecclesiis
+Dei sive aliquo modo effici non possit, obeunte
+actore obeat, solusque detrimentum habeat, qui se
+ei scripto obligavit atque vinxit, nec omnino ad eum
+suprascripta damna pertineant, qui ei in regimine
+successit; sed sit ei libera facultas, omnia quae per
+libellos vel alia quaelibet scripta abalienata fuerint,
+<pb ed="PL" n="856A"/>
+in proprium jus ecclesiae revocare, et ita ordinare,
+ut Deo et nobis debitum obsequium valeat exhibere.
+Nam cum regibus et imperatoribus ea quae regni et
+imperii sunt, nisi se viventibus, dare non liceat,
+exceptis ecclesiis, quomodo abbatibus et episcopis
+res ecclesiarum per tempora suorum successorum
+distribuere liceat? Omne quippe jus, sive lex, sive
+quodlibet scriptum, vel quaelibet consuetudo, si contra
+ecclesiae utilitatem fuerint, in irritum deducenda
+sunt; nec nostra auctoritate debent firmari, quae
+contra imperii auctorem et propagatorem probabuntur
+inferri. Hoc ergo solum scriptum pro lege in
+talibus causis habeatur, quod ecclesiae Dei prosit et
+nullo modo obesse possit. Quod si aliquis contra
+hanc constitutionem nostram ire tentaverit, tamquam
+<pb ed="PL" n="856B"/>
+rebellis judicetur, et sit ei anathema maranatha,
+nisi resipiscat, ab universis episcopis qui huic
+imperii nostri edicto subscripserunt vel assensum
+praebuerunt, sive presbyteri sunt. Amen.</p>
+<p>Actum 12 Kalendas Octobris, indictione 12
+anno 3 domni Gregorii quinti papae pontificatus,
+promulgata per manus Gerberti sanctae Ravennatis
+ecclesiae archiepiscopi, in ea synodo in qua Mediolanensi
+episcopo Arnulfo nomine papatum ablatum
+est, in basilica beati Petri quae vocatur ad Coelum
+aureum; et subscripserunt omnes qui adfuerunt
+episcopi.
+
+</p>
+      </div>
+</div></body></text></TEI>

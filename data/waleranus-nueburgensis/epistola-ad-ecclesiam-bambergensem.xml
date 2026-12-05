@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad ecclesiam Bambergensem</title>
+      <author><persName>Waleranus Nueburgensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Waleranus Nueburgensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">159</biblScope>
+        <biblScope unit="column" from="991C" to="992C"/>
+        <idno type="mlat-text">10688</idno>
+        <idno type="mlat-source">WalNue.EpAdEcB</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1952/5651/10688"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad ecclesiam Bambergensem</head>
+
+<pb ed="PL" n="991C"/>
+<p>Serenissimis dominis sanctae Babenbergensis Ecclesiae
+reverentissimis fratribus, G. V. Niumburgensis
+episcopus, cum orationis instantia servile obsequium
+ac semetipsum ad omnia deditissimum.</p>
+<p>Fraternum est fratrem adjuvare, omnesque bonos
+condecet malignantium violentiam propulsare. Notificamus
+fraternitati vestrae quod H cum suis <choice><sic>sateltitibus</sic><corr>satellitibus</corr></choice>
+meam praeposituram depraedatus est. Quem,
+quoniam canonicis induciis ad satisfactionem vocavimus,
+<pb ed="PL" n="992C"/>
+et venire non vult, intime vos rogamus, et
+pro eodem fraternae vicissitudinis obsequio monemus,
+quatenus ille, quicunque inter vos hanc habet potestatem,
+in sua praelatione notificet, quoniam et a
+limitibus Ecclesiae et a fidelium consortio canonice
+est excommunicatus; vos etiam excommunicatum
+habetote, et ut rebellem et blasphemum compellite
+ad satisfactionem.
+
+</p>
+      </div>
+</div></body></text></TEI>

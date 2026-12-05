@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium Otgeri et Benedicti</title>
+      <author><persName>Fulcoius Meldensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Fulcoius Meldensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">150</biblScope>
+        <biblScope unit="column" from="1557C" to="1558C"/>
+        <idno type="mlat-text">10342</idno>
+        <idno type="mlat-source">FulMel.EpOtEtB</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1981/5308/10342"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium Otgeri et Benedicti</head>
+
+<l>
+<pb ed="PL" n="1557C"/>Quam male discernit quod amat, vel qualia spernit:</l>
+<l rend="indent">Cui placet aura soli, displicet aura poli.</l> 
+<l>Exsul in externa procul a regione superna,</l>
+<l rend="indent">Captus amore viae, non meminit patriae.</l> 
+<l>Militis Otgerii conversio digna videri</l>
+<l rend="indent">Sufficit ad speculum, quo statuas oculum.</l> 
+<l>Legis erat pondus, locuples, a Rege secundus;</l>
+<l rend="indent">Nobilis et sapiens, strenuus et patiens.</l> 
+<l>Floribus nis saeptus praestabile culmen adeptus,</l>
+<l rend="indent">Omnia posthabuit, seque Deo tribuit.</l> 
+<l>
+<pb ed="PL" n="1558C"/>Evocat invictum rerum comitem Benedictum:</l>
+<l rend="indent">Ut par militiae, participet veniae.</l> 
+<l>Crux simul accipitur, crucis et locus iste subitur:</l>
+<l rend="indent">Caesar et exuitur, Caesar et induitur.</l> 
+<l>Ite pares animae per quaelibet agmina primae,</l>
+<l rend="indent">Fortes Caesarei fortia membra Dei.</l> 
+<l>Fortes athletae, per saecula cuncta valete,</l>
+<l rend="indent">Par crucis est species, par erit et requies.</l> 
+<l>O quam par pulchrum! par vivere, parque sepulcrum:</l>
+<l rend="indent">Par fuit et tumulus, par erit et titulus.</l> 
+
+</div>
+</div></body></text></TEI>

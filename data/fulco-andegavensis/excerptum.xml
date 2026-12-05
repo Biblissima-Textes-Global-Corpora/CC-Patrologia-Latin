@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Excerptum</title>
+      <author><persName>Fulco Andegavensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Fulco Andegavensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="280" to="282"/>
+        <idno type="mlat-text">10443</idno>
+        <idno type="mlat-source">FulAnd.Excerp10</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2018/5409/10443"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Excerptum</head>
+
+<p>In fine istius anni 1096, appropinquante Quadragesima,
+venit Andegavum papa Romanus Urbanus,
+et admonuit gentem nostram ut irent Jerusalem
+expugnaturi gentilem populum, qui civitatem illam
+et totam terram Christianorum usque Constantinopolim
+occupaverant. Tunc in Septuagesima dedicata
+est ecclesia S. Nicolai ab ipso papa. Constituit etiam
+<pb ed="PL" n="280"/>
+idem apostolicus, et edicto jussit, ut in eodem termino
+quo dedicationem fecerat, indictum publicum
+celebraretur unoquoque anno apud S. Nicolaum, et
+septima pars poenitentiarum populo convenienti ad
+illam celebritatem dimitteretur. Unde discedens
+Cenomannum venit, et inde Turonum; ibique datis
+venerabili concilio decretis media Quadragesima
+<pb ed="PL" n="281"/>
+coronatus est, et cum solemni processione ab ecclesia
+S. Mauricii ad ecclesiam Beati Martini deductus,
+ubi mihi florem aureum quem manu gerebat
+<pb ed="PL" n="282"/>
+donavit. Quem ego etiam ob memoriam et amorem
+illius in Hosanna semper mihi meisque successoribus
+deferendum constitui.
+</p>
+</div>
+</div></body></text></TEI>

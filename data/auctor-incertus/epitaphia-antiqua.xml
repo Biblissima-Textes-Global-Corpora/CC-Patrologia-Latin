@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphia antiqua</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">166</biblScope>
+        <biblScope unit="column" from="1047C" to="1050A"/>
+        <idno type="mlat-text">10828</idno>
+        <idno type="mlat-source">AucInc.EpiAnt</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5790/10828"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I.</head>
+
+<pb ed="PL" n="1047C"/>
+<l>Hic pupillorum pater, adjutor viduarum,</l>
+<l rend="indent">
+<pb ed="PL" n="1047D"/>Salvator patriae, zelator et Ecclesiarum,</l>
+<l>Pax et vita suis, formido et mors inimicis.</l> 
+<l rend="indent">Rebus pace suis undique compositis,</l>
+<l>Flandrorum consul, Dacorum regia proles,</l>
+<l rend="indent">Carolus hic obiit, innocuus periit.</l> 
+<l>In prece prostratus, Domini mactatus ad aram,</l>
+<l rend="indent">Fit pro justitia victima grata Deo.</l> 
+<l>Qua vivus viguit, defunctus pace quiescat.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>II.</head>
+
+<pb ed="PL" n="1048C"/>
+<l>Carolus excessit comes ense doloque suorum,</l>
+<l>
+<pb ed="PL" n="1048D"/>Ultio successit, mors dura gravisque reorum.</l> 
+</div>
+
+<div type="textpart" n="3">
+        <head>III. <hi>Repertum in monasterio ad Rhenum haud procul Andernaco.</hi> </head>
+<l>Per te viventem tua Flandria, Carole fulsit</l>
+<l rend="indent">Fama, pace, bonis, clara, beata, potens.</l> 
+<l>
+<pb ed="PL" n="1049A"/>Te moriente perit pax, fama jacet, bona quisque</l>
+<l rend="indent">Raptor habet, passim vis sine lege furit.</l> 
+<l>Militis officium non judicis evacuavit</l>
+<l rend="indent">Miles judexque fortis et aequus eras.</l> 
+<l>Templa, Deum, viduas, reparando, colendo, cibando,</l>
+<l rend="indent">Martha, Maria, pius Samaritanus eras.</l> 
+<l>Armis, lege, minis, hostesque tuosque domabas.</l> 
+<l rend="indent">
+<pb ed="PL" n="1050A"/>Corripiens poena facta, futura metu</l>
+<l>Dona bonis, veniam miseris, poenam sceleratis,</l>
+<l rend="indent">Largus, mansuetus, jura tuenda dabas.</l> 
+<l>Armorum, pacis quia fortiter et sapienter</l>
+<l rend="indent">Res pertractasti, Caesare major eras.</l> 
+<l>Servus, justitia, templum, Martisque secunda</l>
+<l rend="indent">Caesar, causa, locus, lux tibi mortis erant.</l> 
+
+</div>
+</div></body></text></TEI>

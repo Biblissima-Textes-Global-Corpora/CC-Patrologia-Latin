@@ -1,0 +1,2422 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Quaestiones in Proverbia et Ecclesiasten</title>
+      <author><persName>Honorius Augustodunensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Honorius Augustodunensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">172</biblScope>
+        <biblScope unit="column" from="313" to="348B"/>
+        <idno type="mlat-text">10995</idno>
+        <idno type="mlat-source">HonAug.QuInPrE</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2211/5956/10995"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>PRAEFATIO.</head>
+<p>Quot nominibus vocatus est Salomon? Tribus, sicut sacrae Scripturae manifestissime docent, id est Salomon,
+Idida, et Ecclesiastes. Quare his tribus nominibus nominatus est? Salomon, id est <hi>pacificus,</hi> dictus
+est ab eo quod in regno ejus pax fuit. Idida vocatus est, id est <hi>dilectus Domini,</hi> quia dilexit eum Dominus.
+Ecclesiastes qua lingua dicitur? Graeca, nam Hebraice celeth [coheleth, <hi>sive</hi> coeleth] dicitur. Celeth autem
+et Ecclesiastes quid sonat in Latino sermone? Ille quippe Ecclesiastes dicitur, qui coetum Ecclesiae congregat.
+Unde recte in Latino sermone Ecclesiastes dicitur <hi>concionator,</hi> quia concionatur, id est loquitur ad
+populum, et sermo ejus non ad unum specialiter, sed generaliter dirigitur ad omnes. Concionator ergo recte
+in sancta Ecclesia dici potest praedicator. Quot libros edidit Salomon? Tres tantum, juxta numerum vocabulorum
+suorum, hoc est Proverbia, Ecclesiasten, Cantica canticorum.</p>
+<p>Quid ait Salomon in Proverbiis? aut quid docet in Ecclesiaste, vel in Cantico canticorum? In Proverbiis
+docet parvulum, et per varias sententias instruit, quasi filium. In Ecclesiaste vero jam perfectae aetatis virum
+imbuit, ut intelligat quia in hujus mundi rebus nihil sit perpetuum, nihil gloriosum aut magnum, sed
+omnia brevia, et caduca et vana sint quae cernimus. In Cantico canticorum, jam virum consummatum, atque
+in omnibus et variis exornatum virtutibus sponsi Domini nostri Jesu jungit amplexibus. Specialiter
+autem quem significat iste Salomon, Idida, et Ecclesiastes? Dominum nostrum Jesum Christum, qui est
+noster Salomon, id est pacificans omnia per sanguinem suum, <hi>fecit utraque unum <note>(Ephes. II, 14)</note>
+          </hi>: hoc est
+de duobus populis unam construxit Ecclesiam. Unde Apostolus: <hi>Christus,</hi> inquit, <hi>pax nostra, qui fecit
+utraque unum <note>(ibid.)</note>
+          </hi>. Ipse est Idida, hoc est dilectus Patris Filius, de quo ipse Pater ad discipulos suos
+ait: <hi>Hic est Filius meus dilectus, in quo mihi bene complacui <note>(Matth. XVII, 5)</note>
+          </hi>. Ipse est nimirum et Ecclesiastes,
+id est concionator noster, qui congregavit coetum, id est Ecclesiam sanctam de universo orbe terrarum,
+<pb ed="PL" n="313"/>
+ad quam loquitur, dicens: <hi>Discite a me quia mitis sum et humilis corde <note>(Matth. XI, 29)</note>
+          </hi>. Hic est filius
+David, ad quem caeci clamabant in Evangelio, dicentes: <hi>Miserere nostri, fili David <note>(Matth. IX, 27)</note>
+          </hi>. Hic
+est etiam rex noster Jerusalem non terrestris, sed illius coelestis, quae est mater omnium nostrum.
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>IN PROVERBIA.</head>
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM.</head>
+<pb ed="PL" n="313A"/>
+<p>Quid est quod Salomon dicit <note>(vers. 17)</note>: <hi>Frustra
+jacitur rete ante oculos pennatorum?</hi> Nunquid non
+solent aves saepe retibus capi? Solent utique. Qui
+sunt ergo isti pennati?</p>
+<p>Sancti et electi Dei, qui habent pennas fidei, spei
+et charitatis, caeterarumque virtutum. Habent et spiritales
+oculos, quibus et insidias antiqui hostis praecavent,
+et peccata praevident. <hi>Frustra</hi> ergo, id est in
+vanum, <hi>jacitur rete ante oculos pennatorum,</hi> id est
+laqueus insidiarum diaboli objicitur sanctis et electis
+viris, quia facile in terra superare possunt insidias
+diaboli qui suam conversationem habent in
+coelis.</p>
+<p>Quae est sapientia de qua dicit Salomon <hi>(vers.
+<pb ed="PL" n="313B"/>
+20)</hi>: <hi>Sapientia foris praedicat, in plateis dat vocem
+suam?</hi> </p>
+<p>Christus Jesus, qui est Dei virtus et Dei sapientia,
+sicut dicit Apostolus <note>(I Cor. I, 24)</note>. Haec ergo sapientia
+quomodo foris praedicavit? Intus praedicavit, hoc
+est, in secreto, antequam pateretur, quia paucis, id
+est solis discipulis, mysteria suae divinitatis ostendit;
+post resurrectionem vero suam foris praedicavit,
+quia misso desuper Spiritu sancto, aperte se per
+apostolos, quod Dei Filius esset, mundo praedicavit.
+Quomodo in plateis dedit vocem suam? Quia qui
+ante in secreto et in occulto et in uno populo Judaeorum
+praedicaverat, postea in latitudine plebium
+et turbis gentium, manifeste praedicavit per apostolos,
+<pb ed="PL" n="313C"/>
+juxta hoc quod eis praecepit, dicens: <hi>Quae dico
+vobis in tenebris,</hi> id est in occulto, <hi>dicite in lumine,</hi> 
+id est in manifesto; <hi>et quod in aure audistis,</hi> id est
+in secreto, <hi>praedicate super tecta <note>(Matth. X, 27)</note>
+            </hi>, id
+est aperte et coram hominibus.</p>
+<p>Quomodo intelligendum est quod ait <note>(vers. 21)</note>: <hi>In foribus portarum urbis profert verba sua?</hi> </p>
+<p>Per urbem sancta designatur Ecclesia, coadunata
+de utroque populo, Judaeorum videlicet et gentium,
+Fores portarum urbis hujus, sancti doctores fuerunt,
+qui verbum Evangelii praedicando, credentes
+in eam introduxerunt. Sapientia ergo in foribus portarum
+praedicavit verbum suum, quando Christus in
+apostolis suis loquebatur.
+</p>
+        </div>
+
+<div type="textpart" n="2">
+          <head>CAPUT II.</head>
+
+<pb ed="PL" n="313D"/>
+<p>Quid est quod ait <note>(vers. 2)</note>: <hi>Inclina cor tuum ad
+cognoscendam prudentiam?</hi> Quomodo potest homo
+inclinare cor?</p>
+<p>Ille inclinat cor suum ad cognoscendam prudentiam,
+qui humiliat se, et emendat animam suam a
+<pb ed="PL" n="314A"/>
+peccatis, ut dignus fiat ad percipienda mysteria divinitatis.
+</p>
+        </div>
+
+<div type="textpart" n="3">
+          <head>CAPUT III.</head>
+<p>Quid est <note>(vers. 5)</note>: <hi>Ne innitaris sapientiae tuae?</hi> 
+Quis enim innititur sapientiae suae?</p>
+<p>Ille qui sua sapientia, aut suis viribus confidit se
+posse implere divina mandata.</p>
+<p>Ecce iterum dicit <note>(vers. 7)</note>: <hi>Ne sis sapiens apua
+temetipsum.</hi> Quis enim sapiens apud semetipsum?</p>
+<p>Ille certe qui se prae caeteris extollit, quasi doctior,
+et jactat de his quae ex dictis Patrum recte cognoscere
+et intelligere potuit.</p>
+<p>Quae est vera sapientia?</p>
+<p>Dominum timere, et recedere a malo.</p>
+<p>Unde scis quod haec sit vera sapientia hominis?</p>
+<p>
+            <pb ed="PL" n="314B"/>Quia in libro Job scriptum est: <hi>Ecce timor Domini,
+ipse est sapientia; et recedere a malo, intelligentia <note>(Job XXVIII, 28)</note>
+            </hi>.</p>
+<p>Quis est homo ille de quo Salomon ait <note>(vers. 13)</note>: <hi>Beatus homo qui invenit sapientiam?</hi> </p>
+<p>Qui doctrinam veritatis, id est Evangelii, aure
+corporis simul et cordis percipit, et in Scripturis
+sacris Domini voluntatem studet cognoscere.</p>
+<p>Quando <hi>
+              <note>(ibid.)</note> affluit prudentia?</hi> </p>
+<p>Quando cum magno amore et sui cordis delectatione
+audit praecepta divina, et opere studet implere.</p>
+<p>Quid est quod ait <note>(vers. 17)</note>: <hi>Viae ejus viae pulchrae,
+et omnes semitae illius pacificae?</hi> Quae sunt istae
+<pb ed="PL" n="314C"/>
+semitae, aut quae sunt hae viae ipsius?</p>
+<p>Viae sapientiae sunt actiones Domini, quas gessit
+in carne, sive doctrinae ipsius quae continentur in
+libris Evangeliorum; quae viae pulchrae sunt, quia
+divinae. Semitae sapientiae sunt mandata et praecepta
+Domini; quae semitae recte dicuntur pacificae, quia
+omnia praecepta Domini ad pacem aeternam perducunt.</p>
+<p>De qua lege, aut de quo consilio dicit Salomon,
+cum ait <note>(vers. 21)</note>: <hi>Custodi legem meam atque consilium
+meum?</hi> </p>
+<p>De lege et consilio sapientiae Domini nostri Jesu
+Christi, quae est lex sapientiae, quae dicit: <hi>Si vis in
+gredi ad vitam, serva mandata:</hi> id est <hi>Non occides,
+Non moechaberis, Non furtum facies (Matth. XIX,
+<pb ed="PL" n="314D"/>
+17)</hi>, etc.</p>
+<p>Quid est quod ait <note>(vers. 32)</note>: <hi>Abominatio Domini
+est omnis illusor?</hi> Quis est illusor?</p>
+<p>Qui verba Dei, quae cognoscit, implere contemnit.
+Illusor est haereticus, qui verba Dei perverse intelligendo
+et docendo corrumpit. Et ille est illusor,
+<pb ed="PL" n="315A"/>
+qui magna Dei promissa quasi parva despicit, et poenam
+aeternae damnationis quasi tolerabilem spernit.
+Iterum: Illusor est, qui suos proximos simplices et
+pauperes insultando contemnit. Omnes hos tales
+abominatur Dominus, <hi>et cum simplicibus est sermocinatio
+ejus <note>(vers. 32)</note>
+            </hi>, quia illos gratia coelestis
+sapientiae illuminat, qui in se nihil duplicitatis habent.
+</p>
+        </div>
+
+<div type="textpart" n="4">
+          <head>CAPUT IV.</head>
+<p>Quare Salomon dicit <note>(vers. 3)</note>: <hi>Et ego filius fui
+patris mei tenellus, et unigenitus coram matre mea?</hi> 
+Quomodo fuit unigenitus coram matre sua, cum
+praecessit eum uterinus frater, sicut Scriptura libri
+Regum testatur?</p>
+<p>Verum quia praecessit eum frater, sed ille mox ut
+<pb ed="PL" n="315B"/>
+natus est, quasi nunquam fuisset, sine nomine de
+hac vita discessit, propterea istum <hi>unigenitum</hi> appellat.
+</p>
+        </div>
+
+<div type="textpart" n="5">
+          <head>CAPUT V.</head>
+<p>Quid est quod dicit <note>(vers. 9)</note>: <hi>Ne des alienis honorem
+tuum, et annos tuos crudeli?</hi> De quo honore
+dicit, aut quos vocat alienos?</p>
+<p>De quo? <hi>Factus est homo ad imaginem Dei <note>(Gen.
+I, 27)</note>
+            </hi>. <hi>Alienos</hi> vocat daemones, et est sensus: Ne
+honorem tuum (quod ad imaginem Dei creatus es)
+male vivendo, subdas immundis spiritibus.</p>
+<p>Quem appellat crudelem, aut de quibus annis dicitur?</p>
+<p>Annos vocat spatia vitae; crudelem, diabolum. Et
+est sensus: Spatia vitae quae tibi dedit Deus, male
+<pb ed="PL" n="315C"/>
+vivendo ne tradas diabolo.</p>
+<p>De qua cisterna dicit Salomon, aut de quo puteo
+fluenta, cum dicit <note>(vers. 15)</note>: <hi>Bibe aquam de cisterna
+tua et fluenta putei?</hi> </p>
+<p>Cisternam vocat catholicam, id est Veteris ac Novi
+Testamenti doctrinam; puteum vero, profunditatem
+et altitudinem ejusdem catholicae doctrinae; aquam,
+scientiam; fluenta, copiam et abundantiam scientiae,
+varios sacrae Scripturae appellat intellectus. Docet
+enim verbis his cavere a doctrina haereticorum, et
+attendere lectionibus sacrarum Scripturarum. Et est
+sensus: <hi>Bibe aquam de cisterna tua,</hi> serva et opere
+imple doctrinam quam aliis praedicas, et fluenta putei,
+id est abundantia sermonis tui seu scientiae, affluenter
+<pb ed="PL" n="315D"/>
+redundet in te in operibus bonis.</p>
+<p>Quare dicit Salomon: <hi>Deriventur fontes tui foras,
+et in plateis aquas tuas divide <note>(vers. 16)</note>
+            </hi>; cum statim
+subjungat: <hi>Habeto eas solus, nec sint alieni participes
+tui? <note>(Vers. 17.)</note>
+            </hi> Si fontes nostros foras derivamus,
+et in plateis aquas dividimus, quomodo soli
+eas habere possumus?</p>
+<p>Quamvis in verbis videatur contrarietas, tamen
+non est, quia hae sententiae non possunt nisi spiritaliter
+intelligi. Fontes ergo nostros derivamus, cum
+aliis vim praedicationis infundimus, cum verba sacrae
+Scripturae annuntiamus. In plateis aquas dividimus,
+cum populis praedicamus. Platea namque
+dicta est a latitudine, est enim Graecus sermo. In
+plateis ergo aquas dividimus, quando in multitudine
+<pb ed="PL" n="316A"/>
+auditorum verba scientiae dilatamus, et juxta uniuscujusque
+qualitatem divina eloquia dissipamus. Si
+in plateis aquas dividere debemus, quomodo ergo
+eas soli habere debemus, quas in plateis dividimus?
+Quando aliis verba divina praedicamus, et tamen soli
+aquas habemus, quia de ipsa praedicatione humanas
+laudes non quaerimus.
+</p>
+        </div>
+
+<div type="textpart" n="6">
+          <head>CAPUT VII.</head>
+<p>Quid est quod Salomon dicit de lege sua <note>(vers. 3)</note>: <hi>Liga eam in digitis tuis, scribe illam in tabulis cordis
+tui?</hi> 
+ Quis enim legem in digitis ligare potest? aut si
+fecerit, quae erit utilitas?</p>
+<p>In digitis, hoc est in actibus. Legem in digitis ligat
+quicunque eam bonis operibus implet et ornat;
+in tabulis cordis, hoc est in latitudine cogitationis.
+<pb ed="PL" n="316B"/>
+Scribit ergo legem in tabulis cordis sui, qui eam
+cum gaudio suscipit, et memoriae commendat.
+</p>
+        </div>
+
+<div type="textpart" n="7">
+          <head>CAPUT VIII.</head>
+<p>Quid est quod Sapientia dicit <note>(vers. 30)</note>: <hi>Delectabar
+per singulos dies ludens coram eo</hi> (id est coram
+Patre omnipotente) <hi>omni tempore, ludens in orbe terrarum?</hi> 
+Nunquid Sapientia, id est Dei Filius pueriliter
+ludebat coram Patre?</p>
+<p>Absit! Sed quid est quod dicit, ludens? id est gaudens
+Ludebat enim per singulos dies, id est gaudebat
+se unum esse, hoc est unius substantiae cum
+Patre a principio ex diebus aeternitatis.</p>
+<p>Quomodo ludebat omni tempore in orbe terrarum?</p>
+<p>Quia cum tempore orbis et creaturae esse coepissent,
+<pb ed="PL" n="316C"/>
+ipse Filius gaudebat, quia quod erat semper in
+Patre manebat.
+</p>
+        </div>
+
+<div type="textpart" n="8">
+          <head>CAPUT IX.</head>
+<p>Quid est quod ait <note>(vers. 1)</note>: <hi>Sapientia aedificavit
+sibi domum?</hi> </p>
+<p>Quia in domo aedificavit sibi sapientiam. Sapientia,
+id est Dei Filius Dominus Jesus Christus, aedificavit
+sibi domum, quia ipse creavit hominem in
+utero Virginis, quem in unitatem suae personae assumpsit.</p>
+<p>Quomodo <hi>
+              <note>(ibid.)</note> excidit columnas septem?</hi> </p>
+<p>Septem columnas excidit, quia per septiformem
+gratiam Spiritus sancti erexit Ecclesias per orbem
+terrarum, quae sicut columnae sustentando continent
+<pb ed="PL" n="316D"/>
+memoriam nominis ejus, id est mysterium ejus incarnationis.
+Potest et aliter intelligi: Sapientiae domus,
+Ecclesia Christi est; columnae autem domus
+hujus, sancti doctores. Quae columnae bene septem
+esse dicuntur, quia sancti doctores repleti sunt septiformi
+gratia sancti Spiritus. Quomodo ergo excidit
+sapientia has columnas? Excidit columnas,
+quia mentes praedicatorum ab amore praesentis saeculi
+separavit et erexit eos ad portandam ejusdem
+Ecclesiae fabricam.</p>
+<p>De quibus ancillis dicit Salomon <note>(vers. 3)</note>: <hi>Misit
+ancillas suas ut vocarent ad arcem, et ad moenia civitatis?</hi> </p>
+<p>Ancillas vocat, sanctos apostolos. Quare vocat eos
+ancillas? propter insipientiam, infirmitatem et paupertatem,
+<pb ed="PL" n="317A"/>
+quia idiotas, infirmos, et pauperes et despectos
+elegit apostolos, quos ad praedicandum misit
+in mundum, ut fideles populos vocarent ad arcem
+aeternae beatitudinis, et ad moenia Jerusalem coelestis.
+</p>
+        </div>
+
+<div type="textpart" n="9">
+          <head>CAPUT X.</head>
+<p>Quis est <hi>
+              <note>(vers. 1)</note> filius sapiens</hi> qui <hi>leatificat patrem?</hi> 
+aut quis est <hi>filius stultus</hi> qui <hi>moestitia est
+matris suae?</hi> </p>
+<p>Ille qui accepta fidei ac baptismatis mysteria bene
+servat, et opere implet, filius sapiens est; iste procul
+dubio laetificat Deum Patrem. Qui vero accepta
+fidei ac baptismatis mysteria, malis operibus vel haeretica
+pravitate corrumpit, filius stultus est; hic nimirum
+moestitia est matris suae, sanctae videlicet
+<pb ed="PL" n="317B"/>
+Ecclesiae, quia contristat eam.</p>
+<p>Quid est quod dicit Salomon <note>(vers. 10)</note>: <hi>Stultus
+labiis verberabitur?</hi> quomodo potest homo stultus
+labiis verberari?</p>
+<p>Verberatio in hoc loco damnationem significat.
+Stultus ergo labiis verberabitur, quia propter verba
+iniqua et mala quae locutus est, condemnabitur.
+Unde et alibi dicitur <note>(Prov. XVIII, 21)</note>: <hi>Mors et vita
+in manibus linguae,</hi> quoniam unusquisque aut ex
+verbis suis justificabitur, aut ex verbis suis condemnabitur <note>(Matth. XII, 37)</note>.
+Cur lingua dicitur habere
+manus, cum manus habere non possit? Metaphorice
+dictum est, hoc est secundum translationem, quemadmodum
+venti dicuntur habere pennas. Manus
+etenim linguae ipsa verba sunt, quibus aut bene loquendo
+<pb ed="PL" n="317C"/>
+meretur vitam, aut male loquendo meretur
+mortem. Aliter. Per manus saepe in Scripturis sacris
+opera designantur, ut illud: <hi>Labores manuum tuarum
+quia manducacis <note>(Psal. CXXVII, 2)</note>
+            </hi>. In manibus linguae
+dicit, hoc est in operibus. Opera etenim linguae
+sunt colloquia bona vel mala, ex quibus mors nascitur,
+aut vita.</p>
+<p>Quis est iste piger de quo dicit Salomon <note>(vers. 26)</note>: <hi>Sicut acetum dentibus, et fumus oculis, sic piger his
+qui miserunt illum?</hi> </p>
+<p>Piger est male vivens Catholicus, qui non laborat
+neque operatur, ut ad aeternam beatitudinem pervenire
+mereatur. Per acetum et fumum, haereticorum
+designatur perfidia; per oculos et dentes, praedicatores
+<pb ed="PL" n="317D"/>
+sanctae Ecclesiae. Qui bene oculi dicuntur,
+quia recta itinera praevident; pulchre etiam dentes,
+quoniam spiritalia alimenta fidelibus ministrare solent.
+Ergo sicut acetum dentibus, et fumus oculis,
+id est sicut perfidia haereticorum contraria est bonis
+doctoribus, quia contristat eos, et molestiam gignit
+et lacrymas; sic piger, id est malus Catholicus gravis
+est eisdem bonis doctoribus, qui miserunt eum,
+hoc est, qui jusserunt ut fidem suam operibus impleret.
+Ideo gravis est, quia fidem pravis operibus
+destruit.
+</p>
+        </div>
+
+<div type="textpart" n="10">
+          <head>CAPUT XI.</head>
+<p>Quid est quod ait <note>(vers. 21)</note>: <hi>Manus in manu, non
+erit innocens malus?</hi> Quomodo malus homo manus
+in manu, et ideo non erit innocens?</p>
+<p>
+            <pb ed="PL" n="318A"/>Qui manum jungit ad manum, nihil operatur.
+Mali ergo quandiu manus in manu fuerint, non erit
+innocens, quia si ad tempus subtrahit manus ab
+opere malo, tamen, quandiu malus, innocentiam
+cordis habere non potest. Unde, jam dictum: <hi>Abominabile
+est Domino cor pravum <note>(Prov. XI, 20)</note>
+            </hi>.</p>
+<p>Quomodo intelligendum est quod ait <hi>
+              <note>(vers. 22)</note> Circulus aureus in naribus suis, mulier pulchra et
+fatua.</hi> </p>
+<p>Hoc est, si circulum aureum in naribus porci infixeris,
+ille dum pergit terram vertere ac fodere
+naso, immergit circulum aureum in volutabrum luti,
+et tunc perdit circulus aureus decorem quem habuit.
+Similiter ergo mulier fatua, si habet pulchritudinem
+vultus, vel si accipiat ornamenta inaurium, monilium
+<pb ed="PL" n="318B"/>
+simul et vestimentorum, sordidat pulchritudinem
+vultus, et amittit decorem, si se coeno libidinis
+coinquinare diligit, et adulteriis corrumpit.</p>
+<p>Spiritualiter autem quomodo intelligenda est haec
+sententia? Quicunque sacras Scripturas intente meditatur,
+et jugiter perscrutatur divina eloquia, accipit
+ornamentum scientiae; quod si male vivendo corrumpit,
+et destruit quod intelligit, circulum aureum
+habet in naribus, sed more suis terram fodiendo
+coinquinat et luto immergit, quia ornatum per quem
+notitiam Scripturarum accepit, immunda actione
+sordidavit. Talis anima, pulchra mulier et fatua est;
+pulchra quidem per scientiam; sed dedita carnalibus
+delectationibus, fatua est per actionem.</p>
+<p>Quid est quod ait <note>(vers. 25)</note>: <hi>Anima quae benedicit,
+<pb ed="PL" n="318C"/>
+impinguabitur: et quae [qui] inebriat, ipsa [ipse]
+quoque inebriabitur?</hi> </p>
+<p>Plures namque sunt qui inebriant alios, sed ipsi
+non inebriantur; non dicit hoc de corporali ebrietate,
+sed de spiritali: Anima ergo quae benedicit,
+impinguabitur, quia quicunque exterius praedicando
+benedicit, spiritalem pinguedinem accipit, id est spiritali
+gratia augetur et crescit. Similiter qui sacro
+eloquio mentes subditorum studet inebriare, inebriabitur
+et ipse, quia sancti Spiritus gratia repletur.</p>
+<p>Quare non dixit, homo, sed, anima quae benedicit,
+impinguabitur?</p>
+<p>In Scripturis divinis saepius poni solet pars pro
+<pb ed="PL" n="318D"/>
+toto, id est anima pro toto homine. Totum vero ponitur
+etiam pro parte, ut illud: <hi>Tulerunt Dominum
+meum <note>(Joan. XX, 13)</note>
+            </hi>. Dominum dixit, pro corpore
+Domini.</p>
+<p>Quis est ille de quo dicit <note>(vers. 26)</note>: <hi>Qui abscondit
+frumenta, maledicetur in populis?</hi> Nunquid propterea
+maledicendus est aliquis, quod non omnibus
+frumenta sua manifestat?</p>
+<p>Frumenta, sanctae praedicationis sunt verba. Ergo
+quicunque abscondit hic frumenta, id est sanctae
+praedicationis verba apud se retinet, et non vult aliis
+annuntiare divina eloquia, iste maledicitur in populis,
+quia pro culpa silentii condemnabitur, quia multis
+prodesse potuit, sed quia noluit, ideo pro multorum
+poena juste punietur.</p>
+<p>
+            <pb ed="PL" n="319A"/>Qui sunt illi qui vendunt frumenta, de quibus
+mox subditur <note>(ibid.)</note>: <hi>Benedictio autem super caput
+vendentium?</hi> </p>
+<p>Illi vendunt frumenta, qui verba vitae et sanctae
+praedicationis suis annuntiant. Quod pretium accipiunt
+ab eis? pretium fidei et sanctae confessionis.
+Quomodo veniet benedictio super caput eorum?
+Quia singulis eorum dicturus est Dominus: <hi>Euge,
+serve bone et fidelis, intra in gaudium <note>(Matth. XXV, 26)</note>
+            </hi>.</p>
+<p>Quid est quod ait <note>(vers. 29)</note>: <hi>Qui conturbat domum
+suam, possidebit ventos?</hi> quomodo potest aliquis
+possidere ventes?</p>
+<p>Domum in hoc loco mentem appellat, id est qua
+unusquisque veluti in domo habitat per cogitationes,
+ventos, immundos spiritus vocat. Qui ergo
+<pb ed="PL" n="319B"/>
+domum, id est mentem, malis et noxiis cogitationibus
+perturbare non timet, iste nimirum possidebit
+ventos, quia per malas cogitationes viam facit
+daemonibus, ut ingrediantur et inhabitent in
+ipso.</p>
+</div>
+
+<div type="textpart" n="11">
+          <head>CAPUT XII.</head>
+<p>Quomodo <note>(vers. 4)</note>: <hi>Mulier diligens est corona viro
+suo; et putredo in ossibus ejus, quae confusione res
+dignas gerit?</hi> </p>
+<p>Mulier bona et casta, honorem praebet viro suo
+in omnibus, et quia diligit eum, et bene regit eum
+et domum ejus, corona est illi, quia ejus virtutibus
+addit gratiam, unde coronetur a Domino. Adultera
+vero mulier quamvis videatur speciosa, putredo
+tamen in ossibus ejus est, quia intus fetore
+<pb ed="PL" n="319C"/>
+luxuriae membra sua coinquinat.</p>
+<p>Quomodo intelligendum est quod dicit <note>(vers. 9)</note>. <hi>Melior est pauper et sufficiens sibi, quam gloriosus indigens
+pane?</hi> </p>
+<p>Vere melior est idiota et simplex qui operatur
+bona quae novit, unde vitam aeternam meretur habere
+in coelis, quam gloriosus, id est clarus doctrina
+et eruditione Scripturarum, vel opertus doctoris
+officio, qui indiget pane dilectionis, quia nec Deum
+diligit, nec proximum: vel certe ideo pane indiget,
+quia non operatur quod intelligit aut docet.</p>
+<p>Quis <hi>
+              <note>(vers. 23)</note> homo versutus qui celat scientiam?</hi> </p>
+<p>Versutus, in hoc loco in bona significatione ponitur,
+<pb ed="PL" n="319D"/>
+id est sapiens et prudens. Vir ergo versutus,
+id est sapiens et prudens, aliquando de industria
+celat scientiam, duabus scilicet de causis: una, quia
+infirmis auditoribus non potest loqui quasi spiritalibus,
+sed quasi carnalibus, id est magna Scripturarum
+sanctarum mysteria quae novit, non audet illis
+manifestare, ne forte scandalizentur; altera, quia
+non vult sanctum dare canibus, neque mittere margaritas
+ante porcos <note>(Matth. VII, 6)</note>.
+</p>
+        </div>
+
+<div type="textpart" n="12">
+          <head>CAPUT XIII.</head>
+<p>Quid est quod ait <note>(vers. 4)</note>: <hi>Vult piger et non vult?</hi> 
+Si ergo vult, quomodo non vult?</p>
+<p>Per pigrum ille designatur qui se non vult exercere
+in bonis operibus. Vult ergo piger regnare, et
+non vult laborare pro Deo; vult pervenire ad beatitudinem,
+<pb ed="PL" n="320A"/>
+et non vult Christi praecepta implere, ut
+beatitudinem mereatur obtinere. De hoc enim Jacobus
+dicit: <hi>Vir duplex animo, inconstans est in
+omnibus viis suis <note>(Jac. I, 8)</note>
+            </hi>.</p>
+<p>Quis est nuntius impii de quo dicit <hi>
+              <note>(vers. 17)</note> Nuntius impii cadet in malum?</hi> </p>
+<p>Nuntius impii, id est angelus diaboli, Arius fuit
+et Sabellius, caeterique haeretici; vel etiam susurrones,
+angeli utique Satanae, isti nimirum cecidere
+in malum, id est in aeternae gehennae tormentum.</p>
+<p>Quis ergo est legatus fidelis de quo sequitur <note>(ibid.)</note>: <hi>Legatus autem fidelis, sanitas?</hi> </p>
+<p>Legatus fidelis est unusquisque catholicus praedicator
+et doctor, qui sibi suisque auditoribus sanitatem
+<pb ed="PL" n="320B"/>
+et salutem acquirit aeternam.
+</p>
+        </div>
+
+<div type="textpart" n="13">
+          <head>CAPUT XIV.</head>
+<p>Quare dicit <note>(vers. 19)</note>: <hi>Jacebunt mali ante bonos,
+et impii ante portas justorum,</hi> cum in hac vita magis
+soleant boni jacere ante malos, et justi ante portas
+impiorum?</p>
+<p>In novissimo judicio coronatis justis, mali et impii
+condemnabuntur, qui eos in praesenti vita affligebant,
+et idcirco dicit: Jacebunt mali ante bonos,
+et impii ante portas justorum. Attamen quod dicit,
+non ad vicinitatem locorum pertinet, quoniam boni
+et mali non sibi erunt tunc vicini, sed pertinet ad
+visionem bonorum, quoniam boni semper videbunt
+tormenta malorum, ut Deo liberatori suo majores
+sine fine referant grates
+</p>
+        </div>
+
+<div type="textpart" n="14">
+          <head>CAPUT XVI.</head>
+
+<pb ed="PL" n="320C"/>
+<p>Quid est quod ait <note>(vers. 11)</note>: <hi>Pondus et statera
+judicia sunt Domini?</hi> </p>
+<p>Quia, sicut ipse voluit, unicuique mensuram et
+gratiam dedit fidei <note>(Rom. XII, 3)</note>.</p>
+<p>Quos appellat <note>(ibid.)</note>: <hi>Lapides saeculi</hi> [al. <hi>sacculi</hi> ]?</p>
+<p>Justos et fortes in fide. Omnes ergo lapides saeculi,
+id est sancti et electi Dei, opera sunt Domini,
+quia nemo sua virtute, nemo suo merito electus est
+a Domino, ut coelesti aedificationi aptus esset, sed
+sola misericordia ipsius.
+</p>
+        </div>
+
+<div type="textpart" n="15">
+          <head>CAPUT XVII.</head>
+<p>Quid est quod dicit <note>(vers. 6)</note>: <hi>Corona senum filii
+<pb ed="PL" n="320D"/>
+filiorum, et gloria filiorum patres eorum?</hi> Si mali
+sunt filii filiorum, quomodo gloria sunt patrum suorum?
+et si patres mali fuerint, quomodo sunt gloria
+filiorum?</p>
+<p>Senes in hoc loco patriarchas appellat et prophetas,
+quorum filii sunt apostoli, et filii filiorum, successores
+apostolorum, videlicet sancti praedicatores,
+omnes isti corona senum sunt, id est patriarcharum
+et prophetarum, quia digna laude celebrant, per
+quorum exempla et vaticinia ad cognationem gratiae
+pervenerunt. Quomodo patres sunt gloria filiorum,
+magna quippe gloria est praedicatoribus Novi
+Testamenti, quia filii veterum, id est patriarcharum
+esse meruerunt.</p>
+<p>Quid est quod dicit <hi><note type="reference">(vers 14)</note></hi>: <hi>Qui dimittit aquam,
+<pb ed="PL" n="321A"/>
+caput est jurgiorum?</hi> Nunquid ille qui clausam
+aquam decurrere dimittit, jurgia concitat? aut nunquid
+non magis vinum quam aqua jurgia concitare
+solet?</p>
+<p>Figurative hoc dictum est, nam per aquam designata
+est lingua levis et fluxa et immoderata, quae
+instabilis est sicut aqua. Qui ergo dimittit aquam,
+hoc est immoderate relaxat linguam suam, caput
+est jurgiorum, quia qui linguam suam non refrenat,
+lites et jurgia concitat, et concordiam dissipat.
+</p>
+        </div>
+
+<div type="textpart" n="16">
+          <head>CAPUT XVIII.</head>
+<p>Quid est quod ait <note>(vers. 16)</note>: <hi>Donum hominis dilatat
+viam ejus, et ante principes spatium ei facit?</hi> 
+quod est donum hoc quod dilatat viam hominis, et
+facit ei spatium ante principes?</p>
+<p>
+            <pb ed="PL" n="321B"/>Donum hoc, donum est charitatis, sive aliarum
+virtutum, quas a Domino fideles accipiunt. Hoc videlicet
+donum dilatat viam ejus, id est actionem,
+quia unusquisque fidelis quanto amplius gratia Spiritus
+sancti intus repletur, tanto magis viam suam
+foris dilatat, id est bonorum operum gressum multiplicat,
+quae quotidie in sanctis desideriis et bonis
+operibus crescit et augetur. Hoc donum quomodo
+facit homini spatium ante principes? quia inter magnos
+Ecclesiae rectores, in futuro tribuit ei culmen
+honoris, et gloriam aeternae beatitudinis
+</p>
+        </div>
+
+<div type="textpart" n="17">
+          <head>CAPUT XIX.</head>
+<p>Quare dicit <note>(vers. 24)</note>: <hi>Abscondit piger manum
+sub ascella, nec ad os suum applicabit eam?</hi> Quis est
+enim tam piger, qui comedendo vel bibendo ad os
+<pb ed="PL" n="321C"/>
+suum manum non applicet?</p>
+<p> <hi>Qui abscondit manum suam sub ascella,</hi> non vult
+utique ad aliquod opus vel ad laborem extendere illam.
+Ergo per pigrum designatur unusquisque segnis
+et desidiosus praedicator, qui non vult opere
+implere quod docet. Manum quippe ad os porrigit,
+qui studet opere implere.
+</p>
+        </div>
+
+<div type="textpart" n="18">
+          <head>CAPUT XX.</head>
+<p>Quis est ille piger, de quo dicit <note>(vers. 4)</note>: <hi>Propter
+frigus piger arare noluit, mendicabit ergo aestate,
+et non dabitur ei?</hi> Quid? si piger tempore frigoris
+arare noluerit, nunquid, aestatis tempore, qui sibi
+aliquid tribuat invenire non poterit?</p>
+<p>Saepe etenim pigri, et frigoris et aestatis tempore
+inveniunt qui sibi tribuant eleemosynam fideles. Sed
+<pb ed="PL" n="321D"/>
+piger in hoc loco illum significat qui propter desidiam
+et hujus mundi adversitatem, quae per frigus
+designantur, in Dei servitio negligit laborare: idcirco
+in die judicii mendicabit, quia non habebit opera
+bona, pro quibus aeternam mereatur accipere beatitudinem;
+quoniam, quaecunque <hi>seminaverit homo,
+haec et metet <note>(Gal. VI, 8)</note>
+            </hi>. Cur ergo dies judicii aestati,
+et regnum Dei comparatur? Quia tunc omnia nostrae
+tristitiae nubila transibunt, et vitae illius dies,
+aeterni solis claritate fulgebunt.</p>
+<p>Quid est quod ait <note>(vers. 10)</note>: <hi>Pondus et pondus,
+mensura et mensura, utrumque est abominabile apud
+Deum?</hi> </p>
+<p>Pondus et pondus, mensura et mensura, dicit
+<pb ed="PL" n="322A"/>
+diversum pondus, et diversam mensuram. Quantum
+ergo ad litteram, quicunque in domo sua varium
+habet pondus variamque mensuram, propter hoc
+utique habet, ut taliter libret et metiatur sibi, atque
+aliter proximo, quod est abominabile Domino. Unde
+in lege Moysi Dominus praecipiens dicit: <hi>Sit tibi
+aequus modius, justusque sextarius <note>(Lev. XIX, 36)</note>
+            </hi>.
+Spiritualiter autem quomodo intelligi debet? Ille in
+domo sua diversum habet pondus et diversam mensuram,
+qui semper in suis actibus quaerit unde
+ipse laudetur, et in aliorum actibus perscrutatur
+unde illi vituperentur, iste quoque talis abominabilis
+est Domino, quia nimirum quantum sibi placere
+desiderat, tantum displicet Deo, qui omnia secreta
+rimatur cordium.</p>
+<p>
+            <pb ed="PL" n="322B"/>Quomodo intelligendum est quod ait <note>(vers. 14)</note>: <hi>Malum est, dicit omnis emptor. Et cum recesserint,
+tunc gloriabitur?</hi> </p>
+<p>Secundum litteram, solet emptor vituperare quod
+emere desiderat, et dicit: Malum est, malum est.
+Verumtamen si bene emerit, cum recesserit, gloriabitur.
+Spiritualiter autem quomodo intelligitur?
+Ille veraciter est emptor, qui sibi aeterna praemia in
+coelis comparare desiderat. Ipse nimirum emere
+studet terrenis coelestia, caducis mansura, temporalibus
+aeterna. Talis ergo emptor quidquid patitur in
+praesenti, malum esse dicit, quia esse intelligit.
+Attamen quia adversa omnia patienter sustinet pro
+Deo, cum recesserit de mundo, tunc gloriabitur,
+quia perveniet ad beatitudinem.</p>
+<p>
+            <pb ed="PL" n="322C"/>Item quomodo intelligendum quod paulo post dicit <note>(vers. 21)</note>:
+ <hi>Haereditas, ad quam festinatur in
+principio, in novissimo benedictione carebit?</hi> </p>
+<p>Haereditas haec, acquisitio avaritiae potest intelligi.
+Ergo quicunque per avaritiae nequitiam in hac vita
+divitias multiplicare desiderat, necesse est ut in futuro
+aeternae haereditatis benedictionem amittat. Aliter:
+Quicunque pro humana laude bona opera quaerere
+desiderant, in principio quasi ad haereditatem
+festinant. Ideo in novissimo benedictione carebunt,
+quia nullam remunerationem percipiunt a Deo; de
+talibus scriptum est: <hi>Amen dico vobis, receperunt
+mercedem suam <note>(Matth. VI, 2)</note>
+            </hi>.</p>
+<p>Quid est quod ait <note>(vers. 25)</note>: <hi>Ruina hominis est
+devotare sanctos, et post vota retractare?</hi> </p>
+<p>
+            <pb ed="PL" n="322D"/>Devotare sanctos, id est voto se obligare. Impii
+autem devotabunt sanctos, quia voto se obligant ut
+persequantur sanctos, et occidant eos quemadmodum
+septuaginta [ <hi>quadraginta amplius</hi> ] viri, sicut
+in Actibus apostolorum legitur, <hi>devoverunt se non
+manducare nec bibere, donec occiderent Paulum <note>(Act.
+XXIII, 21)</note>
+            </hi>, et pagani saepe, ut legimus, diis devoverunt
+sanguinem christianorum. Quid est post vota
+retractare? Post vota promissa retractare est sanctos
+persequi, et detrahere, et quasi vile mancipium
+contemnere. Quomodo ergo ruina est hominis devotare
+sanctos, et post vota retractare? Si enim peccatum
+est cum aliquis sanctos Dei persequitur, aut
+offendit, aut laedit, et idcirco ruina est illi, quia,
+<pb ed="PL" n="323A"/>
+persequendo sanctos, aeternae damnationis sibi parat
+interitum.
+</p>
+        </div>
+
+<div type="textpart" n="19">
+          <head>CAPUT XXI.</head>
+<p>Quomodo intelligendum est quod ait <note>(vers. 1)</note>: <hi>Sicut divisiones aquarum, ita cor regis</hi> 
+ (tantum) <hi>esse
+in manu Dei,</hi> et non omnium hominum, cum alibi
+scriptum sit: <hi>In manu ejus sunt omnes fines terrae? <note>(Psal. XCIV, 4.)</note>
+            </hi> 
+ Si omnes fines terrae in manu ejus
+sunt, hoc est in potestate Dei, an non et corda omnium
+hominum in manu ejus sunt?</p>
+<p>Regem in hoc loco non illum solum debemus intelligere
+qui rex est solo nomine, et temporaliter
+aliis imperat, sed unumquemque virum sanctum, fidelem
+atque religiosum Christianum, cujus milites
+sunt sacrae virtutes, et ipse vitia in se vincere novit.
+<pb ed="PL" n="323B"/>
+Sicut ergo Dominus multifariis divisionibus aquarum,
+late fines terrarum et aeris implet, ita cor regis
+quocunque voluerit, convertit, quoniam sicut
+divisiones gratiarum angelis et hominibus, juxta
+voluntatem suam, tribuit, ita corda regum, id est
+sanctorum, variis doctrinis replet, et diversis ornat
+virtutibus.</p>
+<p>Quis est <note>(vers. 16)</note>: <hi>Vir qui erraverit a via doctrinae,
+et in coetu gigantum commorabitur?</hi> </p>
+<p>Gigantes appellat immundos spiritus, id est daemones,
+de quibus et beatus Job dicit: <hi>Ecce gigantes
+gemunt sub aquis; et qui habitant cum eis <note type="reference">(Job
+XXVI, 5)</note></hi>, id est daemones, et omnes quos ipsi decipiunt,
+et qui sibi consenserunt, sub poenis torquentur.
+Quare daemones appellantur gigantes? Quia
+<pb ed="PL" n="323C"/>
+daemones superbi et elati sunt, et male fortes, sicut
+olim fuerunt gigantes. In coetu ergo istorum gigantum,
+id est daemonum, commorabuntur omnes qui
+erraverint a via doctrinae, id est a via veritatis, quia
+simul cum daemonibus torquentur.</p>
+<p>Quae est civitas fortium? vel quis est sapiens de
+quo dicit <note>(vers. 22)</note>: <hi>Civitatem fortium ascendit sapiens,
+et destruxit robur fiduciae ejus?</hi> </p>
+<p>Civitatem appellat mundum; fortes, daemones. Mundus
+iste quondam civitas fortium erat, quia, idolorum
+cultui deditus, daemonibus serviebat, et fiduciam
+vitae in cultu eorum habebat, qui non sunt
+dii, sed opera manuum hominum. Quis est iste sapiens
+qui hanc civitatem ascendit? Ille filius Virginis
+<pb ed="PL" n="323D"/>
+Dominus Jesus Christus, Dei virtus et Dei sapientia,
+qui tunc hanc civitatem ascendit, quando natus in
+carne, visibilis mundo apparuit. Ipse nimirum destruxit
+robur fiduciae ejus, quia subvertit et abstulit
+de mundo cultum deorum, in quibus confidebant
+gentiles.
+</p>
+        </div>
+
+<div type="textpart" n="20">
+          <head>CAPUT XXII.</head>
+<p>Quid est quod ait <note>(Vers. 14)</note>: <hi>Fovea profunda
+est os alienae?</hi> Quae est aliena, cujus os magna fovea?</p>
+<p>Os alienae dicit os meretricis. Qui ergo verba meretricis
+libenter audit, et oscula ejus libenter suscipit,
+quasi januam pulsat profundae foveae, id est inferni.
+Ergo, nisi se cito ab ejus colloquio vel osculo
+subtrahat, deserente se Deo, illico mergetur in profundum
+<pb ed="PL" n="324A"/>
+mortis; et hoc est quod addidit <note>(ibid.)</note>; <hi>Cui
+iratus est Dominus, incidet in illam.</hi> </p>
+<p>Quid est quod ait <note>(vers. 17)</note>: <hi>Appone cor ad
+doctrinam meam.</hi> Et paulo post subjungit: <hi>
+              <note>(vers.
+20)</note> Ecce descripsi eam tripliciter, in cogitationibus
+et scientia ut ostenderem tibi firmitatem et eloquia veritatis?</hi> 
+Quomodo descripsit tripliciter doctrinam et
+scientiam? aut quid est cor apponere ad doctrinam?</p>
+<p>Cor apponere est intelligere doctrinam sanctam
+et justam. Tripliciter vero descripsit suam doctrinam,
+quia unicuique praecepit ut eam studeat implere
+cogitatione, locutione, et opere.</p>
+<p>De quibus terminis dicit <note>(vers. 27)</note>: <hi>Ne transgrediaris
+terminos antiquos, quos posuerunt patres
+<pb ed="PL" n="324B"/>
+tui?</hi> </p>
+<p>Terminos antiquos dicit terminos veritatis et fidei,
+quos habuerunt ab initio catholici doctores. Hoc
+ergo praecipit, ut sacrae fidei veritatem et evangelicae
+doctrinae nemo aliter suscipiat, quam a sanctis Patribus
+est tradita, sive hoc praecipit, ut eloquia sacrarum
+Scripturarum nemo aliter interpretetur, nisi
+juxta uniuscujusque scribentis vel docentis sancti
+Spiritus veritatem et intentionem.
+</p>
+        </div>
+
+<div type="textpart" n="21">
+          <head>CAPUT XXIII.</head>
+<p>Quae sunt opes illae de quibus dicit <note>(vers. 5)</note>. <hi>Ne
+erigas oculos tuos ad opes quas habere non potes,
+quia facient sibi pennas quasi aquilae et volabunt in
+coelum?</hi> Quae opes, id est divitiae sive copiae, pennas
+sibi facere possunt?</p>
+<p>
+            <pb ed="PL" n="324C"/>Opes istae arcana sunt divinitatis, et secreta coelestium
+mysteriorum; et est sensus: Ne erigas oculos
+mentis tuae ad perscrutanda divinitatis arcana et
+mysteriorum coelestium secreta, quae penetrare non
+potes, nec intelligere vales, quoniam solis aquilis
+patent, id est supernis tantum manifesta sunt
+civibus.
+</p>
+        </div>
+
+<div type="textpart" n="22">
+          <head>CAPUT XXIV.</head>
+<p>Quid est quod dicit <note>(vers. 16)</note>: <hi>Septies enim cadet
+justus et resurget?</hi> Si justus est, quomodo peccare
+dicitur?</p>
+<p>Loquitur hic Salomon de levibus et quotidianis
+peccatis, sine quibus nullus justorum in hac vita
+potuit esse vel potest, quia videlicet in hac praesenti
+<pb ed="PL" n="324D"/>
+vita nullus sit [adeo] justus, ut aut coactus, aut volens,
+aut frequenter singulis diebus non peccet per ignorantiam,
+per oblivionem, per cogitationem, per sermonem,
+per necessitatem, per carnis fragilitatem;
+et tamen quia justus est, adjutus divina gratia, resurgat
+per poenitentiam, per jejunium, per orationem,
+per eleemosynam. Quare septies cadere dicitur,
+et non minus aut amplius? Septenarius etenim
+numerus poni solet pro universitate seu generaliter,
+ut illud: <hi>Septies in die laudem dixi tibi <note>(Psal. CXVIII,
+164)</note>
+            </hi>: hoc est, omni tempore, et iterum: <hi>Benedicam
+Dominum in omni tempore <note>(Psal. XXXIII, 1)</note>
+            </hi>.
+Septies etiam significat aliquando saepe vel frequenter.
+Quod aptissime potest intelligi hoc modo:
+Septies cadit justus, hoc est, saepe, et saepe resurgit;
+<pb ed="PL" n="325A"/>
+aut certe omni tempore cadit et resurgit;
+gratia scilicet divina, secundum quod supradictum
+est.</p>
+<p>Quomodo intelligendum est quod ait Salomon <note>(vers. 27)</note>:
+ <hi>Praepara foris opus tuum, et diligenter
+exerce agrum tuum, ut postea aedifices domum
+tuam?</hi> Quod est hoc opus quod foris praeparare debemus?</p>
+<p>Opus vocat bonam actionem, ideo addidit, tuum,
+hoc est, utile tibi et necessarium. Opus ergo nostrum
+foris praedicamus, cum actionem nostram bene
+componimus exterius, et ut Deo placeat ordinamus.
+Quomodo agrum nostrum diligenter exercemus. Si
+a spinis vitiorum corpus nostrum purgamus. Post
+agri exercitium, domum nostram quomodo aedificamus?
+<pb ed="PL" n="325B"/>
+Si primo exterius actus nostros bene componimus,
+tunc domum nobis aedificamus, cum puritatem
+vitae et munditiam, etiam in cogitatione servamus,
+et habitaculum nostrae mentis piis cogitationibus
+exornamus.
+</p>
+        </div>
+
+<div type="textpart" n="23">
+          <head>CAPUT XXV.</head>
+<p>Quis est Dominus, aut qui sunt reges de quibus
+dicit <note>(vers. 2)</note>: <hi>Gloria Domini, celare verbum; et gloria
+regum, investigare sermonem?</hi> </p>
+<p>Dominus iste, Dei Filius intelligendus est, Dominus
+videlicet Jesus Christus, cujus gloria fuit celare
+verbum, id est se esse Filium; quia, cum in carne
+apparuit, magis se hominis quam Dei Filium confiteri
+voluit, ut diabolus eum non agnosceret, et ita
+passione sua genus humanum redimeret, quoniam
+<pb ed="PL" n="325C"/>
+si diabolus eum agnovisset Dei Filium esse, nequaquam
+omnino crucifixisset. Gloria quippe Domini
+fuit celare verbum, id est in forma hominis, divinitatis
+suae occultare potentiam, ut dum infirmitatem
+carnis ostenderet, diabolus eam ad passionem
+tradere festinaret, quatenus per ignorantiam passionis
+perveniret ad gloriam resurrectionis. Qui
+sunt ergo reges, quorum gloria est investigare sermonem?
+Reges isti, sancti fuerunt apostoli, qui
+diligenter Domini sermonem investigare studebant,
+quo se Deum fore significabat; nam ubi se non
+aperte Deum esse monstrabat, sed mystice intelligi
+ejus sermonem, summa perscrutabantur diligentia,
+quale est illud: <hi>Ego et Pater unum sumus (Joan. X,
+<pb ed="PL" n="325D"/>
+30)</hi>. Nam cum celaret Verbi divinitatem, et ostenderet
+carnis infirmitatem, interrogavit hos reges,
+dicens: <hi>Quem dicunt homines esse Filium hominis? <note>(Matth. XVI, 13.)</note>
+            </hi> 
+ Cui regum eximius, videlicet
+beatus Petrus apostolus, investigans sermonem
+illius, quem antea saepius audivit, continuo respondit: <hi>Tu es Christus Filius Dei vivi 
+ <note>(ibid., 16)</note>
+            </hi>.</p>
+<p>Quid est quod mox sequitur: <hi>Coelum sursum, et
+terra deorsum, et cor regum inscrutabile?</hi> Qui sunt
+isti reges, quorum cor inscrutabile dicitur?</p>
+<p>Reges vocat prophetas et apostolos, qui, revelante
+spiritu, arcana divinitatis cognoscere meruerunt.
+Per cor regum, designatur scientia apostolorum
+et prophetarum. Quomodo intelligendum est
+quod ait: Coelum sursum, et terra deorsum, et cor
+<pb ed="PL" n="326A"/>
+regum inscrutabile. Sicut altitudo coeli et profunditas
+terrae comprehendi non potest ab hominibus,
+ita nostrae fragilitatis capacitas non valet comprehendere
+neque penetrare altitudinem scientiae et
+intellectus prophetarum et apostolorum.
+</p>
+        </div>
+
+<div type="textpart" n="24">
+          <head>CAPUT XXVI.</head>
+<p>Quomodo sibi concordant, aut quomodo sibi convenire
+possunt ea quae dicit <note>(vers. 4)</note>: <hi>Ne respondeas
+stulto juxta stultitiam suam, ne efficiaris ei similis;</hi> 
+et <note>(vers. 5)</note>; <hi>Responde stulto juxta stultitiam suam,
+ne sibi sapiens esse videatur.</hi> </p>
+<p>Istae nimirum sententiae valde sibi videntur esse
+contrariae. Vere sibi bene concordant, si eas diligenter
+consideremus. Per hoc enim quod ait: Ne
+respondeas stulto juxta stultitiam suam, nos admonet,
+<pb ed="PL" n="326B"/>
+ut, quia stultus sapientiam non recipit, nos ejus
+non imitemur mores, sed potius contemnamus et
+despiciamus; et quoties loquimur, non turpiter, non
+furiose, non superbe, sed honeste, patienter atque
+humiliter, hoc est sapienter loquamur, ne illi similes
+efficiamur. Per hoc vero quod sequitur: Responde
+stulto juxta stultitiam suam, nos admonemur ut
+sapienter increpemus, et redarguamus eum, et manifeste
+demonstremus quanta sit stultitia, ne, si forte
+non agnoscat stultitiam suam, se putet esse sapientem.</p>
+<p>Quis est ille susurro, de quo dicit <note>(vers. 22)</note>: <hi>Verba
+susurronis quasi simplicia, et ipsa perveniunt ad
+interiora ventris?</hi> </p>
+<p>
+            <pb ed="PL" n="326C"/>Susurronem, vocat incentorem litis, et bilinguem,
+qui laudem laude verborum simulat, et ideo
+quasi simplicia videntur verba ipsius, sed perveniunt
+ad interiora ventris, quia susurro semper
+quaerit audire unde jurgia possit seminare, quibus
+stomachus indignetur, et omnia interiora perturbentur
+</p>
+        </div>
+
+<div type="textpart" n="25">
+          <head>CAPUT XXVII.</head>
+<p>Quis est ille amor absconditus, de quo dicit <note>(vers.
+5)</note>: <hi>Melior est correptio manifesta quam amor absconditus?</hi> </p>
+<p>Quia multo melius est aliquem corripere manifeste
+increpando, quam studio simulationis peccandi,
+occulte diligere.</p>
+<p>Quid est quod ait <note>(vers. 7)</note>: <hi>Anima saturata calcabit
+<pb ed="PL" n="326D"/>
+favum, anima esuriens et amarum pro dulci
+sumet?</hi> quomodo anima saturata calcat favum?</p>
+<p>Juxta litteram, anima saturata calcat favum, quia
+quicunque cibis repletus est, dulcem contemnit et
+despicit escam; qui vero esurit, licet in cibis aliquam
+amaritudinem sumat, parvipendit. Spiritualiter
+autem intelligitur: Anima saturata, est anima
+divitum, qui in praesenti vita habent consolationem
+suam, quoniam rerum temporalium copiis abundant,
+unde in Evangelio Dominus ait: <hi>Vae vobis qui saturati
+estis, quia esurietis <note>(Luc. VI, 26)</note>
+            </hi>. Anima ergo
+divitum calcat favum, quia pro terrenis bonis spernit
+dulcedinem regni coelestis. Anima vero esuriens,
+et amarum pro dulci sumet, quoniam qui esurit et
+sitit justitiam omnem amaritudinem pro dulcedine
+<pb ed="PL" n="327A"/>
+sumet, quia patienter sustinet omnem vitae praesentis
+adversitatem pro amore aeternae beatitudinis vel
+dulcedinis.</p>
+<p>Quid loquitur Salomon cum dicit <note>(vers. 23)</note>: <hi>Diligenter
+agnosce vultum pecoris tui, tuosque greges
+considera?</hi> Nunquid lanigeros docet considerare
+greges?</p>
+<p>Non. Loquitur enim pastori Eeclesiae, et est sensus:
+Diligenter attende illis quibus praepositus es, et
+agnosce animos et actus singulorum; et si aliquam
+in eis vitiorum sorditatem inveneris, citius castigare
+et emendare stude.</p>
+<p>Quid est quod dicit Salomon <note>(vers. 25)</note>: <hi>Aperta
+sunt prata, et apparuerunt herbae virentes, et collecta
+sunt fena de montibus?</hi> quis enim hoc quod dicit,
+<pb ed="PL" n="327B"/>
+ignorat?</p>
+<p>Vere nullus, si haec verba juxta litteram accipimus.
+Quomodo ergo intelligenda sunt? Verumtamen
+spiritualiter. Quid ergo prata significant? Per
+prata, coelestia designantur mysteria, quae ideo prata
+dicuntur, quia pascua sunt fidelium; haec enim
+prata, hoc est divina mysteria, diu clausa fuerunt
+sub signis ac figuris legalibus. Quomodo et quando
+aperta sunt haec prata? Aperta quippe sunt prata,
+quia per gratiam Domini Salvatoris revelata sunt
+coelestia sacramenta, quando <hi>aperuit discipulis suis
+sensum, ut intelligerent Scripturas <note>(Luc. XXIV, 45)</note>
+            </hi>.
+Tunc etiam apparuerunt herbae virentes, hoc est,
+novae sententiae evangelicae veritatis et gratiae. Quid
+significant fena collecta de montibus? Per montes
+<pb ed="PL" n="327C"/>
+designantur sancti Patres Veteris Testamenti doctores;
+per fena, scripta ipsorum. Collecta sunt ergo
+fena de montibus. Per montes designantur sancti
+Patres, quia scripta sanctorum veterum Patrum
+collecta sunt ad pabulum et ad refectionem ovium
+Dominicarum, id est animarum fidelium.
+</p>
+        </div>
+
+<div type="textpart" n="26">
+          <head>CAPUT XXIX.</head>
+<p>Quid est quod ait <note>(vers. 13)</note>: <hi>Pauper et creditor
+obviaverunt sibi; utriusque est illuminator Deus?</hi> quis
+est iste pauper et creditor qui sibi obviaverunt?</p>
+<p>Pauper est humilis verbi Dei auditor, creditor autem
+est qui pauperi, id est humili auditori, pecuniam
+verbi Dei praedicando commisit. Quando pauper
+et creditor obviant sibi? Quando in unam eamdemque
+<pb ed="PL" n="327D"/>
+auditor et praedicator simul divinae pietatis
+gratiam conveniunt, unde sequitur, utriusque illuminator
+est Deus quia sine gratia divinae pietatis
+nec ille potuit praedicare, nec ille credere.</p>
+<p>Quid est quod ait <note>(vers. 18)</note>: <hi>Cum defecerit
+prophetia, dissipabitur populus?</hi> quae est prophetia
+haec, qua deficiente, populus dissipabitur?</p>
+<p>Prophetia est sacerdotalis eruditio atque doctrina.
+Ergo cum defecerit doctrina et eruditio sacerdotum,
+populus dissipabitur, quia cum deest admonitio
+et increpatio sacerdotum, suae voluntati et arbitrio
+populus relinquitur, et continuo variis peccatis
+atque vitiis corrumpitur.
+</p>
+        </div>
+
+<div type="textpart" n="27">
+          <head>CAPUT XXX.</head>
+<p>Quomodo ignitus clypeus omnis sermo est Dei,
+<pb ed="PL" n="328A"/>
+sicut dicit Salomon <note>(vers. 5)</note>: <hi>Omnis sermo Dei ignitus
+clypeus est omnibus sperantibus in se?</hi> </p>
+<p>Omnis sermo divinae auctoritatis idcirco ignitus
+clypeus dicitur, quia corda electorum, qui spem suam
+in Deo ponunt, et igne charitatis illuminat, et sordes
+vitiorum, quas in eis reperit, consumit et purgat,
+et ab insidiis hostium cunctisque adversitatibus
+illum defendit.</p>
+<p>Quae est sanguisuga, cujus duas esse dicit filias?
+sic enim dicit <note>(vers. 15)</note>: <hi>Sanguisugae duae sunt filiae,
+dicentes: Affer, affer,</hi> et nunquam satiantur.</p>
+<p>Sanguisuga diabolus est, qui semper sanguinem
+sitit,
+hoc est ad peccata homines trahere cupit, et
+sitim peccandi incessanter accendit. Quae sunt illae
+sanguisugae duae, dicentes: Affer, affer, et nunquam
+<pb ed="PL" n="328B"/>
+saturantur? Luxuria et avaritia; nam quanto magis
+quisque luxuriatur, tanto amplius delectatur Similiter
+quanto quisque sibi divitias cumulat, tanto magis
+semper augmentare desiderat.</p>
+<p>Quare posuit Salomon exemplum stellionis, cum
+dicit <note>(vers. 28)</note>: <hi>Stellio manibus nititur et moratur
+in aedibus regis?</hi> </p>
+<p>Ut pigros et ingenio tardos ad discendum et bene
+operandum provocaret. Quod genus animalis est
+stellio? est genus lacerti valde pigri, sed colore
+vario, unde et nomen accepit stellio, quia quasi
+stellae guttis distinctus est et variatus. Quid vero
+significat? Illos significat qui tardi sunt ingenio, et
+tamen quotidiano studio et diligentia Regis aeterni
+aulam conscendunt, hoc est quamvis cum magno
+<pb ed="PL" n="328C"/>
+labore, ad notitiam sanctarum Scripturarum perveniunt,
+et penetrare valent secreta coelestium mysteriorum.
+De talibus scriptum est in Evangelio: <hi>Qui habet, dabitur ei, et abundabit 
+ <note>(Matth. XIII, 12)</note>
+            </hi>:
+Quoniam qui habet studium legendi, dabitur ei facultas
+intelligendi.</p>
+<p>Quae sunt ista tria de quibus dicit Salomon <note>(vers.
+29, 30, 31)</note>: <hi>Tria sunt quae bene gradiuntur, et quartum
+quod feliciter incedit: Leo fortissimus bestiarum,
+qui ad nullius pavet occursum, gallus succinctus
+lumbos, et aries; nec est rex qui resistat ei?</hi> Ista
+sunt quae bene gradiuntur? Quem significat ille
+leo?</p>
+<p>Illum de quo scriptum est: <hi>Vicit leo de tribu Juda</hi> 
+<pb ed="PL" n="328D"/> <note>(Apoc. V, 5)</note>,
+Dominum videlicet Jesum Christum,
+qui fortissimus bestiarum dicitur, quia quod infirmum
+est Dei, fortius est hominibus. Quid est illud
+infirmum Dei? Infirmum Dei fuit carnem nostrae
+mortalitatis assumere. Sed hoc fortius est hominibus,
+quia ipse homo qui natus est ex Virgine, perfectus
+exstitit Deus. Quare iste leo ad nullius pavet
+occursum? quia <hi>peccatum non fecit, nec inventus est
+dolus in ore ipsius <note>(I Petr. II, 22)</note>
+            </hi>, unde ipse dicit: <hi>Ecce venit princeps mundi hujus, et in me non habet
+quidquam 
+ <note>(Joan. XIV, 30)</note>
+            </hi>. Quid significat gallus succinctus
+lumbos? Sanctos praedicatores. Quare praedicatores
+galli dicuntur? quia in praesentis vitae temporibus
+tenebras, id est peccata, delere suadent et
+docent, et veram lucem praedicando annuntiant, gloriam
+<pb ed="PL" n="329A"/>
+videlicet aeternae beatitudinis. Quare isti galli
+succincti lumbos dicuntur? Quia isti praedicatores
+in membris suis luxuriam, avaritiam, libidinem
+restringunt. Quid significat aries, cui non est rex
+qui resistat? Per arietem sancti designantur confessores
+et sacerdotes, qui velut arietes gregem praecedunt,
+quia populum fidelem per exempla sua gradientem
+ducunt. Isti nimirum arietes si spiritualiter
+et recte vivunt, nullus est rex qui eis resistat, quia
+nullus est tam saevus persecutor, qui valeat eorum
+intentionem impedire, quia etsi eis mala ingeruntur,
+omnia patienter sustinent pro Christo.</p>
+<p>Quid est illud quartum <hi>
+              <note>(vers. 29, 32:)</note> Quod incedit
+feliciter.--Est qui stultus apparuit, postquam
+erectus est in sublime?</hi> Quis est ille?</p>
+<p>
+            <pb ed="PL" n="329B"/>Antichristus, qui elevabitur in sublime, hoc est in
+altum, quia cum fuerit homo nequissimus, dedignabitur
+se Dei Filium nominare, sed mentietur se esse
+Deum. Elevatus est in sublime, quomodo stultus apparebit?
+quia in ipsa elevatione et superbia sua divino
+gladio subito perculsus interibit. Quare de illis
+superioribus dicit: Tria sunt quae bene gradiuntur;
+de isto vero: Quartum quod incedit feliciter? Quare
+non dixit de isto similiter, incedit bene, sed, feliciter,
+ait? Quia omne quod incedit feliciter, semper
+non bene incedit; neque omne quod incedit bene,
+semper feliciter. Quae sunt ergo quae incedunt bene
+aut feliciter? Illa bene incedunt, quae ambulant sancte
+et juste. Illa incedunt feliciter, quae in hac vita
+habent prosperitatem. Leo et gallus et aries bene
+<pb ed="PL" n="329C"/>
+gradiuntur, sed non feliciter, quia et Christus Dei
+Patris adimplevit voluntatem in omnibus, sed multa
+adversa, etiam et mortem tandem sustinuit. Similiter
+sancti praedicatores et confessores divinam student
+adimplere voluntatem, sed multas in hac vita
+sustinent persecutiones. Antichristus vero non bene
+incedit, quia contra voluntatem Dei omnia superbus
+faciet: sed incedit feliciter, quia, quamvis ad breve
+tempus, in magna erit gloria et prosperitate.
+</p>
+        </div>
+
+<div type="textpart" n="28">
+          <head>CAPUT XXXI.</head>
+<p>Quis fuit rex Lamuel, de quo dicit <note>(vers. 1)</note>: <hi>Verba
+Lamuelis regis, visio qua erudivit eum mater sua?</hi> </p>
+<p>Lamuel Hebraea lingua dicitur; Latine, <hi>in quo
+Deus.</hi> Ipse nimirum est Salomon rex Israel, in quo
+<pb ed="PL" n="329D"/>
+Deus fuit, quia nisi Deus in eo mansisset, tot et
+tanta divina mysteria nec intelligere nec scribere
+posset. Quae fuit mater ejus quae erudivit eum et docuit
+visionem? Secundum litteram potest intelligi
+carnalis ejus mater, Bethsabee videlicet regina, quae
+prudenter illum docuit. Sed mater in hoc loco nihil
+melius intelligitur, quam spiritualis et divina gratia,
+quae illum in corde invisibiliter erudivit, et docuit
+intellectum sapientiae, quam ille foris hominibus
+praedicavit et scripsit.</p>
+<p>Quae est mulier illa fortis, de qua dicit <note>(vers. 10)</note>: <hi>Mulierem fortem quis inveniet, procul et de ultimis finibus
+pretium ejus?</hi> </p>
+<p>Mulier fortis appellatur Ecclesia catholica, quae
+<pb ed="PL" n="330A"/>
+ideo mulier dicitur, quia generat spirituales filios ex
+aqua et Spiritu sancto. Fortis ideo vocatur, quia
+cuncta adversa saeculi et prospera propter fidem et
+amorem sui Conditoris ac Redemptoris contemnit ac
+despicit. Quare dixit Salomon, mulierem quis inveniet?
+quia per Spiritum sanctum cognovit quod nullus
+patriarcharum aut prophetarum, aut omnino aliquis
+electorum sufficeret ad redemptionem humani
+generis, nisi <hi>solus Mediator Dei et hominum, homo
+Christus Jesus <note>(I Tim. II, 5)</note>
+            </hi>. Ideoque ait, mulierem
+fortem quis inveniet? quia per Spiritum sanctum
+subauditur nullus. Quare mox addidit, Procul et de
+ultimis finibus pretium ejus? Ut ostenderet quia non
+suo tempore, sed longe post eum, nec similis illi,
+venturus erat Christus, id est purus homo peccati
+<pb ed="PL" n="330B"/>
+sordibus; sed in fine saeculorum descensurus erat
+Dei Filius de coelis, qui natus ex Virgine, perfectus
+esset Deus et homo. Et hoc est quod ait, Procul, id
+est longe post. Significat autem tempus quod fuit a
+diebus Salomonis usque ad partum virginis. De ultimis
+vero finibus dicit, quia <hi>a summo coelo egressio
+ejus <note>(Psal. XVIII, 6)</note>
+            </hi>. Quod pretium dedit Dominus
+pro hac muliere? Semetipsum, sicut dicit Apostolus: <hi>Qui dilexit nos, et tradidit semetipsum pro nobis oblationem
+et hostiam in odorem suavitatis 
+ <note>(Ephes. V, 2)</note>
+            </hi>.</p>
+<p>Mulier fortis quomodo facta est quasi navis institoris?
+sic enim dicit Salomon <note>(vers. 14)</note>: <hi>Facta
+est quasi navis institoris, de longe portans panem
+suum.</hi> </p>
+<p>Institor dicitur negotiator, propterea quia semper
+<pb ed="PL" n="330C"/>
+instat ut acquirat et multiplicet merces et sua lucra.
+Navis ergo institoris, onusta diversis mercimoniis
+quae in sua patria magis abundant, per loca pergit
+ad loca peregrina, ut illic venditis omnibus quae attulit,
+chariora domum reportet. Sic ergo mulier fortis,
+id est sancta Ecclesia, semper ornari desiderat
+virtutum divitiis, et abundari bonis operibus, navigans
+per mare hujus saeculi, ut per illud sua virtute
+mercetur, id est acquirat majora divinae gratiae dona.
+Quis est ille navis institor? Dominus Jesus Christus,
+qui dedit pretium sanguinis sui, et redemit Ecclesiam.
+Sancta ergo Ecclesia ad exemplum institoris,
+id est Domini ac Redemptoris sui, semper multiplicare
+sibi laborat virtutum atque bonorum operum
+<pb ed="PL" n="330D"/>
+lucra, ut per ea mereatur acquirere majora, id est
+aeternae beatitudinis praemia. Et hoc est quod ait, de
+longe portans panem suum, quia in omnibus bonis
+quae temporaliter agit, solam tantum vivi panis saturitatem
+desiderat, quia aeternam solummodo retributionem
+exspectat.</p>
+<p>Quid est quod ait <note>(vers. 22)</note>: <hi>Stragulatam vestem
+fecit sibi, byssus et purpura indumentum ejus?</hi> Quae
+est stragulata vestis?</p>
+<p>Quae variata textura firmissima fieri solet. Quid
+ergo significatur per stragulatam vestem? Fortia
+opera sanctae Ecclesiae, et diversa virtutum ornamenta,
+de quibus Propheta dicit: <hi>Astitit regina a
+dextris tuis in vestitu deaurato, circumdata varietate <note>(Psal. XLIV, 10)</note>
+            </hi>.
+Byssus et purpura quomodo indumentum
+<pb ed="PL" n="331A"/>
+est mulieris, id est sanctae Ecclesiae? Byssus,
+genus lini candidissimi est, unde pulchre per
+byssum designatur corporis castitas, et sanctae conversationis
+puritas. Per purpuram vero sanguinis
+effusio designatur. Fortis ergo mulier, id est sancta
+Ecclesia, induit se bysso, cum servat corporis castitatem,
+et nitorem sanctae conversationis rutilat. Induit
+se purpura, quando in ea sancti martyres pro
+Christi nomine sanguinem fundunt.</p>
+<p>Si byssus et purpura indumentum est sanctae Ecclesiae,
+cur ergo dicit in sequentibus <note>(vers. 25)</note>: <hi>Fortitudo et decor indumentum ejus, et ridebit in die
+novissimo?</hi> </p>
+<p>Nulla est contrarietas, quia fortitudo et decor indumentum
+est sanctae Ecclesiae, quia propter fidem
+<pb ed="PL" n="331B"/>
+Christi et justitiam, patienter sustinet malorum hominum
+improbitatem et persecutionem. Est et decor
+indumentum ejus, quia operatur justitiam, et se gratia
+virtutum adornat.</p>
+<p>Quare autem dicit, ridebit in die novissimo, cum
+Dominus dicat in Evangelio; <hi>Vae vobis qui ridetis,
+quia lugebitis et flebitis? <note>(Luc. VI, 25.)</note>
+            </hi> </p>
+<p>In Scripturis sacris risus solet gaudium significare.
+Unde Dominus ait? <hi>Beati qui nunc fletis, quia
+ridebitis <note>(Luc. VI, 21)</note>
+            </hi>, id est gaudebitis. Beatus quoque
+Job dicit: <hi>Os autem veracium replebitur risu,</hi> id
+est gaudio [aliter in Vulg. <hi>Donec impleatur risu
+os tuum</hi> ] <note>(Job. VIII, 21)</note> Mulier ergo fortis, id est
+sancta Ecclesia ridebit in die novissimo, id est gaudebit
+in retributione coelestis regni.</p>
+<p>
+            <pb ed="PL" n="331C"/>Qui sunt filii mulieris, qui eam <hi>
+              <note>(vers. 28)</note> beatissimam
+praedicaverunt?</hi> aut quis est <hi>
+              <note>(ibid.)</note> vir ejus
+qui eam laudavit?</hi> </p>
+<p>Filii hujus mulieris, id est sanctae Ecclesiae, sunt
+<pb ed="PL" n="332A"/>
+omnes electi. Vir ejus, Dominus Jesus Christus
+surgent enim filii Ecclesiae, videlicet omnes electi
+de terrae pulvere in novissimo die judicii, et
+immortalitatis gloria decorati, matrem suam beatissimam
+praedicabunt, id est laudabunt sanctam
+Ecclesiam quae illos genuit ex aqua et Spiritu sancto.
+Surget et vir ejus et laudabit eam, Dominus Jesus
+Christus, cum in die judicii manifestus apparuerit
+in potentia divinitatis et laudabit eam dicens in judicio: <hi>Venite, benedicti Patris mei,</hi> 
+ etc. <hi>Esurivi enim,
+et dedistis mihi manducare <note>(Matth. XXV, 34)</note>
+            </hi>, etc.</p>
+<p>Cur ergo Salomon posuit praeteritum, dicens <note>(vers.
+28)</note>: <hi>Surrexerunt?</hi> debuit enim dicere: Surgent.</p>
+<p>Quod Salomon futurum noverat, certissimum tenebat,
+et ideo more prophetico posuit praeteritum
+<pb ed="PL" n="332B"/>
+pro futuro.</p>
+<p>De quibus dicit quod sequitur <note>(vers. 29)</note>: <hi>Multae
+filiae congregaverunt divitias, tu supergressa es universas?</hi> </p>
+<p>Multas filias, appellat Ecclesias haereticorum, et
+turbas malorum Catholicorum, quae dicuntur Christi
+filiae vel Ecclesiae. Quare dicuntur Christi filiae vel
+Ecclesiae? Propter fidem et baptismi sacramentum et
+adoptionem filiorum, quam in baptismate perceperunt.
+Istae filiae quas divitias congregaverunt? Orationes,
+jejunia, eleemosynas, et castimoniam carnis,
+linguae refrenationem, Scripturarum meditationem,
+et caeteras bonorum operum divitias. Quae verae divitiae
+sunt, si spirituali intentione fiant, videlicet
+propter regni coelestis remunerationem aliter nihil
+<pb ed="PL" n="332C"/>
+prosunt agentibus. Unde filiae illae, Ecclesiae videlicet
+haereticorum, aut turbae malorum Catholicorum,
+frustra congregaverunt divitias, quia vel in fide erraverunt,
+vel certe hujusmodi bona propter vanam gloriam
+fecerunt.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="3">
+        <head>IN ECCLESIASTEN.</head>
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM.</head>
+<pb ed="PL" n="331Csq"/>
+<p>Quid est quod ait Ecclesiastes <note>(vers. 2)</note>: <hi>Vanitas
+vanitatum, et omnia vanitas,</hi> cum in libro Genesis
+scriptum sit: <hi>Vidit Deus cuncta quae fecerat, et erant
+valde bona? <note>(Gen. I, 31.)</note>
+            </hi> Si cuncta, quae fecit Deus,
+<pb ed="PL" n="331D"/>
+valde sunt bona, quomodo omnia vanitas? et non
+solum vanitas, sed etiam vanitas vanitatum?</p>
+<p>Coelum et terra, maria et omnia quae in hoc circulo
+continentur, per se quidem bona sunt, quando
+a bono Deo creata sunt; sed comparata Deo, utique
+pro nihilo habentur vel habenda sunt, quia semper
+Deus permanebit id quod est, illa vero omnia pertransibunt.
+Nam, <hi>quae videntur, temporalia sunt,</hi> et
+transitoria; <hi>quae autem non videntur, aeterna <note>(II
+Cor. IV, 18)</note>
+            </hi>.</p>
+<p>Quare bis replicavit sententiam suam dicens: <hi>Vanitas vanitatum,</hi> 
+ dixit Ecclesiastes, <hi>et omnia vanitas?</hi> </p>
+<p>Ad exaggerandam magnitudinem vanitatum, iteravit
+sententiam suam, ut per hoc demonstraret, quia
+<pb ed="PL" n="332Csq"/>
+omnis gloria mundi sicut flos feni marcescet, et sicut
+fumus pertransiet.</p>
+<p>De qua generatione dicit <note>(vers. 4)</note>: <hi>Generatio praeterit,
+et generatio advenit?</hi> </p>
+<p>De generatione Judaeorum et gentium dicit, recedit
+<pb ed="PL" n="332D"/>
+enim prima generatio Judaeorum, quoniam periit
+propter infidelitatem, et succedit ei generatio de
+gentibus congregata, videlicet sancta Ecclesia fidelium,
+quae per fidem Christi salvatur. Potest et sic
+intelligi, generatio venit, et generatio vadit, hoc est,
+aliis morientibus, alii nascuntur; et quos prius videras,
+jam non vides, et incipis videre eos qui ante
+non fuerunt.</p>
+<p>Quare dicit Salomon <note>(ibid.)</note>: <hi>Terra in aeternum
+stat,</hi> cum Dominus dicat in Evangelio: <hi>Coelum et
+terra transibunt? <note>(Luc. XXI, 33.)</note>
+            </hi> </p>
+<p>Vere juxta sententiam Dei transibunt per meliorationem,
+sed non per abolitionem, quia in igne judicii
+purgata meliorabuntur, quoniam renovabuntur,
+sed penitus non destruentur. Tantum quippe ardebit
+<pb ed="PL" n="333A"/>
+coelum desursum, et terra deorsum, quantum malitia
+hominum et daemonum simul coinquinari potuit.
+Ergo juxta sententiam Salomonis, terra in aeternum
+stabit, quoniam nunquam destruetur, sed meliorabitur
+et renovabitur.</p>
+<p>Quid significare voluit Salomon, cum ait <note>(vers. 5)</note>: <hi>Oritur sol et occidit, et ad locum suum revertitur, et
+ibi renascens gyrat per meridiem, et flectitur ad aquilonem?</hi> 
+Quis enim nescit quia oritur sol et occidit,
+et per incognitas nobis vias regreditur ad locum
+suum unde est ortus, ut iterum oriatur?</p>
+<p>Hoc ideo Salomon dixit, ut ostenderet quia sol ipse
+qui hominibus in luce diei datus est, sua mutabilitate,
+id est ortu suo et occasu, quotidie hujus saeculi
+demonstrat interitum. Per has namque temporum
+<pb ed="PL" n="333B"/>
+mutationes, et per ortum siderum et occasum
+docet Salomon, quia humana aetas quotidie non cessat
+interire atque deficere. Sol iste qui quotidie oritur
+et occidit, quid in hoc loco spiritualiter significat?
+Illum verum solem Dominum Jesum Christum,
+qui est sol justitiae, designat, de quo propheta dicit: <hi>Vobis, qui timetis Dominum, orietur sol justitiae 
+ <note>(Malac.
+II, 2)</note>
+            </hi>. Iste sol justitiae quotidie oritur timentibus
+se, hoc est fidelibus suis, videlicet sanctis et piis hominibus.
+Occidit etiam meridie pseudoprophetis,
+hoc est haereticis et malis Catholicis, quia propter
+peccata sua lumen gratiae suae amittunt. Occidit
+etiam infidelibus, quia luce fidei non merentur illustrari.</p>
+<p>Quid est quod ait <note>(vers. 7)</note>: <hi>Omnia flumina intrant
+<pb ed="PL" n="333C"/>
+in mare et mare non redundat; ad locum unde exeunt,
+flumina revertuntur, ut iterum fluant?</hi> Quis enim
+novit quod ad locum suum revertantur, ut iterum
+fluant?</p>
+<p>Novit Ecclesiastes ille, videlicet Salomon, per gratiam
+sancti Spiritus, sed iste noster ecclesiastes Dominus
+Jesus Christus, qui est ipsarum conditor aquarum
+per potentiam divinitatis, quia aequalis est Deo
+Patri, plenissime novit, quia flumina quae mare intrant,
+in abyssum defluunt, et per occultas venas ad
+capita fontium revertuntur, et de matrice abysso
+iterum ebullire incipiunt. Spiritualiter autem quid
+significant haec flumina? Per haec flumina sancti designantur
+praedicatores, qui dum virtutibus emicant,
+doctrinis coruscant, vere flumina fluunt, quoniam
+<pb ed="PL" n="333D"/>
+aridam terram carnalium cordium sancta sua praedicatione
+simul et operatione irrigant, ut ferant bonorum
+operum fructus. Quomodo ergo revertuntur
+haec flumina ad locum unde exeunt, ut iterum fluant?
+Quia sancti praedicatores in omni doctrina et opere
+quae faciunt, ad laudem sui Creatoris recurrunt, ut
+Domino auctori suo laudes et gratias referant, per
+quem ut talia facerent, et omne bonum quod sunt,
+acceperunt. Semper enim ad fontem veri luminis
+revertuntur, ne forte arescant et siccentur, ut ex eo
+aquam sapientiae et gratiam virtutum accipiant, ut
+iterum fluant, hoc est, semetipsos bonis operibus repleant,
+et aliorum corda fluentis doctrinae spiritualier
+infundant. Omnes etiam fideles viri sancti flumina
+<pb ed="PL" n="334A"/>
+sunt; et haec flumina ad locum unde exeunt revertuntur,
+quoniam per sancta desideria ad amorem
+sui Conditoris redeunt, et de omnibus bonis laudes
+et gratias illi referunt, a quo ea perceperunt.</p>
+<p>Quid est quod Salomon dicit <note>(vers. 18)</note>: quia <hi>in
+multa sapientia multa sit indignatio; et qui addit
+scientiam, addit et dolorem?</hi> Quomodo multa est indignatio
+in multa sapientia?</p>
+<p>Ideo in multa sapientia multa est indignatio, et qui
+addit scientiam, addit et dolorem, quia quanto quisque
+majorem sapientiam percipit, tanto amplius sibi
+indignatur et dolet vitiis et peccatis subjacere, et
+non habere virtutes. Nam, quanto quisque plus in
+sapientia profecerit, tanto magis sibi irascitur de
+malis operibus quae gessit, et contristatur et dolet
+<pb ed="PL" n="334B"/>
+sub peccatis suis, et ideo qui addit scientiam, addit
+et dolorem, quantoque amplius coelestia et terrena
+cognoscit, tanto magis dolendo et flendo laborat, ut
+errorum laqueos evadere possit, et liberari valeat de
+hujus saeculi miseria.
+</p>
+        </div>
+
+<div type="textpart" n="2">
+          <head>CAPUT II.</head>
+<p>Quare dicit <note>(vers. 2)</note>: <hi>Risum reputavi errorem, et
+gaudio dixi: Quid frustra deciperis?</hi> cum naturale
+sit homini ridere, et Dominus in Evangelio dicat: <hi>Gaudete et exsultate, quia merces vestra multa est in
+coelis? 
+ <note>(Matth. V, 12.)</note>
+            </hi> </p>
+<p>Non reprehendit Salomon risum naturalem, id est
+modestum et honestum. Unde alibi dicit: <hi>Vir sapiens
+vix tacite ridebit <note>(Eccli. XXI, 23)</note>
+            </hi>; sed risum
+dissolutum atque immoderatum et perstrepentem,
+<pb ed="PL" n="334C"/>
+vocat errorem. Talis namque risus vocatur cachinnus.
+Similiter non spirituale, sed temporale gaudium
+vocat deceptionem. Illi vero qui praeterita mala sua
+non plorant, neque intelligunt ruinam peccatorum
+suorum, cachinnant et gaudent in bonis temporalibus,
+quia vana et brevia putant esse perpetua bona,
+et idcirco suavitate vitae praesentis decepti, quotidie
+hujus saeculi errore vexantur.</p>
+<p>Quare dicit Salomon <note>(vers. 14)</note>: <hi>Oculi sapientis in
+capite ejus; stultus autem in tenebris ambulat?</hi> Nunquid
+oculi stulti non sunt in capite ejus?</p>
+<p>Oculi in hoc loco, non sunt corporales, sed spiritales
+intelligendi, oculi videlicet mentis, id est sensus
+et intentiones animi. Per caput vero designatur
+Christus, unde Apostolus dicit: <hi>Caput viri Christus</hi> 
+<pb ed="PL" n="334D"/> <note>(I Cor. II, 3)</note>.
+Oculi viri sapientis in capite, quia vir
+sapiens omnem intentionem suam ad Christum dirigit,
+et in Christo collocat, et oculos suae mentis
+semper ad coelestia imitanda sublevat. Stultus vero
+in tenebris ambulat, quia stultitiae simul et peccatorum
+suorum tenebris obcaecatur, et amore hujus
+mundi a coelestibus abjicitur. Odit enim coelestia,
+et diligit terrena; despicit quae sunt aeterna, et
+amat temporalia, et ideo non potest oculos suos
+ad coelum levare, sicut vir sapiens, quia non cogitat
+ea quae Dei sunt, sed quae hujus saeculi.</p>
+<p> <note>(Vers. 13.)</note> Quid distat inter virum <hi>sapientem</hi> et
+stultum? Hoc distat, quia iste sapientiae claritate illustratur
+et exornatur; ille vero stultitiae suae errore
+<pb ed="PL" n="335A"/>
+obtenebratur et deturpatur. Tantum quippe distat
+inter sapientem et stultum, quantum inter diem et
+noctem, lucem et tenebras, quomodo distat tandem
+inter sapientem et stultum, cum <hi>unus</hi> sit <hi>interitus
+utriusque? <note>(Vers. 16.)</note>
+            </hi> Sic enim <hi>
+              <note>(ibid.)</note> moritur doctus
+ut indoctus,</hi> sapiens ut insipiens. Quamvis enim unus
+sit occasus et similis mors sapientis et stulti, et saepe
+magis in hac vita affligatur sapiens quam stultus,
+tamen non erit similis memoria in futuro, nec aequalem
+percipient coronam vel remunerationem, quoniam
+in die judicii ad regni coelestis elevabitur sapiens
+gloriam; stultus vero demergetur in aeternae
+damnationis tormenta. Quis est ille sapiens, qui tantum
+distat a stulto quantum lux a tenebris? Nunquid
+ille qui philosophicae tantum disciplinae pollet
+<pb ed="PL" n="335B"/>
+affluentia, vel liberalium artium splendet eloquentia;
+non est utique, quoniam <hi>saecularis prudentia
+inimica est Deo <note>(Rom. VIII, 7)</note>
+            </hi>, et carnalis sapientia
+quamvis eloquentiae floribus adornetur, nullum tamen
+in se spiritualem, nullum perpetuae beatitudinis
+fructum continet. Sed ille veraciter est sapiens qui
+Deum diligit, et qui ejus mandata custodit, et quantum
+possibile est humanae fragilitati, ejus voluntatem
+in omnibus studet implere, de quo dicitur <note>(vers.
+26)</note>: <hi>Bono homini dedit Deus sapientiam in conspectu
+suo, et scientiam et laetitiam.</hi> </p>
+<p>Quare dicit Salomon <note>(ibid.)</note>: <hi>Peccatori autem dedit afflictionem et curam superfluam?</hi> Si enim Deus
+peccatori homini dedit sollicitudinem et curam superfluam
+habere, quid ergo ipse peccat, si se curis
+<pb ed="PL" n="335C"/>
+superfluis atque sollicitudine rerum temporalium
+affligit?</p>
+<p>Causa superfluae curae atque malae sollicitudinis
+non est in Deo, sed in illo qui ante sponte peccavit,
+quia peccatis suis exigentibus promeruit, ut
+haberet curam superfluam et sollicitudinem, et ideo
+quod ait: Peccatori autem dedit curam superfluam
+et sollicitudinem, intelligendum est, suis meritis
+exigentibus, dari permisit, videlicet, quia peccator
+fuit.</p>
+</div>
+
+<div type="textpart" n="3">
+          <head>CAPUT III.</head>
+<p>Quid vult demonstrare Salomon per hoc quod
+ait <note>(vers. 1)</note>: <hi>Omnia tempus habent?</hi> Quod si omnia
+tempus habent, ergo etiam divinitatis substantia
+<pb ed="PL" n="335D"/>
+tempus habet?</p>
+<p>Absit! Illa quippe ineffabilis et aeterna divinae majestatis
+essentia, quae omnia creavit ex nihilo, non
+clauditur loco, non coangustatur tempore, nullo
+spatio terminatur. Et idcirco Salomon ut ostenderet
+de quibus diceret hoc, statim subjunxit, dicens <note>(ibid.)</note>:
+ <hi>Et suis spatiis transeunt universa sub coelo.</hi> 
+Vult demonstrare enim quia contraria sibi sunt
+omnia quae in mundo sunt, et nihil perpetuum ex his
+omnibus quae sub coelo sunt, et infra tempus continentur.</p>
+<p>De qua plantatione aut evulsione loquitur Salomon,
+cum dicit <note>(vers. 2)</note>: <hi>Tempus plantandi, et tempus
+evellendi quod plantutum est?</hi> Nunquid de plantatione
+<pb ed="PL" n="336A"/>
+aut evulsione arborum aut herbarum dicitur?</p>
+<p>Non. Hoc dicit de nativitate et morte hominum.
+Nam, quod superius dicit, tempus nascendi, hoc est,
+quod sequitur, tempus plantandi, hoc enim plantandi,
+quod nascendi; et quod superius dicit, <hi>tempus
+moriendi <note>(ibid.)</note>
+            </hi>, hoc est, quod sequitur, <hi>tempus evellendi
+quod plantatum est <note>(ibid.)</note>
+            </hi>. Nam evellendi hoc
+est, quod et moriendi. Soli quippe Deo notus est
+ortus et occasus hominum, id est tempus nascendi
+et tempus moriendi, et tempus plantandi et tempus
+evellendi, quoniam ipse instituit et tempus in
+quo unusquisque nasceretur et plantaretur ad vitam,
+et tempus in quo moreretur, et de hac vita
+evelleretur, hoc est, per sententiam mortis eradicaretur.</p>
+<p>
+            <pb ed="PL" n="336B"/>Quid est quod item dicit <note>(vers. 3)</note>: <hi>Tempus occidendi,
+et tempus sanandi?</hi> Nulli quippe dubium est
+quin tempus sanandi a Deo concedatur. Sed nunquid
+Deus instituit tempus occidendi alios? aut
+eum quem semel occiderit, homo poterit unquam
+sanare?</p>
+<p>Non utique. Sed illi soli est tempus occidendi, et
+tempus sanandi, qui per Moysen loquitur, dicens: <hi>Ego occidam et vivere faciam, percutiam, et ego sanabo <note>(Deut. XXXII, 29)</note>
+            </hi>.
+Ipse nimirum statuit et tempus
+in quo peccatores occidantur, et sanentur infirmi,
+hoc est peccatis languidi. Tunc enim occidit,
+quando vel corporis infirmitate, vel aliqua hujus
+mundi adversitate peccatores affligit, ut corrigantur
+<pb ed="PL" n="336C"/>
+et moriantur peccatis, et vivant Deo. Saepe namque
+Deus ideo flagellat sceleratos, ut eos occidat et
+sanct, id est ut desinant esse quod sunt, et incipiant
+esse quod non sunt. Est ergo et tempus sanandi,
+cum Deus omnipotens eos quos occidit, id est
+adversitatibus misericorditer affligit, et per occultam
+aspirationem compungit, et ad poenitentiam provocat.</p>
+<p>De qua destructione et aedificatione loquitur, cum
+dicit <note>(vers. 3)</note>: <hi>Tempus destruendi, et tempus aedificandi?</hi> 
+Nunquid de aedificatione aut destructione domorum
+loquitur? Quid enim prodesset, si hoc diceret?
+Quis enim nescit, quoniam alii destruant, et alii
+aedificent domos?</p>
+<p>Non hic loquitur Salomon de domorum destructione,
+<pb ed="PL" n="336D"/>
+sed malorum et bonorum aedificatione, quoniam
+necesse est prius mala destruere, et sic bona
+postea aedificare, juxta illud Psalmistae: <hi>Declina a
+malo, et fac bonum <note>(Psal. XXXVI, 27)</note>
+            </hi>. Hoc ergo dicit,
+quia tempus est destruendi mala, et tempus est aedificandi
+bona, quoniam in praesenti vita concessum
+nobis est a Deo, ut destruamus mala, et aedificemus
+bona, hoc est, prius in nobis per poenitentiam deleamus
+peccata, postea per sancta desideria, virtutum
+construamus aedificia.</p>
+<p>Quare dicit Salomon <note>(vers. 4)</note>: <hi>Tempus flendi et
+tempus ridendi; tempus plangendi, et tempus saltandi?</hi> 
+Quis enim ignorat quia alio tempore flemus,
+alio autem ridemus? aut quid fuit dicere, tempus
+<pb ed="PL" n="337A"/>
+plangendi, et tempus saltandi? Nunquid forsitan
+ostendere voluit, quod oporteat nos saltationum
+exercere ludibria?</p>
+<p>Absit! Nihil enim oportet nos scurriliter agere.
+Sed tempus flendi est vita praesens, tempus autem
+ridendi est vita futura. Qui ergo in praesenti vita
+quotidianis fletibus et lacrymis purgare peccata sua
+studuerit, in vita futura ridebit, id est gaudebit. Similiter
+tempus plangendi est vita praesens, tempus
+saltandi vita beata. In motu namque saltationis
+homo suae mentis gaudium et exsultationem
+animi demonstrat. Qui ergo in praesenti vita plangendo
+studet abolere peccata, in futura vita saltabit,
+hoc est, laetabitur et exsultabit in gloria aeternae felicitatis.</p>
+<p>
+            <pb ed="PL" n="337B"/>Quid est quod dicit <note>(vers. 5)</note>: <hi>Tempus spargendi lapides,
+et tempus colligendi?</hi> Quid enim prodest lapides
+spargere? aut quid prodest colligere, nisi fortasse
+velit aliquis aedificare domum?</p>
+<p>Non hac de causa loquitur Salomon, sed de gentium
+dispersione et collectione. Nam per lapides gentiles
+designantur. Undo beatus Joannes Baptista: <hi>Potens est,</hi> 
+ inquit, <hi>Deus de lapidibus istis suscitare
+filios Abrahae <note>(Matth. III, 9; Luc. III, 8)</note>
+            </hi>. Tempus
+enim spargendi lapides, fuit ante adventum Domini,
+quia gentiles non permanserunt in unitate fidei,
+sed recedentes a Deo, dispersi sunt, quia varios
+deos adorabant, et diversa loca [ <hi>f.</hi> idola] colebant.
+Tempus autem colligendi lapides, fuit post
+adventum Domini, quia sicut ait Apostolus: <hi>Ubi venit
+<pb ed="PL" n="337C"/>
+plenitudo temporis, misit Deus filium suum factum
+ex muliere, factum sub lege <note>(Gal. IV, 4)</note>
+            </hi>. Tunc quippe
+coepit colligere lapides, quia peracto passionis mysterio,
+direxit apostolos in universum orbem terrarum,
+dicens: <hi>Ite docete omnes gentes, baptizantes eos
+in nomine Patris et Filii et Spiritus sancti <note>(Matth.
+XXVIII, 19)</note>
+            </hi>. Deinde celebrato XL die, Ascensionis
+ejus mysterio in coelos, mox, ubi ab apostolis
+fama nominis ejus diffusa est, longe lateque per
+mundum lapides, id est gentiles qui erant dispersi
+per variam idolorum culturam, collecti sunt, quia
+respuentes et abominantes idola, in unitate fidei
+quieverunt.</p>
+<p>Quare iterum dicit <note>(vers. 8)</note>: <hi>Tempus dilectionis
+<pb ed="PL" n="337D"/>
+et tempus odii,</hi> cum Joannes in Epistola sua dicat: <hi>Qui odit fratrem suum, homicida est? 
+ <note>(I Joan.
+III, 15.)</note>
+            </hi> </p>
+<p>Tunc quidem est tempus dilectionis, quando post
+Deum diligere debemus patrem et matrem et uxorem,
+et filios ac caeteros propinquos. Odii vero tempus
+est, quia pro Christi confessione contemnere
+simul et odisse debemus patrem et matrem,
+omnesque propinquos, si nobis in via Dei fuerint
+contrarii, sicut sancti martyres saepe fecisse leguntur.</p>
+<p>Quid est quod rursum dicit <note>(vers. 8)</note>: <hi>Tempus
+belli, et tempus pacis?</hi> Quomodo tempus belli est,
+cum Dominus in Evangelio dicat: <hi>Esto consentiens
+adversario tuo cito dum es cum eo in via? (Matth. V,
+<pb ed="PL" n="338A"/>
+25)</hi>; et item: <hi>Si quis te percusserit in dexteram maxillam,
+praebe illi et alteram; et qui voluerit auferre
+tunicam tuam, dimitte illi et pallium? <note>(Matth.
+V, 39; Luc. VI, 29)</note>
+            </hi>.</p>
+<p>Vere semper nobis est tempus belli et pugnae,
+quandiu in praesenti saeculo sumus, quoniam semper
+necesse est nobis pugnare adversus insidias antiqui
+hostis, hoc est malignorum spirituum debellare
+potestates. Pacis vero tempus erit, cum de praesenti
+saeculo migraverimus, quoniam, si bene pugnaverimus
+in hoc saeculo, in futuro coronabimur, et
+in coelesti Hierusalem aeterna pace securi requiescemus.</p>
+<p>Quare dicit <note>(vers. 12)</note>: <hi>Cuncta fecit Deus bona in
+tempore suo,</hi> cum superius dixerit omnia esse vanitatem?
+<pb ed="PL" n="338B"/> <note>(Eccle. I, 2.)</note> 
+ Si omnia vana, quomodo ergo
+bona sunt?</p>
+<p>Omnia vana, quia transitoria, sunt; verumtamen
+bona sunt cuncta, quia a bono Deo creata sunt, et
+bona quidem sunt, tamen non semper, sed in tempore
+suo. Nam bonum est vigilare, bonum et dormire, attamen
+vigilare semper, semper dormire, non utique
+est bonum.</p>
+<p>Quare dubitando loquitur Salomon, dicens <note>(vers. 21)</note>: <hi>Quis novit, si spiritus filiorum Adam ascendat sursum,
+et spiritus jumentorum descendat deorsum?</hi> 
+ quis enim
+ignorat, quia spiritus jumentorum descendat, id est
+cunctorum peccatorum brutorumque animalium simul
+cum corpore dissolvatur, sed mox ubi egreditur
+de corpore, aut deducatur ad gloriam aut dimergatur
+<pb ed="PL" n="338C"/>
+ad poenam?</p>
+<p>Paulo superius ostendit Salomon, quia quantum
+ad corporis vilitatem, nihil distat inter jumentum et
+hominem, quia sicut moritur homo, sic et jumentum,
+et sicut jumentum redigitur in pulverem, similiter
+et homo, sed ut ostenderet quod secundum animae
+dignitatem multum distat homo a jumento et pecore,
+subjunxit idcirco, dicens: Quis novit si spiritus filiorum
+Adam ascendat sursum, et spiritus jumentorum
+descendat deorsum? Ostendit enim quia haec sola
+differentia inter homines et bestias sit, quoniam spiritus
+hominis ascendit in coelum, et spiritus jumentorum
+seu pecoris descendit in terram, quia moritur
+et simul cum carne dissolvitur. Cum ergo dicit Salomon,
+<pb ed="PL" n="338D"/>
+Quis novit, quasi nemo sit qui hoc cognoscere
+possit: ideo ait, Quis novit, ut difficultatem aut
+raritatem significaret, sicut est illud, <hi>Generationem
+ejus quis enarrabit? <note>(Isa. LIII, 3)</note>
+            </hi> hoc est, nullus
+aut perrarus. Nam quod impossibile est, nullatenus
+fieri potest. Illud vero quod est difficile, fieri potest,
+quamvis cum magno labore. Spiritualiter autem
+quid significant illi filii, aut illa jumenta? Filii Adam,
+significant sanctos aut electos viros, qui merito appellantur
+homines, quia rationabiliter ac sancte et
+spiritualiter vivunt; per jumenta vero designantur carnales,
+qui propterea jumenta vocantur, quoniam bestialiter
+et carnaliter vivunt, sicut jumenta et pecora.
+Hinc enim dicit propheta David: <hi>Homines et jumenta
+salvabis, Domine <note>(Psal. XXXV, 7)</note>
+            </hi>. Solet enim fieri, ut
+<pb ed="PL" n="339A"/>
+illi qui videntur homines justi, peccent et avertantur
+a justitia sua, et faciant iniquitatem; econtrario illi,
+qui sunt mali et impii, convertantur ab iniquitate
+sua, et faciant aequitatem et justitiam. Ideo dicit Salomon:
+Quis novit, si spiritus filiorum Adam ascendat
+sursum, et spiritus jumentorum descendat deorsum?
+quia tam incertus est hujus vitae status, ut et
+peccator qui jumentum vocatur, per poenitentiam
+conversus exsurgat et ascendat in coelum, et justus
+a justitia sua conversus, ruat in peccatum, et demergatur
+ad inferos.
+</p>
+        </div>
+
+<div type="textpart" n="4">
+          <head>CAPUT IV.</head>
+<p>Quid est quod ait <note>(vers. 5)</note>: <hi>Stultus complicat manus
+suas, et comedit carnes suas?</hi> Quis est enim tam
+stultus, qui carnes suas comedat?</p>
+<p>
+            <pb ed="PL" n="339B"/>Stultus iste, piger ille debet intelligi, de quo in
+Proverbiis dicit: <hi>Abscondit piger manum sub ascella <note>(Prov. XIX, 24)</note>
+            </hi>.
+Iste stultus et piger complicat manus
+suas et comedit carnes suas, quia magis eligit in
+otio et torpore vivere et habere pugillum farris,
+quam laborando acquirere unde pascatur. Comedit
+carnes suas, dictum est per hyperbolen. Quid est,
+per hyperbolen? Hyperbole Graece dicitur, quando
+aliquid profertur incredibile. Quomodo ergo dictum
+est hyperbolice, comedit carnes suas? quia
+incredibile est ut aliquis comedat carnes suas,
+sed ad exaggerandam pigritiam hujus stulti, ait,
+comedit carnes suas, ut ostenderet quia magis desiderat
+stultus, ut caro ejus tabescat inedia, et miseria
+famis deficiat, quam ut manuum suarum laboribus
+<pb ed="PL" n="339C"/>
+sustentetur.</p>
+<p>Quis est ille unus de quo dicit Salomon <note>(vers. 8)</note>: <hi>Unus est, et secundum non habet, non filium, non fratrem,
+aut aliquem propinquum; et tamen non cessat
+laborare,</hi> 
+ hoc est, divitias congregare, nec tantas
+congregat, et ideo maxima vanitas, qui congregavit
+divitias, et ignorat cui congreget eas, vel cui eas relinquat?
+Spiritualiter autem quem significat ille unus,
+qui non habet secundum?</p>
+<p>Dominum nostrum Jesum Christum, qui naturaliter
+solus est Dei filius, et solus descendit Deus de coelis
+ad redimendum genus humanum. Quomodo non habet
+filium aut fratrem, cum in sacro baptismate
+omnes Christiani filii Dei efficiantur, et fratres Domini
+<pb ed="PL" n="339D"/>
+nostri Jesu Christi? Iste solus proprius et natura
+filius, caeteri vero omnes sunt adoptivi; et
+ideo fratres ejus non natura, sed gratia. Quomodo
+ergo iste unus laborare non cessat? quia peccata
+nostra patienter sustinet, et misericorditer ad
+poenitentiam exspectat, et pro nobis quotidie apud
+Deum Patrem interpellat. Quomodo non satiantur
+oculi ejus divitiis? quia nostram semper desiderat
+salutem.</p>
+<p>Quis est ille funiculus triplex, de quo dicit Salomon <note>(vers. 11)</note>:
+ <hi>Funiculus triplex difficile rumpitur?</hi> </p>
+<p>Hoc est, unitas Patris et Filii et Spiritus sancti, quia
+indivinitate tres sunt personae, sed una est natura.
+Cur ergo ait, difficile rumpitur? Illud enim, quod
+<pb ed="PL" n="340A"/>
+difficile est, fieri potest, quamvis cum magno labore
+Nunquid ergo funiculus iste rumpi potest? Vere
+nunquam, quia individua est sanctae Trinitatis natura,
+sed difficile, in hoc loco pro impossibili accipiendum
+est, quia fieri non potest ut Trinitatis natura
+scindatur.</p>
+<p>Quis est ille <note>(vers. 13)</note>, <hi>puer pauper et sapiens,</hi> qui <hi>melior est rege sene et stulto?</hi> </p>
+<p>Dominus noster Jesus Christus, qui puer dictus
+est propter innocentiam et simplicitatem, quia peccatum
+non fecit, nec inventus est dolus in ore ejus.
+Iste puer cum esset dives factus est pauper pro
+nostra salute. Iste veraciter est sapiens, quia <hi>in ipso
+habitat omnis plenitudo divinitatis corporaliter <note>(Coloss.
+II, 9)</note>
+            </hi>. Quis est ille rex senex et stultus? Diabolus,
+<pb ed="PL" n="340B"/>
+qui pene ab ipso mundi exordio regnavit
+in genere humano, et ideo senex vocatur, et vere
+stultus est rex, quia quanto plures decipit, tanto
+sibi poenam accumulat. In regno quippe hujus
+regis senis et stulti, id est diaboli, natus est puer
+optimus, Dominus videlicet Jesus Christus, qui factus
+est <hi>Rex regum, et Dominus dominantium <note>(Apoc. XVII,
+14, et XIX, 16)</note>
+            </hi>.</p>
+<p>Quid est quod ait <hi>
+              <note>(vers. 17)</note> Custodi pedem tuum
+ingrediens domum Dei?</hi> Nunquid offensione lapidum
+monet custodiri pedem, quando ingredimur domum
+Dei, id est ecclesiam Dei?</p>
+<p>Quamvis semper honeste et cum timore ac silentio
+debeamus ingredi domum Dei, tamen non pedem
+corporis docet custodiendum, sed pedem animae,
+<pb ed="PL" n="340C"/>
+id est ingressum corporis, ut in conspectu Dei
+mundas preces effundamus. Et est sensus: Quando
+ingrederis domum Dei, videlicet ecclesiam, custodi
+pedem tuum, id est, ingressum mentis tuae, ne offendas
+in cogitationibus malis, ut oratio tua pura
+dirigatur ad Deum.
+</p>
+        </div>
+
+<div type="textpart" n="5">
+          <head>CAPUT V.</head>
+<p>Quid est quod ait <note>(vers. 5)</note>: <hi>Ne dederis os tuum
+ut peccare facias carnem tuam?</hi> </p>
+<p>Quando loquitur vanitates et verba libidinosa,
+quibus caro incitetur ad peccandum, hoc est, noli
+dicere: Non pecco, sed quod habitat in me peccatum,
+id est, fragilitas carnis meae, qui si hoc dicis,
+Deum provocas ad iram, quasi ipse sit auctor
+<pb ed="PL" n="340D"/>
+malitiae tuae atque peccati.
+</p>
+        </div>
+
+<div type="textpart" n="6">
+          <head>CAPUT VI.</head>
+<p>Quid est quod ait <note>(vers. 7)</note>: <hi>Omnis labor hominis
+in ore ejus, sed anima illius non implebitur?</hi> Quomodo
+fieri potest, ut omnia quae homo laborat, sint
+in ore ejus?</p>
+<p>Vir ecclesiasticus sapiens omnem laborem habet
+in ore suo, quia omnia quae in Scripturis discit,
+quotidie meditatur, praedicat, et docet; et anima
+illius non implebitur, quia non sufficit sibi quod
+didicit, sed magis ac magis semper discere cupit et
+studet.</p>
+<p>Quid est quod ait <note>(vers. 9)</note>: <hi>Melius est videre quod
+cupias, quam desiderare quod nescias?</hi> Quomodo
+cupit, aut quomodo desiderat quod nescit?</p>
+<p>
+            <pb ed="PL" n="341A"/>Ille qui oculo mentis discernit inter bonum et malum,
+videt quod cupiat bonum, et quod repudiet
+malum. Qui autem sequitur voluntates cordis sui et
+concupiscentias, saepe desiderat quod nescit, quia
+vult comprehendere quod non potest.</p>
+<p>De quo dicit Salomon <note>(vers. 10)</note>: <hi>Qui futurus est,
+jam vocatum est nomen ejus, et scitur quod homo
+sit?</hi> </p>
+<p>De Domino nostro Jesu Christo, cujus nomen
+ante vocatum est in Scripturis sacris, quam ipse
+carnem de Virgine sumpserit, et cognitum est prophetis
+et sanctis Dei, quod verus homo erat venturus.</p>
+<p>Si hoc de Domino nostro Jesu Christo dictum
+est, quid est quod sequitur <note>(vers. 10)</note>: <hi>Et non possit
+<pb ed="PL" n="341B"/>
+contra fortiorem se in judicio contendere;</hi> quis
+est ille fortior, contra quem Dominus noster Jesus
+Christus contendere non potest in judicio.</p>
+<p>Dominus Pater, qui fortior est, quia Filius secundum
+humanitatem minor est Patre.
+</p>
+        </div>
+
+<div type="textpart" n="7">
+          <head>CAPUT VII.</head>
+<p>Quid est quod ait <note>(vers. 4)</note>: <hi>Melior est ira risu,</hi> 
+cum risus sit naturalis res?</p>
+<p>Ira non semper est vitium, sed aliquando etiam
+virtus est, quando irascimur nobismetipsis vel aliis
+peccantibus. Haec ergo ira melior est risu, quia risus
+dissolvit mentem, et laetitia corrumpit hominis
+animum. Haec ira corrigit et emendat peccantem.</p>
+<p>Quid est quod dicit <hi><note type="reference">(vers 8)</note></hi>: <hi>Calumnia conturbat
+sapientem, et perdit robur cordis ejus?</hi> Qui enim
+<pb ed="PL" n="341C"/>
+vere sapiens est, nulla turbatur calumnia, nec dejicitur
+adversitate.</p>
+<p>Sapiens in hoc loco non ille intelligendus est qui
+perfectus et consummatus est in sapientia, sed qui
+jam coepit habere sapientiam, et tamen non est
+perfectus. Talem sapientiam calumnia hominum
+sive adversitas aliqua facile conturbat, et perdit vigorem
+ac fortitudinem animae illius quia, cum patienter
+non sustinet adversa, vexatur impatientia.</p>
+<p>Quid est quod Salomon ait <note>(vers. 11)</note>: <hi>Ne dicas
+in corde tuo: Quid putas causae est, quod meliora
+fuerunt tempora priora quam nunc sunt?</hi> Ideo malum
+est hoc dicere, quia, sicut ipse ait <note>(ibid.)</note>: <hi>Stulta est
+talis interrogatio.</hi> Quare stulta? Quia unus Deus
+conditor omnium temporum sive dierum. Nunquid
+<pb ed="PL" n="341D"/>
+non fuerunt tempora bona et mala?</p>
+<p>Vere fuerunt, sed virtutes faciunt nobis tempora
+bona; vitia et peccata, faciunt mala. Et idcirco nos
+semper ita bene vivere debemus, ut dies praesentes
+meliores nobis sint, quam praeteriti.</p>
+<p>Quid est quod ait Salomon <note>(vers. 17)</note>: <hi>Noli esse
+justus multum, aut sapere plusquam necesse est:</hi> 
+Quid enim mali est, si multum est bomo justus? aut
+quis potest plus sapere quam necesse est?</p>
+<p>Ille multum et nimis justus est, cujus justitia saeva
+et crudelis est, et alios excitat ad querelam et
+murmurationem. Verbi gratia: Qui videt fratrem
+suum peccare, et magis vult eum condemnare atque
+punire, quam per poenitentiam corrigere et emendare,
+<pb ed="PL" n="342A"/>
+ille utique multum et nimis est justus. Quomodo
+sapit homo plus quam necesse est? Quando
+superbe sapit, unde monet Apostolus: <hi>Noli alta
+sapere, sed time <note>(Rom. XI, 20; et XII, 16)</note>
+            </hi>. Ille plus
+etiam sapit quam necesse est, qui vult intelligere
+ea quae non potest comprehendere neque penetrare.</p>
+<p>Quare dicit Salomon <note>(vers. 19)</note>: <hi>Qui timet Deum
+nihil negligit:</hi> cum apostolus Jacobus dicat: <hi>In
+multis offendimus omnes? <note>(Jac. III, 2.)</note>
+            </hi> Nunquid Jacobus
+aut caeteri apostoli non timebant Deum, qui
+se in multis offendere confitebantur?</p>
+<p>Timebant utique, et in multis offendebant, quia
+non est super terram qui faciat bonum et non peccet.
+Quomodo igitur verum est quod dicit, qui timet
+<pb ed="PL" n="342B"/>
+Deum, nihil negligit? Qui enim sanctum et castum
+timorem habet, nihil negligit, quia nec prosperis
+elevatur, nec adversis dejicitur, quia quidquid illi
+accidit, non eum contristat. Quis est ille qui sanctum
+et castum Dei timorem habet? Qui Deum in
+nullo vult offendere, et quantum ipse adjuvare dignatur
+ejus voluntatem, ipsius mandata in omnibus
+vult et studet adimplere.</p>
+<p>Quid est quod dicit <note>(vers. 20)</note>: <hi>Sapientia confortabit
+sapientem super decem principes civitatis?</hi> Quae
+est haec sapientia? et qui sunt isti principes?</p>
+<p>Sapientia in hoc loco Dominum nostrum Jesum
+Christum significat, qui est virtus et sapientia Dei
+Patris. Decem principes civitatis, id est Hierusalem
+<pb ed="PL" n="342C"/>
+coelestis, sunt principes Ecclesiae, quia ipsam quotidie
+regunt. Cur ergo decem dicuntur? Quia decem
+fuerunt ordines angelorum, sed unus decidit per
+superbiam, et idcirco boni angeli semper ad hoc laborant,
+ut de hominibus eorum numerus adimpleatur,
+et veniant ad perfectum numerum, id est ad
+denarium. Quomodo ergo sapientia? confortat sapientem
+super decem civitatis principes? Quia majus
+auxilium est sapientiae, id est Domini nostri Jesu
+Christi, quam sit angelorum.</p>
+<p>Quid est quod dicit Salomon <note>(vers. 20)</note>: <hi>Virum
+de mille reperi unum, mulierem ex omnibus non inveni?</hi> 
+Nunquid non multae mulieres sanctae fuerunt,
+virgines simul et viduae, quae pudicitia et castitate ac
+bonis operibus Deo placuerunt ex quibus plurimae
+<pb ed="PL" n="342D"/>
+illarum martyrio coronatae sunt?</p>
+<p>Vere fuerunt, et usque nunc sunt plurimae virgines
+simul et viduae, Deo acceptae. Sed hoc dicit Salomon
+quia suo tempore de viris multis vix potuit
+aliquem invenire bonum. De mulieribus vero nullam
+invenit, quia omnes ad luxuriam traxerunt se.
+Potest haec sententia spiritualiter intelligi? Vere potest,
+nam per virum designatur bonus animi cogitatus,
+per mulierem vero carnalis et dissoluta cogitatio.
+De mille ergo viris vix unus invenitur cogitatus
+purus et mundus qui perversa cogitatione non turbetur
+et polluatur extrinsecus. De mulieribus vero
+nulla invenitur quae placeat Deo, quia carnalis et
+perversa cogitatio non est accepta Deo.
+</p>
+        </div>
+
+<div type="textpart" n="8">
+          <head>CAPUT VIII.</head>
+
+<pb ed="PL" n="343A"/>
+<p>Quid est quod ait <note>(vers. 5)</note>: <hi>Qui custodit praeceptum
+Dei, non experietur quidquam mali?</hi> Quomodo
+nihil mali experietur, cum sancti viri qui praecepta
+Dei custodierunt, multa mala perpessi sunt in hoc
+saeculo?</p>
+<p>Verum quia qui praecepta Dei custodit, id est omne
+quod praecepit et jussit Deus, non experietur
+quidquam mali in futuro, hoc est nullum patietur,
+nullum sustinebit malum in die judicii. Quamvis
+enim aliqua mala patiatur in hac vita, levia sunt
+et transitoria. In futura namque vita nihil mali patietur,
+quia perveniet ad aeternae beatitudinis praemium
+et gloriam.
+</p>
+        </div>
+
+<div type="textpart" n="9">
+          <head>CAPUT IX.</head>
+<p>
+            <pb ed="PL" n="343B"/>Quid est quod ait <note>(vers. 4)</note>: <hi>Melior est canis vivus
+leone mortuo?</hi> Quid per canem vivum aut leonem
+mortuum vult Salomon intelligi?</p>
+<p>Canis vivus gentilitatem significat, leo mortuus,
+populum Judaeorum a Deo derelictum. Melior est
+ergo canis iste vivus apud Deum, quam leo mortuus,
+quia nos qui de gentibus credimus, viventes
+per fidem, cognoscimus Deum Patrem et Filium et
+Spiritum sanctum. Judaei vero mortui per infidelitatem,
+nihil sciunt. Aliter: canis est peccator, qui se
+peccatis mortuum confitetur, et per poenitentiam resurgens,
+incipit per justitiam vivere. Leo mortuus
+est justus qui in sua justitia confidit, et de suis meritis
+gloriatur, et idcirco in superbia elatus, mortuus
+est apud Deum. Melior est ergo peccator humilis
+<pb ed="PL" n="343C"/>
+et per poenitentiam correctus, quam justus
+superbus: quia iste abominabilis, ille est Deo acceptus.</p>
+<p>Quid est quod ait <note>(vers. 8)</note>: <hi>Omni tempore sint vestimenta
+tua candida, et oleum de capite tuo non deficiat?</hi> 
+Nunquid potest aliquis candida semper habere
+vestimenta? et si forsitan ita est dives, ut semper
+vestimenta possit habere candida, quia omnino
+difficile est, quomodo fieri potest, ut de capite
+ejus nunquam deficiat oleum? Quis unquam ferre
+potest, ut semper oleo caput perunctum habeat?</p>
+<p>Haec sententia non historialiter, sed spiritualiter
+debet intelligi. Nam per <hi>vestimenta</hi> virtutes designantur,
+quibus anima vestitur et ornatur. Per
+<pb ed="PL" n="343D"/> <hi>oleum</hi> 
+ vero designatur opus misericordiae, id est
+eleemosyna, vel certe spiritualis laetitia, et est sensus, <hi>Omni tempore sint vestimenta tua candida,</hi> 
+ hoc
+est, quaecunque egeris bona, sint munda et pura, ut
+possint Deo accepta esse, et nunquam deficias in
+bonis operibus, et semper habere studeas laetitiam
+spiritualem.
+</p>
+        </div>
+
+<div type="textpart" n="10">
+          <head>CAPUT X.</head>
+<p>Quae sunt muscae de quibus Salomon dicit <note>(vers. 1)</note>: <hi>Muscae morientes exterminant suavitatem unguenti?</hi> </p>
+<p>Quantum ad litteram, si muscae moriantur in unguento
+pretioso, exterminant suavitatem illius,
+verumtamen Salomon <hi>spirituales muscas</hi> vult intelligi
+in hoc loco. Quae sunt ergo spirituales muscae?
+<pb ed="PL" n="344A"/>
+Daemones, vitia, et peccata, haec enim omnia exterminant
+suavitatem unguenti, id est gratiam Spiritus
+sancti.</p>
+<p>Quid est quod ait <note>(vers. 21)</note>: <hi>Cor sapientis in dextera
+ejus, et cor stulti in sinistra illius?</hi> Quis enim habet
+cor suum carnale in dextra vel in sinistra manu?</p>
+<p>Vere nullus, et ideo spiritualiter haec sententia
+est intelligenda. Quomodo? Per <hi>cor</hi> designatur intentio
+sive cogitatio, per <hi>dexteram</hi> opus bonum, per <hi>sinistram</hi> 
+ opus malum. <hi>Cor</hi> ergo <hi>sapientis in dextera
+ejus,</hi> quia cogitatio et intentio viri sapientis ad hoc
+tendit, et ad hoc laborat, ut semper bona operetur,
+quatenus in die judicii ad dexteram Domini, id est
+in sorte justorum stare mereatur, et cum ipsis in
+aeterna beatitudine gloriari. <hi>Cor autem stulti in sinistra
+<pb ed="PL" n="344B"/>
+illius,</hi> quia et mala quae cogitat, malis operibus
+accumulat, pro quibus in die judicii a sinistris,
+id est in sorte reproborum ponetur, et cum ipsis in
+aeternum punietur.</p>
+<p>Quis est ille spiritus de quo dicit <note>(vers. 4)</note>: <hi>Si spiritus
+potestatem habentis ascenderit super te, locum
+tuum ne dimiseris?</hi> Quis est ille qui potestatem habet,
+cujus spiritus si ascenderit super nos, locum
+nostrum dimittere non debemus?</p>
+<p>Diabolus princeps hujus mundi: <hi>spiritus</hi> ejus,
+est maligna suggestio. Spiritus diaboli quomodo
+ascendit super nos? quia persuadendo facit ut mala
+cogitemus. Si ergo suggerente diabolo mala suggestio
+ascenderit in cor nostrum, non ei locum debemus
+dare, sed contra ipsam fortiter pugnare debemus,
+<pb ed="PL" n="344C"/>
+ne forte opere compleamus malam cogitationem.
+Potest et sic intelligi: Si habes vitae humilitatem,
+munditiam, castitatem, patientiam, charitatem,
+et diabolus tibi suggerit superbiam, libidinem, immunditiam,
+odium, ne dimiseris locum tuum, hoc
+est, humilitatem, ne efficiaris superbus, sic et de
+caeteris est intelligendum.</p>
+<p>Quid est quod dicit Salomon <note>(vers. 16)</note>: <hi>Vae tibi,
+terra, cujus rex puer est et cujus principes mane
+comedunt!</hi> Nunquid non beata fuit terra Israel,
+quae juvenem habuit regem, David scilicet, qui viginti
+annorum fuit quando suscepit regnum? Nunquid
+non bonus Josias fuit rex, qui regnare coepit
+in adolescentia?</p>
+<p>Vere bonus rex fuit David et Josias, sed vere vae
+<pb ed="PL" n="344D"/>
+terrae cujus rex juvenis, hoc est in quo parva et infirma
+est et carnalis sapientia et prudentia. Qui juvenilia
+desideria sequitur, odit justitiam, veritatem
+et judicium. Quomodo principes mane comedunt?
+quando luxuriose vivunt principes, mane comedunt,
+et idcirco vae terrae cujus principes mane comedunt,
+quia magis amant voluptatem hujus saeculi et carnis
+delectationem, quam populi salutem, ideoque luxuriose
+vivendo perveniunt ad judicium.</p>
+<p>Quomodo <note>(vers. 17)</note>: <hi>Beata est terra, cujus rex
+nobilis est, et cujus principes comedunt in tempore
+suo?</hi> </p>
+<p>Si rex est nobilis, decorus sapientia, splendidus
+justitia, ornatus bonis moribus et actibus, vere beata
+<pb ed="PL" n="345A"/>
+est terra cui praeest, qui regit eam in judicio et
+aequitate, et exaltat justitiam. Qui sunt illi principes
+qui in tempore suo comedunt? Illi qui non luxuriantur,
+qui non amant hujus saeculi voluptatem,
+qui non vivunt in crapula et ebrietate, sed cibos
+quaerunt tantum ad corporis sustentationem. Ideoque
+beata terra quae tales habet principes, quia cum
+justitiam et aequitatem diligunt, non pervertunt
+justitiam.
+</p>
+        </div>
+
+<div type="textpart" n="11">
+          <head>CAPUT XI.</head>
+<p>Quid est quod ait <note>(vers. 2)</note>: <hi>Da partes septem,
+necnon et octo?</hi> Quae sunt istae partes septem et
+octo?</p>
+<p>Per septenarium numerum designatur Vetus Testamentum,
+propter Sabbatum, qui est septimus
+<pb ed="PL" n="345B"/>
+dies sanctificatus in lege. Per octonarium vero numerum
+designatur Novum Testamentum, propter
+diem Dominicum, qui est octavus dies, Domini resurrectione
+sacratus. Quomodo ergo intelligendum
+est quod ait: Da partes septem, necnon et octo;
+hoc modo, id est, utrumque Testamentum Vetus
+scilicet et Novum, pari veneratione suscipere, et
+praecepta ejus diligenter implere.</p>
+<p>Quid est quod ait <note>(vers. 3)</note>: <hi>Si ceciderit lignum
+ad austrum, aut ad aquilonem, in quocunque loco
+ceciderit, ibi erit?</hi> Nunquid lignum quod cadit contra
+aquilonem aut meridiem, ibi erit? Nonne saepe
+movetur in alias mundi partes?</p>
+<p>Nulli hoc dubium est. Sed haec sententia spiritualiter
+debet intelligi. Per lignum homo designatur
+<pb ed="PL" n="345C"/>
+quoniam unusquisque quasi lignum est in silva
+generis humani. Per aquilonem, qui est frigidus
+ventus, designatur inferni supplicium, et est sensus:
+Ubicunque homo sibi locum et futuram sedem praeparaverit,
+ibi erit cum mortuus fuerit, hoc est, si
+bene vivendo sibi locum praeparaverit ad austrum,
+cum ceciderit, id est cum mortuus fuerit, in requie
+paradisi et gloria regni coelestis permanebit in aeternum;
+sin male vivendo sibi locum ad boream praeparaverit,
+inferni poenas in saecula saeculorum habebit.</p>
+<p>Quid est quod ait <note>(vers. 4)</note>: <hi>Qui observat ventum
+ut non seminet, et qui considerat nubes ut nunquam
+metat?</hi> Quis est enim tam stultus, qui semper observet
+<pb ed="PL" n="345D"/>
+ventum ut non seminet, et consideret nubes ut
+nunquam metat?</p>
+<p>Haec sententia spiritualiter est intelligenda. Nam
+per ventum et nubes saepe tempestates generari solent.
+Per ventum designatur diabolus, per nubes
+praesentis saeculi adversitates. Quicunque timet diaboli
+persecutionem, aut mundi adversitates, non
+seminat, id est verbum Dei non praedicat, non operatur
+bona quae possit: nunquam etiam metet, quia,
+etsi aliqua bona inchoat, ad perfectionem ea non
+perducit. Quid ergo agendum est? Sine consideratione
+nubium et timore ventorum, in mediis tempestatum
+seminare debemus, id est in omnibus adversitatibus
+verbum Dei praedicare, et bona quae
+valemus, nos agere semper oportet.</p>
+<p>
+            <pb ed="PL" n="346A"/>Quid est quod ait Salomon <note>(vers. 6)</note>: <hi>Mane semina
+semen tuum, et vespere ne cesset manus tua?</hi> Quis
+enim semper mane et vespere seminare potest, maxime
+cum glaciali tempore nullus audeat seminare?</p>
+<p>Semen in hoc loco non est intelligendum frumenti,
+vel alterius cujuslibet generis, sed semen boni operis,
+ex quo nascitur fructus justitiae, et merces aeternae
+retributionis. Quid ergo docet cum dicit: Mane
+semina semen tuum, et vespere ne cesset manus
+tua? ut nullo tempore, nulla aetate a bonis operibus
+cessemus, et nostram matutinam scilicet justitiam
+vesper inveniat, et vespertinam misericordiam iterum
+sol ortus accumulet. In adolescentia pariter et
+senectute virtutum copia nos semper Deo commendet.
+<pb ed="PL" n="346B"/> <hi>Mane semina semen tuum, et vespere ne cesset
+manus tua,</hi> 
+ hoc est, in bonis operibus semper te
+exerce.
+</p>
+        </div>
+
+<div type="textpart" n="12">
+          <head>CAPUT XII.</head>
+<p>Quid est quod ait <note>(vers. 5)</note>: <hi>Florebit amygdalus,
+impinguabitur locusta, et dissipabitur capparis?</hi> Quid
+enim hoc profuit dicere, cum nullus ignoret quia
+amygdalus florere solet, impinguari locusta, et dissipari
+capparis?</p>
+<p>Haec sententia spiritualiter est intelligenda, et magnum
+in se continet mysterium, nam per amygdalum
+designatur Dominus noster Jesus Christus, quia
+sicut nux amygdali constat ex cortice, osse et nucleo,
+quoniam per os amygdali designatur divinitas;
+per locustam, populus gentilis; per capparim, populus
+<pb ed="PL" n="346C"/>
+Judaicus. Quomodo intelligenda est haec sententia?
+Florebit amygdalus, id est nascetur Christus,
+et coruscabit miraculis. Impinguabitur locusta,
+id est credet gentilis populus, et replebitur bonis
+spiritualibus. Dissipabitur capparis, hoc est peribit
+Judaicus populus propter infidelitatem</p>
+<p>Quare verba sapientium stimulis et clavis assimilantur?
+sic enim dicit Salomon <note>(vers. 11)</note>: <hi>Verba sapientium
+sicut stimuli, et quasi clavi in altum defixi?</hi> </p>
+<p>Aptissime verba sapientium, stimulis et clavis
+comparantur, quia peccatorum culpas nesciunt palpare,
+sed pungere. Qui enim sunt veraciter sapientes,
+eorum procul dubio verba clavi sunt et stimuli,
+<pb ed="PL" n="346D"/>
+qui peccatores non blandimentis fovent, sed aspera
+increpatione redarguunt, et secretas eorum conscientias
+quasi pungendo, ad lamenta et ad laborem
+excitant ut corrigantur.</p>
+<p>Quid est quod ait <note>(ibid.)</note>: <hi>Quae per magistrorum
+consilium data sunt a pastore uno?</hi> Qui sunt illi <hi>magistri,</hi> 
+per quorum consilium data sunt verba sapientium?
+aut quis est ille unus pastor a quo data
+sunt?</p>
+<p>Magistri sunt sancti prophetae et apostoli. Pastor
+unus est Deus, a quo data sunt omnia verba sapientium,
+quia ipse docuit magistros, id est prophetas
+et apostolos, et instruxit eorum consilium, quoniam
+ipse dedit verba in corde et ore ipsorum.</p>
+<p>Quid est quod Ecclesiastes in fine libri sui dicit
+<pb ed="PL" n="347A"/> <note>(vers. 13)</note>:
+ <hi>Deum time, et mandata ejus custodi. Hoc
+est omnis homo?</hi> Quomodo fieri potest, ut hoc tantum
+sit omnis homo, id est Deum timere, et mandata
+ejus observare? Multo quippe major est pars
+eorum hominum, qui nec timent, nec mandata ejus
+observant, quam sit illorum qui timent et custodiunt.</p>
+<p>Vere major pars est malorum quam bonorum,
+quia sicut Dominus dicit: <hi>Multi sunt vocati, pauci
+vero electi <note>(Matth. XX, 16)</note>
+            </hi>, et incomparabiliter major
+est infidelium multitudo, quam fidelium. Quid ergo
+vult in hoc loco Salomon demonstrare? Hoc namque
+demonstrat in his verbis, quia non est homo
+qui Deum non timet, et mandata ejus non custodit.
+Quare non est homo? Quia non servat modum rationemque
+<pb ed="PL" n="347B"/>
+suae naturae. Quae est ratio et modus naturae
+humanae? Rationabiliter vivere, quia inter omnia
+animalia solus homo creatus est rationale animal,
+quoniam inter cuncta verae animantia solus
+accepit homo a Deo rationem et intellectum, ut agnosceret
+suum creatorem, et diligeret eum ac timeret.
+<pb ed="PL" n="348A"/>
+et ore simul et corde laudaret. Quid est Deum timere?
+Voluntatem ejus implere, et bona quae facienda
+sunt, facere. Sic ergo qui Deum non timet, et mandata
+ejus non custodit, non est homo. Quid ergo est?
+Bestia. Quomodo bestia vocatur? Si est crudelis suis
+domesticis, vel subjectis, aut vicinis, leo est, non
+homo. Si autem raptor est, tigris est aut lupus. Si
+vero est adulter, aut fornicator, aut immundus, canis
+aut porcus; aut si est stultus, asino comparatur.
+Fraudulentus itaque et simulator, congrue vulpeculae
+assimilatur. Sic et de caeteris intelligendum est.
+Quis est veraciter homo? Ille solus est homo, qui
+Deum timet, et mandata ejus custodit.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="4">
+        <head>PERORATIO.</head>
+<p>
+          <pb ed="PL" n="348B"/>Haec de Parabolis Salomonis nos humiliter descripsimus,
+ne in figurativis phantasiis nihil aliud
+credentes, quam quod secundum visibilium formationem
+scriptum invenimus; sed eruditi potius a
+figurativis ad eorum quae vera sunt cognitionem
+ascendamus.
+</p>
+</div>
+</div></body></text></TEI>

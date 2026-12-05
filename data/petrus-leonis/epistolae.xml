@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistolae</title>
+      <author><persName>Petrus Leonis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Petrus Leonis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">166</biblScope>
+        <biblScope unit="column" from="851B" to="854A"/>
+        <idno type="mlat-text">10861</idno>
+        <idno type="mlat-source">PeLeGrL.Episto279</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/20416/5822/10861"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I.</head>
+
+<pb ed="PL" n="851B"/>
+<p> <hi>Epistola Petri Leonis presbyteri, et Gregorii S. Angeli
+<pb ed="PL" n="851C"/>
+diaconi, cardinalium, ad Angelrannum episcopum
+Ambianensem.--Ut curet S. Vedasto
+Attrebatensi restitui altare de Campaniolis.</hi> </p>
+<p>
+          <note>(Anno 1125.)</note>
+        </p>
+<p> P. Leonis presbyter et G. S. Angeli diaconus, sedis
+apostolicae cardinales et legati, venerabili fratri
+A. Ambianensium episcopo salutem.</p>
+<p>Charissimus frater noster abbas Sancti Vedasti
+plurimum nobis conquestus est, quod Wido miles
+quoddam altare de Campaniolis de jure Sancti Vedasti
+in potestatem Mosteriolensis monasterii transtulerit,
+quod omnino rationi et auctoritati sanctorum
+<pb ed="PL" n="852B"/>
+repugnat; propterea fraternitati tuae mandamus
+atque praecipimus, ut idem altare in praedicti S.
+<pb ed="PL" n="852C"/>
+Vedasti monasterii jus et potestatem restitui facias.
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>II.</head>
+<p> <hi>Epistola Petri Leonis presbyteri et Gregorii sancti
+Angeli diaconi, cardinalium, ad A. Aquicinctensem
+abbatem.--De hospitibus a relicta Balduini ecclesiae
+beatae Mariae concessis.</hi> </p>
+<p>
+          <note>(Circa 1130.)</note>
+        </p>
+<p> P. Leonis presbyter et G. Sancti Angeli diaconus.
+sedis Apostolicae cardinales et legati, venerabili fratri
+A. Aquiungensi abbati, salutem et dilectionem.</p>
+<p>Actionem negotii inter beatae Mariae canonicos et
+<pb ed="PL" n="853A"/>
+abbatem sancti Vedasti, quod nobis tua significavit
+fraternitas, perlegimus; et secundum ipsius scripti
+quem ad nos misisti tenorem, hoc nobis videtur. Si
+abbas sancti Vedasti probare potuerit, quod priusquam
+relicta Balduini hospites illos ecclesiae
+Beatae Mariae dederit, per judicium scabinorum
+civitatis eidem mulieri et filiis ejus praedicti hospites
+sint adjudicati, et Beato Vedasto cum quiete possidendi
+<pb ed="PL" n="854A"/>
+fuerint adjudicati, donatio illi nihil valebit.
+Item si potuerit ostendere quod prior donatio Beati
+Vedasti monasterio non conditionaliter, sed absolute
+facta fuerit, secunda virium nihil habebit. Item si
+fundus terrae in qua hospites manent, Beati Vedasti
+est, non poterunt iidem hospites sine assensu abbatis
+in alteram transferri ecclesiam.
+
+</p>
+      </div>
+</div></body></text></TEI>

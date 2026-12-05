@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistolae</title>
+      <author><persName>Verus Ruthenensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Verus Ruthenensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">80</biblScope>
+        <biblScope unit="column" from="445B" to="446C"/>
+        <idno type="mlat-text">8169</idno>
+        <idno type="mlat-source">VerRut.Episto103</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1315/3164/8169"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I.</head>
+
+<pb ed="PL" n="445B"/>
+<p>Domno semper suo Desiderio papae Verus peccator.</p>
+<p>Jussorium vestrum accepimus una cum exemplari
+de litteris domni Sulpitii, ubi domnus innotuit quod
+<pb ed="PL" n="445C"/>
+istum placitum de ista synodo frater vester domnus
+Sulpitius alio tempore visus est immutasse. Nos hoc
+gratiae vestrae jam innotueramus per servo vestro
+Becobeno diacono, et postea per misso vestro. Sed
+quia, Deo volente, domnus innotuit quod mea suggestio
+continebat, nos gratulati sumus quod de vestra
+felicitate votiva gaudia meruimus cognoscere. Interea
+reddimus profusum nostri famulatus officium, supplicantes,
+ut pro nobis Domini misericordiam exorare
+dignetis; et saepius nos de vestra jubete felicitate
+consolare. Quia Dominus novit omnipotens quod ea
+quae bona sunt, de vos semper audire et videre
+optamus. Annis multis vobis servire merear, apostolice
+Pater.
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>II.</head>
+<p>Domino illustro, et a nobis peculiarius suspiciendo,
+<pb ed="PL" n="446B"/>
+pro Dei cultore domno Desiderio optimati Verus
+peccator.</p>
+<p>Accedentem filium nostrum Leodoaldum diaconum,
+opportunum duximus ut dominationem vestrae charitatis
+inquirere deberem, cum sciamus devotionem
+<pb ed="PL" n="446C"/>
+sanctae animae vestrae bona semper de parte nostra
+optare. Praesertim cum nos vestro prae omnibus patrocinio
+potiamur. Propterea salutantes eminentiam
+vestram, rogamus ut sicut dum patrocinia vestra
+elegimus, et hactenus nos defensio protectionis
+vestrae insigniter munivit, ita nunc quoque de conditione
+nepotum nostrorum, unde praefatum vobis
+suggerere rogamus, talem sollicitudinem atque instantiam
+apponatis; unde sicut nos vobis sumus, ita
+ipsos quoque acquiratis per omnia debitores. Reduce
+etiam antefato, de vestrae felicitatis eminentia, rescripto
+reddito, nostram sollicitudinem dignamini
+relevare. Dominus noster Jesus Christus custodiat
+corpus et animam vestram in die examinis sui!
+Amen.
+
+</p>
+      </div>
+</div></body></text></TEI>

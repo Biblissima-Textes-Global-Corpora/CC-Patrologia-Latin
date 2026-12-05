@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta pro coenobio Mosomensis</title>
+      <author><persName>Ebalus Remensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Ebalus Remensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">141</biblScope>
+        <biblScope unit="column" from="1111B" to="1112C"/>
+        <idno type="mlat-text">9871</idno>
+        <idno type="mlat-source">EbaRem.ChPrCoM</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1807/4839/9871"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta pro coenobio Mosomensis</head>
+<p>
+          <pb ed="PL" n="1111B"/>In nomine summae et individuae Trinitatis. Ego
+EBALUS, superna largiente gratia, licet indignus,
+sanctae Remensis Ecclesiae archipraesul.</p>
+<p>Notum volumus esse universis viris religiosis,
+clericis, necnon et fidelibus laicis, quod venerabilis
+abbas Sanctae Mariae Mosomensis ecclesiae, Boso vocitatus
+nomine, adiit nostrae parvitatis praesentiam,
+humili devotione rogans ut ecclesiam in villa quae
+dicitur Duziaco sitam, ecclesiae sibi Dei nutu commissae
+antiquitate subjectam, sed negligentia et incuria
+suorum antecessorum aliquandiu substractam,
+amore Dei, et causa parvitatis loci, seu remedio
+animae meae, antecessorumque meorum ad supplementum
+victus fratrum inibi sub regula sancti Benedicti
+militantium restituerem. Cujus humili petitioni,
+<pb ed="PL" n="1111C"/>
+penuriae loci compassus, assensum praebui,
+<pb ed="PL" n="1112B"/>
+eamque praedicto loco, nonnullis fidelium coram
+astantibus, prout jam ex voto destinaveram, reddidi;
+auctoritate Dei omnipotentis, sanctaeque Mariae ejus
+genitricis, omniumque sanctorum, necnon pontificali
+decreto nostrae auctoritatis interdicens ne ullus
+nostrorum successorum jam dicto loco aliquo modo
+eamdem subtrahat ecclesiam, vel praejudicium faciat.
+Et ut haec nostra donatio per succedentium
+temporum curricula firma et inconvulsa, et absque
+ulla contradictione iniquorum virorum quieta permaneat,
+manu nostra firmavimus, nostrorumque fidelium
+manibus roborandam tradidimus.</p>
+<p>Signum Ebali Remorum archipraesulis. Signum
+Adalberonis episcopi. Signum Hugonis archidiaconi.
+Signum Harduini archidiaconi. Signum Alulfi
+<pb ed="PL" n="1112C"/>
+archidiaconi.
+</p>
+</div>
+</div></body></text></TEI>

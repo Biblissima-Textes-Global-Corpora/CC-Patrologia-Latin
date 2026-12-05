@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Liber de essentia Patris et Filii</title>
+      <author><persName>Auctor incertus (Hilarius Pictaviensis?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Hilarius Pictaviensis?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1845">1845</date>
+        <biblScope unit="volume">10</biblScope>
+        <biblScope unit="column" from="887A" to="888B"/>
+        <idno type="mlat-text">6868</idno>
+        <idno type="mlat-source">AuInHiP.LiDeEsP</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/929/313/6868"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Liber de essentia Patris et Filii</head>
+<p>
+          <pb ed="PL" n="887A"/> <hi>Hunc quoque librum a Ludovico Miraeo ex Victorina
+bibliotheca vulgatum, e libris de Trinitate conflatum
+esse primus observavit Gillotius: qui locis, e quibus
+centones quique distracti sunt, notatis, caetera suppressit.
+<pb ed="PL" n="887B"/>
+Et vero quis rivulos quaeritet faeculentos, cum
+purum fontem ad manum habeat?</hi> </p>
+<p>Loquitur Evangelium, qui non honorificat Filium,
+non honorificat Patrem qui misit illum. Conclusa
+sunt omnia adversus haeretici furoris ingenia, etc., <hi>ex lib.</hi> 
+ VII <hi>de Trin. a num. 21 post medium, ad haec
+ejusdem libri num.</hi> 31. Et quia calumnia dicti tamquam
+insolentis exsisteret, ut conscientiam (potentiam)
+potius naturae demonstraret. <hi>Quibus subnectit
+auctor haec num.</hi> 33. Et audiamus eum omnem fidei
+hujus cognitionem Apostolis revelantem: ait enim,
+Ego sum via et veritas et vita, <hi>nisi quod pro</hi> Et audiamus, <hi>ponit</hi> audi: <hi>ac prosequitur usque isthaec
+num.</hi> 39, ut hic Domini sermo sequeretur, Non creditis
+<pb ed="PL" n="887C"/>
+quoniam ego in Patre, et Pater in me? <hi>Hinc
+<pb ed="PL" n="888A"/>
+transit ad lib.</hi> VIII, <hi>unde primum praemissis vocabulis,</hi> 
+Fratres mei, <hi>exscribit haec num.</hi> 14. Quae scripta sunt
+legamus, et quae legerimus intelligamus: <hi>et ubi pervenit
+ad verba num.</hi> 20. Omnia quae habet Pater, Filii
+<pb ed="PL" n="888B"/>
+sunt: et omnia quae Filii sunt, Patris sunt. Ipse
+enim ait, Et mea omnia tua sunt, et tua mea; <hi>omittit
+quae ab hinc ad medium num. 21 intercedunt:
+unde rursum exscribit:</hi> Vivificamur ergo propter inhabitantem
+in nobis Spiritum Christi, etc., <hi>ad haec
+usque num.</hi> 26. Habitat enim in nobis Christus: et
+habitante Christo habitat Deus. <hi>Demum reliquis hujus
+numeri verbis omissis, comparet initium numeri 27,
+quo toto ac subsequente fere toto descripto, clauditur
+liber his verbis:</hi> Si vero per adoptivum nomen hic
+dominus est, Spiritu sancto carens spiritu erroris
+animaris; quia nemo nisi Spiritu sancto Dominum
+Jesum potest dicere: <hi>quibus auctor adjecit dumtaxat,</hi> 
+quia ipse operatur omnia in omnibus.
+
+</p>
+      </div>
+</div></body></text></TEI>

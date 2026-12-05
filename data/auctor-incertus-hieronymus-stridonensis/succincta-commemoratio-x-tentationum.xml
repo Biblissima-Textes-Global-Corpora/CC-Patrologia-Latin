@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Succincta commemoratio X tentationum</title>
+      <author><persName>Auctor incertus (Hieronymus Stridonensis?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Hieronymus Stridonensis?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1845">1845</date>
+        <biblScope unit="volume">23</biblScope>
+        <biblScope unit="column" from="1321D" to="1322D"/>
+        <idno type="mlat-text">7141</idno>
+        <idno type="mlat-source">AuInHiS.SuCoXTe</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1004/585/7141"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Succincta commemoratio X tentationum</head>
+<p>
+          <pb ed="PL" n="1321D"/>Prima tentatio in mari Rubro: unde scriptum est
+in psalmo, <hi>Et irritaverunt ascendentes in mari, mari
+Rubro.</hi> Secunda, de creatione vituli. Tertia, quod
+murmuraverint dicentes: <hi>Quare nos eduxisti de
+Aegypto? Animae nostrae nauseant super cibo levissimo.
+Et misit eis serpentes ignitos.</hi> Quarta et quinta, ad
+<pb ed="PL" n="1322D"/>
+aquas contradictionis: una ante mortem Mariae, alia
+post mortem Mariae. Sexta, quando manna computruit
+eis, et vermibus ebullivit. Septima et octava,
+de coturnicibus. Nona, de Chore. Decima, de exploratoribus.
+</p>
+</div>
+</div></body></text></TEI>

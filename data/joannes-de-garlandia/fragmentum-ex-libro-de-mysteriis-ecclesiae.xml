@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum ex libro de mysteriis ecclesiae</title>
+      <author><persName>Joannes de Garlandia</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Joannes de Garlandia</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">150</biblScope>
+        <biblScope unit="column" from="1591A" to="1592A"/>
+        <idno type="mlat-text">10360</idno>
+        <idno type="mlat-source">JoDeGa.FrExLiD3</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1993/5326/10360"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>Dedicatio.</hi> </head>
+
+<pb ed="PL" n="1591A"/>
+<l>Anglia quo fulget, quo gaudent praesule claro</l>
+<l>Londoniae, quo Parisius scrutante sophiam</l>
+<l>Florebat studium. Basis aurea, fulgide Fulco,</l>
+<l>Firmae justitiae: Mysteria suscipe sacrae</l>
+<l>Ecclesiae, studio distincta metroque Joannis.</l> 
+<l>Tutius ut veniant in apertum judice tanto</l>
+<l>Mystica, Parisius licet haec recitata probentur,</l>
+<l>Exposcunt subtile tuum pie pastor acumen,</l>
+<l>Qui sacer instituis sacros et sacra ministros.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head> <hi>Mysteria Ecclesiae.</hi> </head>
+<l>Est domus ecclesia Domini. Summus faber illam</l>
+<l>Ex petris vivis, quadris pariterque rotundis</l>
+<l>
+<pb ed="PL" n="1592A"/>Construit in coelis, et amoris schemate jungit</l>
+<l>Fundamenta locans. Pes et basis est petra Christus.</l> 
+<l>Circumstat paries populus gentilis, hebraeus.</l> 
+<l>Christo fundatus per partes quatuor orbis.</l> 
+<l>Sancti quadrati lapides sunt, celte politi.</l> 
+<l>Quadrata stabiles virtute, poloque parati</l>
+<l>Artificis summi praedocto pollice. Quorum</l>
+<l>Quidam portantur, nec portant: simpliciores</l>
+<l>Sunt isti: Portant, portantur: sunt mediocres.</l> 
+<l>Sunt et portantes, non portati: Tamen hi sunt</l>
+<l>Sancti, quos Christus ad coeli sidera portat.</l> 
+
+</div>
+</div></body></text></TEI>

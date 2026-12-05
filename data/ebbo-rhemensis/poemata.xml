@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Poemata</title>
+      <author><persName>Ebbo Rhemensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Ebbo Rhemensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">116</biblScope>
+        <biblScope unit="column" from="22D" to="24A"/>
+        <idno type="mlat-text">9066</idno>
+        <idno type="mlat-source">EbbRhe.Poemat3</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1539/4043/9066"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. <hi>Inscriptio quam Ebbo praefixit ecclesiae Sancti Petri.</hi> </head>
+<l>Ludovicus Caesar factus coronante Stephano</l>
+<l>
+<pb ed="PL" n="22D"/>Hac in sede papa magno: tunc et Ebo pontifex</l>
+<l>Fundamenta renovavit cuncta loci istius,</l>
+<l>Urbis jura sibi subdens praesul auxit omnia.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>II. <hi>Epitaphium matris Ebbonis.</hi> </head>
+<l>Mea forte si requiris temporis initia,</l>
+<l>Scito Caroli fuisse regni sub primordia:</l>
+<l>Ludovico triumphante dies fluxit ultima.</l> 
+<l>Rhenus primos lavit mores, alveus Germanicus;</l>
+<l>Hunc nutrivit et secundos Liger, amnis Gallicus;</l>
+<l>Sequana fovit <choice><sic>jumentam</sic><corr>jumenta</corr></choice>, sordes sordens Vidula.</l> 
+<l>Praesul erat urbis hujus mihi natus unicus:</l>
+<l>Idem me conduxit sibi sociam laboribus,</l>
+<l>
+<pb ed="PL" n="24A"/>Proximum ruinae locum renovandi cupidus.</l> 
+<l>Decem ferme nuper annos simul hic peregimus</l>
+<l>Ebo rector, ego mater Himiltridis humilis,</l>
+<l>Fundamenta sedis sanctae pariter ereximus,</l>
+<l>Deo debitum laborem dum gerebat pontifex:</l>
+<l>Fessa quietem quaerebam. Ecce sub hoc tumulo</l>
+<l>Quinto me September mensis Kalendarum rapuit.</l> 
+<l>O viator, esto cautus semper ab excessibus.</l> 
+<l>Fateor non profuisse ut debui, dum potui,</l>
+<l>Veniam dic pro vindicta da Deus peccantibus.</l> 
+
+</div>
+</div></body></text></TEI>

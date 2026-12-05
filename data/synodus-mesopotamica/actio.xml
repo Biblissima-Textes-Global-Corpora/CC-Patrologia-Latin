@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Actio</title>
+      <author><persName>Synodus Mesopotamica</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Synodus Mesopotamica</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1844">1844</date>
+        <biblScope unit="volume">5</biblScope>
+        <biblScope unit="column" from="179B" to="180B"/>
+        <idno type="mlat-text">6799</idno>
+        <idno type="mlat-source">SynMes.Actio</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/898/244/6799"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Actio</head>
+<p>
+          <pb ed="PL" n="179B"/>Synodus divina et sacra particularis, collecta in
+Mesopotamia ab Archelao Carcharorum episcopo, et
+Diodoro sacerdote, contra Manem infernalem, et
+Diodonadem presbyterum: quae multis modis confutatos
+hosce abdicavit.</p>
+<p>
+          <pb ed="PL" n="180B"/> <foreign xml:lang="greek">Σύνοδος θεία καὶ ἱερὰ μερικὴ συναθροισθεῖσα ἰν τῇ
+Μεσοποταμία, ἀπὸ Αρχελάου ἐπισκόπου Καρχάρων, καὶ
+Διοδώρου ἱερέως, κατὰ Μάνεντος τοῦ ἐρεβώδοις, καὶ
+Διοδωριὰδου πρεσβυτέρου· ἥτις πολυτρόπως τούτοις
+ἐλέγξασα ἀπεκέρυξε.</foreign>
+
+</p>
+      </div>
+</div></body></text></TEI>

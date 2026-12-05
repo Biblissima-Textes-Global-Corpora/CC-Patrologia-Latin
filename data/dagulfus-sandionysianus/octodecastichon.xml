@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Octodecastichon</title>
+      <author><persName>Dagulfus Sandionysianus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Dagulfus Sandionysianus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">99</biblScope>
+        <biblScope unit="column" from="825C" to="826C"/>
+        <idno type="mlat-text">8654</idno>
+        <idno type="mlat-source">DagSan.Octode</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1452/3631/8654"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>Carolo Magno Psalterium suum aureis litteris exaratum nuncupat.</hi> </head>
+<l>
+<pb ed="PL" n="825C"/>Aurea Davidicos en pingit littera cantus,</l>
+<l rend="indent">Ornare docuit tam bene tale melos.</l> 
+<l>Aurea verba sonant, promittunt aurea regna,</l>
+<l rend="indent">Mansurumque canunt et sine fine bonum.</l> 
+<l>Haec merito tabulis cultim decorantur eburnis,</l>
+<l rend="indent">Quas mire exsculpsit ingeniosa manus.</l> 
+<l>Illic Psalterii prima ostentatur origo,</l>
+<l rend="indent">Et rex doctiloquax ipse canere choro.</l> 
+<l>Utque decus rediit, sublatis sentibus, olim</l>
+<l rend="indent">
+<pb ed="PL" n="826C"/>Quod fuerat studio pervigilante viri.</l> 
+<l>Aurea progenies fulvo lucidior auro,</l>
+<l rend="indent">Carle, jubar nostrum, plebis et altus amor.</l> 
+<l>Rex pie, dux sapiens, virtute insignis et armis,</l>
+<l rend="indent">Quem decet omne decens, quidquid in orbe placet.</l> 
+<l>Exigui famuli Dagulfi sume laborem</l>
+<l rend="indent">Dignanter docto mitis et ore lege.</l> 
+<l>Sic tua per multos decorentur sceptra triumphos,</l>
+<l rend="indent">Davidico et demum consociare choro.</l> 
+
+</div>
+</div></body></text></TEI>

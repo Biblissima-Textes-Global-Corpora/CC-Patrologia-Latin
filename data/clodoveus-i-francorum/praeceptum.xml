@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Praeceptum</title>
+      <author><persName>Clodoveus I Francorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Clodoveus I Francorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">72</biblScope>
+        <biblScope unit="column" from="1117C" to="1120A"/>
+        <idno type="mlat-text">7954</idno>
+        <idno type="mlat-source">ClIFr.Praece3</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1218/2954/7954"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Praeceptum</head>
+<p>
+          <pb ed="PL" n="1117C"/>Dominis sanctis et apostolica sede dignissimis episcopis
+Chlotovechus rex.</p>
+<p>
+          <pb ed="PL" n="1118C"/>Enuntiante fama, quid actum fuerit vel praeceptum
+omni exercitui nostro, priusquam in patriam Gothorum
+<pb ed="PL" n="1119A"/>
+ingrederemur, beatitudinem vestram praeterire
+non potuit. In primo quoque de ministerio Ecclesiarum
+omnium praecepimus, ut nullus ad subripiendum
+in aliquo conaretur, neque de sanctimonialibus, neque
+de viduis, quae in religione domini devotae esse
+probarentur. Simili conditione et de clericis, vel
+filiis supradictorum, tam clericorum, quam viduarum,
+qui cum illis in domo ipsorum consistere videbantur.
+Idem et de servis ecclesiarum, quos de ecclesiis
+tractos per episcoporum sacramenta constiterit,
+praeceptum est observare, ut nullus ex ipsis
+aliquam violentiam vel damnum pateretur. Quod ita
+ad integrum est agnoscendum, ut ex his supradictis,
+si aliquis vim captivitatis pertulisset, sive in ecclesia,
+sive extra ecclesiam, omnino sine aliqua dilatione
+reddendos esse praecipiamus. De caeteris quidem
+<pb ed="PL" n="1120A"/>
+captivis laicis, qui extra pacem sunt captivati, et
+fuerint approbati, apostolica cui volueritis arbitrii
+vestri est non negandum. Nam de his qui in pace
+nostra, tam clerici quam laici, subrepti fuerint, si
+veraciter agnoscitis, vestras epistolas de annulo vestro
+infra signatas sic ad nos omnimodis dirigatis, et
+a parte nostra praeceptionem latam noveritis esse firmandam.
+Sic tamen populus noster petit, ut cuicunque
+epistolas vestras praestare fueritis dignati, cum
+sacramento per Deum, et benedictione vestra dicere
+non tardetis rem istam quae poscitur veram esse,
+quia multorum varietates vel falsitates inventae sunt,
+ut comprehendatur, sicut scriptum est: <hi>Perit justus
+cum impio <note>(Genes. XVIII)</note>
+          </hi>. Orate pro me, domini sancti,
+et apostolica sede dignissimi papae.
+
+</p>
+      </div>
+</div></body></text></TEI>

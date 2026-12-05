@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Praefatio de cyclo Paschali</title>
+      <author><persName>Beda</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Beda</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="577B" to="578C"/>
+        <idno type="mlat-text">9766</idno>
+        <idno type="mlat-source">Beda.PrDeCyP</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1397/4737/9766"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Praefatio de cyclo Paschali</head>
+<p>
+          <pb ed="PL" n="577B"/>Cyclus idem paschalis octo est lineis communitus.
+Primus ordo continet annos ab incarnatione Domini,
+unius, singulis annis, augmento crescentes. Secundus
+indictiones Romanorum, quae in se semper 15 annorum
+cursu revolvuntur. Tertius, epactas 11 lunares,
+quae per singulos annos solares ad cursum
+lunae succrescunt, et ad lunam Kalendarum quaerendam
+semper adjiciuntur, positae XI Kalend. Aprilis.
+Quartus, concurrentes septimanae dies, quae positae
+IX Kalend. Aprilis propter dispendium bissexti, necessario
+28, annis implentur. Quarum ratio cogit cyclos
+decennovales 28 describi, ut singuli concurrentes
+singulos cyclos inchoent, totaque summa paschalis
+calculi 532, annis explicetur. Quintus, cyclum lunarem
+quem tribus annis decennovennalis praecedit
+<pb ed="PL" n="577C"/>
+19 annis, etiam ipse comprehensus. Sextus, 14 lunam,
+qua veteres pascha faciebant, quae a XII Kalend.
+Aprilis usque in XIV Kalendas Maias vario discursu
+vagantes, tempus incensionis a VII Idus Martii, usque
+in Nona Aprilis accipiunt; A 14 autem luna usque
+ad 14 ann. sequentis, dies sunt 354, si communis
+annus est; si embolismus, 384. Septimo, dies Dominici
+Paschae reperiuntur, ab XI Kalend. Aprilis
+<pb ed="PL" n="578B"/>
+usque in VII Kalend. Maias, ob rationem embolismorum
+licenter extenti. Ultimo, luna festi paschalis, a
+15 usque 21, propter diem Dominicum, variata. Adimit
+enim saltus noctem, addit vero aetatem, quae
+per omnem cyclum adolevit. Sed in hoc nox adimitur,
+quod ante luna deficit quam putatur. Naturaliter
+vero nox ipsa perseverat, quae nox initium est futuri
+anni, et cycli incipientis exordium, propter
+quod idem ultimus annus epactas 18 tunc retinens,
+primo anno non 11, ut in caeteris annis fieri solet,
+sed 12 dies accommodat; et quia 30, dierum fine
+revolvuntur, nulla O, epacta in principio cycli ponitur.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>CARMEN DE EADEM RE.</head>
+<l>Linea Christe tuos prima est, quae continet annos,</l>
+<l>
+<pb ed="PL" n="578C"/>Atque secunda tenet cycli quae indictio constat.</l> 
+<l>Servabit numeros epactis tertia certos.</l> 
+<l>Quarta dies numerat septem bissextilis anni.</l> 
+<l>Quinta tibi cyclos lunaris computat anni.</l> 
+<l>Jam quartas decimas designat sextaque lunas.</l> 
+<l>Septima nam Paschae ostendit tempusque diemque</l>
+<l>Aetatem lunae monstrat novissimus ordo.</l> 
+
+</div>
+</div></body></text></TEI>

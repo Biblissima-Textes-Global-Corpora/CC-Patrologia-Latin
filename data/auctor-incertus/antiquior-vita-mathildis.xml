@@ -1,0 +1,886 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Antiquior vita Mathildis</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="1313" to="1326D"/>
+        <idno type="mlat-text">10400</idno>
+        <idno type="mlat-source">AucInc.AnViMa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5366/10400"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>PRAEFATIO EDITORIS</head>
+<p>Quod vehementer optant qui antiquis patriae temporibus illustrandis operam impendunt, rarissime vero
+optantibus contingit, ut in bibliothecis perscrutandis codicibusque evolvendis novum aperiant fontem,
+inque librum quempiam incidant oblivione obrutum, qui rebus obscuris vel novam lucem afferat vel
+notas affirmet et comprobet, id inopinanti mihi evenit in libello saeculi decimi, ex quo novi aliquid proferri
+posse vix aliquis exspectaverit. Antiquior enim quaedam sanctae Mathildis Vita jam luci datur, quam, dum
+codicem chronici Polidensis in usum Monumentorum Germaniae Pertzio flagitante Gottinga huc transmissum,
+in fontes inquisiturus evolvebam, <foreign xml:lang="greek">ἕρμαιον</foreign> quasi in via inveni. Est haec vita fundamentum longioris
+illius Vitae Mathildis quam temporibus Heinrici II compositam in Monumentis Germaniae habent lectores.
+Sed mirum sane est, neque posterioris hujus Vitae scriptor vel uno verbo auctorem suum indicavit,
+neque, quod equidem sciam, antiquioris Vitae memoria servata est in codicibus aliis aut in amplis
+chronicis quae ex sexcentis libris conflata sunt, aut in librorum catalogis, ita ut vel levissima libelli vestigia
+periisse videantur. Eo major habenda est gratia fortunae fautrici quae hoc apographum tanto naufragio
+eripuit. De fide hujus Vitae nemo qui vel obiter eam inspexit dubitare potest. Omnes enim scrupulos
+animo eximet praefatio ad Ottonem imperatorem scripta, a quo jussus opus agressus est auctor, quemque
+eorum quae scripsit judicem fecit. Sine dubio Otto ille hujus nominis est tertius. Itaque postquam
+<pb ed="PL" n="1313"/>
+imperator factus est Otto, id est inter annos 996 et 1002, scripta est Vita, decem circiter annis ante
+posteriorem Vitam, quam ante annum 1012 compositam esse scimus. Quis fuerit auctor, ubi vixerit,
+frustra quaeris; eo clarius ex libello patet, eum inter eruditos non esse habendum. Nam, ut ipse fatetur,
+ita <hi>rustice</hi> tam incompto et barbaro sermone scripsit, ut verborum constructio rarius tantum ad justum
+finem perducta sit. Cum itaque obscurior sit totus libellus, hunc sibi sumpsit auctor posterior, ut eum
+paulo limatiorem politioremque redderet, quod ab aliis in aliis Vitis factum esse inter omnes constat.
+Antiquioris Vitae primae tantum lineae servatae sunt, saepius tamen verba nonnulla ex illa recurrunt.
+Unum vero quod haud minimi est momenti, recisum est caput ultimum, in quo Ottonis I fata extrema
+leguntur, quae ex Widukindo minime petita, cum illo optime concinunt. Mira vero in hoc capite est auctoris
+sententia, qui viginti quinque circiter annis post Ottonis I mortem tam severam censuram in eum exercet,
+ut eum non legitime sed tumultuante milite coronam imperialem adeptum esse dicat. Fontes quibus haec
+aliaque debeat silentio praeteriit, neque omnia narravit quae in promptu habebat, <hi>quia sufficere, si tantum
+excellentia notarentur,</hi> credidit. In reliquis probata tantum a se scripta esse confirmat. Quae duobus
+tribusve verbis ille indicavit, auctor posterior longius exposuit, narrationem sententiis exornavit, loquentesque
+induxit homines; denique adjecit omnia quae ad Heinricum ducem, filium Heinrici I, avum
+Heinrici II, spectant, quae de summo matris erga eum amore deque contentione ejus cum Ottone I fratre
+scripsit. In antiquiore enim Vita uno tantum loco Heinrici leviter facta est mentio. Minime dixerim ab
+auctore posteriore haec omnia esse inventa; ex alio fonte petita add itaque sunt, ut Heinricus II, religiosissimus
+rex, ob tam sanctam aviam clariore gloriae fulgore splendere videretur.</p>
+<p>Jam de codice ex quo haec desumpta sunt pauca dicenda sunt. Est hic codex Gottingensis 5ª, apograph.,
+chart., 4º, saec. XIV, qui continet <hi>Chronicon in usum coenobii Polidensis ab o. c.</hi> --1182. Est hoc
+apographum codicis cujusdam Cantabrigensis, qui hodie fato infelici nescio quo desideratur, ita ut in hoc
+uno apographo Gottingensi tota posita sit auctoritas. Examinavit ipsum codicem Langbainius, qui vir
+doctus natione Anglus obiit a. 1657, cujus sententiam in primis apographi foliis ita servavit scriba:
+ « Langbainius in adversariis n. 1. 12. p. 469 recenset msc. Cantabrig. G. 85, quod est cod. fol. membr.
+antiq. his verbis. <hi>Titulus hujus codicis a tergo ex manu recenti sic habet:  « Chronologia vetus ante annos
+300 composita; »  dixerim potius ante 400 composita et ante 300 scripta, vel etiam chronicon Polidense; nam
+fuisse olim librum monasterii vel ecclesiae Polidensis, quae in agro Brunvswicensi est, multa sunt quae evincunt:----Totus
+hic cod. folia numerat 110, estque manu proba exaratus et bene antiqua, orthographia nonnunquam
+a vulgo recepta variat. In ipso chronico eclipses luminarium plerumque asterisco miniato notantur.
+Scriptus dicitur cod. hic circa a. D. 1300 et fuisse ex libris ecclesiae Polidensis. Utrumque colligo ex tabula chronologica
+f. 25. Habet passim lacinias membranaceas reliquo operi insertas et ex eadem aut non multo minus
+antiqua manu scriptas.</hi> Tabula chronologica quam laudat est catalogus pontificum et imperatorum, in quo
+etiam brevissima quaedam adnotata sunt de <hi>ecclesia nostri Poledhe</hi> ad annos 1223, 1240, 1298, 1390. Extrema
+ad annum 1421 scripta suut. Quae etsi non omnia eadem manu adnotata fuisse videntur, tamen orthographia
+probatur codicem saec. XIV fuisse exaratum. In hoc chronico cum primum mentio facta esset
+Mathildis reginae f. 64<hi rend="superscript">b</hi> haec leguntur verba: <hi>Cujus Vitam conscriptam verte folium et invenies.</hi> Ipsa sequitur
+quam nunc edituri sumus Vita f. 65-69. Etsi apographum satis bene confectum videtur esse, tamen haud
+pauca insunt menda, quae sive in ipso erant codice, sive ex verbis haud accurate lectis nata sunt, ideoque
+in medendis his locis ad conjecturam confugiendum erat. Capita nos instituimus, sed singuli articuli in
+apographo servati saepius cum capitibus Vitae posterioris consentiunt, ita ut in illis antiqua capita servata
+esse facile credas. Haec habuimus de Vita antiquiore Mathildis; reliqua de chronico Polidensi suo loco
+proponentur.</p>
+<p>Scribebam Berolini mense Decemb. 1849</p>
+<p>
+          <emph>R. KÖPKE.</emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>INCIPIT PROLOGUS IN VITA MATHCILDIS REGINAE</head>
+
+<pb ed="PL" n="1313sq"/>
+<p>
+          <pb ed="PL" n="1313A"/>Dum plerique mortalium studio seculari inaniter
+dediti, perhennem sui nominis memoriam seu humani
+mercedem favoris inde quaerentes, vitas clarorum
+sapienter populares propagando ad aures
+philosophatico fabulose illustrarent stilo virorum,
+nos autem, gloriosissimi Ottonis inperatoris jussu,
+non philosophando sed vera dicendo laudabilem
+dignissimorum sui vitam parentum, sibi exemplo
+aliisque posteris mox futuram, licet rustice, perscripsimus.
+Et quamvis hujus rei nos minime familiares,
+scribendo quid proferre, agnoscamus,
+inperiali tamen obtemperantes dignitati, magnas
+aridum cogenti undas inpellentes rivum, non virium
+<choice><sic>andacia</sic><corr>audacia</corr></choice>, sed prona devotione materiam disertis
+merito reservandam scriptoribus inprudenter
+<pb ed="PL" n="1313B"/>
+occupavimus. Nam tantorum latere virtutes temeritate
+silentii, nefas putavimus. Ergo, omnis eloquentiae
+praesul--quem non solum magni extollit
+<pb ed="PL" n="1314A"/>
+sublimitas inperii, imo etiam philosophiae favet
+auctoritas, expleto judicio cujusdam dicentis, beatum
+regimen fore si sapientiae studiosos rectores
+esse contigisset, ita fit, ut non virtutibus ex dignitate,
+sed ex virtute dignitatibus honor accedat--igitur
+te hujus operis, inperator Otto, judicem
+facimus, ut, quae forte a nobis praetermissa vel viciose
+dicta fuerint, sapientium industriam addere
+vel mutare commendes, et quia tantam materiae
+seriem nos impossibile est ad extremam producere
+manum, a te, quasi quodam solis splendore,
+clarius clarescat opus. Plura vero ex his
+quae comperta sunt nobis omisimus, quia sufficere
+si tantum excellentia notarentur credidimus; simul
+ne legentibus superflua fastidium ingererent fecimus.
+<pb ed="PL" n="1314B"/>
+Haec autem qui lecturi sunt, fidem dictis adhibeant
+petimus, nec me quicquam nisi probata scripsisse
+arbitrentur.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>INCIPIT TEXTUS EJUSDEM VITAE</head>
+
+<pb ed="PL" n="1315"/>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="1315A"/>Temporibus quondam regis Francorum Conradi,
+dux in tota Germania princeps extiterat nomine
+Otto, genere secundum seculi dignitatem nobilissimus,
+opibus pollens, et cunctos honore praecellens,
+quia virtutibus erat praeditus, cujus conjugium
+veneranda matrona Haduwich subierat moribus
+non dissimilis. His filiae procreantur et tres filii,
+quos propria parentes educabant nobilitate. Sed
+divina providentia, ad bonum dirigens, ad bonum
+cuncta quae disponit, horum unum nomine Heinricum
+majori sustulit excellentia, qui, quamvis aetate
+minimus, morum tamen probitate inter ceteros
+primus enituit. Nam a primaevo aetatis flore liberius
+data vivendi potestate, omnibus unde sanciri potest
+ingenium vitam sapienter instituit, cunctos
+<pb ed="PL" n="1315B"/>
+obsequens diligensque cum quibus erat, nemini
+adversus, nulli se praeponens, moestos consolando,
+miseros juvando et laudem sine invidia et pares inveniebat
+amicos. Hic licet debito veneraretur honore,
+specialiter tamen omnibus carus suae mansuetudinis
+humilitatisque provocante gratia diligentius
+honorabatur. Cum autem pueritia transacta, virile
+robur intraret, ejusque tractarent parentes cujus
+feminae thalamum genere probitateque non disparem
+adiret, illorum interea pervenit ad aures, quandam
+monasterio Herevordensi pulcherrimam fuisse
+puellam nomine Machtildam, literalis studio disciplinae
+erudiendam activa atque contemplativa unde
+quaeritur vita, cujus generositas haud minus futuri
+<pb ed="PL" n="1315C"/>
+claruit sponsi. Nam Widekindi ducis Saxoniae originem
+traxit a stirpe, qui quondam daemonum captus
+errore, praedicatorum pro inopia idola adorans,
+christianos constanter persequebatur. Illo autem
+tempore Karolus Magnus arcem tenens inperii, vir
+christianissimus, armis strenuus, lege eruditus, totusque
+in fide catholicus, et erga Dei cultores benivolus
+ac devotus, contra eundem Widikindum
+bella cum exercitu iniit, defendendae causa fidei, ut
+semper contra paganos solebat. Cumque simul convenissent,
+utrisque placuit principibus, ut ipsi singuli
+invicem dimicaturi consurgerent, et cui sors
+victoriam contulisset, ipsi totus exercitus sine dubio
+pareret. Quibus congressis ac diu multumque concertantibus,
+tandem Dominus lacrimis pulsatus christianorum,
+<pb ed="PL" n="1315D"/>
+fideli suo bellatori de hoste concessit
+triumphum, ut fides meruit.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ <note>( <hi>An.</hi> 785.)</note> Tunc tanta mentis mutatio Widikindi
+invasit pertinaciam, ut se voluntarius cum
+familia sua omnique paganorum exercitu tam potestati
+<pb ed="PL" n="1316A"/>
+regis quam fidei submitteret catholicae, quem
+inperator benigne suscipiens, baptizari fecit a sancto
+Bonifacio episcopo, ipse eum levans de sacro
+fonte. Ille vero, relicto errore, credulus ad cognitionem
+veritatis poenitendo sponte pervenit, et sicut
+prius persecutor destructorque pertinax fuit ecclesiae,
+deinde christianissimus ecclesiarum et Dei
+extitit cultor, ita ut ipse singulas totis viribus
+studendo construeret cellulas, quas plurimis sanctorum
+reliquiis nec non ceteris perfectas relinquebat
+utilitatibus, quarum una multis adhuc nota remanet
+Aggerinensis dicta, et eadem quae modo retulimus
+adhuc aliqua ibidem supersunt. Ab hujus quoque
+posteris, postquam christianae se submiserunt
+religioni, praedictae pater puellae prodiit nomine
+<pb ed="PL" n="1316B"/>
+Tiedericus, cui nobilissima juncta erat uxor Reinhalda,
+Fresorum Danorumque genere progrediens.
+Hanc eandem, ut diximus, virginem, Herevordensi
+quae inerat monasterio, non inter sanctimoniales
+numeranda, sed ad quaeque utilia libris operibusque
+nutrienda cum sui matre genitoris, quae in viduitate
+bonis eo usque profecerat actibus, ut princeps et
+abbatissa constitueretur sanctimonialium, nobilitas
+simul et probitatis favor prodidit. Nam aviti ac paterni
+in ea eluxit specimen decoris pulchra facie,
+amabilis in infantia, operibus industria, moribus
+modesta, humilis et larga, et, ut in id aetatis puella,
+tantis implicanda erat laudibus divina favente clementia,
+ut nihil esset supra.
+<pb ed="PL" n="1316C"/>
+</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3. </head>
+          <p>
+Quod dux Otto dum comperisset, Thitmarum
+comitem, pueri Heinrici magistrum, virginem videre,
+pulcra laudabilisque si esset, ut ferebatur,
+praemisit. Ille autem herili congruam videns matrimonio,
+spemque futuram populis fore, reversus,
+cuncta quae resciverat narravit. <note>( <hi>An.</hi> 909.)</note> Quo
+pater audito, eundem iterum una cum filio suo
+Heinrico ceterosque illuc direxit satellites, qui, percepto
+ducis mandato, praedictum adierunt coenobium.
+Et primum quidem ceu ignotos se simulando
+oratorium pauci petebant, puellamque in ipso templo
+modesti ac venusti vultus aspiciebant. Urbem
+igitur egressi, regalique rursum instructi ornatu,
+magna ingredientes comitante caterva, abbatissam
+adeundo virginem, cujus causa venerant, praesentari
+<pb ed="PL" n="1316D"/>
+compellantes implorabant. Quae procedens,
+niveas genas permixtas ignis rubore, candida veluti
+lilia rubentibus rosis intermixta, tales dabat
+ore colores. Quam Heinricus ut vidit, remque ex
+integro presensit, fixit in virgine vultum, in tantum
+<pb ed="PL" n="1317A"/>
+ ejus succensus amore, ut nulla desponsationis
+interesset mora; sed sequenti die primo mane,
+ceteris parentum ignorantibus, sola ava ejus conscia,
+quae ibi erat abbatissa, non cimbalis seu organis
+proludentibus, sed clam lectis principum maniplis,
+toto inde Saxonum in patriam ducebatur honore,
+donec Walehusen parabatur, ut nobilissimos
+regesque jam futuros decuit, nuptiale convivium.
+Ibi tandem licito perfruuntur amore, eandemque
+civitatem et cuncta ad hanc pertinentia in dotem
+illi tradidit.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Praefatus vero dux Otto, pater Heinrici, tres
+post haec vivens annos, mortem subiit <note>( <hi>An.</hi> 912)</note>.
+Principes quoque regni consilium ineuntes tractabant
+quis heroum principatum teneret. At ipsi
+<pb ed="PL" n="1317B"/>
+prioris non inmemores gratiae, ipsum illum filium
+elegere ducem, nam et armis Saxonum erat fortissimus,
+qui plus solito caritatis amore populos placando
+sibi conjunxit, ita ut eum regem optarent.
+Post non longum tempus Conradum Francorum regem
+hominem exuisse contigit <note>( <hi>An.</hi> 918)</note>; bello seu
+pace fieret, ignoramus; sceptrum Heinrico successit,
+totaque regni facultas. His, ut diximus, dispositis,
+Saxones rege ditati tali potiuntur honore, quibus
+nunquam tantae primatus subesse solebant causae.
+O Germania! aliarum prius jugo depressa
+gentium, sed sublimata modo inperiali decore, regem
+fideliter serviendo dilige, eumque quantum
+poteris juvare conare, princepsque ne desit ab illo
+genere optare ne cesses, ne despoliata gradibus honorum
+<pb ed="PL" n="1317C"/>
+omnibus, prioris redeas ad statum servitutis.
+Memoratus igitur Heinricus qui regnum susceperat,
+jam magis gradus adscendens superiores, quaeque
+regna per circulum bello potens suo subjugaverat
+dominatui, scilicet Sclavos, Danos, Bawarios, Behemos
+ceterasque gentium nationes, quae Saxonico
+nunquam subesse videbantur inperio. Quid mirum
+totiens inimicos superando tantae adquisisse triumphum
+victoriae, cum summo triumphatori regique
+coelesti agens semper gratiarum actiones, ecclesias
+multis reparari fecisset inpensis? Pauperibus largus,
+viduis patrocinabatur et obpressis; suis condigna
+ donans militibus, <choice><sic>eeteros</sic><corr>ceteros</corr></choice> pietate et pace modesta
+regebat.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ Nuptam ergo fencem Machtildam terreno principi,
+<pb ed="PL" n="1317D"/>
+cum sibi secularis accessisset potestas, plus
+Dei ad obsequium inclinavit voluntas quam mundi
+gloria ad elationem; subdita semper Deo, monita
+sectans sacerdotum, plus participata Christo quam
+sociata conjugio. Nocturno autem tempore regi se
+aliquo modo occulte subripiens, ecclesiam orationibus
+instando magis sponsi diligebat thalamo. Sin
+aliquando rex deerat, quis credat qualiter se orationibus
+diffunderet, qualiter se tanquam praesentis
+<pb ed="PL" n="1318A"/>
+Christi pedibus alligaret a primo galli cantu donec
+aurora crastina primos extulit ortus, quae non solum
+voce sed etiam perfectis Christum amabat operibus.
+Si quis pro culpa criminali, ut assolet, adductus ad
+tribunal, a rege deputabatur interfici, sanctissima
+regina cruciato condolens, blandimentis usque adeo
+mulcebat animum principis, donec in ipsa ira regis
+unde processerat sors mortis, inde procederet vox
+salutis.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ Natorum quoque nec praetereunda sublimitas,
+qui utriusque sexus omnes sublimati, summo decorantur
+honore. Quorum Otto maximus natu, nomen
+ab avo trahens, caeteris mitior moribusque modestior,
+populo corde tenus acceptus, regni coronam
+post patris mortem cum regno capessit, cui ab Anglis
+<pb ed="PL" n="1318B"/>
+Saxonibus regalis conjux adducta est nomine
+Edith, membris decora, sed probitate praecellentissima.
+Heinricus autem ortu secundus, Bawariis dux
+praeponitur praeclarus. Brunonem vero minimum,
+virum sapientem, dignum, sacerdotalem, Coloniae
+archiepiscopum constituere. Nam soror eorum nomine
+Gerburch, Gisilberto principi Belgicorum tradita
+fuerat. Praedictus itaque rex ejusque dignissima
+conjux magis ac magis in Dei ferventes amore, Christicolarum
+curam gerendo cunctis per circuitum
+monasteriis infinita, quot annis vivebant, dispensabaut
+munera, et quo per semet ipsos iter deerat,
+missis pecuniis larga aderant manu. Haec studiose
+peragentes, ipsis quoque coenobia construentibus
+divino animum indulgebant monitu. Qui dum principibus
+<pb ed="PL" n="1318C"/>
+militum suae mentis affectum confabulando
+intimarent, illi statim regi suggesserunt dicentes
+sanctimoniales in Winedhusen intra sepem coenobii
+clausas Quedilingaburch posse transferri; nam in
+eodem monasterio principum filiae transigunt vitam,
+quas ibi manere multorum pro penuria displicuit
+parentibus.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>7.</head>
+          <p>
+ His ergo sermonibus ita dispositis, rex solito
+more venandi Botfelden adiit, ibique gravi pestis
+occupatus est vexatione. Sed cum morbo gravescente
+solutionem corporis imminere sentiret, inde viam
+ad Erpesford direxit, quo cunctos illius ditioni subditos
+adesse praecipiens, de regni statu consilium
+habere coepit. Venerat et abbatissa jussu regis,
+quae praedicto praeerat coenobio, quam rex ejusque
+<pb ed="PL" n="1318D"/>
+compar, prioris non inmemores desiderii, praedictas
+Dei familias in Quindiligeburg transvehi postulabant.
+Hanc eorum illa petitionem gratanter accipiens,
+et pluribus principum id suadentibus, ut rex
+ordinaverat, perfici debere annuit. Finito autem
+concilio, cum populus domum rediret, rex paucis
+comitantibus Jemelevum adiens, praesentem Deo
+jubente vitam finivit <note>( <hi>an. 936, Jul.</hi> 2)</note>. Cujus ad exsequias
+infinitus populorum frequens confluxit numerus,
+<pb ed="PL" n="1319A"/>
+quibus lamentando sequentibus corpus
+Quidilingaburg usque transvectum, honorifice, ut
+aequum erat, sepelierunt. Tunc regina immobilis
+suum velle cupiens impleri, puellarum catervam
+illuc transferri admonuit, quod abbatissa primum
+firmiter negando prohibuit. Sed quid plura? Regina
+filio auxiliante, scilicet Ottone rege, aliisque principibus,
+voti compos effecta, eandem dehinc cellam
+magna mentis intentione cuncta quibus opus erat
+ministrando componebat.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>8.</head>
+          <p>
+ Factum est autem post venerandi mortem Heinrici
+regis, Ottone, filio ejus seniore, regni thronum
+insidente, praedicta regina in viduitate tantae probitatis
+perstitit, ut vix eam pauci utriusque sexus
+possent imitari. Prudentis enim erat consilii, mitissima
+<pb ed="PL" n="1319B"/>
+bonis, dura superbis, elemosinis larga, orationibus
+intenta, cunctis pia indigentibus, eloquio
+blanda, caritate erga Deum et proximum atque continentia
+permansit pura. Sed omnium malorum
+excitator, invidus hostis aderat aliquos de principibus
+stimulando, qui regi caeterisque suis dicebant
+filiis, hanc plurimam pecuniarum observasse multitudinem
+quam repraesentare debuisset. At illi, ut
+poscit amor insaciatus habendi, qui non parcit propriis
+pignoribus, reconditos thesaurorum cumulos,
+quos illa ecclesiis egenisque pro Christi nomine
+erogabat, illam proferre cogentes, huc illucque
+studiose quaerentes, exploratores discurrere per
+latera montium et ima collium saltusque silvarum
+iusserunt, ea perscrutando loca, per quae reginam
+<pb ed="PL" n="1319C"/>
+pecunias per monasteria transmittere putabant, et
+si quos aliquid preciosi ferentes invenerunt--nam
+ipsa Deo dilecta quae remanserant occulte ad manum
+Christi offerre satagebat--servos contumeliis
+affectos, quae portabantur vi rapientes, vacuos remiserunt.
+Quin et regni partem, quae in dotem ei
+contigerat, relinquere, monasterium petere, sacrum
+velamen suscipere, his aliisque quam pluribus injuriae
+compellebant stimulis. Quae cum per tanta affligeretur,
+sacrae non inmemor Scripturae, quae dicit: <hi>Quia per multas tribulationes oportet nos introire in
+regnum Dei 
+ <note>(Act. XIV, 21)</note>
+          </hi>, dotales dimittendo urbes
+patrimoniumque requirens, Aggeriensem cellam in
+occidentali regione adiit. Ibi nec minus consuetis
+perstabat in bonis operibus. Flagella vero multa
+<pb ed="PL" n="1319D"/>
+super Ottonem regem venerunt veluti matrem
+ulciscendo, retroversis victoriae triumphis aliisque
+rerum secundis. Nam grata sancti Spiritus requievit
+in Machtilda matre regis, et plurimam in
+Christo possedit dilectionem.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>9.</head>
+          <p>
+ Videns autem rex, quia nichil, ut prius, prosperis
+<pb ed="PL" n="1320A"/>
+proficiebat, contristatus usque ad mortem
+timuit. Ingressa autem bonae memoriae regina
+Edith: <hi>Ne contristetur,</hi> ait, <hi>dominus meus rex, divinis
+enim correptus flagellis, quia matrem optimam
+de regno pepulisti quasi incognitam. Revocetur itaque
+sanctissima, regnumque, ut convenit, possideat prima.</hi> 
+Audiens haec princeps, primum stupore, deinde repletus
+gaudio maximo, episcopos, praesides caeterosque
+honestos misit satellites dignissimam sui revocandi
+gratia matrem, se suaque impendens omnia,
+et ad quascunque conditiones luendi voluisset gratanter
+consentire, suae tantum utendi causa gratiae
+fatetur. Laeta ergo genitrix filii accipiens mandata,
+priora quasi obliviscendo, omni cum festinatione
+perfectionem itineris complens, Grona pervenit;
+<pb ed="PL" n="1320B"/>
+cui rex una cum conjuge obviam progrediens, pedibusque
+ejus prostratus, quidquid fecerat contrarium
+secundum matris placitum permutare promisit.
+At illa decoras lacrimas infusa per genas, filium
+amplectendo deosculabatur, suis id exigentibus
+peccatis contigisse testata. Nec mora, pacis ad reconciliationem
+satisfactione percepta, dotalem regni
+partem concessit. His igitur caritatis vinculis diu
+subsistentibus, contigit piam Edith reginam perpetuo
+victuram praesentem vitam excessisse. <note>( <hi>An.
+946, Jan.</hi> 26)</note>.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>10.</head>
+          <p>
+ Rex vero provectae jam aetatis ecclesias cellulasque
+simul cum matre construi fecit, pacem
+statuens, recte judicans, paternam in cunctis imitando
+pietatem. <note>( <hi>An. 950, Nov.</hi> 22.)</note> Interea ad aures
+<pb ed="PL" n="1320C"/>
+Ottonis regis fama pervolat Lodewigum, famosum
+regem Latinorum, obiisse, ejusque nobilissimam
+conjugem Adelheidam a quodam Berengario
+multis injuriis affligi regnum auferendo, ut ille sibi
+Italiam usurparet dominandam. Otto igitur rex,
+principum suasus consilio, rebus rite praeparatis
+comitatus sociis Latium adiens, reginam inde triumphali
+ereptam victoria, honorifice in suam transvexit
+patriam <note>( <hi>An.</hi> 951.)</note> Quibus legitime matrimonio copulatis
+ regnumque providentibus filii nascuntur
+utriusque sexus pulcherrimi. Puellam quoque ab
+ava Machtild dictam rex tradidit in contubernium
+sanctimonalium in Quidilingaburgensi coenobio, suae
+implendo optimae matris voluntatem. Puerum vero
+Ottonem, patris nomine vocatum, primaevo adhuc
+<pb ed="PL" n="1320D"/>
+aetatis flore, genitore multum post vivente, in regem
+praeordinaverunt <note>( <hi>An. 961, Mai.</hi> 26)</note>, de quo beata
+Machtildis spiritu prophetiae ante praedixerat. Nam
+quotiescunque regalis generabatur progenies, idque
+ad aures ejus pervenit, <hi>Deo gratias</hi> inquit. <note>( <hi>An.</hi> 955.)</note>
+Hujus autem pueri nativitatem nuncio dicente cum
+<pb ed="PL" n="1321A"/>
+audisset, genu in terram flexo, catervam Deo illic
+servientium convocans, imnidicis Deum laudare
+jussit signaque ecclesiae consonari, natum coelesti
+regi commendando parvulum, et ejus vitae optans
+prosperitatem inquit: <hi>Hic caeteris illustrior fama
+nobis aliquid praebiturus est insigne parentibus.</hi> </p>
+        </div>
+<div type="textpart" n="11">
+          <head>11.</head>
+          <p>
+ Nunc jam revertamur ad ejusdem bene gesta
+Machtildis, quae si per singula transcurreremus,
+inmensum legentibus edidissemus volumen, neque
+enim omnia comprehendi possunt, nec omnia latere
+patimur. Nam ejus animus Deo magis ac magis intentus,
+et de virtute proficiens in virtutem, monasteria
+augendo Palithi clericorum instituit catervam.
+Postea Quidilingaburgh in valle, ea disponente, alia
+succrevit fratrum congregatio, et in monte coenobium
+<pb ed="PL" n="1321B"/>
+sanctimonalium. Sed et aliud in propinquo
+loco Gerendod, plura quoque coenobia construxit;
+quae non solum per monasteria, ut diximus,
+Deo servientibus, sed cunctis extiterat pia indigentibus.
+Nam praeter cotidianam pauperum refectionem,
+bis in die collecta multitudine, quos regalibus
+refovebat cibis, semper diebus sabbatorum balneo
+parato pauperes et peregrinos recreari fecit, aliquando
+ipsa ingrediens, aliquando vero populum
+devitando suos intromittens sequaces, membra mulierum
+singula diluebat. Egredientibus inde non solum
+escas praebebat solitas, sed etiam vestium ministrabat
+adjumenta. Itaque non minus erat misericordiae
+usus, quam de plebe indigentium concursus,
+nec deerant qui peterent, nec deficiebat quod donaret.
+<pb ed="PL" n="1321C"/>
+Cum autem ipsa pransura erat, ter supra
+mensam cotidie omnigenorum allatis ferculorum
+deliciis, monasterio si aderat, nullum gustabat cibum
+priusquam christicolis omnia divisit; sin vero
+coenobio abfuit, languidis hospitibus sibique servientibus
+haec similiter jejuna porrexit. Illud nec
+praetereundum, ut quibuscunque erat locis, ignis
+non deficiebat per noctem, non solum in tectis sed
+etiam nudo sub aere omnibus ad utilitatem illic
+commorantibus. Moris quoque soliti haec sancta
+habebat femina, quotienscunque longum seu breve
+pergeret iter, candelas secum, singulis ut divideret
+oratoriis, et cibaria juxta currum deferre, ut indigentes
+per viam reficeret vel aegrotos. Si, quando
+<pb ed="PL" n="1321D"/>
+currum insidenti somnus irrepserat, ut fortasse quae
+noctis vigilias saepe exsomnis orando ducebat, indigentium
+quisquam obvius factus fuisset, sanctimonialis
+autem ante eam sedens nomine Ricburg, quae
+ipsius in ministerium praeelecta erat, si incaute aut
+ipsa dormitans, seu librum inspiciendo legeret, curam
+neglexit pauperis, eam non excitaret, regina
+statim expergefacta, salutiferis caram sequacem
+<pb ed="PL" n="1322A"/>
+verbis increpans, currum stare jussit, et cum qui
+transierat revocando procurabat pauperem. Quid
+plura? Virginalem propemodum, benefactis illis
+promerentibus, adquisierat palmam, nisi tantum
+secularibus vestium floresceret ornamentis. Nullus
+enim dies, nulla ferme hora eam a bonis ocio torpentem
+inveniebat operibus, festis quoque diebus
+lectioni vacans se occupabat aut ipsa legendo aut ab
+aliis audiendo, cotidianis vero diebus, quibus operari
+licet, orationi aut psalmodiae incumbens, ut semper
+solebat, manuum tamen instabat operibus. Si quando
+per totum diem diversis populorum circumclusa
+sermonibus, ut his evenit qui regno praesident terreno,
+hora saltem refectionis stans ante mensam
+aliquid opus faciebat, priusquam escam gustaret,
+<pb ed="PL" n="1322B"/>
+illud memorans ac dicens: <hi>Qui non vult operari,
+non manducet <note>(II Thess. III, 10)</note>
+          </hi>.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>12.</head>
+          <p>
+ His actibus beatis occupatam in tantum divina
+provexit clementia, ut etiam Domino largiente miraculorum
+inclaruisset luce. Nam in Quidilingaburg
+civitate die quadam stans supra montis verticem,
+pauperum in valle vescentem conspexit turmam,
+minitrumque interrogavit, si panis pauperibus datus
+esset cum ceteris alimentis, et ille respondens dixit: <hi>Minime.</hi> 
+ Hinc quasi in dispensatorem irata, subito
+pane erepto, signo crucis manu impresso, Domini
+invocato nomine, ut ad omnia solebat, de alto projecit
+cacumine, qui per saxa volutatus et sepem,
+incolumis cujusdam pauperis pervenit in sinum, quod
+qui aderant videntes mirati sunt, divina id contigisse
+<pb ed="PL" n="1322C"/>
+testantes virtute. Fulgebat et alio in eadem civitate
+miraculo. Nam cum in ecclesia Deo holocaustum
+offerret devotissime, quaedam cervula domestica
+intra claustrum edomita, occulte ampullam, vas quoque
+vini, ut saepe in monasteriis assolet, subripiendo
+devoravit, quam praesentes obstupefacti feram caedendo,
+minando, manibus plaudendo requirere non
+valebant, donec digna Deo regina ori bestiae manu
+porrecta blandis verbis dixisset: <hi>Redde; nostrum
+est, quod tulisti.</hi> Illa dicto citius hanc quam hauserat
+revomuit ampullam. Quis dubitet supernum dominatorem
+ejus meritis feralem in humanum vertisse
+sensum? Plurima vero in ea operatus est Dominus,
+quae si per singula notari possent, miranda viderentur;
+<pb ed="PL" n="1322D"/>
+sed intrinsecus magis enituit virtutibus, quam
+forinsecus miraculorum signis.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>13.</head>
+          <p>
+ Interea regem Ottonem papa Romam
+vocante, imperialem, ut credimus, Dei jussu accipere
+coronam, Italiam adipiscendi gratia petiit <note>( <hi>An.</hi> 960)</note>,
+quam prius regina Adelbeid in dotem possederat.
+Filio igitur suo Ottoni regno tradito, ipse fortium
+pectorum viros secum tollendo ivit una cum conjuge,
+<pb ed="PL" n="1323A"/>
+et Christo duce excellentissimus victor Latium expugnavit,
+Berengariumque, qui regnum Latinorum
+usurpaverat, armis premens, captivum cum tota
+familia in Bawariorum regionem ducere jussit. Deinde
+augustus sancti Petri ad cathedram cum uxore coronatus
+<note>( <hi>An.</hi> 964)</note>, Romanum tenens imperium, per
+Ausonias urbes summa potestate regnabat. His certe
+diebus quibus rex primum adiverat Italiam <note>( <hi>An. 962,
+Febr.</hi> 2)</note>, ipsa ejus genitrix spe timoreque correpta,
+assiduis Deum pro filio interpellabat precibus, quo
+interim pro nati victoria singulari sacrificio fortissimum
+placaret bellatorem.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>14.</head>
+          <p>
+ Haec animo sententia tractanti sedit in imo.
+Construxit etiam in Northusen coenobium, congregans
+sororum catervam pro sua suorumque salute
+<pb ed="PL" n="1323B"/>
+animarum et corporum, sui quoque nepotis Ottonis
+junioris consensu. Quod a fundamento construens,
+illius maximam semper materne gerebat curam
+inpendendo omne quicquid erat necessarium, dum
+in vita viveret praesenti. Cumque inperator devicto
+Latio in patriam reversus esset, Coloniam urbem
+petens, ubi frater ejus Bruno archiepiscopus
+praesidebat, matrem illuc cum rege filio pariter et
+pulchra virgine obviam sibi vocari praecepit.
+Venit et regina Gerburg, soror ejus, et tota
+regalis utriusque sexus progenies, amore se
+invicem videndi congregata, divina, ut confidimus,
+ita disponente clementia; nam post haec
+simul se non videbant, nec ulterius temporaliter
+videbantur. Sed et illa inclita mater Machtildis
+<pb ed="PL" n="1323C"/>
+regina, tantorum felix procerum partu,
+primum a caesare, deinde ab omnibus posteris honorifice
+suscepta, suos complexa laetatur vidisse
+nepotes, et maxime filium incolumem tali augustum
+venisse in gloria exultat Deo gratias agendo. Cui
+cuncta quae de monasterio interea fecerat ordine
+exposuit, vel quali angeretur timore, opus inceptum
+non posse perficere, orbatam sui post mortem relinquendo
+catervam, seque jam aetate maturam intulit,
+et aliorum curam ideo non gessisse, quia prius
+incepta nondum perfecta erant. Cui rex caritate
+Dei et proximi succensus, congratulando ejus meritis
+scire se dixit extitisse victorem, et ne tantos sibi
+fingeret metus, animum maternum dictis leniendo,
+<pb ed="PL" n="1323D"/>
+se superstite suisque posteris jurando promisit
+eidem coenobio nunquam deesse omnis subsidii solamen.
+Talibus dominam permulcens sermonibus,
+transeuntes in Saxonum regionem ad eandem Northusen
+devenerunt civitatem, et ad praefatum monasterium
+quicquid mater vel filius rex dederant
+addens, et ipse possessiones casta manu propria
+subsignata firmiter in perpetuum tradidit. Inde alias
+populum regendo peragrans urbes, aliquod tempus
+<pb ed="PL" n="1324A"/>
+in his morabatur regionibus <note>( <hi>An.</hi> 966)</note>. Romam denuo
+ petiit, filio simul assumto.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>15.</head>
+          <p>
+ Adpropinquabat autem hora, cum Dominus
+electae suae famulae Machtildi temporalium laborum
+mercedem reddere destinaverat. Aegrotans igitur
+per anni circulum, casas et castella peragrabat,
+infirmitatem prout potuit occultans. Northusen adiit,
+et Ricburga fideli sua coram praesentata, quam praefato
+coenobio abbatissam praeesse fecerat, speratae
+causa fidei pauperculam bene procurandi catervam,
+ait ad illam: <hi>Sentio me morbo crescente jam recessuram,
+et vellem hoc loco sepeliri, ut filii mei erga vos
+major esset procuratio; sed scio hoc nullo modo
+consentiri, nam dominus noster Quidilingaburg requiescit
+Henricus. Quo ergo spes vestra tendenda est,
+<pb ed="PL" n="1324B"/>
+quo animus dirigendus? ad Deum namque.</hi> Plurima
+vero dans eis salutifera monita, deinde Quidilingaburg
+pervenit, ibi tandem nimia clade correpta,
+infirmata est usque ad obitum. Videns autem extremum
+inminere sibi diem, divini memor verbi, ubi
+dicitur: <hi>Vende omnia quae habes et da pauperibus,
+et veni, sequere me <note>(Matth. IX, 21)</note>
+          </hi>, omnem continuo
+divitiarum habundantiam quae restabat, episcopis,
+presbiteris atque indigentibus erogari et inter monasteria
+dividi praecepit, una tantum sibi relicta
+qua tegebatur veste, aliis duobus palliis, uno coccineo
+et alio lineo, quae ad sepulturam sibi servari
+jussit. Cumque frequentes confluerent populi divites
+et pauperes, nec quisquam indonatus abiret, adfuit
+et Willehelmus Mogontinus archiepiscopus, filius
+<pb ed="PL" n="1324C"/>
+Ottonis imperatoris. Ostium domus turbata mente
+ingrediens, ubi infirma jacebat domina, lacrimisque
+perfusus deflevit ituram; et si rationem ullam dolor
+admitteret, gaudere potius deberet, nam illa justorum
+gregi, ut speramus, in pace conjuncta quiescit.
+Quem ut vidit dolentem, ingemuit: <hi>Tibi,</hi> inquiens, <hi>commendo animam meam, commendo et destitutam
+Northusensem catervam, non solum a te procurandi,
+verum etiam inperatorem pro eis admonendi causa</hi>,
+<hi>quia neque adhuc opere profecto maximam inde prae
+ceteris curam gero coenobiis.</hi> 
+ Qui omnia quae petierat
+inpleturum se promisit. Praeter haec multa filio Ottoni
+mandata dedit portanda, sed in vanum quia ille
+regem ultra non vidit, nam modicum post vivens,
+<pb ed="PL" n="1324D"/>
+mortem subiit <note>( <hi>An. 968 Mart.</hi> 2)</note>. Cujus exitum digna
+illa Christi famula vaticinando, quasi bene conscia,
+cum abiret, praedixit dicens: <hi>Est ne nobis aliquid quod
+Wilhelmo dari possit episcopo?</hi> Cui cum responderetur
+nichil esse, ait illa: <hi>Ubi sunt pallia, quae nostrae
+sepulturae jussimus observanda? Dentur haec, nam
+ille ad suum iter magis his opus habet. In nobis autem
+inplebitur, quod ore vulgi dicitur:  « Parentes
+nuptialem vestem inveniunt et lugubrem. » </hi> Circumstantes
+<pb ed="PL" n="1325A"/>
+autem nescierunt ad quid hoc dixerat, putabant
+enim eum Mogonciam iturum. Sed nichil horum
+inperfectum praeteriit, quae sancta prophetaverat
+femina, neque de transitu episcopi, neque de vestium
+oblatione. Nam cum defuncta feretro inponeretur,
+venerunt nuncii filiae ejus reginae Gerburgis pallium
+ferentes auro intextum, quod suum dominique sui
+regis Henrici sepulcrum aptum erat ad cooperiendum.
+Quodam igitur die sabbati, quem semper bonis
+amaverat operibus, extremis supervenientibus, neptulam
+suam, inperatoris filiam, coenobii abbatissam
+ad se vocans, salutiferis insistendo monitis, piam et
+humilem, prudentem et cautam sibi commisso gregi
+studiose providere docuit; monasterium raro egredi,
+sacris mentem indulgere scripturis, et quae legeret
+<pb ed="PL" n="1325B"/>
+alias docere, quicquid vero alias monendo instimularet,
+ipsa prius omnibus relinquens exemplum
+bonis inpleret operibus. Quin etiam computarium,
+in quo erant nomina procerum scripta defunctorum,
+in manum ipsius dans, animam illi commendavit
+Heinrici nec non et suam, sed et omnium quorum
+ipsa memoriam recolebat fidelium. Novissime quoque
+Ricburg abbatissa Northusensis moesta processit,
+reginae pedes flens amplectendo: <hi>Cui nos,</hi> ait, <hi>spes
+nostri omnium et solamen, desolatas relinquis?</hi> At
+illa, oculis elevatis et manibus expansis: <hi>Summo,</hi> 
+inquit, <hi>vos commendo pastori. Credo enim filium
+meum prioris haud inmemorem promissionis, dicentis,
+se superstite suisque posteris eidem nunquam solamen
+deesse coenobio; sin autem, vos ab hominibus relictae,
+<pb ed="PL" n="1325C"/>
+quia Deus in se sperantes non deserit, primum quaerite
+regnum Dei, et omnia adjicientur vobis <note>(Luc. XII,
+31)</note>
+          </hi>. Deinde ad circumstantes conversa dixit: <hi>Bene
+agite, ciliciumque mihi subponite, me sursum versa, ut
+spiritus redeat ad Deum, caro vero redigatur in pulverem.</hi> 
+His itaque omnibus juxta divinum ordinem
+dispositis, plena dierum et perfecta aetate, exemplum
+boni operis posteris relinquens, soboles suas atque
+ex eis videns nepotes usque in quartam generationem,
+Mactildis regina Deo et angelis spiritum
+<pb ed="PL" n="1325D"/>
+reddidit, migravitque ad Dominum 2 Idus Marcii in
+Quidilingaburg civitate <note>( <hi>An. 968, Mart.</hi> 14)</note>, ibique
+in basilica sancti Servacii episcopi et confessoris honorifice
+<pb ed="PL" n="1326A"/>
+tradita sepulturae, juxta sepulcrum domini
+sui Heinrici requiescit.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>16.</head>
+          <p>
+ Post cujus excessum legati scripta ferentes
+in Italiam ingressi sunt, ubi filius ejus Otto inperator
+rem publicam gubernabat Latio, vir omni pietate
+merito praedicandus, si ei vel diadema non legitime
+sed tumultuante milite inpositum repudiare, vel
+armis abstinere licuisset. Sed magnum inperium nec
+sine armis potuit teneri. Non tamen illum opes
+regni, nec inperii dignitas, non diadema, non purpura,
+Christi a famulatu divellere poterant. Huic
+palacium insidenti legati, ut diximus, introgressi,
+quo rex alto sedebat solio, et coram data copia
+fandi, epistolas aperiendo matrem ipsius obisse nunciarunt.
+Qua ille voce percepta totus excussus, facie
+<pb ed="PL" n="1326B"/>
+pallidus, lacrimis obortis uberrime flevit, materno
+illum excitante amore. Deinde omnia se inpleturum
+quae genitrix petierat affirmabat. Perfecit vero statim
+et aliqua Northusensi coenobio tradita parte matrimonii
+materni in occidentali regione. Misit et illuc
+privilegium a Romano papa datum, ut ipsa domina
+prius postulaverat. Sed aliquod in Ausonia tempus
+morabatur, donec filio suo Ottoni juniori de partibus
+Graeciae, augusti de palatio, regalis fuisset data conjux
+praeclara dicta nomine Theophanu cum innumeris
+thesaurorum divitiis <note>( <hi>An. 972, Apr.</hi> 14)</note>.
+Et cum fecisset ambos imperiali decorari nomine,
+tunc demum conjuge simul comitante filioque pariter
+cum uxore, patriam Saxonum revisit. Paschali
+vero tempore ad urbem Quidilingaburg venit ( <hi>An.
+<pb ed="PL" n="1326C"/>
+973, Mart.</hi> 23), ubi patris fuerat ac matris sepulcrum,
+ibique honorifice susceptus, omni populo ei obviam
+congregato, sacratissimos illic permanebat
+dies. Inde jam egressus Mimilevum aegrotus pervenit
+ <note>( <hi>Mai.</hi> 6)</note>, ibique die quadam oratorium inductus
+et vespertinas laudes audiens, ut semper ecclesias
+Deique servitium diligebat, angelis suscipientibus
+emisit spiritum <note>( <hi>Mai.</hi> 7)</note>. Igitur post ejus exitum
+Otto junior, filius ejus excellentissimus, regnum
+Latinorum possedit et Saxonum, quem paternae
+<pb ed="PL" n="1326D"/>
+avitaeque non imparem credimus virtutis praestante
+domino nostro Jesu Christo, qui vivit et regnat in
+omnia secula. Amen.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

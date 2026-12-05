@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Prolegomena</title>
+      <author><persName>Schoenemannus, Fredericus G.</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Schoenemannus, Fredericus G.</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1848">1848</date>
+        <biblScope unit="volume">18</biblScope>
+        <biblScope unit="column" from="65C" to="66C"/>
+        <idno type="mlat-text">7029</idno>
+        <idno type="mlat-source">ScFrG.Proleg21</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/967/474/7029"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Prolegomena</head>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="65C"/> <hi>Hilarii Diaconi vita.</hi> --Patriam habuit Sardiniam.
+Diaconus erat Ecclesiae Romanae, quo nomine a Lucifero
+episcopo Calaritano post concilium Arelatense
+ad Constantium missus, cum in concilio Mediolani
+habito strenue Athanasii causam defensisset,
+virgis caesus et una cum Lucifero et Pancratio in exsilium
+missus est. Postea Lucifero se adjunxit, sed eo
+temeraria opinione processit, ut Arianos et qui cum
+his communicassent, omnesque omnino aliqua haeresi
+pollutos iterum baptizandos esse statueret, antequam
+in societatem Ecclesiae catholicae reciperentur.
+Hinc lepide, sed parum scite ad Hieronymo
+mundi Deucalion dictus est. Bene vero actum tunc
+<pb ed="PL" n="66C"/>
+cum Ecclesia fuit, quod Diaconus tantum esset Hilarius,
+cui, quoniam nulla erat clericos ordinandi
+copia, nemo fere adhaesit, adeoque haec ejus doctrina
+quae alioquin ingens schisma excitatura fuisset,
+cum ipso auctore an . . . . . interiit.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ <hi>Scripta ejus.</hi> --Scripta quae Hilario tribui solent,
+sunt fidei admodum incertae et dubiae, videlicet <hi>Commentarius in Epistolas Pauli</hi> 
+ cum Ambrosio
+edi solitus, et <hi>Quaestiones Vet. et Nov. Test.</hi> inter Augustini
+opera reperiundae, de quibus fusius, sed ita
+ut Hilario utrumque abjudicaret, disputavit Oudinus
+tom. I de SS. Eccl. p. 480-491.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

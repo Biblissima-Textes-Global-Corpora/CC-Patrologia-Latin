@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De urbe Treverensium</title>
+      <author><persName>Auctor incertus (Beda?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Beda?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">94</biblScope>
+        <biblScope unit="column" from="656B" to="656B"/>
+        <idno type="mlat-text">8499</idno>
+        <idno type="mlat-source">AuInBe.DeUrTr</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1395/3482/8499"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>De urbe Treverensium</head>
+
+<l>Nini Semiramis quae tanto conjuge felix,</l>
+<l>
+<pb ed="PL" n="656B"/>Plurima possedit, sed plura prioribus addit.</l> 
+<l>Non contenta suis, nec totis finibus orbis,</l>
+<l>Expulit a patrio privignum Trebeta regno.</l> 
+<l>Profugus insignem nostram qui condidit urbem,</l>
+<l>Treveris huic nomen dans, ob factoris amorem.</l> 
+<l>Quae caput Europae cognoscitur antiquitate,</l>
+<l>Filius hujus hero, patris haec epigrammata pono.</l> 
+<l>Cujus ad inferias hic cum Jove Mars tenet aras,</l>
+<l>Sidere concordi pax est non dissocianti.</l> 
+
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De creatione primi hominis</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1841">1841</date>
+        <biblScope unit="volume">40</biblScope>
+        <biblScope unit="column" from="1214" to="1214"/>
+        <idno type="mlat-text">7366</idno>
+        <idno type="mlat-source">AucInc.DeCrPrH</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/808/7366"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>ADMONITIO.</head>
+<p>Apud Ambrosium inscribitur, <hi>De dignitate primi hominis.</hi> Apud Alcuinum autem, <hi>Dicta beati Albini Levitae
+super illud Geneseos:  « Faciamus hominem ad imaginem et similitudinem nostram.</hi> »  Paulinus, Aquileiensis supra
+lib. de Salutaribus Documentis, capp. 2 et 3, nonnulla mutuatus est ex hoc ipso tractatu; qui praeterea
+in libro de Spiritu et Anima, cap. 35, totus insertus est. Hic itaque prima et postrema verba dedisse
+sufficiat.</p>
+<p>Tanta dignitas humanae conditionis esse dignoscitur,
+ut non solum jubentis sermone, ut alia sex dierum
+opera, sed consilio sanctae Trinitatis et opera
+majestatis divinae creatus sit homo . . . . . Quapropter
+quisque diligentius attendat primae suae conditionis
+excellentiam, et venerandam sanctae Trinitatis
+in se ipso imaginem agnoscat, honoremque similitudinis
+<pb ed="PL" n="1214"/>
+divinae, ad quam creatus est, nobilitate morum,
+exercitio virtutum, dignitate meritorum habere
+contendat: ut quando apparuerit qualis sit, tunc similis
+illi appareat, qui se mirabiliter ad suam similitudinem
+in primo Adam condidit, mirabilius in secundo
+reformavit.
+
+</p>
+        </div>
+      </div></body></text></TEI>

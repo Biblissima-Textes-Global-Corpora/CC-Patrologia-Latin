@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Decreta</title>
+      <author><persName>Hilarus papa</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hilarus papa</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1847">1847</date>
+        <biblScope unit="volume">58</biblScope>
+        <biblScope unit="column" from="31B" to="32C"/>
+        <idno type="mlat-text">7671</idno>
+        <idno type="mlat-source">HilPap.Decret4</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1110/2681/7671"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>DECRETUM HILARI PAPAE JUXTA GRATIANUM, QUOD IN PRIORIBUS NON PONITUR.</head>
+
+<pb ed="PL" n="31B"/>
+<p> <hi>Corpus Christi in similis portionibus singuli totum
+accipiunt.</hi> </p>
+<p>Ubi pars est corporis, est et totum. Eadem ratio
+<pb ed="PL" n="31C"/>
+est in corpore Domini, quae in manna, quod in ejus
+figura praecessit. De quo dicitur: <hi>Qui plus collegerat,
+non habuit amplius, neque qui minus paraverat, habuit minus</hi> 
+<pb ed="PL" n="32B"/> <note>(Exod. XVI)</note>.
+Non enim est quantitas visibilis in hoc
+aestimanda mysterio, sed virtus sacramenti spiritualis.
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>ALIUD DECRETUM EJUSDEM, EX CODICE LIBRORUM SEXDECIM, CAP. 19 DE CONTENTIOSIS.</head>
+<p> <hi>Si quis videtur contentiosus esse,</hi> dicente Apostolo,
+<pb ed="PL" n="32C"/> <hi>nos talem consuetudinem non habemus, sed neque Ecclesia
+Dei 
+ <note>(I Cor. II)</note>
+          </hi>: si quis facit, notetur, usquequo
+se corrigat.
+</p>
+</div>
+</div></body></text></TEI>

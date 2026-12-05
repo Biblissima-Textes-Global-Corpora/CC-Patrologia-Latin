@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta pro ecclesia Leodiensi</title>
+      <author><persName>Vaso Leodiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Vaso Leodiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">142</biblScope>
+        <biblScope unit="column" from="763D" to="766A"/>
+        <idno type="mlat-text">9973</idno>
+        <idno type="mlat-source">VasLeo.ChPrEcL</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1853/4941/9973"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta pro ecclesia Leodiensi</head>
+<p>
+          <pb ed="PL" n="763D"/>In nomine sanctae et individuae Trinitatis. Notum
+sit omnibus, quod comes Lambertus de Lovanio,
+pro culpis suis excommunicatus, dedit mihi Wazoni
+indigno praesuli pro absolutione sua quinque mansos
+fiscales apud Villers in Hasbania, quatuor serviles,
+et quintum indominicatum, liber scilicet
+homo liberum malis consuetudinibus allodium, aquis,
+silvis, pratis, pascuis decoratum et consitum. Dedit
+etiam mihi in eodem loco comitatum cum procinctu
+totius villae et appendiciorum ejus, in agris
+et variscapiis, in propriis et alienis allodiis. Dedit
+<pb ed="PL" n="764D"/>
+etiam ejusdem villae matrem ecclesiam, cum optima
+corte et certis decimae suae dominiis. Ego vero
+praedecessorum meorum Baldrici scilicet, Wolbodonis
+et Raynardi, qui pauperem ecclesiam S. Bartholomaei
+suis auxerunt acquisitionibus, secutus
+vestigia, tradidi ibidem allodium cum ecclesia et
+ipso comitatu, per manus Gozelonis comitis, qui
+erat advocatus altaris, quem etiam ibi pro animae
+suae redemptione advocatum constitui, interdicens
+sub anathemate ut in procinctualibus tantummodo
+placitis tertio recepto denario, nullatenus ultra locum
+<pb ed="PL" n="765A"/>
+ipsum vel ecclesiam hospitiis vel exactionibus
+praesumeret gravare. Dedi etiam ibi quidquid habebam
+apud Herlans et Tavers, apud Haimetines, et
+ecclesiam de Marcha, et quidquid tenebam apud
+Francons-curtem et apud Formale et Roteleirs, ad
+supplendam praebendam X clericorum, quos adjunxi
+ad numerum XX canonicorum, quos ibi inveni. Hujus
+rei testes sunt Lanzo praepositus de S. Lamberto,
+Rotbertus archidiaconus, Goisbertus, Joannes praebendarii,
+Rotgerus, Asculphus, Theodericus, Bavo,
+Onulfus. De clericis S. Bartholomaei, Erpo praepositus,
+<pb ed="PL" n="766A"/>
+Ailulfus decanus, Bernardus, Gozechinus,
+cum aliis pluribus. De liberis hominibus comes
+Gozelo qui et advocatus, comes A. de Namurco,
+comites de Los Emmo et Otto. De familia ecclesiae
+Mainerus, Warnaeus, Fastradus, Adelinus, Lambertus,
+Wolbertus, Godefridus.</p>
+<p>Actum est hoc anno incarnationis Dominicae 1046,
+indict. XIV, regnante Henrico imperatore, Gozelone
+duce, me Wazone pontifice, advocato loci Gozelino,
+Erpone praeposito, Ailulfo decano.
+
+</p>
+      </div>
+</div></body></text></TEI>

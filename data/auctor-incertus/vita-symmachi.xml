@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita Symmachi</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1848">1848</date>
+        <biblScope unit="volume">18</biblScope>
+        <biblScope unit="column" from="141B" to="142D"/>
+        <idno type="mlat-text">7023</idno>
+        <idno type="mlat-source">AucInc.VitSym</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/468/7023"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Vita Symmachi</head>
+<p>
+          <pb ed="PL" n="141B"/>Q. Aurelius Symmachus, vir consularis, iisdem
+fere temporibus vixit, quibus divi doctores Hieronymus
+et Ambrosius, Ausonius, Prudentius et Claudianus
+poetae. Ejus consulatum collegamque Ticianum
+refert Prosper de Temporibus in annum Domini 394,
+<pb ed="PL" n="141C"/>
+qui fuit annus imperatoris Valentiniani Junioris extremus:
+ad quem sane habetur epistola Symmachi
+proprio titulo inscripta, cum alioqui desideretur id
+genus parergi. Nec ignorantur ejus ad Ausonium epistolae:
+quem nemo nescit iisdem temporibus vixisse
+primi nominis virum. Et hic est Symmachus, qui
+causam gentilium deorum oratione luculentissima
+defendit apud divos Theodosium imperatorem et
+Arcadium, Honoriumque Caesares. Contra quem plerique
+alii, nervosius tamen scripsere sanctus Ambrosius
+et Aurelius Prudentius libris duobus: hic
+versu hexametro, prosa alius. Est videre ex illa ipsa
+oratione, quanta ille, quamque exquisita fuerit dicendi
+facultate: tanta nempe, ut homo exquisitissimi
+judicii Angelus Politianus eum, nec immerito,
+<pb ed="PL" n="141D"/>
+in veterum oratorum Albo retulerit. Licet quoque ex
+hoc epistolarum familiarium libello nonnihil cognoscere:
+qui cum vulgo in auctorem Boetii socerum
+transferretur, essentque hujus erroris assertores
+<pb ed="PL" n="142B"/>
+nonnulli qui se omnium historiarum conscios professi,
+ignavissimo vaframento non in aulas modo,
+sed in ipsos etiam animos principales (heu tempora!)
+surrepserunt; non ferendam existimavi procacem illorum
+ignorantiam: sed liberali judicio prolem parenti
+<pb ed="PL" n="142C"/>
+suam restituens, ostendi quam vana sit eorum
+commentatio, qui historiam arbitratu suo comminiscuntur:
+et (quod ne Deus quidem possit) in praeteritum
+disponunt, vel refragante temporum fide; ut in
+hoc quoque loco videre licet. Neque enim Symmachus
+ille Boetii socer (qui anno Domini 521, a Theodorico
+occisus est) ullam Valentiniano epistolam, nisi vel
+in cunis scripsisse potuit: vel (si <hi>Palingenesiam</hi> concedimus)
+ex campo Elysio priusquam denuo nasceretur.
+Sed quo mihi circulatores istos? cujus hoc institutum
+impraesentiarum fuerat, epistolas Symmachi
+commendare antiquitatis et litteraturae cultioris
+amatoribus: quas etsi non tam emendatas legerint,
+quam ille scripsit elegantes, scio tamen his gratias
+habebunt, qui eas ita prodire maluerint quam prorsus
+<pb ed="PL" n="142D"/>
+interire. Neque enim tantum depravatoribus cessit
+ut non bona pars integra restiterit, quae nasutis
+etiam lectoribus factura sit stomachum.
+</p>
+</div>
+</div></body></text></TEI>

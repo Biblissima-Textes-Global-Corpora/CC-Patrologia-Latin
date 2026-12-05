@@ -1,0 +1,979 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita S. Wolbodonis</title>
+      <author><persName>Reinerus S. Laurentii Leodiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Reinerus S. Laurentii Leodiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">204</biblScope>
+        <biblScope unit="column" from="199" to="212B"/>
+        <idno type="mlat-text">11683</idno>
+        <idno type="mlat-source">ReSLaLe.ViSWo2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2391/6634/11683"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>OBSERVATIONES PRAEVIAE.</head>
+<div type="textpart" n="1">
+          <head>1.</head>
+          <p>
+ <hi>Multi quidem auctores beati Wolbodonis episcopi Leodiensis gesta scriptis mandarunt, at nullus mihi
+videtur antiquior Reinero, monasterii Sancti Laurentii Leodiensis monacho, ubi sanctus ille vir sepultus est.
+Hic autem Reinerus, quem Valerius Andreas in bibliotheca Belgica, Chapeavillus et Vossius in historicis Latinis
+existimant circa annum 1130 floruisse, ex variis scriptoribus qui de beato Wolbodone scripserant opusculum
+suum compegit, ipsomet attestante, ut pio fratrum suorum desiderio faceret satis. Verum quinam sint illi
+auctores, qui ante scriptum de ea re scripserant, non indicat, nec alias reperire licuit. Profert quidem Henschenius
+beati Wolbodonis elogium ex antiquo Martyrologio monasterii Sancti Laurentii desumptum, quod
+ipsi antiquius Reinero visum est. At, cum nihil aliud sit quam compendium eorum quae a Reinero fusius
+enarrantur, sive Reinero prius aut posterius fuerit, parum interest. Caeterum praeter hunc auctorem Anselmus
+canonicus Leodiensis et Aegidius Aureae-Vallis ordinis Cisterciensis monachus, plura de beato Wolbodone
+scripserunt saeculo decimo tertio, quae Chapeavillus tomo primo</hi> De gestis pontificum <hi>Leodiensium
+cum variis adnotationibus vulgavit. At satis visum est caeteris omissis Reineri opus proferre; ex quo nempe
+illi posteriores hauserunt ea quae ab ipsis enarrantur.</hi> </p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ <hi>Negat plane Henschenius Wolbodonem ordini Benedictino ascribendum esse, eo praecipue nixus argumento,
+quod in Vita a Reinero edita, Wolbodo a puero canonicus Ecclesiae Ultrajectinae dicatur fuisse, ac
+demum post varias dignitates in ea Ecclesia administratas, Leodiensi Ecclesiae praefectus. Stabulenses tamen
+monachi eum sibi vindicare conantur; et quidem eum monachum fuisse scriptores antiqui simul et recentiores,
+tam Benedictini, quam exteri unanimi consensu fatentur, quod disertis verbis affirmat Aegidius
+Aureae-Vallis Cisterciensis monachus, qui ineunte saeculo decimo tertio floruit.</hi> Post decessum, <hi>inquit,</hi> Baldrici
+episcopi, quadragesimus octavus Leodiensis episcopus, monachus religiosus, magnae virtutis
+vir, et imperatoris Henrici capellanus, beatus scilicet Wolbodo successit. <hi>Eamdem sententiam receptam
+fuisse in monasterio Sancti Laurentii Leodiensis patet ex barbaris versibus, qui sub Henrico
+XXVI, ejusdem loci abbate, editi sunt, quorum aliquot huc referre visum est ex Molano et Chapeavillo:</hi> 
+</p>
+          <l>Stirpe decens, virtute nitens, Wolbodo notatur,</l>
+<l>Praepositus pridem Trajecti, rector et idem,</l>
+<l>Ob caelibem statum, post haec recepit monachatum.</l>
+          <p> 
+ <hi>Non referunt illi auctores, quo in loco pius antistes monasticam vestem susceperit, sed alium quaerendum
+non esse existimaverim praeter ipsam Ecclesiam Trajectensem, in qua Wolbodo, teste ipso Reinero, institutus
+fuit. Ibi enim Regulae Benedictinae observationem, quam in ea sanctus Willibrordus constituerat, viguisse
+etiam tunc plus quam verisimile est. Nec obstare debet quod Wolbodonem Reinerus</hi> 
+ canonicum <hi>appellaverit:
+eo enim nomine monachos fuisse donatos, qui in ecclesiis cathedralibus instituti erant, multis exemplis
+ostendi posset. Quin et primus auctor Wolbodonis elogii, quem huic sancto synchronum fuisse suspicatur,
+ut mox dicebamus, ipse Henschenius, canonici nomen, quod fortassis Reinerus, praeterita cum sibi praesentibus
+temporibus metiens adhibuit, non habet; sed asserit Wolbodonem</hi> sub religiosis Patribus in ecclesiasticis
+claustralis vitae adolevisse disciplinis. <hi>Idem paulo inferius scribit virum sanctum,</hi> invitum a claustri quiete
+abductum <hi>ab imperatore fuisse,</hi> quem secum in capella aliquandiu commorari voluit. <hi>Quae omnia probare
+videntur Wolbodonem monasticis institutis fuisse addictum.</hi> </p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ <hi>Wolbodonem anno Christi 1021 e vivis excessisse consentiunt fere omnes auctores, qua de re nulla
+videtur esse difficultas. Pari consensu ad diem 21 Aprilis ejus obitum consignarunt: at contendit Henschenius,
+veteres auctores Wolbodonis depositionem in ecclesia Sancti Laurentii, non vero ejus obitum, quem pridie
+contigisse putat, ad 21 Aprilis retulisse, quod non satis attendentes qui postea secuti sunt scriptores Martyrologiorum,
+ejusdem sancti viri obitum diei 21 illigarunt. Et quidem si anno 1021 Wolbodo excesserit e vita,
+cum feria quinta, prout sibi a sancto Laurentio promissum fuerat, mors ejus contigerit, dicendus est
+obiisse die 20; nam haec dies anno 1021 incidebat in feriam quintam Dominicae secundae post Pascha. Verum,
+si beati antistitis obitus ad annum 1021, ut quibusdam placet, revocetur, tunc feria quinta post Pascha,
+dies scilicet vigesima prima Aprilis, extrema ejus dies fuisse dicenda est, quod Reineri narrationi satis
+congruere videtur. Verum, cum ipsemet Reinerus, Chronicon Leodiense antiquum, ejusdem urbis episcoporum
+catalogi, caeterique omnes antiquiores scriptores constanter Wolbodonis obitum anno 1021 contigisse asserant,
+Henschenii sententiam praeferre visum est.</hi> </p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ <hi>Wolbodonis memoriam in Martyrologiis amplius triginta notatam vidisse se testatur Joannes Molanus
+in Natalibus sanctorum Belgii, ubi ejus breve elogium refert, cum versibus a nobis supra laudatis. Ejusdem
+meminit in fastis Belgicis. Unde mirum non est si qui postea Martyrologia conscripsere, Arnoldus Wion,
+Hugo Menardus, Dorganius, Bucelinus, Ferrarius in catalogo generali sanctorum, aliique, Wolbodonis nomen
+suis fastis ascripserint. De eo fuse agit Meyerus in Annalibus Flandriae ad annum 1020. Placentius, Bartholomaeus
+Fisenus in Floribus Ecclesiae Leodiensis, similesque auctores, quos recensere supervacaneum foret.
+At omittere non licet egregium testimonium, quod Baldricus Noviomensis episcopus, vir gravis ac Wolbodoni
+<pb ed="PL" n="199"/>
+aequalis, in libro tertio Chronici Cameracensis cap. 14 de eo profert, paucis his verbis:</hi> Iste siquidem omni
+religione praeditus, normam justitiae suis exhibuit, morumque ac vitae innocentis exempla reliquit. <hi>Monasterium Sancti Laurentii apud Leodium, in quo beatus Wolbodo sepultus fuit, Eraclio ejusdem urbis
+antistiti originem suam debet, ipsum vero inchoatum Notgero successori suo reliquit Eraclius, quod tandem
+a Balderico et Wolbodone continuatum perfecit Reginardus Durandi successor, qui anno 1036, teste Miraeo
+in Originibus Benedictinis, e vivis excessit. Perseverat hodieque celebre sub Regula Benedictina, sicut et aliud
+sancti Jacobi ejusdem urbis.</hi> </p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ <hi>Beati viri corpus in proprio tumulo, qui ex marmore fabricatus erat, ad annum 1656 remansit, quo die
+29 Octobris a Josepho Sanfelicio Consentino archiepiscopo, tunc temporis ad tractum Rheni Alexandri VII
+nuntio inde levatum est; ac demum in mausoleo magnificentissimo, quod Guillelmus Natalis Sancti Laurentii
+abbas construi curavit, depositum, ubi hodieque religiose asservatur.</hi> 
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="2">
+        <head>PROLOGUS.</head>
+
+<pb ed="PL" n="199-2"/>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="199A"/>Mala, inquit Salomon, aurea in lectis argenteis,
+qui loquitur verbum in tempore suo. Nam
+spectantium sicut quodammodo pascit oculos, si
+argentea cujuslibet lecti fabrefactura malis adornetur
+aureis, ut, quas parit natura species, ars
+docte assimilet, metallumque arborea videatur
+germina quasi parturire; sic, imo verius, studentium
+alit animos, vel de auro intelligentiae spiritualis,
+vel de argento experientiae moralis, apte formata,
+et opportune prolata eruditio. De qua licet vix
+quidpiam assecutus sim, tamen benevola quorumdam
+fratrum aestimatio per aliquantum temporis
+me urgebat, quatenus de domino Wolbodone
+episcopo, qui penes nos quiescit, aliqua memorarem;
+scilicet, ut ea quae apud diversos sparsim
+<pb ed="PL" n="199B"/>
+scriptores de illo habentur, mutuata tantum ab
+eisdem materia, proprio dictatu congererem, et
+unum pluribus formarem scriptum. Sed minus idonee
+capit effectum: quod supra vires fuerit attentatum;
+quin potius juxta poetam, metiri se quemque
+<pb ed="PL" n="200A"/>
+suo modulo ac pede verum est. Proinde et ego
+illud sedulo mihi proponebam evangelicum: <hi>Quis ex
+vobis volens turrim aedificare, nonne prius sedens computat
+sumptus, qui necessarii sunt, si habeat ad perficiendum? <note>(Luc. XIV, 28)</note>
+            </hi> 
+ atque metiens meipsum, penitus
+refugiebam incipere, quod commode non possem
+consummare. Attamen, non refriguit fervens petentium
+piaque exactio. Igitur, recepi tandem, quod spiritus
+pietatis, fraterno quidem ore, sed suo instinctu
+injungebat, ne culpa offenderem indevoti, nisi parerem
+aliquatenus devotioni. Et, quia defixeram apud
+reverendum confessorem propriae sponsionis manum,
+praesentis opusculi exsolvi verbum: quod utinam
+sim locutus in tempore suo, id est quod fructuosum
+sit vel legentibus, vel audientibus: quod
+<pb ed="PL" n="200B"/>
+si cui tamen displicuerit, attendat quam magnopere
+exactus sum, patientiusque feret imperitiam,
+qui non verba cogitabit, sed materiam. Nec enim
+usquequaque curat de verborum apparatibus, qui
+proficere quaerit de sanctorum virtutibus.</p>
+        </div>
+</div>
+
+<div type="textpart" n="3">
+        <head>INCIPIT VITA.</head>
+
+<pb ed="PL" n="199-3"/>
+<div type="textpart" n="1">
+          <head>2. </head>
+<p>
+            <pb ed="PL" n="199Bsq"/>Clarae nobilitatis Wolbodo genus ex Flandria
+duxit, sed claritatem generis clariore illustravit
+vita, eruditione, et pontificali praerogativa. Hic
+a pueritia primitivo flore, quasi lilium candens,
+bonae indolis spirare coepit odorem, dum traditus
+<pb ed="PL" n="199C"/>
+scholis, etiam ultro ad omne bonum aspiraret documentum;
+docibilisque sensu ac ingenio mansuetus,
+ex suis jam tunc studiis faceret intelligi, quod
+munda et recta essent opera ejus. Igitur ut aetate,
+ita litterariis proficiebat incrementis, poeticumque
+exercebat illud non segnis:
+<l rend="indent"> <hi>Nunc adhibe puro</hi> </l>
+<l> <hi>Pectore verba, puer: nunc te melioribus offer.</hi> </l>
+<l> <hi>Quo semel est imbuta recens servabit odorem</hi> </l>
+<l> <hi>Testa diu.</hi> </l> <note>(HORAT., Epist. I, II, 67-70.)</note> 
+Nec vero defuit piorum cura parentum: qui prae
+cunctis opibus suis hunc habentes pretiosum, modestis
+atque illustribus paedagogis commiserunt et
+<pb ed="PL" n="200Bsq"/>
+magistris; quatenus claro institutionum auro tam
+charum sibi adornarent sapphirum, qui et mentis
+et faciei sereno, coelestis quodammodo aemularetur
+firmamenti serenum. Nam boni parentes hanc suis
+debent filiis diligentiam, ut bene instituantur. Philippus
+<pb ed="PL" n="200C"/>
+Macedonum rex, tam litteris quam militaribus
+gestis egregie potens, dum Aristoteli philosopho
+scriberet natum sibi esse Alexandrum:  « Equidem
+diis habeo, inquit, gratiam, non tam proinde
+quia natus est, quam pro eo, quod nasci eum contigit
+temporibus vitae tuae. Spero enim fore, ut educatus
+et eruditus abs te, dignus existat et nobis et rerum
+susceptione regalium. Sed humanae insitum est
+naturae, quod libentius docendi labor assumitur,
+si beneficia labori compensentur. Scribitur autem
+dignum esse operarium mercede sua, nec infrenandum
+os bovi trituranti, bonasque artes stimulo
+praemiorum felicius incitari. Itaque bonis habenda
+<pb ed="PL" n="201A"/>
+est gratitudo magistris, quod non litteris solum;
+sed, quod probabilius est, ad bonos etiam mores
+suos informent scholares. »  Unde et Symmachus
+ vir clarissimus, Romanae urbis praefectus, Theodosio
+scripsit Augusto: Inter praecipua negotiorum
+saepe curatum est, ut erudiendis nobilibus philosophi
+praeceptores ex Attica poscerentur. Itaque nonnullos
+jus et auctoritas publica in usum nostrae urbis
+accepit, domine imperator; nunc vestri saeculi
+bonitas ultro optimatem sapientiae Romanae gymnasiis
+arrogavit. Siquidem Celsus, ortus Arthemio
+patre, quem memoria litterarum Aristoteli supparem
+fuisse consentit, juventuti nostrae magisterium
+bonarum artium pollicetur, nullum quaestum professionis
+affectans; atque ideo dignus in amplissimum
+<pb ed="PL" n="201B"/>
+ordinem coaptari, ut animum vitiis avaritiae
+liberum dignitatis praemio muneremur. Sidereum
+ergo est aeternitati numinis vestri, hunc genere,
+eruditione, voluntate laudabilem, adjudicare nobilibus
+pignore dignitatis, cum praerogativa scilicet
+consulari, ne sumptum ejus magis quam magisterium
+quaesisse videamur non sine avaritiae nota,
+si ab eo munia publica postulemus, qui spondet
+gratuita praecepta.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>3.</head>
+          <p>
+ Igitur Wolbodo, pudoratus adolescens, bene
+institutus, ac semper in anteriora se extendens,
+ibat de virtute in virtutem; et summopere sobrietati
+studens ac pudicitiae, sicut Samuel in tabernaculo
+Domini, sic penes ecclesiam vel claustrum erat
+<pb ed="PL" n="201C"/>
+assiduus, et ne lenociniis feteret saecularibus, foras
+evagari omnimodo refugiebat Christi Nazareus.
+Quippe, ut scriptum est: <hi>Qui tetigerit picem inquinabitur
+ab ea <note>(Eccli. XIII, 1)</note>
+          </hi>; sic non erit alienus a contagio,
+qui curiosa sectans non se subtraxerit a saeculo.
+Dehinc juventute spectabili ut palma florens: nam
+et procero corpore, et membris erat directis, omnes
+in clero praecellebat Ecclesiae Ultrajectensis, in qua
+etiam fuerat canonicus a puero, quae tunc temporis
+religione pariterque divinis et humanis vigebat disciplinis.
+Magister denique scholarum factus, erudiebat
+multos; quoniam instar sancti Job, lucerna Domini
+splendebat super eum, et Domini appropinquans pedibus,
+accipiebat de doctrina illius. Itaque pro gradu,
+pro aetate, pro capacitate singulorum, affabilis et
+<pb ed="PL" n="201D"/>
+benignus, secundum Apostolum erat omnibus omnia
+factus. Ad praeposituram deinde majoris ecclesiae
+promotus, satagebat tanquam fidelis dispensator et
+prudens, qualem in Evangelio commendat Dominus,
+dare in tempore tritici mensuram confratribus suis,
+ut solertior non fuerit quondam filius accrescens
+Joseph horrea dispensare Pharaonis. Nec tamen pro
+<pb ed="PL" n="202A"/>
+cura exteriorum curam negligebat interiorum, sed
+pie severus, discrete districtus, omnem cohibebat
+indisciplinationem; practicae quidem ut Martha, theoricae
+insistens ut Maria. Quoniam ergo canonicus <hi>regularis</hi> 
+ interpretatur, opportune, importune arguebat
+subditos, et obsecrabat tam moribus quam
+habitu esse regulares, illud attendens Salomonis: <hi>Tene, fili, disciplinam, ne dimittas eam; custodi
+illam, quia ipsa est via tua 
+ <note>(Prov. IV, 13)</note>
+          </hi> </p>
+        </div>
+<div type="textpart" n="3">
+          <head>4.</head>
+          <p>
+ Imperator Henricus, qui propter insignia
+virtutum generisque claritudinem agnominatus est
+Gloriosus, Wolbodonem magni habebat, praecipuoque
+censebat loco inter amicos, et interdum detenti secum
+in palatio fruebatur familiaritate, consiliis ac
+religiositate. Qui scilicet orthodoxus princeps, unice
+<pb ed="PL" n="202B"/>
+sancto Laurentio devotus, Babenbergensem ecclesiam,
+ad illius titulum constructam et dedicatam, possessionum
+atque opum munificentissima liberalitate
+donavit, et honore extulit, quatenus sedes ibi pontificalis
+haberetur. Proprii namque corporis haeredem
+non habens, Christum et ejus martyrem rerum de
+vovit suarum nec non patrimonii haeredes habere,
+ut puta qui ante regnum vel imperium, dux fuisset
+praepotens Bajoariorum.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>5.</head>
+          <p>
+ Interea Baldrico, ut genere, sic vita et
+memoria illustri episcopo diem obeunte, qui suae
+dioecesis ecclesias multimodis quaquaversum rebus
+provexit, ad postremum vero in insula hujus urbis
+Sancti Jacobi fratris Domini fundavit coenobium,
+directa est ad imperatorem legatio Ecclesiae Leodiensis,
+<pb ed="PL" n="202C"/>
+alium sibi pastorem substitui per litteras
+virosque industrios expetentis. Erat quippe tunc
+regiae potestatis sive juris, episcopos ad suum electos
+arbitratum, per annulum et baculum pastoralem
+investire, nec non destinare ecclesiis cum sua
+commendatione; sed attente curabant religiosi principes
+in hunc honorem tales assumere, qui regno
+subjectisque possent prodesse, ut profuerunt plerique
+diversis temporibus per diversa loca. Gloriosus
+itaque imperator, qui gloriam Christi quaereret,
+tractabat, quem daret Leodiensibus pastorem: quibus
+et Wolbodonem assignavit, quo digniorem nullum
+attenderet. Hic indignum se profitens, precibus
+et lacrymis contra nitebatur, acquievit tamen postremo,
+<pb ed="PL" n="202D"/>
+ne diligentem se admodum principem contristaret,
+imo ne jacturam obedientiae aut notam
+pertinaciae incurreret. Missus itaque cum auctoritate
+augustali, exceptus est magno assensu et gaudio
+cleri ac populi: nec enim per ambitum sumebat
+sibi honorem, sed vocatus a Domino tanquam Aaron.
+Proinde quia faciebat illum Dominus crescere in
+<pb ed="PL" n="203A"/>
+plebem suam, benedictionem accepit a Domino; atque
+ut sacerdotio illo fungeretur, vestitus secundum
+Aaron vestem sanctam in gloriam et decorem, sacratus
+est in episcopum a sancto Heriberto Coloniorum
+archiepiscopo.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>6.</head>
+          <p>
+ Quia igitur hic pastor intravit per ostium in
+ovile ovium, illi ostiario aperiente, id est Christo,
+ad instar David pascebat Israel Christianum; pascebat,
+inquam, haereditatem Christi in innocentia
+cordis sui, et in intellectibus manuum suarum deducebat
+eam. Et quidem faciebat prius, quae postea
+doceret; ideoque ut monet Timotheum Apostolus,
+attendebat lectioni, exhortationi, doctrinae, exercens
+quam maxime seipsum ad pietatem, quae, sicut idem
+definit Magister gentium, ad omnia utilis est, promissionem
+<pb ed="PL" n="203B"/>
+habens vitae quae nunc est et futurae. Erat
+itaque erga pauperes tam liberalissimae pietatis, ut
+si deesset interdum quod largiretur, tapetia, urceolos,
+pallia, seu alia quaevis episcopii ornamenta
+clam sibi ipsi sublegeret, atque nocturnis maxime
+horis distribueret egentibus, quae scilicet a camerariis
+ac ministerialibus erat redimi necessarium. Quid
+nempe memorem illius in orationibus seu vigiliis
+instantiam, dum plerumque noctes etiam hibernas
+transegerit insomnes, aut sanctorum oratorio circumeundo,
+aut misericordiae operam infirmis et pauperibus
+impendendo, qui secretius, ipsomet dictante,
+per nota eum diverticula viarum observabant? Filius
+quidem lucis ambulabat per noctem, quoniam
+<pb ed="PL" n="203C"/>
+ad verum tendebat diem; videlicet ambulabat in
+tenebris, quoniam nitorem oderat vanae ostentationis,
+juxta Dominicum illud: <hi>Te faciente eleemosynam,
+nesciat sinistra tua, quid faciat dextera
+tua, ut sit eleemosyna tua in absconso; et Pater
+tuus, qui videt in absconso, reddet tibi <note>(Matth. VI, 3)</note>
+          </hi>.
+Attestari denique solebat quidam illi familiarior,
+quod, cum pedes ejus lavaret, frigore et glaciali
+viarum deprehenderit asperitate adustos, sanguinemque
+ab interioribus elicitum in superficie cutis
+occalluisse. Adeo ut Christi luminosum fratrem
+Jacobum imitatus sit, qui orando ad Patrem luminum,
+pro assidua genuflexione callos in modum cameli
+scribitur contraxisse in genibus.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>7.</head>
+          <p>
+ <hi>Ignis,</hi> ait Dominus ad Moysen, <hi>in altari semper
+<pb ed="PL" n="203D"/>
+ardebit, quem nutriet sacerdos subjiciens ligna mane
+per singulos dies, et imposito holocausto desuper, adolebit
+adipes pacificorum <note>(Levit. VI, 12)</note>
+          </hi>. Ignis est iste
+perpetuus, qui nunquam deficiet in altari. Ardens
+sane Wolbodo igne charitatis in Deum et proximum,
+nutriebat illum veluti sacerdos officiosus in altari
+sanctae meditationis; operumque subjiciens ligna
+bonorum, holocaustum desuper eleemosynarum,
+quasi adipes adolebat pacificorum. Nec enim vacabat
+mensalis illius refectio, a ferculis dilatatae largitionis,
+dum lautiora quaeque et delicatiora sibi apposita
+Christo dispertiret, hac vel illac infirmis et indigentibus
+mittendo; se vero pane cibario atque
+escis communibus, quanquam longe citra saturitatem,
+reficiendo. Jure igitur ad illum sancti Job derivatum
+<pb ed="PL" n="204A"/>
+sit praeconiale: <hi>Si negavi, quod volebant,
+pauperibus; si oculos viduae exspectare feci; si comedi
+buccellam meam solus, et non comedit pupillus
+ex ea <note>(Job XXXI, 17)</note>
+          </hi>. Potissimum tamen quos Deum
+timere et mandata ejus observare nosset, commendabat
+verbis, honorabat donis; quamlibet a nullo
+miserationis subtraheret manum, dicens cum Apostolo: <hi>Sapientibus et insipientibus debitor sum 
+ <note>(Rom.
+I, 14)</note>
+          </hi>. Nec forte insipidum prorsus aestimo, si rem
+hic inseram Graeco sale conditam. Herodem Atticum
+consularem virum et amoeno civilem ingenio, adiit
+palliatus quispiam et crinitus, barbaque pubetenus
+porrecta, petiitque sibi aes donari. Tum Herodes
+interrogat quisnam esset? Ille vultu vocisque sonitu
+objurgatorio philosophum sese profitetur; demirari
+<pb ed="PL" n="204B"/>
+autem cur quaerendum putaverit, quod videbat. « Video,
+inquit Herodes, barbam, et pallium; philosophum
+necdum video. Sed cum bona te venia, quaeso,
+dicas mihi, quibus nos uti posse argumentis existimas
+ut esse te philosophum experiamur? »  Stomachante
+illo, tum vero qui aderant erraticum esse
+hominem et nullius rei dicere, quin imo incolam
+sordentium esse ganearum, ac nisi accipiat quod
+petit, convicio turpi solitum incessere. « Demus,
+inquit Herodes, <hi>huic aliquid</hi> aeris, cujuscunque modi
+est; demus, tanquam homines, tanquam non homini. » 
+Jussitque dari pretium panis triginta dierum.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>8.</head>
+          <p>
+ Enimvero ut ad nostrum redeam Wolbodonem,
+maledici quidam averterunt ab eo pristinam Augusti
+<pb ed="PL" n="204C"/>
+benevolentiam, detractionum serentes zizania, de
+quibus est dictum: <hi>Susurro et bilinguis maledictus;
+multos enim turbavit pacem habentes <note>(Eccli. XXVIII,
+15)</note>
+          </hi>. Verumtamen pacis sectator, qui fideliter Caesari
+redderet quae essent Caesaris, et quae Dei Deo,
+suorum consultu fidelium paravit xenium Caesare
+dignum, quo illius contra se tranquillaret animum,
+non ignorans illud de Proverbiis: <hi>Time Dominum et
+regem: sicut enim rugitus leonis, ita et terror regis <note>(Prov. XX, 2)</note>
+          </hi>.
+Itemque illud Petri apostoli: <hi>Deum timete,
+regem honorificate: haec est enim gratia, si
+propter conscientiam Dei sustinet quis tristitiam, patiens
+injuste <note>(I Petr. II, 17)</note>
+          </hi>. Praeterea retractans et
+illud: <hi>Cor regis in manu Dei quocunque voluerit, inclinabit
+illud <note>(Prov. XXI, 1)</note>
+          </hi>, coelesti rege placato,
+<pb ed="PL" n="204D"/>
+terreni facilius regis posse indignationem sustineri;
+ut excuteret manus suas sicut ab omni, sic etiam
+ab isto munere, quidquid congessisset pecuniae, dispersit
+et dedit pauperibus, perinde ut ne unam
+inde quidem siliquam retineret. Coloniam deinde
+profectus, ubi tunc idem imperator agebat Natale
+Dominicum, se illius praesentiae exhibuit, grandia
+exspectantis a Wolbodone auri et argenti talenta.
+Interrogatus, superno imperatori quaecunque attulerat
+se per manus pauperum attribuisse, submisso et
+gratanti ore respondit, quatenus illum summus imperator
+illiusque tueretur semper imperium. Augustae
+civilitatis Caesar, quod sanctum Laurentium
+esset imitatus, cui erat et ipse devotissimus, sereno
+accepit animo et vultu, dum terso protinus omnis
+<pb ed="PL" n="205A"/>
+offensae vel scandali nubilo, sibi congratulans et
+amplexans fecit considere. Majore igitur est habitus
+gratia Wolbodo nihil dando, quam caeteri qui multa
+dederant episcopi, palatinorum frivolos favores, aut
+mimorum plausus et facetias appetendo.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>9.</head>
+          <p>
+ Quoniam quidem scriptum est: <hi>Qui conscientiae
+servat munditiam, propter gratiam labiorum suorum
+habebit amicum regem <note>(Prov. XXII, 11)</note>
+          </hi>. Idem nihilominus
+imperator archiepiscopo Heriberto graviter
+erat diuque infensus, et dicere causam opportunum
+est. Otto hujus nominis imperator III Crescentem
+Romanorum patricium contra se rebellantem, bello
+Romae aggressum vicit; fugientem, sed retractum
+ex fuga, cepit; abjudicatum, et vili jumento averse
+impositum, circumduci per Urbem fecit, paulatimque
+<pb ed="PL" n="205B"/>
+truncatum membris, ante muros ad ultimum
+suspendi jussit. Hujus uxor, spe imperandi, imperatorem
+ad suum illexerat amorem; sed, cum doleret
+repatriantem, et nuptiis se frustrari, misso clam
+veneno illum infecit. Roboam Salomonis minutus
+prudentia legitur; sed non minus imperatorem istum
+dixerim minoratum sensu, qui mulierculae insolenti
+et lascivae cujus tam dedecorose tractasset maritum,
+cujus parentes, Romanamque rempublicam damnis
+admodum profligasset ac mortibus, se crediderit,
+se acclinaverit. Fugit Ottonem, quod in libro Sapientiae
+scribitur: <hi>Non est caput nequius super caput
+colubri; et non est ira super iram mulieris. Commorari
+leoni et draconi placebit, quam habitare cum
+<pb ed="PL" n="205C"/>
+muliere nequam. Nequitia mulieris immutat faciem
+ejus, et obcaecabit vultum suum quasi ursus <note>(Eccli.
+XXV, 22)</note>
+          </hi>. Per hanc itaque ursam actus est Otto in
+mortem, et agens in extremis, Heriberto Coloniensi
+archiepiscopo, qui tum aderat, et cui potissimum
+confidebat, insignia imperii commendavit, ut ea scilicet
+illi assignaret, quem communis electio et assensus
+principum in regnum substituisset: nam
+carebat filiis. Dum milites autem Transalpini corpus
+ejusdem defuncti transportarent ad Galliam,
+pluribus Italorum insidiis atque incursibus lacessiti
+sunt; sed viam sibi haud segniter armis paravere.
+Verumtamen cum in tuto jam esse res putaretur,
+Henricus, de quo nunc mentio est, imperator, dux
+Bajoariae tunc exsistens, in archiepiscopum ad quem
+<pb ed="PL" n="205D"/>
+spectabant, et cui parebant omnes, insurrexit, atque
+ab illo insolentius injuriato, eadem insignia per
+vim extorsit, dicens: Haereditario sibi jure illa
+competere: suum etenim fuisse avum, fratrem primi
+Ottonis imperatoris Henricum. Hoc seminarium simultatis
+et discordiae apud Caesarem contra archiepiscopum
+fuit, quem et molestius aequo aliquoties
+insectatus est. Porro, ad poenitentiam divino tandem
+timore compunctus, mediante et elaborante ad bonum
+concordiae acceptissimo ambobus Wolbodone;
+nunc, uti praemissum est, Coloniae degens, humillima
+satisfactione archipraesuli est eidem reconciliatus.
+<pb ed="PL" n="206A"/>
+</p>
+        </div>
+<div type="textpart" n="9">
+          <head>10. </head>
+          <p>
+Qui Dominicum Pascha dum Leodii postmodum
+celebraret, interpellatus est a fratribus Baldrici
+episcopi, de quo praelibatum est, eidem Augusto
+pro sua nobilitate et industria gratissimis, quatenus
+pietate prospiceret imperiali coenobio Sancti Jacobi,
+quod idem frater eorum fundaverat quidem; sed
+praeventus morte reliquerat imperfectum, ac sine
+providentia tutoris alicujus desolatum. Itaque cum
+magna nobilium plebisque frequentia imperator
+venit ad locum; cryptam intravit ad nomen sancti
+Andreae apostoli exstructam et reliquiis consecratam:
+quas, ipse scilicet Augustus, venerabili Baldrico,
+tanquam mutuae affectionis pretiosum pignus,
+dono dederat. Cujus et tumulum illic corpore quiescentis
+adveneratus:  « Tibi, o episcope, inquit,
+<pb ed="PL" n="206B"/>
+Wolbodo (nam aderat praesens) tibi, o dilecte nobis,
+hunc pauperem locum, hanc vice nostra committo
+ecclesiam. Tu pupillae pater ac sedulus sis tutor, et
+de bonis, quibus eam tuus subarrhavit antecessor,
+opus perficias imperfectum. »  Dehinc munificam
+fecit super altare oblationem. Episcopus ergo, quanquam
+multis aliis curis detentus, loco tamen illi paterne
+superintendebat; cui et praefecit Olbertum,
+Gemblacensis Ecclesiae abbatem, virum virtutibus,
+religione, sapientia summe spectabilem: qui
+etiam studio vigilanti, episcopo cooperante, ut idem
+coenobium perficeretur, institit; in quo et post felicem
+a saeculo decessum, jam senex emeritus, accepit
+sepulturam.
+</p>
+        </div>
+<div type="textpart" n="10">
+          <head>11. </head>
+<p>
+            <pb ed="PL" n="206C"/>Caeterum ad idem tempus Fresones debellabat
+Gandavensis comes Theodoricus, eo quod illius
+occiderint patrem Arnulphum. Ad quem inhibendum
+imperator Godefridum Lotharingiae ducem cum
+exercitu misit: et cum succedere pax non potuisset,
+condicto die in pugnam pars utraque processit. Jam
+in sese acies concurrebant, dum novo repente monstro
+pertonuit vox terrifica, nescitur unde emissa:
+Fugite, fugite! Hinc attonitus cum suis dux ac terroris
+quadam vertigine actus, diffugium fecit. Perstitere
+vero Fresones, paucique plurimos cecidere
+adversariorum, ipso insuper duce capto, quoniam
+reputarent doli ac proditionis causa praelio illum
+excessisse. Permotus est imperator cum audis et,
+atque Wolbodonem cum legatis Fresoniam misit,
+<pb ed="PL" n="206D"/>
+quod genere et sanctitate clarus eo locorum haberetur.
+Qui etiam, ut ait Salomon: <hi>Legatus fidelis
+sanitas; et sicut frigus nivis in die messis, ita legatus
+fidelis ei qui misit illum, animum ejus requiescere
+facit <note>(Prov. XIII, 17)</note>
+            </hi>, sua effecit industria, ut et
+captivitate dux solveretur, et illata duci et regno
+injuria Fresonibus ab imperatore donaretur.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>12.</head>
+          <p>
+ Leodium inde regressus, Dominicum Pascha
+devotione solita et spirituali gaudio celebravit, utpote
+cujus esset mos, paschalia quot diebus in sancto
+altari celebrare mysteria, verique Agni carnes
+igne passionis assas edere, quas profecto veluti cum
+<pb ed="PL" n="207A"/>
+azymis panibus et lactucis agrestibus, valde scilicet
+amaris, edebat, cui erant lacrymae suae panes die
+ac nocte: qui loquens Deo in amaritudine animae
+suae: <hi>Heu mihi quia incolatus meus prolongatus est <note>(Psal. CXIX, 5)</note>
+          </hi>,
+fermento careret malitiae et nequitiae.
+Igitur ad verum et perpetuum pascha evocandus
+ab Aegypto saeculi hujus; evocandus, inquam, a tenebris
+in admirabile lumen Dei, dolore stomachi ex
+nimia contracto abstinentia, urgeri ad mortem coepit,
+superjectoque vilibus stramentis cilicio, et cineribus
+aspersis, decumbebat, precibus, psalmodiae, lectioni
+divinae, quam sibi faciebat legi, desideranter intentus,
+suspirabat quando veniret et appareret ante
+faciem Dei. Denique assidentes sibi, ut sua semper
+memorarent novissima, et dum dies salutis essent,
+<pb ed="PL" n="207B"/>
+suae saluti providerent paterne admonens, praecipiebat
+ne quis ad se prohiberetur ingredi; videlicet,
+ut in ipso mortis angustiam, mortis considerarent
+in episcopo amaritudinem, quae comparata sit dulcedine
+pomi illius, quod temeraverunt in horto
+deliciarum tam austeri, tam acidi suo in posterum
+generi, parentes primi. Nec antiqui defuere serpentis
+insidiae, explorantis, si quid in illo suum
+inveniret, quem signo crucis, et aquae benedictae
+repulit aspersione infirmus, assistentem propter
+illius vestigia. Nam, <hi>omnis sermo Dei,</hi> secundum Scripturam, <hi>ignitus clypeus est sperantibus in se 
+ <note>(Prov.
+XXX, 5)</note>
+          </hi>. Quo scilicet Wolbodo munitus:  « Absiste,
+inquit, funeste tenebrarum accola; pars mihi nulla
+<pb ed="PL" n="207C"/>
+tecum, sed portio mea Christus in terra viventium. » 
+Beata spes, felix exspectatio infirmi hujus, dolentis
+hujus, qui confidenter Deo dicere potuerit: <hi>Secundum
+multitudinem dolorum meorum in corde meo,
+consolationes tuae laetificaverunt animam meam <note>(Psal.
+XCIII, 19)</note>
+          </hi>. Beatus namque Laurentius, cum inaestimabili
+suavitate et gloria, illi evestigio apparuit
+et consolans. « Quinta, inquit, feria mecum eris. » 
+Qua consolatione super mel et favum dulciore, qua
+promissione ut nectare divino refectus aeger, majoribus
+ecclesiae, clericorumque nonnullis plus justo
+laetabundus eam exposuit; et illis congratulantibus
+sibi, unctione sancta, viatico Christi sacramentorum
+sese communivit. Denique Popponi, Ecclesiae
+Stabulensis opinatissimo tunc abbati, hujus loci
+<pb ed="PL" n="207D"/>
+commisit providentiam, quia nulli adhuc fuerant ad
+serviendum Deo instituti vel abbas vel monachi.
+Coeperat quidem ecclesia haec construi ab episcopo
+gloriosae commendationis Euraclo, qui jam in urbe
+ista sanctorum Pauli et Martini basilicas egregia
+liberalitate construxerat; sed paucis post diebus eo
+decedente, relicta est imperfecta: utrumque dotata
+quidem, sed miserabili facie, quia nec saltem cooperta,
+nisi quod Nothgerus, qui successerat episcopus,
+insigne tuum diadema, o Leodium, perfectis
+tandem et aequatis parietibus, superponi tectum
+fecit.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>13.</head>
+          <p>
+ Itaque, ut venit dies qui promissus erat, qui
+desiderabatur, vir ille desideriorum suo est frustratus
+<pb ed="PL" n="208A"/>
+desiderio: fuit siquidem culpae, visionem
+dignitatis tantae indignis aeque ut dignis innotuisse.
+Quapropter admodum moestificatus, cor suum ipse
+discussit, et culpam in se deprehendens, Wielandum
+bonae conversationis clericum familiarem sibi obtestatus
+est, per tremendam Divinitatis majestatem,
+quatenus se astrictum loris, verberibus subjiceret
+districtis. Vinctum igitur suum. Dominus non despexit:
+quem velut sanctum Job dixisse advertas: <hi>Ipse me reprehendo, et ago poenitentiam in verbere,
+in favilla et cinere 
+ <note>(Job XLII, 6)</note>
+          </hi>. Unde poenitentis
+oratio Wolbodonis directa est sicut incensum in
+conspectu Domini; elevatio, inquam, manuum illius
+in mortem vesperascentis, quasi sacrificium vespertinum
+apud Patrem misericordiarum et Deum totius
+<pb ed="PL" n="208B"/>
+consolationis. Siquidem sensit per spiritum, carnis
+se vinculis jamjam absolvendum, et humillime circumstantes
+admonebat instantius orare; psalmis
+antiphonas incipiendis ipse imponens, finitis collectas
+ipse subjungens. Atque ut hoc efficacius posset,
+linguam, vicina jam morte siccatam, madidari aqua
+interdum faciebat. Quinta igitur subsequentis hebdomadae
+feria mox migraturus, crucem Dominicam
+accepit in manibus, et mira dulcedine, affectu inexplebili
+diu complectens, pedesque crucifixi, manus
+et latus exosculans, Christo spiritum crucifixo reddidit.
+Cui ut suorum reddatur merces laborum, deductus
+est in via mirabili; quia Laurentio duce
+transivit in locum tabernaculi admirabilis, usque ad
+<pb ed="PL" n="208C"/>
+domum Dei. Corpus autem venerabile ad hunc locum,
+ad hanc domum martyris, quem sibi specialem
+fecerat patronum, magna cleri et populi frequentia
+et honore delatum, operoso atque spectabili, quemadmodum
+spectari potest, sepulcro est reconditum,
+circa quod auratis hoc litteris habetur exaratum:
+</p>
+          <l> <hi>Ingens carnis honor, sed morum gratia major;</hi> </l>
+<l rend="indent(1)"> <hi>Praesulis officio te locat et solio.</hi> </l>
+<l> <hi>Sensit dives, egens, ut eras ad singula praesens,</hi> </l>
+<l rend="indent(1)"> <hi>Istis unde salus; his fluit unde cibus.</hi> </l>
+<l rend="indent"> <hi>Hinc eadem cunctis adsunt, et viscera nobis;</hi> </l>
+<l rend="indent(1)"> <hi>Hincque salutiferum excolimus tumulum.</hi> </l>
+        </div>
+<div type="textpart" n="13">
+          <head>14.</head>
+          <p>
+ Migravit anno Dominicae Incarnationis 1021
+undecimo Kalendas Maias, praesidente sedi apostolicae
+<pb ed="PL" n="208D"/>
+Benedicto, a beato Petro apostolo 144, gloriosi
+vero Henrici tam regni quam imperii anno XX, sui
+autem praesulatus mense XXX. Qui procul dubio terrae
+viventium haeres, de sua re mancipi sanctum Laurentium
+haereditavit munifice; trecentas insuper
+argenti marchas in opus perficiendae dimittens ecclesiae,
+mirabili affectione, o martyr sancte, tibi thesaurizatas.
+Nam si advixisset diu, quantum erga te
+suam extendisset devotionem, cum Deo, qui metitur
+hominum corda plenius nosti. Septem denique
+matrices ecclesias contulit et in Flandria sibi a progenitoribus
+dimissa multorum praedia redituum, quibus
+nos violenti homines, alienorumque cupidi pervasores,
+adversante Satan, exhaeredavere, contra
+<pb ed="PL" n="209A"/>
+dici malitiam, contra saeculi hujus injustitiam, nobis
+frustra reclamantibus.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>15.</head>
+          <p>
+ Nec vero praetermiserim, quod diligens ipse
+decorem domus Domini, stationes instituit seu processiones,
+quae ab universo communiter clero civitatis,
+ad majorem ecclesiam, certis per annum solemnitatibus
+fiunt; quatenus per hujusmodi conventus,
+in choro Leodiensi, jugiter charitatis maneat,
+ut ita dixerim, concentus: hoc est, ut majori ecclesiae a
+minoribus, tanquam matri a filiabus, privilegium
+servetur, competensque subjectio; ab eo modificata,
+qui habitare facit unius moris in domo; monente
+Apostolo, sollicite servari unitatem spiritus in pacis
+vinculo. Labri denique illius aenei, quod fecit Moyses,
+<pb ed="PL" n="209B"/>
+ut lavarent in eo Aaron et filii ejus manus suas ac
+pedes, quando ingressuri erant testimonii tabernaculum
+et quando accessuri ad altare, ut offerrent in
+eo thymiama Domino, recordari nos facit liber ille
+Psalmorum conspicuus, quem propria manu scripsit
+et in quo unicuique psalmo, compositam ex
+eodem et a se dictatam subjecit orationem, de bono
+thesauro cordis sui proferens bona. Hic a nobis hactenus
+diligenter asservatur; in quo videlicet manus
+ac pedes nostros, id est actuum sive intentionum
+motus, compunctione lacrymosa, velut aenea
+ad Deum sonoritate psallendo, lavare possimus, introituri
+ad Sancta sanctorum. Inter caetera enim
+etiam istud piissimi amplectimur Wolbodonis memoriale;
+cui diebus singulis mos erat, antequam
+<pb ed="PL" n="209C"/>
+divina celebraret mysteria, de integro perorare
+psalterium, thymiama utique Christo acceptabile in
+odorem suavitatis.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>16.</head>
+          <p>
+ In episcopatum est subrogatus ei Durandus,
+nostrae satis Ecclesiae durus; quoniam bona quae
+plurima nobis dederat antecessor ejus, abstulit et
+partim ad mensam episcopalem retinuit, partim
+militibus beneficiavit. Ipse ignobilis quidem genere,
+utpote ex familia Godescalci, majoris ecclesiae praepositi,
+fuit; sed ingenii atque litterarum clara viguit
+nobilitate. Qui, videlicet Godescalcus, sancti
+Bartholomaei construxit ecclesiam; ex suis sufficienter
+allodiis duodecim canonicos instituit, liberalissimo
+illum Wolbodone consiliis et beneficiis
+animante. Sed Durandus, quanquam natus serviliter,
+<pb ed="PL" n="209D"/>
+tamen in hoc etiam se commendavit nobiliter, quod
+eumdem Godescalcum, nec fidelitatem sibi episcopo,
+ut mos est, jurare, nec hominium facere passus
+fuerit. Ingenue morigeratus, qui non attenderet
+quid tunc esset, sed antea quid fuisset; nec jam
+servus, tamen quasi servum sese obsequiis Godescalco
+exhiberet. Fuit ergo in theatro mundi quasi
+fabula, quod suis dominaretur dominis homo ex
+tam paupere et humili familia, cum Dominus pauperem
+faciat et ditet, humiliet et sublimet. Hunc,
+propter vitae modestiam et scientiae praerogativam,
+Wolbodo benignus habebat gratissimum, atque ideo
+<pb ed="PL" n="210A"/>
+imperatori Henrico clericum quaerenti scientem litterarum,
+assignaverat eum et summopere commendaverat.
+Quam Augustus commendationem adeo
+habuit non irritam ut, ipso decedente, illum cathedra
+sublimaret Leodiensi. Idem etenim Babenbergensem
+Ecclesiam, ab eodem destinatus Augusto,
+doctrinarum jampridem et religionis claro sidere
+illustrarat. Sed plerique acceptorum obliviscuntur
+beneficiorum, et bonas etiam mentes depravant aliquando
+curae saeculares. Unde et Durandus, misericordis
+erga se Wolbodonis oblitus, misericordiam
+eleemosynae defraudavit, ut praemissum est, quam
+Laurentio in hoc ejus loco delegaverat, leve aestimans,
+si eam, nemine sibi contradicente, tolleret.
+<pb ed="PL" n="210B"/>
+</p>
+        </div>
+<div type="textpart" n="16">
+          <head>17. </head>
+          <p>
+Quapropter visione durissima semel ac secundo
+redargutus est, eodem apparente sibi sancto,
+et suam acriter eleemosynam repetente. Quod ille
+cum suis non modice concussus denarraret, aiebant,
+maxime hi, quibus rapta fuisset elargitus, non debere
+illum somniis attendere; multas sequi curas
+somnia; eum dormientem videre, quod vigilans
+versaret mente; sapientis esse, ut quasi fumum reputet
+somniorum phantasias. Canum hujusmodi, ut
+ita dictum sit, adulantium linguae conceptum timoris
+stillicidium illius facile ex animo elambuere.
+Venerat quidem Wolbodo semel ac secundo in spiritu
+lenitatis; sed jam tertio in virga furoris aderat,
+comminansque terribiliter, quod auditus non fuisset,
+quod culpam ille non correxisset, ad radices arboris
+<pb ed="PL" n="210C"/>
+jam securim esse positam dixit. Gravissime ergo
+illum cecidit, eumque continuo mortis praevia corripuit
+aegritudo. Cujus angore nimio et clamore turbata
+est familia; evocati celerius sunt archidiaconi,
+nec non civitatis majores. Quae viderat, quae audierat,
+innotuit. « Et ecce, inquit, jam morior; ad
+misericordiam domini mei Wolbodonis me perferetis,
+atque illius ex opposito, extra ecclesiam scilicet
+sancti Laurentii, secus parietem me sepelietis. » 
+Tradit deinde sancto Laurentio praedium in Wasegga,
+quod nuper a Roberto emerat archidiacono,
+et quatuor auri marchas sibi tantum residuas, spondens
+viscerabiliter, quod si spatium sibi daretur,
+cuncta quae abstulerat ex integro restitueret. Juxta
+Zachaei votum forsitan reddidisset ablata in quadruplum,
+<pb ed="PL" n="210D"/>
+sed non exspectatus obiit; atque hic, sicut
+petierat, extra ecclesiam sepultus est. Ibi sub dio
+tam diu jacuit, quousque nova aedificaretur ecclesia,
+et tunc inclusus muro atque admissus sub tectum
+est, lapidemque sepulcralem, qui nunc usque
+cernitur, abbas Stephanus pro episcopii veneratione,
+super illum componi, atque hoc fecit epitaphium
+inscribi:
+</p>
+          <l> <hi>Durandus jacet hic, qui paulo plus tribus annis</hi> </l>
+<l rend="indent"> <hi>Tungrensem rexit nobiliter cathedram.</hi> </l>
+<l> <hi>Pauperis in nido patrimonii natus et altus,</hi> </l>
+<l rend="indent"> <hi>Ingenio summos evolat ad proceres.</hi> </l>
+<l>
+<pb ed="PL" n="211A"/> <hi>Quos tulerat dominos, isdem famulantibus usus,</hi> </l>
+<l rend="indent"> <hi>In theatro mundi fabula quanta fuit?</hi> </l>
+<l> <hi>Septima lux urnam fundentis in orbe fluebat,</hi> </l>
+<l rend="indent"> <hi>Cum faceret rebus triste vale senior.</hi> </l>
+        </div>
+<div type="textpart" n="17">
+          <head>18.</head>
+          <p>
+ Denique ad corpus dilecti Deo Wolbodonis
+quicunque petierint ex fide, diversorum remediis
+languorum sospitantur, meritorumque illius efficaciam,
+tum ex nobis ipsis, qui ejus beneficiis fruimur,
+tum ex aliis nonnunquam sumus experti. Ut
+de innumeris, duo saltem perstringam breviter:
+Adelardus in ecclesia sancti Trudonis, hujus
+nominis abbas secundus, acerbissima phrenesi a se
+alienatus, dum ad sepulcrum nostri Wolbodonis
+pertractus fuisset, ibique jacuisset aliquandiu, suffragio
+sancti plenam recepit sensus sobrietatem.
+<pb ed="PL" n="211B"/>
+Item alius e fratribus nostris gravissime infirmatus,
+atque ad sancti misericordiam deportatus est; quo
+sibi dignanter apparente, ac tertio super illum sanctae
+crucis signaculum faciente, tanquam ab ipsis
+retractus mortis faucibus, sine mora convaluit.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>19.</head>
+          <p>
+ Sed corporum sanitates pariunt nonnunquam
+animarum infirmitates, dum miracula quae debeant
+<pb ed="PL" n="212A"/>
+excitare ad devotionem, sibi materiam indisciplinati
+vindicent ad dissolutionem, praesertim cum monachico
+non expediant instituto vel quieti frequentiae
+saeculares. Quocirca improbandum non fuerit quod,
+uti ferebant seniores nostri, primus loci hujus piae
+recordationis abbas Stephanus, hunc aliquando
+sanctum per divinum nomen contestatus sit, quo
+temperaret a miraculis; quibus tantae fratribus
+fiebant per occasionem infirmorum noctu et interdiu
+molestiae. Verum quamlibet rarescere extunc
+miracula coeperint, tamen per praesentiam meritorum
+Wolbodo semper nobiscum est, dum et aliquoties
+a religiosis quibusdam visus fuerit ad tuum altare,
+o sancte Laurenti, pro statu ecclesiae istius,
+praesente mirabiliter sanctissima Trinitate, arcanis
+<pb ed="PL" n="212B"/>
+divinorum fungi mysteriorum, sacerdos exaudibilis
+secundum ordinem Melchisedech, cujus hostias,
+tuarumque odorifera precum libamenta acceptaverit,
+ac sempiterne acceptet idem trinus et unus
+Deus, cui gloria nunc et in diem aeternitatis.
+Amen.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epigramma in obtractorem Augustini</title>
+      <author><persName>Prosper Aquitanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Prosper Aquitanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1846">1846</date>
+        <biblScope unit="volume">51</biblScope>
+        <biblScope unit="column" from="149A" to="150A"/>
+        <idno type="mlat-text">7577</idno>
+        <idno type="mlat-source">ProAqu.EpInObA2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1016/2590/7577"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epigramma in obtractorem Augustini</head>
+
+<l>
+<pb ed="PL" n="149A"/> <emph>191</emph> Quidam dictiloqui libros senis Augustini</l>
+<l rend="indent">Carpere, et adversum condere fertur opus.</l> 
+<l>Usque adeone bonum ingenium, et facundia dives,</l>
+<l rend="indent">Ostentare artem non aliter potuit;</l>
+<l> In nova prostratas acies nisi bella cieret,</l>
+<l rend="indent">Impiaque exstinctis hostibus arma daret.</l> 
+<l>Haec pugna, incentor, mors est tua, te stylus iste</l>
+<l rend="indent">
+<pb ed="PL" n="150A"/>Conficit, et verbis perderis ipse tuis.</l> 
+<l>Dumque doces quantum valeat mens libera, monstras</l>
+<l rend="indent">Velle tuum tibimet sufficere ut pereas.</l> 
+<l rend="indent">Verte gradum, fuge perniciem; stratosque re belles</l>
+<l rend="indent">Oris apostolici fulmine ubique vide.</l> 
+<l>Nec te mutato defendi nomine credas.</l> 
+<l rend="indent">Si pastorem ovium laedere vis, lupus es.</l> 
+
+</div>
+</div></body></text></TEI>

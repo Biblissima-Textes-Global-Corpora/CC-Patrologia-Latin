@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Sententia</title>
+      <author><persName>Auctor incertus (Veranus episcopus?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Veranus episcopus?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">72</biblScope>
+        <biblScope unit="column" from="701A" to="702B"/>
+        <idno type="mlat-text">7948</idno>
+        <idno type="mlat-source">AuInVeE.Senten3</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1214/2949/7948"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Sententia</head>
+<p>
+          <pb ed="PL" n="701A"/>Veranus episcopus dixit: Quis praesidentem sacris
+altaribus, atque ad ipsa sancta sanctorum honoris
+privilegio venientem indignissimis carnalium voluptatum
+contaminari illecebris patiatur; ac sub ipso
+conjugalis licentiae nomine acquiescat quempiam clericorum,
+et sacerdotis agere officium, et mariti implere
+personam; cum purificatis corporis atque animi
+moribus multa cogitatione perpendendum, quam
+idoneus esse debet is qui ad celebranda mysteriorum
+loca non solum pro suis, verum etiam pro alienis
+peccatis intercessurus accedit. Incongruum siquidem
+mihi videtur, de conjugali toro aliquem consurgentem
+altariorum septa penetrare. Ipsi utique
+illuminati et docti de Spiritu sancto, optime nostis
+oblaturum spiritalis sacrificii victimas quali oporteat
+<pb ed="PL" n="701B"/>
+igne flagrare. Si enim in lege veteri, ubidum evangelicae
+perfectionis auctoritas praefulgeat, sancto David,
+cum fugae necessitate premeretur, sacerdos Sadoch
+<pb ed="PL" n="702A"/>
+non prius panes propositionis tradidit, quam se
+et pueros suos jam die tertio mundos esse a mulieribus
+fateretur; quis immaculatas agni carnes ad
+salutem mundi praestitas post passionum inquinamenta,
+vel etiam audeat consecrare? Beatus Paulus
+apostolus in veritate nos contestatur dicens: Probet
+se unusquisque ministrorum, et sic panem illum
+praesumat offerre <note>(I Cor. XI)</note>. Notum vobis est, circa
+loca beatitudinis vestrae, sub magnorum Patrum disciplina,
+monachorum congregationes esse non parvas,
+unde ad supplenda clericorum officia in promptu
+est viros bonos assumi. Utilior est enim in Ecclesia
+paucorum bonorum electa probatio, quam erraticae
+multitudinis praesentia conglobata; ac plus
+aedificationis afferunt rara virtutis exempla, quam
+<pb ed="PL" n="702B"/>
+popularis licentiae abundans et incorrecta praesumptio.
+</p>
+</div>
+</div></body></text></TEI>

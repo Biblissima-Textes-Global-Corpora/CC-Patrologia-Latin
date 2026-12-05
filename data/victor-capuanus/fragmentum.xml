@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum</title>
+      <author><persName>Victor Capuanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Victor Capuanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1847">1847</date>
+        <biblScope unit="volume">68</biblScope>
+        <biblScope unit="column" from="1098" to="1098"/>
+        <idno type="mlat-text">7899</idno>
+        <idno type="mlat-source">VicCap.Fragme7</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1197/2903/7899"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Fragmentum</head>
+
+<p> <hi>Exagitato cyclo paschali Victorii sic pergit Beda loco citato:</hi> </p>
+<p>Verum, ne nos amatores Victorii temere illum
+aggressos esse lacerent, legant librum doctissimi et
+sanctissimi viri, Victoris videlicet Capuani episcopi,
+de Pascha, quod quindecimo calendas Maias putabatur
+celebrari debere, indictione autem decima tertia
+novies proconsule Basilio, et quanti a prudentibus
+et catholicis Ecclesiae doctoribus aestimatus sit suus
+magister invenient; cujus principium libri est:</p>
+<p> « Cum paschalis veneranda solemnitas, quanam
+die potissimum proveniret per anni praesentis indictionem
+tertiam decimam a nobis sollicite quaereretur,
+et juxta patrum venerabilium constituta octavo
+calendarum Maiarum diceremus resurrectionem Domini
+<pb ed="PL" n="1098"/>
+mini procul dubio celebrandam; aliquibus minime
+rationabilis visa est nostra responsio, eo quod Victorius
+quidam, in circulo paschali quem edidit, aliter
+diem dominicae resurrectionis adfixerit, licet et hunc
+designaverit quem nos celebrandum pariter profitemur. » 
+Et in processu operis:  « Sed nunc, inquam,
+ordo expetit ut cyclorum quos Victorius edidit patefaciam
+evidenter errores, dum nescit legitimum diem
+definire paschalem, ut cum in praeteritis ostensus
+hoc modo fuerit deliquisse, in praesentibus ac futuris
+et auctoritate careat et occasionem pravae persuasionis
+amittat. » 
+</p>
+</div>
+</div></body></text></TEI>

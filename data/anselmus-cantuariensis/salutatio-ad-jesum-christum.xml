@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Salutatio ad Jesum Christum</title>
+      <author><persName>Anselmus Cantuariensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Anselmus Cantuariensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">158</biblScope>
+        <biblScope unit="column" from="1035B" to="1036B"/>
+        <idno type="mlat-text">10634</idno>
+        <idno type="mlat-source">AnsCan.SaAdJeC</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1938/5597/10634"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Salutatio ad Jesum Christum</head>
+
+<pb ed="PL" n="1035B"/>
+<l>Christi corpus ave, sancta de virgine natum,</l>
+<l rend="indent">Viva caro, Deitas integra, verus homo.</l> 
+<l>Salve vera salus, via, vita redemptio mundi</l>
+<l rend="indent">Liberet a cunctis nos tua dextra malis.</l> 
+<pb ed="PL" n="1036B"/>
+<l>Christi sanguis ave, coeli sanctissime potus,</l>
+<l rend="indent">Unda salutaris crimina nostra lavans.</l> 
+<l>Sanguis ave lateris Christi de vulnere sparse</l>
+<l rend="indent">In cruce pendens unda salutaris ave.</l> 
+
+</div>
+</div></body></text></TEI>

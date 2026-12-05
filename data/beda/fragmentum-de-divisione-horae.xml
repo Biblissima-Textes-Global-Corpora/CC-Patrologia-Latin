@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum de divisione horae</title>
+      <author><persName>Beda</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Beda</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">90</biblScope>
+        <biblScope unit="column" from="605D" to="606D"/>
+        <idno type="mlat-text">8450</idno>
+        <idno type="mlat-source">Beda.FrDeDiH</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1397/3433/8450"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Fragmentum de divisione horae</head>
+<p>
+          <pb ed="PL" n="605D"/>Unius semper horae dodrante et semiuncia transmissa,
+id est, divisio unius horae spatio in viginti
+quatuor semiuncias, quia tot sunt semiunciae in libra
+plena: iterumque divide viginti quatuor in quatuor,
+hoc est, quater sex, et ter VI, dodrans dicitur,
+semel vero quadrans, et hoc est quod ait unius horae
+<pb ed="PL" n="606D"/>
+dodrante, id est, tribus partibus X et octo semiunciis.
+Quod vero et semiuncia sex reliquarum semiunciarum,
+ad quadrantem pertinentium unam voluit
+adjungi dodranti, ut essent XIX semiunciae, quo aestus
+Oceani quotidie tardius veniret, tardiusque recederet.
+</p>
+</div>
+</div></body></text></TEI>

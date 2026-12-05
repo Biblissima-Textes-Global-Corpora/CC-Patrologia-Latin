@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Commentarium editoris</title>
+      <author><persName>Stephanus Herrandus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Stephanus Herrandus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">159</biblScope>
+        <biblScope unit="column" from="986A" to="986A"/>
+        <idno type="mlat-text">10684</idno>
+        <idno type="mlat-source">SteHer.ComEdi</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2117/5647/10684"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Commentarium editoris</head>
+
+<p>Hoc pariter anno, illustres confessores Catholicorum
+propugnatores ex hac vita migrasse Herimannum
+Metensem episcopum, et Adalberonem Wirceburgensem
+antistitem, Bertholdus affirmat; Eggebertum
+marchionem, nec non Bertholdum ducem
+pariter ex humanis sublatos strenuos propugnatores
+Catholicorum idem asserit. Unde patuit via ut Henricus
+imperator in Italiam denuo se conferret adversus
+Mathildem. Ita collabentibus in Germania rebus
+Catholicorum, data est occasio Valramo episcopo
+Magdeburgensi scribendi litteras ad Ludovicum comitem . . . . .
+quibus hortatus est eum, ut deficiens a
+Catholicis Henrico regi inhaereret. Recitat eas Dodechinus
+in Appendice ad Marianum, simulque adversarias
+ei redditas, quibus scite prudenterque
+eadem causa disseritur, quarum in primis quae data
+<pb ed="PL" n="986A"/>
+est a Valramo Magdeburgensi episcopo, sic se habet:
+</p>
+</div>
+</div></body></text></TEI>

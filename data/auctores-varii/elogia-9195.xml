@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Elogia</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">123</biblScope>
+        <biblScope unit="column" from="143B" to="144B"/>
+        <idno type="mlat-text">9195</idno>
+        <idno type="mlat-source">AucVar.Elogia3</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/469/9195"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>
+<pb ed="PL" n="143B"/> <hi>Gregorius papa ad Eulogium, episcopum Alexandrinum,
+epist. 29, lib.</hi> VII, <hi>ind.</hi> 1.
+</head>
+<p>Nos pene omnium martyrum, distinctis per dies
+singulos passionibus, collecta in uno codice nomina
+habemus, atque quotidianis diebus in eorum veneratione
+Missarum solemnia agimus: non tamen in
+eodem volumine, quis qualiter sit passus, indicatur;
+sed tantummodo locus et dies passionis ponitur.
+Unde fit ut multi ex diversis terris atque provinciis
+per dies (ut praedixi) singulos cognoscantur martyrio
+coronati. Se haec habere vos beatissimos credimus.</p>
+<p>
+            <emph> <hi>Baronius in prolegomenis ad Martyrologium Romanum,
+cap.</hi> 8.</emph>
+          </p>
+<p>Hoc ipsum simplex absque alio additamento Romanum
+Martyrologium, idemque perbreve, in quo
+tantum nomina martyrum, locus, ac dies passionis
+positi haberentur, est illud ipsum cujus meminit
+Ado.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="144B"/> <hi>Ado Viennensis archiepisc. in praefatione Martyrologii
+sui.</hi> </emph>
+          </p>
+<p>Huic operi, ut dies martyrum verissime notarentur
+qui confusi in Kalendis satis inveniri solent, adjuvit
+venerabile et perantiquum Martyrologium ab urbe
+Roma Aquileiam cuidam sancto episcopo a pontifice
+Romano directum, et mihi postmodum a quodam
+religioso fratre aliquot diebus praestitum; quod ego
+diligente cura transcriptum, positus apud Ravennam,
+in capite hujus operis ponendum putavi.</p>
+<p>
+            <emph> <hi>Baronius ubi supra.</hi> </emph>
+          </p>
+        <p>Porro in omnibus quae viderim Martyrologiis Adonis
+impressis, illud ipsum Roma acceptum desideratur.
+Egregiam certe, ac viris eruditis dignam
+optatamque navasset operam Mosander, si ejusmodi
+illustre vetustatis monumentum, quod in suo manuscripto
+Adone haberi testatur, una cum ipso Martyrologio
+Adonis, quod post Surium ad septimum
+tomum Vitarum sanctorum adjecit, edidisset.
+</p>
+</div>
+</div></body></text></TEI>

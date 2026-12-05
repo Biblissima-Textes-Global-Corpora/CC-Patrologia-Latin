@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Testimonia</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">125</biblScope>
+        <biblScope unit="column" from="43C" to="46A"/>
+        <idno type="mlat-text">9218</idno>
+        <idno type="mlat-source">AucVar.Testim36</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/483/9218"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>Rabanus, archiepiscopus Moguntinus, in suae ad Hincmarum epistolae inscriptione:</hi> </head>
+
+<pb ed="PL" n="43C"/>
+<p>Reverentissimo et desiderantissimo fratri, et merito
+rectae fidei ac sanae professionis ab omnibus
+catholicis rite venerando HINCMARO pontifici, Rabanus,
+servorum Dei servus, in Domino aeternam optat
+salutem.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head> <hi>Lupus, abbas Ferrariensis, epistola 42, ad Hincmarum, episcopum Rhemensem.</hi> </head>
+
+<pb ed="PL" n="44C"/>
+<p>Non sum nescius, cum tantis divinae gratiae muneribus
+abundetis, ultro vos cogitare apud principem
+juvandi bonos facultatem divinitus accepisse,
+ut quod in se non habent, in vobis possideant, et
+remunerandae vestrae industriae materiam praebeant.
+<pb ed="PL" n="45A"/>
+Nobilitatem vestrae generositatis ornat eruditio
+salutaris, altitudinem officii commendat religio professionis.
+Haec vestrae celsitudini non arrogantiae
+vitio, sed amicitiae studio scripsi; ut quoniam in
+<pb ed="PL" n="46A"/>
+vobis et nobilitas et sapientia convenerunt, quantum
+haec societas valeat etiam nolentibus emineat, qui
+ipsa quoque lumina Ecclesiae obscurare contendunt.
+</p>
+</div>
+</div></body></text></TEI>

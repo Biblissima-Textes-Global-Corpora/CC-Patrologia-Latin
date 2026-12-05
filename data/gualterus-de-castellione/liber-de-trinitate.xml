@@ -1,0 +1,987 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Liber de Trinitate</title>
+      <author><persName>Gualterus de Castellione</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Gualterus de Castellione</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">209</biblScope>
+        <biblScope unit="column" from="575" to="590B"/>
+        <idno type="mlat-text">11733</idno>
+        <idno type="mlat-source">GuDeCa.LiDeTr</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2414/6684/11733"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p>Insignem hunc tractatum Galtheri <hi>De Trinitate</hi> nobis refertissima veteribus libris bibliotheca Sancti Petri
+Salisburgensis suggessit in codice membraneo in 4º, quingentorum circiter annorum, ex quo illum etiam nostra
+gratia A. R.  P. Michael Bockn, eruditus loci bibliothecarius, Placidi germanus frater, exscripsit. De
+auctore nihil certi statuere nobis licet, cum magna vis doctorum hominum saeculo Christi duodecimo et
+decimo tertio, quo circiter eum floruisse vix dubitari potest, exstiterit <hi>Gualtheri, Galtheri, et Waltheri</hi> 
+nomine insignium. Ut tamen vel conjecturam afferamus, videtur Galtherus auctor praesentis tractatus <hi>De
+Trinitate</hi> non esse distinctus a <hi>Gualtero de Castellione, Tornacensium Canonicorum praeposito,</hi> cujus <hi>libellos tres dialogorum contra Judaeos</hi> 
+ Casimirus Oudinus ex ms. cod. abbatiae S. Evodii de Brana, in <hi>Veterum aliquot Galliae et Belgii scriptorum opusculis sacris</hi> 
+ anno 1692 Lugduni Batavorum edidit. Nihil
+<pb ed="PL" n="575"/>
+enim in nostro tractatu occurrit quod vel aetati, vel doctrinae, vel stylo, vel dignitati Gualtheri de Castellione
+repugnet. Conjecturam nostram utcunque codex Petrensis confirmat, in quo opusculum non alio quam
+hoc modo inscribitur: <hi>Tractatus magistri Galtheri de Trinitate.</hi> Et in fine: <hi>Explicit tractatus de sanctissima
+Trinitate a magistro Galthero sane compositus.</hi> Eodem fere modo apud Oudinum: <hi>Incipit Tractatus sive
+dialogus magistri Gualtheri Tornacensis contra Judaeos.</hi> Et Joannes Saresberiensis in epistolis suis Gualterum
+de Castellione passim non nisi <hi>magistrum Gualtherum de Insula, et magistrum Gualtherum</hi> vocat, ut
+videre est apud citatum Oudinum: ut adeo Gualthero de Castellione singulari quadam ratione ac praerogativa
+qua ab aliis ejusdem nominis Gualteris distingueretur, nomen <hi>Magistri</hi> adhaesisse videatur. Itaque si
+quid veritatis haec conjectura habet, Galtheri nostri aetas facile post alios definiri potest, qui Gualtherum
+de Castellione anno 1201 obiisse scribunt. Verum quia rationum nostrarum infirmitatem ipsi probe perspectam
+habemus, rem hanc omnem in medio relinquere satius putamus. Porro quisquis demum noster
+Galtherus fuerit, opusculum suum adversus eos praecipue edidisse videtur qui quasdam in Deo <hi>proprietates
+vel relationes,</hi> quae non sint idem quod Deus, <hi>sed aliae res quam Dei substantia,</hi> esse contendebant, quos
+capite IV auctoritate ac ratione refellit. Capite sequenti <hi>praeterire noluit quorumdam profanas novitates, quorum,</hi> 
+inquit, <hi>stultitia per Dei potentiam, et sapientiam, et bonitatem existimat discernendas, soli Patri omnipotentiam,
+soli Filio sapientiam, soli Spiritui sancto bonitatem assignans; quod homines imperitos, et fere
+totius veritatis ignaros adinvenisse manifestum est.</hi> Tum post quaedam subdit: <hi>Tribus ergo omnipotentia,
+tribus sapientia, tribus convenit benignitas. Et mirum est qualiter illi insensati homines contra tot auctoritates
+in hac veritate concordantes audeant suos errores inducere, quibus contra veritatem fidei catholicae
+impune mentiri non sufficit, sed apud vulgus illitteratum nomen suum gloriantur per sua figmenta diffamare,
+insuper addentes, se ad plenum cognoscere in unitate divinae substantiae esse genituram Filii a Patre, et
+processionem ab utroque Spiritus sancti,</hi> etc. Ad ultimum concludit et inculcat Galtherus, quod et alias
+agit, <hi>nulli tantam inesse debere dementiam, ut hoc divinae naturae secretum incomprehensibile conetur
+acumine sui ingenii comprehendere, et tanquam comprehensum praesumat aliis jactanter explanare; et econtra
+nullum adeo esse debere obstinatum, ut ideo credere nolit, quia ad plenum non intelligit inscrutabilia mysteria
+sanctae Trinitatis: sed quicunque,</hi> ait, <hi>dubitare incipit, quia non intelligit recurrat ad supradictas auctoritates,
+quae affirmant neminem in hac vita de Deo habere perfectam notitiam, quibus instructus incipiat de Deo
+credere, quod credidit Petrus. Hujus umbra infirmos sanavit, et alii martyres et confessores, quorum sanctitas
+non solum in vita, sed et post mortem miraculis incomparabilibus innotuit. Quod si contigerit argumentis
+dialecticis, quae juxta solitum naturae cursum et usus vocum inventa sunt, vel Judaeum vel haereticum impugnare
+veritatem catholicam, quae est de natura divinae substantiae, omnia ineffabiliter transcendente, quamvis
+catholici nequeant humana ratione refellere, tamen nihilominus in fide, quae tantis auctoritatibus munita
+est, constanter permaneat, memoriter recolens, illam fidem non habere meritum, cui humana ratio praebet
+experimentum.</hi> Haec Galtherus, quibus in quaestione difficillima nihil salubrius praecipi potuisset. Caeterum
+eruditum lectorem advertimus, non nisi jam excusa hac parte duo nos manuscripta ejusdem opusculi
+exempla etiam in bibliotheca Mellicensi reperisse, a quorum tamen utroque nomen Galtheri abest. Prius
+exstat in codice chartaceo 4º, signato lit. Q, 4, manu saeculi decimi quinti exarato, in quo <hi>incipit Tractatus
+utilis de Trinitate personarum et unitate essentiae in divinitate: Credo unum Deum esse,</hi> etc., et, <hi>explicit
+Tractatus perutilis et catholicus de beatissima Trinitate.</hi> Alterum habetur in codice chartaceo, in 12º,
+notato lit. II, 44, in quo addit scriba Joannes de Wailhaim, Mellicensis, vir accuratus et doctus, auctorem
+hujus <hi>perutilis et catholici tractatus ignorari, nec in exemplari</hi> ex quo eum anno 1469 exscripsit, <hi>fuisse
+titulum praenotatum.</hi> Quae si prius nobis constitissent, variantes ex utroque codice lectiones colligere non
+praetermisissemus. Ast nunc re non amplius integra id unum notamus, capite 8 post init. pro. <hi>sunt essentialia,</hi> 
+recte nos legendum suspicatos esse, <hi>sunt enuntiabilia,</hi> quam lectionem uterque codex Mellicensis
+retinet.</p>
+</div>
+      <div type="textpart" n="2">
+        <head>INCIPIT TRACTATUS MAGISTRI GALTHERI DE TRINITATE.</head>
+<div type="textpart" n="1">
+          <head>CAP. I. <hi>Deus unus incorporeus, omnipotens, aeternus, omnium creator, immutabilis, immensus, simplex, sapiens et justus est, idque non ratione quadam adventitia, sed essentialiter.</hi> </head>
+<pb ed="PL" n="575A"/>
+<p>Indubitanter credo unum Deum esse et non plures,
+<pb ed="PL" n="576A"/>
+juxta Moysen: <hi>Audi, Israel, quia Dominus Deus
+unus est <note>(Deut. VI)</note>
+            </hi>. Quem credo incorporeum,
+juxta illud evangelicum Joannis: <hi>Spiritus est Deus,
+et eos, qui adorant, oportet in spiritu et veritate
+adorare <note>(Joan. IV)</note>
+            </hi>. Credo etiam omnipotentem,
+<pb ed="PL" n="577A"/>
+juxta illud Psalmistae: <hi>Omnia quaecunque voluit,
+fecit <note>(Psal. CXIII)</note>
+            </hi>. Et juxta illud Apostoli: <hi>Voluntati
+ejus quis resistit? <note>(Rom. IX.)</note>
+            </hi> Credo et aeternum,
+et omnium creatorem, juxta illud: <hi>In principio
+creavit Deus coelum et terram <note>(Gen. I)</note>
+            </hi>. Et illud: <hi>Qui vivit in aeternum, creavit omnia simul 
+ <note>(Eccli.
+XVIII)</note>
+            </hi>. Credo et immutabilem, juxta illud Psalmistae: <hi>Mutabis eos et mutabuntur; tu autem idem
+ipse es 
+ <note>(Psal. CI)</note>
+            </hi>. Et illud Jacobi apostoli: <hi>Apud
+quem non est transmutatio, nec vicissitudinis obumbratio <note>(Jac. I)</note>
+            </hi>.
+Credo et ubique praesentem, ubique
+essentialiter totum, juxta illud: <hi>Si descendero in
+infernum, ades; si ascendero in coelum, tu illic
+es. <note>(Psal. CXXXVIII)</note>
+            </hi>. Et illud prophetae: <hi>Coelum et
+terram ego impleo <note>(Jer. XXIII)</note>
+            </hi>. Credo et simplicem,
+<pb ed="PL" n="577B"/>
+et nullius rei extrinsecae capacem, nec aliquid a
+sua substantia divisum in se continentem. Quamvis
+enim sapiens et justus sit, et aliis designetur nominibus,
+quibus, quando de homine loquimur, diversas
+enuntiamus proprietates; tamen per ea nihil
+aliud de Deo, quam divinam enuntiamus essentiam,
+quia nihil aliud est in Deo sapientia vel justitia,
+quam divina substantia. Unde fit, ut non
+solum Deus dicatur sapiens, sed ipsa sapientia. Et
+cum audimus: Deus est sapiens, Deus est sapientia,
+ex his verbis diversis eumdem concipimus intellectum.
+Cum tamen dicitur: Deus est sapiens, Deus
+est justus, Deus est misericors, diversos intellectus
+videmur concipere, non pro diversitate proprietatum,
+quae nullae in Deo sunt, sed ex diversitate effectuum,
+<pb ed="PL" n="577C"/>
+quos Deus in creaturis operatur. Cum enim
+audimus, Deum esse sapientem, inde conjicimus,
+nunquam aliquid eum egisse, nisi cum summa ratione.
+Quando audimus, Deum esse justum, animadvertimus
+eum juste judicare, non remisse.
+Quando audimus Deum misericordem, perpendimus
+eum misericorditer indulgere.</p>
+</div>
+
+<div type="textpart" n="2">
+          <head>CAP. II. <hi>In unitate divinae substantiae tres sunt personae, seu hypostases, Pater, Filius, et Spiritus sanctus.</hi> </head>
+<p>Praeterea confiteor in unitate illius divinae substantiae
+tres esse personas, vel, ut Graeci dicunt, tres
+hypostases subsistentes, quarum una Pater, alia
+Filius, alia Spiritus sanctus vocatur. De existentia
+<pb ed="PL" n="577D"/>
+autem et pluralitate harum personarum multa inveniuntur
+testimonia in Scripturis sacris tam Novi
+quam Veteris Testamenti. De Patre et Filio legitur
+in Psalmista: <hi>Dominus dixit ad me: Filius meus
+es tu, ego hodie genui te <note>(Psal. II)</note>
+            </hi>. De Filio, id est
+sapientia Patris in Proverbiis Salomonis: <hi>Ego jam
+concepta eram, nec dum fontes aquarum eruperant,
+ante colles ego parturiebar, adhuc terram non fecerat <note>(Prov. VIII)</note>
+            </hi>.
+De Spiritu sancto legitur in Genesi: <hi>Spiritus Domini ferebatur super aquas 
+ <note>(Gen. I)</note>
+            </hi>. De
+Patre et Filio in Evangelio Joannis: <hi>Pater enim
+diligit Filium, et omnia monstrat ei <note>(Joan. V)</note>
+            </hi>. De
+Spiritu sancto in eodem: <hi>Paracletus autem Spiritus
+sanctus, quem mittet Pater in nomine meo, ille
+vos docebit omnia <note>(Joan. XIV)</note>
+            </hi>. Et haec Trinitas est
+<pb ed="PL" n="578A"/>
+unus Deus, et idem Deus, et eadem substantia,
+licet Arius contradicat. Quod monstrat Dominus in
+Evangelio dicens: <hi>Ego et Pater unum sumus <note>(Joan.
+X)</note>
+            </hi>. Et Joannes in Epistola: <hi>Tres sunt, qui testimonium
+dant in coelo, Pater, Verbum et Spiritus,
+et hi tres unum sunt <note>(Joan. V)</note>
+            </hi>. Firmissime tamen
+credendum est, tres esse personas, quarum una
+non est alia, quae quamvis unum et idem sint in
+substantia Pater, Filius et Spiritus sanctus, tamen
+nec ille Pater, qui est Filius, vel qui est Spiritus
+sanctus; nec ille Filius, qui est Spiritus sanctus,
+sed alius est Pater, alius Filius, alius Spiritus
+sanctus. Quod est contrarium Sabellianae haeresi
+asserenti tria nomina et unam solam personam, et
+eamdem personam esse Patrem et Filium et Spiritum
+<pb ed="PL" n="578B"/>
+sanctum.</p>
+</div>
+
+<div type="textpart" n="3">
+          <head>CAP. III. <hi>Pater a nullo est; Filius a Patre genitus est, ab eodemque procedit; Spiritus sanctus procedit, non gignitur, a Patre et Filio.</hi> </head>
+<p>Ex praedictis itaque auctoritatibus indubitanter constat
+unam totius deitatis esse substantiam, et unius
+substantiae tres esse personas; vel, ut Graeci dicunt,
+tres hypostases <hi>homousion.</hi> Et de earum natura
+personarum sciendum est, quod Pater de nullo est,
+sed Filius et Spiritus sanctus sunt de Patre. Filius
+est de Patre nascendo et procedendo. Filii genituram
+a Patre testatur Psalmista dicens: <hi>Ante Luciferum
+genui te <note>(Psal. CIX)</note>
+            </hi>. Et quod a Patre procedat,
+ostendit ipse dicens: <hi>Ego ex Deo processi et
+veni <note>(Joan. VIII)</note>
+            </hi>. Spiritus autem sanctus de Patre
+<pb ed="PL" n="578C"/>
+est non nascendo, sed procedendo, uterque enim
+procedit a Patre, sed ineffabili dissimilique modo.
+Quod autem Spiritus sanctus a Patre procedat, haec
+verba demonstrant Domini: <hi>Paracletus, quem ego
+mittam vobis a Patre meo, Spiritum veritatis, qui
+a Patre procedit, ille testimonium perhibebit de me <note>(Joan. XV)</note>
+            </hi>.
+Sed nec a Patre solo procedit Spiritus
+sanctus, sed etiam a Filio juxta hoc Evangelium: <hi>Virtus de illo exibat et sanabat omnes 
+ <note>(Luc. VI)</note>
+            </hi>.
+Non enim erat virtus alia, quam Spiritus sanctus,
+qui ab ipso procedebat et sanitatem omnibus conferebat.
+Itaque Spiritus sanctus de utroque non
+nascendo, sed procedendo, et ideo nec Patris nec
+Filii Filius est, sed utriusque Spiritus est. Et quod
+<pb ed="PL" n="578D"/>
+Spiritus sanctus sit amborum, his aliis testimoniis
+comprobatur Dominus in Evangelio Matthaei dicit: <hi>Non enim vos estis, qui loquimini, sed Spiritus
+sanctus Patris vestri, qui loquitur in vobis 
+ <note>(Matth.
+X)</note>
+            </hi>. Apostolus in Epistola ad Romanos: <hi>Qui Spiritum
+Christi non habet, hic non est ejus <note>(Rom. VIII)</note>
+            </hi>.
+Et alibi: <hi>Dominus misit Spiritum Filii sui in corda
+vestra clamantem: Abba Pater <note>(Gal. IV)</note>
+            </hi>.</p>
+</div>
+
+<div type="textpart" n="4">
+          <head>CAP. IV. <hi>Pater a nullo habet, quod habet. Filius omnia sua habet a Patre. Spiritus sanctus quidquid habet, habet a Patre et Filio, non per gratiam, sed naturaliter: ex quo tamen non sequitur, ullam in divinis personis minoritatem esse.</hi> </head>
+<p>Quemadmodum autem Pater de nullo est, ita
+a nullo habet, quidquid habet; sed quidquid habet
+<pb ed="PL" n="579A"/>
+Filius, a Patre habet, et Spiritus sanctus similiter.
+A Patre enim, de quo suum esse habet, et omnia,
+quaecunque habet. Dicit enim Filius in Evangelio
+Matthaei: <hi>Omnia mihi tradita sunt a Patre meo <note>(Matth. XI)</note>
+            </hi>.
+Et in Evangelio Joannis: <hi>Sicut habet
+Pater vitam in semetipso, sic dedit et Filio vitam
+habere in semetipso <note>(Joan. V)</note>
+            </hi>. Nec solum habet a
+Patre Spiritus sanctus, id quod habet, sed etiam
+a Filio, a quo habet esse, quemadmodum a Patre.
+Et quod Spiritus sanctus habeat ab alio hoc, quod
+habet, legitur in Evangelio Joannis hoc modo: <hi>Cum venerit ille Spiritus veritatis, docebit vos omnem
+veritatem. Non enim loquetur a semetipso, sed quodcunque
+audiet, loquetur 
+ <note>(Joan. XVI)</note>
+            </hi>. Et quidquid
+habent Filius et Spiritus sanctus, naturaliter habent,
+<pb ed="PL" n="579B"/>
+et non per gratiam; si enim haberent per
+gratiam, jam essent Patre minores, ex cujus gratia
+et beneficio hoc haberent. Sed, quamvis dicat Filius: <hi>Pater major me est 
+ <note>(Joan. XIV)</note>
+            </hi>, quod ad naturam
+hominis referendum est, tamen secundum
+naturam divinam aequalis est Patri Filius, dicente
+Apostolo: <hi>Qui, cum in forma Dei esset, non rapinam
+arbitratus est, esse se aequalem Deo <note>(Philip. II)</note>
+            </hi>.
+Itaque, in quantum Deus est, Filius est aequalis
+Patri. Tanta est enim in sanctissima Trinitate
+aequalitas, ut in ea nulla persona sit major alia,
+nec etiam tres simul majores sint una sola. Quod
+animadvertere potest, quicunque praecedentibus
+fidem adhibens, unamquamque personam de illis
+tribus credit esse simplicem Dei substantiam, et
+<pb ed="PL" n="579C"/>
+tres simul credit esse unam eamdem simplicem
+substantiam. Est etiam Filius Patri coaeternus,
+quamvis a Patre sit, velut (licet) splendor ab igne
+sit, igni tamen coaequaevus. Est etiam Deus et
+Creator, quemadmodum et Pater, juxta illud Joannis
+Evangelistae: <hi>In principio erat Verbum, et Verbum
+erat apud Deum, et Deus erat Verbum <note>(Joan. I)</note>
+            </hi>.
+Et paulo post: <hi>Omnia per ipsum facta
+sunt, et sine ipso factum est nihil <note>(ibid.)</note>
+            </hi>. Et in Proverbiis
+Salomonis legitur de Sapientia Patris, id
+est de Filio: <hi>Quando praeparabat coelos, aderam;
+quando appendebat fundamenta terrae, cum eo eram
+cuncta componens <note>(Prov. VIII)</note>
+            </hi>. Similiter Spiritus
+sanctus, aequaliter et coaeternus est Patri et Filio,
+et Deus est, et Creator, de quo legitur in libro Job:
+<pb ed="PL" n="579D"/> <hi>Spiritus Domini fecit me 
+ <note>(Job XXXIII)</note>
+            </hi>. Et alibi: <hi>Spiritus ejus ornavit coelos 
+ <note>(Job XXVI)</note>
+            </hi>. Palam est
+ergo, Filium, quamvis de Patre sit, verum esse
+et perfectum Deum, de Deo Patre, lumen de lumine,
+principium de principio, sapientiam de sapientia.
+Et haec omnia vere possunt dici de Spiritu
+sancto.</p>
+</div>
+
+<div type="textpart" n="5">
+          <head>CAP. V. <hi>Tota Trinitas, ejusdemque ad extra operatio prorsus inseparabilis est, et quidquid operatur una persona, id operantur et reliquae. Solvuntur objectiones contra hanc doctrinam.</hi> </head>
+<p>Praeterea illa superiora, quae de sanctissima Trinitate
+commemorata sunt, a quolibet fideli firmiter
+credenda sunt, totam Trinitatem, cum sit ejusdem
+<pb ed="PL" n="580A"/>
+substantiae, esse penitus inseparabilem, quod testantur
+verba Domini Philippo dicentis: <hi>Nescis quia ego
+in Patre, et Pater in me est? qui videt me, videt et
+Patrem <note>(Joan. XIV)</note>
+            </hi>. Ex quibus verbis non tantum
+agnoscitur Patrem, et Filium, et Spiritum sanctum,
+nullatenus aliquo spatio a se disjungi, sed etiam
+Patrem esse in Filio et unumquemque in alio. Sicut
+autem tota Trinitas inseparabilis est, ita omnis
+ejus operatio est inseparabilis; nam quidquid operatur
+Pater, id penitus operatur Filius et Spiritus
+sanctus, quod de Patre et Filio declaratur in Evangelio
+Joannis his verbis: <hi>Quaecunque Pater operatur,
+eadem Filius operatur et similiter <note>(Joan. V)</note>
+            </hi>. Quod
+autem Filius et Spiritus sanctus cum Patre, qui
+creavit omnia, sint inseparabiliter operati in faciendis
+<pb ed="PL" n="580B"/>
+creaturis, testatur Psalmista dicens: <hi>Verbo Domini
+coeli firmati sunt, et Spiritu oris omnis virtus
+eorum <note>(Psal. XXXII)</note>
+            </hi>. Itaque quidquid operatur
+unus, operatur et alius.</p>
+<p>Sed istam unitatem aliquis infirmare volens opponit:
+Si inseparabiliter operatur Trinitas, tunc Filius
+se ipsum genuit, quia Pater Filium genuit, et
+Pater procedit ab alio, quia Spiritus sanctus procedit
+ab alio. Sic autem opponenti respondetur; quia
+nihil Deus operari dicitur, nisi respectu creaturae.
+Non ergo generare Filium, vel ab alio procedere
+alicujus divinae personae est operatio: nam si esset
+operatio Patris generare Filium, sequeretur ut idem
+esset Filius operatus, vel esset falsum omnia Filium
+operari quae Pater operatur.</p>
+<p>
+            <pb ed="PL" n="580C"/>Sed iterum opponitur: Si Trinitas inseparabilis
+est, et inseparabiliter operatur, tunc carnem assumpserunt
+Pater et Spiritus sanctus, et sunt incarnati,
+quia Filius carnem assumpsit, et est incarnatus.
+Ad quod respondendum est: Quanquam inseparabilis
+sit Trinitas, et inseparabiliter operatur, tamen
+aliquid convenit uni de personis, quod minime convenit
+aliis. Hoc autem ex ipsarum creaturarum similitudine
+potest agnosci. In radio namque solis sunt
+inseparabiliter, adjunguntur splendor et calor, et
+calor explicat, et splendor illuminat. Similiter ad
+faciendum sonum in cithara inseparabiliter operatur
+manus, dum tangit, et chorda, dum tangitur, et tamen
+aliud convenit manui, aliud chordae; nam sola
+<pb ed="PL" n="580D"/>
+manus pulsat, et sola chorda resonat. Ita in sancta
+Trinitate quaeque persona operata est incarnationem
+Filii, et tamen soli Filio convenit illa operatio
+et carnis assumptio. Potest autem aliquem movere,
+quod Scriptura quoque dixit, Christum conceptum
+esse et natum de Spiritu sancto, tanquam soli Spiritui
+sancto opus incarnationis ascribendo, quam
+tota Trinitas est operata. Sed sciendum est quod
+Spiritus sanctus cum sit Deus, et Patri et Filio consubstantialis,
+tamen amborum est donum. Ut ergo
+ex gratia et dono Dei, non propter hominum merita,
+Dei Filium carnem assumpsisse appareret, ad nos
+instruendos providit Scriptura divina, Christum esse
+natum ex Spiritu sancto, tanquam incarnatum Dei
+donum. Satis apparet ex superiori similitudine
+<pb ed="PL" n="581A"/>
+quod, licet Trinitas inseparabiliter operetur, tamen
+solus Filius carnem assumpsit, sicut solus Spiritus
+sanctus in columbae specie apparuit, et solius Patris
+vox audita est, dicentis ad Filium: <hi>Hic est Filius
+meus dilectus, in quo mihi bene complacui <note>(Matth.
+XVII)</note>
+            </hi>.</p>
+</div>
+
+<div type="textpart" n="6">
+          <head>CAP. VI. <hi>Quidquid de Deo dicitur substantialiter, omne illud de Patre et Filio, et Spiritu sancto pariter enuntiatur. An dicere liceat in Trinitate esse tres naturae rationalis substantias individuas?</hi> </head>
+<p>Superioribus est adjungendum quod, quidquid de
+Deo dicitur substantialiter, id est quidquid ab
+aeterno sine respectu convenit divinae substantiae,
+omne illud de Patre et Filio et Spiritu sancto pariter
+enuntiatur. Sicut enim Pater est omnipotens, sapiens,
+aeternus, justus et misericors, ita Filius est
+<pb ed="PL" n="581B"/>
+omnipotens, sapiens, aeternus, justus et misericors,
+et Spiritus sanctus similiter. Nec tamen aliquatenus
+dicendum est, Patrem, et Filium, et Spiritum sanctum
+tres deos esse, tres omnipotentes. Quia ne
+Pater, et Filius et Spiritus sanctus tres esse divinae
+putarentur substantiae, quod esset sanae fidei contrarium,
+et Deitati dicenti: <hi>Ego et Pater unum sumus <note>(Joan. X)</note>
+            </hi>,
+fere nullum nomen de illis essentiari permissum
+est. Nam quod Latini Patrem et Filium et
+Spiritum sanctum tres dicunt esse personas, Graeci
+vero tres hypostases, ad pluralitatem personarum
+insinuandam, seu ad hoc demonstrandum (fit), quod
+Pater non est Filius, vel Spiritus sanctus, nec Filius
+est Pater, vel Spiritus sanctus, nec Spiritus
+<pb ed="PL" n="581C"/>
+sanctus Pater est vel Filius, sed alius est Pater,
+alius Filius, alius Spiritus sanctus. Itaque tres personas,
+non tres deos dicimus, non tres omnipotentes;
+quamvis, teste Augustino in libro <hi>De Trinitate,</hi> 
+persona nomen substantiale est, ac sine respectu
+dicitur; et cum personam dicimus, nihil aliud quam
+essentiam rationalem nominamus. Quod cum sit,
+tamen ad pluralitatem praedictam designandam consuetudo
+Latinae Ecclesiae confitetur, esse aliam personam
+Patris, aliam Filii, aliam Spiritus sancti;
+nec tamen audet quis confiteri aliam esse essentiam
+Patris, aliam Filii, aliam Spiritus sancti, ne
+plures dii et essentiae audiantur. Unde manifestum
+est quod, sicut non dantur tres dii, ita nec tres
+personae dicerentur, si competentiora haberentur
+<pb ed="PL" n="581D"/>
+verba, quibus pluralitas Patris et Filii et Spiritus
+sancti convenientius monstraretur. Non enim hoc
+dicitur, ut personae dictum intelligatur, et ut essentialiter
+diversitas astruatur, sed ne Patris et Filii et
+Spiritus sancti pluralitas taceatur. Et quamvis tres
+personas dicimus, et distinctio personae sit naturae
+rationalis substantia individua, non tamen audemus
+dicere, Patrem et Filium et Spiritum sanctum esse
+tres naturae rationalis substantias individuas. Sic
+enim tres divinas substantias et tres deos videremur
+asserere. Sicut autem ad unitatem essentiae
+confirmandam unum et non tres deos dicimus . . . . . . .
+ne personarum pluralitas negari videatur.</p>
+<p>Legitur etiam quodam loco, ad earumdem personarum
+pluralitatem et aequalitatem asserendam,
+<pb ed="PL" n="582A"/>
+quod ipsae coaeternae, sicut sunt et cooequales. Ex
+cujus locutionis similitudine videtur appellari eas
+consubstantiales et coomnipotentes; sed, quia non
+invenitur his verbis usa auctoritas, non est de illis
+temere praesumendum. Nam cum Apostolus profanas
+verborum novitates evitari jubeat, id maxime
+est observandum, cum de divinitatis essentia et
+distinctione personarum loquimur, in qua re sine
+periculo non erratur. Profanas autem novitates appellamus
+non solum eas quae haeresim profitentur,
+sed etiam eas quae, quamvis sana fide exponi valeant,
+tamen, quia inusitatae sunt, contra fidem aliquid
+novi videntur asserere. Si quando ergo vocum
+pronuntiationes proponantur incognitae, et causa
+novitatis sive ostentationis excogitatae, melius esse
+<pb ed="PL" n="582B"/>
+arbitror sensum earum pie ignorare, quam de illis
+aliquid temere diffinire. Jam satis apparet ex praedictis,
+qualiter Dei substantialia nomina de singulis
+sint enuntianda personis.
+</p>
+        </div>
+
+<div type="textpart" n="7">
+          <head>CAP. VII. <hi>De singulis personis etiam praedicantur, quae Deo conveniunt ab aeterno respectu naturae, uti et ea, quae respectu creaturae Deo temporaliter competunt. Solus Filius carnem assumpsit in tempore. Deus nullo afficitur accidente, sed invariabiliter permanens diversa sortitus est nomina ex rerum varietate, quam fecit.</hi> </head>
+<p>Sicut autem nomina substantialia de unaquaque
+persona enuntiantur singulariter, ita enuntiantur
+etiam illa, quae Deo conveniunt ab aeterno respectu
+naturae, veluti haec nomina, <hi>praescius, providus,</hi> et
+<pb ed="PL" n="582C"/>
+similia, quae ideo conveniunt Deo ab aeterno, quia
+praescivit et providit omnia ab aeterno, antequam
+fierent. Similiter de unaquaque persona singulariter
+enuntiantur illa nomina, quae respectu creaturae
+competunt Deo temporaliter, velut haec nomina: <hi>Dominus, creator, miserator;</hi> 
+ non enim Deus teste
+Augustino <hi>De Trinitate,</hi> ante fuit Dominus, quam
+esset ejus servus; itaque temporaliter coepit esse
+Dominus, quando creatura in tempore facta coepit
+ei servire. Similiter Deus coepit esse Creator in
+tempore, quando fecit creaturas, non enim creavit
+eas ab aeterno, nec Creatori sunt coaeternae, sicut
+quidam aestimant occasione horum verborum: <hi>Omnia in ipso vita erant,</hi> 
+ quae sic sunt exponenda:
+in ipsius praescientia, quae est vita ex se vivens, et
+<pb ed="PL" n="582D"/>
+alia vivificans, erant omnia ordinata et cognita,
+tanquam personaliter existentia. Verum est ergo ex
+tempore Deum esse Dominum et Creatorem, et cum
+Pater sit Dominus et Creator, et Filius, similiter
+et Spiritus sanctus, non tamen tres sunt domini,
+vel tres creatores, sed sunt unus et idem Dominus
+et Creator, et tamen de illis pluraliter dicitur: <hi>Ipsi
+tres mundum creaverunt.</hi> Quod autem pro nominali
+voce et verbali possint pluraliter designari, manifeste
+apparet ex supra positis verbis Joannis apostoli
+dicentis: <hi>Tres sunt, qui testimonium dant in
+coelo, Pater, Verbum et Spiritus <note>(I Joan. V)</note>
+            </hi>.</p>
+<p>Hic animadvertendum est, quod solus Filius carnem
+assumpsit in tempore; unde illi soli competit
+incarnatum esse in tempore, quia incarnatus homo
+<pb ed="PL" n="583A"/>
+Christus appellatur. Nam, quamvis verum sit, quod
+fuit semper, sicut ipse nobis insinuat, dicens: <hi>Antequam Abraham fieret, ego sum 
+ <note>(Joan. VIII)</note>
+            </hi>, tamen
+hoc nomen ei ex carnis assumptione temporaliter
+et non ab aeterno convenit, quod tali similitudine
+innotescere potest. De Abraham in extremo
+die vitae suae verum fuit dicere: Iste senex Abraham
+habitavit in Ur Chaldaeorum; nec tamen conveniebant
+ipsi illa duo nomina, id est senex et
+Abraham: quando in Ur habitavit. Itaque illa praedicta
+nomina de solo Filio enuntiantur, nec videntur
+esse relativa, cum superiora respectu creaturae
+Deo convenientia de singulis dicantur personis, et
+sint relativa. Potest autem ex supra dictis conjici,
+Deo aliquid accedere, et Deum esse mutabilem
+<pb ed="PL" n="583B"/>
+ideo, quod quaedam nomina habet ex tempore. Sed
+sciendum est, quod omnia, quae Deus fecit, sine
+labore et motu suo regit, et pro nutu suo variat,
+purae et perfectae simplicitatis et immutabilitatis
+statum non excedens. Non enim ideo de malis
+irasci, vel de bonis gaudere dicitur, quod aliquatenus
+motum irae, vel gaudii more animi humani
+patiatur; sed quia tanquam iratus peccatoribus apparet
+eos puniendo, justus velut gaudens praemia
+conferendo. Itaque nullo penitus afficitur accidente,
+sed invariabiliter permanens diversa sortitus est
+nomina ex rerum varietate, quam fecit.
+</p>
+        </div>
+
+<div type="textpart" n="8">
+          <head>CAP. VIII. <hi>Quid de singulis in Trinitate personis praedicandum sit quoad praedicata relativa? Licet omnes tres personae sint unus Deus, et unus Deus sit Trinitas, non tamen ideo triplex appellandus est Deus.</hi> </head>
+
+<pb ed="PL" n="583C"/>
+<p>His praedictis ergo adjungendum videtur esse,
+quaedam alia esse nomina, quae non de omnibus
+communiter, sed quaedam distincte et relative de
+quibusdam personis ab aeterno sunt enuntiabilia.
+Nam solus Pater ad Filium relative dicitur Pater
+gignens, generans, et si quid his simile invenitur.
+Et haec nomina de aliis non enuntiantur personis.
+Nam quod tota Trinitas et unaquaeque persona
+translative Pater quasi Creator et rector universae
+creaturae dicitur, similiter solus Pater ingenitus,
+qui, quantum ad vocem, nihil aliud esse videtur,
+quam non genitus. Sed, cum Spiritus sanctus, qui
+non genitus, tamen non dicatur ingenitus; apparet,
+<pb ed="PL" n="583D"/>
+quod Pater ingenitus dicitur, ideo, quia nec
+est genitus, nec est de alio. Non autem substantiale
+nomen est ingenitus; sed de Patre dicitur per
+abnegationem relativi, id est geniti, quod Patri non
+convenit, Filio autem conveniunt haec nomina alia, <hi>Verbum, Filius, natus, genitus, generatus,</hi> 
+ et alia
+nativitatem significantia. Substantialia quoque geniturae
+determinatione apposita efficiuntur Filii
+persona, velut <hi>genitus Deus, sapientia nata;</hi> et his
+omnibus nominibus Filius ad Patrem relative dicitur.
+Solet et hoc nomine quandoque Filius <hi>sapientia</hi> 
+sine determinatione posita designari, sicut plerumque
+fit in Proverbiis Salomonis, et tamen est substantionale
+trium personarum; nam Pater est sapientia,
+et Filius est sapientia, et Spiritus sanctus
+<pb ed="PL" n="584A"/>
+est sapientia. Haec autem videntur Spiritus sancti
+persona esse, id est <hi>Spiritus sanctus, donum, procedens,</hi> 
+quando notat processionem Spiritui sancto
+convenientem. Etenim Filio convenit quodam diverso
+modo procedere a Patre, et tamen videtur
+posse procedens appellari: propterea <hi>Spiritus,
+amor, charitas, dilectio,</hi> et similia de Spiritu sancto
+distincte et relative solent dici, et maxime determinationibus
+appositis, veluti, dum dicitur charitas
+Patris, aut Filii. Cum enim sine determinationibus
+profertur, non solum de Spiritu sancto relative,
+sed etiam de aliis personis substantialiter possunt
+enuntiari. Est enim Pater charitas, et Filius charitas
+et Spiritus sanctus charitas. Conjicitur ex verbis
+Augustini, quod haec appellatio, id est <hi>Spiritus
+<pb ed="PL" n="584B"/>
+sanctus</hi> in communi significatione de singulis dicatur
+personis. Dixit enim, Spiritum sanctum,
+quia utriusque Spiritus est, communi utriusque
+nominatione appellari; uterque enim, id est Pater
+et Filius, et Spiritus, et sanctus est, et illis superioribus
+nominibus Spiritus sanctus ad Patrem et Filium
+relative dicitur. Procedens enim a Patre et
+Filio dicitur; et quamvis nullum nomen Patris et
+Filii personae videatur construi relative cum illo
+nomine Spiritus sanctus, qui est procedens, sive
+Spiritus, non minus tamen Spiritui sancto convenit
+relative dici procedentem sive Spiritum sanctum;
+quod exemplo tali clarius esse potest; si nullo nomine
+dominus ad servum diceretur, non minus
+tamen relative competeret esse servum. Praeterea
+<pb ed="PL" n="584C"/>
+est unum nomen, id est <hi>Trinitas,</hi> quod de nulla
+personarum singulatim dicitur. Non enim Pater
+est Trinitas, vel Filius, vel Spiritus sanctus, sed
+tres personae simul, id est Pater, et Filius et Spiritus
+sanctus sunt Trinitas, et Trinitas est Pater, et
+Filius, et Spiritus sanctus. Verum est etiam, quod
+Trinitas, id est tres personae omnes sunt unus Deus,
+et unus Deus est Trinitas, id est tres personae, non
+tamen ideo triplex appellandus est Deus. Potest
+autem hoc nomen Trinitas collectim appellari, cum
+de nulla personarum per se dicatur, sed simul de
+omnibus, nec est substantiale nomen, sed pluralitatem
+designat personarum.</p>
+</div>
+
+<div type="textpart" n="9">
+          <head>CAP. IX. <hi>Mysterium Trinitatis humanae animae similitudine declaratur.</hi> </head>
+<p>
+            <pb ed="PL" n="584D"/>Superius multis auctoritatibus probatum est,
+unam totius Deitatis esse substantiam, et esse tres
+personas unius substantiae. Cujus rei profunditatem,
+quamvis impossibile humano ingenio ad plenum
+comprehendere, tamen ipsius divinae Trinitatis
+aliquam similitudinem in natura creaturarum,
+quamvis multum dissimilium, licet qualitercunque
+investigare, dicente Apostolo: <hi>Invisibilia ejus a
+creatura mundi per ea, quae facta sunt, intellecta
+conspiciuntur <note>(Rom. I)</note>
+            </hi>. Relictis autem ad praesens
+aliis, inspiciamus naturam animae rationalis, quam
+imaginem Dei factam esse Scriptura testatur.
+Anima igitur substantia est corporea [ <hi>leg.</hi> incorporea],
+et comparatione corporum simplex, nec
+<pb ed="PL" n="585A"/>
+partibus suis diversa locorum occupans spatia:
+Quae, cum sit sui memor, se quandoque considerat,
+et cognoscit, et cognitam se diligit. Sunt itaque
+in eadem simplici substantia animae tria, scilicet <hi>memoria, notitia, amor;</hi> 
+ et cum verissime dici potest,
+memoriam non esse notitiam vel amorem,
+sed illa tria a se invicem distincta sunt, tamen non
+sunt illa tres substantiae, nec sunt aliud, quam
+anima et ejus substantia. Et in illis tribus attendendum
+est, quod ex memoria procedat notitia, et
+amor sive voluntas ex utraque parte. Nec aliquem
+moveat, quod ex memoria procedere dicatur, cum
+prius ex notitia memoria procedere videatur; non
+sicut a notitia provenit memoria, ita secundo per
+memoriam de scientia in anima procedente excitatur
+<pb ed="PL" n="585B"/>
+cogitatio, quae formata, et rei cogitatae adhaerens,
+notitia, sive mentis verbum appellatur. Ipsa
+enim mentis conceptio personae verbum nuncupatur,
+et de ipsa ad vocem exterius sonantem translatum
+est verbi vocabulum. Itaque per memoriam
+excitatur notitia sive verbum, expressam habens
+similitudinem scientiae memoriter procedentis, de
+qua provenit ipsum verbum, et quasi gignitur.
+Continet enim in se verbum prorsus idem, quod
+per scientiam memoria sciebatur; unde imago
+scientiae potest appellari. Jam vero per memoriam
+excitata notitia, id est verbo, subjungitur amor,
+sive voluntas; cum enim ad rem, quam memoriter
+sciebat anima, cogitando pervenit, vult et amat cognoscere
+<pb ed="PL" n="585C"/>
+id, quod cogitando reperit. Ad hujusmodi
+similitudinem animae, licet a divina natura multum
+dissimilem pro posse nostro conemur assignare divinam
+et ineffabilem Trinitatem.</p>
+<p>Una est Dei substantia, simplex et incorporea, et
+unius substantiae tres subsistentiae, tres personae,
+quarum una non est alia, id est Pater, Filius et
+Spiritus sanctus, et hi tres nihil aliud sunt quam
+ipse Deus, et una Dei substantia, velut in eadem
+substantia animae tria sunt, id est <hi>memoria, notitia,
+amor,</hi> quae tria nihil aliud sunt, quam anima. Sicut
+autem in substantia animae procedit a memoria
+notitia sive verbum, ita a Deo Patre, qui de nullo
+est, qui est summa sapientia, genitus est ab aeterno
+Filius, id est Verbum certissima cognitione continens
+<pb ed="PL" n="585D"/>
+quaecunque noscit Pater, et Patris sapientia,
+et Patris imago non incongrue appellatur, cum Patri
+sit expresse similis per omnia. Quia vero Pater
+Filium sibi consubstantialem, et per omnia similem
+diligit, et Filius amat Patrem, qui eum perfectum
+et summe beatum de sua substantia genuit, procedit
+ab utroque amor et benignitas, id est Spiritus
+sanctus, quemadmodum a memoria et notitia
+procedit amor sive voluntas. Et cum istae
+tres personae sint ejusdem substantiae, tamen in
+tantum distinctae sunt quod, sicut sola memoria
+est memoria, et sota notitia est notitia, et solus
+amor est amor, ita solus Pater Pater est, quia solus
+Pater genuit Filium; qui solus Filius Filius est,
+quia solus Filius genitus est; sed Spiritus sanctus,
+<pb ed="PL" n="586A"/>
+qui neque genuit, neque genitus est, nec Pater est
+nec Filius est, sed tantummodo Spiritus sanctus
+est, et utriusque Spiritus est. Est enim attendendum
+quod, quamvis verum sit, Patrem genuisse
+Filium, et Patrem et Filium esse unum Deum, non
+tamen Deus genuit se ipsum. Non enim divina substantia
+se ipsam genuit, nec etiam aliam divinam
+substantiam; sed persona Patris genuit personam
+Filii: similiter, cum Spiritus sanctus procedat a
+Patre et Filio, non tamen Deus procedit a se ipso.
+</p>
+        </div>
+
+<div type="textpart" n="10">
+          <head>CAP. X. <hi>Perfectam summae Trinitatis cognitionem soli in coelis beati habebunt.</hi> </head>
+<p>Satis de sancta Trinitate, quae est incomprehensibilis,
+disseruimus, quantum parvitati nostrae a
+Deo permissum est eam intueri per speculum in
+<pb ed="PL" n="586B"/>
+aenigmate, id est per similitudinem rationalis creaturae,
+et multum ab ea dissimilem. Si quis autem
+desiderat, ut sibi demonstretur evidentiori ratione,
+qualiter in una Dei substantia sine diversitate formarum
+et substantiarum possit esse personarum
+pluralitas, hic attendat memoriter, quod ad hujus
+rei perfectam notitiam nemo, quantumcunque subtilis
+et exercitatus poterit pervenire, quandiu in hac
+vita caro inquietabit animam. Nam illa notitia non
+nisi beatis et jam vita aeterna fruentibus convenit,
+Domino attestante, qui dicit: <hi>Vita aeterna cognoscere
+te Deum unum, et quem misisti Jesum Christum <note>(Joan.
+XVII)</note>
+            </hi>. De hac eadem notitia dicit Dominus ad Moysen: <hi>Non videbit me homo, et vivet 
+ <note>(Exod. XXXIII)</note>
+            </hi>.</p>
+</div>
+
+<div type="textpart" n="11">
+          <head>CAP. XI. <hi>Auctoritate et ratione ostenditur, in Deo nullas esse proprietates vel relationes, quae non sint idem cum Deo, sed aliae res, quam Dei substantia.</hi> </head>
+
+<pb ed="PL" n="586C"/>
+<p>Post alia videtur inquirendum, utrum in Deo
+sint aliquae proprietates, quae non sint idem cum
+Deo, sed aliae res, quam Dei substantia? In quo
+censemus usum communem Ecclesiae esse imitandum,
+et sine haesitatione omni pronuntiandum, neque
+quantitatem, nec qualitatem, nec relationem,
+nec aliquam rem prorsus in Deo esse, quae ab ejus
+substantia sit diversa. Non enim Dominus magnus
+dicitur idcirco, quod in eo sit quantitas, nec justus
+vel bonus idcirco, quod in eo sit qualitas ab eo
+diversa; sed, teste Augustino, sine quantitate magnus,
+<pb ed="PL" n="586D"/>
+sine qualitate bonus intelligitur: et, quamvis in
+divina substantia tres personae sint, quarum una
+non est alia, tamen nullis relationibus sive aliis
+formis inter se differunt; sed quia Deus Filium
+sibi consubstantialem genuit, et quia Patre Filium
+diligente, et Filio Patrem, ab utroque procedit amor
+sive benignitas, id est Spiritus sanctus, idcirco
+pluralitas personarum in Deo est; non quia relationibus
+vel aliquibus rebus a Deo diversis personae
+a se distinguantur; et quia nullius rei diversae admistio
+in Deo sit, non solum rationibus, sed etiam
+auctoritatibus comprobatur. Isidorus dicit:  « Ideo
+Deus dicitur simplex, sive non amittendo quod habet,
+seu quia aliud non est ipse, et aliud, quod in
+ipso est. »  Boetius vero in libro <hi>De Trinitate</hi> eamdem
+<pb ed="PL" n="587A"/>
+simplicitatem Dei affirmans sic dicit:  « Quocirca
+haec vere: unus est, in quo nullus est numerus,
+nullum in eo aliud, praeter id quod est. »  Et
+paulo post:  « Ergo nulla in eo diversitas, nulla ex
+diversitate pluralitas, nulla ex accidentibus multitudo. » 
+Augustinus in septimo libro <hi>De Trinitate</hi> 
+multis praemissis subjungit haec verba:  « Et non
+erit, ibi summa jam simplicitas. Sed absit! ut ita
+sit; quia vere ibi est summe simplex essentia. Hoc
+ergo est ibi esse, quod sapere. »  Et in eodem libro
+dicit:  « Cum conaretur humana inopia loquendo
+proferre ad hominum sensus, quod in secretario
+mentis pro captu teneret de Domino Creatore suo,
+sive per piam fidem, sive per intelligentiam, timuit
+dicere tres essentias, ne intelligeretur in illa summa
+<pb ed="PL" n="587B"/>
+aequalitate ulla diversitas. »  Et paulo post:  « Quibus
+omnibus non diversitatem intelligi voluit, sed
+singularitatem noluit. »  His auctoritatibus monstratum
+est, nihil esse in Deo, quod aliud sit ab
+ipso. Sed idem potest rationibus probari; si enim,
+sicut quidam asserunt, in illa summa Trinitate,
+quae Deus est, non possit alius esse Pater a Filio et
+Spiritu sancto, nisi in eis sint relationes quaedam,
+quibus a se differant Pater et Filius, et Spiritus
+sanctus, liquido apparet, quod nullatenus existere
+possit illa summa Trinitas, quae creavit omnia sine
+admistione et adjutorio rerum a se diversarum.
+Manifestum est etiam, quod in essentia Dei absque
+illarum interventu et auxilio non esset summa sufficientia
+<pb ed="PL" n="587C"/>
+et summa beatitudo, si, tanquam illi asserunt,
+absque illis relationibus non posset Pater generare
+Filium summe bonum, vel Spiritus sanctus
+summe bonus posset ab utroque procedere; jam
+enim absque illis non posset illa incorporalis pulchritudo
+Trinitatis existere, sine qua Deus nullo
+modo esse summe bonus posset. Item si tres relationes
+in Deo sunt, jam praeter Deum sunt tria sine
+principio, et Deo coaeterna, quae nec Creator, nec
+creatura sunt, nec substantiae nec accidentia; in
+Deo enim nullum accidens esse potest. Item si tres
+relationes in Deo sunt, et sunt aliae res, quam divina
+substantia, apparet ab aeterno non fuisse sanctam
+Trinitatem, quae Deus est, sed cum ea quamdam
+aliam relationum Trinitatem, et ita manifestum
+<pb ed="PL" n="587D"/>
+est duas esse trinitates in Deo sibi coaeternas,
+scilicet unam, quae Deus est, et aliam ab ipso diversam.
+Sed de illa trinitate alia in nullo symbolo,
+in nulla synodo, in nulla scriptura canonica aliquid
+propalatum, vel dictum invenitur.</p>
+</div>
+
+<div type="textpart" n="12">
+          <head>CAP. XII. <hi>Ostenditur, sancti Hieronymi sententiam, adversae opinioni nulla ratione suffragari, uti nec verba praefationis in missa de SS. Trinitate.</hi> </head>
+<p>Nec nos latet, quosdam velle existentiam praedictarum
+relationum affirmare ex quibusdam verbis,
+quibus in expositione suae fidei usus est beatus Hieronymus.
+Ut autem ex ipsis verbis Hieronymi evidenter
+appareat, eum aliter sentire, et eos aliter,
+qui relationes asserunt, ipsa Hieronymi verba apponere
+curavimus, quae sunt hujusmodi:  « Tota
+<pb ed="PL" n="588A"/>
+Deitas sui perfectione est aequalis, ut, exceptis vocabulis
+quae proprietatem personarum indicant,
+quidquid de una persona dicitur, de tribus dignissime
+posset intelligi, atque (ut) confundentes
+Arium, unam eamdemque dicimus esse Trinitatis
+substantiam, et unum in tribus personis fatemur
+Deum; ita impietatem Sabellii declinantes, tres
+personas expressas sub proprietate distinguimus,
+non ipsum sibi Patrem, ipsum sibi Filium, ipsum
+sibi Spiritum sanctum esse dicentes; sed aliam Patris,
+aliam Filii, aliam Spiritus sancti esse personam;
+non enim nomina tantummodo, sed etiam nominum
+proprietates, id est personas, vel ut Graeci
+exprimunt, tres hypostasis, hoc est, subsistentias
+confitemur. »  Haec sunt verba Hieronymi, quae quidam
+<pb ed="PL" n="588B"/>
+male exponentes relationum existentiam conantur
+asserere, maxime insistentes his verbis prioribus:
+ « Ut, exceptis vocabulis, quae proprietatem
+personarum indicant, quidquid de una personarum
+dicitur, de tribus dignissime possit accipi. »  Dicunt
+autem, nullam aliam proprietatem personarum his
+verbis significasse Hieronymum, quam earum relationes
+ab ipsarum personarum diversas essentia.
+Quem errorem ipse Hieronymus excludere volens,
+quid in priori parte senserit, in sequenti declaravit,
+ubi ait:  « Non autem nomina tantummodo,
+sed etiam nominum proprietates, id est personas,
+vel ut Graeci exprimunt, hypostases, hoc est subsistentias
+confitemur. »  Hoc autem dicendo manifeste
+insinuat nihil aliud (se) appellare proprietatem
+<pb ed="PL" n="588C"/>
+personarum, quam ipsas personas plures, a se distinctas,
+nec intelligere aliud esse proprietates nominum,
+quam ipsas personas a nominibus designatas,
+cum ipse sensum suum evidenter volens exprimere,
+ita dicat:  « Sed etiam nominum proprietates,
+id est personas. »  Simili modo determinata sunt
+cujusdam praefationis verba in hunc modum prolata:
+ « Ut in confessione verae, sempiternaeque
+Deitatis, et in personis proprietas, et in essentia
+unitas, et in majestate adoretur aequalitas. »  Nihil
+enim aliud in personis proprietas intelligitur, quam
+earum distinctio, nec aliud est earum distinctio,
+quam ipsae personae, quae a se distinctae. Sufficienter
+dictum esse arbitror contra eos, qui ponunt in
+<pb ed="PL" n="588D"/>
+Deo relationes, sive alias a Deo proprietates.</p>
+</div>
+
+<div type="textpart" n="13">
+          <head>CAP. XIII. <hi>Confutatur eorum error, qui soli Patri omnipotentiam, soli Filio sapientiam, soli Spiritui sancto bonitatem tribuendam esse delirant, putantque ac jactant se mysterium sacratissimae Trinitatis comprehendisse.</hi> </head>
+<p>Hoc loco praeterire nolui quorumdam profanas
+novitates, quorum stultitia per Dei potentiam, et
+sapientiam et bonitatem existimat discernendas,
+soli Patri omnipotentiam, soli Filio sapientiam, soli
+Spiritui sancto bonitatem assignans; quod homines
+imperitos, et fere totius veritatis ignaros adinvenisse
+manifestum est. Quis enim non penitus totius
+expers veritatis ignorat, Deum Patrem esse
+sapientem, qui omnia, antequam essent, congruo
+<pb ed="PL" n="589A"/>
+ordine disposuit? Aut quis negat ipsum esse bonum,
+qui sola bonitate sua naturas rationales creatas
+creavit de nihilo, ut suae benedictionis participes
+efficeret? Similiter de Filio nullus dubitare
+debet, quod non sit omnipotens, et bonus, per
+quem omnia facta sunt, et qui bono Patri consubstantialis
+est. De Spiritu sancto similiter nemo dubitet,
+quod non sit omnipotens et sapiens, quia
+ipse <hi>ornavit coelos <note>(Job XXVI)</note>
+            </hi>.</p>
+<p>Tribus ergo omnipotentia, tribus sapientia, tribus
+convenit benignitas. Et mirum est, qualiter illi
+insensati homines contra tot auctoritates in hac
+veritate concordantes audeant suos errores inducere,
+quibus contra veritatem fidei catholicae impune
+mentiri non sufficit, sed apud vulgus illiteratum
+<pb ed="PL" n="589B"/>
+nomen suum gloriantur per sua figmenta diffamare;
+insuper addentes se ad plenum cognoscere
+in unitate divinae substantiae esse genituram Filii a
+Patre, et processionem ab utroque Spiritus sancti.
+Sed eorum contumax praesumptio evincitur a beato
+Clemente, qui dicit:  « Nec quaeratur, quomodo genuit
+Filium, quod angeli nesciunt, et prophetis est
+incognitum. Unde illud dictum est: <hi>Generationem
+ejus quis enarrabit <note>(Isai. LII)</note>
+            </hi>? quando secretam originem
+cum proprio Filio novit ipse solus, qui genuit,
+nec a nobis Deus discutiendus est, sed credendus. » 
+Hoc testimonio sancti Clementis apertissime confutatur
+<pb ed="PL" n="590A"/>
+istorum stultitia, qui se jactant profundum scientiae
+Trinitatis mysterium ad plenum cognoscere. Ergo
+nulli tanta inesse debet dementia, ut hoc divinae
+naturae secretum incomprehensibile conetur acumine
+sui ingenii comprehendere, et tanquam comprehensum
+praesumat aliis jactanter explanare, et
+econtra nullus adeo sit obstinatus, ut ideo credere
+nolit, quia ad plenum non intelligit inscrutabilia
+mysteria sanctae Trinitatis; sed quicunque dubitare
+incipit, quia non intelligit, recurrat ad supradictas
+auctoritates, quae affirmant, neminem in hac vita
+de Deo habere perfectam notitiam. Quibus instructus
+incipiat de Deo credere, quod credidit Petrus.
+Hujus umbra infirmos sanavit, et alii martyres et
+confessores, quorum sanctitas non solum in vita,
+<pb ed="PL" n="590B"/>
+sed et post mortem miraculis incomparabilibus innotuit.
+Quod si contigerit argumentis dialecticis,
+quae juxta solitum naturae cursum, et usus vocum
+inventa sunt, vel Judaeum vel haereticum impugnare
+veritatem catholicam, quae est de natura divinae
+substantiae, omnia ineffabiliter transcendente, quamvis
+Catholici nequeant humana ratione refellere,
+tamen nihilominus in fide, quae tantis auctoritatibus
+munita est, constanter permaneat, memoriter recolens,
+illam fidem non habere meritum, cui humana
+ratio praebet experimentum.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

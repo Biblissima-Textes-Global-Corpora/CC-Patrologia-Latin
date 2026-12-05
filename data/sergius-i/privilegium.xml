@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Privilegium</title>
+      <author><persName>Sergius I</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Sergius I</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">89</biblScope>
+        <biblScope unit="column" from="35A" to="36A"/>
+        <idno type="mlat-text">8394</idno>
+        <idno type="mlat-source">SerI.Privil4</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1390/3378/8394"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Privilegium</head>
+<p>
+          <pb ed="PL" n="35A"/>Sergius gratia Dei pontifex Romanus Heroni Lingonum
+praesuli salutem et apostolicam benedictionem.</p>
+<p>Quamprimum nobis attendendum, charissime, ne
+hostis malignus gregem Christi perturbet aliqua occasione;
+Divionensium namque monachorum martyri
+Benigno sub regione Wlfechranni abbatis devote
+famulantium reclamatio ad nos pervenit, clericos
+jam dicti castri ad se eorumque coemeterium trans
+ferre conari. Hoc, quia praedecessoris mei Joannis
+Benedicti utique successoris, contradicit decretis,
+auctoritate beati Petri et nostra prohibetur sub percussione
+anathematis. Nam sicut Gregorius olim praedecessor
+<pb ed="PL" n="36A"/>
+vester, adhortatu praefati martyris, monasterii
+ipsius constructor, utrisque vivis sancivit unum
+quo sanctus jacet concorditer coemeterium, ita nostrae
+auctoritatis litterae censuerunt corroborandum.
+Quique etiam a torrente qui utrumque Burgum dividit
+auferre ab eo Burgo vel claustro aliquid, excepto
+abbate vel monachis, praesumpserit, simili sententia
+se damnatum noverit. Bene valete. Data per manus
+Joannis, bibliothecarii sanctae sedis apostolicae, anno
+pontificatus domini Sergii universalis papae decimo,
+in sacratissima sede beati Petri apostoli, indictione
+undecima.
+
+</p>
+      </div>
+</div></body></text></TEI>

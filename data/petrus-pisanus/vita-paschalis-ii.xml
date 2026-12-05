@@ -1,0 +1,964 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita Paschalis II</title>
+      <author><persName>Petrus Pisanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Petrus Pisanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">163</biblScope>
+        <biblScope unit="column" from="13" to="28B"/>
+        <idno type="mlat-text">10795</idno>
+        <idno type="mlat-source">PetPis.ViPaIi</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2164/5757/10795"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p>Hermanni Contracti continuator, finiens cum primo hujus pontificis anno, praecedenti quo creatus est,
+sic scribit:  « Romae venerabilis papa Urbanus, hujus nominis secundus, postquam sedem Romanam XI
+annos, menses V gubernavit, post multas tribulationes, tandem IV Kal. Augusti de hac luce migravit. Post
+cujus obitum dominus Paschalis, qui et Regingerus, in ordine CLXII papa, ordinatur; et hoc ex divina revelatione
+factum ubique divulgabatur. Ordinatus est autem a clero et populo, post decessum sui praedecessoris
+die 16 et Nativitatem Domini Romae cum magna pace celebravit. »  Dicitur autem hic pontifex <hi>provinciae
+Flaminiae,</hi> quatenus Tuscia Suburbicaria, in qua procul dubio Bleda est, antiquis <hi>Blera,</hi> XXIV P.
+ M. Roma distans, ad sinistram viae Flaminiae jacet. Historiam ejus, quamvis prolixam, ut a coaevo auctore
+P. scripta exstat in ms. nostro legere placeat. Ordericus Vitalis ait  « quod de Valle Brutiorum monachus
+fuit. »  Fuisse monachum, mox constabit ex Vita: Brutios, vetustum Calabriae populum novi; Vallem
+Brutiorum in Tuscia nullam hactenus reperi: monasterium esse, clarius idem indicat cum ait lib. X:
+ « Defuncto Urbano papa Reinerius, Vallis Brutiorum monachus in Paschalem papam electus est, et die
+16 a transitu praedecessoris » , id est a die 29 Julii,  « canonice consecratus est, »  quod cum dictis et
+dicendis optime congruit, eademque postea in progressu ejusdem libri ante medium idem Vitalis confirmat.</p>
+<p>Auctorem Vitae, cujus nomen initiali duntaxat litterae <hi>P.</hi> scriptum invenimus, <hi>Petrum</hi> vocat Baronius:
+et est verisimile fuisse <hi>Petrum Pisanum,</hi> quem Ciacconius appellat <hi>papae scriptorem:</hi> pro cujus reconciliatione
+eo quod Anacleto antipapae contra Innocentium papam adhaeserit schismaticus, laborandum S. Bernardo
+fuit. Hic Pisanus, uti dixi, de Pisanorum gestis scribere proposuerit, postea quidem presbyter, tunc
+autem cardinalis diaconus; cum forte necdum clericus esset Pandulfus, a cujus stylo, multum alias differenti,
+habebimus duorum sequentium pontificum Vitas. Differt autem in hoc etiam a jam memorato Petro
+Pisano (cum quo alioqui habet initialem nominis litteram <hi>P.</hi> communem) etiam patria, siquidem hanc
+eamdem vero similiter habuit cum suo avunculo Hugone de Alatro.</p>
+<p>Quod bullas hujus pontificis attinet, Doubletus in Historia Sandionysiana, pag. 475, primum Paschalem
+fuisse ait, qui plumbeis bullis, solo pontificis nomine antea notari solitis in parte adversa imprimi fecerit
+SS. Petri et Pauli capita, cum media inter utrumque cruce, sicut originaliter videre est apud Mabillonem
+pag. 447. Quod tamen non statim secuti sunt posteri, cum Dominicus Raynaldus, bibliothecae Vaticanae
+custos, apud Cangium in Glossario, similia curiose scrutatus, neget se taliter signatas bullas antiquiores
+vidisse Adriano IV, qui primum anno 1154 sedere coepit. Cur vero in iisdem bullis imago Petri
+sinistram, Pauli dextram partem occupet, pluribus disserit Leo Allatius lib. I De consensu utriusque Ecclesiae,
+cap. 6.</p>
+</div>
+      <div type="textpart" n="2">
+        <head>INCIPIT VITA.</head>
+
+<pb ed="PL" n="13"/>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="13B"/>Hic puer monachus factus [Cluniaci], philosophantium
+artibus eruditus, pro monasterii sui causis
+agendis, ab abbate sibi injunctis, vicesimo suae
+<pb ed="PL" n="14B"/>
+aetatis anno Romam venit. Quem et monastici ordinis
+sui gravitas, et morum honestas, et solertis ingenii
+circa commissum prudentia, domino Gregorio,
+<pb ed="PL" n="15A"/>
+qui summi pontificatus monarchiam catholica
+soliditate tunc regebat, notum fecit; et vidit eum, et
+expertus est, placuit, retinuit certis temporibus, in
+templo S. Clementis in Urbe presbyterum consecravit.
+Quanta huic postmodum bona successerint,
+in sequentibus audietis.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ Domino Urbano papa magnanimo defuncto,
+ecclesia quae erat in Urbe pastorem sibi dari expetiit.
+Ob hoc Patres cardinales, episcopi, diaconi,
+primoresque Urbis, primiscrinii et scribae regionarii,
+in ecclesia S. Clementis conveniunt. Hic cum de
+multis agitur, subito de hoc commodius placuit.
+Quod compertum viro bono displicuit, volensque
+vitare fugit, latuitque. Sed non diu potuit invisus
+humano latere consilio, quem in multorum salutem
+<pb ed="PL" n="15B"/>
+divini numinis gratia revelare disposuit. Invenitur,
+trahitur in conventum, et convenitur, de fuga
+arguitur a Patribus. « Fugere, inquit ille, me magis
+oportuit, Patres, quam inaequalis sarcinae pondus
+immoderata animi praesumptione subire; nec decebat
+me sacerdotem illius honoris cingulo accingere,
+cujus oneris vinculo involutus succumberem. » 
+ « Non sic, aiunt Patres, non sic facias oportet, sed
+illuc tua se debet cohibere intentio quo divini intuitus
+cognoveris se infigere sapientiam. Ecce te in
+pastorem sibi elegit dari populus Urbis, te eligit
+clerus, te collaudant Patres, denique in te solo totius
+Ecclesiae quievit examinatio. Divinitus ista proveniunt,
+divinitus hic congregati in nomine Domini,
+te ad summi pontificatus apicem et eligimus et
+<pb ed="PL" n="15C"/>
+confirmamus. » </p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ Sic eo diu renitente a primiscriniis et scribis
+regionariis mutato nomine ter acclamatum est, responsumque:
+ « Paschalem papam S. Petrus elegit. » 
+His aliisque laudibus solemniter peractis, chlamide
+coccinea induitur a Patribus et tiara capiti ejus
+imposita, comitante turba cum cantu Lateranum
+vectus, ante eam portam quae est ab australi plaga
+ad basilicam Salvatoris, quam Constantinianam dicunt,
+adducitur: equo descendit, locaturque in sede
+quae ibidem est. Deinde in patriarchale ascendentes
+palatium, ad duas curules devenit. Hic balteo succingitur,
+cum septem ex eo pendentibus clavibus et
+septem sigillis, ex quo sciat se secundum septiformem
+Spiritus sancti gratiam sanctarum Ecclesiarum,
+<pb ed="PL" n="15D"/>
+quibus Deo auctore praeest, regimini, in claudendo
+aperiendoque, tantam rationem providere
+debere quanta solemnitate id quod intenditur operatur.
+Et locatus in utrisque curulibus data sibi
+ferula in manu, per caetera palatii loca, solis pontificibus
+Romanis destinata, solus jam dominus, vel
+<pb ed="PL" n="16A"/>
+sedens vel transiens, electionis modum implevit,
+die altero, mensis sexti XIV die primo consecrandus
+in pontificem.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Consecraturi pontificem pontifices, cum frequentia
+populi plebisque basilicam B. Petri adeunt,
+quorum nomina sunt, Oddo Ostiensis, Mauritius
+Portuensis, Galterius Albanensis, Bozo Lavicans,
+Milo Praenestinus, Otto Nepesinus; et inter missarum
+solemnia, loco et termino quo decuit, manum
+sibi imponunt. Primus in consecratione Oddo
+Ostiensis, qui ad hoc utitur pallio, et benedixit et
+linivit eum chrismate. Catholice igitur a catholicis
+et orthodoxis episcopis in pontificem consecratus,
+translato in se pallio, expletisque quae restabant
+missarum solemniis, cum plenitudine laudum, cum
+<pb ed="PL" n="16B"/>
+ingenti applausu populi plebisque, cum alacritate
+Patrum ac devotione, dominus Paschalis papa II
+coronatus in Urbem rediit.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ Dum haec Romae agerentur Albertus episcopus
+Aletrinus quidquid affuturum esset per oraculum
+vidit. Religioso cultu quaedam persona sibi apparuit,
+quae interroganti quis domino Urbano succederet,
+respondit:  « Rainerius.--Ut quid? »  inquit.
+ « Propter fidem et constantiam, ait ille, elegit eum
+Dominus. »  Et iterum:  « Putasne, inquit ille, vivet?
+--Vivet, ait, sedebitque (et ostendit id scriptum)
+quater quaterni ternique. »  Episcopus, sciturus
+rem, Romam venit: quem ut vidit inthronizatum
+et papam:  « Quod vidi, inquit, Deo gratias,
+video, et tu quantum vives, videas. »  Et ait:
+<pb ed="PL" n="16C"/>
+ « Quater quaterni ternique. Hoc numero decem et
+novem annorum tempus exprimitur, nam cum tot
+dies, hebdomades, et menses eo superstite jam
+transierint, vitam ejus ad totidem annos perduci per
+Dei gratiam exspectamus. »  Robur autem et successus
+ejus in his quae Dei sunt hominumque, multiplicabatur
+atque crescebat devotione solemni, spe
+meliori, gratia certa. Cuncta prospera, cuncta salubria
+in Urbe inveniebantur; quies pro tumultu,
+pax pro bello, pro seditionibus concordiae gratae
+indissociabilesque connectebantur. Omnes gaudebant,
+et coelitus eum advenisse clamabant, et merito
+dominari dicebant debere, qui statum Urbis,
+mores hominum, copias egestatesque cognoverit.
+Is multorum hominum saluti publice privatimque
+<pb ed="PL" n="16D"/>
+providere coepit; omnibus erat amabilis, ab omnibus
+diligebatur, ut tanto affectu in pontificio quisque
+sibi applauderet, quanta familiaritate in sacerdotio
+cuique fuerat conjunctus.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ Jamque instabant causae, multiplicabantur
+consilia, densioribus turbis hinc inde plebs populusque
+<pb ed="PL" n="17A"/>
+ad eum confluere coepit, in aurem loqui, nova
+afferre nunc certa, certiora undique nuntiare. Providendum
+sibi nunc quisque commodius coepit existimare.
+Turpe sibi nunc merito videri debere dicebant
+haeresiarcham Guibertum, ab Ecclesia toties in
+capite damnatum, gloriosae memoriae domino Gregorio,
+Urbano magnanimo et Victori religioso, praedecessoribus
+suis, mirae virtutis pontificibus, diu
+acriterque adversarium, machinari, atque pati eum
+se non posse clamabant omnes. Et Patres:  « Si pecuniae,
+inquiunt, desunt, auro argentoque subveniemus. » 
+Dumque hujus depositio acriter urgeretur
+utrinque, legati Rogerii comitis in Urbem veniunt,
+curiam intrant, et more domini ex parte comitis
+officiosissime papam salutant; inclinatique ad pedes
+<pb ed="PL" n="17B"/>
+ejus posuerunt auri uncias mille. Id tam devote
+susceptum est quam opportune mandatum. His auxiliis
+ad expugnandum praedictum haeresiarcham de
+superioribus collatis, audaciam adeptus dominus
+pontifex. « Operari, inquit, jam, Deo gratias, magis
+quam consiliari possumus. Albae erat Guibertus,
+dedit operam, expulit eum ab Alba. Defectio Albae
+exterminavit eum ab Urbe, suosque obstitit homo
+dum potuit, praevaluit Deus cum voluit. Miser Guibertus,
+jam non papa, quin nunquam papa, dimissa
+Urbe, nec adhuc securus, in castellum se proripuit:
+et hic minus [tutus], et merito. Nam dum
+superbe Deum, quem in servis suis offenderat, fugere
+nititur, infelix subita morte praeventus, diabolum,
+cui contumaciter servivit, invenit. Transitus, imo
+<pb ed="PL" n="17C"/>
+mortis illius diem scire existimo indignum fore
+mortalibus, ejusque memoriam in terris scribere,
+cujus nomen Deus in coelis de libro vitae delevit.
+Haeresiarcha fuit: hic sibi sit titulus. » </p>
+        </div>
+<div type="textpart" n="7">
+          <head>7.</head>
+          <p>
+ Divino igitur judicio de medio sublato Guiberto,
+et Ravennas superbia cecidit, et Romana respiravit
+Ecclesia, nec tamen incentori malorum diabolo
+defuit materia, qua et unitatem divideret et turbaret
+Ecclesiam. Duo statim eliguntur papae, alter
+post alterum. Et unus quidem eodem, alter vero post
+centesimum quintum electionis suae diem a fidelibus
+captus; qui Albertus vocabatur, apud S. Laurentium
+retrudi; et qui Theodericus, apud Sanctam Trinitatem
+in Cava eremiticam vitam addiscere, Patrum
+judicio adjudicati sunt; sicque dejecit eos Dominus
+<pb ed="PL" n="17D"/>
+dum allevarentur <note>(Psal. LXXII, 18)</note>. Eligitur et tertius,
+Maginulfus nomine. Hic, quia necromantiae fabulis
+simplicem populum, illos maxime qui conscientia
+scelerum vel ambitu futuri successus ad
+cum refugium fecerant, allicuerat, gravem in Ecclesiam
+calcem impressit. Sed dum auguriis fisus,
+pontificium adipisci nititur; quod ex diabolo dari
+non potuit, divinis destitutus auxiliis merito amisit,
+<pb ed="PL" n="18A"/>
+et sacerdotium, quod sine Deo arripuit, tenere non
+licuit misero: amisit et urbem, ut exsul gravi inopia
+miseriisque afflictus (corrosa, ut aiunt, lingua)
+vitam cum carne [ <hi>an</hi> crimine?] finiret. Sic uno,
+altero, et tertio impiae sedi cedentibus, deficientibusque,
+confessis haeresim suam; quae pie praeerat
+(universis Ecclesia) in uno, qui erat dominus Paschalis
+papa, convaluit quievitque.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>8.</head>
+          <p>
+ Eo tempore dominus papa civitatem Castellanam
+per suos aggressus, locum satis natura munitum,
+nuta Dei auxilioque in virtute obtinuit: parum
+post obtinuit et Beneventum. His diebus Petrus de
+Columna Cavas, oppidum de jure B. Petri, invaserat;
+sed dum aliena contumaciter retinere nititur,
+turpiter amisit et propria. Egressus Urbe dominus
+<pb ed="PL" n="18B"/>
+papa Cavas recipit: Columna et Zagarolum, oppida
+juris illius, sapienter expugnata, prudenter sunt
+capta. Aiunt et prodigia his annis fuisse. Mare locis
+quibusdam passibus viginti plus solito littus occupasse,
+quibusdam passibus plus minus centum in
+altum tumuisse: coelum, papilionis in modum, zonis
+rubeis subrubeisque a superiori ad inferius
+insignitum apparuisse: iris totum fere id comprehendit.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>9.</head>
+          <p>
+ In meridie per dies XXIX cometa apparuit, mirae
+potentiae longitudinisque, ut quod superesset coeli
+quartam partem occuparet, et ante occasum solis
+cum sole appareret. Sed et adhuc fumigat sceleratorum
+Aetna, Paschalicis superata virtutibus: tantoque
+frequentius interius aestuat, quanto solidius
+<pb ed="PL" n="18C"/>
+exterius compilatur: quoniam Corsorum [vici], videlicet
+Stephani et filiorum et fratrum ejus jam per
+dominum papam Paschalem omnes destructi erant.
+Qui Stephanus nimis in ira exarsit, ecclesiam B.
+Pauli cum omnibus bonis apprehendit, omnesque
+reos sibi consociabat, sicque civitatem confundebat:
+nihil in Urbe tutum, nihil extra securum, fasque
+nefasque simul. His stimulis primores curiae instigati,
+ecclesiam B. Pauli et oppidum quod Stephanus
+occupabat, clavibus Ulyssice expressis in ceram
+et ad earum exemplar de ferro confectis, noctu
+dispositis insidiis, caute aggrediuntur: dumque illi
+interius negligunt quod exterius timent; nostri exterius
+fingunt quod interius machinantur; capta
+turri, patentibus portis, copiis introductis, sentiunt
+<pb ed="PL" n="18D"/>
+subito quod non suspicabantur. Utrinque pugnatum
+est acriter: illis interior turris et ardua porticus
+servabat vires, illis facilis ingressus et certa auxilia
+augebant audaciam. Mane dominus papa cum plenitudine
+civium oppidum aggressus, cepit quoque;
+et Stephanum sacrilegum ejecit: quem, quia monachus
+videbatur, illaesum abire dimisit</p>
+        </div>
+<div type="textpart" n="10">
+          <head>10.</head>
+          <p>
+ Hostibus Ecclesiae sic exterritis, et Urbe sedata
+<pb ed="PL" n="19A"/>
+ex parte, eo anno dominus papa in Tusciam
+apud Florentiam concilium celebravit: in quo cum
+episcopo loci de Antichristo, quia eum natum dicebat,
+satis disputatum est: sed ob frequentiam populi,
+qui ob rei novitatem audiendam hinc inde confertim
+tumulatimque confluxerat, nec concilium
+finem, nec disputatio deliberationem habuit. In Longobardia
+etiam apud Guardastallum celebravit concilium,
+in quo quidem de investituris, de hominiis
+et sacramentis episcoporum, laicis exhibitis exhibendisque,
+certis capitulis statutum est. Sic pertransivit
+usque in Franciam, et Trecis concilium
+celebravit: in quo multa quae ordinanda erant,
+ordinavit; et quae abroganda erant, bona fide destruxit.
+<pb ed="PL" n="19B"/>
+</p>
+        </div>
+<div type="textpart" n="11">
+          <head>11. </head>
+          <p>
+Reversus itaque dominus papa, ut solet esse
+in absentia principum, Urbem turbatam invenit:
+superiorem [scilicet] maritimam per eum quem dimiserat
+Stephanum defecisse, et in sui ditionem attractam
+occupari. Crevit indulgentia malus, quia
+pietatis affectu mulceri [non] potest quo sit bonus,
+qui nunquam desinit esse malus. Superbe scilicet
+armavit exterius, quae turpiter intus perdiderat:
+Ponteclem et Montemaltum, oppida de jure B. Petri,
+copiis munivit et armis. Haec dominus papa aggressus,
+alterum quidem cepit; alterum, ob impatientem
+in locis [istis] autumnum, depopulatis quae extra
+erant, dimisit. His pavoribus [consternabantur]
+simplices populi novas seditiones oriri, antiqua bella
+resuscitari, alterum in nece alterius pasci existimantes;
+<pb ed="PL" n="19C"/>
+cum nihil eis timendum foret, ob latrocinia
+factionesque eo deficiente. Haec aequo animo ferebat
+dominus papa, tum quia inaequalitas temporis tunc
+eum prohibebat, tum quia in Apuliam transire disposuerat.
+Ob hoc accitis fidelibus, Lavicano episcopo,
+Ecclesiarum curam; Petro Leonis et Leoni Frangipani,
+Urbem et urbana; Ptolomaeo, caetera quae extra
+Urbem erant B. Petri patrimonia et principem
+militiae nepotem suum Galfredum, tuenda commisit;
+ipse dispositionis suae articulo usus, transivit,
+moratusque ut debuit, quod decuit fecit, cum debuit
+rediit.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>12.</head>
+          <p>
+ In itinere erat [quando] audivit in Urbe seditiones
+innumeras terribilesque connecti: extra,
+<pb ed="PL" n="19D"/>
+Anagniam, Prenestem, Tusculanum, ipsas etiam
+Sabinas defecisse; hujus defectionis caput roburque
+Ptolomaeum fore; ascivisse sibi Petrum de Columna,
+abbatem Farfensem; Romanorum copiam,
+Albam Maritimamque fidem servantium, hostilibus
+irruptionibus depopulatam; ipsum Ptolomaeum
+submurmurasse [occupandam Albam] ne inde aditus
+pateret domino papae redeunti ad Urbem. Sed Dominus,
+qui B. Petri fide Ecclesiam solet tueri, reditum
+dedit prosperum. Accito Cajetano duce Ricardo
+de Aquila, ut hujus itineris dux sibi esset,
+injunxit. Triduo post in Maritimis nos assecutus
+est, atque sic Dei et B. Petri auxilio [Albam] usque
+pervenit. Albae vero dominus papa tanta devotione
+susceptus est, quanto desiderio exspectatus: et soluto
+<pb ed="PL" n="20A"/>
+donativo, quod haereditariis militibus debebatur,
+Romam venit. Quos hic hostes, quos fideles
+sociosque invenit, plene cognosci non potuit: dum
+vero cum suis consedere coepit, omnes B. Petri possessiones
+recepit: inter quas cum magno labore et
+multa nece hominum Tiburtinum suscepit. Parum
+post Capitolium ascendit. « Hic, inquit, Montalto et
+caetera B. Petri patrimonia de Stephani abbatis manibus
+evellenda sunt: et ob pertinacem ejus superbiam,
+in propriam personam vindictam sine misericordia
+dignum est irrogare. »  Parvo igitur praelio,
+sed horrendo satis, captis domibus subversisque turribus
+adeo sunt exterriti, ut et patrimonia B. Petri
+et caeterarum ecclesiarum, quae injuste usurpaverant,
+redderent; et obsides, tactis sacrosanctis Evangeliis,
+<pb ed="PL" n="20B"/>
+darent, se de perpessis nec vindictam sumere,
+nec ultra turpibus conditionibus Ecclesiam
+afficere. Victor igitur in toto dominus papa comprovincialibus
+pacem dedit, fidam satis solidamque: et
+suis erat quisque contentus.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>13.</head>
+          <p>
+ Viguit autem pax, quoadusque exterminatorem
+terrae Henricum, Henrici filium, divinae ultionis
+ira in Italiam traxit. Quid vero praedictus hostis Ecclesiae
+in itinere operatus est, longum est per singula
+ambulare atque enuntiare: tamen in quantum possumus
+sub brevitate posteris significare curamus.
+Civitates multas et castra in itinere, dolo pacem
+ostendendo, subvertit; ecclesias destruere non cessavit;
+religiosos ac catholicos viros capere, quos invenire
+poterat: quos vero habere non poterat, a propriis
+<pb ed="PL" n="20C"/>
+sedibus expellere non desistebat. Sic impie
+agendo per Longobardiam et Tusciam usque pervenit.
+Cum vero Romam pervenit, quid mali in ea,
+quae caput est totius mundi, operatus est, res ipsa
+clare demonstrat. Prius juravit, sed pejerare deinde
+minime dubitavit: quod facere potuit, non renuit:
+quod facere non potuit, non pro Deo, sed hominum
+timore dimisit. Ut dictum est, cum coepit civitati
+appropinquare, ubi admoniti erant majores Urbis,
+uti moris erat, et clerici a porta civitatis, quae juxta
+castrum S. Angeli sita est, usque ad ecclesiam
+B. Petri, omnes planetis, cappis atque dalmaticis
+induti, eum ad processionem susceperunt. Majores
+vero, videlicet cardinales, episcopi et presbyteri,
+<pb ed="PL" n="20D"/>
+cum diaconis atque subdiaconis caeterisque ordinibus,
+cum domino papa Paschali, intra ecclesiam
+B. Petri exspectaverunt. Proceres vero, videlicet judices,
+advocati, scriniarii, omnes cum eo in comitatu
+venerunt eamdem laudem ei ut alii ferebant referentes,
+atque dicentes: Henricum regem S. Petrus
+elegit.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>14.</head>
+          <p>
+ Susceptus itaque a summo pontifice non prius
+ecclesiam intrare voluit, quam eam suo jure suoque
+dominio a suis fidelibus detineri vidisset. Deliberata
+est itaque ei ecclesia, et omnes munitiones circumquaque
+sitae; et in hac deliberatione obsides dedit,
+videlicet nepotem suum et alios barones ostendendo
+fidem servaturum, quam penitus male servavit. Dominum
+papam Paschalem dolo et fraude, cum episcopis
+<pb ed="PL" n="21A"/>
+et cardinalibus caeterisque ordinibus, et cum
+proceribus quam multis, apprehendit: de aliis vero
+maximas strages fecit: clericos vero, archipresbyteros,
+presbyteros exspoliavit, planetas et thymiamata
+eis auferendo: et proprias vestes, ex quibus
+vestiti erant, minime dimittebat, nec etiam subtalaria
+atque femoralia eis habere permittebat. Haec
+vero acta sunt mense Februari II Idus, anno Dominicae
+Incarnationis 1111, ind. IV. Eodem namque
+die Dominica qua legebatur evangelium:  « Assumpsit
+Jesus duodecim, etc., et ait illis: Ecce ascendimus
+Hierosolymam et consummabuntur omnia quae scripta
+sunt per prophetas de Filio hominis, quoniam tradetur
+gentibus, et illudetur, et flagellabitur et conspuetur. » 
+Ascensio ista descensio fuit: quoniam ut
+<pb ed="PL" n="21B"/>
+Dominus a malignis perpessus est injuriam, sic et
+iste a barbaris malitiose captus est. Consummata
+sunt in Christo, quia a prophetis praenuntiatum est
+eum passurum Hierosolymis; in isto, quoniam jam
+multis vicibus dictum erat, non iturum, si vero
+ivisset, non prius rediturum quam omnia quae vellet
+faceret. Traditus fuit videlicet a suis et non ab
+extraneis: flagella multaque opprobria diu ab eis
+perpessus est. A praedicto namque die videlicet a II
+Idus Febr. usque ad V Kal. Maii, devotus Dei pontifex
+multis affectus est cruciatibus: tamen ad ultimum,
+pro deliberatione Ecclesiae et multorum captivorum
+qui cum eo detenti erant, quamdam cum
+praedicto exterminatore pacem composuit; sed [non]
+diu duravit.
+<pb ed="PL" n="21C"/>
+</p>
+        </div>
+<div type="textpart" n="15">
+          <head>15. </head>
+          <p>
+Discedente igitur eo, videlicet Henrico, Romam
+pax rediit: non illa quam insimul composuerant,
+quoniam minus boni continens erat: sed terrae
+pax est reddita, quia omnes possessiones B. Petri,
+quas abstulerat, B. Petro sunt collatae. Viguit
+autem pax annis plus minus novem, posteris vix
+credenda: quam profecto vidi tantam, quantam et
+timidus bubulcus exoptat, et audax perhorrescit
+latro, ut quisque locus depositum tueretur. Quid
+autem egregia Pisanorum industria et admirabilis
+pertinacia per eumdem Dominum papam Balearibus
+insulis Efisae et Majoricae contulerit; quem apparatum, 
+quas copias supplementumque quemve legatum 
+ipsi habuerint, quo consule, sub quo imperatore
+<pb ed="PL" n="21D"/>
+militaverint, cujux vexilli indicia secuti fuerint,
+quisve eorum fortiter [fecerit], quot navibus et
+quomodo ierint, quid naufragii quidve laboris in
+reficiendis ratibus passi sint; illud etiam gloriosum
+admirandumque subsidium quod non desperaverint;
+quomodo etiam evulsis captivis, direptis spoliis, subversis
+urbibus victores redierint, quia digno volumine
+comprehendere disposui, suo loco et suo tempori
+distuli.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>16.</head>
+          <p>
+ Hujus temporis prodigia. Apud Mamistram
+terraemotus muros omnes domosque subvertit, majoremque
+partem hominum ruina involvit; quam
+dum miles quidam fugere nititur ad Antiochiam properans,
+subito hiatu terrae cum equo absorptus,
+prius est sepultus quam mortuus. Ibidem alio hiatu
+<pb ed="PL" n="22A"/>
+terrae hos interceptus, dum corpore inferius fluxit
+cornibus superius haesit. Romae in basilica Lateranis
+fulmen sacram turrim percussit, partem culminis
+et gallum aeneum vento versatilem campanasque
+dejecit, et quassato angulo ejusdem basilicae sepulcrum
+papae quod erat inferius omnino destruxit.
+Aedem S. Pauli ex tribunali, igne de coelo tactam,
+destruxit, ut et tecti plumbum conflaretur, et trabes
+visibiliter arderent; profecto arderet tota, nisi aqua
+et auxilio apostolorum confluentes populi Urbis
+obstarent: monstrant indicia trabes. Beneventi bicipitem,
+sine pedibus natum [audivi] Romae in porticu
+Gallae vidi id quoque prodigium, Gloriosam nomine
+et virtute, Bonum filium, juvenem audacissimum,
+tunc gladium ferentem et hastam, in armo
+<pb ed="PL" n="22B"/>
+dextro cepisse, suscipiensque eum:  « Tune es ille,
+ait, nequam, qui virum meum interfecisti? »  et abstracto
+cultro de supparo quem tenuit, evisceravit;
+volentibusque sumere vindictam:  « Utquid ille, inquit,
+virum meum interfecit? »  Sic pro poena gloriose
+[sumpta] gloriosa mansit.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>17.</head>
+          <p>
+ Anno XVII pontificatus dicti domini papae,
+anno pacis X mense primo [ <hi>id est</hi> Martio] die 26
+mensis, die transitus Domini, ira Dei de manu calicis
+ejus de terra ascendit. Porro Urbis praefecto defuncto,
+homines scelerati, seditiosi, proni ad malum
+privatis negotiis male, publicis pessime providentes,
+inconsultis Patribus primoribus, puerum adolescentem
+in Urbis praefectum eligunt: cujus modus, imo
+<pb ed="PL" n="22C"/>
+excessus hic est. Dum domi in cilicio pater praefectus
+moritur, extra in gradibus filius praefectus eligitur:
+patris cadaver ad ecclesiam ducitur, filii fastus
+ad loca praefectoria destinatur; patri exsequiae
+funeris in ecclesia, filio laudes praefectoriae in atrio
+applaudunt; illi patrem Deo rationem redditurum in
+sepulcro deponunt, isti filium juraturum populo in
+ambonem ponunt et sublevant. Miserabilis casus
+utrorumque. Et tu exsequias funeris pro comitiis
+filii perdidisti, pater: et tu comitiorum applausum
+pro patris exsequiis amisisti, fili. Concludat igitur
+qui vult, dicatque, malo patrem terminasse exitu,
+cujus in morte uxor gaudeat, laetetur filius, domus
+tota exsultet filium principiis inchoasse nequam, cujus
+in comitiis mater laceratis crinibus plangat, filius
+<pb ed="PL" n="22D"/>
+scissis vestibus gemat, tota domus tristetur.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>18.</head>
+          <p>
+ Turbavit dominum papam totamque curiam
+simul et patris mors et excessus filii. Initoque consilio:
+ « Quia nostra, inquit, ante tempus occupant,
+merito et non sua in tempore perdunt. Vade P. [Petre]
+et te Constantine, et ex omnibus quae ad praefecturam
+pertinent, ad curiae commodum, in testimonium
+hujus nostri venerabilis diaconi, te investias.
+Parui jussis: in reditu tumultum insidiasque
+in domini papae necem persensi: providi auxiliis in
+subsidiis positis, loco ac tempore egregie facturus:
+deinde sic sibi adfuturum fore denuntiavi. »  Jamque
+ille, cum tumultu populi plebisque, Constantinianae
+basilicae limen pede tetigerat; cum subito oleum
+consecrandum in chrisma, jam infectum balsamo
+<pb ed="PL" n="23A"/>
+confectumque, tracto vase, diffusum est. Turbari
+Patres, mirari dominus: nec credebant prodigium,
+eo quod in prosperitate positi, nullius periculi casum
+adfuturum timebant. Ac iterum alio oleo confecto,
+dominus pontifex, ad exsequendum tantae solemnitatis
+mysterium, ad altare ascendit. Jamque ex
+tribunali sede orationem,  « Deus a quo et Judas
+reatus sui poenam et latro confessionis suae praemium
+sumpsit, »  incoeperat; cum illi puerum scissis
+vestibus, inter altare et tribunal, sibi opponunt,
+confirmari eum in Urbis praefectum petunt. Cumque
+ut ejus domini moris erat, ob incoeptum officium
+respondere differret, irasci illi, magnis acelamare
+vocibus, Deum sibi testem facere, in vota jurare, ni
+responderit; aliterque si senserit, atrocis fati miserias
+<pb ed="PL" n="23B"/>
+eo die visurum. Tandem dominus:  « Quid,
+inquit, confirmari eum in praefectum petitis, quem
+nec nos digne dare, nec vos hodie honeste petere
+potestis? cum vos hodierni funeris exsequiae a comitiis
+merito subtrahant, et nos solemnis diei charismata
+ab hujusmodi juste removeant? quibus peractis
+respondebitur digne. »  Et illi:  « Pro velle nostro
+nos dispositis utemur; »  tumultuantesque
+discedunt: fecissentque dispositis viam, nisi eorum,
+quae ira tumuerat, nostrarum copiarum timore enervaretur
+audacia.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>19.</head>
+          <p>
+ Die altero, die Parasceve, cum omnium civium
+hujus Urbis, maxime vetusti moris sacra devotio
+per loca sancta, per martyrum coemeteria, per
+votiva solemnia, pedibus discalceatis in Urbe suburbiisque
+<pb ed="PL" n="23C"/>
+confertim diffunderetur; illi simplicem populum
+plebemque in factionis suae charybdim sub
+armis jurare compellunt: itidem die magni Sabbati,
+die Paschatis gravius. Secunda feria eunti domino
+ad basilicam B. Petri, juxta radicem pontis Trajani,
+cum tumultu se puer ille opposuit, confirmari petiit.
+Quod quia adeptus non est, sequentis familiae
+alios coepit, alios affecit injuriis. In reditu, coronato
+domino papa, ut ejus diei mos est, et Patribus solemniter
+procedentibus in curiam, et Capitolio, strepitu,
+clamore, lapidibus eos prosequuntur. Nec adhuc
+satis: delegant post eum, nec antea vestes sacras
+eum exui licuit, quam respondere oportuit, sequenti
+feria VI de confirmatione communi consilio
+<pb ed="PL" n="23D"/>
+deliberandum. At ille non contentus termino, eo die
+quae restabant praefectualia, a quibus potuit, in se
+compleri fecit. Feria VI in tantam exarsit audaciam,
+ut eorum domos subverteret, quorum religio fidei
+in dominum papam perfide agere noluisset. Providens
+autem dominus huic ruinae absque multa caede
+resisti non posse, in Albam secessit. Furor illius
+fautorumque in ecclesiam et domum Petri Leonis,
+quae illam tueri videbatur, omnino conversus; nec
+posse pati nisi reverso eo suorum fulciretur auxilio.
+Reversus tanto copiosius principibus curiae largitus
+est munera, quanto laboriosius suis bellicis sudoribus
+pro se subjiciendos fore cognoverat; Ptolomaeo
+Ariciam, caeteris aurum, argentum, alterius supellectilis
+copiam.
+<pb ed="PL" n="24A"/>
+</p>
+        </div>
+<div type="textpart" n="20">
+          <head>20. </head>
+          <p>
+Hac spe boni auxilii nostri securi, ad congrediendum
+eis Tiberim copias exponunt: praesto
+fit praelium; et quasi Urbis totius milites cum nostris
+haereditariis paucis belli fortunam sortiri debuissent,
+magno ausu, sed subito nostri victores,
+illorum alios ad jurisjurandi religionem in receptionem
+domini reversuros astringunt, alios et ipsum
+puerum secum captivos ducunt. Jam nostri ad
+Fumonem properantes Albam transierant; jam terram
+Ptolomaei uti securi, molles, dissoluti, inermes
+intraverant; Algidum jam devenerant: cum Ptolomaeus
+veniens in eos, et captos abstulit, et capientes
+cepit, non veritus dominum papam, ob noviter
+susceptum beneficium triplicata jurisjurandi religione.
+Hac Ptolomaei perfidia in exemplum suscepta,
+<pb ed="PL" n="24B"/>
+perjurii contagium omnes fere infecit, adeo ut
+ob participationem consortibus sceleris, in Urbe et
+caeteris hinc inde, perjurium nec infamia nec crimen
+haberetur. Exsecrabile dictu! horribile auditu!
+Hoc ausu, hac indulgentia criminis Sarminetum,
+Nymphas, Tiberiam, et omnem Maritimam enormitas
+defectionis involvit, simul et totam Urbem: vix
+unus in multis, quem factionis reum vel dicta vel
+facta verosimilibus indiciis non demonstrarent.
+Ebullire tota machinis et tormentis, ea parte qua
+Capitolii rupes aedibus Petri Leonis imminet contigue;
+ordinans quidquid armis, igne, manu inferri
+poterat: invidia magis quam ratio molliebatur:
+factumque ut solus ex parte pateretur in toto, quidquid
+undique ab omnibus poterat conferri in unum.
+<pb ed="PL" n="24C"/>
+Hujus tamen impetus fluctus coepit tandem detumescere,
+vel divinis operibus, vel rusticanis, pro maturitate
+illius temporis, omnibus fere instantibus;
+ipsa etiam curia, ob impatientem in locis istis aestatem,
+in Campaniam Maritimamque secessit.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>21.</head>
+          <p>
+ Altero namque anno rex Henricus in Italiam
+rediit, manifestus hostis Ecclesiae, tantoque infestior
+bonis ac religiosis, quanto benignior malis seditiosisque.
+Hujus consiliarii familiaresque, abbas Farfensis,
+qui ob sacrilegium factionemque ab Ecclesia
+bis ter in capite damnatus, Joannes maledictus,
+Ptolomaeus, horumque fautores. Tunc simul atque
+Latium intravit, B. Petri fidelibus bellum injecit.
+Magna conatus est, famosa fecit, sed parva. Ob hujus
+<pb ed="PL" n="24D"/>
+victoriae gloriam quam fecerat, videlicet quia
+apprehenderat quaedam castra, populus plebsve Romana
+triumphum sibi instituit. Coronata Urbe, rex
+et regina per medium: magnus apparatus, parva
+gloria. Huic nullus Patrum, nullus episcoporum,
+nullus catholicus sacerdos occurrit: fit ei processio,
+empta potius quam indicta. Iturus ad basilicam
+S. Petri navi transivit, non ponte. Trajectus coronari
+petiit: respondetur, in ea basilica a papa vel
+Patribus coronandus coronari debet, aliter nequit
+quod si velis, ab eis fore petendum. Fit consultum
+delegat in hunc modum.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>22.</head>
+          <p>
+ « Si divinitus datum fuisset, Patres conscripti,
+rerum publicarum statum digno moderamine
+gubernari, dignaque reverentia earum rectores alter
+<pb ed="PL" n="25A"/>
+ab altero praevenirentur, pax foret, nec pontificalibus
+obesset orbis imperator, sed alter alterius gloria
+fulciretur, gloria alterius gloria utriusque foret;
+et robur utrorumque, amorque utrorumque, timor
+omnium, totaque se converteret civitas; nos Patres,
+nos consules, nos primores, nos omnes bonis
+Urbis et orbis intuerentur, Gothi, Galli, Hispani,
+Afri, Graeci et Latini, Parthus et Indus et Arabs aut
+timerent nos aut diligerent. Nunc autem, cum secus
+agitur, fit aliter: dimissis caeteris, invicem angimus,
+invicem angimur; ab omnibus merito haec patimur,
+maledicimur, exterminamur. Convertimini igitur, et
+mei, licet peccantis, votum correctionemque suscipite;
+ne, dum per vos in me rigescit justitia, multiplicatis
+sceleribus in aliis, sine me qualiter rigescat
+<pb ed="PL" n="25B"/>
+non habeat. Ecce a patre Romanae Ecclesiae
+domino papa e Galliis in Urbem coronandus adveni:
+eum abesse in infortuniis meis reputo: nunc
+autem a vobis id exposco. Tantoque id recipienti
+fiet gratius, quanto ut id mihi fieret gravius elaboravi.
+Solent accuratius excolere homines, quod
+diuturnis quaesitum periculis adinvenitur. Sit pax.
+Et quidem erit, si velitis. Sine crimine loquor.
+Profecto sedatis ventis, quiescent maria. »  Haec
+rex.</p>
+        </div>
+<div type="textpart" n="23">
+          <head>23.</head>
+          <p>
+ Ad haec Ecclesia quae erat in urbe:  « Inhonestum
+satis arbitramur ac indignum, rex, ut aliquando
+nos dulcibus dictis convenias, quos fellitis
+actibus in dies circumvenire [non cessas]. Credisne
+credamus, rex, te ad poenitendum satisfacturumque
+<pb ed="PL" n="25C"/>
+advenisse; per quem acerba ira continuaque irruptiones
+barbaricas, rapinas sacrilegas, ordinationes
+exsecrabiles, exordinationes impias, seditionesque
+assiduas conflari fierique cernimus? Simul ac Latium
+intrasti, rex, B. Petri fidelibus bellum injecisti:
+si non successit voto, id [debemus] Deo, non regi.
+Age, qui sunt pro quibus agitur? Abbas Farfensis et
+Ptolomaeus, uterque anathematizatus. Qui sunt contra
+quos agitur? BB. Petrus et Paulus. Quibus locis
+agitur? In eorum patrimoniis, in domo propria.
+Oblitus horum, rex, illis ducibus audax audacter
+ecclesiam B. Petri intrasti: quibus clericis [comitatus],
+quibus Patribus, cum quibus episcopis?
+Quomodo silendum, quomodo agendum est? Adde,
+<pb ed="PL" n="25D"/>
+qui sunt, qui nunc ante ejus fores excubant: nonne
+seditiosi, nonne haeretici? Heu! heu! Expulsis Catholicis
+reverendam cunctis populis B. Petri ecclesiam
+per te haeretici occupant. Haeccine est via illa,
+rex, qua poenitens veniam merearis? satisfactio,
+qua Ecclesiae conformeris? pax, qua bella quiescant,
+seditiones cessent, venti sedentur, mare detumescat?
+Profecto nisi conversus, immemor mali, aliter
+cum Deo senseris, rex, aliter Rex regum cum rege
+sentiet Deus. Comitiari cum excommunicatis, rex,
+nosti nos nec debere nec posse; eo maxime cum
+contremiscat comitiis tuis interesse secundis, quicunque
+nostrum interfuit primis. » </p>
+        </div>
+<div type="textpart" n="24">
+          <head>24.</head>
+          <p>
+ Diffisus hinc rex, accito Mauritio Bracarensi
+archiepiscopo, qui ob superbam levitatem curialis
+<pb ed="PL" n="26A"/>
+effectus, per biennium, extra Ecclesiam propriam,
+opulentissimo cultu et regio, hac et illac molliter et
+dissolute vagabatur, ante corpus B. Gregorii coronari
+se fecit, sicque ab Urbe comitiatus abscessit. In
+itinere erat: aeque distabat ab Urbe et Sutrio: audivit
+principem Apuliae cum expeditis equitibus
+Campaniam intrasse, Pillumque ob defectionem ab
+illis depopulari. Fit consilium eos vel amoveri posse,
+si ante diem a regio exercitu incautis subveniatur.
+Nec mora: totum robur belli cum agilitate eo destinat.
+Et quidem succederet voto, ni quaedam nobilis
+matrona ex Plumbinaria, dum sic properantem
+exercitum vidit, periculum quod timebat accito veredario
+adfuturum principi annuntiaret: sicque dum
+cavit uni, providit utrisque, ut duo tam feroces
+<pb ed="PL" n="26B"/>
+exercitus, jam fere contigui, alter in vicum Mauritii,
+in Acutae arcem indemnis se alter conferrent.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>25.</head>
+          <p>
+ Dominus papa celebrato concilio, quod in
+partibus Apuliae congregaverat, rediens in Campaniam,
+Pillum Pillanumque in Maritimis, et oppidum
+S. Silvestri in sui ditionem convertit. Jamque autumnus
+instabat, cujus calore vel aestu exterius constipatus,
+interius dissolutus, uti senex et qui erat in
+castris debilior, in Anagniam se convertit: Licque
+adeo infirmitas eum oppressit, ut qui aderant medici
+morti eum magis quam vitae adjudicarent. Sed auctor
+vitae Deus vitam ejus produxit in longum, et
+dum dissolutis interius membris compaginis soliditatem
+injecit, exustis exterius fomenti robur diffudit:
+factumque est ut qui ante in lecto alterius auxilio
+<pb ed="PL" n="26C"/>
+suspensus vix sedere poterat, postmodum ante altare
+per se erectus missarum solemnia celebraret. Hac
+valetudine venit in Preneste, et B. Agapiti ecclesiam
+ibidem dedicavit. Nativitatis Domini vigilias Romae,
+Ordinis missas et matutinum post missam, et iterum
+missam processionemque, cum omni voto et
+solemnitate ei diei debita, Octavas etiam et Epiphanias
+devotissime celebravit: et data licentia legatis
+Constantinopolitani imperatoris, quos ibidem receperat,
+deliberaturus B. Petri basilicam, in tantis
+hostibus Romam in portica [ <hi>id est</hi> lectica] venit.
+Ob cujus inopinatum adventum subitumque tantus
+terror Ptolomaeum et praefectum invaserat, ut ante
+alter quam nollet dominus papa pacem dare, pateret
+<pb ed="PL" n="26D"/>
+quod desperans de gratia, dimissis penatibus, in
+urbe latitare pararet.</p>
+        </div>
+<div type="textpart" n="26">
+          <head>26.</head>
+          <p>
+ Jamque bonus pontifex ad perficiendum quod
+incoeperat, machinas et tormenta et quaeque necessaria
+bello, incredibili agilitate, per biduum per suos
+parari fecerat. Vicisse eum [potius] diceres quam
+victurum. Sed dum quod voluit fecit, Dominus vitam
+ejus, quam ob gratiam distulit, ob debitum terminavit.
+Biduo post reditum tanto arctius ob laborem
+itineris populique frequentiam infirmitas convaluit,
+quanto remissius ob quietem assiduitatis amoenitatemque
+obsequii ante defecerat. Vir sanctus moriebatur
+et operabatur. Convocatis Patribus, ut in constantia
+fidei et sinceritate veri eum sequerentur, in
+junxit: in cautela doli ab his qui intus forent et
+<pb ed="PL" n="27A"/>
+extra, in exsecutione Gibertinorum et enormitatis
+Teutonicae: ut invicem se diligerent et invicem idem
+dicerent, et ipsum verum quem diligerent Deum in
+omnibus tenerent. Post hoc unctus oleo sacro, facta
+confessione, peractis in eo omnibus prout decuit
+sanctum, psallendo cum psallentibus, nocte media,
+ut qui de tenebris properabat ad lucem, senex honestus,
+imo ipsa honestas, carnis debitum solvit XV
+Kalendas Februarii.</p>
+        </div>
+<div type="textpart" n="27">
+          <head>27.</head>
+          <p>
+ Corpus ejus balsamo infectum, et ut ordo habet
+sacris indutum vestibus, cum obsequiis debitis
+et honore digno, cum frequentia cleri et populi, non
+cuilibet tanta gleba deportanda imposita est, sed ab
+ipsis Patribus honorifice est deportata in basilicam
+<pb ed="PL" n="27B"/>
+Salvatoris, in sede propria, in patriarchio, in dextro
+latere templi, in mausoleo purissimi marmoris
+<pb ed="PL" n="28A"/>
+mirifico opere sculpto, XI Kalendas Februarii collocatus.
+Qui beatissimus quam plures fecit ordinationes
+per diversos menses, presbyteros L, diaconos
+XXX, episcopos numero centum, consecravit ecclesias
+XX, Romae ecclesiam S. Adriani in Tribus Fatis,
+II anno sui pontificatus, dedicavit, et ecclesiam S.
+Mariae in regione Areolae, in loco qui vocatur Monticelli,
+similiter consecravit. Verum etiam ecclesiam
+SS. Quatuor Coronatorum, quae tempore Roberti
+Guichardi Salernitani principis destructa erat, a fundamentis
+refecit atque consecravit; anno pontificatus
+sui XVII, mense Januario, die XX. Celebravit
+concilium apud Guardastallum in Longobardia, aliud
+apud Trecas civitatem in Francia. Postea defuncto
+<pb ed="PL" n="28B"/>
+eo cessavit episcopatus dies III
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

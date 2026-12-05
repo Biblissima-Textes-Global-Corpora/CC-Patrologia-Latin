@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta</title>
+      <author><persName>Bruno Lingonensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Bruno Lingonensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="1539A" to="1540B"/>
+        <idno type="mlat-text">9771</idno>
+        <idno type="mlat-source">BruLin.Charta9</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1763/4742/9771"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta</head>
+<p>
+          <pb ed="PL" n="1539A"/>Considerans ego Lingonensium Bruno episcopus
+officii mei negligentiam in damnationem animae meae
+cadere, juxta sensus mei modum elaboravi ecclesiis
+Domini provisores efficere, qui, in eis talentum Verbi
+divini disseminantes, mecum pariter de eo ipsi Domino
+Jesu Christo lucrum reportantes aeternae vitae
+remuneratione ditarentur. Volui igitur ecclesiae Besuensi
+domnum Guillelmum virum religiosissimum
+abbatem praeesse, qui, dum in ea cuncta regulariter
+ac religiose disponeret, intelligens propria in quibusdam
+non satis sufficere, quaesivit ab ecclesia Lingonensi
+ecclesiae Besuensi aliquid ad luminarii opus
+conferri. Cognoscens itaque petitioni viri Domini non
+esse contradicendum, cum consilio totius capituli
+Lingonensis statui ut de ecclesiis a sex leucis ultra
+<pb ed="PL" n="1539B"/>
+infra a Besua tempore Rogationum, omnes tam viri
+quam mulieres cum oblationibus ad SS. apostolorum
+Petri et Pauli limina conveniant. Illud quoque
+non otiose mecum reputans quia, cum tempore
+eodem Lingonas venire deberent, alii longitudine
+viae, alii imbecillitate corporis, seu aliquibus aliis
+occasionibus retardati, pabulo Dominici verbi, et
+<pb ed="PL" n="1540A"/>
+peccatorum remissione quam ibi deberent accipere,
+frustrabantur. Veniant igitur illo tempore statuto, et
+de peccatis suis veniam postulantes, ab eis quorum
+linguae claves coeli factae sunt, a monachis illic Deo
+servientibus, de salute animarum suarum admoniti,
+facta absolutione, et data benedictione, laeti revertantur
+in pace, etc. Et ut hoc per saecula inconvulsum
+permaneat, manu nostra subter firmavimus et
+ut a pluribus firmaretur rogavimus. S. Brunonis
+episcopi. S. Guillelmi abbatis. S. Lamberti praepositi.
+ S. Geraldi archidiaconi. S. Teudrici archidiaconi.
+ S. Brunonis archidiaconi. S. Teudrici archidiaconi.
+ S. Teudonis archiclavi. S. Widonis archidiaconi.
+ S. Amelii. S. Widonis presbyteri. S. Giraldi
+hypodiaconi. S. Nivardi. S. Gocelini, et aliorum
+<pb ed="PL" n="1540B"/>
+multorum. Ego Airardus cancellarius scripsi,
+et cum caeteris laudator et roborator exstiti.</p>
+<p>Acta sunt haec anno ab Incarcatione 1008, indictione
+6, epacta XI, concurrente IV, regnante Roberto
+rege, et domino Brunone sedem Lingonicam
+tenente.
+
+</p>
+      </div>
+</div></body></text></TEI>

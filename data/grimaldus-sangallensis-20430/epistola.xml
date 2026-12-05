@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola</title>
+      <author><persName>Grimaldus Sangallensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Grimaldus Sangallensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">121</biblScope>
+        <biblScope unit="column" from="925B" to="926B"/>
+        <idno type="mlat-text">9135</idno>
+        <idno type="mlat-source">GrSaTaS.Episto196</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/20430/4112/9135"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola</head>
+<p>
+          <pb ed="PL" n="925B"/>Praestantissimo et ineffabili dilectione nominando
+REGINBERTO praeceptori GRIMALDUS TATTOQUE supremi
+auditorum vestrorum discipuli sempiternae felicitatis
+salutem.</p>
+<p>Memoria dilectionis vestrae animis nostris sedulo
+inhaerens immemores petitionum vestrarum promissionumque
+nostrarum esse non permittit. Et utinam
+tam proficienter quam spontanee piam voluntatem
+vestram implere valuissemus. Ecce vobis Regulam
+beati Benedicti egregii doctoris, quam benevolus animus
+vester summo semper optaverat desiderio, direximus,
+sensibus et syllabis, necnon etiam litteris
+a supradicto Patre, ni fallimur, ordinatis minime
+carentem; quae de illo transcripta est exemplare
+quod ex ipso exemplatum est codice, quem beatus
+Pater sacris manibus suis exarare ob multorum sanitatem
+<pb ed="PL" n="926B"/>
+animarum curavit. Illa ergo verba quae supradictus
+Pater secundum artem, sicut nonnulli autumant,
+in contextu Regulae hujus non inseruit, de
+aliis Regulis a modernis correctis magistris colleximus,
+et in campo paginulae e regione cum duobus
+punctis inserere curavimus. Alia etiam quae a Benedicto
+dictata sunt, et in neotericis minime inventa,
+obelo et punctis duobus consignavimus. Hoc egimus
+desiderantes vos utrumque et secundum traditionem
+pii Patris, etiam modernam habere. Eligite vobis
+quod desiderabili placuerit animo. Valete in Domino.
+<l rend="indent">Salve flos juvenum, forma speciosus amoena,</l>
+<l>Optatam retinendo viam vitamque salubrem.</l> 
+<l>Ecce tui humiles famuli tibi munera mittunt,</l>
+<l>Quae animus dudum vester optavit habere.</l> 
+<l>Omnipotens genitor, cunctum qui continet orbem,</l>
+<l>Te regat et servet semper ubique sanum.</l> 
+
+</p>
+      </div>
+</div></body></text></TEI>

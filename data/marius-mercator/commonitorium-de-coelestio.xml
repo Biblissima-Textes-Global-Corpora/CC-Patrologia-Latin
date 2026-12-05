@@ -1,0 +1,659 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Commonitorium de Coelestio</title>
+      <author><persName>Marius Mercator</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Marius Mercator</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1846">1846</date>
+        <biblScope unit="volume">48</biblScope>
+        <biblScope unit="column" from="65" to="108A"/>
+        <idno type="mlat-text">7521</idno>
+        <idno type="mlat-source">MarMer.CoDeCo</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1059/2536/7521"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart3" delim="."/></citeStructure></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>Exemplum Commonitorii quod super nomine Coelestii Graeco sermone a Mercatore datum
+<pb ed="PL" n="65"/>
+est, non solum Ecclesiae Constantinopolitanae, sed etiam plurimis religiosissimis viris;
+oblatum quoque piissimo principi Theodosio semper augusto; idipsum ex Graeco in Latinum
+translatum per eumdem Marium Mercatorem Christi servum, in consulatu Florentii
+et Dionysii VV. CC. per quod Commonitorium cognito funestissimo errore, imperiali
+praecepto, tam Julianus defensor et sequax ejus, cum caeteris sociis et participibus
+suis, quam postea idem Coelestius, de Constantinopolitana urbe detrusi, in synodo quoque
+Ephesiensi ducentorum septuaginta quinque episcoporum sententia postmodum in praesenti
+damnati sunt.</hi> </head>
+        <pb ed="PL" n="67"/>
+        <head>PRAEFATIO HISTORICA IN COMMONITORIUM M. MERCATORIS SUPER NOMINE COELESTII.</head>
+
+<pb ed="PL" n="61"/>
+<p> <hi>Episcopi ex Occidente ejecti, propter pertinacem haeresis Pelagianae defensionem, cum desperassent se posse
+obtinere a sede apostolica quod summopere cup ebant, nimirum ut vel causa tota retractaretur, vel suis ipsi sedibus
+sine legitima subscriptione restituerentur: animum Constantinopolim converterunt, si qua ratione episcopum
+urbis regiae in suas partes allicerent, aut saltem imperatoris patientiam precibus fatigatum in commiserationem
+sui commutarent.</hi> </p>
+<p> <hi>Tentaverant jampridem Atticum Constantinopolitanum episcopum artibus Coelestii, Sisinniumque Attici successorem,
+per idoneos homines: sed utrumque irrito conatu, cum ille, ut erat</hi> catholicae fidei magister <note>(Coelestinus
+in epist. ad Nest. I part. conc. Ephes. cap. 18)</note>, <hi>non impar tantae sedi, obstinatos haereticos ne consistere
+quidem passus sit in urbe; iste praedecessoris exemplum secutus a luporum insidiis suum ovile defenderit; ambo
+beati Joannis vere successores, quam invenerant fidem solam praedicari voluerint.</hi> </p>
+<p> <hi>Verum cum Nestorium Sissinio suffectum viderent, eumque intelligerent multum gratia valere apud imperatorem,
+multum apud aulicos posse; quippe qui a Theodosio evocatus Antiochia fuerat, tamquam par unus
+implendae Chrysostomi sedi, et aulicos partim donis, partim opinione sanctitatis, atque dicendi facultate sibi
+devinxerat; magnam spem conceperunt, se ejus ope habituros aditum in palatium, suasque imperatori delaturos
+querelas,</hi> quasi temporibus orthodoxis pro fide orthodoxa per calumniam et ex subreptione periculum
+sustinuissent <note>( <hi>In epistolis Nestorii ad S. Coelestinum</hi> )</note>.</p>
+<p> <hi>Spem duo maxime faciebant: alterum, quod communem haberent cum Nestorio magistrum Theodorum
+Mopsuestenum; alterum, quod haeresis societate jungerentur. Nam a Theodoro Nestorius didicerat impietatem,
+cujus proferendae occasionem quaerebat, et Pelagiani cum ipso pariter beatam Virginem negabant esse</hi> <foreign xml:lang="greek">Θεοτόκον.</foreign>
+        </p>
+<p> <hi>Et vero Nestorius Julianum cum suis participibus episcopis Coelestiumque ipsum in amicitiam recepit; neque
+apostolicae sedis judicium, quo damnati fuerant, neque Honorii reveritus edictum, quo erant proscripti; immo
+spem absolutionis ausus est promittere, pignorique fidei id primum dare, quod caveret ne Pelagiani comprehenderentur
+Theodosii lege adversus omnes haereses </hi>
+<note>(L. 65 de Haeret. Cod. Theod.)</note>. Deinde per aulicos efficeret ut
+ad principis audientiam admitterentur, suisque palatium querelis implerent; permitteret quoque ut in ecclesia
+sua mysteriis sacris interessent. Denique datis ad Coelestinum summum pontificem litteris, subtiliter, vel ut
+verius dicam ( <hi>verba sunt Cassiam</hi> ) subdote consanguineae sibi improbitati improbo suffragaretur affectu <note>(Lib.
+I de Incarn. cap. 3)</note>.</p>
+<p> <hi>Atque hinc factum est ut illi jam non ab omnibus, ut prius, haereticorum loco haberentur; sed ab aliis importuna
+<pb ed="PL" n="63"/>
+commiseratione tactis, sola indignatione pontificum Romanorum, non causae iniquitate laborare; ab aliis
+nullum mereri dicerentur patrocinium, utpote propter obstinatam haeresim ex Occidente projecti; reliquis interim,
+ob ignorantiam rei gestae, eos nec absolventibus omnino, nec etiam damnantibus</hi> <note>(In epist. Nestorii ad S.
+Coelestinum)</note>.</p>
+<p> <hi>Cum cerneret Mercator in partes super ea re scissam non tantum Ecclesiam Constantinopolitanam, sed etiam
+aulam principis, virosque intelligeret religione praestantes pendere dubios, quam in partem concederent, qui tamen
+magnum facturi essent praejudicium adversus bonam, sin minus in ipsam irent; ut periculum imminens
+averteret, causamque fidei artibus haereticorum nutare non sineret, Commonitorium scripsit Graece primum, deinde
+Latine,</hi> super nomine, <hi>ut ait,</hi> Coelestii, <hi>quo totam rei seriem explicaret, omnibusque patefaceret, turbulentos
+istos homines vere esse haereticos, suoque merito ex Occidente pulsos.</hi> </p>
+<p> <hi>Id ut praestaret efficacius protulit praecipua litis totius instrumenta, adhibitisque testimoniis publicis et actis
+ecclesiasticis, exhibuit, veluti per synopsim, habita ubique terrarum concilia, judiciorum ordinem ac modum,
+factas a summis pontificibus condemnationes, edicta principum, quibus Ecclesiae judicia roborata sunt, et communem
+totius Ecclesiae in haereticis damnandis consensum, ac indulgentiam sedis apostolicae in recipiendis iis qui
+redirent ab errore, aliaque id genus plurima, unde omnibus veritas constaret, atque ipsi quoque Pelagiani ad
+meliorem mentem vocarentur.</hi> </p>
+<p> <hi>Hujusce operis quinque sunt partes: prima complectitur causam Coelestii, quomodo acta est Carthagine, Constantinopoli,
+et Romae; in secunda Pelagii mens errorque detegitur, ex indubitatis ipsius libris; continetur in
+tertia utriusque haeretici condemnatio, sive quae a duobus summis pontificibus Zosimo et Innocentio, sive quae a
+Patribus Diospolitanae synodi facta est; quarta ostendit utriusque haeretici eamdem omnino fuisse sententiam,
+atque ita alterius condemnationem ad alterum pertinere; in quinta denique convenitur Julianus; partim
+ut exponeret si quid haberet querelae vel quaestionis, partim ut resipiscentium exemplo ad Ecclesiam
+rediret.</hi> </p>
+<p> <hi>Mirum vero quam multa in hoc uno libello proferantur adjumenta causae catholicae: sed dolendum ex iis tam
+pauca pervenisse ad aetatem nostram. Meminit Mercator, immo prae manibus, cum offerret Commonitorium, habuit
+exemplaria libelli a Paulino dati Aurelio adversus Coelestium; actorum concilii Carthaginensis sub eodem
+Aurelio; litterarum Attici ad majorum sedium Ecclesias de condemnatione Coelestii; actorum concilii Romani
+sub Zosimo; et ejusdem litterarum ad universos orbis episcopos; commentariorum Pelagii in epistolas apostoli
+Pauli; librorum Pelagii ad viduam; litterarum et libellorum Erotis atque Lazari adversus Pelagium; synodicarum
+concilii Carthaginensis et Milevitani ad sanctum Innocentium, rescriptorum Innocentii ad utrumque concilium;
+actorum Diospolitanae synodi sub Eulogio, immo et Antiochenae sub Theodoto; litterarum Praylii jam
+non commendantis Pelagium, sed damnantis. Verum ex iis pauca nunc habentur; nonnullorum supersunt quidem
+fragmenta; sed admodum parva; ipsi quoque Commentarii in Epistolas Pauli a Cassiodoro interpolati sunt,
+caeterorum nihil remanet, praeter memoriam et desiderium.</hi> </p>
+<p> <hi>Quis fuerit eventus, quemque effectum habuerit tam curiosa sollicitudo viri apostolico zelo succensi pro fide
+catholica, docet ipse Mercator in titulo Commonitorii his verbis:</hi> Per quod Commonitorium cognito funestissimo
+errore, imperiali praecepto tam Julianus defensor et sequax ejus, cum caeteris sociis et participibus
+suis, quam postea idem Coelestius, de Constantinopolitana urbe detrusi, in synodo quoque Ephesiensi ducentorum
+septuaginta quinque episcoporum sententia postmodum in praesenti damnati sunt.</p>
+<p> <hi>Sed quoniam in hoc opere non solum attingitur tota fere Pelagiana viginti trium annorum historia, sed etiam
+narrantur multa, vel hactenus inaudita, vel solis eruditissimis nota, visum est operae pretium duo praestare in
+notis: alterum. ad rationem <choice><sic>temporam</sic><corr>temporum</corr></choice> omnia historica exigere; alterum, testimoniis veterum auctoritatem Mercatoris
+augere; sed utrumque brevius quam forte postulet argumenti qualitas, quoniam haec ipsa, omniaque id genus
+reliqua, copiosius aliquando, si Deus voluerit, in historia Pelagiana, quam prae manibus habemus, exsecuturi
+sumus.</hi> 
+</p>
+
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM. <hi>De causa Coelestii, quomodo acta est Carthagine, Constantinopoli et Romae.</hi> </head>
+<div type="textpart" n="1">
+            <head>1.</head>
+            <p>
+ Coelestius quidam, eunuchus matris utero
+<pb ed="PL" n="67A"/>
+            <pb ed="PL" n="68A"/>
+editus, discipulus et auditor Pelagii, ante viginti
+plus minus annos egressus ex urbe Romana Carthaginem
+Africae totius metropolim venit, ibique de infra
+scriptis capitulis apud Aurelium episcopum memoratae
+urbis per libellum a quodam Paulino
+<pb ed="PL" n="69A"/>
+ Diacono sanctae memoriae Ambrosii Mediolanensis
+episcopi est accusatus, sicut gestorum confectio se
+habet, quibus idem libellus insertus est (quorum
+gestorum exemplaria habemus in manibus), tamquam
+hoc non solum ipse doceret, sed et per provincias
+conspirantes sibi diversos, qui haec per populos
+disseminarent, misisset, id est:
+</p>
+            <p>Adam mortalem factum, qui sive peccaret, sive
+non peccaret, moriturus fuisset.</p>
+<p>Quoniam peccatum Adae ipsum solum laesit, et non
+genus humanum.</p>
+<p>Quoniam parvuli, qui nascuntur in eo statu sunt
+in quo fuit Adam ante praevaricationem.</p>
+<p>
+              <pb ed="PL" n="70A"/>Quoniam neque per mortem, vel praevaricationem
+Adae, omne genus hominum moritur; neque per resurrectionem
+Christi omne hominum genus resurgit
+[ <hi>Bal.</hi> resurgat].</p>
+<p>Quoniam lex sic mittit ad regnum coelorum, quomodo
+et Evangelium.</p>
+<p>Quoniam et ante adventum Domini fuerunt homines
+impeccabiles, id est, sine peccato.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>2.</head>
+            <p>
+ De quibus omnibus capitulis, ut constat ex
+suprascriptis exemplaribus synodalium gestorum,
+ Patres et episcopi regionis illius restiterunt Coelestio,
+et jusserunt ut eadem condemnaret, quia
+essent haeretici sensus. Sed Coelestius nullo modo
+<pb ed="PL" n="71A"/>
+acquiescens, quin immo resistens actis eisdem [ <hi>Bal.
+add.</hi> quibus frequenter auditus est], ecclesiastica
+ communione privatus est. A qua sententia ad
+<pb ed="PL" n="72A"/>
+Romani episcopi examen credidit appellandum; qua
+mox idem ipse appellatione neglecta, Ephesum
+Asiae urbem contendit, ibique ausus
+<pb ed="PL" n="73A"/>
+est per obreptionem locum presbyterii petere.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>3.</head>
+            <p>
+ Inde post aliquantos annos, sub sanctae memoriae
+Attico episcopo, urbem Constantinopolitanam
+<pb ed="PL" n="74A"/>
+petiit, ubi in similibus detectus magno studio sancti
+illius viri ex praedicta alma urbe detrusus est, litteris
+super ejus nomine, et in Asiam, et Thessalonicam,
+
+<pb ed="PL" n="75A"/>
+et Carthaginem ad episcopos missis, quarum
+exemplaria habentes proferre sumus parati.</p>
+          </div>
+<div type="textpart" n="4">
+            <head>4.</head>
+            <p>
+ Praedictus tamen Coelestius etiam hinc ejectus,
+ad urbem Romanam sub sanctae memoriae Zosimo
+episcopo tota festinatione perrexit; ubi actis (quorum
+exemplaria habemus) interrogatus, cum ab illo
+cognitore aliquatenus terreretur, crebris responsionibus
+et prosecutionibus suis spem praeseminavit,
+<pb ed="PL" n="76A"/>
+condemnare se illa capitula de quibus apud Carthaginem
+fuerat accusatus promittens. Id enim et instantius
+jubebatur [ <hi>Bal. add.</hi> ab eoque vehementius
+ut id faceret exspectabatur,] atque ob hoc ipsum
+ nonnulla illius sancti sacerdotis humanitate dignus
+est habitus; et sic epistolam quamdam benignitatis
+plenam ad Afros episcopos meruit; qua ille abusus
+<pb ed="PL" n="77A"/>
+est, vel adhuc abutitur ad multorum ignorantium
+deceptionem.</p>
+          </div>
+<div type="textpart" n="5">
+            <head>5.</head>
+            <p>
+ Episcopis vero ex Africa rescribentibus, omnemque
+causam quae apud eos facta fuerat exponentibus,
+ missis etiam gestis exinde quae fuerant tunc
+cum illo vel de illo confecta, vocatus ad audientiam
+<pb ed="PL" n="78A"/>
+pleniorem, ut quae promiserat festinaret implere,
+id est, ut damnatis praedictis capitulis, sententia
+Afrorum pontificum, qua fuerat communione privatus,
+absolveretur, non solum non adfuit, sed etiam
+ ex memorata Romana urbe profugit, atque ob hoc a
+beatae memoriae praedicto Zosimo episcopo scriptis
+<pb ed="PL" n="79A"/>
+amplissimis vel longissimis perdamnatus est, in
+quibus et ipsa capitula de quibus accusatus fuerat
+<pb ed="PL" n="80A"/>
+continentur, et omnis causa, tam de Coelestio
+suprascripto quam de Pelagio magistro ejus praviore,
+<pb ed="PL" n="81A"/>
+ videtur esse narrata; quorum scriptorum
+et nos hic habemus exemplaria, et ad Orientales
+<pb ed="PL" n="82A"/>
+Ecclesias, Aegypti dioecesim, et Constantinopolim,
+et Thessalonicam, et Hierosolymam, similia
+<pb ed="PL" n="83A"/>
+eademque scripta ad episcopos transmissa esse suggerimus.
+</p>
+          </div>
+        </div>
+
+<div type="textpart" n="2">
+          <head>CAPUT II. <hi>De Pelagii doctrina, cujusmodi cognoscitur ex ipsius scriptis.</hi> </head>
+<div type="textpart" n="1">
+            <head>1.</head>
+            <p>
+ Ut autem et Pelagius cum ipso [ <hi>Bal.</hi> isto] pariter
+damnaretur, istud in causa est. Ausus est memoratus
+ante vastationem urbis Romae in apostolum
+Paulum commentarios condere, et his edere, de
+<pb ed="PL" n="84A"/>
+quorum amicitia praesumebat; explanare autem se
+putavit singula Apostoli verba vel sensus. In Epistola
+igitur quae est ad Romanos, cum ad illa loca venisset
+ubi vas electionis ita loquitur: <hi>Propterea sicut
+per unum hominem in hunc mundum peccatum intravit,
+et per peccatum mors, et ita in omnes homines mors
+pertransiit <note>(Rom. V, 12)</note>
+            </hi>; hactenus credidit exponendum.
+ Quem librum ejus habemus, et proferimus ad
+convincendum inimicum ejus errorem.
+<pb ed="PL" n="85A"/>
+</p>
+          </div>
+<div type="textpart" n="2">
+            <head>2. </head>
+            <p>
+Ita ergo Idem ait:  « <hi>Per unum hominem peccatum
+intravit in mundum, et per peccatum mors:</hi> Exemplo,
+inquit, seu imagine usus est, quia sicut cum non
+esset peccatum, per Adam subintravit; sic et cum
+non remansisset justitia apud aliquem, vita per Christum
+reparata est. » </p>
+          </div>
+<div type="textpart" n="3">
+            <head>3.</head>
+            <p>
+ « <hi>Et in omnes homines mors pertransiit:</hi> Cum
+sic, <hi>inquit,</hi> qui peccant similiter et moriuntur, neque
+enim aut in Abraham, aut in Isaac, aut in Jacob mors
+pertransiit, de quibus Dominus ait: <hi>Huic</hi> [Bal. <hi>hi]
+omnes vivunt <note>(Luc. XX, 38)</note>
+            </hi>. Hic autem, <hi>inquit,</hi> propterea
+dicit omnes mortuos, quoniam multitudine
+peccatorum non excipiuntur pauci justi, sicut et ibi
+inquit: <hi>Non est qui faciat bonitatem, non est usque ad
+unum <note>(Psal. LII, 2, 4)</note>
+            </hi>. Et iterum illud inquit: <hi>Omnis
+<pb ed="PL" n="85B"/>
+homo mendax <note>(Psal. CXV, 11)</note>
+            </hi>, aut certe in illos omnes
+pertransiit [ <hi>Bal.</hi> inquit], qui humano ritu, non coelesti,
+sunt conversati. » </p>
+          </div>
+<div type="textpart" n="4">
+            <head>4.</head>
+            <p>
+ Et post pauca:  « <hi>Sed regnavit mors ab Adam
+usque ad Moysem, etiam in eos qui non praevaricaverunt
+in similitudinem praevaricationis Adae <note>(Rom. V,
+14)</note>
+            </hi>: Sive cum non esset, <hi>inquit,</hi> qui inter justum et
+injustum discerneret, putabat mors se omnium dominari,
+sive in eos qui mandatum tamquam Adam praevaricati
+sunt, hoc est, de filiis Noe, quibus praeceptum
+est ut animam in sanguine non manducarent, et de
+filiis Abraham, quibus circumcisio mandata est; sed
+[ <hi>Bal. add.</hi> et] in eos qui, praeter mandatum, legem
+contempserant naturalem. » </p>
+          </div>
+<div type="textpart" n="5">
+            <head>5.</head>
+            <p>
+ « <hi>Qui est forma futuri <note>(Ibid.)</note>
+            </hi>: Quoniam, <hi>inquit,</hi> 
+<pb ed="PL" n="85C"/>
+sicut Adam praeter coitum a Deo formatus est, sic et
+Christus a [ <hi>Bal.</hi> ex] Virgine, fabricante Spiritu sancto,
+processit; sive, sicut quidam dicunt, forma a
+<pb ed="PL" n="86A"/>
+contrario, hoc est [ <hi>Bal. add.</hi> ut], sicut ille caput
+peccati, sic etiam [ <hi>Bal. omit.</hi> etiam] iste caput justitiae
+est. » </p>
+          </div>
+<div type="textpart" n="6">
+            <head>6.</head>
+            <p>
+ « <hi>Sed non sicut delictum, ita et donum <note>(Ibid.
+15)</note>
+            </hi>: Ne in forma, <hi>inquit,</hi> aequalitas putaretur. » </p>
+          </div>
+<div type="textpart" n="7">
+            <head>7.</head>
+            <p>
+ « <hi>Si enim in unius praevaricatione multi mortui
+sunt, multo magis donum et gratia Dei per unum hominem
+Christum in multos abundavit <note type="reference">(Ibidem)</note></hi>. Plus
+valuit, inquit Apostolus, gratia in vivificando, quam
+peccatum in occidendo: quia Adam non se solum,
+sed et suos posteros interfecit; Christus vero et eos
+qui tunc erant in corpore, et eos qui postea futuri
+erant, liberavit. » </p>
+          </div>
+<div type="textpart" n="8">
+            <head>8.</head>
+            <p>
+ Hic sollicitus catholicus lector notet quid dicat,
+ « Adam, non sibi soli, sed et posteris suis nocuisse. » 
+<pb ed="PL" n="86B"/>
+Tene superiorem definitionem ejus: posteros
+enim hic dicit non omnes ubique et omnino totos
+[ <hi>Bellov.</hi> non omnes omnino et ubique totos] homines
+laesos illius peccato, sed illos tantum qui per imitationem
+similiter suis peccatis et propriis factis sunt
+rei praevaricationis, sicut Adam; qui sine dubio ii
+ipsi pronepotes ejus, et posteri esse inveniuntur.</p>
+          </div>
+<div type="textpart" n="9">
+            <head>9.</head>
+            <p>
+ «  Hi autem, <hi>inquit,</hi> qui contra traducem peccati
+sentiunt, acriter eos qui defendunt traducem, impugnare
+conantur: <hi>Si peccatum,</hi> inquiunt, <hi>Adae etiam
+non peccantibus nocuit, ergo et Christi justitia non credentibus
+prodest; quoniam similiter, immo plus dicit
+Apostolus, per unum liberari quam per unum ante perierat.</hi> 
+Deinde dicunt: <hi>Si baptismus mundat antiquum
+illud veternosumque peccatum, qui de duobus baptizatis
+<pb ed="PL" n="86C"/>
+nati fuerint, debent hoc carere peccato; non enim
+poterunt ad posteros transmittere, quod ipsi minime
+habuerint</hi> [Bal. <hi>habuerunt</hi> ]. In hoc addunt: <hi>Quoniam
+si anima non est ex traduce, sicut nec est, sed sola
+<pb ed="PL" n="87A"/>
+caro habet traducem peccati, sola et poenam meretur:
+injustum est enim ut hodie nata anima non ex massa
+Adae tam antiquum peccatum portet alienum: quin et
+rationabile est ut Deus, qui propria peccata dimittit, 
+ non imputet alienum.</hi> » </p>
+          </div>
+<div type="textpart" n="10">
+            <head>10.</head>
+            <p>
+ Et iterum in alio sermone suo idem Pelagius:
+  « Si peccator, inquit, genuit peccatorem, ut
+parvulo ejus peccatum originale in baptismi acceptione
+<pb ed="PL" n="88A"/>
+solvatur: justus ergo justum gignere debuit.
+ Si parentes, inquit, post conversionem propria peccata
+non laedunt, multo magis filiis eorum per eos
+nocere non poterunt [ <hi>Bal.</hi> potuerunt]. Si priorem
+hominem contigit causam mortis fuisse [ <hi>Bal.</hi> fecisse],
+ergo per Christi adventum mori jam non oportebat.
+ Si per peccatum Adae mors orta esset, numquam
+post remissionem peccatorum, quam nobis liberator
+<pb ed="PL" n="89A"/>
+donavit, moreremur. Plus ergo valuit peccatum Adae
+omnes omnino homines occidendo, quam Christi
+gratia in salvando, quae non omnibus, sed tantum credentibus
+profuit: neque enim omnes qui nascuntur ex
+Adam, ii etiam renascuntur in Christo. »  Et reliqua.
+</p>
+          </div>
+        </div>
+
+<div type="textpart" n="3">
+          <head>CAPUT III. <hi>De condemnatione Pelagii et Coelestii, et Pelagii praesertim, tum a Romanis pontificibus Innocentio et Zosimo, tum a Patribus Diospolitanis et Theodoto Antiochiae episcopo.</hi> </head>
+<div type="textpart" n="1">
+            <head>1.</head>
+            <p>
+ Quae omnia suprascripta capitula, ut jam
+<pb ed="PL" n="90A"/>superius dictum est, continet illa beatae memoriae
+episcopi Zosimi epistola, quae TRACTORIA dicitur,
+<pb ed="PL" n="93A"/>
+qua Coelestius Pelagiusque damnati sunt; quae et
+Constantinopolim, et per totum orbem missa subscriptionibus
+sanctorum Patrum est roborata; cui
+<pb ed="PL" n="94A"/>
+Julianus, et reliqui complices subscribere detrectantes,
+consentaneosque se nolentes iisdem Patribus
+facere, non solum imperialibus legibus, sed
+<pb ed="PL" n="95A"/>
+et sacerdotalibus statutis depositi atque exauctorati,
+et [ <hi>Baluz.</hi> ex] omni Italia deturbati sunt: ex
+quibus plurimi resipientes et a praedicto errore
+correcti regressi sunt supplices ad sedem apostolicam,
+et suscepti suas Ecclesias receperunt.
+<pb ed="PL" n="96A"/>
+</p>
+          </div>
+<div type="textpart" n="2">
+            <head>2. </head>
+            <p>
+Praedicti sane Coelestius et Pelagius, non tunc
+primo a sanctae memoriae Zosimo videntur esse damnati,
+sed ab ejus decessore sanctae recordationis
+Innocentio, a quo et Julianus fuerat ordinatus,
+quique post illorum damnationem, usque ad praedicti
+<pb ed="PL" n="97A"/>
+Innocentii [ <hi>Baluz. add.</hi> episcopi] excessum e
+vita, in ejus communione permanens, et perseverans
+in sincera sententia, et communicans damnatori
+praedictorum, ipse quoque sine dubio Pelagium
+Coelestiumque damnavit, et quid nunc desiderat,
+aut de quo queritur, ignoramus.
+</p>
+          </div>
+<div type="textpart" n="3">
+            <head>3. </head>
+<p>
+              <pb ed="PL" n="98A"/>Ut autem a sanctae recordationis Innocentio
+damnarentur, talis exstitit causa. Post Romanae
+urbis vastationem, in Palaestina degebat Pelagius.
+Inventi sunt a quibusdam studiosis episcopis libri
+ejus, in quibus multa et varia adversus fidem catholicam
+conscripta esse videntur. Hi cum litteris in
+<pb ed="PL" n="99A"/>
+Africam Patribus et episcopis missi sunt, ubi tribus
+conciliis congregatis memorati lecti sunt libri. Exinde
+relationibus Romam missis, ipsis quoque libris pariter
+destinatis, apostolica sententia rescribentis ad
+praedicta concilia emanavit, quae eosdem ipsos, Coelestium
+Pelagiumque, ecclesiastica communione privavit,
+quorum scriptorum exemplaria habemus in
+manibus.
+</p>
+          </div>
+          <pb ed="PL" n="100A"/>
+
+<div type="textpart" n="4">
+            <head>4. </head>
+            <p>
+Adhuc etiam Hierosolymis constitutus Pelagius
+ accusatus fuit apud synodum, et primo quidem
+tergiversando, ambiguis quibusdam se professionibus
+tegens, et prosequens dubia, vel respondens,
+illam tunc videtur episcoporum audientiam delusisse.</p>
+          </div>
+<div type="textpart" n="5">
+            <head>5.</head>
+            <p>
+ Sed postmodum evidenter deprehensus, insistentibus
+accusatoribus, a posteriore synodo, cui
+<pb ed="PL" n="101A"/>
+sanctae memoriae Theodotus Antiochiae praesedit
+episcopus, atque detectus, a sanctis quoque et venerabilibus
+Hierosolymorum locis est deturbatus.
+Quod ejusdem [ <hi>Baluz.</hi> Ejusdemque] sancti Theodoti
+ad reverendissimum urbis Romae episcopum, et
+sanctae recordationis Praylii Hierosolymitani episcopi
+missa scripta testantur, quorum exemplaria ad
+documentum habemus in manibus.
+</p>
+          </div>
+        </div>
+
+<div type="textpart" n="4">
+          <head>CAPUT IV. <hi>De communi utriusque haeretici sententia et condemnatione.</hi> </head>
+<div type="textpart" n="1">
+            <head>1.</head>
+            <p>
+ In ipsa autem accusatione capitulorum, quae
+<pb ed="PL" n="102A"/>
+eidem tunc Pelagio objecta sunt, etiam hoc continebatur,
+cum aliis exsecrandis, quae discipulus ejus
+Coelestius sentiebat: id est,  « Infantes, etiamsi non
+baptizentur, habere vitam aeternam. » </p>
+          </div>
+<div type="textpart" n="2">
+            <head>2.</head>
+            <p>
+ Illud quoque, quod superius positum est capitulum,
+sentiri a Coelestio, et esse consentaneum
+magistri sui doctrinae memoravimus, id est,  « Legem
+sic mittere ad regnum coelorum, sicut Evangelium; » 
+Pelagius quibusdam scriptis suis aperte confirmat
+atque pronuntiat.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>3.</head>
+            <p>
+ Denique libellus est ejus, quem habemus in
+manibus, ad quamdam Livaniam viduam, sermonem
+<pb ed="PL" n="103A"/>
+continens exhortatorium, in quo ita habetur:
+ « Simplicitatem, inquit, sequi Christi famulam decet:
+non hanc quae stultitia magis est quam simplicitas,
+sed illam de qua scripsit [ <hi>Baluz.</hi> Scriptura dicit]:
+ <hi>Benedicta anima omnis simplex <note>(Proverb. XI, 27,
+sec. Septuag.)</note>
+            </hi>; dicente alibi Scriptura: <hi>Maledictus
+omnis homo qui non permanet in omnibus quae scripta
+sunt in libro legis, ut faciat ea <note>(Deut. XXVII, 26)</note>
+            </hi>.
+Hinc, inquit, ostenditur non esse simplicitatem veram
+quae Dei mandata insensata securitate contemnit, sed
+eam quae legis praecepta sapienti timore custodit;
+dicente enim, maledictum esse eum qui non permanet
+in his quae scripta sunt, a contrario benedictum esse
+non vult qui non omnia praecepta servaverit. Et si
+<pb ed="PL" n="104A"/>
+omnis simplex benedictus est, ergo simplex ille est
+qui omnia praecepta legis impleverit. » </p>
+          </div>
+<div type="textpart" n="4">
+            <head>4.</head>
+            <p>
+ Asserere hunc illud, quod toties jam superius
+dictum est,  « Ad regnum coelorum libros Moysis,
+sicut Evangelium mittere, »  nullus catholicorum,
+qui hoc capitulum legerit, dubitat, nec intelligendo
+difficultatem aliquam poterit sustinere. Et quia indiscrete
+legem in eodem impiissimo capitulo nominavit,
+quod si Mosaicam, cujus testimonium <hi>maledicti</hi> 
+posuit, aperte nos in Judaismum attrahere
+tentat; quod si, ad tegendum se per fallaciam, legis
+nomine Evangelium se dixerit nominasse, in eo
+quidem quod legem Evangelium appellat, non errat.
+ Sed in eo est impius, in quo sub simili et aequali
+<pb ed="PL" n="105A"/>
+nos, qui sub Evangelio sumus, maledicto constituere
+non pertimescit, exaequans legi circumcisionis et
+omni Judaismo evangelicam gratiam: unde etiam
+discipulus ejus Coelestinus aperte ausus est pronuntiare:
+ « Legem sic mittere ad regna coelorum, sicut
+Evangelium. » </p>
+          </div>
+<div type="textpart" n="5">
+            <head>5.</head>
+            <p>
+ Manifestum est enim, secundum Pelagium,
+quia si sub eodem vel simili adhuc sumus vinculo,
+etiam sub Evangelii tempore; et si quid tamquam
+homines erraverimus, aut unum de praeceptis Evangelii
+non impleverimus, esse nos maledictos. Quod
+si ita, quod absit, tamen ut ille vult sit dictum, exaequatum
+est legi veteri Evangelium; et ubi erit dictum
+Pauli Apostoli: <hi>Christus nos redemit de maledicto
+legis factus pro nobis maledictum, quia scriptum
+<pb ed="PL" n="105B"/>
+est <note>(Deut. XXVII, 26)</note>
+            </hi>: <hi>Maledictus omnis homo, qui
+non permanet in omnibus quae scripta sunt in libro
+legis, ut faciat ea <note>(Galat. III, 10)</note>
+            </hi>.</p>
+          </div>
+<div type="textpart" n="6">
+            <head>6.</head>
+            <p>
+ Quinetiam subdescendens hunc ipsum sensum
+latius in eodem sermone libelli hujus exsequitur, et
+<pb ed="PL" n="106A"/>
+latius eum commendat. Post multa enim ibidem ait:
+ « Odisse, maledicere, et invidere, mentiri, detrahere,
+et detrahentibus credere, leve aut nullum putatur
+esse peccatum; sed hi qui hoc putant, obliti sunt,
+ quoniam et levis praecepti obnoxios gehennae legimus
+esse mancipandos. Dixisse enim, inquit, Dominum
+manifestum est: <hi>Quicumque dixerit fratri suo,
+Fatue, vel Racha, reus erit gehennae.</hi> » 
+</p>
+          </div>
+        </div>
+
+<div type="textpart" n="5">
+          <head>CAPUT V. <hi>Convenitur Julianus, et invitatur ad resipiscendum exemplo sociorum.</hi> </head>
+<div type="textpart" n="1">
+            <head>1.</head>
+            <p>
+ Hos igitur in ejusmodi impiissimis erroribus
+deprehensos, Pelagium scilicet et Coelestium, ad
+satisfactionem Ecclesiae Julianus, et caeteri sui participes,
+ vel modo condemnent; et si quos confidunt
+<pb ed="PL" n="106B"/>
+adversus catholicam fidem non recte sentire, nominatim
+designare non dubitent, et ecclesiastico ordine
+a nobis accipient pro nostra possibilitate responsum,
+ aut ab eo certe, quem dicent a sensu catholico
+deviare.
+<pb ed="PL" n="107A"/>
+</p>
+          </div>
+<div type="textpart" n="2">
+            <head>2. </head>
+            <p>
+Sicut enim superius praefati sumus, jam multi
+qui Coelestium et Pelagium cum eo fuerant secuti,
+Juliani quoque participes et socii facti, derelicto eo,
+Pelagioque damnato, sedi apostolicae se submittentes,
+<pb ed="PL" n="108A"/>
+et poenitere super his quae male senserant profitentes,
+a sanctis Patribus digni habiti miseratione,
+suscepti sunt.
+
+</p>
+          </div>
+        </div>
+      </div>
+</div></body></text></TEI>

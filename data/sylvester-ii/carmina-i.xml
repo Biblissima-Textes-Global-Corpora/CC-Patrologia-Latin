@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Carmina I</title>
+      <author><persName>Sylvester II</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Sylvester II</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="287A" to="288B"/>
+        <idno type="mlat-text">9812</idno>
+        <idno type="mlat-source">SylIi.CarI</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1783/4783/9812"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. <hi>Epigramma Gerberti episcopi Ravennae, post pontificis Romanï, quod sic se habet inscriptum ad imaginem Boetii.</hi> [Baron. <hi>Annal. eccles.</hi> tom. VII, Append. pag. 5.]</head>
+
+<pb ed="PL" n="287A"/>
+<l>Roma potens dum jura suo declarat in orbe,</l>
+<l>Tu Pater et patriae lumen, Severine Boeti</l>
+<l>Consulis officio rerum disponis habenas,</l>
+<l>Infundis lumen studiis, et cedere nescis.</l> 
+<l>Graecorum ingeniis; sed mens divina coerce.</l> 
+<l>Imperium mundi; gladio bacchante Gothorum,</l>
+<l>Libertas Romana perit: tu consul et exsul,</l>
+<l>Insignes titulos praeclara morte relinquis.</l> 
+<l>Nunc decus imperii summas qui praegravat artes,</l>
+<l>Tertius Otto sua dignum te judicat aula,</l>
+<l>
+<pb ed="PL" n="287B"/>Aeternumque tui statuit monumenta laboris,</l>
+<l>Et bene promeritum meritis exornat honestis.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>II. <hi>Epitaphium regis Francorum Lotharii.</hi> [Apud Duchesn. <hi>Script. rer. Franc.,</hi> tom. II, inter epist. Gerberti.]</head>
+<l>Cujus ad obsequium coiere duces, bonus omnis</l>
+<l>Quem coluit, sate Caesaribus, monumenta doloris</l>
+<l>
+<pb ed="PL" n="288A"/>Caesar Lothari praetendis luce secunda,</l>
+<l>Terrifici Martis quod eras conspectus in astro.</l> 
+</div>
+
+<div type="textpart" n="3">
+        <head>III. <hi>Epitaphium ducis Friderici.</hi> [Ibid.</head>
+<l>Francorum placito nomen tulit hic Friderici:</l>
+<l>Quem proavi fudere duces a sanguine regum,</l>
+<l>Officio meritisque parem sopor ultimus hausit.</l> 
+<l>Mercurii cum celsa domus tibi, Phoebe, pateret.</l> 
+</div>
+
+<div type="textpart" n="4">
+        <head>IV. <hi>Epitaphium Adalberti Scholastici.</hi> [Ibid.]</head>
+<l>Edite nobilibus studium rationis adepte,</l>
+<l>Dicit Adalbertum te Belgica flore juventae,</l>
+<l>Stare diu non passa, tulit fortuna recursus,</l>
+<l>
+<pb ed="PL" n="288B"/>Bis senas Februi cum produxisset Apollo.</l> 
+</div>
+
+<div type="textpart" n="5">
+        <head>V. <hi>Epitaphium Ottonis imperatoris.</hi> [Ibid.]</head>
+<l>Cujus ad imperium tremuere duces, tulit hostis</l>
+<l>Quem dominum populique suum novere parentem,</l>
+<l>Otto decus divum, Caesar charissime, nobis,</l>
+<l><choice><sic>mmeritis</sic><corr>meritis</corr></choice> rapuit te lux septena decembris.</l> 
+
+</div>
+</div></body></text></TEI>

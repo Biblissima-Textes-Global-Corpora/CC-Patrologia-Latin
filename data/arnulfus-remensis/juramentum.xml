@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Juramentum</title>
+      <author><persName>Arnulfus Remensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Arnulfus Remensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="1543C" to="1544D"/>
+        <idno type="mlat-text">9759</idno>
+        <idno type="mlat-source">ArnRem.Jurame4</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1758/4730/9759"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Juramentum</head>
+<p>
+          <pb ed="PL" n="1543C"/>Ego Arnulfus, gratia Dei praeveniente, Remorum
+archiepiscopus, promitto regibus Francorum Hugoni
+et Roberto me fidem purissimam servaturum, consilium
+et auxilium secundum meum scire et posse
+in omnibus negotiis praebiturum; inimicos eorum
+nec consilio, nec auxilio ad eorum infidelitatem
+scienter adjuturum. Haec in conspectu divinae majestatis
+et beatorum spirituum, et totius Ecclesiae assistens
+<pb ed="PL" n="1543D"/>
+promitto, pro bene servatis laturus praemia
+aeternae benedictionis: si vero (quod nolo, et quod
+absit) ab his deviavero, omnis benedictio mea convertatur
+<pb ed="PL" n="1544C"/>
+in maledictionem, et fiant dies mei pauci,
+et episcopatum meum accipiat alter; recedant a me
+amici mei, sintque perpetuo inimici. Huic ego chirographo,
+a me edito in testimonium benedictionis,
+vel maledictionis meae subscribo, fratresque et filios
+meos, ut subscribant, rogo.</p>
+<p>Ego Arnulfus archiepiscopus subscripsi.</p>
+<p>Actum Remis in palatio, anno Verbi incarnati
+<pb ed="PL" n="1544D"/>
+989, indictione II anno III ordinationis domni
+Arnulfi archiepiscopi.
+</p>
+</div>
+</div></body></text></TEI>

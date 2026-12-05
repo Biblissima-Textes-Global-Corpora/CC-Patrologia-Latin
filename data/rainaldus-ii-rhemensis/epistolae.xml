@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistolae</title>
+      <author><persName>Rainaldus II Rhemensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Rainaldus II Rhemensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">172</biblScope>
+        <biblScope unit="column" from="1341D" to="1344B"/>
+        <idno type="mlat-text">11008</idno>
+        <idno type="mlat-source">RaIiRh.Episto291</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2214/5969/11008"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. <hi>Ad Robertum archidiaconum Tornacensem.--Ut in ecclesia Petingensi monachos substituat.</hi> <note>(Anno 1130.)</note>[ <hi>Actes de la province ecclésiastique de Reims,</hi> t. II, p. 206.]</head>
+
+<pb ed="PL" n="1341D"/>
+<p>RAINALDUS, Dei gratia Remorum archiepiscopus,
+<pb ed="PL" n="1342D"/>
+charissimo suo ROBERTO, Tornacensis Ecclesiae venerabili
+archidiacono, salutem.</p>
+<p>Significatum est nobis quod domnus Ingelbertus,
+signifer comitis Flandriae, impetravit a bonae memoriae
+Rabodo Noviomensi ac Tornacensi episcopo,
+ut ecclesia de Petingen libertate donaretur, et monachi
+<pb ed="PL" n="1343A"/>
+in eadem ponerentur: unde et ab eodem episcopo
+privilegium habuisse et habere dicitur. Postmodum
+tamen hortatu et rogatu matris suae in eadem
+ecclesia presbyteros et clericos posuit. Qui siquidem
+quia contra priorem et meliorem institutionem
+ibidem positi fuerunt, nec sibi nec ecclesiae
+proficere potuerunt, imo pene defecerunt. Quocirca
+dilectionis vestrae devotionem exhortamur, rogamus
+atque monemus, quatenus pro salute animae
+vestrae hoc omnimodo efficere studeatis, ut monachi
+Beati Theodorici qui regulariter vivunt et in sancta
+religione Deo serviunt, in ecclesia illa ponantur.
+Intelligimus etenim quod eis est plurimum necessaria,
+et praeveniente divina misericordia, et vestro
+adjutorio, per eosdem poterit ad honorem Dei regulariter
+<pb ed="PL" n="1343B"/>
+ordinari.
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>II. <hi>Ad clerum Atrebatensem.--De electione episcopi.</hi> <note>(Anno 1130.)</note>[ <hi>Actes,</hi> etc., <hi>ibid.,</hi> p. 206.]</head>
+<p>RAINALDUS, Dei gratia Remorum archiepiscopus.
+<pb ed="PL" n="1344A"/>
+clero, militibus et universae plebi Atrebatensium,
+salutem.</p>
+<p>Credimus quod misericors Deus secundum multitudinem
+misericordiarum suarum Ecclesiam et
+urbem vestram respexit et personam sapientem et
+religiosam sacrisque canonibus competentem in
+pastorem et episcopum vobis praefecit. Hortamur
+itaque universitatem vestram ac praesentibus litteris
+commonemus quatenus ipsum debita reverentia honoretis,
+ejus salubribus exhortationibus et admonitionibus
+acquiescatis, et ei tanquam boni filii bono
+patri in omnibus obediatis. Quia vero per guerrarum
+infestationes gravia detrimenta longo jam tempore
+perpessi estis, in remissionem peccatorum
+vestrorum vobis injungimus quatenus ipsius consilio
+<pb ed="PL" n="1344B"/>
+pacem statuatis, unde auctori et amatori pacis
+placere valeatis, et unde multiplicem fructum tam
+in spiritualibus quam in temporalibus a Deo recipiatis.
+Valete.
+
+</p>
+      </div>
+</div></body></text></TEI>

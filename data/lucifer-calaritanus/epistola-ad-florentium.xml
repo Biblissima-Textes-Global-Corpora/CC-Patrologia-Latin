@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Florentium</title>
+      <author><persName>Lucifer Calaritanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Lucifer Calaritanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1845">1845</date>
+        <biblScope unit="volume">13</biblScope>
+        <biblScope unit="column" from="935C" to="936C"/>
+        <idno type="mlat-text">6933</idno>
+        <idno type="mlat-source">LucCal.EpAdFl</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/951/378/6933"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>EPISTOLA.</head>
+<p> <hi>Florentio Magistro Officiorum Lucifer Episcopus.</hi> 
+<pb ed="PL" n="935C"/>
+        </p>
+<p>Codicis perlatorem quem memorat honorificentia
+tua nomine meo adiisse imperatorem a mea fuisse
+destinatum mediocritate, ipsum quoque codicem ut
+es admonere dignatus sollicite inspectum, atque Bonoso
+<pb ed="PL" n="936C"/>
+in rebus agenti perferendum traditum, his
+formanda fuit religiosa prudentia tua, fili carissime.
+Jam tuae erit generositatis agnitum a me sine ulla
+cunctatione defendere. Nos etenim propitio Deo contra
+ea quae in nostram parantur necem stare laetos,
+cum causas, cur tali scripserim modo, discutere
+coeperit, inveniet.
+
+</p>
+      </div>
+</div></body></text></TEI>

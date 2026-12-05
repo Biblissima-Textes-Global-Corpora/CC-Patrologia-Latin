@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta</title>
+      <author><persName>Oldegarius Tarraconensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Oldegarius Tarraconensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">172</biblScope>
+        <biblScope unit="column" from="1361A" to="1362A"/>
+        <idno type="mlat-text">11005</idno>
+        <idno type="mlat-source">OldTar.Charta22</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2213/5966/11005"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta</head>
+<p>
+          <pb ed="PL" n="1361A"/>Notitiae fidelium pateat, quod ego OLDEGARIUS
+Dei gratia Tarragonensis archiepiscopus et Barchinonensis
+episcopus cum omni conventu ejusdem
+sedis, dono Deo et hospitali pauperum quod est juxta
+sedem, omnes lectos cum pannis clericorum mortuorum,
+quicunque sint, exceptis sericis pannis qui
+ibi fuerint, tali modo ut deinceps nec ego, nec aliqua
+<pb ed="PL" n="1362A"/>
+persona, hoc ullo modo requirere audeat. Si quis
+hoc nostrae munificentiae donum disrumpere tentaverit,
+tanquam necator pauperum excommunicetur.</p>
+<p>Actum est hoc VI Kal. Aprilis, anno XXV regis Ludovici.
+
+</p>
+      </div>
+</div></body></text></TEI>

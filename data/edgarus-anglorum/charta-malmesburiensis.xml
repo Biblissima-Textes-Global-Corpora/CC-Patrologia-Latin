@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta Malmesburiensis</title>
+      <author><persName>Edgarus Anglorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Edgarus Anglorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="519C" to="522A"/>
+        <idno type="mlat-text">9703</idno>
+        <idno type="mlat-source">EdgAng.ChaMal</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1736/4674/9703"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta Malmesburiensis</head>
+<p>
+          <pb ed="PL" n="519C"/> Ego Edgarus, totius Albionis basileus, necnon
+maritimorum seu insulanorum regum circumhabitantium,
+adeo ut nullius progenitorum meorum
+subjectione, largiflua Dei gratia suppetente, sublimatus,
+quid imperii mei potissimum Regi regum
+dono darem, tanti memor honoris, solertius saepe
+tractavi. Piae igitur fautrix devotionis pervigili meae
+studiositati superna subito insinuavit pietas, quaeque
+in regno meo sancta restaurare monasteria, quae
+velut muscivis scindulis, cariosisque tabulis, tigno
+tenus visibiliter diruta, sic (quod majus est) intus a
+servitio Dei ferme vacue fuerant neglecta. Idiotis
+nempe clericis ejectis, nullis regularis religionis disciplinae
+subjectis, plurimis in locis sanctioris seriei,
+scilicet monachici habitus, praefeci pastores, ad
+<pb ed="PL" n="519D"/>
+ruinosa quaeque templorum redintegranda opulentos
+eis fiscalium munerum exhibens sumptus. Quorum
+unum, nomine Eluricum, virum in omnibus ecclesiasticum,
+famosissimi constitui custodem coenobii,
+quod Angli bifario vocitant onomate Maldemelsburh.
+Cui pro commoditate animae meae, ob Salvatoris
+nostri, ejusque <foreign xml:lang="greek">Θεότοκου</foreign> semper virginis Mariae,
+necnon apostolorum Petri et Pauli, Aldelmique almi
+praesulis, honorem, particulam terrae, et nominatim
+terram cum pratis et silvis, munifica liberalitate restitui.
+Haec a praedictis accommodata clericis a contentioso
+<pb ed="PL" n="520C"/>
+injuste possessa est Edolnoto [ <hi>al.</hi> Edelnodo]:
+sed superstitiosa subtilique ejus disceptatione
+a sapientibus meis audita, et conflictatione illius
+mendosa ab eisdem me praesente convicta, monasteriali
+a me reddita est usui, anno Dominicae incarnationis
+nongentesimo septuagesimo quarto, regno
+vero mei decimo quarto, regiae conversationis
+primo. <hi>Haec Malmesburiensis.</hi> </p>
+<p>
+          <emph>SUBSCRIPTIONES.</emph>
+        </p>
+<p>Ego Edgarus, totius Albionis finitimorumque regum
+basileus, cum signo sanctae crucis istud chirographum
+confirmavi.</p>
+<p>Ego Dunstanus, Dorobernensis archiepiscopus,
+istud donum regium hagiae crucis trophaeo corroboravi.</p>
+<p>
+          <pb ed="PL" n="520D"/>Ego Oswaldus, Eboracensis archiepiscopus, subscripsi.</p>
+<p>Ego Athelwoldus, episcopus Wintoniensis, consignavi.</p>
+<p>Ego Lefwinus, Dorcacistrensis episcopus, consensi.</p>
+<p>Ego Alstanus, episcopus Londoniensis, annui.</p>
+<p>Ego Turketulus, abbas Croylandiae, subnotavi.</p>
+<p>Ego Athelgarus, abbas novi monasterii Wintoniae,
+approbavi.</p>
+<p>Ego Adulphus, abbas Burgensis, collaudavi.</p>
+<p>
+          <pb ed="PL" n="521A"/>Ego Alferus dux adfui.</p>
+<p>Ego Athelwinus dux astiti.</p>
+<p>
+          <pb ed="PL" n="522A"/>Ego Britholdus dux aspexi.</p>
+<p>Et alii.
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium</title>
+      <author><persName>Adventius Metensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Adventius Metensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">121</biblScope>
+        <biblScope unit="column" from="1151D" to="1154A"/>
+        <idno type="mlat-text">9120</idno>
+        <idno type="mlat-source">AdvMet.Epitap11</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1551/4097/9120"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium</head>
+
+<l>
+<pb ed="PL" n="1151D"/>Tristis origo hominis, sed tristior ultima sors est.</l> 
+<l rend="indent">Invida mors repetit quod sua jura debent.</l> 
+<l>Divitiis pollens nimium, hanc formidet egenus.</l> 
+<l rend="indent">O puer atque senex, mortis amara cave:</l>
+<l>
+<pb ed="PL" n="1152D"/>Impavidus, pavidus, fortis, perterritus ipse.</l> 
+<l rend="indent">Huc pereunt cuncti sorte sub occidua!</l> 
+<l>Hic ego vanis quondam ostro comptus et auro,</l>
+<l rend="indent">Fortunamque avidam experior tumulo.</l> 
+<l>
+<pb ed="PL" n="1153A"/>Innumeras concessit opes mihi conditor orbis;</l>
+<l rend="indent">Sumpsit inops modicas, pauper et exiguas.</l> 
+<l>Praesulis officium, populo acclamante, recepi.</l> 
+<l rend="indent">Semina distribui parcius alma gregi.</l> 
+<l>Ecclesias Christi cultu venerabar honesto:</l>
+<l rend="indent">Peccati hinc veniam coelicolae obtineant.</l> 
+<l>Carmina laeta olim cecini, nunc tristia fingo,</l>
+<l rend="indent">Funeris exsequias musa venusta parat.</l> 
+<l>
+<pb ed="PL" n="1154A"/>Francia me genuit, genitor nomine Saxo.</l> 
+<l rend="indent">Oromatis merui nomen habere novum.</l> 
+<l>Dic relegens: Requiem teneat Adventius almam,</l>
+<l rend="indent">Cum grege candidulo regna beata petens.</l> 
+<l>Rex coeli adveniens plasmatis reddere digna,</l>
+<l rend="indent">In paradisiaco gramine pande viam.</l> 
+<l>Obsecro per trinum Dominum, contestor et unum,</l>
+<l rend="indent">Mauseoli septum nulla manus violet.</l> 
+
+</div>
+</div></body></text></TEI>

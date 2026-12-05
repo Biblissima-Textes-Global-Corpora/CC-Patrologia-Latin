@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Privilegium</title>
+      <author><persName>Ado Viennensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Ado Viennensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">123</biblScope>
+        <biblScope unit="column" from="443A" to="444B"/>
+        <idno type="mlat-text">9190</idno>
+        <idno type="mlat-source">AdoVie.Privil9</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1573/4166/9190"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Privilegium</head>
+<p>
+          <pb ed="PL" n="443A"/>Anno 870 Incarnationis Domini nostri Jesu
+Christi congregata sancta synodus Viennae metropolis
+Ecclesiae, domno et venerabili archiepiscopo Adone
+praesidente, et vigilantissima cura causas ecclesiasticas
+et filiorum suorum necessitates investigante,
+ac ecclesiastico more definiente, adveniens reverendus
+vir Manno praepositus coenobii sancti Eugendi
+Jurensis, adventus sui causam manifestans, protulit
+in medio, quamdam ecclesiam ex coenobio praedicto
+et infra Viennensem dioecesim sitam in villa Velnis,
+dotatam in honore sancti Petri, privilegio sibi concesso
+ab antecessoribus sanctissimi jam fati archiepiscopi,
+necnon ab ipso compontifice usque ad id
+tempus conservato, proclamante vici sancti Albani
+rectore desolatam esse: protulit etiam isdem venerabilis
+<pb ed="PL" n="443B"/>
+praepositus scripturam inquisitionis temporibus
+piae recordationis Domini Agilmari factae, eo
+quod et tunc temporis altercatio haberetur inter ipsarum
+rectores Ecclesiarum: sed quia eam sancta
+Synodus irritam judicavit, eo quod canonicor . . . . .
+roboratam non vidit, placuit sanctissimo pontifici a
+<pb ed="PL" n="444A"/>
+capite per sanctissimos presbyteros omnem causam
+reiterari, quatenus veritate comperta altercatio diu
+ventilata firmaretur.</p>
+<p>His igitur testantibus et dicentibus ordinem veritatis,
+visum est domno pontifici una cum consensu
+sanctissimae synodi, quatenus sicut in diebus Antecessorum
+suorum sanctorum pontificum honorata
+fuit sancta congregatio coenobii beatissimi Eugendi,
+sic et in hac petitione, et in caeteris necessitatibus
+suis honorem et opem ferret ad vires suas sancta
+metropolis Viennensis Ecclesia, et ut sopita querela
+firmius privilegium suum super facto Viennensis
+Ecclesia in futurum possideat, litteris etiam roboretur.
+In hunc itaque modum ego Ado Viennensis
+Archiepiscopus consentiens, et pio consilio filiorum
+<pb ed="PL" n="444B"/>
+meorum annuens, manu propria subter firmavi,
+sanctisque filiis meis secundum morem ecclesiasticum
+firmare rogavi. Actum Viennae publice
+mense Aprilis, episcopatus domni Adonis anno decimo,
+indictione tertia.
+
+</p>
+      </div>
+</div></body></text></TEI>

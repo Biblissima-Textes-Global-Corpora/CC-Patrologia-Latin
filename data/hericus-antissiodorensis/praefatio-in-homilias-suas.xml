@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Praefatio in homilias suas</title>
+      <author><persName>Hericus Antissiodorensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hericus Antissiodorensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">124</biblScope>
+        <biblScope unit="column" from="1129C" to="1130C"/>
+        <idno type="mlat-text">9207</idno>
+        <idno type="mlat-source">HerAnt.PrInHoS</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1577/4182/9207"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Praefatio in homilias suas</head>
+<p>
+          <pb ed="PL" n="1129C"/>Ego humilis frater Heinricus monachus, praedilectorum
+Patrum commonitus petitionibus, quatenus <hi>homelias,</hi> 
+ id est vulgares sermones, pro facultate
+mei ingenii edam. Quibus obsecrationibus aures inclinavi,
+licet non sponte, sed quasi invitus, spem
+tamen ponens in eum, qui aperit: <hi>Aperi os tuum,</hi> etc.
+Et etiam propter laudem divinam excolendam tale
+onus causa devotionis et obedientiae subii laborem.
+Quapropter universitati vestrae supplico sicut inscius
+ad bellum, qui nescit inire duellum vel ut precibus
+vestris obnixis accinctus sic discrete ac lucide valeam
+inchoare opusculum, ut primum medio, medium
+<pb ed="PL" n="1130C"/>
+non discrepet imo: hoc etiam expostulans attentius
+ab illis, qui forte causa deductionis velint huic
+opusculo insudare, si quid corrigendum in eo invenerint,
+charitativae lima correctionis studeant diligenter
+polire. Sancti Spiritus gratia dignetur nobis
+adesse, qui spem nostram ad mysterium Incarnationis
+Filii Dei figimus sic exordiendo: <hi>Ecce veniet
+desideratus,</hi> etc.</p>
+<p> <hi>Incipit prima homilia</hi> de Ante Natale Domini.</p>
+<p>Appropinquante jam sacratissima solemnitate,
+qua Salvator noster inter homines nasci misericorditer
+voluit, etc.
+</p>
+</div>
+</div></body></text></TEI>

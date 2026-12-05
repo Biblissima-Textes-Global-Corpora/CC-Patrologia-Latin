@@ -1,0 +1,3361 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Tractatus de disciplina claustrali</title>
+      <author><persName>Petrus Cellensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Petrus Cellensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">202</biblScope>
+        <biblScope unit="column" from="1099" to="1146B"/>
+        <idno type="mlat-text">11626</idno>
+        <idno type="mlat-source">PetCel.TrDeDiC</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2375/6577/11626"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>EPISTOLA.</head>
+<p> <hi>Domino et amico suo</hi> HENRICO <hi>viro illustri. frater</hi> PETRUS <hi>humilis abbas Sancti Remigii salutem, et omnem
+prosperitatem.</hi> </p>
+<p> <hi>Libertas animi nisi ex proprio arbitrio et adjuncto limosi corporis consortio infatuata fuisset, nequaquam
+poenali disciplina quae plicat, planat et ligat, indiguisset. Plicat erecta, planat aspera et ligat lasciva. Plicat
+indomita, planat inaequalia, ligat dissoluta. Plicat animum, corpus planat, utrumque ligat. Plicat humilitate,
+planat aequitate, ligat religione. Plicat conversione, planat confessione, ligat professione. Plicat palmitem
+in vite, planat tabulas cordis ad mandata vitae, ligat pullum suum ad vineam, id est animum ad gratiam.
+Plicat denique taurum de saeculo cervicosum, planat camelum gibbosum, ligat bubalum sive onagrum. Utroque
+autem, animo scilicet et corpore, in genere suo naturali bonitate privato, coepit vias explere pietas Creatoris,
+quibus resarciret damna tantae temeritatis. Et quia causa tanti morbi inventa est privilegium insitae libertatis,
+salubri artificio, regulari disciplina colligavit pennas depravatae libertatis, et depressit collum temerariae
+praesumptionis. Quod itaque generali censura in universo genere humano Deus disposuit, hoc in me factum
+benignissima pietate expertus sum. Nam huc illucque postposita ordinis nostri maturitate vagabundus discurrebam,
+et saecularia negotia, atque terrenas occupationes tanquam fures et latrones pene omnem religioni
+suppelectilem a me asportare negligebam; sed ecce manus Dei filias pharetrae suae misit in renibus meis, et
+gutta arctissima renes meos congelavit, et domi consistere coegit. Sentiens itaque disciplinam de disciplina
+coepi cogitare, cogitata describere. Quam patienter vero passus sum disciplinam, tam libenter et diligenter,
+et si non eleganter scripsi de disciplina. Scripsit sanctus Augustinus ut Augustinus et ut episcopus de
+disciplina Christiana; scripsi ego abbas et monachus de claustrali disciplina. Ille ut gigas litteratissimus
+montes cervorum et mentes humilium humeris suis gestat; ego ut formica tenuissima grana non integra
+sed incisa traho ad tractatus nostri despectum tuquriolum, et praeparo futurae fami et hiemi quantulumcunque
+viaticum.</hi> </p>
+<p> <hi>Opusculum itaque nostrum</hi> De claustrali disciplina <hi>nec stylo nec titulo solemni irradiatum argumentosa
+philosophiae non ingrediatur palatia, sed humili vultu formatur. Qua igitur fronte, princeps nobilissime, quinimo
+et ingenii subtilitate vivacissime, tibi ad legendum transmitto tractatum squalidum et pannosum? sed
+verbis oris mei illaqueatus malo argui de indocto quam de mendaci verbo. Legat itaque pius et intelligens
+animus, attendens non formam verborum, sed virtutem sensuum; sicut enim plus est animi quam decor corporis,
+sic in scriptura potius spiritus requirendus est qui vivificat, quam littera quae inflat, magis fructus
+placet in arbore quam folia: utrumque tamen bonum est, si utrumque adest, sed pulchra sine fructu folia
+potius sunt oculorum lenocinia, quam stomachi subsidia. Apostolus reprobat speciem pietatis, ubi deest virtus
+charitatis <note>(I Cor. XIII)</note>
+          </hi>. <hi>Dominus quoque veniens ad arborem fici quae fructum non habebat, sed tamen folia
+maledicit, ei, et in aeternum illam condemnat. Imploro nobilitatem vestram ne in lectione ista attendatis quales
+sumus; sed quales esse debemus, nec lateat prudentiam vestram lucernam nostri ordinis in Israel prorsus esse exstinctam,
+sed Isaac oculos, quia senuit caligasse. Conquerenti Eliae adversus Achab et Jesabel, ac dicenti:</hi> Domine,
+altaria tua suffoderunt, prophetas tuos occiderunt, et relictus sum ego solus; et quaerunt animam meam <note>(III Reg. XIX, 10)</note>.
+ <hi>Responsum est ei:</hi> Reliqui mihi septem millia virorum qui non curvaverunt genua sua
+ante Baal <note>(ibid., 18)</note>. <hi>Sic certe, sic domine et amice charissime, etsi magna antiquorum Patrum virtus regularis
+nostris temporibus elanguit, non exspiravit; etsi abiit, non obiit; etsi refriguit, non periit, qui quasi nihil
+sunt apud homines plerumque tanquam lucerna despecta pluris sunt apud Dominum, quam qui aliquid esse
+videntur. Non excuso malos, sed praedico bonos. Praejudicium tollo, quia judicium Dei exspecto. Nostrum
+est honorare nomen Dei, non solum in sanctis, sed in perversis. Nam quaecunque persona etiam vilissima, si
+<pb ed="PL" n="1099"/>
+sigillum vestrum portaverit, auctoritate nominis vestri suscipienda est et honoranda, non quia digna sit, sed
+quia digni sit. Sic plerumque dignus facit indignum dignum, indignum utique proprie, dignum improprie,
+indignum ex se dignum ex officii perfunctione. Nolo ut mihi in aliquo parcatis ubi excessi; rogo etiam ut non
+legatis cum fastidio, sed statim ut coeperit onerare mentem, de manu vestra projicite, et si placuerit alias resumite,
+aut si displicuerit, reclusum perpetuis tenebris condemnate. Pauperes et gloriosi homines paupertatem
+veraciter sustinentes, et inutiliter gloriam affectantes, at contegendam paupertatem, et gloriam comparandam,
+solent oras chlamidis suae aut pretiosis, aut speciosis pelliculis supervestire, non ad utilitatem, sed ad curiositatem
+intuentium respondentes. Sic ego ipse, quia huic nostro operi prae inopia nostra deerat pretium sententiarum
+et decus verborum; titulum nominis vestri anteponens, ingressum ejus decentissime adornavi, ut
+lector sperans non nisi optima vobis offerri, currat ad perlegendum, non ex sapore conditi poculi, sed in
+splendore tituli tanti principis.</hi> </p>
+</div>
+
+<div type="textpart" n="2">
+        <head>PRAEFATIO.</head>
+
+<pb ed="PL" n="1099sq"/>
+<p>
+          <pb ed="PL" n="1099A"/>Aut periti est aut experti judicare de re cognita;
+imperiti vero et inexperti tractare de re incognita,
+potius est praesumere quam diffinire. Me peritum
+in claustrali disciplina aut expertum, si fateor,
+mentior. Non nego me vidisse regulares et religiosos
+homines quorum consortio etsi aliquando interfui,
+virtutem non retinui. Quomodo ergo poscis a me
+audire de disciplina claustrali, cum jam fere a triginta
+annis vix summo labello illam degustaverim?
+Tamen quia <hi>charitas omnia credit <note>(I Cor. XIII, 7)</note>
+          </hi>,
+et te scio ex devotione non ex tentatione id quaerere,
+postposita negandi difficultate, audeo scribere
+quae nequeo tenere, nec multum erubesco, si me
+talem in hoc opusculo recognoveris, qualem ab infantia
+tua didicisti, nisi forte quia aetas nostra jam
+<pb ed="PL" n="1099B"/>
+advesperascens parum habet de meridie, plus de
+vespera.</p>
+<p>Prolixum me fecit in hoc tractatu De disciplina
+claustrali et tua toties repetita postulatio, et sciatica
+gutta quae renes meos diutissime sub aspera
+disciplina detinuit. In hoc opusculo tanquam confectione
+de consuetis et notis in hortis nostris nascentibus
+herbis, non de pretiosis et remotarum
+regionum speciebus comparato: plus de melle gregis,
+quam de scammonia Hieronymi apposui, timens
+ne inventum projiceretur, si scammonia morderet,
+et operis utilitas tam pro artificio, quam pro
+artifice sorderet. In hujus autem laboris recompensatione
+mercedem hanc peto a te, ut diligenter
+legas, et quidquid ei displicuerit, confidenter detrahas,
+<pb ed="PL" n="1099C"/>
+et corrigenda corrigas.</p>
+<p>Reddo cum usuris debitum non a me tibi promissum,
+sed a te frequenter postulatum; sufficit mihi
+ratio debendi ubi praecessit in amico voluntas postulandi:
+usuras superaddo, quia in solvendo intercessit
+longa dilatio. Age gratias Deo qui dedit
+opportunitatem, sine qua nondum me a debito illo
+absolvissem. Quam? dolorem in renibus, qui me
+sub disciplina aspera diu religavit, et vagandi huc
+illucque facultatem negavit. Congratulor itaque et
+ego infirmitati meae et dico: Patiamur mala, ut
+<pb ed="PL" n="1100A"/>
+faciamus bona; imo patiamur mala, ne faciamus
+mala. Hoc ad nostram claustralem pertinet disciplinam,
+pati et non facere mala, sed potius pro
+malis reddere bona. Hanc docuit ille qui adinvenit
+omnem viam disciplinae, et docuit eam Jacob puero
+suo, et Israel dilecto sibi. Passus est autem mala a
+malis et pro malis, sed retribuit bona pro malis,
+et fecit bonos de malis. Non mireris, amice charissime,
+si stylum claudicantem deprehenderis, quia
+cum toto corpore suo simul et manus claudicat.
+Manus enim vacillans rectas lineas non servat; et
+quid mirum, si claudus claudum generat? Plus
+mirandum si curvus generet rectum. Tu tamen
+quia recte sentis et recte incedis, excusa Isboseth
+debilem pedibus apud David, et omnem sermonem
+<pb ed="PL" n="1100B"/>
+claudicantem aut corrige, aut succide: <hi>Melius enim
+est cum uno pede intrare in vitam, quam duos pedes
+habentem mitti in gehennam <note>(Matth. XVIII, 9)</note>
+          </hi>. Est
+autem gehenna legentium invidia; merito autem
+succumbit invidia, ubi succincta veritate, expedita
+constructione, armata ratione, labia mordentium
+evadit materia, vel ubi adeo exstincta est hebetudine,
+despecta habitudine, macra verborum crassitudine,
+exsanguis sensuum exilitate, quod dens
+invidiae non habeat ubi mordeat. Non reputo aspectu
+publico digna mea opuscula, sed <hi>secretum
+meum mihi, secretum meum mihi (Isac XXIV, 16)</hi>,
+simplex devotio, non phalerata eloquentia legat
+scripta mea, non ad plausum, sed ad planctum;
+plangit enim columba mea in foraminibus suis;
+<pb ed="PL" n="1100C"/>
+corvus crocitat in cadaveribus et morticinis; clamat
+corvus cras, cras, vel appellans sibi quod
+crassum est; sicut in passione Domini leguntur
+quidam dixisse: <hi>Ecce Eliam vocat iste <note>(Marc. XV,
+35)</note>
+          </hi>, cum Dominus diceret: <hi>Eli, Eli <note>(Matth. XXVII,
+47)</note>
+          </hi>, vel promittens sibi longos dies et annos, vel
+frustratoriam poenitentiam spondens cras, cras, id
+est nunquam; sicut dicitur, hodie cum pretio, cras
+sine pretio. Ego quoque pretium precum et orationum
+pro opere isto hodie et cras postulo</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>PRAEFATIO ALTERA.</head>
+
+<pb ed="PL" n="1101"/>
+<p>
+          <pb ed="PL" n="1101A"/>Amicus disciplinae, Ricarde charissime, tanquam
+expertus sim illam, non semel inquietas senem elementarium,
+ut inde aliquo scripto, tibi quod sentio
+decerpam; etsi non propter amicitiam, tamen propter
+improbitatem evangelici amici non possum non
+surgere de lectulo, in quo clauso ostio cum pueris
+caeterorum sensuum decumbebam, et dare non
+quantum requirit affectus tuus, sed quantum capit
+pugillus meus. Timeo ne occurrat avidus, et non
+inveniens fructum, sed tantum folia in arbore fici,
+<pb ed="PL" n="1102A"/>
+maledicat spei falsae, sive promissioni. Rursum nauseans,
+qui singula curiose carpit, et odiose contemnit,
+si accesserit, potius spero vomitum quam
+gustum. Sed quia <hi>charitas omnia credit <note>(I Cor. XIII,
+7)</note>
+          </hi>, et nemo cogitur munus habere meum, tibi soli,
+qui pro multo amore medullae etiam cortices nostros
+insipidos rodis, quod ex voluntate Dei <choice><sic>occurerit</sic><corr>occurrerit</corr></choice>
+excipiam, et matri Rebeccae, ut inde escas
+praeparet, tradam.</p>
+</div>
+
+<div type="textpart" n="4">
+        <head>DE DISCIPLINA CLAUSTRALI.</head>
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM. <hi>De auctoribus disciplinarum.</hi> </head>
+<pb ed="PL" n="1101B"/>
+<p>Igitur auctores hujus disciplinae in scriniis authenticae
+Scripturae revolvens, praecipuos et summos
+invenio Moysen in eremo, Jesum in mundo, Paulum
+in delegato sibi docendae gentis officio. Duo quoque
+rivuli ex his emanantes, monachos et canonicos
+regulares incluserunt in claustro tanquam cervos
+et capreas in clauso, ut ita dicam, parco, Benedictus
+et Augustinus. In Exodo, in Levitico, in
+Numeris, in Deuteronomio, populi Domini peculiaris
+claustralem disciplinam lege, et nudo intellectu
+mores informantia mandata retine. Caeremonialia
+vero tanquam vestita vestibus Esau valde bonis
+discinde, et intrinsecus latentem spiritualem nucleum
+<pb ed="PL" n="1101C"/>
+comede. Certe disciplina illa severissima fuit;
+etsi nostra illi comparetur, tolerabilior invenitur.
+Adeo enim illa importabilis fuit, ut non solum quilibet
+infirmus et plebeius legis mandata implere non
+posset, sed nec etiam quilibet justus et sanctus.
+Unde Petrus: <hi>Quid nobis jugum imponere tentatis,
+quod neque nos, neque patres nostri portare potuerunt? <note>(Act. XV, 10.)</note>
+            </hi> 
+ Nostra vero disciplina satis tolerabilis
+est, ut in Epistola Joannis dicitur: <hi>Charitas
+haec est, ut mandata ejus custodiamus, et mandata
+ejus gravia non sunt <note>(I Joan. V, 3)</note>
+            </hi>. Quid est
+autem nostra disciplina, nisi vivere secundum mandata
+Dei? Jesus vero magister magnus et bonus,
+cujus cathedra est in coelo et schola in mundo, in
+Evangelio quasi in antidotario, quae fecit et docuit,
+<pb ed="PL" n="1101D"/>
+descripsit; et duodecim apostolos claustrales suos
+cum septuaginta duobus discipulis claustralem disciplinam
+docuit. Nec de claustro illo evangelico
+exivit, nisi is qui filius perditionis erat, vel illi qui
+dixerunt: <hi>Durus est hic sermo; et abierunt retro, et
+jam non cum illo ambulabant <note>(Joan. VI, 61)</note>
+            </hi>.</p>
+</div>
+
+<div type="textpart" n="2">
+          <head>CAPUT II. <hi>De apostolica disciplina.</hi> </head>
+<p>Nota disciplinam apostolicam ubique et in omnibus
+<pb ed="PL" n="1102B"/>
+reverendam, praecipue uti Petrus innuit Joanni,
+qui in coena super pectus Domini recumbebat, ut
+interrogaret quis esset eum traditurus. Tanta enim
+erat ad magistrum reverentia, tanta obedientia,
+tanta subjectio, tanta ad invicem fraterna dilectio,
+ut ne spiraculum susurri per eos transiret, nisi forte
+quando facta est contentio inter eos, quis eorum
+videretur major, vel cum indignati sunt de duobus,
+qui quaerebant sedere ad dextram et ad sinistram.
+Quidquid tamen humana fragilitas in vasis fictilibus,
+necdum igne sancti Spiritus sufficienter decoctis,
+committebat, manus-figuli statim resarciendo
+solidabat. Modo siquidem arguebat, eis dicens: <hi>Modicae fidei, quid turbati estis? 
+ <note>(Matth. VIII, 26.)</note>
+            </hi> 
+Modo consolabatur: <hi>Confidite,</hi> inquiens, <hi>ego vici
+<pb ed="PL" n="1102C"/>
+mundum <note>(Joan. XVI, 33)</note>
+            </hi>; et: <hi>Ecce ego vobiscum
+sum usque ad consummationem saeculi <note>(Matth. XXVII,
+20)</note>
+            </hi>. Modo in parabolis, modo sine parabolis loquebatur;
+modo subtrahebat se pernoctans in oratione;
+modo celabat se ambulans super mare, et
+putabant phantasma esse; modo ad congregationem
+suam revertebatur, et cum omni familiaritate conversabatur.
+Modo prae nimia fame spicas post ipsum
+confringebant, et manducabant; modo duodecim
+cophinos fragmentorum ex his quae superaverant
+de quinque panibus colligebant. Nihil proprietatis
+habebant, qui dicebant: <hi>Ecce nos reliquimus omnia,
+et secuti sumus te <note>(Matth. XIX, 27)</note>
+            </hi>. Ab eo nunquam
+separari volebant, cum diceret: <hi>Vado in Judaeam;
+et Thomas ait ad discipulos: Eamus et nos, et moriamur
+<pb ed="PL" n="1102D"/>
+cum illo <note>(Joan. XI, 14)</note>
+            </hi>.</p>
+<p>Quid dicam de monachis istis, videlicet apostolis?
+Angelicis spiritibus illos confero, nisi nondum
+exspoliata mortalitate illi ministrabant <hi>qui modico
+minoratus est ab angelis <note>(Hebr. II, 9)</note>
+            </hi>. Sed cum gloria
+et honore coronatus a Patre super omnem principatum
+et potestatem sederit in sede majestatis
+suae, in sede magnitudinis, sedebunt et hi super
+sedes duodecim, judicantes duodecim tribus Israel
+<pb ed="PL" n="1103A"/> <note>(Matth. XIX)</note>,
+forte et angelos, de quibus Apostolus: <hi>Nonne et angelos judicabimus? 
+ <note>(I Cor. VI, 3.)</note>
+            </hi> Spes
+ista in sinu claustralium est reposita, quia res pro
+consimili disciplina est repromissa, non ab illo, sed
+ab eodem Jesu Christo. Successit Petrus in apostolatum
+circumcisionis; et Paulus inter gentes, sicut
+idem Paulus ait: <hi>Qui operatus est Petro in
+apostolatum circumcisionis, operatus est et mihi inter
+gentes <note>(Gal. II, 8)</note>
+            </hi>. Docet Apostolus in regula, id est
+in Epistola sua: <hi>Qui utuntur hoc modo, tanquam
+non utantur <note>(I Cor. VII, 31)</note>
+            </hi>. Et: <hi>Nihil habentes, et
+omnia possidentes <note>(II Cor. VI, 10)</note>
+            </hi>. Et: <hi>Obedite praepositis
+vestris, et subjacete eis <note>(Hebr. XIII, 17)</note>
+            </hi>. Et: <hi>Alter alterius onera portate 
+ <note>(Gal. VI, 2)</note>
+            </hi>. Et: <hi>Nemo
+quaerat quod sibi utile est, sed quod alii (I Cor. X,
+<pb ed="PL" n="1103B"/>
+24)</hi>. Et: <hi>Honore invicem praevenientes <note>(Rom. XII, 10)</note>
+            </hi>.
+Et: <hi>Turpis sermo de ore vestro non procedat, et turpitudo,
+et stultiloquium nec nominetur in vobis <note>(Ephes. IV,
+29)</note>
+            </hi>. Hujusmodi floribus totus vernat codex apostolicus,
+vastum et amplum regit claustrum, ab Jerusalem
+scilicet ad Illyricum habens virgam in manu,
+sicut quibusdam scribit: <hi>Quid vultis? in virga veniam
+ad vos, an in spiritu mansuetudinis? <note>(I Cor. IV, 21.)</note>
+            </hi> 
+Tradit et quosdam Satanae, ut discant non blasphemare.
+Hic gaudet cum gaudentibus in hospitio, hic flet
+cum flentibus in oratorio, hic infirmatur cum infirmantibus
+in infirmaria, hic uritur cum scandalizati
+in capitulo, hic in cella novitiorum loquitur ad suos
+novitios. <hi>Filioli meis, quos per Evangelium genui, et
+<pb ed="PL" n="1103C"/>
+quos interim parturio donec formetur Christus in
+vobis <note>(Gal. IV, 19)</note>
+            </hi>; hic in refectorio: <hi>Castigat corpus
+suum, ne aliis praedicans ipse reprobus efficiatur <note>(I Cor. IX, 27)</note>
+            </hi>;
+hic denique semper et ubique: <hi>In vigiliis
+invenitur et jejuniis, in fame et siti, in frigore
+et nuditate; in plagis supra modum, in mortibus frequenter <note>(II Cor. VI, 5; XI, 27)</note>
+            </hi>.
+Hic hospitariis dicit: <hi>Hospitales invicem sine murmuratione 
+ <note>(I Petr.
+IV, 9)</note>
+            </hi>. His qui sunt in oratorio: <hi>Psallam spiritu
+cum fratribus, psallam et mente; orabo et spiritu,
+orabo et mente <note>(I Cor. XIV, 15)</note>
+            </hi>; infirmariis: <hi>Alter
+alterius onera portate <note>(Gal. VI, 2)</note>
+            </hi>. <hi>Infirmum suscipite
+in fide <note>(Rom. XIV, 1)</note>
+            </hi>; sedenti vero in capitulo: <hi>Argue, obsecra, increpa 
+ <note>(II Tim. IV, 2)</note>
+            </hi>; his qui in
+refectorio: <hi>Nolite inebriari vino, in quo est luxuria</hi> 
+<pb ed="PL" n="1103D"/> <note>(Ephes. V, 18)</note>;
+eleemosynariis autem: <hi>Qui parce seminat,
+parce et metet; et qui seminat in benedictionibus
+et metet vitam aeternam <note>(II Cor. IX, 6)</note>
+            </hi>. Denique
+omnibus claustralibus clamat: <hi>Vigilate, state
+in fide, viriliter agite, et confortamini <note>(I Cor. XVI,
+13)</note>
+            </hi>. Et in hunc modum quidquid regulare, quidquid
+honestatis et fidei informabile, quidquid de vestigiis
+Jesu est imitabile, non est alienum a Paulo:
+Una tamen clausula concludit universam claustralem
+disciplinam: <hi>Omnia,</hi> inquit, <hi>vestra in charitate
+fiant <note>(ibid.)</note>
+            </hi>.</p>
+<p>Jam inflectamus stylum ad nostros speciales eruditores,
+beatum Benedictum et sanctum Augustinum:
+alter abbas et monachus; alter episcopus et
+canonicus; uterque sanctus, uterque Dominici gregis
+<pb ed="PL" n="1104A"/>
+doctor et ductor egregius. Convenit in quibusdam
+nostra et vestra claustralis disciplina; differt
+in quibusdam. Sunt enim quaedam quasi substantia
+in religione, quaedam accidentalia. Substantiale est
+religioni sine quo religio non est religio: accidentale
+quod adest et abest pro loco, pro tempore, pro
+causa, pro persona, pro caeteris circumstantiis praeter
+religionis corruptionem: haec in arbitrio procuratoris
+eatenus reliquuntur, ut salva pace et unitate
+vel intendantur, vel remittantur. Non tamen
+nimis intendantur ne rumpatur fragilitas, neque
+nimis remittantur, ne laedatur regula. Sunt autem
+substantiva religionis, silentium, de quo dicitur: <hi>Sit omnis homo velox ad audiendum, tardus vero ad
+loquendum, et tardus ad iram 
+ <note>(Jac. I, 19)</note>
+            </hi>; item
+<pb ed="PL" n="1104B"/>
+lectio, de qua dicitur: <hi>Dum venio attende lectioni <note>(I Tim. IV, 13)</note>
+            </hi>;
+item peccati confessio, de qua dicitur: <hi>Confitemini Domino quoniam bonus 
+ <note>(Psal.
+CXVII, 1)</note>
+            </hi>; et omnia in confessione lavantur, unde: <hi>Dixi confitebor, et tu remisisti impietatem peccati
+mei 
+ <note>(Psal. XXXI, 5)</note>
+            </hi>; item oratio, de qua dicitur: <hi>Si quid petieritis Patrem in nomine meo, dabit vobis <note>(Joan. XVI, 23)</note>
+            </hi>;
+item meditatio mortis, de qua dicitur: <hi>Fili, memorare novissima tua, et in aeternum
+non peccabis 
+ <note>(Eccli. VII, 40)</note>
+            </hi>. Sed de his infra largius
+tractabimus.</p>
+</div>
+
+<div type="textpart" n="3">
+          <head>CAPUT III. <hi>Comparatio inter Judaicam et nostram claustralem disciplinam.</hi> </head>
+<p>
+            <pb ed="PL" n="1104C"/>Sicut mandata legalia in duabus tabulis conscripta
+Judaicam disciplinam continent, sic omnis regularis
+tam monachus quam canonicus, <hi>Inter medios
+cleros <note>(Psal. LXVII, 14)</note>
+            </hi>, regularis videlicet institutionis,
+et traditae a senioribus bonae consuetudinis,
+vivere debet. In altero admittitur dispensatio,
+in altero ligatur. Non enim judex judicat legem,
+sed secundum legem. Consuetudo autem et usus,
+sicut voluntate utentium introducuntur, sic contraria
+voluntate mutantur. In his si quid necessitate
+mutandum, corrigendum, supplendumque fuerit,
+non usquequaque interdicitur dispensationis
+alteratio. His ergo quasi fortissimis ligamentis vita
+claustralis ita constringitur, ut nec manus, nec
+pedes extra licita moveantur.</p>
+<p>
+            <pb ed="PL" n="1104D"/>Professio itaque secundum regulam et loci consuetudinem
+coercens in compedibus suis vinctum,
+Jesu Christi jugum suave et onus leve humeris imponens
+renuntiantis saeculo, ante praesaepe, et ad
+cunabula Emmanuelis ligans asinam et pullum, in
+quibus sedens Jesus horam sequitur glorificationis.
+Praecedunt tamen sicut in capite sic et in membris
+passiones, posteriores glorias. Ducitur Jesus, quia
+ligatus ante praesidem stetit; et quia non est discipulus
+super magistrum, voluntarius et libens appetat
+verus religiosus, disciplina regulari tanquam
+fasciolis ab appetitu carnis religari. Vincula autem
+religionis, statuta sunt regularia: verbi gratia, silentium,
+jejunium, reclusio claustralis, incessus in
+nullo notabilis, compassio et dilectio fraterna, paterna
+<pb ed="PL" n="1105A"/>
+reverentia, lectio et oratio assidua, recordatio
+praeteritorum malorum; timor mortis, ignis purgatorii,
+ignis aeterni. Vix tam vaga, tam petulans poterit
+esse cogitatio, quae non coerceatur tam forti
+et multiplici funiculo. Verbum otiosum, verbum
+superfluum, verbum inordinatum sepelit silentium.
+Titillationes et incentiva succensa in spinis malorum
+desideriorum, soporat continuum jejunium.
+Discursus vagos et vanos per plateas et vicos civitatis
+sanguinum, retardat reclusio claustralis: motus
+stimulantes in malam suspectionem, aspectus
+intuentium elidit incessus tam modestus quam maturus.
+Inhumanitatem recludit compassio, discordiam
+dilectio: paterna reverentia contumaciam,
+lectio ignorantiam, oratio immunditiam et malitiam,
+<pb ed="PL" n="1105B"/>
+meditatio torporem et somnolentiam, recordatio
+praeteritorum affert malorum cautelam de
+futuris, dolorem de praeteritis, et de futuris sollicitudinem;
+muscas morientes et vermes qui non moriuntur,
+comedentes miseram animam, timor mortis
+tanquam myrrha occidit; ignis purgatorius revocat
+a venialibus; ignis aeternus a criminalibus:
+nulla observationum istarum sterilis in Israel, qui
+cum angelo colluctans non Jacob, sed Israel appellatur. <hi>Omnis</hi> 
+ tamen <hi>gloria filiae regis,</hi> non in his quae
+in facie sunt, sed <hi>ab intus, in fimbriis aureis <note>(Psal.
+XLIV, 14)</note>
+            </hi>, quae intra velum Sanctum sanctorum versis
+vultibus cum cherubim in propitiatorium tantum
+respiciunt. Cardinales virtutes fimbriae aureae
+<pb ed="PL" n="1105C"/>
+sunt, quia <hi>Domini sunt cardines orbis terrae. <note>(Prov.
+VIII, 26)</note>
+            </hi>. Sunt etiam columnae argenteae super bases
+aureas, salubres virtutes de corde puro et conscientia
+bona, et fide non ficta. De quibus dicitur: <hi>Ego
+confirmavi columnas ejus <note>(Psal. LXXIV, 4)</note>
+            </hi>. Hae portant
+templum Salomonis, cum vera religio fundata
+in mente bona, regularibus disciplinis Evangelium
+Dei non erubescit, sed evangelica mandata tanquam
+superpositam fabricam humeris voluntariae observationis
+conservat. Sicut <hi>Maria conservabat omnia
+verba haec <note>(Luc. II, 19)</note>
+            </hi>. Ad claustralem itaque disciplinam
+stylum teneamus, et velut in uno corpore
+speciosae puellae formam non de genere Amalech,
+sed de semine Abrahae definiamus.
+</p>
+        </div>
+
+<div type="textpart" n="4">
+          <head>CAPUT IV. <hi>De disciplinae claustralis observantiis.</hi> </head>
+
+<pb ed="PL" n="1105D"/>
+<p>Claustralis disciplina spectaculum est Deo, et angelis,
+et hominibus: Deo in medulla intentionis;
+angelis in gemitibus et suspiriis; hominibus in factis
+et dictis: <hi>Homo videt in facie, Deus in corde <note>(I
+Reg. XVI, 7)</note>
+            </hi>; angelus medios fines cogitationis et
+operis. Ad Deum respicit <hi>charitas de corde puro, et
+conscientia bona, et fide non ficta;</hi> ad angelos simplicitas
+sancta cum bona specie, de qua dicitur: <hi>Specie tua et pulchritudine tua, intende prospere,
+procede, et regna 
+ <note>(Psal. XLIV, 5)</note>
+            </hi>. (Grata est enim, ut
+ait Augustinus, sanctis angelis sacrata et pia significatio.
+Unde et Dominus in Exodo <hi>[cap. XII, 23]</hi> 
+percutiens Aegyptios percussorem non sinit ingredi
+domos, in quarum superliminario, et utroque poste
+<pb ed="PL" n="1106A"/>
+viderit sanguinem agni.) Ad homines dilectio sine
+simulatione, conversatio sine querela. Circumamicta
+ita disciplina claustralis hujusmodi ornamentis
+spiritualibus nequaquam cervicem erigit, et ambulat
+extento collo; sed cum Rebecca operit ante
+conspectum Dei vultum suum pallio pudoris et humilitatis.</p>
+<p>Cum ambulaverit, dicit: <hi>Per singulos gradus meos
+pronuntiabo Dominum <note>(Job XXXI, 37)</note>
+            </hi>. Item: <hi>Circuivi,
+et immolavi in tabernaculo ejus hostiam jubilationis <note>(Psal. XXVI, 6)</note>
+            </hi>.
+Non enim sicut impii in circuitu
+vanitatis et curiositatis ambulat, sed cum angelis
+ascendit scalam Jacob excessu mentis; et descendit
+contemplatione suae fragilitatis. Cum sederit,
+cogitat de sede majestatis, de sede aeternitatis
+<pb ed="PL" n="1106B"/>
+quid dictura sit, vel actura a facie fortitudinis Dei,
+in die irae et revelationis justi judicii Dei. Si steterit,
+dicat: <hi>Vivit Dominus in cujus conspectu sto <note>(IV Reg. III, 14)</note>
+            </hi>.
+Et: <hi>Mane astabo tibi <note>(Psal. V, 5)</note>
+            </hi>.
+Et: <hi>Stantes erant pedes nostri in atriis tuis, Jerusalem <note>(Psal. CXXI, 2)</note>
+            </hi>.
+Et: <hi>Locus in quo stas terra sancta
+est <note>(Act. VII, 33)</note>
+            </hi>. Si caput levaverit, dicat: <hi>Ad te
+levavi oculos meos in montes, qui habitas in coelis <note>(Psal.
+CXXII, 1)</note>
+            </hi>. Et: <hi>Levavi oculos meos in montes, unde veniet
+auxilium mihi <note>(Psal. CXX, 1)</note>
+            </hi>. Et: <hi>Sicut oculi
+servorum in manibus dominorum suorum; et sicut
+oculi ancillae in manibus dominae suae <note>(Psal. CXXII,
+2)</note>
+            </hi>. Si os et labia aperiat, dicat: <hi>Os meum loquetur
+sapientiam <note>(Psal. XLVIII, 4)</note>
+            </hi>. Et: <hi>Pone, Domine,
+<pb ed="PL" n="1106C"/>
+custodiam ori meo, et ostium circumstantiae labiis
+meis <note>(Psal. CXL, 3)</note>
+            </hi>. Et: <hi>Prohibe linguam tuam a
+malo, et labia tua ne loquantur dolum <note>(Psal. XXXIII,
+14)</note>
+            </hi>. Et: <hi>Omnis sermo malus de ore vestro non procedat <note>(Ephes. IV, 29)</note>
+            </hi>.
+Si aures praebuerit loquenti,
+non audiat sanguinem: <hi>Non accipiat opprobrium adversus
+proximos suos <note>(Psal. XIV, 5)</note>
+            </hi>. Si comedat,
+antequam comedat, cum Job suspiret de necessitate
+pro pomo inflicta, et quia vocem exactoris stomachus
+importune exaudit, misturam faciens confusibilem
+et fallacem necessitatis et delectationis. Ratus
+namque est, qui semper interponat maceriam discretionis
+inter appetitum necessarium et superfluum.
+Si biberit vinum, non venenum sumat. Unde Apostolus: <hi>Nolite inebriari vino, in quo est luxuria 
+ (Ephes.
+<pb ed="PL" n="1106D"/>
+V, 18)</hi>; et: <hi>Modico vino utere propter stomachum
+tuum et frequentes infirmitates <note>(I Tim. V, 23)</note>
+            </hi>. Si
+dormierit, dicat: <hi>Ego dormio, et cor meum vigilat <note>(Cant. V, 2)</note>
+            </hi>.
+Et: <hi>In pace in id ipsum dormiam et requiescam <note>(Psal. IV, 9)</note>
+            </hi>;
+et: <hi>Caro mea requiescet in
+spe <note>(Psal. XV, 9)</note>
+            </hi>. Surgens itaque ad vigilias, si oraverit,
+oret spiritu et mente. Intret in cubiculum et
+clauso ostio oret Patrem suum plus corde quam voce,
+plus fide quam modulatione. Si ad confessionem
+venerit, lagenam aquae bajulans sub balteo contritionis,
+paxillum portet redargutionis, quo operiat
+terram cordis, et deponat onera mentis. Delens reliquias
+Amalech, et in se ipso interficiat omnes operantes
+iniquitatem: fundat sanguinem hostiae confessionis
+juxta basim altaris; quatenus puro sanguine
+<pb ed="PL" n="1107A"/>
+de latere Christi sua expurget mens ua; et sub terebintho
+crucis abscondat idola peccatorum suorum.
+Non se palpet, non declinet ad dextram bona sua
+laudando, neque ad sinistram vera tacendo, aut quod
+non est, malum fingendo. Si fratris culpam accusaverit,
+caveat ne ferrum cadat de manubrio, plus justo
+saeviens, ne mentum Amasae Joab tenens blandimento
+in inguine feriat seducendo.</p>
+<p>Si de manifesto arguit, mansuetudinis verba Agni
+mansueti teneat: <hi>Juda,</hi> inquit Dominus, <hi>osculo Filium
+hominis tradis? <note>(Luc. XXI, 48.)</note>
+            </hi> Si de occulto,
+utatur correptione privata, non proditione publica.
+Si potentem aut praelatum, Nathan ad David, et duos
+filios Noe videat. Ille caute ex obliquo circumdans
+leonem in agnum, utique regem potentissimum plus
+<pb ed="PL" n="1107B"/>
+arte quam severitate suis injecit vinculis. Hi verenda
+Patris licet nuda, videre noluerunt. Si adverso dorso
+texerit [ <hi>f.</hi> sed adverso dorso texerunt]; si legerit,
+simplicitatem amicam legi divinae afferat, et botros
+in vinea comedens extra non efferat, aliter interpretando,
+et sensus perversos adjiciendo. Non desudet
+ad quaestiones quae non sunt ad aedificationem, sed
+ad contentionem, et audientium subversionem. Legat,
+ut intelligat; intelligat, ut mandata Dei faciat:
+compunctionem ibi quaerat, non superfluam occupationem:
+mandet medullam legis medullis cordis,
+quibus impinguatus holocausta medullata offerat
+cum incenso arietum, id est sincera veritate et vera
+charitate apostolorum et prophetarum. Et: <hi>Quia
+<pb ed="PL" n="1107C"/>
+calix in manu Domini <note>(Psal. LXXIV, 9)</note>
+            </hi>, Scriptura
+sancta; et: Inclinat <hi>ex hoc in hoc <note>(ibid.)</note>
+            </hi>. Aliquando
+legenda sunt mandata divina, aliquando sanctorum
+exempla; quia vivus est sermo Dei in passionibus
+martyrum, et in sanctis conversationibus confessorum.
+Quod enim quasi mortuum jacet in pelli morticina
+deformatum in littera, vita vivit, cum agitur
+quod legitur. Si ad publicum aliqua necessitate venerit,
+redeat cum festinatione tanquam de carcere,
+tanquam de laqueo, tanquam de camino, tanquam
+de inferno inferiori. Vidit David iniquitatem in civitate.
+Vidit Dina mulieres regionis, et periit inde
+Hemor filius Sichem cum patre et populo suo. Sic
+venter disciplinae claustralis eburneus de castitate,
+distinctus est sapphiris hac pulcherrima varietate.
+<pb ed="PL" n="1107D"/>
+Aestimo claustralem disciplinam ad hoc constitutam,
+ut sicut in Esther legitur <note>(cap. II)</note>, de universis regnis
+eligerentur puellae ad opus regis, quae sub custodia
+traderentur, summo studio imbuerentur, et
+ungerentur oleo myrtino, et aliis pretiosissimis unguentis;
+denique longa, et exactissima diligentia
+probatis, et vultu ornatissimo ornatis, quae regi placebat,
+cum rege pernoctabat, ad nutum ejus intrabat
+et exibat. Sic Rex magnus, Rex regum, Rex
+saeculorum, de cunctis gentibus, tribubus, linguis,
+populis, et ex omni natione quae sub coelo est, a solis
+ortu et occasu, ab aquilone et mari, praedestinatos
+suos vocat, et ad claustralem disciplinam congregat,
+et mores incompositos lima regulari complanat,
+vitiorum fetorem unguento piae conversationis
+<pb ed="PL" n="1108A"/>
+exterminat, regiis amplexibus dignas mentes, et
+corpora praeparat, et die constituta ab aeterno, ad
+torum et thalamum gloriae et beatae vitae vocat.</p>
+</div>
+
+<div type="textpart" n="5">
+          <head>CAPUT V. <hi>Quod per disciplinam claustralem, prima reparetur transgressio.</hi> </head>
+<p>Natura humana, sive libertas arbitrii, in praevaricatione
+originali viribus, bonitate naturali, summopere
+debilitata, ex quo de ventre matris homo
+egreditur, indiget disciplina pedetentim tanquam
+remedialibus suffragiis reparari. Primi siquidem et
+novi mandati solidissimas confringens valvas principio
+dati liberi arbitrii nobilitatem compedivit, et
+robur corporalis sanitatis infirmavit. Occasio autem
+tanti mali fuit, quod coelestem disciplinam non servavit;
+<pb ed="PL" n="1108B"/>
+nec erat disciplina illa ad tenendum difficilior
+quam ad mandandum. Voluptas appetitum non
+trahebat, necessitas non urgebat, fames non mordebat,
+sapor ligni vetiti concessis pomis non praejudicabat
+dulcedine, licet scriptum sit: <hi>Quia vidit
+mulier lignum pulchrum ad videndum et ad gustandum
+suave <note>(Gen. III, 6)</note>
+            </hi>. Nequaquam certe excludit hoc
+pulchrum, et hoc suave, pulchritudinem et suavitatem
+omnium lignorum paradisi; sed suggestione
+serpentis mens muliebris perforata demonstratur.
+Pulsata namque sive absorpta a tentatione anima,
+rem concupitam aestimatione non appendit, sed delectatione.
+Facillima igitur disciplina, et nullo onere
+pressa, Dei manu plasmata tota in circuitu natura
+<pb ed="PL" n="1108C"/>
+humana potuit in sua suavitate servari; quae male
+sauciata nullis ad plenum remediis usque ad sanguinem
+Agni valuit liberari.</p>
+<p>Quot praetentavit medicinarum adhibere magnus
+medicus remedia humanis vulneribus? testis est
+Abraham in circumcisione; testis Moyses in hostiarum
+immolatione et aliarum specierum oblatione;
+testes omnes prophetae in increpatione, et assidua
+praedicatione: induruerat nimia veteratione et insufficienti
+curatione morbus; nec curatio fraterna liberabat
+aegrotantem, qui exspectabat Dominum Salvatorem,
+quatenus Dominus liberaret servum, et
+Salvator aegrum. Praemisit Salvator iste disciplinam
+tanquam virgam Moysi, sed sibi retinuit virgam virtutis
+suae in cruce, in qua fuso sanguine tela ignea
+<pb ed="PL" n="1108D"/>
+nequissimi diaboli exstinxit, et ab omni febre infirmum
+suum sanavit.
+</p>
+        </div>
+
+<div type="textpart" n="6">
+          <head>CAPUT VI <hi>Quod claustrum sit vicarium crucis.</hi> </head>
+<p>Vicarium itaque suae crucis claustrum constituit,
+ut sicut disciplina pacis nostrae in corpore suo super
+lignum crucis fuit, sic nos extra saecularia castra
+exeuntes ad claustrum improperium ejus portemus,
+et tanquam filii juxta sapientissimi Salomonis consilium,
+disciplinam ejus apprehendamus: <hi>Fili,</hi> 
+inquit Salomon, <hi>apprehende disciplinam patris
+et ne dimittas legem matris tuae <note>(Prov. VI, 20)</note>
+            </hi>.
+Et Psalmista: <hi>Apprehendite disciplinam, nequando
+irascatur Dominus <note>(Psal. II, 12)</note>
+            </hi>. Et Apostolus:
+<pb ed="PL" n="1109A"/> <hi>Quod si extra disciplinam estis; ergo adulteri,
+et non filii estis 
+ <note>(Hebr. XII, 8)</note>
+            </hi>. Et alibi: <hi>Omnis disciplina
+in praesenti quidem non videtur esse gaudii,
+sed moeroris; postea vero per eam exercitatis fructum
+pacatissimum reddet justitiae <note>(ibid., 11)</note>
+            </hi>. Est autem
+claustrum in confinio angelicae puritatis, et mundanae
+colluvionis. Si quas arenulas honestatis de
+mundo tanquam de Aegypto Hebraeus transiliens a
+vicinis artibus, quae appellantur liberales, mutuans,
+ad claustrum detulerit; uti eis remoto indicio furti
+poterit: <hi>Omnis enim sapientia a Domino Deo est <note>(Eccli. I, 1)</note>
+            </hi>.
+Propter sapientiam carnis, quae inimica
+est Deo, hanc non amat disciplina claustralis,
+quia potius est ad subversionem simplicitatis (quae
+est unica Deo, claustri filia) quam ad aedificationem.
+<pb ed="PL" n="1109B"/>
+Rasis itaque superciliis pomposae vanitatis, unde ait
+Apostolus: <hi>Ne quis decipiat vos per philosophiam,
+et inanem fallaciam <note>(Col. II, 8)</note>
+            </hi>; et unguibus avarae
+rapacitatis substractis, secure matrimonium,
+cum omni doctrina, quae contra fidem non est, contrahat
+incola claustri. Quicunque enim alterius saporis
+est extra claustrum, etiamsi oleaster, etiamsi
+ramus insertus in bonam olivam, pinguedine radicis
+dulcoratur, et gremio divinae sapientiae fotus ab
+immobilitate commutatur. Sic grammatica, sic dialectica,
+sic geometria, sic astronomia divinae Scripturae
+sapidissime sale conditae, quae gustatae solebant
+afferre mortem, sicut filii prophetarum clamant
+ad Eliseum prophetam: <hi>Mors in olla vir Dei (IV
+<pb ed="PL" n="1109C"/>
+Reg. IV, 40)</hi>; admistione farinae, id est gratiae, praestant
+salubrem refectionem, et tanquam Gabaonitae
+comportant ligna et aquas ad disciplinam claustralem.
+Haec jure belli Israelitae ad claustrum suum deferunt
+a castris Philistinorum cum edoctis saecularibus
+litteris divinas studiosius legant, acutius intelligant,
+haereticorum deceptiones cautius deprehendunt,
+fidei simplicitatem et veritatem fortius et firmius
+defendunt. His claustralis noster vacans non
+vacat; his intentus otiosa, vana et superflua cordis
+phantasmata effugat; his consepultus dormiens vigilat.
+Istae sunt vestes mutatoriae, quas secum Naaman
+leprosus ad regem Israel detulit.</p>
+<p>Si autem de mundo tantas extrahimus mentes,
+quid de coelo? quid a Deo, a quo <hi>omne datum optimum,
+<pb ed="PL" n="1109D"/>
+et omne donum perfectum est? <note>(Jac. I, 17.)</note>
+            </hi> 
+Qui igitur rigat montes de superioribus suis, et
+paradisum fluvio qui egreditur de loco voluptatis,
+et inde dividitur in quatuor capita, ut habeat quadriforme
+claustrum rigationes distinctas. Dicitur in
+Evangelio: <hi>Qui biberit aquam quam ego dabo ei, fiet
+in eo fons aquae salientis in vitam aeternam <note>(Joan.
+IV, 14)</note>
+            </hi>. <hi>Hoc autem dicebat de spiritu, quem accepturi
+erant credentes in eum <note>(Joan. VII, 39)</note>
+            </hi>. Nota
+sunt quatuor flumina paradisi his qui cum Paulo
+apostolo rapiuntur ad tertium coelum; sive ad ipsum
+paradisum, et inebriantur ab ubertate domus
+Dei, et torrente voluptatis. Notae sunt et aquae de
+<pb ed="PL" n="1110A"/>
+fontibus Salvatoris, quae septiform. impetu laetificant
+civitatem Dei. De quibus dicitur: <hi>Deriventur fontes
+tui in plateis <note>(Prov. V, 16)</note>
+            </hi>, de quibus non bibit
+alienus. Job vocat fontes istos rivos olei, dicens: <hi>Quando petra fundebat mihi rivos olei 
+ <note>(Job XXIX, 6)</note>
+            </hi>.
+Isaias <note>(cap. XXIX)</note>, qui vidit Dominum sedentem super
+solium excelsum et elevatum, enumerat et nominat
+fontes Salvatoris, sive rivos olei; fontes,
+quia ipse apostolis promisit, et misit septiformem
+Spiritum; rivos olei, quia licet sit per omnia aequalis
+Patri et Filio, non est tamen a se ipso, sed a
+Patre et Filio. Idcirco dona gratiae dicuntur rivi
+olei. Secundum humanitatem suam, Filius unctus
+est <hi>oleo</hi> isto <hi>laetitiae prae participibus suis <note>(Psal.
+XLIV, 8)</note>
+            </hi>. Unde Isaias: <hi>Requiescet super eum spiritus
+<pb ed="PL" n="1110B"/>
+Domini, spiritus sapientiae et intellectus, spiritus
+consilii et fortitudinis, spiritus scientiae et pietatis;
+et replebit eum spiritus timoris Domini <note>(Isa. XI, 2)</note>
+            </hi>.
+Lucerna evangelica sic perfusa et infusa, non solum
+lucerna est, sed <hi>lux vera quae illuminat omnem hominem
+venientem in hunc mundum <note>(Joan. I, 1)</note>
+            </hi>. Et
+nos de plenitudine ejus accipimus, et in effusione
+illa quando latus ejus miles aperuit, et exivit sanguis
+et aqua, et oliva in torculari misit spiritum
+tanquam oleum.</p>
+<p>Sed quid haec ad claustralem disciplinam? Plane
+tota forma claustralis disciplinae emanavit de cruce.
+Sic enim Christus exaltatus a terra, suspensus est
+in cruce, exspoliatus vestimentis suis, et sic distensus,
+<pb ed="PL" n="1110C"/>
+ut numerarentur omnia ossa ejus; ligno sic
+affixus, ut nullum membrum ejus moveret praeter
+linguam, quam retinuerat ad orandum, et matrem
+dilecto discipulo commendandam. Sic claustralis,
+qui vere claustralis est, debet se totum crucifigere
+cum vitiis et concupiscentiis. Debet se a terra
+sustollere, sicut scriptum est: <hi>Sustollam te super
+altitudines terrae <note>(Isa. LVIII, 14)</note>
+            </hi>. Et: <hi>Cibabo te haereditate
+Jacob patris tui <note>(ibid.)</note>
+            </hi>; debet se exspoliare
+sicut in Canticis dicitur: <hi>Exspoliavi me tunica mea <note>(Cant. V, 1)</note>
+            </hi>,
+id est carnis concupiscentia. Debet
+extendi ad anteriora, non simulate; sed usque ad
+disjunctionem compagum et medullarum, ut anima
+liquefiat post dilectum: debet ligno affigi, ut hoc
+corpus mortale cum omnibus membris suis timore
+<pb ed="PL" n="1110D"/>
+divino sit impotens ad omne malum, potens vero ad
+omne bonum. Solam autem linguam retineat ad
+confitendum et orandum. Quid amplius? Surda
+aure irrisores et illusores cum Propheta tanquam
+surdus transeat. Suggestiones et tentationes, quae
+de claustro exire tanquam de cruce descendere cornicantur,
+non audiat. Ad extremum reddat spiritum
+Deo, qui dedit illum, dicens: <hi>In manus tuas
+commendo spiritum meum <note>(Psal. XXX, 6)</note>
+            </hi>, usque ad
+resurrectionem; ne tormentum malitiae tangat illum,
+quia <hi>Justorum animae in manu Dei sunt, et non
+tanget illos tormentum malitiae <note>(Sap. III, 1)</note>
+            </hi>.</p>
+</div>
+
+<div type="textpart" n="7">
+          <head>CAPUT VII. <hi>Qualiter claustrum institutum sit.</hi> </head>
+
+<pb ed="PL" n="1111A"/>
+<p>Ex quo Lucifer, sive Satan, sicut fulgur de coelo
+cecidit, et ad ipsum non rediit, quia claustralem
+disciplinam non tenuit; est enim disciplina claustralis
+lugere sua et aliorum peccata: praelato suo
+subjici, obedire per omnia, cavere ab insidiis,
+nullis insidiari (quia juxta Hieronymum non multum
+distat in vitio decipere aut decipi posse). Primum
+et secundum legis mandatum de dilectione
+Dei et proximi adimplere, et innocentiam et sanctimoniam
+servare; Deo semper adhaerere, et ad supernam
+patriam totis desideriis inhiare. Rupto
+semel foedere debitae subjectionis, deorsum ruens
+diabolus, et tunc fremens dentibus et frendens,
+<pb ed="PL" n="1111B"/>
+disciplinam omnem potius subvertit quam tenuit;
+ideo misericordiam non est consecutus, quia nec
+veniam est secutus, nec culpam confessus. Homo
+autem de limo plasmatus, propter culpam de claustro
+paradisi ejectus, ad orientalem plagam plangens
+plagas suas, et dicens Deo: <hi>Amove a me plagas
+tuas <note>(Psal. XXXVIII, 11)</note>
+            </hi>; tempore accepto, et ab
+aeterno praedestinato, in fine saeculorum propagata
+sanctorum via in Jesu et cum Jesu ad claustrum
+rediit, et regulari disciplinae subjectus, non solum
+veniam, sed et primam stolam, imo ampliorem
+gloriam recepit. Sequentes filii hominum et habentes
+oculos in capite, ex his quae facta sunt didicerunt
+sapientiam, qua vitarent irreparabilem diaboli
+<pb ed="PL" n="1111C"/>
+casum, et cum antecessoribus suis regulariter vivendo,
+ex indulgentia misericordiae Dei ad haereditatem
+paternam haberent ingressum.</p>
+<p>Hanc principalem causam aestimo quare homines
+egrediantur de saeculo et ingrediantur claustrum.
+Qui enim sunt in diluvio aquarum multarum, vitiorum
+et divitiarum, nec ad claustrum, nec ad Dominum
+approximabunt, nisi imbre siccato. Qui in
+claustro est cum Noe, qui interpretatur requiescere
+est in arca, extra arcam vero est, qui extra disciplinam
+est. Paucae autem, id est octo animae in
+arca salvantur, quia <hi>Multi vocati, pauci electi <note>(Matth. XXIV, 14)</note>
+            </hi>;
+qui resurgent in octava in resurrectione
+vitae. In claustro habitat Jacob cum Rebecca,
+quae est patria. In claustro est Benjamin
+<pb ed="PL" n="1111D"/>
+cum patre suo, ne quid ei mali contingat in via
+peccatorum; ubi leo, ubi fera bestia luxuria, quae
+devorat Joseph, saepe infamia, aliquando re ipsa.
+In claustro Jonas in ventre ceti: <hi>Sicut</hi> enim <hi>fuit
+Jonas in ventre ceti tribus diebus, et tribus noctibus;
+et Filius hominis in corde terrae <note>(Matth. XII, 40)</note>
+            </hi>.
+Sic claustralis consepultus Christo, cogitatione et
+operatione moritur peccato, et vivit Deo. In claustro
+Jeremias sanctificatus in utero, qui sedet solitarius
+et tacet, et levat se super se, non elatione sed contemplatione;
+qui tollit jugum suave et onus leve,
+ut sit mitis corde; in claustro Joannes Baptista
+<l> <hi>Antra deserti teneris sub annis,</hi> </l>
+<l> <hi>Civium turmas fugiens, petivit:</hi> </l>
+<l>
+<pb ed="PL" n="1112A"/> <hi>Ne levi saltem maculare vitam</hi> </l>
+<l rend="indent"> <hi>Flamine posset.</hi> </l> <hi>PAUL DIAC.</hi> </p>
+<p>In claustro Maria cum <hi>ingressus angelus ad eam
+dixit: Ave, gratia plena, Dominus tecum <note>(Luc. I, 28)</note>
+            </hi>;
+in claustro Jesus cum factus esset duodecim annorum
+in templo sedens, respondit matri dicenti: <hi>Ego et Pater tuus quaerebamus te: Nesciebatis,</hi> 
+ inquiens, <hi>quia in his quae Patris mei sunt, oportet me
+esse? 
+ <note>(Luc. II, 48.)</note>
+            </hi> In claustro Apostoli: <hi>Cum esset
+sero die illo una Sabbatorum, et fores essent clausae,
+ubi erant discipuli congregati, venit Jesus, januis
+clausis, et stetit in medio eorum et dixit: Pax vobis <note>(Joan. XX, 19)</note>
+            </hi>.
+Et: <hi>Cum complerentur dies Pentecostes
+erant omnes discipuli pariter in eodem loco,</hi> etc.
+<pb ed="PL" n="1112B"/> <note>(Act. II, 1.)</note> 
+ Ecce quales praevios habet claustralis
+conversatio. Quam pium igitur, quam bonum, quam
+jucundum et quam tutum habitare in claustro! <hi>Frater</hi> 
+ enim <hi>fratrem adjuvans civitas est munita <note>(Proverb. XVIII, 19)</note>
+            </hi>,
+de qua dicitur: <hi>Quis deducet
+me in civitatem munitam? <note>(Psal. LIX, 10.)</note>
+            </hi> Claustrum
+civitas est, quia ad bene vivendum claustrales
+conveniunt; munita, quia sub protectione Dei
+coeli vivunt. Disciplina claustri porta ferrea est,
+quae ducit ad civitatem, cujus viam non inveniunt
+qui errant in solitudine, et semper errant corde.
+Disciplina claustri, petra est scandali et lapis offensionis
+his qui non credunt verbo in quo et
+positi sunt. Disciplina claustri petra est, quae bis
+percussa renuntiatione saeculi et professione religionis,
+<pb ed="PL" n="1112C"/>
+dat aquas ut bibant homines et jumenta;
+prudentes et simplices, quibus dicitur: <hi>Estote prudentes
+sicut serpentes, et simplices sicut columbae <note>(Matth. X, 15)</note>
+            </hi>.
+Disciplina claustralis est crux
+Christi, de qua non deponitur, nisi mortuus. Est
+enim obediens claustralis Patri usque ad mortem,
+mortem autem crucis: Pedes pendentis sic defixi
+sunt, ut non moveantur vestigia ejus de claustro:
+manus tornatiles ad obedientiam, aureae ad munditiam;
+plenae hyacinthis ad eleemosynam, distillantes
+myrrham primam ad mortificandam carnem,
+et non accipiendam pecuniam.</p>
+<p>Oculi ad patrem, ad discipulum et matrem, id
+est ad Deum semper, et ad Mariam Virginem et ad
+<pb ed="PL" n="1112D"/>
+Joannem evangelistam. Deus possidet coelum, Mater
+implorat filium, Joannes tenet Evangelium.
+Bonum est ex his in his vultus demutare, et modo
+invocare Dominum, modo exorare Matrem Domini
+Jesu; modo legere Evangelium Joannis capite inclinato;
+nam <hi>inclinato capite tradidit spiritum <note>(Joan.
+XIX, 30)</note>
+            </hi>. Semper habet claustralis caput in terra
+defixum cum venerit in publicum; cum autem
+clauso ostio intraverit cubiculum, tunc levet oculos
+ad coelum, et caput sursum; dorsum flagellis caesum,
+sive pro peccato sive pro delicto, sive gratiarum
+actione, et passionis Christi recompensatione;
+latus perforatum seu apertum, unde proferat
+et offerat holocausta medullata cum incenso
+arietum, et unde sanguis profluat ad basim altaris;
+<pb ed="PL" n="1113A"/>
+praelato confitendo peccata sua; et etiam aqua
+exeat compunctionis ad abluendas maculas criminis.
+Venter distentus non superflua cibi et potus
+refectione, sed continua jejuniorum exinanitione,
+ut dicat: <hi>Pelli meae consumptis carnibus adhaesit
+os meum <note>(Job XIX, 20)</note>
+            </hi>. Et: <hi>Dinumerata sunt omnia
+ossa mea <note>(Psal. XXI, 15)</note>
+            </hi>. Sit etiam venter distinctus
+sapphiris, ut non coccinea sanguine, sed hyacinthina
+appareat pellis in mortificatione, nec construatur
+ibi horreum vermibus, sed sicut uter in
+pruina assiduis decoquatur afflictionibus. Hunc
+crucifixum deponat Joseph et Nicodemus (angelus
+et praelatus) et condiant misturam myrrhae et aloes,
+quatenus non amavit corruptionem in claustro; sic
+non sentiant vermes, qui non moriuntur in inferno.
+<pb ed="PL" n="1113B"/>
+Procul dubio hic habebit angelos ad caput et ad
+pedes, qui custodiunt introitum ejus et exitum,
+suscipientes animam exeuntem de corpore et perducentes
+ad requiem.
+</p>
+        </div>
+
+<div type="textpart" n="8">
+          <head>CAPUT VIII. <hi>Comparatio inter disciplinam philosophi, Judaei, Christiani, et cujuslibet religiosi.</hi> </head>
+<p>Scintilla naturalis boni, quae remansit in homine,
+exstincto primordiali manus Dei seminario, decurrens
+per gratiam Dei in arundineto omnium artium,
+multiplices adinvenit disciplinas, secundum quas
+vivendo, etsi non prorsus prima creatio reparetur,
+saltem usque ad cineres non deficiendo, non exstingueretur.
+Unaquaeque igitur gens sub sole et
+regio pro capacitate rationis disciplinam sibi confinxit;
+<pb ed="PL" n="1113C"/>
+ad quam stultorum enormitas, et prudentium
+aequitas regulariter viveret. Philosophi itaque
+suam statuerunt disciplinam, Judaei acceperunt suam,
+Christiani suam; ad ultimum eremitae et claustrales
+suam. Diversa intentio dividit inter disciplinam
+et disciplinam. Intendit philosophus gloriam humanam
+et favorem sibi acquirere, Judaeus bona terrae,
+Christianus spem veniae et gratiae, et claustralis
+cumulum gratiae et gloriae. Philosophus rimatur
+secreta naturae, Judaeus crassitudinem terrae, Christianus
+promissionem vitae quae nunc est, et futurae:
+claustralis partim activae fructum, partim contemplativae.
+Philosophus abjicit impedimenta carnis
+et onera saeculi, Judaeus hostiis et muneribus studet
+<pb ed="PL" n="1113D"/>
+ad emundationem carnis, Christianus sacramentis
+ecclesiasticis emundatur ab operibus mortuis,
+cluastralis non solum abstinet ab illicitis, sed
+etiam a licitis. Philosophus seminat in spiritu non
+Dei, sed suo et vano; Judaeus in carne; Christianus
+in fide, spe et charitate; claustralis in filiali adoptione.
+Praesumptio juvat philosophum, temporalitas
+Judaeum, fides relevat Christianum, praegustatio
+futurae spei confortat claustralem religiosum. Ingenium
+acuit philosophus, quaerit lucrum Judaeus,
+implorat bonum Christianus, coronam auream
+sperat religiosus. Novitate verborum et sententiarum
+gaudet philosophus, littera et carnalitate Judaeus,
+spiritali intelligentia Christianus, austeritate
+vitae religiosus. Farinam comedit de molendino
+<pb ed="PL" n="1114A"/>
+ingenii philosophus, insipidum corticem de lege Judaeus,
+similam de Evangelio Christianus, medullam
+de bono proposito religiosus. Spargit philosophus,
+congregat Judaeus, erogat Christianus, renuntiat
+omnibus religiosus. Docet in scholis philosophus,
+in Synagoga Judaeus, in ecclesia Christianus, in
+claustro religiosus. Plausum amat philosophus,
+nummum Judaeus, Deum Christianus, planctum
+religiosus. Ut cervus in sylvis philosophus, ut taurus
+in campis Judaeus, ut colomba in foraminibus
+petrae Christianus, ut aquila in contemplatione religiosus.
+Philosophus vivit arte, Judaeus carne,
+Christanus fide, religiosus carnis mortificatione.
+Disputat philosophus, somniat Judaeus, legit et intelligit
+Christianus, orat religiosus. Capit ciniphes
+<pb ed="PL" n="1114B"/>
+philosophus, muscas morientes Judaeus, aves Christianus,
+apes religiosus. Telas araneae arenae orditur philosophus,
+fovet ova sua Judaeus, retia Petri reficit
+Christianus, rationale et superhumerale texit religiosus.</p>
+<p>Si fidei coagunum intervenisset, claustralis et
+philosophica disciplina, mutuis sese brachiis amplexarentur,
+et in remotione a turbis oscularentur.
+Impedit namque vires ingenii, et sensus animae
+retardat saecularis occupatio, et vana collocutio. Ut
+itaque totum sensum sibi vindicaret, quieta et secreta
+quaerebat loca; ubi extolleret animum et sensu
+purgato proferret infermentatum fermento evangelico
+fidelem sensum. Sed cum Jacob in virgis
+<pb ed="PL" n="1114C"/>
+artium decorticatis, non unius, sed diversi coloris
+commentatum verisimile verum, sensus carnis
+transiens, et ad sensus animae pertingens, si ad
+sensum Dei et fidei pertransisset, salvus esset; sed <hi>qui</hi> 
+ offendit <hi>in uno factus est omnium reus <note>(Jac. II,
+10)</note>
+            </hi>. Utinam tanta severitate et assiduitate cum
+fide et regulari observatione nostram carnem affligeremus,
+et paupertatem amaremus, quanta plurimi
+philosophorum vitia carnis a se exstirpaverunt.
+Sed quia fides mundat corda, et vera poenitentia
+per confessionem omnia exterminat peccata,
+si quid minus habet extrinseca politica, totum resarcit
+intrinseca novae creaturae forma. <hi>Omnis</hi> enim <hi>gloria filiae regis ab intus 
+ <note>(Psal. XLIV, 14)</note>
+            </hi>; nec est
+remunerabilis religio, aut disciplina, quam non
+<pb ed="PL" n="1114D"/>
+commendat gratia cum conscientia bona. Teneat
+itaque nostra disciplina fecundum silentium, cum
+Judaeo juge sacrificium, cum Christiano commune
+charitatis solatium, cum sua professione singulare
+divinae voluntatis obsequium. Excludat mundanarum
+sollicitudinum curam cum philosopho, observet
+unius Dei cultum cum Judaeo, gratiae se commendet
+cum Christiano, se ipsum superet interno
+ad Deum desiderio. Adimpleat quae prima sunt in
+voto cum philosopho, quae media cum Judaeo, quae
+extrema cum Christiano, quae suprema ex gratia
+cum libero arbitrio. Metat quod viride est cum
+philosopho, quod fecundum cum Judaeo, quod maturum
+cum Christiano, quod fructuosum cum suo
+voto.
+</p>
+        </div>
+
+<div type="textpart" n="9">
+          <head>CAPUT IX. <hi>De angelica disciplina.</hi> </head>
+
+<pb ed="PL" n="1115A"/>
+<p>Restat angelica disciplina, quae tota est voluntaria,
+et totum habet ex dilectione, et nihil ex difficultate
+sive labore. Cum Deo ministrat, reficitur;
+cum assistit, satiatur; cum mittitur, currit cum
+exsultatione; cum revertitur, excipitur cum jubilatione;
+semper infra Deum currit, nunquam extra.
+Nihil in disciplina illa confusum, nihil molestum,
+nihil exordinarium; omnes illos spiritus liquefactos
+in amorem Dei et sui ad invicem coagulat; et uno
+spiritu conglobati, tanta ligantur compagine, quanta
+si unus tantum spiritus esset in tota illa multitudine.
+In ordine illo sunt novem ordines angelorum;
+quibus adjungitur decimus hominum, ut Psalmista
+<pb ed="PL" n="1115B"/>
+cantet in medio claustri, in decachordo psalterio
+cum cantico, in cithara crucis et crucifixi. De qua
+consonantia loquitur Apostolus: <hi>Si linguis hominum
+loquar et angelorum,</hi> id est in decachordo
+psalterio, <hi>charitatem autem non habeam,</hi> id est citharam
+crucis et unitatis, <hi>nihil sum <note>(I Cor. XIII,
+1)</note>
+            </hi>. Est enim participatio ejus in id ipsum, donec
+formetur Christus in vobis, illa formatione qua
+omnia membra suo capiti juncta, divinae consortes
+efficientur fideles naturae. In cella claustrali tanquam
+in utero clausi, lineamenta contrahimus, quibus
+soluta mortalitate angelis assimilabimur: <hi>Cum similes
+Deo erimus,</hi> ut ait apostolus, <hi>quoniam videbimus
+eum sicuti est <note>(I Joan. III, 2)</note>
+            </hi>. Quae ergo sunt
+illa lineamenta? Puritas angelica, munditia, castitas,
+<pb ed="PL" n="1115C"/>
+charitas, pax et veritas, et omnes illae virtutes,
+de quibus dicitur: <hi>Benedicite Domino omnes virtutes
+ejus <note>(Psal. CII, 20)</note>
+            </hi>, orandum est, ut qui illas
+creavit in coelo, nobis informet in claustro, ne
+vultus dissimiles separent mansiones. Si enim angelus
+in te aspexerit vultum suum, diliget te tanquam
+se ipsum.</p>
+</div>
+
+<div type="textpart" n="10">
+          <head>CAPUT X. <hi>De forma claustralis disciplinae.</hi> </head>
+<p>Forma claustralis disciplinae speciem retinet angeli
+nuntiantis Dominicam resurrectionem: <hi>Erat</hi> 
+siquidem <hi>aspectus ejus sicut fulgur, et vestimentum
+ejus sicut nix <note>(Matth. XXVIII, 3)</note>
+            </hi>. Timida namque
+corda carnalium qui ad bella non procedunt,
+<pb ed="PL" n="1115D"/>
+et venire ad nuptias contemnunt, primo religionis
+aspectu expavescunt, et consuetis carere se
+non posse voluptatibus, phantasticis illusionibus
+confingunt. Occupantur enim in quinque jugis
+boum evangelicis; et in villa empta; et in uxore
+ducta; sumptus qui necessarii sunt, causantur
+non habere; patientiam, austeritatem cibi et potus,
+vilitatem indumentorum, juge silentium, obedientiae
+jugum, reclusionem continuam, continentiam
+perpetuam, et his similia: viros se nominant, sed
+inter effeminatos se moribus collocant. De hujusmodi
+ait Gregorius: Quid inter haec barbati dicimus,
+qui ire per ferrum ad regnum puellas videmus?
+Non negamus asperitatem hujus nostrae disciplinae,
+sed cum Psalmista dicimus: <hi>Propter verba
+<pb ed="PL" n="1116A"/>
+labiorum tuorum</hi> (id est <hi>Qui non odit patrem suum
+et matrem suam <note>(Luc. XIV, 26)</note>
+            </hi>. Et: <hi>Qui non renuntiat
+omnibus quae possidet, non potest esse meus discipulus <note>(ibid., 33)</note>
+            </hi> 
+) <hi>ego custodivi vias duras <note>(Psal. XVI, 4)</note>
+            </hi>.
+ <hi>Vasa quoque figuli probat fornax <note>(Eccli. XXVII, 6)</note>
+            </hi>;
+et: <hi>Non coronabitur, nisi qui legitime
+certaverit <note>(II Tim. II, 5)</note>
+            </hi>. Fugiunt a sonitu
+folii nemine persequente; tactus et gustus veriores
+sunt in judicio, quam solus aspectus. Tangenda
+esset et gustanda disciplina claustri, et sic dijudicanda
+esset, utrum bona esset, an mala. Vestimenta
+sunt ut nix; vestimenta claustralis disciplinae sunt
+regulares observantiae. Quare nix? quia exstinguunt
+desideria, et incentiva carnis; quia castigant afflictione,
+sed dealbant remuneratione. <hi>Si fuerint,</hi> 
+<pb ed="PL" n="1116B"/>
+inquit Isaias, <hi>peccata vestra ut coccinum, quasi nix
+dealbabuntur <note>(Isa. I, 18)</note>
+            </hi>. Quando? dum discernet
+Deus reges, nive dealbabuntur boni claustrales,
+qui erunt sicut angeli Dei in coelo, relucentes ut
+sol in perpetuas aeternitates. Non incongrue autem
+claustrum aliis reputatur stadium, aliis interius
+atrium, aliis gazophylacium, aliis sanctum saeculare,
+aliis regale cubiculum, aliis patibulum, aliis forum
+venale.</p>
+</div>
+
+<div type="textpart" n="11">
+          <head>CAPUT XI <hi>Claustrum esse stadium ostenditur.</hi> </head>
+<p>Stadium dicitur a stando, quia qui in claustro
+est, stare debet in virtute cum omni sollicitudine,
+non in vitiis cadere; unde Apostolus: <hi>Qui stat, videat
+ne cadat <note>(I Cor. X, 12)</note>
+            </hi>. Stadium autem est, in
+<pb ed="PL" n="1116C"/>
+quo omnes currunt, sed unus accipit bravium.
+Licet enim stadium a stando dicatur, tamen per
+stadium curritur, ubi ad bravium veniatur, et ibi
+cursus consummatur, sicut Apostolus ait: <hi>Bonum
+certamen certavi, cursum consummavi, fidem servavi,</hi> 
+etc. <note>(II Tim. IV, 7)</note>. Omnes ergo qui comam capitis
+propter Christum deposuerunt, et habitum religionis
+susceperunt, currunt dum ad finem tendunt;
+sed unus accipit bravium, qui non mutatur
+ut luna, non recedit ab unitate fidei et professae religionis. <hi>Hic accipiet benedictionem a Domino, et misericordiam
+a Deo salutari suo 
+ <note>(Psal. XXIII, 5)</note>
+            </hi>. Hujus
+stadii lex est, ut ab omnibus abstineat qui ad
+bravium festinat. Mitius non ligat lex nostra, quae
+<pb ed="PL" n="1116D"/>
+pauca tollit, et plura concedit. Tollit fornicationem,
+adulterium, omnem immunditiam, ipsum quoque
+matrimonium, quia: <hi>Qui sine uxore est, sollicitus
+est quae Domini sunt <note>(I Cor. VII, 23)</note>
+            </hi>. Tollit crapulam,
+tollit pecuniam, tollit superflua, concedit necessaria.
+Sic mandat Moyses Sehon regi Amorrhaeorum: <hi>Via regia gradiemur, aquas tuas non bibemus,
+nec aliquid tui accipiemus; sed pretio ememus
+necessaria 
+ <note>(Num. XXI, 22)</note>
+            </hi>. Peregrinus et advena,
+qui quotidie transit ex hoc mundo ad Patrem, de
+substantia principis hujus mundi usque ad filum subtegminis
+non accipit, quatenus sua repetenti in
+exitu animae confidenter dicat: <hi>Nihil in me funeste
+reperies.</hi> En iste est cursor levis explicans vias
+suas, currens velociter in odore <choice><sic>ungnentorum</sic><corr>unguentorum</corr></choice> sponsi.
+<pb ed="PL" n="1117A"/>
+De hoc stadio ait Dominus filiis Israel: <hi>Omnis locus
+quem calcaverit pes vester, vester erit: a deserto,
+et Libano, et flumine magno Euphrate, usque ad
+mare occidentale ibunt</hi> [Vulg. <hi>erunt] termini vestri <note>(Deut. XI, 24)</note>
+            </hi>.
+Qui deserit mundum et venit ad
+claustrum, jam incipit calcare saeculum et corpus
+suum. Et est hoc desertum, terra deserta, invia et
+inaquosa; deserta propter asperitatem, inaquosa
+propter disciplinae severitatem, invia propter viatorum
+raritatem. Sed hic <hi>in sancto,</hi> ait Psalmista, <hi>apparui tibi,</hi> 
+ Deus, <hi>ut</hi> videamus <hi>virtutem tuam,</hi> 
+propter durum laborem, <hi>et gloriam</hi> tuam <note>(Psal.
+LXII, 3)</note>, perpetuam consolationem. Inchoandum
+ergo est a deserto renuntiationis saeculi, et currendum
+per Libanum castitatis et dealbationis, seu aspersionis
+<pb ed="PL" n="1117B"/>
+sanguinis Jesu Christi, ut dicatur: <hi>Absit
+mihi gloriari nisi in cruce Domini nostri Jesu Christi <note>(Gal. VI, 14)</note>
+            </hi>.
+Ubi sancti dealbaverunt stolas
+suas in sanguine Agni. Rursus enavigandum per
+magnum flumen Euphratem, primo per baptismum,
+secundo per assiduam compunctionem. Terminabitur
+autem cursus noster ad mare occidentale, ne
+deficiamus in via, donec per mortem finiatur vita.
+Omnem itaque locum quem calcavimus, possidemus,
+sicut ille qui ait: <hi>Nihil habentes, et omnia
+possidentes <note>(II Cor. VI, 10)</note>
+            </hi>.</p>
+</div>
+
+<div type="textpart" n="12">
+          <head>CAPUT XII. <hi>De claustri atrio interiori.</hi> </head>
+<p>Atrium mentis dicitur claustrum, ubi pelles hostiarum
+detrahebantur, membra per frusta secabantur,
+<pb ed="PL" n="1117C"/>
+cineres effundebantur, abluebantur intestina:
+et quaeque laboriosa officia exercebantur. Sic
+ingrediens claustrum, pellem pro pelle, et omnia
+quae habet dat pro anima sua, dum exuit veterem
+hominem, et induit novum, ambulans in novitate
+vitae, et in confessione detegens vitia prioris consuetudinis.
+Prius itaque immolando sacrificium
+Deo mortificat membra sua quae sunt super terram,
+fornicationem, immunditiam, libidinem et caetera
+alia. Deinde detracta pelle totius perversitatis in
+confessione, artus in frusta concidit, nihil de omnibus
+peccati circumstantiis reticens, sed per singula
+titulos accusationis et conquestionis subjiciens,
+voret haec omnia ignis contritionis et poenitentiae
+<pb ed="PL" n="1117D"/>
+quousque ad cineres quos super caput aspergat,
+dicens: <hi>Peccatum meum coram me est semper <note>(Psal. L, 4)</note>
+            </hi>;
+et: <hi>Putredini dixi: Pater meus es,
+mater et soror mea vermibus <note>(Job XVII, 7)</note>
+            </hi>; compunctio
+his addatur, quae sicut aqua de latere Christi
+emundat intestinorum conscientiam ab operibus
+mortuis. Juxta sanctuarii introitum atrium interius
+collocatur, extra se habens atrium exterius, et intra
+primum tabernaculum quod dicitur sancta.
+Novitius igitur ad religionem veniens in confinio
+orationis et sensualitatis positus, jam quidem non
+est in carne, sed nec in spiritu. Audit interim inter
+terminos habitos sibilos gregum carnis inter se dissidentium,
+mente consentiens legi Dei, carne autem
+legi peccati. Audit sibilos gregum coelestium cantantium
+<pb ed="PL" n="1118A"/>
+de canticis Sion, et ad somnos contemplationis
+provocantes, et carnalium motuum molestias
+tranquillantes.</p>
+</div>
+
+<div type="textpart" n="13">
+          <head>CAPUT XIII. <hi>Claustrum gazophylacium.</hi> </head>
+<p>Est et gazophylacium claustrum, ubi aurum, argentum
+et lapides pretiosi reconduntur; et ubi
+thesaurum nostrum in vasis fictilibus, id est conscientiam
+bonam in observantiis regularibus habemus.
+In claustro thesauri sunt sibi vitam aeternam
+negotiantes religiosi, quibus homo nobilis
+peregre proficiscens tradidit bona sua; singuli
+psalmi, singulae orationes, singulae confessiones,
+singulae lacrymae, singula jejunia, singulae eleemosynae,
+singulae immemorabilium laborum afflictiones,
+<pb ed="PL" n="1118B"/>
+nonne acervum faciunt gratiarum, quae est
+thesaurus desiderabilis in congregatione claustrali?
+Super gazas istas eunuchus Candacis reginae constituitur.
+Cando ille qui se castravit propter regna
+coelorum, in officio praelationis praeficitur; siquidem
+pudicitiae et castitatis titulo insignitus, tanquam
+renibus accinctus custos sponsae Christi non
+immerito constituitur. Talis inventus est Joseph in
+domo Putipharis sacerdotis Heliopoleos; talis Joannes
+Evangelista, cui matrem suam in cruce commendans
+commendavit; talem elegit Apostolus; talem
+describit beatus Benedictus. Zelotes Dominus
+qua ratione crederet sponsam, quam pretioso sanguine
+redemit, et matrimonio indissolubili sibi copulavit,
+<pb ed="PL" n="1118C"/>
+nisi ut amicus sive vicarius ille sponsi fideliter
+serviret et caste commissam conservaret?</p>
+</div>
+
+<div type="textpart" n="14">
+          <head>CAPUT XIV. <hi>Claustrum est santum saeculare.</hi> </head>
+<p>Ingrediamur jam sanctuarium, quod dicitur sanctum
+saeculare, ubi semper introibant sacerdotes
+sacrificiorum officia consummantes. Peregrinans in
+terris justitia grata sibi interim claustralem disciplinam
+determinat hospitia. Pulsat itaque ad januam
+claustri, dicens: <hi>Aperi mihi, soror mea; caput
+meum plenum est rore <note>(Cant. V, 2)</note>
+            </hi>; quem superfundam
+in aera claustrali, ut moretur ros in messione
+mea, et cincinni mei guttis noctium, quas
+furatur in abscondito vultus Dei, et in secreto silentii
+pia conscientia. Currendum et occurrendum
+<pb ed="PL" n="1118D"/>
+tam benignis pollicitationibus impigro pede sancti
+desiderii, et tollendum pessulum ostii, quod est
+difficultas et tarditas humanae fragilitatis ad vota
+solvenda. Sanctum itaque saeculare est velle, et vix
+bona facere. Sanctum vero coeleste, velle et perficere.
+Unde Apostolus: <hi>Deus est qui dat nobis velle
+et perficere pro bona voluntate <note>(Philipp. II, 13)</note>
+            </hi>. De
+sancto saeculari idem: <hi>Velle adjacet mihi, perficere
+autem non invenio <note>(Rom. VII, 18)</note>
+            </hi>. Merito igitur
+claustrum dicitur sanctum saeculare, ubi nec quod
+volumus, facimus, nec quod facimus, perficimus,</p>
+</div>
+
+<div type="textpart" n="15">
+          <head>CAPUT XV. <hi>Claustrum regale cubiculum.</hi> </head>
+<p>Dicitur etiam claustrum regale cubiculum; unde
+in Canticis loquitur claustralis disciplina: <hi>Dum esset
+<pb ed="PL" n="1119A"/>
+set in accubitu suo, nardus mea dedit odorem suum <note>(Cant. I, 11)</note>
+            </hi>.
+Accumbere est ad quiescendum se
+inclinare. In Isaia loquitur Dominus: <hi>Laboravi sustinens <note>(Isai. I, 14)</note>
+            </hi>.
+In Jeremia: <hi>Labora rogans <note>(Jer. XV, 6)</note>
+            </hi>.
+Et in Evangelio: <hi>Jesus fatigatus ex
+itinere sedebat super fontem <note>(Joan. IV, 6)</note>
+            </hi>. Non solum
+scelera Jacob et peccata nostra vexant illum
+qui idem ipse est et cum tranquillitate omnia judicat;
+sed etiam hostia pacifica et incensa, et cantica illorum
+sacerdotum, quorum manus sanguine, avaritia
+et luxuria plenae sunt. Profanis itaque et malis
+hominibus ad lassitudinem lacessitus sabbatizare
+volens, loca silentii, pacis, unitatis et honestatis
+requirit, et ibi cubiculum statuit. <hi>Haec,</hi> inquit
+claustrali disciplina, <hi>requies mea; hic habitabo quoniam
+<pb ed="PL" n="1119B"/>
+elegi eam <note>(Psal. CXXXI, 15)</note>
+            </hi>. Et: <hi>Deliciae
+meae esse cum filiis hominum <note>(Prov. VIII, 31)</note>
+            </hi>. Quorum
+conversatio non animalis, sed rationalis et
+spiritalis est in coelis. Liquefacta quodam amore
+humili cervorum, qui transilit super montes aromatum,
+loquitur ad ipsum: <hi>Indica mihi,</hi> inquit, <hi>quem
+diligit anima mea ubi pascis, ubi cubas in meridie <note>(Cant. I, 6)</note>
+            </hi>;
+quando spiritus fervet, quando mens
+tota incandescit, quando ignis exaestuat in ossibus
+amantis, et ferre non sustinentis. Plane inter acervos
+novarum frugum, in liliis, in campis sylvae, a
+mundanis artibus remotarum mentium pascit et
+cubat in meridie. Adolescentuli et adolescentulae
+regale cubiculum observant tenentes gladios, qui
+devorant carnes super femur mali desiderii, ambientes
+<pb ed="PL" n="1119C"/>
+regem Salomonem propter timores nocturnos,
+ne forte ululatus luporum et gannitus vulpium
+rumpant medium noctis silentium, quando
+moriuntur primogenita Aegyptiorum.</p>
+</div>
+
+<div type="textpart" n="16">
+          <head>CAPUT XVI. <hi>Claustrum esse patibulum ostenditur.</hi> </head>
+<p>Patibulum dicitur claustrum, ubi Jesus cum latronibus
+suspenditur, sed Jesus non quia meruit,
+sed quia voluit, illi non quia voluerunt, sed quia
+meruerunt. Unde ait latro ad latronem: <hi>Nos quidem
+digna factis recipimus; hic autem nihil mali
+gessit <note>(Luc. XXIII, 41)</note>
+            </hi>. Quicunque autem claustrum
+ingreditur cum Jesu de voluntate, cum latronibus
+eligat suspendium pro malorum suorum
+<pb ed="PL" n="1119D"/>
+merito et satisfactione. Triplici distinctione omnium
+claustralium multitudo assignatur. Est in claustro
+innocens et sine querela apud Deum et homines
+cum Jesu. Est nocens, sed poenitens cum dextro latrone;
+est nocens et impoenitens cum sinistro. Patitur
+innocens ad augmentum coronae, patitur poenitens
+ad meritum veniae, patitur impoenitens ad cumulum
+poenae. Jesus in patibulo orat, latronum alter
+veniam postulat, alta Jesu insultat: qui bonus
+sustinet patibulum, bona ejus conscientia levem facit
+poenam, et atrocem qui malus sustinet; sed in
+flagello non murmurat, veniam meretur; qui malus
+flagellatur, et sicut ignis in spinis desperando crepitat,
+damnatur.</p>
+<p>Notanda in patibulo triplex claustralis disciplinae
+<pb ed="PL" n="1120A"/>
+distinctio: est namque filii disciplina ibi, cui Pater
+Unigenito <hi>non pepercit, sed pro nobis omnibus
+tradidit illum <note>(Rom. VIII, 32)</note>
+            </hi>; de quo Isaias: <hi>Disciplina
+pacis nostrae super illum <note>(Isa. LIII, 5)</note>
+            </hi>. Et: <hi>Vere languores nostros ipse tulit, et dolores nostros
+ipse portavit 
+ <note>(ibid., 4)</note>
+            </hi>. Hunc unicum et dilectissimum
+Filium, in quo sibi bene complacuit, flagellis,
+imo durissimis scorpionibus absque ulla retractatione
+velut inimicum, pro reconciliatione inimicorum
+misericors Pater et Deus misericordiarum cecidit.
+Inde Filius: <hi>Corpus meum dedi percutientibus
+et genas meas vellentibus; faciem meam non averti
+ab increpantibus et conspuentibus in me <note>(Isa. L, 6)</note>
+            </hi>.
+O dura, imo pia pietas! dura, quoad humanum judicium,
+pia quoad divinum secretum, dura quoad
+<pb ed="PL" n="1120B"/>
+patientis meritum, pia quoad passionis causam et
+effectum. Unus agit causam omnium; bonus malorum,
+justus peccatorum, filius servorum. Disciplina
+igitur pacis nostrae super eum, qui totum debitum
+nostrum solvit cum usuris, non solum centesimis,
+sed et infinitis, ut plus appenderet statera
+crucis donum, quam delictum; et superabundans
+gratia remissionis indulgeret culpas non solum
+originales, sed actuales. Grandis et gravis disciplina
+sub qua mitissimus Agnus voce blanda et
+mansueta suspirat dicens: <hi>Mi Pater, si possibile
+est, transeat a me calix iste; et si non potest transire
+nisi bibam illum, fiat voluntas tua <note>(Matth.
+XXVI, 39)</note>
+            </hi>. Si filius es in claustro, sic habeas cor
+<pb ed="PL" n="1120C"/>
+pacatum et paratum ad patiendum, et etiam ad
+congratulandum, dicens: <hi>Quoniam ego in flagella
+paratus sum <note>(Psal. XXXVII, 18)</note>
+            </hi>. Lupus Judas, unanimis
+forte tuus, si levaverit contra te calcaneum,
+tuum [ <hi>f.</hi> suum], nec pellem mansueti vultus detrahat,
+nec carnem patientiae deglutiat, nec intestina
+intentionis mordeat. Si Satan manifestus a
+planta pedis usque ad verticem famam tuam exulcerare
+voluerit, sedens in sterquilinio humilitatis,
+testa saniem rade imputando culpae tuae non alterius
+malitiae; sicut David Semei maledictiones non
+imputabat, sed divinae ultioni ascribebat.</p>
+<p>Item alia est disciplina discipuli et alia servi.
+Discipulus audit doctrinam magistri; servus qui
+non manet in domo in aeternum, et praestolatur
+<pb ed="PL" n="1120D"/>
+finem operis sui, piger est ad audiendum, negligens
+ad operandum, ad oculum enim omnia facit nec
+quaerit gratiam, sed pecuniam. Discipulus sanctus
+est, qui a dextris Domini pependit latro; servus
+qui a sinistris. Clamat discipulus: <hi>Domine, memento
+mei dum veneris in regnum tuum. <note>(Luc. XXIII,
+41)</note>
+            </hi>. Patientiam et poenitentiam jam didicerat in
+tempore parvissimo, consummatusque in brevi explevit
+tempora multa; placita enim erat Deo anima
+ejus. Unde: <hi>Hodie mecum eris in paradiso <note>(ibid., 42)</note>
+            </hi>.
+Itaque et tu claustralis, qui forte ab oriente venisti,
+ab ineunte aetate peccatis involutus; vel ab occidente
+usque ad senectutem in peccatis conversatus,
+conversus ad religionem, spera in Domino et
+fac bonum. Dic: <hi>Domine, memento mei, dum veneris
+<pb ed="PL" n="1121A"/>
+in regnum tuum <note>(Luc. XXIII, 42)</note>
+            </hi>. Item: <hi>Adhaesit anima
+mea post te <note>(Psal. LXII, 9)</note>
+            </hi>, sequendo te et obediendo
+tibi: <hi>Suscepit me dextera tua <note>(Psal. XVII, 36)</note>
+            </hi>, quia
+licet peccaverim, licet mortem meruerim, tamen
+spero de misericordia tua, quae est dextera tua. Non
+est extra disciplinam qui sedet ad dexteram, vel
+etiam qui pendet; sed cum delectatione tenet disciplinam
+claustri; pendet, qui vitulos habet mugientes,
+sed reclusos appetitus saeculi, et impetus
+carnis audiens, sed non vadens post concupiscentias
+suas. Movetur carnalis suggestio, sed non
+egreditur consensus aut delectatio; concipit caro dolorem,
+sed non parit. Quare quia non est extra
+disciplinam, nec extra dexteram. Semper enim dicit: <hi>Dominus a dextris est mihi, ne commovear</hi> 
+<pb ed="PL" n="1121B"/> <note>(Psal. XV, 8)</note>.
+Discipulus non moritur. Servus autem
+qui servus est peccati, et poena peccati, quid? <hi>Ejice ancillam, et filium ejus; non enim haeres erit
+filius ancillae cum filio liberae Mariae 
+ <note>(Gen. XXI, 10)</note>
+            </hi>.
+Hic est claustralis, qui quaerit quae sua sunt, non
+quae Jesu Christi. Quaerit obedientiam, non Jesu
+Christi, sed proprii arbitrii; quaerit pecuniam,
+quaerit voluntatem propriam, quaerit duobus dominis
+servire, Deo et mammonae. Hic labiis Deum honorat,
+cor autem ejus longe est ab eo. Hic in vestibus
+ovium venit, sed intus est lupus rapax, cujus
+Deus venter est. Hic habet speciem pietatis,
+sed virtutem ejus abnegat. Hic non est ex nobis,
+licet inter multos sit nobiscum. Hic magis eligit
+porcos immundi desiderii pascere quam in paternis
+<pb ed="PL" n="1121C"/>
+possessionibus sobrie vivendo remanere. Descendamus
+jam ad forum et emamus nobis necessaria.</p>
+</div>
+
+<div type="textpart" n="17">
+          <head>CAPUT XVII. <hi>Forum venale claustrum: quod et Tyro civitati moraliter assimilatur.</hi> </head>
+<p>Claustrum est venale forum, ubi exponuntur
+merces omnes ad utilitatem animae, sive quae ad
+decorem, sive quae ad necessitatem pertinent. Lege
+Tyrum in Ezechiele <note>(cap. XXVII)</note> singulis rebus et
+speciebus a diversis hominibus et regionibus juxta
+singulorum possibilitates et peregrinas merces sufficiente
+constructam et ornatam. Mysticas horum
+significationes nec hujus operis, nec nostrae facultatis
+est de sacculis historicis et marsupiis evolvere
+<pb ed="PL" n="1121D"/>
+et explanare. Humeris Hieronymi et Gregorii, atque
+aliis expositoribus relinquimus, qui falces
+habent acutas ad metendum, ubi alii laboraverunt;
+ad nostram tamen disciplinam et claustrum nostrum
+sumptu soluto exinde reporto. Quod sicut
+opulentissimam illam urbem vicinae et remotae provinciae
+repleverunt; sic claustrum religionis illi
+qui ab initio mundi Deo placuerunt usque ad haec
+nostra tempora; omnia enim sua tam dicta quam
+facta ad usus nostros praeparaverunt. Cedros imputribiles,
+si fortia castitatis quaeris exempla, absque
+numero reperies. Si patientiae, si conscientiae, si
+fidei, si veritatis, si mansuetudinis, si religionis;
+si obedientiae, si justitiae, si fortitudinis, si prudentiae,
+si temperantiae, si omnium virtutum possessores
+<pb ed="PL" n="1122A"/>
+quaesieris, occurrent tibi innumerabiles super
+arenam maris et stellas coeli; unde: <hi>Mihi autem
+amici tui Deus honorabiles facti sunt: dinumerabo
+eos et super arenam multiplicabuntur <note>(Psal. CXXXVIII,
+16)</note>
+            </hi>. Emat itaque a bonis et legitimis Dei mercatoribus
+quod sicut placet quisque; et quod ad diem
+festum necesse est. Tunc enim in foro nihil invenitur,
+cum clausa erit janua, et fatuis virginibus
+dicetur: <hi>Ite ad vendentes, et emite vobis <note>(Matth.
+XXV, 9)</note>
+            </hi>. Quod dicetur, non ad consultationem, sed
+ad subsannationem. <hi>Subsannabo,</hi> inquit Sapientia, <hi>cum vobis quod timebatis advenerit 
+ <note>(Prov. I, 26)</note>
+            </hi> 
+Bene autem Tyrus, qui interpretatur <hi>angustia,</hi> 
+claustralem disciplinam figurat: quia malum, malum
+est, dicit omnis emptor; sed cum venerit domum
+<pb ed="PL" n="1122B"/>
+gaudet: <hi>Id enim quod in praesenti est momentaneum
+et leve tribulationis nostrae, supra modum
+aeternum gloriae pondus operatur in nobis <note>(II Cor.
+IV, 17)</note>
+            </hi>. Nec minor apparatus animarum in claustro,
+quam terrenarum opum in Tyro. Vix est colligere
+opes Tyri, vix est enumerare labores claustri. Quidquid
+congregat ad perituram gloriam saeculi Tyrus,
+hoc pro acquirenda beata vita bona patientia suffert
+religiosus conventus.</p>
+<p>Primo considerandum quod in corde maris est
+sita, ubi quidem major est timor, durior est labor.
+Finitimi sunt Elias, Joannes Baptista, beatus Benedictus
+et sanctus Augustinus; qui aedificaverunt
+verbo et exemplo claustralem religionem, et impleverunt
+illam sanctitate et decore incomparabili;
+<pb ed="PL" n="1122C"/>
+abietes et cedros animi puritate et incorruptione
+imputribiles, et contemplatione sublimes. De Sanir,
+id est via lucernae, seu dentibus vigiliarum, vel
+etiam de Libano exstruunt <note>(Ezech. XXVII)</note> claustrum,
+cum tales perficiuntur, quorum vita via est aliis, et
+lucerna, sive redargutio errantium sollicita et mordacissima,
+atque dealbatio invitantium candidissima.
+Quercus quoque de Bazan <note>(Isa. II)</note> recipit claustrum,
+id est ignominiosos peccatores, et facit remos,
+sicut Josue Gabaonitas <note>(Josue IX)</note>, aquarios in templo
+et lignarios. Unde Apostolus: <hi>Eos qui contemptibiles
+in Ecclesia sunt constituite ad judicia <note>(I Cor.
+VI, 4)</note>
+            </hi>. <hi>Transtra,</hi> quorum pedes portant pacem; <hi>et
+praetoriola <note>(Ezech. XXVII, 6)</note>
+            </hi>, quorum anima adhaeret
+<pb ed="PL" n="1122D"/>
+pavimento. <hi>De ebore Indico</hi> propter mortificationem.
+Et de <hi>insulis Italiae <note>(ibid.)</note>
+            </hi> sive Cethim, id est percussa
+Dei timore dolent. <hi>Byssus varia de Aegypto,</hi> 
+id est saeculo, <hi>texitur in velum <note>(ibid., 7)</note>
+            </hi>; quando de
+saecularibus conversi, difficultatibus et objectionibus
+adversariorum tanquam murus se opponunt
+pro domo Israel. Similiter <hi>hyacinthus</hi> de nobilitate; <hi>purpura 
+ <note>(ibid.)</note>
+            </hi> de obscuro et ignobili genere, tamen
+valde laborioso, fiunt operimentum in securitatem
+et absconsionem infirmorum a turbine et a
+pluvia. <hi>Habitatores Sidonis et Aradii <note>(ibid., 8)</note>
+            </hi>, quondam
+venatores rhetorici, deponentes per potentiam,
+sicut Nabuchodonosor quos volebat exaltabat, et
+quos volebat humiliabat: modo sunt remiges nostri
+gubernantes navem et trahentes ad portum. <hi>Sapientes
+<pb ed="PL" n="1123A"/>
+tui, Tyre, sunt gubernatores tui <note>(Ezech. XXVII, 8)</note>
+            </hi>,
+a quibus cum respublica regitur, bene agitur. <hi>Senes
+Giblii, et prudentes ejus <note>(ibid. 9)</note>
+            </hi>, in ordine ab infantia
+nutriti, <hi>habuerunt nautas ad ministerium variae supellectilis
+tuae <note>(ibid.,)</note>
+            </hi>; quia consuetudo et usus claustri
+ab his quaerendus est. <hi>Omnes naves maris, et
+nautae earum, fuerunt in populo negotiationis tuae <note>(ibid.)</note>
+            </hi>,
+quia claustrales de labore saecularium vivunt,
+secundum Apostolum: Qui spiritualia seminant,
+carnalia metant <note>(Gal. VI)</note>. <hi>Persae <note>(Ezech.
+XXVII, 10)</note>
+            </hi>, id est tentati a concupiscentia sua abstracti
+et illecti, et generati a diabolo; unde: <hi>A
+patre diabolo estis <note>(Joan. VIII, 44)</note>
+            </hi>. <hi>Et Libyes <note>(Ezech.
+XXVII, 10)</note>
+            </hi>, quorum os maledictione plenum est, conversi
+sunt in exercitu claustrali, vel perseverando
+<pb ed="PL" n="1123B"/>
+in malitia ad exercendum Abel, vel immutati ad
+serviendum Deo viventi. <hi>Viri bellatores tui clypeum
+et galeam suspenderunt in ornatu tuo <note>(ibid.)</note>
+            </hi>, induentes
+se armaturam Dei tempore belli, et resistentes
+diabolo et vitiis carnis; et transacta malitia, quae
+est vita hominis super terram, fortia virtutum
+exempla sequacibus relinquentes; sicut Eleazarus,
+qui noluit simulasse carnem porcinam contra leges
+sanctas manducasse. <hi>Filii Aradii cum exercitu tuo
+super muros tuos et in circuitu tuo <note>(ibid., 11)</note>
+            </hi>. Aradii deponentes
+veterem hominem cum actibus suis super
+muros sunt custodes tota die et tota nocte in perpetuo
+non tacentes; sed contra aereas potestates
+debellantes. <hi>Sed et pigmaei, qui erant in turribus
+pharetras suas suspenderunt in muris suis per gyrum;
+<pb ed="PL" n="1123C"/>
+ipsi compleverunt pulchritudinem tuam <note>(ibid., 12)</note>
+            </hi>.
+Nota quod Pigmaei, qui sunt cubitales homines, dicuntur
+complere pulchritudinem nostram; plane qui
+se humiliat sicut parvulus evangelicus, hic in turribus
+pacis cum securitate complet cumulum religionis. <hi>Graecia, Thubal et Mosoch, ipsi institores tui <note>(ibid., 13)</note>
+            </hi>.
+Ad summam dicendum de cunctis gentibus
+ad religionem jam conversos, et adhuc plures
+convertendos, qui singuli de moribus, de regionibus,
+de consuetudinibus suis; multas mansiones in
+domo Dei faciunt, ut ex multis facierum personis
+corpus Christi quod est Ecclesia magna aedificetur.</p>
+<p>Forte sub his integumentis parum tibi arridet
+modestissima claustralis disciplinae facies. Nudam
+<pb ed="PL" n="1123D"/>
+et superborum foliis exspoliatam succinctamque
+consuetudine saeculari magis appetis, ne lector offendiculo
+obumbratae locutionis tardatus, fastidio
+sensum amittat; et in hoc quoque satisfacere possim,
+et tuae voluntati et aliorum utilitati. Sunt itaque
+nervi et compagines claustralis disciplinae silentii
+censura, verborum rara et rationabilis licentia,
+aspectus in terram defixus, incessus neque multum
+tardus, neque multum festinus; sessio in claustro
+assidua, in choro intercisa; statio quasi ante Deum
+tremula et timida; cibus et potus castra infra metas
+sufficientiae ponens, somnus digestioni sufficiens,
+castitas utriusque omnes fines hominis possidens,
+timor Dei fundamenta omnium actionum jaciens;
+<pb ed="PL" n="1124A"/>
+amor Dei coelum superextendens, constantia et perseverantia
+in bono parietes fulciens, puritas et
+munditia claustrum scopando omnia superflua projiciens,
+humilitas stramenta pedibus substernens,
+obedientia introitum et exitum custodiens, charitas
+conventum totum per ordinem disponens, fides
+animans, spes recreans. Ubi disciplina ista tenetur,
+et ordo non dissipatur, crede mihi, stat Jesus in
+medio discipulorum suorum; et dans pacem cum
+eis ingreditur et egreditur; et est pax ingredienti
+disciplinam, et egredienti ad vitam aeternam; in
+superliminaribus claustralium domorum, sanguine
+Agni scribantur haec in generatione alteri.</p>
+</div>
+
+<div type="textpart" n="18">
+          <head>CAPUT XVIII. <hi>De silentio.</hi> </head>
+<p>
+            <pb ed="PL" n="1124B"/>Adhuc repeto amplius commendare quae religioni
+aestimo magis amabilia vel etiam necessaria; ut sunt,
+silentium, lectio, confessio et oratio. Silentium
+claustrale, nec mutum sit nec loquax: non mutum
+sit in auribus Domini Sabaoth, sed semper dicat: <hi>Auribus percipe vocem orationis meae 
+ <note>(Psal. XVI, 2)</note>
+            </hi>.
+Et: <hi>Voce mea ad Dominum clamavi <note>(Psal. CXLI, 1)</note>
+            </hi>.
+Quia tacenti Moysi dictum est: <hi>Quid clamas ad me? <note>(Exod. XIV, 15.)</note>
+            </hi> 
+ Illa enim vox penetrat viscera misericordiae
+Dei nostri: quam solus et totus spiritus
+in imis visceribus ingemiscens jactu validissimo ad
+tertium emittit coelum. Unde Apostolus de Domino: <hi>Qui in diebus carnis suae preces supplicationesque
+ad eum, qui possit illum salvum facere a morte, cum
+clamore valido et lacrymis offerens exauditus pro sua
+<pb ed="PL" n="1124C"/>
+reverentia 
+ <note>(Hebr. V, 7)</note>
+            </hi>. Tale silentium habet tintinnabula
+in extremitate sacerdotalis indumenti cum
+malis punicis; quia sollicitus de exitu vitae hujus
+orat refectionem et rotunditatem vitae aeternae. Rursum
+non sit loquax; quia: <hi>In multiloquio non deerit
+peccatum <note>(Prov. X, 19)</note>
+            </hi>. Et lingua in udo constituta,
+si movetur sine sustentaculo timoris Dei, vix evadit
+lubricum, vix non incurrit lapsum. Non ergo valvas
+labiorum aperiat, nisi forte in Sabbato aut in
+Kalendis de requie futura et gaudiis sanctorum commemorans.
+Sub tali silentio crescite et multiplicamini
+sancta desideria, pax cordis et tranquillitas
+cum vera munditia, quia ventosa et vana loquacitas
+mista cum gelu et pruina verborum seminantium
+<pb ed="PL" n="1124D"/>
+discordias, ficum et vineam, et teneras arbores
+scandalizando, cito et frequenter exurit. Sigillum
+autem silentii si sub signaculi obumbratione sit,
+nutrit semen bonum et ad proventum facit venire.
+Inde est quod in Apocalypsi liber, qui est in dextera
+sedentis super thronum, scriptus intus et foris, septem
+sigillis signatur. In manu Dei sumus et nos,
+et sermones nostri, clausi septem signaculis quousque
+aperiat os nostrum Agnus qui occisus est; et
+habet <hi>clavem quae aperit, et nemo claudit <note>(Apoc. III,
+7)</note>
+            </hi>, unde Paulus vinctus: <hi>Sed verbum Dei non est
+alligatum <note>(II Tim. II, 9)</note>
+            </hi>. Claudit et nemo aperit;
+unde in eadem Apocalypsi: <hi>Signa quae locuta sunt
+septem tonitrua noli ea scribere <note>(Apoc. X, 3)</note>
+            </hi>. Et in
+Daniele: <hi>Clausi sunt sermones <note>(Dan. XII, 24)</note>
+            </hi>. Liber
+<pb ed="PL" n="1125A"/>
+iste scriptus est intus et foris, ne labiis tacitis iniquitatem
+mediteris in cubili tuo, id est in cordis
+secreto; signatus est septem signaculis, ne egrediatur
+verbum otiosum, quia de omni verbo otioso
+reddituri sumus rationem. Ne vanum, sicut illi qui <hi>Vana locuti sunt unusquisque ad proximum suum <note>(Psal. XI, 2)</note>
+            </hi>;
+ne dolosum, quia <hi>fraudulenti vasa pessima
+sunt <note>(Isa. XXXII, 7)</note>
+            </hi>. Ne mendax, quia <hi>perdes
+omnes qui loquuntur mendacium <note>(Psal. V, 7)</note>
+            </hi>. Ne malum,
+unde: <hi>Omnis sermo malus de ore vestro non
+procedat <note>(Ephes. IV, 29)</note>
+            </hi>. Ne schismaticum aut haereticum,
+aut murmurosum, quia Dathan et Abiron
+vivi absorpti sunt, et murmurantes perierunt ab
+exterminatore. Ad ultimum ne blasphemum, quod
+non remittetur nec in hoc saeculo, neque in futuro.</p>
+<p>
+            <pb ed="PL" n="1125B"/>Sunt quoque septem sigilla, quibus signatur liber
+silentii claustralis. Ratio tranquillitatis, ratio professionis,
+ratio tenendae pacis, ratio componendi
+affectus et motus cordis, ratio subtrahendi a saecularibus
+negotiis, ratio scrutandae legis Dei, ratio
+contemplationis. Ubi enim silentii repagula infringuntur,
+turbatur tranquillitas, professio solvitur,
+pax confunditur, affectus et motus cordis tanquam
+mari moto undis contunduntur. Qui saecularibus
+implicatur, aeternis et coelestibus exuitur, qui sophisticis
+et rhetoricis deceptionibus occupatur, legem
+Dei non meditatur; qui garrulitate et vana loquacitate
+detinetur, ad Deum mente non erigitur.
+Salva igitur sint signacula ista donec Agnus solvat,
+et labia nostra aperiat. His signaculis liber silentii
+<pb ed="PL" n="1125C"/>
+clausus non solvitur, nisi Agnus solverit qui occisus
+est quod est usque ad mortem servetur ista
+silentii censura. Solvetur autem ab Agno: <hi>Qui dignus
+est accipere virtutem,</hi> ut sit Rex virtutum; <hi>et
+divinitatem <note>(Apoc. V, 12)</note>
+            </hi>, ut sit Patri consubstantialis
+secundum aeternam generationem et sapientiam
+quae loquitur: <hi>Ego ex ore Altissimi prodivi <note>(Eccli.
+XXIV, 5)</note>
+            </hi>; <hi>Et fortitudinem</hi> ut sit fortis et potens in
+praelio, <hi>et gloriam, et honorem,</hi> quia eum qui modico
+ab angelis minoratus est, gloria et honore coronavit
+Pater; <hi>et benedictionem <note>(ibid.)</note>
+            </hi>, qui accepit
+benedictionem a Domino, et est super omnia benedictus
+Deus. Ad haec Agnus aperit ora mutorum et
+resolvit signacula, ut sapientiam in mysterio absconditam
+<pb ed="PL" n="1125D"/>
+loquamur, ut dicamus de Christo: <hi>Bene
+omnia fecit, et surdos fecit audire, et mutos loqui <note>(Marc. VII, 27)</note>
+            </hi>.
+In libro itaque signato, id est in silentio
+legamus, et quod sub sigillo clauditur, tanquam
+sublato lapide ab ore putei a Jacob, vel a Domini
+sepulcro ab angelis, inspiciamus et de aquis
+istis bibamus. Bonum est ergo claustrale silentium.
+</p>
+        </div>
+
+<div type="textpart" n="19">
+          <head>CAPUT XIX <hi>De lectione</hi> </head>
+<p>Huic silentio concatenata est lectio, et quasi debent
+annuli infigi in annulis cortinarum in templo
+Dei. Lectio autem est pascua uberrima, in qua animalia
+pusilla cum magnis assidue pascendo praepacant
+holocausta Domino medullata, cum intra se
+<pb ed="PL" n="1126A"/>
+ruminantes dulcissimos divinae Scripturae flores,
+nihil aliud corde et ore continent. Purgat siquidem
+interiora nostra ossibus mortuorum, et morticinis
+amputandarum cogitationum assidua et intenta cum
+devotione lectio, etiamsi non sequeretur fructus intelligentiae
+et scientiae ex lectione, tamen ad hoc esset
+utile semper legere, ut mens nostra occupata
+excusaretur a superveniente et contumaciter se
+ingerente vana et superflua cogitatione. <hi>Dum venio,</hi> 
+ait Apostolus ad Timotheum, <hi>attende lectioni <note>(I
+Tim. IV, 13)</note>
+            </hi>. Et: <hi>Beatus vir qui meditatur in lege
+Domini die ac nocte <note>(Psal. I, 1)</note>
+            </hi>. Et: <hi>Semper sint vectes
+arcae in annulis <note>(Exod. XXV)</note>
+            </hi>, Et semper inveniat
+te diabolus occupatum; non enim spiritus immundus
+intrat domum, nisi quam invenerit vacantem.
+<pb ed="PL" n="1126B"/>
+Ne vero lectio sit vana et garrula, sed quieta
+et sigillo meditationis impressa, dicitur in Apocalypsi: <hi>Et cum aperuisset Agnus unum ex septem sigillis;
+audivi unum de quatuor animalibus tanquam
+vocem tonitrui dicens: Veni et vide 
+ <note>(Apoc. VI, 1)</note>
+            </hi>;
+id est lege Evangelium Matthaei, qui est unum de
+quatuor animalibus, sic incipit: <hi>Liber generationis
+Jesu Christi.</hi> Quid est ergo sic inchoare Evangelium,
+nisi dicere, veni et vide in hoc libro mysterium a
+saeculis absconditum, per generationem Christi
+ostensum et revelatum? Veni et vide Verbum incarnatum,
+quod sub sigillo divinitatis hactenus apud
+Patrem latuerat clausum. <hi>Et ecce equus albus <note>(ibid.,
+2)</note>
+            </hi>, Christus de Spiritu sancto conceptus, et sine
+peccato de Virgine natus. <hi>Et qui sedebat super
+<pb ed="PL" n="1126C"/>
+illum habebat arcum <note>(ibid.)</note>
+            </hi>, ex divina et humana
+natura intensum contra diabolum. <hi>Et data est ei
+corona <note>(ibid.)</note>
+            </hi>, ut sit Rex angelorum qui fuerat Rex
+Judaeorum. <hi>Et exivit</hi> in locum Calvariae, <hi>vincens</hi> per
+patientiam, <hi>ut vinceret <note>(ibid.)</note>
+            </hi> per potentiam. Huic
+incumbens lectioni efficitur equus albus, dum sicut
+columba volitat super rivos aquarum; et quasi grex
+tonsarum ascendit de lavacro, induens novum hominem,
+qui secundum Deum creatus est in justitia
+et sanctitate veritatis. Intellectus quoque qui sedet
+super equum album, et praeest omnibus sensibus,
+habet arcum, sanctam Scripturam, quae modo intenditur,
+modo distenditur; intenditur dum minatur
+poenam, distenditur dum promittit veniam: <hi>Et
+<pb ed="PL" n="1126D"/>
+data est ei corona <note>(ibid., 2)</note>
+            </hi>. Jam rasam coronam
+gestamus in capite, sed gloriam et bonam conscientiam
+quaeramus in mente; et corona est in capite
+assidua lectio cum intenta devotione. Unde Salomon, <hi>Liga eam in corde tuo jugiter, et circumda eam gutturi
+tuo 
+ <note>(Prov. VI, 21)</note>
+            </hi>. Et sit <hi>torques collo tuo <note>(Prov. I, 9)</note>
+            </hi>.
+Qui meditatur in lege, coronam habet
+in capite. Qui loquitur de lege: <hi>Exaltationes
+Dei in gutture <note>(Psal. CXLIX, 6)</note>
+            </hi>. Qui subjicitur legi, <hi>torques in collo.</hi> </p>
+</div>
+
+<div type="textpart" n="20">
+          <head>CAPUT XX. <hi>De confessione.</hi> </head>
+<p>Surgendum autem de lectione ad confessionem,
+ubi te accuses de praevaricatione mandatorum Dei,
+vel de negligentia, vel de ignorantia, vel de infirmitate;
+<pb ed="PL" n="1127A"/>
+non autem debet esse crassa et supina confessio
+claustralium sicut saecularium hominum.
+Confessio est aqua non turbida, non virulenta, non
+bituminosa; sed clara, pura et munda, purificans
+tanquam secunda baptismatis regeneratione illos,
+qui non custodierunt vestimenta sua alba sicut nix,
+de lavacro sanctificationis. Est itaque confessio
+alia ante judicem, alia ad Dominum, alia ad Patrem.
+Ante judicem reus, ad Dominum servus, ad
+Patrem filius. Reus quaerat advocatum, servus flagellum,
+filius amicum. Reus agat de reconciliatione,
+servus de propitiatione, filius de pace. Munera offerat
+reus, obsequia servus, seipsum filius. Reus macerationem,
+servus correptionem, filius salutarem
+oblationem. Reus prosternat se ante januam, servus
+<pb ed="PL" n="1127B"/>
+ante ostium, filius intret cubiculum. Grandia
+et enormia scelera confiteatur reus, servus peccata,
+filius delicta. Dicat reus: <hi>Noli me condemnare <note type="reference">(Job
+X, 2)</note></hi>; dicat servus: <hi>Miserere mei, Deus <note>(Psal. L,
+1)</note>
+            </hi>; dicat filius: <hi>Pater peccavi <note>(Luc. XV, 18)</note>
+            </hi>; <hi>sed
+parce mihi <note>(Job VII, 16)</note>
+            </hi>. Qui recedendo de filio factus
+fuerat servus, de servo reus; fiat redeundo de
+reo servus, et de servo filius, ut quibus passibus
+abierat in regionem dissimilitudinis, eisdem revertatur
+ad similitudinem Patris. Et quia deformata
+peccando fuerat imago et similitudo Dei in anima,
+per confessionem sigillum quaerat reformationis;
+unde jam secundum sigillum aperiat Agnus in confessione: <hi>Audivi secundum animal dicens: veni, et
+vide 
+ <note>(Apoc. VI, 3)</note>
+            </hi>. Secundum animal est Marcus,
+<pb ed="PL" n="1127C"/>
+qui tanquam leo rugit in deserto; praecipue agens
+de Domini praedicatione et resurrectione. Et bene
+confessio comparatur deserto, quia non solum a
+saecularibus, sed etiam a regularibus potius deseritur
+quam frequentetur. In hoc deserto rugiebat peccator
+ille qui dicebat: <hi>Rugiebam nimis a gemitu cordis
+mei <note>(Psal. XVII, 9)</note>
+            </hi>. <hi>Et exivit alius equus rufus <note>(Apoc. VI, 4)</note>
+            </hi>;
+allegorice Christus, qui albus est in
+nativitate, et rufus in passione. Moraliter vero rubore
+confunditur qui sua enormia scelera confitetur
+et efficitur rufus sanguinis conspersione, qui erubescit
+de sua correptione. Unde Apostolus: <hi>Quem
+fructum habuistis,</hi> inquit, <hi>tunc in illis in quibus nunc
+erubescitis? <note>(Rom. VI, 21.)</note>
+            </hi> Equus rufus est qui portat
+<pb ed="PL" n="1127D"/>
+suam confusionem, dicens: <hi>Non sum dignus ego
+peccator, levare oculos meos ad coelum <note>(Luc. XVIII,
+13)</note>
+            </hi>. Et: <hi>Non sum dignus ut intres sub tectum meum <note>(Luc VII, 6)</note>
+            </hi>.
+Et: <hi>Iram Domini portabo, quia merui <note>(Mich. VII, 9)</note>
+            </hi>.
+Et: <hi>Qui sedebat super illum</hi> (scilicet
+timor Domini) <hi>datum est illi ut sumeret pacem de
+terra <note>(Apoc. VI, 4)</note>
+            </hi>; unde Dominus: <hi>Non veni pacem
+mittere, sed gladium <note>(Matth. X, 34)</note>
+            </hi>. Unde et
+huic <hi>datus est gladius magnus <note>(Apoc. VI, 4)</note>
+            </hi>. Gladius
+iste magnus devorat carnes; et inebriatus est in
+coelo. Et: <hi>Maledictus qui prohibet gladium suum a
+sanguine <note>(Jer. XLVIII, 10)</note>
+            </hi>, id est qui non amputat
+per confessionem peccata quae fiunt ex carne et
+sanguine, de quibus dicitur: <hi>Caro et sanguis regnum
+Dei possidere non possunt <note>(I Cor. XV, 50)</note>
+            </hi>.</p>
+</div>
+
+<div type="textpart" n="21">
+          <head>CAPUT XXI. <hi>De vera confessione, et ejus efficacia.</hi> </head>
+
+<pb ed="PL" n="1128A"/>
+<p>Gladius confessionis <hi>Vivus est et efficax et penetrabilior
+omni gladio ancipiti, pertingens usque ad divisionem
+animae et spiritus, compagum quoque et medullarum;
+et discretor cogitationum et intentionum
+cordis <note>(Hebr. IV, 12)</note>
+            </hi>. Et quis vim confessionis exprimere
+sic potuit? Quis naturam ejus et formam
+sic depinxit? <hi>Vivus,</hi> inquit, <hi>est sermo.</hi> Ubi est morticinum
+confessionis? Ubi simulacrum mortuum,
+quod os habet, et non loquitur, manus habet non
+Jacob, sed Esau, videlicet pilosas, sed et non planas?
+Pedes et non ambulat? Sicut homo mortuus
+non est homo, et fides mortua non est fides; sic
+confessio simulata, non est confessio. Vivus ergo
+<pb ed="PL" n="1128B"/>
+sit confessionis sermo, ut de corde vitali, et labiis
+veracibus procedat, non de sepulcro cadaveris mortui
+quod putet et fetet. Addit: <hi>Et penetrabilior omni
+gladio ancipiti.</hi> Grammatica, dialectica et rhetorica
+gladii sunt, quibus inter se pugnant clerici, et satis
+sunt penetrati in doctrinis et regulis suis; sed sermo
+Dei et sermo confessionis penetrabilior est omni
+gladio ancipiti, qui quaerit vitare damnum et acquirere
+lucrum, cum non solum penetrat in interiora
+hominis, sed etiam perforat intestina suggestionum
+diaboli, et portas confringit inferni. Et quomodo? <hi>pertingens usque ad</hi> 
+ finem <hi>animae et spiritus,</hi> id est
+sensualitatis et rationis. Nihil namque omittit vera
+confessio, quin accuset omnes excessus et sensualitatis,
+et superioris rationis. Nam aliud est peccare
+<pb ed="PL" n="1128C"/>
+ex sensualitate, quam habemus communem cum
+peccato; aliud ex ratione, quam habemus specialem
+ex humanitate, et forte communem cum Angelo ex
+divina dispensatione. Peccata ex sensualitate, sunt
+illa, quae fiunt ex fragilitate et subreptione; quibus
+minor debetur poena et poenitentia; ex ratione, quae
+fiunt ex deliberatione, vel ex ambitione, quibus
+acrior imminet vindicta. Subjungit: <hi>Compagum
+quoque et medullarum.</hi> Compago quaedam est animae
+et spiritus: illud confinium rationis et sensualitatis,
+in quo vix discernitur cujus sorti cedat, rationis,
+an sensualitatis? Unde Apostolus: <hi>Non intelligo
+quod operor <note>(Rom. VII, 15)</note>
+            </hi>, quia in confinio illo <hi>caro concupiscit adversus spiritum, et spiritus adversus
+<pb ed="PL" n="1128D"/>
+carnem 
+ <note>(Gal. V, 17)</note>
+            </hi>, id est adversus sensualitatem.
+Hoc quoque confinium vivus sermo debet determinare,
+et usque ad interiores medullas peccata
+insequi et explorare. Ad extremum subdit: <hi>Discretor
+cogitationum et intentionum cordis.</hi> Evolvendae
+sunt cogitationes et rimandae intentiones in confessione?
+ut nec minima peccati ungula evadat,
+quin in Dei sacrificium veniat. Fit enim in confessione
+criminale, veniale. Sed paucorum est discernere
+noctem et noctem, id est inter veniale et criminale,
+quia multa reputantur venialia quae sunt
+criminalia, secundum intentionem peccatoris. Exprimenda
+est in confessione, non solum actio, nec
+solum cogitatio, sed etiam ipsa intentio quae totum
+opus facit lucidum aut tenebrosum. Et hic gladius
+<pb ed="PL" n="1129A"/>
+magnus qui datus est sedenti super equum rufum,
+cujus etiam acies dissecat penitus, et discindit
+squammas antiqui Leviathan; quarum una uni sic
+jungitur, ut nec spiraculum incedat per eas.</p>
+</div>
+
+<div type="textpart" n="22">
+          <head>CAPUT XXII. <hi>De oratione.</hi> </head>
+<p>Serpentinis igitur exsuviis in confessione exutus,
+et aquis Jordanis cum Naaman leproso lotus, et
+cum puero David secundo unctus, in oratione ad
+Dominum manus et oculos levet, ut praeterita deleantur
+et a futuris caveatur. His quasi duabus
+columnis fulcitur domus orationis, si ira Dei deleatur,
+et gratia concedatur. Utrumque facit oratio, et
+exstinguit iram et implorat gratiam. Est enim oratio
+alia laboriosa, alia devota. Laboriosa exstinguit
+<pb ed="PL" n="1129B"/>
+iram; devota provocat gratiam. Neutra tamen sine
+altera veniat ad thronum gratiae, sed Jacob utramque
+ducat, et contubernio suo constringat Liam et
+Rachel, id est laboriosam orationem et devotam.
+Una nocte cubat cum Lia, altera forte cum Rachel.
+Ex utraque nascitur soboles; proles ex Lia, chariores
+ex Rachel; et isti et illi reputantur in semine
+et numero patriarcharum, quia secundum Liam qui
+plus laborat plus mercedis accipiet; et secundum
+Rachel: <hi>Ei qui non operatur merces imputatur, non
+secundum meritum</hi> vel debitum, <hi>sed secundum gratiam <note>(Rom. IV, 4)</note>
+            </hi>.
+Cum itaque mercedem praevenit
+gratia, grata et devota dicitur oratio; et est imber
+matutinus. Laboriosa est, quando cor longe est ab
+<pb ed="PL" n="1129C"/>
+homine, et Deus a corde. Longe vero cor ab homine,
+sive occupatum sit in curis superfluis, sive
+tepefactum a fervore religionis, sive immersum
+carnalibus desideriis. Deus quoque longe est a
+corde, cum subtrahit gratiam, cum differt praesentiam,
+cum exercet postulantis patientiam. Laboriosa
+est de qua Petrus ait: <hi>Praeceptor, per totam noctem
+laboravimus, et nihil cepimus <note>(Luc. V, 5)</note>
+            </hi>. Et de qua
+Job: <hi>Effodiunt sibi mortem quasi thesauros, et cum
+invenerint, gaudent <note>(Job III, 21)</note>
+            </hi>. Et iterum Job: <hi>Clamo, et non exaudis me 
+ <note>(Job XXX, 20)</note>
+            </hi>. Et sponsa
+in Canticis: <hi>In lectulo meo quaesivi per noctem, quem
+diligit anima mea,</hi> etc. <note>(Cant. III, 1)</note>. Et in Psalmo: <hi>Distulisti Christum tuum 
+ <note>(Psal. LXXXVIII, 39)</note>
+            </hi>. Devota
+est cum cito occurrit gratia, cum mentem
+<pb ed="PL" n="1129D"/>
+praeoccupat, cum adest antequam invocetur, cum
+praestat supra quam petimus aut intelligimus. Cum
+autem homo pulsaverit ad januam gratiae, dicens: <hi>Oratio mea praeveniet te 
+ <note>(Psal. LXXXVII, 14)</note>
+            </hi>. Et: <hi>Praevenerunt oculi mei ad te diluculo 
+ <note>(Psal. CXVIII,
+148)</note>
+            </hi>; tunc appellatur laboriosa, et imber serotinus: <hi>Faciam,</hi> 
+ inquit Dominus, <hi>descendere ad vos imbrem
+matutinum et serotinum, ut custodiam introitum et
+exitum vestrum <note>(Joel. II, 23)</note>
+            </hi>. Aliquando cum oraret
+Jesus in passione, factus est sudor ejus tanquam
+guttae sanguinis; frequenter etiam oravit cum omni
+tranquillitate, ut ibi: <hi>Pater, clarifica Filium tuum;
+<pb ed="PL" n="1130A"/>
+et venit vox de coelo, dicens: Et clarificavi, et iterum
+clarificabo. <note>(Joan. XII, 23)</note>
+            </hi> Et Dominus ad turbam: <hi>Non propter me vox haec venit, sed propter vos 
+ <note>(ibid.,
+30)</note>
+            </hi>. Et ad Patrem: <hi>Ego enim sciebam</hi> ab initio <hi>quia
+semper me audis <note>(Joan. XI, 42)</note>
+            </hi>. Quisquis huic Dominico
+se impresserit orationis sigillo ejusdem boni
+Magistri, sicut in aliis, sic etiam in hoc intuetur
+exemplum; nam de eodem sic sequitur in Apocalypsi:</p>
+<p> <hi>Et cum aperuisset sigillum tertium, audivi tertium
+animal dicens: Veni et vide; et vidi. Et ecce equus
+niger; et qui sedebat super eum habebat stateram in
+manu sua <note>(Apoc. VI, 5)</note>
+            </hi>. Tertium animal est Lucas
+medicus et evangelista, qui conficit animae potiones,
+ad sanandos omnes ejus languores. Incipit autem ab
+oratione sic: <hi>Fuit in diebus Herodis regis Judae,
+<pb ed="PL" n="1130B"/>
+sacerdos quidam nomine Zacharias,</hi> etc. Et quia in
+visione Ezechielis in figura vituli repraesentatur; et
+vitulus Deo immolatur; bene equus niger dicitur
+propter crucis mortificationem, quam voce praedicavit
+et opere adimplevit. Christus autem qui albus
+fuit in nativitate, rufus in passione, niger est
+in morte. Sed stateram crucis habet in manu, quia
+potestatem habet ponere animam suam, et potestatem
+habet sumere eam. Et appensa in statera ista
+culpa humani generis cum poena Dominici corporis,
+pluris inventa est poena sua, quam culpa nostra:
+unde ipsa poena passionis Christi, delevit reatum
+praevaricationis primi parentis nostri, et totius
+mundi. Ipsa quoque passio, quid aliud fuit quam
+<pb ed="PL" n="1130C"/>
+ejus oratio et nostra reconciliatio? Equitat ergo
+Christus in equo nigro, nam exaltatus a terra suspenditur
+in crucis patibulo. Et nos claustrales sive sacerdotes,
+imitemur in cruce orantem, levantes puras
+manus et oculos columbinos ad Deum, peccatorum
+nostrorum nigredinem confitentes, et poenitendo
+mortem praevenientes. Unde Psalmista: <hi>Aethiopia
+praeveniet manus ejus Deo <note>(Psal. LXVII, 32)</note>
+            </hi>. Aethiopissa
+decolorata a sole, et super carbones denigrata
+carnis afflictione, et membrorum suorum mortificatione,
+orat dicens: <hi>Averte faciem tuam a peccatis
+meis <note>(Psal. IV, 11)</note>
+            </hi>; et: <hi>Ossa mea sicut cremium
+aruerunt <note>(Psal. CI, 4)</note>
+            </hi>; et: <hi>Percussus sum ut fenum,
+et aruit cor meum <note>(ibid., 5)</note>
+            </hi>. Animae sic oranti
+loquitur sponsus in Canticis: <hi>Equitatui meo in curribus
+<pb ed="PL" n="1130D"/>
+Pharaonis assimilavi te, amica mea <note>(Cant. I,
+8)</note>
+            </hi>. Quasi equitabat Deus ante filios Israel super
+equum nigrum, columnam nubis per diem; et equum
+rufum, columnam ignis per noctem. Currus autem
+Pharaonis sunt fallaces equi ad salutem, qui discurrunt
+per universum orbem; superbia, fallacia, gula,
+luxuria, suos equites deferentes in infernum. Sed
+equitatio Jesu salus, de quo dicitur: <hi>Currus Dei
+decem millibus multiplex <note>(Psal. LXVII, 18)</note>
+            </hi>. Et quibus
+loquitur Psalmista: <hi>Afferte Domino, filii Dei,</hi> id est
+angeli: <hi>Afferte Domino filios arietum <note>(Psal. XXVIII,
+1)</note>
+            </hi>, id est Christianos imitatores apostolorum et
+<pb ed="PL" n="1131A"/>
+prophetarum. Qui sedet super equum nigrum, habet
+stateram in manu sua, in qua appendet quid
+debeat postulare de temporalibus et quid de aeternis;
+quam assidue pro aeternis, quam moderate pro
+transitoriis. Inde est quod sequitur: <hi>Et audivi tanquam
+vocem in medio quatuor animalium dicentium:
+Bilibris tritici denario; et tres bilibres hordei denario
+uno <note>(Psal. XXIV, 17)</note>
+            </hi>. Triticum aeterna designat,
+hordeum temporalia; simplex et una oratio, id est
+bilibris tritici, pro vita aeterna. Unde: <hi>Unam petii
+a Domino <note>(Psal. XXVI, 4)</note>
+            </hi>; multiplex et diversa, id
+est tres bilibres hordei pro necessitatibus terreni
+subsidii. Unde: <hi>De necessitatibus eripe me, Domine <note>(Psal. XXIV, 17)</note>
+            </hi>.
+ <hi>Vinum et oleum ne laeseris <note>(Apoc.
+VI, 6)</note>
+            </hi>, id est in Christo baptizatos et sancto chrismate
+<pb ed="PL" n="1131B"/>
+perunctos, quod est oleum, et sanguine Agni
+redemptos, quod est vinum, ne laeseris ad damnationem.
+Et si praecipio ne laeseris animam, sicut de
+Job dictum est: <hi>Tu autem animam ejus serva <note>(Job II,
+6)</note>
+            </hi>. Tamen in pressura torcularis nolo ut parcat
+calcator uvae. In hac enim pressura Deus non parcens
+parcit fidelibus suis. Haec de oratione, dicendum
+est de meditatione mortis.
+</p>
+        </div>
+
+<div type="textpart" n="23">
+          <head>CAPUT XXIII. <hi>De meditatione mortis.</hi> </head>
+<p>Morte nihil certius, nihil incertius, nihil bonis
+appetibilius, nihil malis odiosius. Certus occasus
+est, incertus eventus. His qui non sunt de mundo,
+conversationem habentibus in coelis, gratus exitus
+de carcere ad regnum, de confusione ad gloriam.
+<pb ed="PL" n="1131C"/>
+Morte namque interveniente, nuda veritas manifestabit
+gloriam summae et individuae Trinitatis,
+gloriam beatae Virginis, gloriam coelestium virtutum,
+gloriam denique omnium sanctorum; in qua
+nova, certa, mansura et mira et amabilia erunt
+omnia. Velum quoque sacramentorum praesentium,
+quod est de hyacintho secundum spem regni; de
+purpura propter sanguinem Agni; de cocco bis
+tincto propter charitatem mediatoris Dei et hominum;
+de bysso retorta, propter sinceritatem Catholicae
+fidei, et indissolubilem veritatem tunc aut tolletur,
+au scindetur. Tolletur juxta illud: <hi>Cum autem
+venerit quod perfectum est, evacuabitur quod ex parte
+est <note>(I Cor. XIII, 10)</note>
+            </hi>. Scindetur sicut in passione
+<pb ed="PL" n="1131D"/>
+Domini: <hi>Velum templi scissum est a summo deorsum <note>(Marc. XV, 38)</note>
+            </hi>;
+ut judicium magni Dei sit sicut
+meridies, quando manifestabuntur consilia cordium.
+Et: <hi>Nihil opertum quod non revelabitur <note>(Matth. X,
+26)</note>
+            </hi>. Non ergo expavescat solvere debitum mortis,
+qui exspectat soluto debito dotes tantae remunerationis.
+Debitum tamen est, quod omnibus et ab omnibus
+debetur et solvitur. Tempus autem solutionis,
+et hora, non in potestate et scientia est debitoris,
+sed in voluntate est Creatoris. <hi>Constituit</hi> ille <hi>terminos
+qui praeteriri non poterunt <note>(Job XIV, 5)</note>
+            </hi>. De solvenda
+morte nec creditor et exactor potest diem
+anticipare et praeripere, aut debitor differre et prolongare.
+Nemini autem hoc debitum seu vectigal
+indultum est a Deo, ut nec ipsi Filio Dei, quia Filius
+<pb ed="PL" n="1132A"/>
+hominis est, remissum sit; licet originaliter emancipato
+per immunitatem peccati; nam <hi>Domini Domini
+est exitus mortis <note>(Psal. LXVII, 21)</note>
+            </hi>.</p>
+<p>Cogitandum itaque, et semper excogitandum est,
+quatenus per mortem transeamus, non in morte
+remaneamus; sit mors hospitium viatoris, non
+mansio morientis; sit absolutio oneris, non depressio
+calamitatis; sit poenae interruptio, non continuatio;
+sit via ad Patrem, non deviatio ad hospitem;
+fit progressio ad patriam, non demersio ad
+gehennam; sit potio salutaris, non assumptio infernalis;
+sit denique finis non consumptionis, sed
+consummationis. Ante mortem culpa mortalis est
+cavenda, vel saltem confessione et poenitentia delenda.
+Citra mortem praeparandum, unde post mortem
+<pb ed="PL" n="1132B"/>
+sit feliciter vivendum. Mors non absorbet merita
+bona, repraesentet autem mala etiam oblita;
+mors coacervat omnia praeterita opera, designat
+mansionum aeterna tabernacula, et collocat animas.
+non ubi voluerint, sed ubi meruerint. Ut certus sis
+de incertis, tene certa ne sequaris incerta; currit
+enim Apostolus non in incerto, sed certus; <hi>quia
+neque mors, neque vita poterit eum separare a charitate
+Dei, quae est in Christo Jesu <note>(Rom. VIII, 38, 39)</note>
+            </hi>.
+Certum te facient certa fides, certa spes, certa charitas,
+certa obedientia, certa humilitas, certa castitas, certa
+observatio Christianae religionis et tuae professionis.
+Depinge mortem ante oculos tuos, quam horrenda
+facies, ejus vultus quam obscurus et torvus, singula
+<pb ed="PL" n="1132C"/>
+singulorum membrorum ejus officia quid operentur
+in singulis hominis membris. Devorant namque
+et depascunt tanquam teneram herbam quidquid
+in homine est roboris et virtutis, tam in anima
+quam in corpore damnatorum, unde in Psalmo: <hi>Mors depascet eos 
+ <note>(Psal. LXVIII, 15)</note>
+            </hi>. Ut ergo de
+ventre hujus ceti Dominus nos extrahat, praeoccupemus
+faciem ejus in confessione, ut qui perforavit
+maxillam ejus armilla liberet nos a morte aeterna.
+Latens in carne Jesu divinitas molares noxas dentes
+in ore ipsius confregit, cum carnem Verbi morsu
+temerario momordit. Etsi itaque nos mordeat ut
+coluber et ut cerastes, si crucis cornua prae manibus
+habemus, si sanguinem Agni super utrumque
+postem et in superliminaribus gestamus; tota illa
+<pb ed="PL" n="1132D"/>
+Leviathan horribilis armatura, quae in Job describitur,
+destruetur, et intestina ejus hoc jaculo terebrata
+rimabuntur. O puteus sulphureus! o fetor intolerabilis!
+o angustia! o tenebrae! o calor! o stridor
+dentium! o confusio! o dolor! o desperatio! o
+desolatio sine consolatione! malum sine fine; exitum
+sine reparatione! Utinam sub conspectu haberem
+compensationem quam mors malis delectationibus
+reponit. Longa praemeditatione et praeparatione
+comparandum est quod minuat acerbitatem
+mortis, et faciat tolerabile, quod est inevitabile.</p>
+<p>Sunt autem mortis mitigatoria remedia; confessio
+peccatorum, et poenitentia contra aereas potestates,
+propugnaculum sanctae crucis, viaticum corporis et
+sanguinis Domini ad solatium tanti et tam ignoti
+<pb ed="PL" n="1133A"/>
+itineris. Oleum inunctionis ad fovendam lampadem
+conscientiae, et removendas condensas mortis tenebras,
+patrocinium Dei, auxilium omnium sanctorum
+et oratio fratrum. His remediis aut succumbit
+mors secunda, aut cedit; et prima quidem more
+suo in hominem mortalem efferatur; sed enervatur,
+nec retiaculis suis retinet animam, quam tantis vallatam
+copiis videt. Virtutem crucis expavescit,
+viatorem transeuntem cum viatico nequaquam
+posse deficere non ignorat, veram poenitentiam et
+confessionem de utero suo et ventre infernali animas
+infinitas fortiter extraxisse meminit, et se nunquam
+potuisse resistere voluntati Dei, nec corporibus
+humanis, nec animabus nocere se posse experimento
+novit, si sanctorum auxilium subvenerit.
+<pb ed="PL" n="1133B"/>
+Orationes fratrum tanquam sagittas igneas fugit.
+Ex his omnibus offas dirumpentes interiora diaboli,
+mortis et inferni conficiamus, et in ore draconis
+cum Daniele projiciamus. In claustro praeparetur
+haec confectio ab his qui se cogitant semper
+morituros, et tanquam palma multiplicant dies suspicientes
+in excelso, et in se vitia mortificantes.
+In his mors non habet potestatem, qui habent potestatem
+calcandi super serpentes, qui in eremo interficiebant
+filios Israel, et scorpiones qui insidiantur
+calcaneo nostro. O anima soluta a corpore ubi
+habitas? an in coelo, an in paradiso, an in igne
+purgatorio, an in inferno? Si in coelo, beata cum
+angelis; si in paradiso, secura a miseriis istis; si
+igne purgatorio, anxia de poenis, tamen exspectas
+<pb ed="PL" n="1133C"/>
+liberationem; si in inferno, desperans non exspectas
+miseriam, sed veritatem et severitatem. O anima
+sine corpore ubi est modo corpus tuum? ubi
+est Abel frater tuus? Ecce vermes, ecce tinea, ecce
+putredo quondam in ossibus tuis. Tu autem quid?
+Petisne ab Abraham ut mittat Lazarum, et intinguat
+extremum digiti sui in aqua, et refrigeret linguam
+tuam? habesne flammam supplicii in parte vel
+in toto? estne spes evadendi? O anima, si in inferno
+es, non revertetur oculus tuus ut videat bona.
+Si in igne purgatorio, minus ardet fornax Babylonis,
+cujus flamma evaporabat cubitis quadraginta
+novem. Aethiopes crudelissimi ligna, fenum, stipulam,
+nec non et picem, atque malleolos, quos de
+<pb ed="PL" n="1133D"/>
+silva malorum nostrorum collegerunt studiose, et
+reposuerunt malitiose, insistunt in igne purgatorio
+subministrare, et donec vox de throno gratiae veniat,
+miseram animam non cessant flagellare.</p>
+<p>O anima sive beata sive misera, quam utile esset
+animae peregrinanti adhuc in corpore te videre et
+audire, quae et sortis nostrae non es oblita, et tuae
+jam es experta. Ecce habes stateram in manu tua,
+appendens in ea quod in corpore meruisti, et quod
+extra corpus recepisti. Hic, hic mendaces sunt homines,
+in justitia non attendentes stateram paratam
+quae recta linea librat poenam et culpam, non declinans
+neque ad dextram neque sinistram. In praesenti
+quidem mista est misericordia cum justitia,
+<pb ed="PL" n="1134A"/>
+et justitia cum misericordia: quando Deus inclinat
+de calice qui est in manu ejus, ex hoc misericordiae
+in hoc justitiae, et ex hoc justitiae in hoc
+misericordiae. In futuro autem judicio erit justitia
+sine misericordia illi qui non fecit misericordiam;
+non enim tunc invenietur oleum ad emendum.
+Nunc dicitur: <hi>Vinum et oleum ne laeseris <note>(Apoc. VI,
+6)</note>
+            </hi>, quia correptio et compassio necessaria est ad
+curandum semivivum a latronibus relictum. In judicio
+saeva erit correptio, quia non erit tempus seminandi,
+sed metendi. Vana etiam erit compassio
+ubi nulla quae non praecesserit miseratio. Anima in
+corpore odorat ista, non gustat, sicut naves poma
+portantes; sed illa quae ad portum applicuit, jam
+degustat cujus saporis sint futura saecula. De mortis
+<pb ed="PL" n="1134B"/>
+quoque meditatione dicitur: <hi>In meditatione mea
+exardescet ignis <note>(Psal. XXXVIII, 4)</note>
+            </hi>. Ignis utique de
+quo dicitur: <hi>Vermes eorum non morientur, et ignis
+non exstinguetur <note>(Isa. LXVI, 24)</note>
+            </hi>. Sed mirum quomodo
+mors exardescet meditata, quae frigida omnem
+vitalem tollit et exstinguit calorem. Quando
+tamen accenditur ignis nisi tempore hiemis? Ita
+enim contrarium contrario repellitur, et quaeritur
+ignis dum viget torpor frigoris. Quid ergo facit
+exardescens ignis in meditatione mortis; ligna, fenum,
+stipulam, paleasque comburit, mundanas delectationes
+in cineres redigens? Mors namque mentem
+totam occupans, temporalia omnia parvi pendere
+facit. Quis enim aquis mersus aquas se mergentes
+diligit? Et nonne concupiscentia oculorum,
+<pb ed="PL" n="1134C"/>
+concupiscentia carnis, superbia vitae, in profundissimum
+infernum possessorem suum demergunt? In
+his aquis Leviathan natat et latet in insidiis, ut incaute
+sibi appropinquantes aut submergat, aut de
+naribus fumum projiciens sicut ollae succensae et
+ferventes exurat. Unde Job: <hi>De naribus ejus procedit
+fumus sicut ollae succensae et ferventis <note type="reference">(Job
+XLI, 11)</note></hi>. Halitus ejus prunas ardere facit, et flamma
+de ore ejus egreditur: fumus de quo dicitur: <hi>Ascendet fumus in ira ejus 
+ <note>(Psal. LVII, 9)</note>
+            </hi>, oculorum
+caliginem generat, sed caligo sub pedibus Dei.
+Flamma de ore draconis est, de qua dicitur: <hi>Supercecidit
+ignis et non viderunt solem <note>(Psal. LVII, 9)</note>
+            </hi>;
+concupiscentia videlicet mala, quae prunas ardere
+<pb ed="PL" n="1134D"/>
+facit, dum hic animam seducit, vel in morte ad poenam
+trahit. Adversus haec nasus sponsae, sicut
+turris quae respicit contra Damascum, meditatur de
+morte contra mortem, quia jacula quae praevidentur,
+minus feriunt; et non est fera tam saeva, quae
+magisterii assiduitate non castigetur et mitigetur.
+Sic mors nec incognita meditatione, nec improvisa
+exspectatione veniens, non superveniens, valvas
+nostras apertas penetrans, non perforans, intrans
+non irruens, excitans, non feriens latus dormientis,
+satis modeste a nobis, non cum horrore excipitur.
+Venit enim ut bonus nuntius, non ut infestus adversarius:
+mandatum refert, non infert supplicium,
+fines enim mandati non excedit: a se non potest
+<pb ed="PL" n="1135A"/>
+facere quidquam. <hi>In camo et freno maxillas eorum
+confringet <note>(Psal. XXXI, 9)</note>
+            </hi> Deus judex justus, ut nucleus
+gloriae quam abscondit Deus timentibus se,
+testa cum cortice fracta, beatorum repleat viscera.
+</p>
+        </div>
+
+<div type="textpart" n="24">
+          <head>CAPUT XXIV. <hi>De meditatione mortis Christi, hominis et diaboli.</hi> </head>
+<p> <hi>Et cum aperuisset sigillum quartum, audivi vocem
+quarti animalis dicentis: Veni et vide. Et ecce equus
+pallidus <note>(Apoc. VI, 7)</note>
+            </hi>. Nota in tribus superioribus,
+unum animal, secundum animal, tertium animal
+dixisse; in quarto vero non quartum animal, sed
+vocem quarti animalis scribit se audisse. Joannes
+enim evangelista est vox Verbi, qui sic inchoat
+Evangelium suum: <hi>In principio,</hi> inquiens, <hi>erat Verbum,</hi> 
+etc. Equus autem pallidus est, qui ante passionem
+<pb ed="PL" n="1135B"/>
+coepit pavere et taedere, dicens: <hi>Tristis est
+anima mea usque ad mortem <note>(Matth. XXVI, 38)</note>
+            </hi>. <hi>Et
+nomen illi mors,</hi> qui nunc mortuus est propter delicta
+nostra: Et in Osee, dicens: <hi>Ero mors tua, o
+mors <note>(Ose. XIII, 14)</note>
+            </hi>. Et juxta illos qui dicunt: <hi>Nomen ejus non morietur amplius 
+ <note>(Jer. XI, 19)</note>
+            </hi>. Et
+inferius sequebatur eum, secundum illud: <hi>Posuerunt
+me</hi> opinione <hi>in lacu inferiori, in tenebris, et in
+umbra mortis <note>(Psal. LXXXVII, 7)</note>
+            </hi>. Ad meditationem
+itaque mortis pertinet mors Christi, mors diaboli
+et mors hominis. Mors Christi occidit mortem in
+diabolo ne ultra viveret, in homine ne remaneret;
+in diabolo ut periret, in homine ne periret; in diabolo
+ne regnaret, in homine ne serviret; in diabolo
+<pb ed="PL" n="1135C"/>
+ne saeviret, in homine ne timeret; in diabolo ne
+falleret, in homine ne illi crederet; in diabolo ut de
+vita desperaret, in homine ut per mortem ad vitam
+aspiraret. Meditatio mortis Christi visitat aegrum,
+meditatio mortis diaboli confortat infirmum; meditatio
+suae mortis humiliat superbum: meditatio
+mortis Christi potio est salutaris; meditatio mortis
+diaboli purgatio est inflationis; meditatio suae mortis
+restitutio sive conservatio sanitatis. Meditatio
+mortis Christi venena exstinguit; meditatio mortis
+diaboli apostema solvit; meditatio suae mortis emplastrum
+morbo apponit. Equus pallidus est, qui se
+mortificat in meditationibus istis ut mortem puniat,
+et interim collum suum morti subjiciat, et in morte
+de subjugo venientis exsiliat.</p>
+<p>
+            <pb ed="PL" n="1135D"/>De meditatione mortis ait Dominus ad Job: <hi>Nunquid
+apertae sunt tibi portae mortis, et ostia tenebrosa
+vidisti? <note>(Job. XXXVIII, 17.)</note>
+            </hi> Deo, cui nuda sunt omnia
+et aperta, qui palmo metitur terram, et pugillo
+continet omnia a supremo coeli cardine usque ad
+profundissimum inferni, nihil est clausum. Potestas
+ejus aeterna ingreditur et egreditur, nullo resistente,
+omnis regni sui provincias, quia <hi>Quaecunque vult
+facit in coelo, et in terra, et in omnibus abyssis <note>(Psal. CXXXIV, 6)</note>
+            </hi>.
+Illi procul dubio apertae sunt
+portae mortis, ut, cum vellet, intraret et exiret,
+quem vellet introduceret, et quem vellet revocaret.
+Nulli autem sanctorum nisi per Jesum apertae
+sunt, ut de mundo exiens inevitabiliter omnis homo
+per eas ad futurum saeculum, ad poenam vel gloriam
+<pb ed="PL" n="1136A"/>
+intret. Sunt vero portae mortis, sunt portae inferni,
+sunt portae saeculi, sunt portae claustri, sunt denique
+portae coeli. De portis mortis dicitur in Psalmo: <hi>Qui
+exaltas me de portis mortis, ut annuntiem omnes
+laudationes tuas in portis filiae Sion <note>(Psal. IX, 15)</note>
+            </hi>.
+De portis inferni dicitur in Evangelio: <hi>Tu es Petrus,
+et super hanc petram aedificabo Ecclesiam meam,
+et portae inferi non praevalebunt adversus eam <note>(Matth.
+XVI, 18)</note>
+            </hi>. Et: <hi>Vadam ad portas inferi <note>(Isa. XXXVIII,
+11)</note>
+            </hi>. Portae saeculi sunt introitus ad vitam, et exitus
+de vita. Portae claustri sunt professio regularis cum
+observantia et spe renuntiationis [ <hi>f.</hi> remunerationis].
+Portae coeli sunt sancti angeli et ministratorii
+spiritus, qui mittuntur propter eos qui haereditatem
+capiunt salutis. Poenales sunt portae mortis,
+<pb ed="PL" n="1136B"/>
+abominabiles portae inferni, periculosae portae saeculi,
+religiosae portae claustri, gloriosae portae coeli.
+Portas mortis pertransivit Dominus, portas inferni
+confregit, portas saeculi sine pessulo intravit
+et exivit, portas claustri conversatione sua in
+terris, et morte dolavit; portas coeli in ascensione
+sua aperuit. In cardine vexatorio volvitur porta
+mortis, in cardine punitorio porta inferni, in cardine
+mutatorio porta saeculi, in cardine meritorio
+porta claustri, in cardine remuneratorio porta coeli.
+Angelus sanctus custodit portam coeli, bonus praelatus
+portam claustri, quotidianus defectus portam
+saeculi, diabolus damnatus portam inferni, princeps
+mundi portas mortis. Clavis coeli est gloria, clavis
+claustri est regula, clavis saeculi est vanitas, clavis
+<pb ed="PL" n="1136C"/>
+inferni est poena perpetua, clavis mortis est divina
+sententia. In porta coeli de fine laborum exsultatio,
+in porta claustri peccatorum purgatio, in porta saeculi
+anceps occupatio, in porta inferni desperatio;
+in porta mortis trepidatio. Meridies ad portam
+coeli, aurora ad portam claustri, crepusculum ad
+portam saeculi, vespera sive nox ad portam mortis,
+media nox ad portam inferni. In resurrectione
+mortuorum apertae erunt portae mortis, quia omnes
+resurgemus, sed non portae inferni, quia non omnes
+immutabimur. In exitu aperiuntur portae claustri
+et portae saeculi; post judicium portae coeli Ait
+ergo: <hi>Nunquid apertae tibi sunt portae mortis, et ostia
+tenebrosa vidisti? <note>(Job. XXXVIII, 17.)</note>
+            </hi> quasi diceret:
+<pb ed="PL" n="1136D"/>
+estne tibi jam pura conscientia, et de gratia
+mea tam secura vita, ut intrepidus exspectes mortem?
+et cum venerit tanquam absynthium, deglutias
+illam intrans portas ejus sine labore, et exiens
+absque difficultate? An et ostia tenebrosa vidisti?
+Si habes oleum in lampade tua, ad tenebrosa ostia
+non offendes pedem tuum, quia gressus tuos diriges
+secundum eloquium Dei, in quo lux et tenebrae
+nullae sunt.
+</p>
+        </div>
+
+<div type="textpart" n="25">
+          <head>CAPUT XXV. <hi>De communicatione corporis et sanguinis Domini.</hi> </head>
+<p>In disciplina claustri non est omittendum quod
+praecipue est necessarium, altissime quoque commendandum
+memoriae. Eucharistia siquidem locum
+tenet in corpore Ecclesiae, quem humanum cor in
+<pb ed="PL" n="1137A"/>
+homine; integro et sano corde vivitur, et corrupto
+et vulnerato, homo moritur. Unde Salomon: <hi>Omni
+custodia serva cor tuum, quoniam ex ipso vita procedit <note>(Prov. IV, 23)</note>
+            </hi>.
+Et Dominus de corpore suo in
+Evangelio: <hi>Qui manducat me, et ipse vivet propter
+me <note>(Joan. VI, 58)</note>
+            </hi>. Vita est angeli in quem desiderant
+angeli prospicere; vita est Christiani per quam
+possit proficere. Hanc vitam aliter accipere [ <hi>f.</hi> accipit]
+qui in carne et secundum carnem vivit; aliter
+ille qui seminat in spiritu, ubi de spiritu metat
+vitam aeternam; aliter illi: <hi>Quorum os maledictione
+et amaritudine plenum est <note>(Psal. XIII, 3)</note>
+            </hi>; aliter illi: <hi>Qui esuriunt et sitiunt justitiam 
+ <note>(Matth. V, 6)</note>
+            </hi>; et
+quibus dicitur: <hi>Vos in carne non estis, sed in spiritu,
+si tamen spiritus Dei habitat in vobis (Rom.,
+<pb ed="PL" n="1137B"/>
+VIII, 9)</hi>. Et ille qui dicit: <hi>Vivo autem, jam non ego;
+vivit vero in me Christus <note>(Gal. II, 20)</note>
+            </hi>; quem diligo
+ex toto corde, ex tota anima, ex tota virtute. Cor
+tale Deum solum cogitat, amat et desiderat; anima
+singulis spectaculis Deum annuntiat et semper ad
+Deum spirat et suspirat. Virtus omnia potest in eo
+qui se confortat, et nihil sine eo qui dicit: <hi>Sine me
+nihil potestis facere <note>(Joan. XV, 5)</note>
+            </hi>. Qui sic Deo et a
+Deo occupatur horis matutinalibus fame sancta urgente,
+Dominici corporis et sanguinis communione
+quotidie reficitur. Sed secundum Apostolum dijudicandum
+inter hunc spiritalem cibum et corporalem
+quotidianum; nam summa discretione attendendum,
+quando ad corpus Christi sit accedendum,
+quando cedendum, et quando recedendum. Accedere
+<pb ed="PL" n="1137C"/>
+ad Christum, accedere est ad Dominum, accedere
+ad regem, accedere ad lucem, ad ignem, ad
+panem, ad vitem, imo ad vitam. Quaeris libertatem?
+accede ad Dominum; quaeris securitatem? accede
+ad regem; quaeris claritatem? accede ad lucem;
+quaeris calorem? accede ad ignem; quaeris refectionem?
+accede ad panem; quaeris potum? accede
+ad vitem; quaeris resurrectionem? accede
+ad vitam. Offendisti Dominum? cede; fecisti contra
+regem? cede; caecus aut lippus es? cede a
+luce; portas in lumbis aut in manibus tuis ignem
+alienum? cede ne exurat te ignis de altari. Esne
+plenus murmurio et saturatus de contradictionibus?
+cede et noli accedere ad panem angelorum.
+Esne inebriatus de vinea Sodomorum et Gomorrhae?
+<pb ed="PL" n="1137D"/>
+cede, et noli accedere ad vinum de vinea
+Sorech. Esne mortuus criminalibus, et sepultus
+in inferno? cede. Distat autem plurimum inter
+cedere et recedere; nam cedere, reverentiae est;
+recedere irreverentiae. Cedit qui dicit: <hi>Domine, non
+sum dignus ut intres sub tectum meum <note>(Luc. VII, 6)</note>
+            </hi>;
+recedit qui dicit: <hi>Ecce ejicis me a facie tua <note>(Gen.
+IV, 14)</note>
+            </hi>. Et: <hi>Major est iniquitas mea, quam ut veniam
+merear <note>(ibid., 13, 14)</note>
+            </hi>. Jonas quoque fugiens
+et recedens a facie Domini absorptus est in ventre
+ceti tribus diebus et tribus noctibus. Et Psalmista: <hi>Discedite a me, omnes qui operamini iniquitatem <note>(Psal. VI, 8)</note>
+            </hi>.
+Quis autem finis recedentibus a Deo? <hi>Omnes qui elongant se, a te peribunt 
+ <note>(Psal. LXXII, 27)</note>
+            </hi>.
+<pb ed="PL" n="1138A"/>
+Cedo itaque cum peccavero, non recedo si confessus
+errorem fuero, et emendavero.</p>
+<p>Sed adhuc diligentius advertendum quando, quomodo,
+et quare ad communionem sit accedendum;
+habet enim utilitas hujus refectionis temporis discretionem,
+modi determinationem, causae etiam rationem.
+In tempore considerantur tria: opportunitas,
+consuetudo et solemnitas. In modo, purgatio,
+intentio et devotio In causa institutio, utilitas et
+necessitas. Breviter replicanda sunt et explananda
+quae hic enumerantur. Opportunitas fugit et fugat
+occupationem; liberis enim mentibus hoc exsequendum
+officium et Deo obsequendum. Consuetudo
+removet laicam negligentiam et erga salutem
+suam nimium torporem. Sufficit enim laico semel
+<pb ed="PL" n="1138B"/>
+in anno communicare; sed pia et sollicita Maria sedens
+ad pedes Domini cum nostris claustralibus,
+sic non satiatur oculus ejus visu, nec auris auditu;
+sic panem angelicum, scilicet Dominicum sacramentum
+quotidie sumit, et quotidie nihilominus esurit
+juxta illud: <hi>Qui edunt me, adhuc esurient; et qui
+bibunt me, adhuc sitient <note>(Eccli. XXIV, 29)</note>
+            </hi>. Instans
+quoque solemnitas admonet nos accedere ad communionem.
+Quae enim solemnitas, ubi fames et
+egestas? ubi autem non est cibus qui non perit,
+sed qui permanet in vitam aeternam, egestas est,
+et exitialis inopia. Solemnem itaque habeat, et adhibeat
+cibum solemnitas sanctorum. Dictum est de
+tempore, videamus de modo qui habet purgationem,
+intentionem et devotionem. De quodam sancto dicitur,
+<pb ed="PL" n="1138C"/>
+quia Christus purgavit peccata ipsius <note>(Eccli.
+XLVII)</note>. Et ad Hebraeos de Christo ait Apostolus: <hi>Portans omnia verbo virtutis suae, purgationem peccatorum
+faciens, sedet a dexteram majestatis in excelsis <note>(Hebr. I, 3)</note>
+            </hi>.
+O cor meum, anima mea, os
+meum, labia mea, fauces meae, lingua mea, stomachus
+meus! Quid est in altari? nonne corpus quod
+sumptum est de virgine Maria, corpus conceptum
+de Spiritu sancto, corpus passum in cruce, sepultum
+in monumento novo; corpus quod tertia die resurrexit
+a mortuis, corpus quod ascendit super
+omnes coelos; corpus quod sedet ad dexteram Patris
+in excelsis, in quo judex vivorum et mortuorum
+Jesus judicaturus est vivos et mortuos et saeculum
+<pb ed="PL" n="1138D"/>
+per ignem? Quid ergo vos omnia interiora et exteriora
+mea? Quomodo suscipietis tam castissimum,
+tam sanctissimum, tam mundissimum, quae sordetis
+tam impuris menstrualibus immunditiis, tam
+damnabilibus, assiduis et inenarrabilibus culpis?
+Purgandae itaque prius sunt sordes nostrae aqua
+compunctionis, igne fraternae compassionis, hyssopo
+fidei et humillimae confessionis, cinere saluberrimae
+subjectionis et mortificationis. De hac purgatione
+Apostolus ad Hebraeos: <hi>Habentes,</hi> inquit, <hi>fiduciam
+in introitu sanctorum in sanguine</hi> Agni immaculati <hi>Jesu Christi, quoniam initiavit nobis viam novam, et
+viventem per velamen, id est carnem suam, et sacerdotem
+magnum super domum Dei. Accedamus cum
+vero corde in plenitudine fidei, aspersi corda a conscientia
+<pb ed="PL" n="1139A"/>
+mala, et abluti corpus aqua munda teneamus
+spei nostrae indeclinabilem confessionem 
+ <note>(Hebr. X, 19)</note>
+            </hi>.
+Securus introeat ad altare Dei, certus accedat ad
+communionem Dominici corporis, qui habet cor
+aspersum, id est mundatum a conscientia mala,
+et corpus ablutum tam sanctificatione baptismatis
+quam compunctione devotionis: et qui tenet indeclinabilem
+spei confessionem. Nota indeclinabilem
+confessionem, ut sint pedes ejus, pedes recti, se
+accusando de se, non de Creatore, vel diabolo conquerendo: <hi>Deus enim intentator malorum est 
+ <note>(Jac.
+I, 13)</note>
+            </hi>; et diabolus tentat, sed non sine licentia,
+nec ultra licentiam: <hi>Unusquisque autem tentatur a
+concupiscentia sua abstractus et illectus <note>(ibid., 14)</note>
+            </hi>.</p>
+<p>Jam de intentione dicamus quae triplex est: alia
+<pb ed="PL" n="1139B"/>
+enim bona, alia mala, alia pessima. Bona est, si
+corpus Christi cum fide vera, et pura ab omni crimine
+conscientia sumitur, ut sanguis Christi justum
+justificet amplius: hic accipit ut bonus fiat.
+Mala est enim cum in vase per odium arido, per
+luxuriam immundo, et per malitiam corrupto
+mittitur; non ut qui est malus fiat bonus, sed ut qui
+est malus appareat bonus: hic est hypocrita. Pessima
+est, quando irreverenter quasi canis rabidus
+corde pessimo accedit aliquis ad sacramentum Dominicum,
+non ut fiat bonus, sed ut sub Christo lateat
+Antichristus. Hic est lupus rapax, qui sub pelle
+ovina devorat agnum, turpitudinem suam foliis
+ficus tegens; non ad remissionem, sicut ille cujus
+tecta sunt peccata et remissae sunt iniquitates, sed
+<pb ed="PL" n="1139C"/>
+sicut Adam et Eva in paradiso consuerunt folia
+ficus, non se accusando, sed excusando. Sit itaque
+intentio percipiendae Eucharistiae, ut sit bono ad
+sanctificationem, sit malo ad correptionem, sit pessimo
+ad compunctionem. Mittit enim Deus crystallum
+castissimi corporis sui sicut buccellas, ut infirmus
+sanetur, famelicus satietur, sanus impinguatur
+et confortetur. Exprimitur intentio in oratione, ubi
+dicitur: <hi>Non sit nobis reatus ad poenam, sed intercessio
+salutaris ad veniam; sit ablutio scelerum;
+sit fortitudo fragilium, sit contra mundi pericula
+firmamentum, sit fidelium vivorum et mortuorum
+remissio omnium peccatorum.</hi> Dicamus de devotione.</p>
+<p>Triplex sit devotio: alia compunctiva, alia suspiriosa,
+<pb ed="PL" n="1139D"/>
+alia lacrymosa. Compunctiva est fons scaturiens,
+suspiriosa est fons saliens, lacrymosa fons
+superebulliens. Pungit compunctiva, elicit suspiriosa,
+fundit et pluit lacrymosa. Timor pungit, spes
+elicit, amor pluit. Venam stringit timor, spes aperit,
+amor humorem cum impetu spiritus educit. Sic
+minutus sanguine peccati, ligamento, ferro, et motu
+cordis voluntario; dicat Domino: <hi>Voluntarie sacrificabo
+tibi <note>(Psal. LIII, 8)</note>
+            </hi>, qui ante praesidem ligatus
+astitisti, qui clavis confixus in ligna pependisti,
+qui lancea percussus sanguinem et
+aquam dedisti, oblatus es quasi non coactus,
+quasi qui nolueris, sed devotus et spontaneus,
+quia voluisti. Jam de causa dicendum est, in qua
+tria notavimus: institutionem, utilitatem et necessitatem.
+<pb ed="PL" n="1140A"/>
+Considerandum est ergo in institutione,
+quis, quibus, quando et quomodo hoc sacramentum
+institutum sit. Quis? Christus; quibus? apostolis;
+quando? in coena ultima, quomodo? <hi>Accipiens panem
+benedixit et fregit, et dedit discipulis suis, dicens:
+Accipite et manducate ex hoc omnes: Hoc est corpus
+meum. Simili modo et calicem postquam coenavit dicens:
+Accipite et bibite ex hoc omnes: Hic est calix
+sanguinis mei, qui pro vobis et pro multis effundetur.
+Hoc facite in meam commemorationem <note>(Matth.
+XXVI, 26; Marc. XIV, 23; Luc. XXII, 17; I Cor. 2,
+24)</note>
+            </hi>. In actore agnosco bonitatem, scientiam et potestatem.
+Bonitatem, quia voluit; scientiam, quia
+futuris morbis antidotum sufficiens, et quod de facili
+posset haberi, in recessu suo ad consolandum
+<pb ed="PL" n="1140B"/>
+absentiam praeparavit. Potestatem, quia potuit et
+potest facere quod vix homo potest credere, nullatenus
+vero definire. In apostolis contemplor amicitiam,
+obedientiam et reverentiam: amicitiam tunc
+quidem quasi in herba tenerem; sed post acceptum
+Spiritum tanquam ardorem, solidissimam. Obedientiam
+usque ad divisionem animae et spiritus, usque
+ad mortem, usque ad crucem, usque ad decollationem.
+Reverentiam tanquam magistro, tanquam
+Domino, tanquam patri, imo tanquam Deo. Unde: <hi>Tu es Christus Filius Dei vivi 
+ <note>(Joan. II, 27)</note>
+            </hi>. In
+tempore firmissimum coagulum, fortissimum argumentum,
+excellentissimum donum quod hactenus
+reposuerat, et in corporali separatione dandum ab
+aeterno amicis suis praedestinaverat, recogito. Coagulum
+<pb ed="PL" n="1140C"/>
+est corpus Christi compingens sumptum
+Deum, et sumentem Christianum in unum, juxta
+Apostolum, qui ait: <hi>Panis cui benedicimus, nonne
+communicatio corporis Domini est? Et calix cui benedicimus,
+nonne communicatio sanguinis Domini est? <note>(II Cor. XVIII, 16.)</note>
+            </hi> 
+ Argumentum quoque probabile
+et necessarium est divinae dilectionis, quia nunquam
+se nobis dedisset, si non specialiter dilexisset. Jesu
+autem quid melius in coelo et in terra, quid charius,
+quid pretiosius? Hic enim est datum optimum et
+donum perfectum, desursum descendens a Patre luminum.
+Dederat quidem Pater Jesum Filium suum
+incarnatum generi humano, sed ea conditione quod
+reciperet illum in assumpta humanitate expleto legationis
+<pb ed="PL" n="1140D"/>
+officio: addidit deinde gratiam gratiae, ut
+sub alia specie in eadem veritate, eumdem Filium
+suum Jesum, non solum daret ut socium itineris;
+sed ut viaticum totius peregrinationis, ut qui visibili
+passione semel nos redemerat, semper invisibili
+refectione confortaret. Quomodo autem corpus
+suum Dominus apostolis tradidit, Apostolus ad Corinthios
+docet, et evangelistae plenius ostendunt.
+Accepit enim panem qui creaverat ipsum panem, et
+eadem potentia, qui prius creaverat ad corporalem
+hominum refectionem, gratiarum actione ad Patrem
+et benedictionem cum Patre convertit in substantiam
+corporis sui, ad animarum et corporum redemptionem.
+Similiter et calicem.</p>
+<p>Jam videamus de utilitate. Reprobatio quidem
+<pb ed="PL" n="1141A"/>
+praecedentis mandati fit propter inutilitatem et infirmitatem
+suam. Nihil enim ad perfectum adduxit
+lex, et si prius illud culpa vacasset, non utique secundi
+locus inquireretur. <hi>Christus</hi> autem <hi>semel oblatus
+ad multorum exhaurienda peccata <note>(Hebr. IX, 28)</note>
+            </hi>.
+Et: <hi>Unam pro peccatis offerens hostiam sedet in
+dextera Dei <note>(Hebr. X, 12)</note>
+            </hi>. Quaerenda est virtus
+contra infirmitatem, utilitas contra inutilitatem,
+succedit Evangelium legi tanquam virtus. Audi
+Apostolum: <hi>Non,</hi> inquit, <hi>erubesco Evangelium; virtus
+Dei enim est in salutem omni credenti <note>(Rom. I, 16)</note>
+            </hi>.
+De corpore Christi quid? <hi>Oblationes,</hi> inquit, <hi>et
+hostiam noluisti, corpus autem aptasti mihi <note>(Psal.
+XXXIX, 7)</note>
+            </hi>. An est corpus Christi? Item Apostolus: <hi>Quod infirmum est Dei,</hi> 
+ utique corpus assumptum,
+<pb ed="PL" n="1141B"/> <hi>fortius est hominibus 
+ <note>(I Cor. I, 25)</note>
+            </hi>. Elias ad caput
+suum invenit panem subcinericium, et ambulavit in
+fortitudine cibi illius quadraginta diebus. Et dubitas
+te in fortitudine panis, qui de coelo descendit,
+posse ambulare non usque ad montem Dei Horeb,
+sed usque ad montem in quo beneplacitum Deo habitare
+in eo? Est itaque virtus et sanitas in corpore
+Christi. Itaque virtus Eucharistiae sicut sanitas excludit
+infirmitatem. Unde est illud: <hi>Sanitas sub
+pennis ejus <note>(Malac., IV, 2)</note>
+            </hi>. Sub pennis itaque visibilium
+specierum panis et vini quasi sub pannis
+fidei in praesepio altaris. Unde angelus ad pastores
+ait: <hi>Invenietis infantem</hi> in vestris, qui aeternus est
+in suis, <hi>pannis involutum <note>(Luc., II, 12)</note>
+            </hi>; videlicet
+secundum Adam in tunicis pelliceis. Sed quid latet
+<pb ed="PL" n="1141C"/>
+sub his, sive tunicis sive pellibus, seu pennis,
+seu pannis? Virtus sine dubio; nam virtus Dei
+erat in illo. Sic exclusa infirmitate per virtutem,
+excluditur inutilitas per utilitatem. Stringe sensum
+apostolicum: ad aemulationem carnis aspergebatur
+sanguis vitulae, ad perfectum nihil adducebat, ad
+dexteram Dei neminem collocabat: haec autem omnia
+implet hostia viva, hostia sancta, hostia immaculata,
+quae suo triplici effectu praestat emundationem,
+sanctificationem et societatem non solum
+angelicam, sed et divinam. Communicatio enim
+Dominici corporis, et aspersi sanguinis Jesu Christi,
+agni videlicet immaculati, emundat nos a delicto
+maximo et ab omni peccato. Unde Joannes
+<pb ed="PL" n="1141D"/>
+Baptista: <hi>Ecce Agnus Dei, ecce qui tollit peccata
+mundi <note>(Joan. I, 29)</note>
+            </hi>. Et in Apocalypsi Joannes
+evangelista: <hi>Qui lavit nos in sanguine suo <note>(Apoc.
+I, 5)</note>
+            </hi>. De sanctificatione quoque dicit in Evangelio: <hi>Et pro eis sanctifico me ipsum, ut et ipsi sancti sint <note>(Joan. XVII, 19)</note>
+            </hi>.
+Et Apostolus ad Hebraeos: <hi>Qui sanctificat,
+et qui sanctificantur in ipso omnes <note>(Hebr.
+II, 11)</note>
+            </hi>; et de passione: <hi>Ego vado immolari pro vobis.</hi> 
+Emundat igitur conscientiam nostram ab operibus
+mortuis Eucharistia, nihilominus et sanctificat
+in justificationibus Domini, ut <hi>qui sedet ad
+mensam divitis, diligenter attendat quae apponuntur,
+sciens quia talia oportet praeparare <note>(Prov. XXIII, I,
+juxta LXX)</note>
+            </hi>, ut casto castum exhibeat hospitium,
+pio pium, justo justum, mundo mundum, sancto
+<pb ed="PL" n="1142A"/>
+sanctum. Unde Petrus apostolus: <hi>Christus passus
+est pro vobis, vobis relinquens exemplum ut sequamini
+vestigia ejus,</hi> etc. <note>(I Petr. II, 22)</note>. Sic emundati,
+sic sanctificati, sic socii sumus sanctificationis,
+sic etiam glorificationis sive consolationis
+erimus. Unde Joannes in Epistola sua: <hi>Quod vidimus
+et audivimus, annuntiamus vobis, ut et vos
+societatem habeatis nobiscum; et societas vestra sit
+cum Patre et Filio ejus Jesu Christo <note>(I Joan. I, 2)</note>
+            </hi>. O
+societas non leonina quae socium devorat; non canina
+quae intra fauces stridet et murmurat, et in
+aperto latrat, et in animam justi captat; non corvina
+quae semper mordet et erga cadavera crocitat;
+sed ovina quae de velleribus suis foedum tegit, et frigidum
+calefacit; sed agnina quae se ipsam ut amicos
+<pb ed="PL" n="1142B"/>
+pascat in mortem tradit; sed columbina quae simplici
+oculo omnia conspicit et omnem amaritudinem, et
+iram, et indignationem tollit. O societas quae mala
+nostra suffert vel aufert et sua bona confert; quae
+nihil a nobis petit nisi quod dederit, nihil accipit
+quod nostris usibus servaverit, quae nunquam circumvenit
+in negotio, sed semper subvenit aeterno subsidio;
+quae exponit omnia sua et disponit omnia nostra.</p>
+<p>Ecce de utilitate Eucharistiae, quae sanctificat,
+quae societatem Dei donat, pauca diximus. Ad extremum
+de necessitate videamus. Proinde et ipsa
+triplex est. Nam alia necessitas ex auctoritate decreti,
+alia ex obligatione promissi voti; alia ex
+impossibilitate, vel difficultate rei, rationis et facti.
+Ex auctoritate decreti, ut: <hi>In quacunque die
+<pb ed="PL" n="1142C"/>
+comederis, morte morieris <note>(Gen. II, 17)</note>
+            </hi>. Ex hoc decreto,
+est omnis homo mortalis. Item ex obligatione
+voti; in promissione baptismatis tenetur omnis Christianus:
+in professione religionis monachus et canonicus;
+in consecratione sacri ordinis sacerdos
+et omnis ordinatus. Ea itaque necessitate qua homo
+moritur; quia vetitum gustavit, damnatur qui pactum
+voti sui praevaricatus fuerit. Unde propheta: <hi>Qui pactum solvit, nunquid effugiet 
+ <note>(Ezech. XVII, 15)</note>
+            </hi>?
+Non effugiet, et: <hi>Melius non vovere, quam vovere, et
+vota non reddere <note>(Eccle., V, 4)</note>
+            </hi>. Rursum necessitas
+quaedam est ex difficultate seu impossibilitate Dei;
+ut quod est album necessario non est nigrum, quia
+nullum album est simul et nigrum. Ex impossibilitate
+rationis, ut: Lapis non est homo, quia lapis est insensibilis,
+<pb ed="PL" n="1142D"/>
+homo sensibilis. Ex impossibilitate facti, ut:
+Homo digito suo non tangit coelum. Sed ad propositum
+redeamus. Omni Christiano necesse est Eucharistiam
+sumere ex auctoritate decreti, quod est: <hi>Nisi manducaveritis
+carnem Filii hominis, et biberitis ejus sanguinem,
+non habebitis vitam in vobis <note>(Joan. VI, 54)</note>
+            </hi>. Ex
+obligatione voti tenemur diabolo et pompis ejus renuntiare,
+et sic communicare. Quod si votum frangimus
+et communicamus, quid ait Apostolus? <hi>Qui,</hi> 
+inquit, <hi>indigne sumit, judicium sibi manducat et
+bibit <note>(I Cor. XI, 29)</note>
+            </hi>. Necessario igitur debemus
+communicare, et digne. Res vero sacramento visibili,
+virtute invisibili, res aliud ostendit, aliud reponit.
+Sacramentum visibile exterius objicit, virtutem
+<pb ed="PL" n="1143A"/>
+invisibilem intrinsecus continet, mundis cordibus
+exhibet. Rem si totus accesseris, totam habebis;
+si dimidius, dimidiam, id est sacramentum,
+non rem sacramenti: ut sis palmes in vite, qui non
+fert fructum, sed qui excidetur et in ignem mittetur.
+Dignus itaque ad rem tam dignam digne accede;
+et non deerit qui digno nulli unquam deficit,
+et si cui defuit dignus non fuit. Digne autem accedit,
+qui nulli peccato mortali succumbit, de venialibus
+humiliter quotidie satisfacit. Ratio deinde
+nostra in tanto solis radio aut minus videt, aut
+caeca est. Minus videt propter lippitudinem ignorantiae
+naturalis; aut caeca est propter intolerabilem
+fulgorem divini operis. Si suis et consuetis graditur
+vestigiis, non apprehendet sapientiam hujus
+<pb ed="PL" n="1143B"/>
+mysterii, quae abscondita est ab oculis omnium viventium.
+Si vero innixa fuerit super dilectum
+suum, qui illuminat tenebras ejusdem rationis vero
+lumine interim fidei, postea rei, satiata ab uberibus
+ejus quae sunt super omnia aromata, dicet:
+Teneo illum fide et dilectione, nec dimittam donec
+introducat me in domum matris suae Mariae, et
+in cubiculum genitricis suae gratiae, de qua conceptus
+et natus est Jesus, creator et illustrator totius
+rationis. Veni ergo, ratio, ad altare, non superbo
+oculo et extento collo, sed genu curvato et vultu in
+terram demisso, adorans scabellum Eucharistiae,
+non disputans aut judicans quare aut quomodo id
+fiat. Ait enim Dominus Petro: <hi>Tu nescis modo, scies
+postea <note>(Joan. XIII, 7)</note>
+            </hi>. An tu melior Petro? an tu
+<pb ed="PL" n="1143C"/>
+Deo familiarior? Petrus nescit charissimus discipulus,
+cui Pater revelaverat, quod Christus esset
+Filius Dei vivi, nondum didicit, et tu disputando,
+discutiendo, definiendo vis exossare usque ad cinerem
+ossa regis, quae occultantur usque ad tempus
+et tempora? Orando exspecta donec crescat Sela,
+<pb ed="PL" n="1144A"/>
+qui interpretatur umbra ejus; donec oriatur lucifer
+in cordibus nostris, qui dicat nobis omnia quae
+audivit a Patre suo, et faciat omnes docibiles Dei.</p>
+<p>Restat de facto. Factum hoc admirabile, factum
+delectabile: unde Psalmista: <hi>Delectasti me Domine,
+in factura tua <note>(Psal. XCI, 4)</note>
+            </hi>. Factum hoc apud
+homines impossibile ut Deus moreretur, ut Dominus
+gloriae crucifigeretur, ut panis fieret caro Christi,
+et vinum sanguis; apud Deum autem omnia possibilia
+sunt, nullus in Deo labor grandia et gravia
+atque impossibilia facere; tam facile est ei omnia
+facere, qua promptum velle; omni quidem homini
+aliud est velle, aliud pati, aliud facere; nulla mora,
+nulla differentia inter Dei velle et Dei facere. Sed
+hoc de nostro, non de suo; nisi forte dicas nostrum
+<pb ed="PL" n="1144B"/>
+suum, quia ab eo assumptum, et quod nostrum
+tantum erat proprietate naturae, jam suum factum
+est dignatione et assumptione. In illo ergo nostro suo
+aliquid voluit secundum nos, aliquid secundum se,
+sed subjecit quod secundum nos voluit ei quod secundum
+se voluit, dicens Patri: <hi>Non mea voluntas,
+sed tua fiat <note>(Luc. XXII, 42)</note>
+            </hi>. Fecit quoque aliquid
+secundum nos, fecit et secundum se; conceptus
+est, natus est, fatigatus est, passus est, mortuus
+est, secundum nos. Adoratus est, caecos illuminavit,
+leprosos mundavit, mortuos suscitavit et
+hujusmodi, secundum se. Tamen unus idemque et
+secundum nos et secundum se Deus et homo, et
+homo Deus. Denique passus est non secundum se,
+sed secundum nos tantum, quia in nostro suo, non
+<pb ed="PL" n="1144C"/>
+in suo suo. Quod itaque passus est in cruce, et
+quod facit in calice, si ad nos respicimus, impossibile
+videtur; si ad ipsum, facile et possibile. Factum
+hoc supra quam dici possit nostrae redemptioni necessarium,
+supra quam attingat ullum meritum, pium
+et sanctum. Et haec de necessitate dicta sufficiant.</p>
+</div>
+      </div>
+
+<div type="textpart" n="5">
+        <head>EPILOGUS.</head>
+
+<pb ed="PL" n="1143"/>
+<p>
+          <pb ed="PL" n="1143Csq"/>Grandis labor manum ad haec fortia mittere, et
+cum Josue bellum adversus inimicos continuare;
+sed ad magna praemia non pervenitur, nisi per multos
+labores. De jure quidem aequis passibus ambularent
+<pb ed="PL" n="1143D"/>
+meritum et praemium, sed de gratia supercrescit
+praemium. Nihil mirum includi antro claustri
+brevi tempore, et post infinita coeli spatia possidere
+cum aeternitate; limosam carnem abstinentia
+exsiccare, et spiritale corporis [corpus] absque
+ulla sarcina cum angelis in resurrectione recipere,
+tumultus mundanos propter angelicas modulationes
+commutare, consolationem pro desolatione,
+divitias pro paupertate, gloriam pro subjectione,
+Deum Patrem pro patre, Deum Filium pro filiis,
+Deum Spiritum sanctum, pro omni cognatione
+et carnali affectione percipere. Nullus venditor
+sic vendidit, nullus emptor sic emit, nullus negotiator
+sic commutavit. Tamen <hi>sic oportuit pati Christum, et
+ita intrare in gloriam suam <note>(Luc. XXIV, 26)</note>
+          </hi>. Sic
+<pb ed="PL" n="1144Csq"/>
+commutans, et commutare docuit qui instauravit
+et quae in coelis et quae in terris sunt. Ille, qui
+ex his quae passus est, didicit obedientiam, id est
+obedientiae virtutem et gloriam. Haec spes in sinu
+<pb ed="PL" n="1144D"/>
+claustralium est reposita; nec hiemalibus frigoribus
+tepescit, nec aestivis caloribus arescit; non contemplatur
+quae currunt temporaliter, sed quae permanent
+aeternaliter. Intelligit finem habere laboriosam
+disciplinam, et sequi perpetuam gloriam. Jam praegustata
+arrha, et dulcescit quae sine spe amara esset
+patientia; taedium vertetur in desiderium, vexatio
+in delectationem, dilatio in appetibilem sustentationem,
+sicut Jacob pro amore Rachelis videbantur
+dies pauci. E diverso qui in claustro, qui
+murmurans stridet sicut rota plaustri onusti feno,
+qui dicit: <hi>Durus est hic sermo <note>(Joan. VI, 61)</note>
+          </hi>. Qui
+sicut Jordanis convertitur retrorsum, qui murmurat
+pro carnibus, qui est in seditione Core contra
+Moysen, id est, abbatem, qui in exercitu Cedeonis
+<pb ed="PL" n="1145A"/>
+poplite flexo bibit aquas, et non lambit sicut
+canis, naturae non necessaria, sed desideria quaerens,
+audiat: <hi>Melius esset viam veritatis non agnovisse,
+quam post agnitionem retrorsum converti (Joan.
+<pb ed="PL" n="1146A"/>
+VI, 61)</hi>. Arguendi sunt, corripiendi sunt, flendi sunt
+qui rumpunt rete Petri, et obscurant lunam, et ponunt
+dulce amarum, et amarum dulce. <hi>Multiplicati
+sunt</hi> tamen <hi>super numerum <note>(Psal. XXVIX, 6)</note>
+          </hi>.</p>
+</div>
+
+<div type="textpart" n="6">
+        <head>ADHORTATIO AD CLAUSTRALES.</head>
+
+<pb ed="PL" n="1145"/>
+<p>
+          <pb ed="PL" n="1145Asq"/> <hi>Induite vos armatura Dei, ut possitis resistere in
+die malo, et in omnibus perfecti stare <note>(Ephes. VI,
+11)</note>
+          </hi>. Unde: <hi>Pulchra es et decora, terribilis ut castrorum
+acies ordinata <note>(Cant. VI, 3)</note>
+          </hi>. Estote acies,
+estote terribiles. Omnis acies quae ordinata non est,
+terribilis non est; et si terribilis non fuerit, acies
+Domini esse non poterit. Quae enim a Deo sunt, ordinata
+sunt. Scitis qui de rebus militaribus agunt,
+funditores, sagittarios in suis locis disponunt, signiferos
+in sibi competentibus, robur belli in subsidiis,
+<pb ed="PL" n="1145B"/>
+debiliores in locis tutioribus, quia impetum
+adversantium ferre non valent; et propter hoc ipsa
+acies ita ordinata, terribilis erit hostibus, quia ingrediendi
+ei aditum in se non relinquit. Sic acies
+castrorum Dei per plana et aspera hujus mundi
+ordinata incedere debet, ne aditum hosti incursare
+cupienti ullatenus relinquat; quem si relinquat, captiva
+victori manus praestabit. Haec cura aciem instruendi
+ad praelatos pertinet, qui omnium possibilitates
+cognoscere [ <hi>supp.</hi> debent] benigne paternae
+affectiones instinctu, non superbae dominationis
+obtentu, unumquemque in suo competenti loco disponere.
+Quos validos, et bona conversatione probatos
+viderint, ad exteriora mittere debent, non
+rudes, non cupidos, non vagos, non iracundos; sed
+<pb ed="PL" n="1146Asq"/>
+mansuetos et humiles. Debiles quosque et saecularium
+aestu succensos, in sinu claustri fovere. Si
+quis tentationum jaculo sauciatus fuerit, salutaribus
+monitis curare. Sic ordinata erit terribilis illi
+qui circuit quaerens quem devoret. Sed et unusquisque
+nostrum ordinare se debet, ut ipse sit pulcher
+in interiori, ut sit gloria ejus ab intus, decorus et
+ordinatus in moribus, pius, pudicus, patiens, humilis,
+affabilis, compatiens et charitativus; quos
+enim diabolus charitate compactos et unitos videt,
+<pb ed="PL" n="1146B"/>
+vehementer abhorret, quaque carentes secure
+invadet. Unde Gregorius: Quaelibet bona in nobis
+fuerint, si charitas desit per malum discordiae, locus
+reperitur in acie, ubi hostis valeat intrare. Ipse
+castitatem sine charitate non timet, quia ipse carne
+non praesumitur; abstinentiam non timet, quia
+cibo non utitur; distributionem rerum non timet,
+quia divitiis non eget. Veram autem charitatis unitatem
+si in nobis invenerit, hanc timet, et nimis
+concordiae invidet; quia hanc videt tenere in terra
+quam ipse perdidit in coelo. Bene ergo dicitur: <hi>Terribilis ut castrorum acies ordinata,</hi> 
+ quia numerum
+electorum spiritus nequam pertimescunt, quem concordia
+munitum aspiciunt.
+</p>
+</div>
+</div></body></text></TEI>

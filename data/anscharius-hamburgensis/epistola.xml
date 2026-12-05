@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola</title>
+      <author><persName>Anscharius Hamburgensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Anscharius Hamburgensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">118</biblScope>
+        <biblScope unit="column" from="1031" to="1032D"/>
+        <idno type="mlat-text">9080</idno>
+        <idno type="mlat-source">AnsHam.Episto188</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1545/4057/9080"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola</head>
+
+<pb ed="PL" n="1031"/>
+<p>
+          <pb ed="PL" n="1031C"/>In nomine sanctae et individuae Trinitatis Ansgarius,
+gratia Dei archiepiscopus, omnibus sanctae Dei
+Ecclesiae praesulibus in regno duntaxat Ludovici regis
+commanentibus.</p>
+<p>Nosse vos cupio, quia in hoc libello continetur qualiter
+Ebo Rhemensis archiepiscopus, divino afflatus
+Spiritu, temporibus domini Ludovici imperatoris,
+cum consensu ipsius ac pene totius regni ejus synodi
+congregatae, Romam adiit, ibique a venerabili
+<pb ed="PL" n="1031D"/>
+papa Paschali publicam evangelizandi licentiam in
+partibus Aquilonis accepit: et qualiter postea Ludovicus
+imperator hoc opus sublimavit, seque in omnibus
+largum praebuit et benivolum; et caetera quae
+<pb ed="PL" n="1032C"/>
+huic legationi contigerunt. Quapropter suppliciter
+deprecor ut apud Deum intercedatis, quatenus haec
+legatio crescere et fructificare mereatur in Domino.
+Jam enim Christo propitio et apud Danos et apud
+Sueones Christi fundata est Ecclesia, et sacerdotes
+absque prohibitione proprio funguntur officio. Precor
+etiam ut has litteras in bibliotheca vestra ad perpetuam
+memoriam reponi faciatis; et prout locus dictaverit,
+tam vos quam successores vestri, ubi utilitatem
+<pb ed="PL" n="1032D"/>
+perspexeritis, notum omnibus istud faciatis.
+Omnipotens Deus faciat vos omnes hujus operis pia
+benevolentia participes, et in coelesti gloria Christi
+cohaeredes.
+
+</p>
+      </div>
+</div></body></text></TEI>

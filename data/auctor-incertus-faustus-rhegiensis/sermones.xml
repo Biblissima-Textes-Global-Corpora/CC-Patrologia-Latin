@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Sermones</title>
+      <author><persName>Auctor incertus (Faustus Rhegiensis?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Faustus Rhegiensis?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1847">1847</date>
+        <biblScope unit="volume">58</biblScope>
+        <biblScope unit="column" from="889B" to="890B"/>
+        <idno type="mlat-text">7656</idno>
+        <idno type="mlat-source">AuInFaR.Sermon13</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1104/2667/7656"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>EPISTOLA, SEU SERMO DE RESURRECTIONE DOMINI.</head>
+
+<pb ed="PL" n="889B"/>
+<p> <hi>Exsulta, coelum, et in laetitia esto, terra:</hi> dies iste
+<pb ed="PL" n="889C"/>
+amplius nobis ex sepulcro radiavit quam de sole refulsit,
+etc.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>EPISTOLA, SEU HOMILIA DE CORPORE ET SANGUINE CHRISTI.</head>
+<p>Magnitudo coelestium beneficiorum angustias humanae
+mentis excedit, etc.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>EPISTOLA, SEU HOMILIA SUPER EVANGELIUM MATTHAEI.</head>
+
+<pb ed="PL" n="890B"/>
+<p>Sanctus evangelista docet nos necessitatem inopiae
+tolerantes, subsidii causa amicum debere perquirere,
+etc.</p>
+<p>
+          <note>(Hos sermones, si placet, legesis in operum sancti
+Hieronymi Mantissa, nostrae Patrologiae tomo
+XXX, coll. 215 , 271  et 276 .)</note>
+
+</p>
+      </div>
+</div></body></text></TEI>

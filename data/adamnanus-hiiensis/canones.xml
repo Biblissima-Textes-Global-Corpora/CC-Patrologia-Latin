@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Canones</title>
+      <author><persName>Adamnanus Hiiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Adamnanus Hiiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">88</biblScope>
+        <biblScope unit="column" from="815A" to="816B"/>
+        <idno type="mlat-text">8307</idno>
+        <idno type="mlat-source">AdaHii.Canone</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1366/3296/8307"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>
+            <pb ed="PL" n="815A"/>I.</head>
+<p>Marina animalia ad littora delata, quorum mortes
+nescimus, sumenda sunt sana fide, nisi putrida.</p>
+</div>
+<div type="textpart" n="2">
+            <head>II.</head>
+<p>Pecora de rupe cadentia, si sanguis eorum effusus
+sit, recipienda; sin vero, sed fracta sunt ossa
+eorum et sanguis foras non fluxit, refutanda sunt.</p>
+</div>
+<div type="textpart" n="3">
+            <head>III.</head>
+<p>Ut morticina sunt in aquis exstincta, quorum sanguis
+intrinsecus latet, a bestiis capta animalia et semiviva
+bestialibus hominibus sumenda sunt.</p>
+</div>
+<div type="textpart" n="4">
+            <head>IV.</head>
+<p>Animal semivivum subita morte praeparatum abscissa
+aure vel alia parte, morticinum est.</p>
+</div>
+<div type="textpart" n="5">
+    <pb ed="PL" n="815B"/>
+            <head>V.</head>
+<p>Carnes suillae si morticinum comedent, crassa
+<pb ed="PL" n="816A"/>
+vel pinguis ut morticinum quo pinguescunt sues refundendae
+sunt. Cum vero decreverint, et ad pristinam
+maciem reversae sunt.</p>
+</div>
+<div type="textpart" n="6">
+            <head>VI.</head>
+<p>Si vero una vice vel III morticinum manducaverint,
+post hujus excessum de ventre eorum sana
+fide sumendae sunt.</p>
+</div>
+<div type="textpart" n="7">
+            <head>VII.</head>
+<p>Sues carnem vel sanguinem hominis gustantes
+incliti ( <hi>sic</hi> ) sunt semper. In lege enim animal
+cornupetum, si hominem occiderit, inlicitum est.</p>
+</div>
+<div type="textpart" n="8">
+            <head>VIII.</head>
+<p>Equus ac pecus si percusserit hominem in agro
+civitatis suae, dimidium unciae reddet pro eo homini
+<pb ed="PL" n="816B"/>
+cujus sanguis effusus est. Si percusserit homo animal
+in agro suo, non redditur pro eo.
+</p>
+</div>
+</div></body></text></TEI>

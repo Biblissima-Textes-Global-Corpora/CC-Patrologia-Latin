@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Willelmum</title>
+      <author><persName>Philippus II Franciae</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Philippus II Franciae</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">209</biblScope>
+        <biblScope unit="column" from="869A" to="870A"/>
+        <idno type="mlat-text">11743</idno>
+        <idno type="mlat-source">PhIiFr.EpAdWi2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2417/6694/11743"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad Willelmum</head>
+<p>
+          <pb ed="PL" n="869A"/>PHILIPPUS, Dei gratia Francorum rex, viro venerabili
+et charissimo avunculo suo WILLELMO eadem
+gratia Rem. archiepiscopo, et universis ejusdem
+provinciae tam ecclesiasticis quam laicis personis:
+salutem in perpetuum.</p>
+<p>Cum ad restaurationem terrae sanctae, ecclesiarum
+regni, et principum assensu, rerum mobilium
+et redituum, tam ab ecclesiasticis quam laicis personis
+decimae semel exactae fuerint, ne ad consequentiam
+facti hujus enormitas traheretur, statuimus
+<pb ed="PL" n="870A"/>
+ne hujus exactionis occasione, vel ob similem
+causam aliquid ullo modo ulterius exigatur, etc.</p>
+<p>Actum Parisiis anno Verbi incarnati 1189, regni
+nostri X, astantibus in palatio nostro quorum nomina
+supposita sunt:
+<list>
+<item>Signum comitis Theobaldi dapiferi nostri.</item>
+<item>Signum Guidonis buticularii.</item>
+<item>Signum Matthaei camerarii.</item>
+<item>Signum Radulfi constabularii.</item>
+          </list>
+        </p>
+<p>Data vacante cancellaria.,
+
+</p>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta abbatiae Grandimontis</title>
+      <author><persName>Robertus de Arbrissello</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Robertus de Arbrissello</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">162</biblScope>
+        <biblScope unit="column" from="1077D" to="1078D"/>
+        <idno type="mlat-text">10756</idno>
+        <idno type="mlat-source">RoDeAr.ChAbGr</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2141/5718/10756"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta abbatiae Grandimontis</head>
+<p>
+          <pb ed="PL" n="1077D"/>Robertus de Arbrissello, vir aptus ad animas lucrandas
+et ad verbum Dei praedicandum, coenobium
+quod Fons Ebraudi dicitur in confinio soli Andegaviae,
+Turoniae et Pictaviae, anno Domini 1106 aedificare
+coepit, et sanctimoniales feminas sub arctissima
+regula ibidem congregans Petronillam abbatissam
+praefecit; qua defuncta ei successit in regimine ejusdem
+<pb ed="PL" n="1078D"/>
+monasterii Mathildis soror Gaufridi comitis
+Andegavensis, etc.</p>
+<p>Hi tres socii in religione fuerunt, Vitalis eremita,
+qui fuerat capellanus comitis Morithonii Abrincensis
+dioecesis, ac Robertus de Arbrissello, et Radulphus
+de Fusteia. Hi singuli singula monasteria fundaverunt.
+
+</p>
+      </div>
+</div></body></text></TEI>

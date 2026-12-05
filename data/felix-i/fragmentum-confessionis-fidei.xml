@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum Confessionis fidei</title>
+      <author><persName>Felix I</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Felix I</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1844">1844</date>
+        <biblScope unit="volume">5</biblScope>
+        <biblScope unit="column" from="143C" to="144D"/>
+        <idno type="mlat-text">6798</idno>
+        <idno type="mlat-source">FelI.FrCoFi</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/897/243/6798"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Fragmentum Confessionis fidei</head>
+<p>
+          <pb ed="PL" n="143C"/>Felicis sanctissimi episcopi Romae et martyris ex
+epistola ad Maximum episcopum et clerum Alexandrinum.</p>
+<p>De Verbi autem incarnatione et fide, credimus in
+Dominum nostrum Jesum Christum ex virgine Maria
+<pb ed="PL" n="143D"/>
+natum, quod ipse est sempiternus Dei filius et Verbum,
+non autem homo a Deo assumptus, ut alius sit ab illo.
+Neque enim hominem assumpsit Dei Filius, ut alius ab
+eo exsistat: sed cum perfectus Deus esset, factus
+est simul et homo perfectus, ex virgine incarnatus.</p>
+<p>
+          <pb ed="PL" n="144C"/> <foreign xml:lang="greek">Φήλικος, τοῦ ἁγιωτάτου ἐπισκόπου Ῥώμης καὶ μάρτυρος
+ἐκ τῆς πρὸς Μάξιμον, τὸν ἐπίσκοπον καὶ τὸν κλῆρον
+Ἀλεξανδρείας ἐπιστολῆς.</foreign>
+        </p>
+<p> <foreign xml:lang="greek">Περὶ δὲ τῆς σαρκώσεως τοῦ Λόγου καὶ τῆς πίστεως,
+<pb ed="PL" n="144D"/>
+πιστεύομεν εἰς τὸν Κύριον ἡμῶν Ἰησοῦν Χριστὸν, τὸν ἐκ
+τῆς παρθένου Μαρίας γενηθέντα, ὅτι αὐτός ἐστιν ὁ τοῦ
+Θεοῦ ἀΐδιος, Υἱὸς καὶ Λόγος, καὶ οὐκ ἄνθρωπος ὑπὸ Θεοῦ
+ἀναληφθεὶς, ἵν' ἕτερος ᾖ παρ' ἐκεῖνον. οὑδὲ γὰρ ἄνθρωπον
+ἀνέλαβεν ὁ τοῦ Θεοῦ Υἱὸς, ἵνα ἕτερος παρ' αὐτόν· ἀλλὰ,
+Θεὸς ὢν τέλειος γέγονεν ἅμα καὶ τέλειος ἄνθρωπος, σαρκωθεὶς
+ἐκ παρθένου·</foreign>
+
+</p>
+      </div>
+</div></body></text></TEI>

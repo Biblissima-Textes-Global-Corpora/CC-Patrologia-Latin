@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium Geroldi comitis</title>
+      <author><persName>Walafridus Strabo</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Walafridus Strabo</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">114</biblScope>
+        <biblScope unit="column" from="1129D" to="1130D"/>
+        <idno type="mlat-text">9017</idno>
+        <idno type="mlat-source">WalStr.EpGeCo</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1517/3994/9017"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium Geroldi comitis</head>
+
+<l>
+<pb ed="PL" n="1129D"/>Mole sub hac magni servantur membra Geroldi,</l>
+<l>Hujus jura loci cunctis qui viribus auxit,</l>
+<l>Pannoniis vera Ecclesiae pro pace peremptus,</l>
+<l>
+<pb ed="PL" n="1130D"/>Oppetiit saevo Septembribus ense Kalendis,</l>
+<l>Sideribusque animam dedit. Artus Saxo fidelis</l>
+<l>Abstulit, huc retulit dignoque hic clausit honore.</l> 
+
+</div>
+</div></body></text></TEI>

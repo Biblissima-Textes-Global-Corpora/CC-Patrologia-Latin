@@ -1,0 +1,829 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Leges</title>
+      <author><persName>Stephanus I Hungarorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Stephanus I Hungarorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="1243B" to="1254B"/>
+        <idno type="mlat-text">10457</idno>
+        <idno type="mlat-source">StIHu.Leges3</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2031/5423/10457"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p>Carthuitius n. 13 breviter agit de legibus quas condidit  « S. Stephanus cum episcopis et primatibus
+Hungariae, et in quo, inquit, uniuscujusque culpae contrarium dictavit antidotum. »  Sane leges hae tales
+sunt quales congruebant rudi populo, qui disciplinam Christianam partim amplexus erat, partim aversabatur,
+et verisimile est hisce legibus non exiguum robur additum esse praedicationibus episcoporum
+aliorumque ecclesiasticorum qui populum instruebant. Naturale enim est ut oriatur desiderium cognoscendi
+illud quod quis non audet praetermittere. Quo anno hae leges primum latae sint, et an omnes simul
+sint decretae, non invenio. Omnes tamen simul promulgatae sunt in concilio aliquo episcoporum et procerum
+Hungariae, et de hac promulgatione sic habet editio in Opere tripartito:  « Explicit decretum sancti
+Stephani regis, promulgatum Strigonii ( <hi>al.,</hi> Tulnae) anno 1035. »  Peterfius, leges quasdam ex hisce
+editurus, de earum promulgatione sic loquitur:  « Quae ( <hi>praeceptiones et monita</hi> ) vim tabularum postea
+obtinuerunt, et anno Domini 1016. Tolnae vel Strigonii promulgatae sunt. » </p>
+<p>Inchofer ad annum 1016 de conditis a Stephano legibus ita scribit:  « Stephanus rex pro ordinando regno
+salutares hoc anno procerum suorum utriusque status interventu leges condit. Hae quinquaginta quinque
+capitibus continentur, ita digestae a quibusdam, ut in secundum librum Decretorum, quae Stephano regi
+ascribuntur, conjiciantur. In qua re tamen nec ordo nec temporis ratio servata est: nam quae in primo
+libro habentur, non decreta proprie, sed monita sunt ad Emericum filium instruendum composita seorsim,
+et posterius edita; ipsa vero decreta falso a quibusdam notantur anno trigesimo quinto regni condita,
+quorum non pauca longe antea usu viguisse constat, etsi quaedam, ad politicum regimen spectantia, serius
+deinde sint addita. Praestat in hac re manuscripti codicis fidem sequi, qui leges a Stephano sancitas in hunc
+annum refert: neque enim verisimile est, Stephanum tot annis pie feliciterque regnantem, sub extremum
+vitae tempus curis et aegritudinibus implicatum, voluisse regnum lege formare, antea vero tanto temporis
+spatio sine lege curam traducere. »  Hae rationes admodum verisimiliter persuadent plerasque leges multo
+citius conditas et promulgatas esse, quam aliqui voluerunt, alias autem tractu temporis adjectos. An vero
+universarum promulgatio facta sit anno 1035 an citius, certo definiri nequit.</p>
+<p>Subjicit Inchofer:  « Quod porro ad haec decreta spectat, nonnulla ex iis reges posteri correxerunt,
+aliqua sustulerunt, pleraque confirmarunt. »  Qualia sint Stephani decreta, et cur deinde eorum aliqua
+correcta fuerint aut abrogata, explicatur in praefatione ad Decreta Colomani regis, ad Seraphinum archiepiscopum
+Strigoniensem scripta, apud laudatum Werboczium tom. II, pag. 28, his verbis:  « Nam quis
+ambigat a sancto Patre nostro Stephano, viro quippe apostolico, legem populo nostro datam, in quibusdam
+hausteriorem, in quibusdam vero tolerabiliorem, in his quoque intensius vindicantem, atque in
+aliis remissius indulgentem; nec quemquam tamen absque disciplinae verbere dimitientem, cum praedestinationis
+tempus nullum adhuc verum adduxisset fidei sponsorem: nec hoc quidem praeter divinae
+dispensationis respectum credi nefas est. Nam cum tempore praedicti regis universum regnum ejus
+barbaricis inservierit cultibus, ac rudis coactusque Christianus contra commonitorem sanctae fidei stimulum
+adhuc recalcitraret, adhuc contra poenitentialia ultricis virgae verbera remorderet, operae pretium
+fuit, ut sanctae disciplinae coactio infidelibus quidem ad conversionem fidei, sed conversis fieret ad
+justitiam poenitentiae. At Christianissimus rex noster Colomanus, columbinae gratiae simplicitate, cum omni
+virtutum discretione praeditus, postquam vidit adultam fidem perfectae religionis robur accepisse, legalis
+vinculum catenae cogitavit relaxare prudenter, etc.</p>
+<p>Porro dubitari nequit quin rex prudentissimus in condendis legibus tantum se accommodaverit antiquis
+Hungarorum moribus, quantum fieri poterat sine laesione religionis catholicae et virtutum Christianarum.
+Satis id ipse insinuat in praefatione his verbis:  « Quoniam unaquaeque gens propriis regitur legibus. »  Et
+supra ad filium, cap. 8:  « Grave enim tibi est, hujus climatis tenere regnum, nisi imitator consuetudinis
+ante regnantium exstiteris regum. Quis Graecus regeret Latinos Graecis moribus? aut quis Latinus Graecos
+Latinis regeret moribus? Nullus. »  Prudenti hac cautione opus erat, ut leges facilius et suavius usu reciperentur,
+atque ex ea factum existimo ut pro criminibus quibusdam gravioribus non tam graves a Stephano
+decretae sint poenae, quam posteriores reges pro iis deinde statuerint; nimirum quod Hungari aut nullas
+pro iis poenas olim dedissent, aut solum leviores, quodque crimina ipsa non tam gravia iisdem apparerent
+ante fidem susceptam. Placuit, opinor, Stephano consilium Apostoli, qui se uniuscujusque capacitati
+attemperabat, sic scribens I ad Corinth., cap. 3: <hi>Et ergo, fratres, non potui vobis loqui quasi spiritualibus,
+sed quasi carnalibus. Tanquam parvulis in Christo, lac vobis potum dedi, non escam: nondum enim poteratis.</hi> 
+His e praemonitis, leges ipsas subjungo ex laudato Opere tripartito, notatis lectionibus variantibus
+ex Sambuco, ubi videbitur operae pretium. Titulus hic praefigitur: <hi>Sancti Stephani regis decretorum liber
+secundus.</hi> 
+</p>
+        </div>
+      <div type="textpart" n="2">
+        <head>PRAEFATIO.</head>
+
+<pb ed="PL" n="1243B"/>
+<p> <hi>Ratio legum notarum exponitur.</hi> Regnante
+divina clementia, Opus regalis dignitatis
+alimonia catholicae fidei effectum amplians solidius
+[ <hi>al.,</hi> amplius ac solidius], alterius dignitatis solet
+operibus adesse [ <hi>al.,</hi> esse]: et quoniam unaquaeque
+<pb ed="PL" n="1244B"/>
+gens propriis regitur [ <hi>al.,</hi> agitur] legibus, idcirco
+nos quoque Dei nutu nostram gubernendo monarchiam,
+antiquos et modernos imitantes augustos,
+decretali meditatione nostra statuimus genti nostrae
+[ <hi>al.,</hi> quae], quemadmodum honestam et inoffensam
+<pb ed="PL" n="1245A"/>
+ducerent vitam, ut sicut divinis legibus sunt
+ditati, similiter etiam secularibus sint addicti, ut
+quantum boni in divinis ampliantur, tantum mali
+et rei in istis vilitentur. Quae autem decrevimus, in
+sequentibus subnotavimus.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>CAP. I.</head>
+<p> <hi>De statu ecclesiastico et veneratione domus
+Dei.</hi> Quisquis fastu superbiae elatus, domum Dei
+ducit contemptibilem, et possessiones Deo consecratas,
+atque ad honorem Dei sub regia immunitatis
+defensione constitutas, inhoneste tractarit, vel infringere
+praesumpserit, quasi invasor et violator domus
+Dei excommunicetur. Decet enim ut indignationem
+ipsius domini regis sentiat, cujus benevolentiae
+contemptor et constitutionis praevaricator exstitit.
+Nihilominus tamen rex suae concessionis immunitatem
+<pb ed="PL" n="1245B"/>
+ab hominibus ditioni suae subjectis illaesam
+conservari praecipiat; assensum vero non praebeat
+improvide affirmantibus non debere esse res Dominicas,
+id est Domino dominantium traditas. Itaque
+sub defensione regis sit, et sicuti suae propriae haereditati,
+magisque, advertat. Quia quanto Deus excellentior
+est homine, tanto praestantior est divina
+causa mortalium possessione. Quocirca decipitur
+quisquis plus in propriis quam in Dominicis rebus
+gloriatur: quarum [ <hi>al., additur</hi> divinarum rerum]
+defensor, et custos divinitatis [ <hi>lege</hi> divinitus] constitutus,
+diligenti cura non solum eas servare, sed
+etiam multiplicare debet, magisque illa, quae diximus
+praestantiora, quam sua, defendere oportet, et
+<pb ed="PL" n="1245C"/>
+augmentare. Si quis igitur insanus, importunitate
+improbitateque sua regem a recto proposito pervertere
+tentaverit, nullisque remediis mitigari posse
+visus fuerit, licet obsequiis aliquibus et transitoriis
+sit necessarius, abjiciendus ab eo projiciendusque
+est, juxta illud Evangelium: Si pes, manus,
+aut oculus tuus scandalizat te, erue eum, et projice
+abs te <note>(Matth. XVIII, 8)</note>.</p>
+</div>
+
+<div type="textpart" n="4">
+        <head>CAP. II.</head>
+<p> <hi>De potestate episcoporum super res ecclesiasticas.</hi> Ut episcopi habeant potestatem res ecclesiasticas
+providere, regere et gubernare, atque dispensare
+secundum canonum auctoritatem, volumus,
+ut laici eorum ministerio obediant, ad
+regendas ecclesias, viduas et orphanos defensandum,
+et ut obedientes sint eis ad eorum Christianitatem
+<pb ed="PL" n="1245D"/>
+servandam, consentientesque sint comites et
+judices praesulibus suis ad justitias faciendas, juxta
+praecepta legis divinae, et nullatenus per aliquorum
+mendacia, vel falsum testimonium, neque per perjurium,
+aut per praemium lex justa in aliquo depravetur.</p>
+</div>
+
+<div type="textpart" n="5">
+        <head>CAP. III.</head>
+
+<pb ed="PL" n="1246A"/>
+<p> <hi>Quales debeant esse accusatores et testes,</hi> etc. Testes autem, et accusatores sine aliqua sint
+infamia, uxores et filios habentes, et omnino Christum
+praedicantes. Testimonium laici adversus clericum
+nemo recipiat; nemo etiam quemlibet clericum
+in publico, nisi in ecclesia examinare [ <hi>al.,</hi> excommunicare]
+praesumat.</p>
+</div>
+
+<div type="textpart" n="6">
+        <head>CAP. IV.</head>
+<p> <hi>De assiduo et gravi labore sacerdotum.</hi> Scitote, fratres cuncti, quod supra omnes laborant
+sacerdotes, unusquisque enim vestrum suum fert
+laborem proprium; illi [ <hi>al.,</hi> ille, <hi>uti et infra</hi> ] vero
+et suum, et singulorum. Ideo sicut illi pro omnibus
+vobis, ita et vos omnes pro eis summopere laborare
+debetis, in tantum, ut si necessitas fuerit, animas
+vestras pro eis ponatis.</p>
+</div>
+
+<div type="textpart" n="7">
+        <head>CAP. V.</head>
+<p> <hi>De concessione regali propriarum
+rerum.</hi> Decrevimus regali nostra potentia ut unusquisque
+habeat facultatem sua dividendi, tribuendi
+uxori, filiis, filiabusque atque parentibus, sive
+Ecclesiae, nec post ejus obitum quis hoc destruere
+audeat.</p>
+</div>
+
+<div type="textpart" n="8">
+        <head>CAP. VI.</head>
+<p> <hi>Regalia et fisci res sint intactae.</hi> Volumus
+quidem, ut sicut caeteris facultatem dedimus dominandi
+suarum rerum, ita etiam res, milites, servi,
+et quidquid ad nostram regalem dignitatem pertinet,
+permanere debeat immobile, et a nemine quid
+inde rapiatur, aut subtrahatur, nec quisquam in his
+praedictis sibi favorem acquirere audeat.</p>
+</div>
+
+<div type="textpart" n="9">
+        <head>CAP. VII.</head>
+<p> <hi>De observatione Dominicae dici,</hi> etc. Si
+<pb ed="PL" n="1246C"/>
+quis igitur presbyter, vel comes, sive aliqua alia
+persona fidelis, die Dominica invenerit quemlibet
+laborantem, abigatur. Si vero cum bobus, tollatur
+sibi bos, et civibus ad manducandum detur. Si
+autem cum equis, tollatur equus, quem dominus
+bove redimat, si velit; et idem bos manducetur, ut
+dictum est. Si qui aliis instrumentis, tollantur instrumenta,
+et vestimenta: quae si velit, cum cute
+redimat.</p>
+</div>
+
+<div type="textpart" n="10">
+        <head>CAP. VIII.</head>
+<p> <hi>Ut eodem die Dominico,</hi> etc. A sacerdotibus
+vero et comitibus commendetur omnibus villicis,
+ita ut ipsorum jussu, omnes concurrant die
+Dominica ad ecclesiam, majores et minores, viri et
+mulieres, exceptis illis qui ignes custodiunt [ <hi>al.,</hi> 
+custodiant]. Si quis vero obstinatus remanebit, vapulet
+<pb ed="PL" n="1246D"/>
+et depiletur.</p>
+</div>
+
+<div type="textpart" n="11">
+        <head>CAP. IX.</head>
+<p> <hi>Diebus quatuor temporum carnes non
+comedantur.</hi> Si quis Quatuor Temporum jejunia,
+cunctis cognita, carnem manducans, violaverit, per
+spatium unius hebdomadae inclusus jejunet.</p>
+</div>
+
+<div type="textpart" n="12">
+        <head>CAP. X.</head>
+
+<pb ed="PL" n="1247A"/>
+<p> <hi>Sexta feria carnes non edantur.</hi> Si quis
+in sexta feria, ab omni Christianitate observata,
+carnem manducaverit, per unam hebdomadam inclusus
+jejunet [ <hi>alias</hi> lucae ( <hi>aut</hi> tenebris) inclusus jejunet.]</p>
+</div>
+
+<div type="textpart" n="13">
+        <head>CAP. XI.</head>
+<p> <hi>De his, qui sine confessione moriuntur.</hi> Si quis tam obstinatus est (quod absit ab omni Christiano)
+ut nolit confiteri sua facinora, secundum
+suasum presbyteri, hic sine omni divino officio et
+eleemosynis jaceat, quemadmodum infideles. Si autem
+parentes et proximi neglexerint vocare presbyteros,
+et ita subjaceat absque confessione morti, ditetur
+orationibus, et consoletur eleemosynis; sed
+parentes luant negligentiam jejuniis, secundum arbitrium
+presbyterorum. Qui vero subitanea periclitantur
+<pb ed="PL" n="1247B"/>
+morte, cum omni ecclesiastico sepeliantur
+honore. Nam occulta et divina judicia nobis sunt
+incognita.</p>
+</div>
+
+<div type="textpart" n="14">
+        <head>CAP. XII.</head>
+<p> <hi>De observanda Christianitate.</hi> Si quis
+observatione Christianitatis neglecta, et negligentiae
+stoliditate elatus, quid in eam commiserit, juxta
+qualitatem offensionis ab episcopo per disciplinas
+[ <hi>al.,</hi> disciplinam] canonum judicetur. Si vero rebellitate
+instinctus, renuerit sibi impositam poenam
+[ <hi>al.,</hi> impositum aeque] sufferre, iterum [ <hi>al.,</hi> item]
+eodem judicio restringatur, etiam usque septies.
+Tandem, si per omnia resistens et abnuens invenietur,
+regali judicio, scilicet defensori Christianitatis,
+tradatur.</p>
+</div>
+
+<div type="textpart" n="15">
+        <head>CAP. XIII.</head>
+<p> <hi>De homicidis, et primo casuali.</hi> Si quis
+<pb ed="PL" n="1247C"/>
+autem casu occiderit aliquem, duodecim pensas auri
+persolvat, et sicut canones mandant, jejunet. Si
+vero liber alicujus occiderit servum, reddat alium
+servum, vel pretio componat: et secundum canones
+jejunet.</p>
+</div>
+
+<div type="textpart" n="16">
+        <head>CAP. XIV.</head>
+<p> <hi>De his qui suas occidunt uxores.</hi> Si quis
+comitum obduratus corde, negligens animam <note>(quod
+procul sit a cordibus fidelitatem observantium [ <hi>al.,</hi> 
+observantibus])</note> uxoris homicidio polluetur, secundum
+decretum regalis senatus, cum quinquaginta
+juvencis, parentibus mulieris reconcilietur, et secundum
+mandata canonum jejunet. Si autem miles
+alicujus virtutis [ <hi>al.,</hi> vir ubertatis] in eadem culpam
+inciderit, juxta eumdem senatum, solvat parentibus
+decem juvencos, jejunetque, ut dictum est. Si vero
+<pb ed="PL" n="1247D"/>
+vulgaris in eodem crimine invenietur, cum quinque
+juvencis cognatis concilietur, et subdatur praedictis
+jejuniis.</p>
+</div>
+
+<div type="textpart" n="17">
+        <head>CAP. XV.</head>
+<p> <hi>De perjuriis.</hi> Si quis valentium [ <hi>al.,
+melius</hi> fallentium], fide commaculatus, corde pollutus,
+juramento confractus, perjurio addictus invenietur,
+perdita manu [ <hi>al.,</hi> perditas manus] perjurium
+luat, aut quinquaginta juvencis manum redimat.
+Si vero vulgaris perjurus exstiterit, manu amputatus
+<pb ed="PL" n="1248A"/>
+punietur, aut duodecim juvencis redimetur, et jejunet,
+ut canones mandant.</p>
+</div>
+
+<div type="textpart" n="18">
+        <head>CAP. XVI.</head>
+<p> <hi>De homicidiis voluntariis.</hi> Si quis accensus
+ira, ac superbia elatus, spontaneum commiserit
+homicidium, sciat se secundum senatus nostri
+decretum, centum et decem daturum auri pensas.
+Ex quibus quinquaginta ad fiscum regis deferantur,
+aliae vero quinquaginta parentibus dentur, decem
+autem arbitris et mediatoribus condonentur. Ipse
+quidem homicida secundum institutionem canonum
+jejunet.</p>
+</div>
+
+<div type="textpart" n="19">
+        <head>CAP. XVII.</head>
+<p> <hi>De libertate servorum.</hi> Si quis misericordia
+ductus, proprios servos et ancillas libertate
+donaverit cum testimonio: decrevimus, ut post
+obitum ejus, nemo invidia tactus in servitutem eos
+<pb ed="PL" n="1248B"/>
+audeat inducere. Si autem libertatem promiserit,
+et morte impediente testatus non fuerit, habeat
+mulier ipsius vidua et filii potestatem eamdem libertatem
+testari, et agape facere pro animae redemptione
+sui mariti, qualitercunque velit.</p>
+</div>
+
+<div type="textpart" n="20">
+        <head>CAP. XVIII.</head>
+<p> <hi>De conventu ad ecclesiam, et de his,
+qui murmurant hora missae</hi> etc. Si qui ad ecclesiam
+venientes ad audiendum divinum officium, ibidem
+hora solemnitatis missarum inter se murmurant,
+et caeteros inquietant, exponentes fabulas otiosas,
+et non intendentes ad divinas lectiones cum ecclesiastico
+nutrimento: si majores sunt, increpati
+cum dedecore expellantur de ecclesia: si vero minores
+et vulgares, in atrio ecclesiae, pro tanta temeritate,
+coram omnibus ligentur, et corripiantur
+<pb ed="PL" n="1248C"/>
+flagellis.</p>
+</div>
+
+<div type="textpart" n="21">
+        <head>CAP. XIX.</head>
+<p> <hi>De non recipiendis servis . . . in testimonium
+contra dominos,</hi> etc. Ut gens monarchiae hujus
+ab omni incursu et accusatione servorum et ancillarum
+remota et quieta maneat, secundum regalis
+[ <hi>al.,</hi> regale] decretum concilii penitus interdictum
+est ut nullius causa culpae, aliquam servilem personam,
+contra dominos vel dominas in accusationem
+et testimonium recipiant.</p>
+</div>
+
+<div type="textpart" n="22">
+        <head>CAP. XX.</head>
+<p> <hi>Liberum nemo in servitutem redigat.</hi> Quoniam igitur Deo dignum est et hominibus optimum
+unumquemque in suae industriae libertate vitae
+cursum ducere, secundum regale decretum statutum
+est, ut nemo comitum vel militum posthac aliquam
+liberam personam servituti subdere audeat.
+<pb ed="PL" n="1248D"/>
+Quod si elationis [ <hi>al.,</hi> elevationis] audacia suae stimulatus
+praesumpserit, sciat se totidem ex proprio
+compositurum: quae compositio inter regem et comitem
+[ <hi>al.,</hi> comites] dividatur, et caetera. Sed si
+quis hactenus in servitute retentus, pro libertate
+sua tuenda [ <hi>al.,</hi> emenda] judicium regale faciens,
+securus exstiterit, tantummodo libertate fruatur,
+et ille, a quo in servitute tenebatur, nil reddat.</p>
+</div>
+
+<div type="textpart" n="23">
+        <head>CAP. XXI.</head>
+
+<pb ed="PL" n="1249A"/>
+<p> <hi>De his, qui alterius milites aut servitores
+avocant.</hi> Volumus ut unusquisque senior (seu
+dominus) suum habeat militem (id est servientem)
+nec aliquis alter illi suadeat antiquum deserere seniorem,
+et ad se venire. Inde enim litigium habet
+initium.</p>
+</div>
+
+<div type="textpart" n="24">
+        <head>CAP. XXII.</head>
+<p> <hi>De recipiendis hospitibus.</hi> Si quis hospitem
+cum benevolentia accipit, et nutrimentum
+sibi honeste impendit, quandiu secundum propositum
+nutritur, non deserat suum nutritorem;
+et nec ad aliquem alium suam deferat hospitalitatem.</p>
+</div>
+
+<div type="textpart" n="25">
+        <head>CAP. XXIII.</head>
+<p> <hi>De his qui flagellantur sua quaerentes.</hi> Si cujus miles vel servus ad alium fugerit, et is,
+cujus miles vel servus fuga est elapsus, suum miserit
+<pb ed="PL" n="1249B"/>
+legatum ad reducendum eum [ <hi>al.,</hi> eos], et
+is legatus ibidem a quocunque percussus ac flagellatus
+exstiterit, decrevimus nostrorum primatum
+conventu, ut ille percussor decem solvat juvencos.</p>
+</div>
+
+<div type="textpart" n="26">
+        <head>CAP. XXIV.</head>
+<p> <hi>De viduis et orphanis.</hi> Volumus quidem,
+ut viduae et orphani sint nostrae [ <hi>al.,</hi> nunc]
+legis participes, tali tenore, ut si quae vidua cum
+filiis et filiabus remanserit, atque nutrire eos, et
+manere cum illis, quandiu vixerit, promiserit;
+habeat potestatem a nobis sibi concessam id faciendi,
+et a nemine iterum cogatur in conjugium. Si
+enim, mutato voto, iterum nubere voluerit, et orphanos
+deserere, de rebus orphanorum nihil omnino
+sibi vendicet, nisi tantum sibi congrua vestimenta
+<pb ed="PL" n="1249C"/>
+accipiat. Si autem vidua sine prole remanserit,
+et se innuptam in sua viduitate permanere
+promiserit, volumus ut potestatem habeat omnium
+bonorum suorum, et quidquid inde facere velit,
+faciat. Et post obitum ejus, eadem bona ad sui
+redeant parentes mariti, si parentes [ <hi>al.,</hi> praesentes]
+habet: sin autem non, rex sit haeres.</p>
+</div>
+
+<div type="textpart" n="27">
+        <head>CAP. XXV.</head>
+<p> <hi>De raptu puellarum.</hi> Si quis militum
+impudicifia foedatus, puellam aliquam, sine concessione
+parentum sibi in uxorem rapuerit, decernimus
+puellam parentibus reddi, etiamsi ab illo aliqua
+vis sibi illata sit, et raptor decem solvat juvencos
+pro raptu, licet postea reconcilietur parentibus
+puellae. Si vero pauper quis, aut vulgaris hoc aggrediatur
+agere, componatur raptum [ <hi>Legendum opinor,</hi> 
+<pb ed="PL" n="1249D"/>
+componat raptum] quinque bobus.</p>
+</div>
+
+<div type="textpart" n="28">
+        <head>CAP. XXVI.</head>
+<p> <hi>De liberis fornicantibus cum ancillis
+alterius domini.</hi> Ut liberi suam custodiant libertatem
+incontaminatam, volumus illis ponere cautionem,
+ne cum alienis fornicentur ancillis. Si quis
+autem improvidus hanc cautionem transgrediens,
+fornicaretur [ <hi>al.,</hi> fornicatur] cum ancilla alterius,
+sciat se reum esse criminis, et pro eodem crimine
+<pb ed="PL" n="1250A"/>
+imprimis decalvari et depilari [ <hi>al.,</hi> pro eodem crimine
+decoriari]. Si vero secundo cum eadem fornicatus
+fuerit, iterum decalvetur [ <hi>al.,</hi> decorietur] et
+depiletur. Si autem tertio, sit servus pariter cum
+ancilla, aut redimat se. Si autem ancilla conceperit
+de eo, et parere non poterit, sed in partu morietur,
+componat eamdem cum alia ancilla. Servus quoque
+alicujus, si cum ancilla alterius fornicatur, decalvetur
+[ <hi>al.,</hi> decorietur] et depiletur: et si ancilla
+de eo conceperit, et in partu moriatur, servus
+venundetur, ac dimidia pars pretii seniori ancillae
+detur: altera pars vero seniori servi semper
+remaneat.</p>
+</div>
+
+<div type="textpart" n="29">
+        <head>CAP. XXVII.</head>
+<p> <hi>De his qui petunt alienas ancillas in
+uxores.</hi> Ut nemo eorum, qui libero nomine censentur,
+<pb ed="PL" n="1250B"/>
+facere cuiquam injuriam audeat, terrorem
+et cautionem imposuimus. Quia in hoc regali concilio
+decretum est, ut si quis liber connubium
+ancillae alterius, sciente domino ancillae, elegerit,
+perdita suae libertatis industria, perpetuus efficiatur
+servus.</p>
+</div>
+
+<div type="textpart" n="30">
+        <head>CAP. XXVIII.</head>
+<p> <hi>Qui extra regnum a suis aufugiunt
+uxoribus.</hi> Ut genus utriusque sexus, certa lege, et
+absque injuriis maneat et vigeat, in hoc regali decreto
+statutum est, ut si quis protervitate praeditus,
+propter abominationem uxoris patriam effugerit,
+uxor cuncta, quae in potestate mariti habebantur,
+possideat, dum velit exspectare virum; et [ <hi>al.,</hi> ut]
+nemo in aliud conjugium eam cogere praesumat. Sed
+[ <hi>al.,</hi> et] si sponte nubere velit, liceat sibi, sumptis
+<pb ed="PL" n="1250C"/>
+congruis vestimentis, et dimissis caeteris bonis,
+ad connubium ire. Et si vir, hoc audito, redierit,
+ne liceat sibi aliam ducere, propter suam culpam
+[ <hi>al.,</hi> praeter suam], nisi cum licentia episcopi.</p>
+</div>
+
+<div type="textpart" n="31">
+        <head>CAP. XXIX.</head>
+<p> <hi>De furto mulierum maritatarum.</hi> Cum
+igitur cunctis horrendum, et omnibus abominabile
+sit, virilem sexum repertum fecisse furtum, et magis
+magisque sexum femineum: secundum regalem
+senatum decretum est, ut si aliqua mulier maritata
+furtum commiserit, a marito redimatur: et si secundo
+in eamdem culpam inciderit, similiter redimatur:
+si vero tertio, venundetur.</p>
+</div>
+
+<div type="textpart" n="32">
+        <head>CAP. XXX.</head>
+<p> <hi>De incendiis mansionum.</hi> Si quis per
+inimicitias alterius aedificia cremaverit igne, decrevimus,
+ut aedificia restituat, et quicquid supellectilis
+<pb ed="PL" n="1250D"/>
+arsum fuerit, persolvat, et insuper sedecim juvencis,
+qui valent sexaginta solidos.</p>
+</div>
+
+<div type="textpart" n="33">
+        <head>CAP. XXXI.</head>
+<p> <hi>De strigibus.</hi> Si qua striga
+inventa fuerit, secundum judicialem legem ducatur
+[ <hi>al.,</hi> ducant] ad ecclesiam, et commendetur sacerdoti
+ad jejunandum, fidemque discendum: post jejunium
+vero domum redeat. Si secundum in eodem
+crimine invenietur, simili jejunio subjaceat: post
+<pb ed="PL" n="1251A"/>
+jejunium vero in modum crucis in pectore et in
+fronte, atque inter scapulas, incensa clavi ecclesiastica,
+domum redeat. Si vero tertio, judicibus
+tradatur.</p>
+</div>
+
+<div type="textpart" n="34">
+        <head>CAP. XXXII.</head>
+<p> <hi>De maleficis et sortilegis.</hi> Ut creatura
+Dei ab omnium laesione malignorum remota, et a
+nullo detrimentum sui passura maneat, nisi a Deo,
+a quo [ <hi>al., additur</hi> et] augmentatur: secundum decretum
+senatus statuimus ad magni cautionem terroris,
+veneficis et maleficis [ <hi>al.,</hi> veneficiis et maleficiis],
+ut nulla persona, maleficio aut veneficio
+quemquam hominum subvertere a statu mentis, aut
+interficere audeat. Ast si quis, vel quae, posthac haec
+praesumpserit, tradatur in manus maleficio laesi,
+aut in manus parentum ejus, secundum eorum velle,
+<pb ed="PL" n="1251B"/>
+ad judicandum. Si vero sortilegio utentes invenirentur
+[ <hi>al., abest</hi> invenirentur], ut faciunt in
+cinere, et his similibus, ab episcopis flagellis emendentur.</p>
+</div>
+
+<div type="textpart" n="35">
+        <head>CAP. XXXIII.</head>
+<p> <hi>De invasione domorum, de pugna
+ibidem secuta.</hi> Volumus ut firma pax, et unanimitas
+sit inter majores et minores, secundum apostolum:
+Omnes unanimes estote <note>(I Petr. III, 8)</note>, nec alium
+aliquis invadere audeat. Nam si quis comitum, post
+diffinitionem hujus communis concilii tam contumax
+exstiterit, ut alium domi quaerat ad perdendum eum,
+atque suas dissipare res; et si dominus domi est, et
+si secum pugnaverit, vel interfecerit, luat secundum
+legem de evaginatione gladii confectam. Si autem
+idem comes ibidem occubuerit, sine compositione
+<pb ed="PL" n="1251C"/>
+jaceat. Si vero miles quis curiam, vel turrim, vel
+domum alterius invaserit militis, decem juvencis
+componat invasionem. Si vero ille non supervenerit,
+sed suos milites miserit, centum juvencis componat
+invasionem. Si vulgaris quidem alterius sui
+similis mansiunculas invaserit, quinque juvencis
+solvat invasionem.</p>
+</div>
+
+<div type="textpart" n="36">
+        <head>CAP. XXXIV.</head>
+<p> <hi>De aedificatione et dote ecclesiae a
+villis compositae.</hi> Decem villae ecclesiam aedificent,
+quam duabus mansionibus, totidemque mancipiis
+dotent, equo et jumento, sex bobus, et duabus
+vaccis, triginta quatuor minutis bestiis. Vestimenta
+vero et corporalia et coopertoria rex provideat,
+presbyterum et libros episcopi.</p>
+</div>
+
+<div type="textpart" n="37">
+        <head>CAP. XXXV.</head>
+<p> <hi>De donationibus regum, et propriae
+<pb ed="PL" n="1251D"/>
+rei possessione.</hi> Consensimus igitur petitioni totius
+senatus, ut unusquisque dominetur propriorum,
+similiter et donorum regis, dum vivit: excepto quod
+ad episcopatum pertinet et comitatum, ac post ejus
+vitam filii simili dominio succedant, nec pro nullius
+causa reatus detrimentum bonorum suorum patiatur
+<pb ed="PL" n="1252A"/>
+quis, nisi consiliatus mortem regis, aut traditionem
+regni fecerit, vel in aliam fugerit provinciam.
+Tunc vero bona illius in regiam veniant potestatem,
+ipse vero subjaceat sententiae, filiis innocentibus
+remanentibus.</p>
+</div>
+
+<div type="textpart" n="38">
+        <head>CAP. XXXVI.</head>
+<p> <hi>De servo interfecto ab altero servo.</hi> Si alicujus servus servum alterius occidit, senior
+homicidae medietatem servi componat seniori interfecti,
+si potest: sin autem non, peracta una
+quadragesima, venundetur servus, et pretium
+dividatur.</p>
+</div>
+
+<div type="textpart" n="39">
+        <head>CAP. XXXVII.</head>
+<p> <hi>De redemptione homicidae servi.</hi> Servum liberi homicidam, se seniori placuerit, cum
+centum et decem juvencis redimat, aut tradat.</p>
+</div>
+
+<div type="textpart" n="40">
+        <head>CAP. XXXVIII.</head>
+<p> <hi>De vindicta nitentium acquirere libertatem
+<pb ed="PL" n="1252B"/>
+alienis servis.</hi> Si quis alienis servis libertatem
+acquirere niteretur, quot servi erunt, totidem
+mancipia solvat. Ex quibus duae partes regi, tertia
+seniori servorum detur. Rex autem ex sua parte
+tertiam tribuat comiti.</p>
+</div>
+
+<div type="textpart" n="41">
+        <head>CAP. XXXIX.</head>
+<p> <hi>De furto servi semel commisso.</hi> Si
+quis servorum semel furtum commiserit, reddat
+furtum, et redimat nasum quinque juvencis, si potest:
+si autem non, abscindatur.</p>
+</div>
+
+<div type="textpart" n="42">
+        <head>CAP. XL.</head>
+<p> <hi>De poena furtum 2 et 3 committentis.</hi> Si furtum abscissus naso commiserit, redimat aures
+quinque juvencis, si potest, si autem non, abscindantur.
+Si tertio commiserit furtum, careat
+vita.</p>
+</div>
+
+<div type="textpart" n="43">
+        <head>CAP. XLI.</head>
+<p> <hi>De furto liberorum,</hi> etc. Si quis liberorum
+<pb ed="PL" n="1252C"/>
+furtum commiserit, hac decrevimus legem
+componere [ <hi>al.,</hi> comparere], ut semel redimat se,
+si potest: sin autem non, venundetur. Si idem venundatus
+furtum commiserit, legibus servorum subjaceat.
+Si secundo, simili legi subjaceat. Si vero
+tertio, dispendio vitae dijudicetur.</p>
+</div>
+
+<div type="textpart" n="44">
+        <head>CAP. XLII.</head>
+<p> <hi>Comites, quod regis est, apud se
+non detineat.</hi> Si quis comitum partem regis defraudaverit,
+reddat fraudem, et duplo, componat
+.</p>
+</div>
+
+<div type="textpart" n="45">
+        <head>CAP. XLIII.</head>
+<p> <hi>De contemptu. . . justi judicii comitis.</hi> Si quis militum judicium a suo comite recte judicatum
+spernens, ad regem appellaverit, cupiens
+comitem suum reddere injustum, sit debitor decem
+pensarum auri suo comiti.</p>
+</div>
+
+<div type="textpart" n="46">
+        <head>CAP. XLIV.</head>
+
+<pb ed="PL" n="1252D"/>
+<p> <hi>De restituenda re militibus,</hi> etc. Si
+quis comitum, inventa aliqua occasione, quid injuste
+militi abstulerit, reddat, et insuper ex proprio
+tantumdem solvat.</p>
+</div>
+
+<div type="textpart" n="47">
+        <head>CAP. XLV.</head>
+<p> <hi>Promissum cadit in debitum.</hi> Si quis
+autem militum, suum spontaneum donum dicens
+<pb ed="PL" n="1253A"/>
+sibi vi ablatum, mendax exstiterit, et hoc careat, et
+insuper tantumdem solvat.</p>
+</div>
+
+<div type="textpart" n="48">
+        <head>CAP. XLVI.</head>
+<p> <hi>De his qui hominem gladio occiderint.</hi> Si quis hominem gladio occiderit, eodem juguletur
+gladio.</p>
+</div>
+
+<div type="textpart" n="49">
+        <head>CAP. XLVII.</head>
+<p> <hi>De debilitatione membrorum gladio
+facta.</hi> Si quis autem gladio evaginato alium
+quemlibet debilitaverit, vel in oculo, vel in pede,
+vel in manu, consimile sui corporis damnum patiatur.</p>
+</div>
+
+<div type="textpart" n="50">
+        <head>CAP. XLVIII.</head>
+<p> <hi>De eo qui gladio percussus vulnus
+accepit.</hi> Si quis vero gladio vulneravit aliquem, et
+vulneratus de eodem vulnere sanus et incolumis
+evaserit, homicidii compositionem vulneris illator
+componat.</p>
+</div>
+
+<div type="textpart" n="51">
+        <head>CAP. XLIX.</head>
+<p>
+          <pb ed="PL" n="1253B"/> <hi>De gladii evaginatione sine vulnere.</hi> Si quis furore repletus evaginaverit gladium, et tamen
+non laeserit, pro sola evaginatione medium
+homicidii compositum solvat.</p>
+</div>
+
+<div type="textpart" n="52">
+        <head>CAP. L.</head>
+<p> <hi>De testimonio servorum. . curiae praepositorum.</hi> Si quis servorum curiae regali vel comitis
+praeficitur, ejus testimonium inter comites recipiatur,
+si servus seniorem, vel serviens suum comitem
+interfecerit.</p>
+</div>
+
+<div type="textpart" n="53">
+        <head>CAP. LI.</head>
+<p> <hi>De conspiratione contra regem et reginam.</hi> Si quis in regem aut regnum conspiraverit, refugium
+nullum habeat ad ecclesiam. Si quis contra
+regis salutem aut dignitatem quolibet modo aliquid
+<pb ed="PL" n="1254A"/>
+conspiraverit, aut conspirare aliquid tentaverit,
+seu tentanti scienter consenserit, anathematizetur,
+et omnium fidelium communione privetur. Vel
+si quis hujusmodi aliquem noverit, et probare valens
+non indicaverit, praedictae subjaceat damnationi
+.</p>
+</div>
+
+<div type="textpart" n="54">
+        <head>CAP. LII.</head>
+<p> <hi>De decimatione.</hi> Si cui Deus decem dederit
+in anno, decimam Deo det. Et si quis decimam
+suam abscondit, novem solvat. Et si quis decimationem
+episcopo separatam furatus fuerit, dijudicetur
+ut fur, ac hujusmodi compositio tota pertineat
+ad episcopum.</p>
+</div>
+
+<div type="textpart" n="55">
+        <head>CAP. LIII.</head>
+<p> <hi>De calumniatoribus aulae.</hi> Si quis versutus
+alicui comitum, vel alteri personae fideli
+dixerit. Audivi regem ad perditionem tui loqui, et
+<pb ed="PL" n="1254B"/>
+hic inventus fuerit, pereat.</p>
+</div>
+
+<div type="textpart" n="56">
+        <head>CAP. LIV.</head>
+<p> <hi>De his, qui mendacia inter duos aulae
+familiares astruunt.</hi> Si quis inter duos comites
+mendacia protulerit, tacereque eos deprecatus fuerit,
+ut astutia diaboli ab invicem eos separaret,
+solvat duas compositiones fallacis linguae pro
+reatu mendacii. Si uni soli adulatus fuerit, privetur
+lingua.</p>
+</div>
+
+<div type="textpart" n="57">
+        <head>CAP. LV.</head>
+<p> <hi>De furto Uduornicorum,</hi> id est, libertinorum.
+Si quis illorum, cui vulgo Uduornic vocantur,
+furtum commiserit, lege liberorum dijudicetur.
+Testimonium autem ejus inter ipsos non
+recipiatur [ <hi>al.,</hi> recipiant].
+</p>
+</div>
+</div></body></text></TEI>

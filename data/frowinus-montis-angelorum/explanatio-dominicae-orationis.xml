@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Explanatio Dominicae orationis</title>
+      <author><persName>Frowinus Montis Angelorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Frowinus Montis Angelorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">179</biblScope>
+        <biblScope unit="column" from="1801A" to="1802A"/>
+        <idno type="mlat-text">11139</idno>
+        <idno type="mlat-source">FrMoAn.ExDoOr</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2245/6098/11139"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Explanatio Dominicae orationis</head>
+<p>
+          <pb ed="PL" n="1801A"/>Quamvis sim labilis memoriae, tenaciter tamen
+memini tuam dulcissimam dilectionem, o venerabilis
+presbyter Berhtolde, a mea parvitate exegisse,
+quatenus ingenioli mei capacitatem in explanatione
+Dominicae Orationis ostenderem, qua de re diu et
+multum apud me haesitatum est. Deliberavi enim
+utrum satius esset charitati petentis obedire, et ob
+hoc morsibus invidorum patere; an quod jusserit
+charitas denegare, et ob hoc Deum charitatem
+forsitan offendere. Verum in ea constitit tandem
+animus meus sententia, qua tutius esse judicavi
+Deum placatum habere, quam obloquentium patere
+livori. Itaque hoc statui ilicet sciens, manus in
+<pb ed="PL" n="1802A"/>
+flammas mittere, id negotii quod mihi imponeres,
+aggrederer, non nova, sed quae a Patribus de
+Dominica Oratione, licet sparsim dicta sint, aliqua
+colligerem. Quapropter tua refert orare, quatenus
+propitia Divinitas adjuvet perficere, quod inspiravit
+velle. Igitur quam sufficiens, quam conveniens sit
+ea quae dicitur Dominica Oratio, licet tenuerit,
+tamen elucidare pro captu meo operam dabo.</p>
+<p>Nemo nescit homo, Deum hominem cum libero
+arbitrio condidisse, etc.</p>
+<p>(In fine, <hi>Explicit liber explanationis Frowini abbatis.</hi> 
+<l> <hi>Hoc precor, hoc hortor, dic devota prece lector,</hi> </l>
+<l rend="indent"> <hi>Felix Frowinus quod sit, agat Dominus.</hi> </l>
+<l> <hi>Ut verum lumen coeleste daret sibi numen,</hi> </l>
+<l rend="indent"> <hi>Hujus scripta libri nam studuit fieri.)</hi> </l>
+</p>
+</div>
+</div></body></text></TEI>

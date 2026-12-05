@@ -1,0 +1,753 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita Gelasii II</title>
+      <author><persName>Pandulfus Aletrinus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Pandulfus Aletrinus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">163</biblScope>
+        <biblScope unit="column" from="475" to="484D"/>
+        <idno type="mlat-text">10791</idno>
+        <idno type="mlat-source">PanAle.ViGeIi</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2161/5753/10791"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM</head>
+<div type="textpart" n="1">
+            <head>1.</head>
+            <p>
+ Pontificatum Gelasii II Ordericus Vitalis in Historia eccles. sic describit initio libri X: <hi>Anno ab Incarnatione
+Domini 1118, indictione</hi> XI, <hi>defuncto Paschale papa, Joannes Cajetanus, Romanorum pontificum
+antiquus cancellarius et magister, in Gelasium papam electus est; et, contradicente imperatore, a Romano
+clero canonice consecratus.</hi> Et infra: <hi>Gelasius papa eruditione litterarum apprime instructus fuit, et longa
+exercitatione (utpote qui praesulum apocrisiarius fere 40 annis enituerat) calluit; sed non plene duobus annis
+Romanae Ecclesiae praefuit.</hi> Imo nec uno integro; nam infra iterum ait, <hi>Anno ab Incarnatione Domini 1119
+indict.</hi> XII, <hi>Gelasius II papa,</hi> IV <hi>Kalend. Februarii, apud Cluniacum mortuus et sepultus est.</hi> Diem mortis
+habemus ex Chronico Beneventano auctoris coaevi, scilicet IV <hi>Kal. Februarii:</hi> cumque in epitaphio mox
+dando dicatur <hi>bina</hi> duntaxat <hi>dies</hi> defuisse integro pontificatus ejus anno, consequens fit electum fuisse
+ultimo Januarii praecedentis anni. Denique quia Vitae auctor, praesens vidensque, ordinatum dicit <hi>infra
+Kalendas Martias,</hi> quae anno isto occupabant feriam V, intelligo eam caeremoniam factam Dominica praecedenti,
+id est 24 Februarii, eademque S. Mathiae apostolo sacra.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>2.</head>
+            <p>
+ Ex Chronico Cluniacensi habemus, quod <hi>Gelasius</hi> papa Cluniaci sepultus sit, <hi>inter crucem et altare
+quod post crucem magnae basilicae</hi> est. Ejus hoc epitaphium, veluti ex eodem Chronico acceptum, recitat
+Oldoinus noster hisce verbis: <hi>D. O.  M. Gelasius II, pontifex maximus, Henrici IV imperatoris, clades
+plurimas Italiae inferentis, et Mauritium Bracharensem pontificem esse contendentis, furorem timens, in
+Galliam cum meliori S.  R. E. cardinalium parte ad Ludovicum VI fugiens, cum Plagoniam appulisset, valetudinarius
+ex pleuriti factus, properante illi obviam Ludovico, Cluniaci moritur; et ibidem hoc in loco sepelitur,
+circa annum Christi 1119 et pontificatus sui primo: cui mox Guido, Viennensis antistes, Burgundiorum
+ducis filius, in pontificem Romanum, sub Callisti II nomine a sacro cardinalium coetu suffectus est.</hi> </p>
+          </div>
+<div type="textpart" n="3">
+            <head>3.</head>
+            <p>
+ Sed epitaphium hoc novae prorsus compositionis, neque hoc saeculo antiquioris esse, nemo non videt.
+Pluris igitur faciendum, quod ibidem fortassis antiquitus legebatur, et etiamnum habetur sub nomine auctoris
+Petri Pictaviensis monachi, hoc tenore:
+</p>
+            <l> <hi>Vir gravis et sapiens actu verboque Joannes:</hi> </l>
+<l> <hi>Cum prius ex monacho pro multa strenuitate</hi> </l>
+<l> <hi>Archilevita foret et cancellarius urbis;</hi> </l>
+<l> <hi>Praesule Paschali meritis ad sidera rapto,</hi> </l>
+<l> <hi>Promeruit tandem sacram conscendere sedem,</hi> </l>
+<l> <hi>Dignus post primum Gelasius esse secundus.</hi> </l>
+<l> <hi>Sed quia rege fuit non praecipiente levatus,</hi> </l>
+<l> <hi>Horrendum fremuit princeps; et filia dulcis,</hi> </l>
+<l> <hi>More suo, profugum suscepit Gallia patrem.</hi> </l>
+<l> <hi>Si licuisset ei (pro certo credo) sub ipso</hi> </l>
+<l> <hi>Virtus, et pietas. et honestas cresceret omnis,</hi> </l>
+<l> <hi>Et pax Ecclesiae toto floreret in orbe.</hi> </l>
+<l> <hi>Jam rapuit mors atra virum, cum pontificatus</hi> </l>
+<l> <hi>Vix ageret primum pastor venerabilis annum</hi> </l>
+<l> <hi>Bina dies jam restabat, cum Cluniacensi</hi> </l>
+<l> <hi>
+<pb ed="PL" n="475"/>Dormiit in proprio Romani juris asylo.</hi> </l>
+<l> <hi>Hic igitur positus, dilectos inter alumnos,</hi> </l>
+<l> <hi>Cum Patribus sanctis requiescit, et optat, ut orbis</hi> </l>
+<l> <hi>Conditor et judex veniat quandoque potenter,</hi> </l>
+<l> <hi>Et cineres lapsos sub pristina membra reformet.</hi> </l>
+<l> <hi>Felix inde nimis semper, Cluniace, manebis,</hi> </l>
+<l> <hi>Quod Pater orbis apostolicus, summusque sacerdos</hi> </l>
+<l> <hi>Ecclesiae matrisque tuae specialis, apud te</hi> </l>
+<l> <hi>Transiit ad superos, in te requiescit humatus.</hi> </l>
+<l> <hi>Nec minus hinc etiam felicem credimus illum,</hi> </l>
+<l> <hi>Cui dedit ipse pius magno pro munere Christus</hi> </l>
+<l> <hi>Ut monachi monachum patrem quoque pignora chara</hi> </l>
+<l> <hi>Jugiter aspicerent, lacrymisque rigando sepulcrum</hi> </l>
+<l> <hi>Sacris in precibus specialem semper haberent.</hi> </l>
+          </div>
+<div type="textpart" n="4">
+            <head>4.</head>
+            <p>
+ Miror porro, quomodo Martinus Polonus et Wernerus Rollevink <hi>Gelasio</hi> ascripserint <hi>annos 11, dies</hi> 5;
+Gotfridus Viterbiensis, <hi>annum 1, dies</hi> 6; Stella, <hi>annum 1, menses</hi> 5. Vitam illius accurate descripsit praelaudatus
+Pandulfus, Hugonis de Alatro, cardinalis presbyteri SS. apostolorum nepos, tunc apud pontificem
+vivens, et omnibus praesens: quam Baronius quidem pene integram Annalibus suis inseruit, sed
+(prout Annalium ratio exigebat) saepius interrumpere debuit: quare opere pretium censui eam continua
+serie hic integram dare ex nostro ms.
+</p>
+          </div>
+        </div>
+      <div type="textpart" n="2">
+        <head>INCIPIT VITA.</head>
+
+<pb ed="PL" n="475sq"/>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="475A"/>Gelasius, qui et Joannes, natione Cajetanus,
+sedit anno uno. Hic a nobilibus juxta saeculi dignitatem
+parentibus feliciter educatus, litterarum studiis
+pura mentis intentione est traditus: in quo
+parvo satis in tempore quaeque sunt puerorum addiscens,
+ultra coaevos suos omnia memoriae commendavit.
+Hinc a sanctae recordationis D. Oderisio
+abbate petitus ad serviendum inibi, tanquam in monasteriorum
+omnium capite ac <choice><sic>principie</sic><corr>principio</corr></choice>, est assignatus
+devote, et devotius a jam dicto abbate susceptus,
+ac cum non paucis aliis regulariter conversatus.
+Ubi viris ad omnia peritissimis, quorum in
+monasterio non parva copia inerat, ad liberales artes
+addiscendas adjunctus, et ipsas, prae omnibus
+fere aliis diversarum regionum praeclarae indolis
+<pb ed="PL" n="475B"/>
+pueris, artes in brevi, et monasticum ordinem
+plene addiscit; et per aliquantum tempus in monasterio
+Patris Benedicti sanctissimi irreprehensibiliter
+conversari curavit. Hoc tempore Romana Ecclesia
+non modicum consuetis tergiversationibus fatigata,
+fluctu plurimo laborabat. Siquidem Guilbertus
+quidam, olim Ravennatium dictus archiepiscopus,
+homo litteratus et nobilis, et qui Deo forsitan placuisset
+nisi hoc piaculum fieret, ab imperatore Teutonico
+Henrico Majore, contra papam Gregorium,
+in ipsa Petri cathedra et violenta est intrusione locatus,
+et non parvis temporibus tyrannice incubavit:
+qui praeter innumera prava quae gessit, quamdam
+suae faecis plantam adeo temerariam et sub
+vulpe quodammodo latentem reliquit, ut totus mundus
+<pb ed="PL" n="475C"/>
+hodie ejus poma mortifera mandere cogatur.
+Destruat illam ergo Omnipotens: de quo attamen
+<pb ed="PL" n="476A"/>
+invasore in gestis papae Paschalis est aliquatenus
+praehabitum.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ In diebus illis, non (sicut credo) absque Spiritus
+consolatoris oraculo, Fr. Joannes Cajetanus,
+jam adolescens, monachus Casinensis, ab omni simul
+catholica Ecclesia et Urbano papa, qui praeerat,
+in tantarum perturbationum auxilium ac consilium
+partemque sollicitudinis est evocatus; ut sic tandem
+aliquando in summae plenitudinem potestatis, divina
+suffragante clementia, prout manifestabunt
+sequentia, levaretur. Gratia sit B. Petro, apostolo
+Jesu Christi, qui tam probum juvenem, in primis
+quidem filium, sibique dignum postea adoptavit vicarium.
+Ecce dominus Urbanus, primum Ostiensis
+episcopus, postea papa Romanus (qui, veluti jam
+<pb ed="PL" n="476B"/>
+dictum est, Joannem Cajetanum accivit) irruente
+persecutione Alemannica in tantum miseriarum per
+Gibertum est astrictus, quod, praetermissis aliis, a
+quodam famosissimo viro atque illustri Petro Leonis
+in insula Lycaonia, inter duos egregii Tiberis
+pontes, vix ab inimicorum insidiis sustentatus, matronarum
+Romanarum et aliquando muliercularum
+pauperum eleemosynis regebatur. Tunc papa litteratissimus
+et facundus Fr. Joannem, virum utique
+sapientem ac providum sentiens, ordinavit, admovit
+(curiae), suumque cancellarium ex intima deliberatione
+instituit, ut per eloquentiam sibi a Domino
+traditam, antiqui leporis et eloquentiae stylum. in
+sede apostolica jam pene omnem deperditum, sancto
+<pb ed="PL" n="476C"/>
+dictante Spiritu, Joannes Dei gratia reformaret, ac
+Leoninum cursum lucida velocitate reduceret.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ Decedente itaque papa de hac vita, successit
+<pb ed="PL" n="477A"/>
+illi Paschalis. Cui cancellarius ipse individua semper
+in infinitis adversitatibus charitate cohaesit,
+ejusque senectutis baculus in omnibus et per omnia
+perduravit. A quo sane pontifice, inter alia sancta
+quae fecit, Gregorium de Ciccano, Aldonem de
+Ferentino, Petrum Pisanum, Chrysogonum et Hugonem
+Pisanos, Hugonem de Alatro, Crescentium
+atque domnum Saxonem de Anagnia, Gregorium
+Cajetanum, scriptores suos omnes ac capellanos,
+presbyteros, diaconos et cardinales cum non paucis
+aliis in his et ordinibus minimis, fecit certis temporibus
+promoveri. Romanos omnes clericos, majores
+atque minores, abbates et abbatissas, sanctimoniales
+et monachos, omnesque insimul pauperes et
+dulcibus refovebat sermonibus, et necessaria corporis
+<pb ed="PL" n="477B"/>
+ipsis et multis aliis de his quae honeste acquirere
+poterat, ministrare studebat. Quanta vero in
+captivitate Teutonica, ab impio compatre suo Henrico
+tyranno pertulerit; qualiter eidem pater viduarum
+et orphanorum, nervo constrictus, in faciem
+ipsam restiterit, ex benefactis aliis quilibet studiosus
+advertat; eumque Petrum alterum contra novum
+Simonem nominet. Diaconiam Romae, quam
+S. Mariam in Cosmedim vulgariter nuncupant, sibi
+cardinali diacono a D. Paschali commissam (quomodo)
+in auro vel argento, in libris seu paramentis,
+in domibus innumeris, in fundis atque casalibus, in
+religione praecipue, in quantum Roma patitur, super
+omnes alias inaltaverit, requirenti sagaciter
+luce clarius enitescet. Casinensi coenobio, tum ob
+<pb ed="PL" n="477C"/>
+B. P. Benedicti ecclesiam et meritam reverentiam,
+tum quia in ipso monasticae religionis habitum sumpserat,
+conversionis suae primordia reducens ad
+animum, sanctamque vitam Patrum inibi Domino
+servientium sedula mentis cogitatione pertractans,
+non tantum in his quae ad Deum pertinent irremissius
+gubernare, verum etiam extra, contra repugnantes
+insidias malignantium, turrim inexpugnabilem
+semetipsum exponere omni conamine et omni
+nisu curabat.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Interim autem Paschali papa defuncto, venerabilis
+P. D. Petrus Portuensis episcopus, qui primatum
+post papam per longa jam diutius tempora detinuerat;
+cumque eo omnes presbyteri ac diaconi
+<pb ed="PL" n="477D"/>
+et cardinales de eligendo pontifice et in communi
+communiter et singulariter singuli pertractare coeperunt
+de D. cancellario, in monasterio Casinensi
+commanenti. De his sic gestis modis omnibus inscio
+nuntius comparuit, qui cancellarium ipsum, juxta
+quod acceperat in mandatis, ad cardinales Romam
+cum omni faceret celeritate redire. Quid mora?
+Tristis Fr. Joannes, mortemque tanti Patris voce
+porrectiori rememoratus, prout erat obedientiae filius,
+paruit, mulam ascendit, maturatoque itinere
+Urbem intravit, fratres ac filios commonuit, adjuravit.
+In crastinum vero, secundum quod condixerant
+(convenerunt) Honorabilis Pater C. Portuensis,
+Centius Sabinensis, Vitalis Albanensis, Lambertus
+Ostiensis episcopi Diviso [ <hi>Bar.</hi> Domnizo] S. Martini,
+<pb ed="PL" n="478A"/>
+Bonifacius S. Marci, Desiderius S. Praxedis,
+Petrus Pisanus S. Susannae, Joannes de Crema [ <hi>Bar.</hi> 
+de Cervia] S. Chrysogoni, Saxo de Anagnia S. Stephani
+in Coelio monte, Amicus S. Crucis, Sigizo S.
+Sixti, Amicus SS. Nerei et Achillei, Joannes S. Caeciliae,
+Deusdedit S. Laurentii in Damaso, Anastasius
+S. Clementis, Ranerius SS. Marcellini et Petri, Benedictus
+S. Petri ad vincula, Chunradus S. Pudentianae,
+N. SS. Joannis et Pauli, Theobaldus S. Anastasiae,
+Guirardus [ <hi>B.</hi> Gerardus] S. Priscae, Guido
+S. Balbinae, Gregorius S. Laurentii in Lucina, et
+sex alii presbyteri cardinales (nam Hugo de Alatro,
+presbyter cardinalis vigesimus octavus [ <hi>imo</hi> septimus <hi>nisi excidit aliquis</hi> 
+], arcem Circaeam pro papa
+Paschali tenuerat, qui paulo post rediit), item Gregorius
+<pb ed="PL" n="478B"/>
+S. Eustachii, qui et abbas S. Andreae, Oderisius
+Sangretanus [ <hi>Ciacc.,</hi> de Sangro <hi>B.,</hi> Sacristanus]
+S. Agathae, qui postea abbas Casinensis est
+effectus, Roscemannus S. Georgii, Henricus S. Theodori,
+qui et Mazariensis decanus, Aldus SS. Georgii
+et Bacchi. Petrus Leonis SS. Cosmae et Damiani,
+comes S. Mariae in Aquiro, Chrysogonus S. Nicolai
+in carcere Tulliano, Stephanus S. Luciae de silice,
+Gregorius S. Angeli et octo alii diaconi cardinales;
+Nicolaus primicerius cum schola cantorum,
+subdiaconi palatii omnes, archiepiscopi complures,
+sed et alii minoris ordinis clerici multi, Romani de
+senatoribus ac consulibus aliqui, praeter familiam
+nostram.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ Hi omnes, vitantes scandalum quod in hujusmodi
+<pb ed="PL" n="478C"/>
+electionibus pro peccatis nostris accidere
+(etsi secus, sicut postea probavit eventus, ac sint
+omnes rati, provenerit), credentes locum tutissimum,
+veluti qui curiae (vix) cedit, in monasterio
+quodam quod Palladium dicitur, infra domos Leonis
+et Centii Frajapane pariter convenerunt, ut
+juxta scita canonum de electione tractarent. In quo
+loco videlicet, post disceptationem diutinam ac voluntates
+diversas, nunc haec nunc illa petentes, tandem
+aliquando communicato consilio, illo etiam mediante
+qui fecit utraque unum, pari voto ac desiderio
+in hoc unum unanimiter concordarunt, uti
+D. Joannem cancellarium in papam eligerent et haberent.
+Nec mora, captus ab omnibus, laudatur ab
+<pb ed="PL" n="478D"/>
+omnibus, approbatur nec non et ab episcopis: quorum
+prorsus nulla est alia in electione Romani pontificis
+potestas, nisi approbandi vel contra, et ad
+communem omnium, cardinalium primum (deinde)
+et aliorum petitionem electo manus solummodo
+imponendi. Sic invitus ac renitens D. Joannes Cajetanus
+hodie est in papam, ut Gelasius, Spiritus sancti
+gratia mediante, electus, et ab omnibus communiter
+in summa sede locatus, cunctis Dei magnalia
+collaudantibus.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ Hoc audiens, inimicus pacis atque perturbator,
+praefatus Centius Frajapane, more draconis
+immanissimi sibilans, et ab imis pectoribus trahens
+longa suspiria, accinctus tetro gladio sine mora cucurrit,
+valvas ac fores confregit, ecclesiam furibundus
+<pb ed="PL" n="479A"/>
+introiit: inde custode remoto papam per gulam
+accepit, distraxit, pugnis calcibusque percussit,
+et tanquam brutum animal intra limen ecclesiae
+acriter calcaribus cruentavit; et latro tantum dominum
+per capillos et brachia, Jesu bono interim
+dormiente, detraxit, ad domum usque deduxit, inibi
+catenavit et clausit. Tunc praefati episcopi, cardinales
+omnes ac clerici, et multi de populo qui
+convenerant, ab apparitoribus Centii modo simili
+vinciuntur, de caballis ac multis capite verso praecipitantur,
+exspoliantur, et inauditis undique miseriis
+affliguntur, donec aliqui semivivi ad domum
+tandem propriam remearunt. Malo suo venit, qui
+fugere non potuit. Facta autem hac voce convenit
+multitudo Romana, Petrus praefectus urbis, Petrus
+<pb ed="PL" n="479B"/>
+Leonis cum suis, Stephanus Northmannus cum
+suis, Stephanus de Petro cum suis, Stephanus de
+Theobaldo cum suis, Stephanus de Berizone cum
+suis, Stephanus Quatrale cum suis, Bucca Pecorini
+[ <hi>alias</hi> Bucca porcina] cum suis, Bonesci cum suis,
+Berizasi cum suis; regiones 22 Romanae civitatis,
+Transtiberani et Insulani, arma arripiunt, cum ingenti
+strepitu Capitolium scandunt, nuntios ad Frajapanes
+iterato remandant. Papam captum repetunt.
+Nil morae: territi Frajapanes, praesertim dominus
+Leo, impietate subdola pius, papam illico reddidit,
+pedes ejus amplexans clamat irremissius: Domine,
+miserere; et sic peccatis nimiis exigentibus, ut iterum
+ecclesiam elatis cornibus ventilaret, evasit.
+<pb ed="PL" n="479C"/>
+</p>
+        </div>
+<div type="textpart" n="7">
+          <head>7. </head>
+          <p>
+Tunc sanctus papa levatur, niveum ascendit
+equum, coronatur, et tota civitas coronatur; per
+viam sacram gradiens Lateranum ascendit, bannis
+insignibusque aliis eum praecedentibus pariter et sequentibus,
+juxta Romanum ritum moremque. Sedit
+itaque papa, sicut videbatur, in pace; frequentabant
+eum comites et barones: et qui pro responsis aliquibus
+veniebant, recipiebantur benigne; et, donec
+finito negotio pro quo cuncti convenerant accepta
+benedictione redirent, tanquam a patre filii benigne
+per omnia tractabantur: itaque curia tota in pace
+habebat omnia quae per Dei gratiam possidebat. Redicre
+omnes illinc atque istinc extra Urbem morantes,
+rediit inter alios Hugo Magnus ac nimium honorabilis
+a Circaea arce, quam ei, ob rabiem Teutonicam
+<pb ed="PL" n="479D"/>
+iterum praecavendam, ad omnia providus quondam
+Paschalis papa homini nobili et illustri noviter
+commendaverat, quanquam papa novus (quod utinam
+non fecisset! nam paulo post ultra modum poenituit)
+reddi Terracinensibus per nuntios apicesque
+mandavit.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>8.</head>
+          <p>
+ Omnibus igitur undique congregatis, conferebatur
+ab omnibus, quando certis temporibus papa et
+promoveri pariter et consecrari deberet: equidem
+diaconus, non presbyter erat. Sed antiquus hostis,
+ceu fecit olim in coelo, pacem tantam in longum
+nulla durare penitus ratione permisit. Nam, dum
+haec agerentur, quidam intempestae noctis silentio ad
+dictum D. Hugonem cardinalem directus est (ab uno
+videlicet, cui exinde non parva copia inerat, amicorum)
+<pb ed="PL" n="480A"/>
+cui et Henricum, dictum imperatorem Romanum,
+armatum contra papam in S. Petri porticum
+diceret adventasse. Quid morer? nec opus est. Papa
+per cardinalem praescivit; et (sicut, jam pene senio
+et infirmitate confectus, fugere tam repente non poterat)
+manibus adducitur famulorum; et sic caballo
+subvectus, ad domnum Bulgamini nocte ipsa confugiens
+latuit.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>9.</head>
+          <p>
+ Fugimus et omnes cum eo. Mane autem facto
+turbati omnes atque stupefacti (quia nec tute remanere
+in Urbe, neque per terram, via undique spinis
+septa, fugere poteramus), fuit nempe consilium ut
+fugam caperemus per mare, quod et factum est:
+siquidem flumen Tiberim maturato intravimus, et
+per galeas duas ad portum usque descendimus. Coelum
+<pb ed="PL" n="480B"/>
+et terra et mare ubique, et pene omnia quae in
+eis sunt adversum nos conjurarunt: nam coelum
+gravem pluviam, grandines et tonitrua, coruscationes
+ac fulgura frequentabat; mare ac Tiberis tam
+duris tempestatibus Petri vicario rebellabant, ut vix
+in portu vivi remanere possemus, nedum mare intrare.
+Saeva insuper jam per ripam Alemannorum
+barbaries tela contra nos misto toxico jaciebant;
+minitabantur etiam nos intra aquas natantes pinnaci
+[ <hi>an.,</hi> picco] igne cremare, nisi papam et nos in eorum
+manibus redderemus: et, credo, capti essemus,
+si nox et ira fulminis illos non impedisset. Quid ad
+haec, quid miserrimi facerent? Ceperunt, imo cepit
+D. Hugo cardinalis et presbyter papam nostrum in
+<pb ed="PL" n="480C"/>
+collo, et ad castrum S. Pauli Ardeam de nocte sic
+portavit. Die vero altero in aurora rediere Teutonici,
+praedam de nobis facere gestientes. Juratum est eis
+tandem quia papa fugisset, et, Deo tibi gratias, recesserunt
+a nobis.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>10.</head>
+          <p>
+ Interim retentavimus si mare adhuc valeremus
+intrare; papam de nocte reduximus, cum eo non
+sine periculo marinos fluctus attigimus, et die tertio
+ripae Terracinensi vivi vix applicuimus, et in quarto
+portum Cajetanum intravimus, ubi ab illis hominibus
+nimis honorifice et suscepti fuimus et benigne
+tractati. Discurrit fama per terram et per vicinas
+illas. Convenerunt archiepiscopi, Sennes Capuanus,
+Landulfus Beneventanus, Alfanus Salernitanus,
+Maximus Neapolitanus, Riso Barisanus, Hubaldus
+<pb ed="PL" n="480D"/>
+Tranensis, Bajalardus Brundisinus, et quamplures
+alii de Apulia et Calabria, cum Guillermo Trojano
+et diversarum regionum episcopis, Gibaldus abbas
+Casinensis et Sigenulfus de Caveis cum abbatibus
+aliis. In praesentia quorum idem dominus papa, per
+manus Lamberti Ostiensis, Petri Portuensis, Vitalis
+Albanensis episcoporum, cooperantibus archiepiscopis
+et episcopis multis, assistentibus aliis viris religiosis,
+et cum eis Guillermo duce Apuliae, Roberto
+principe Capuano, Roberto de Aquila, aliisque baronibus
+pluribus, qui tunc ei omnes fidelitatem fecerunt,
+existente clero ac populo infinito, sancto dictante
+Spiritu, et effectus est presbyter, et in papam
+Gelasium infra Kalendas Martii consecratus: ubi
+Petrum Rufum diaconum cardinalem, Baronem subdiaconum,
+<pb ed="PL" n="481A"/>
+et me Paudulfum ostiarium (qui haec
+scripsi) in lectorem et exorcistam promovit, et plures
+alios in minoribus gradibus ordinavit: Laetum
+nomine, Verulanum episcopum a D. Paschale papa
+factum atque depositum suae dignitati restituit;
+Chrysogonum diaconum, cancellarium fecit: ibique
+per totam Quadragesimam demorantes, festivitatem
+paschalem Capuae solemniter celebravimus.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>11.</head>
+          <p>
+ Nobis vero sic jam quomodolibet respirantibus,
+supervenere qui dicerent, quod Gajetae per susurrum
+primum senseramus, Henricum illum barbarum,
+quemdam Mauritium nomine Bracharensem
+episcopum, quasi novum simulacrum in loco papae
+struxisse, et sic illum intrusum papam suum Gregorium
+nominasse. Ecce de recidivo vulnere recidimus
+<pb ed="PL" n="481B"/>
+in typum antiquum. Addidit nuntius inde,
+quod castrum prope turriculam, a fratribus S. Andraeae
+detentum, idem barbarus obsideret. Resumpsit
+papa vires; duci Guillermo ac principi Capuano
+Roberto aliisque baronibus dedit firmiter in mandatis,
+ut omnes contra barbarum arma cito pararent.
+Dixit, et factum est. Paratur papa ad reditum; redeunt
+barones cum eo. Inde ad S. Germanum, videlicet
+Casinense coenobium, devenimus; ubi Guillermum
+ducem per dies aliquot exspectavimus. Interim
+Laudo dominus de turricula, Oddo, Coctus ac
+Gisolphus fratres ejus cum eo acriter cum rege pugnabant;
+faciunt contra machinas, vimina, balistas
+et arcus. Ibi primum rete contra petrarias ab astuto
+illo tyranno, ad turres operiendas, damnum plurimorum
+<pb ed="PL" n="481C"/>
+et proficuum multis ingenium exquisitum et
+inventum est. Ibi, mirabile dictu! canis, fidele animal,
+Armico cuidam ipsorum dominorum castellulo
+[ <hi>an</hi> Arnico . . . Castellano.], breves suspensas a
+collo, modo turriculam intrans, modo de eadem ad
+Runcum festinato regrediens, alternatim illis dominis,
+extrema multoties quaecunque sibi dictaverant,
+utens quodammodo ratione, fideliter quotidie
+reportabat.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>12.</head>
+          <p>
+ Venit dux ad papam interea: tum coeperunt
+reditum maturare. Quod Henricus persentiens, infecto
+negotio ab castello remotus est, et via ipsa
+qua venerat, irato sibi domino, Alemanniam rediit,
+idolo quod plasmaverat in urbe relicto. Tunc papa
+<pb ed="PL" n="481D"/>
+vellet multum, quam reddi nimis inconsulto praecepit,
+Circaeam arcem habere. Igitur dux et princeps
+cum baronibus rediere; papa in propria, scilicet in
+Campaniam, veniente, sui eum non sine pretio receperunt:
+et ita pedetentim, magis peregrini quam
+domini Romam, sicut Deus novit, intravimus. Latuit
+dominus papa, melius quam hospitatus est in
+ecclesiola quadam, quae S. Mariae in secundo cereo
+dicitur, inter domos illustrium virorum Stephani
+Northmanni, Pandulfi fratris ejus et Petri Latronis
+Corsorum, ibique de imminentibus periculis, praesertim
+de intrusione Bardini, cum tota scilicet ecclesia
+diligentius conferebat. Cui quidam de cardinalibus,
+Desiderius S. Praxedis, prope etenim erat
+festivitas (quod utinam non cogitasset!) ad cantandum
+<pb ed="PL" n="482A"/>
+in ipsamet ecclesia missam simplicitet eum
+quodam vespere invitavit, sed nimium simplicius a
+papa est concessum. Die autem crastina, etsi displicuerit
+multis, quia ecclesia esset in fortiis Frajapanum,
+freti tamen Stephani Northmanni et Crescentii
+Gajetani, ejusdem papae nepotis, antiquis strenuitatibus,
+itum est et cantatum.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>13.</head>
+          <p>
+ Necdum adhuc celebratis officiis, ecce cum
+non parva manu militum et peditum et aliorum procacium
+impii Frajapanes apparent, irruunt, lapides
+et spicula mittunt, nostros affligunt, multi pauculos
+atterunt. Resistit miles Northmannus et Crescentius
+gloriosus cum eo; resistunt undique nostri. Jacula
+mandata remandant, ensis atteritur ense, lancea
+retus a retunditur;
+</p>
+          <l>
+<pb ed="PL" n="482B"/> <hi>Hinc pedites, illinc miles cadit undique stratis;</hi> </l>
+<l> <hi>Undique pugna gravis. Papam cupit iste tenere,</hi> </l>
+<l rend="indent"> <hi>Iste tuetur eum, miles utrimque cadit.</hi> </l>
+          <p>
+Turba ruunt, pedites saliunt muros, capiuntur ex
+nostris aliqui non tamen eximii. O quantus luctus
+omnium! quanta praecipue lamenta matronarum!
+quae papam solum, tanquam scurram per campos,
+sacris pro parte vestibus restitutum, quantum equus
+poterat, fugientem viderunt. Hunc crucifer sequitur:
+cecidit; muliercula quam tunc invenit abscondit,
+sonipedem crucemque recondit, et in sero reduxit.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>14.</head>
+          <p>
+ Jam quota parte diei acriter est ab utrisque
+pugnatum! Cum Stephanus Northmannus, credens
+<pb ed="PL" n="482C"/>
+papam in tuta fugisse, taliter Frajapanes alloquitur:
+ « Quid, inquit, facitis? quo ruitis? papa, quem
+quaeritis, jam recessit, jam fuga elapsus est: nunquid
+et nos perdere cupitis? Et quidem Romani sumus,
+similes vobis, et si dici liceat, consanguinei
+vestri. Recedite, rogo, recedite, ut et fessi pariter
+recedamus. »  Ad hanc itaque vocem nepos ejus Leo
+Frajapane gemebundus, audiens papam liberatum,
+cum insano fratre Centio aliisque recessit: redierunt
+et nostri, non omnes. Interim papa, utrobique
+petitus, demum intra campos S. Pauli ecclesiae
+adjacentes, fessus, tristis et ejulans inventus est et
+reductus. Die illo prandium cum coena fit unum;
+inter spem et metum animi cunctorum nutabant
+<pb ed="PL" n="482D"/>
+dolentes. Et quantum ad diem, per longa tempora
+memorabilem, consiliatum est; nox consilium dirimit.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>15.</head>
+          <p>
+ Sane die altero quique secundum libitum haec
+et illa audentes, papa post omnium sententias dixit:
+ « Viri fratres et filii, sicut non longe malum est,
+ita non longo opus est nec novo sermone. Sequimini
+patres nostros, quoniam valde bonum est antiquos
+sequi parentes; sequamur nihilominus Evangelium;
+quandoquidem vivere in ista civitate non
+possumus, fugiamus in aliam; fugiamus Sodomam,
+fugiamus Aegyptum. Veniet, credite mihi, veniet aliquando
+tempus cum vel omnes pariter, vel quos
+Deus permiserit, flante Austro, redibimus, et tempora
+meliora redibunt. Ego coram Deo et Ecclesia
+<pb ed="PL" n="483A"/>
+dico, si unquam possibile esset, mallem unum imperatorem
+quam tot: ubi unus nequam, saltem perderet
+nequiores, donec quoque de illo evidentem
+justitiam faceret imperatorum omnium Imperator. » 
+Ad hoc omnes pariter una voce clamaverunt:  « Fiat
+sic, fiat, (jungentes tertio) fiat. »  Singula itaque singulis
+juxta modum omnium ac mensuram, omni
+tarditate seposita, Ecclesiae ministeria personis assignata
+sunt et concessa. Venerabilis D. Petrus Portuensis
+episcopus loco papae vicarius constitutus:
+cardinales aliqui ei sunt in auxilium sociati. Viro
+reverendissimo et sagaci, domino et avunculo meo,
+Hugoni cardinali apostolorum, Beneventanae urbis
+custodia, prout postea videbimus, non sine Spiritus
+sancti oraculo est commendata. Nam paulo post deficiente
+<pb ed="PL" n="483B"/>
+papa, nisi ipse resisteret et mille modis sagaciter
+obviasset, Northmanni illam hodie et non
+papa tenerent. Nicolao seni cantorum schola conceditur;
+Petro dicto praefecto, per quem domino nostro
+sanctae memoriae papae Paschali plurima mala
+provenerunt, occasione ista (etenim aliter vix fecisset)
+praefectura Urbis nequam et indignissimo homini
+stabilitur. Princeps et clypeus omnium pariter
+curialium, Stephanus Northmannus, collaudantibus
+omnibus protector ac vexillifer, in Dei Patris nomine
+nimis efficaciter ordinatur, et ad Urbis custodiam
+cum jam dictis aptatur.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>16.</head>
+          <p>
+ Navibus interea pluribus aliis pro tempore
+praeparatis, quia per terram non poterat, nobis Beneventum
+jungentibus, papa mare intravit, atque
+<pb ed="PL" n="483C"/>
+post dies aliquot Pisas prospere applicuit <note>(die 2 Septemb.
+juxta Chronicon Benevent.)</note>. Exierunt cum
+eo domnus Joannes Cremensis, Guido S. Balbinae,
+et de diaconis cardinalibus domnus Petrus Leonis,
+Gregorius S. Angeli, Rosaemannus atque Chrysogonus.
+Sed et de Romanis nobilibus Petrus Latro et
+Joannes Bellus, frater Petri praefecti, et quidam minores
+alii clerici sive laici, praeter ipsorum domesticos
+et custodes. Hi omnes cum papa simul honorifice
+satis atque solemniter ab innumera cleri ac populi
+multitudine Pisis recepti sunt et tractati. Ubi
+idem papa inter alia multa super verba Psalmistae:
+ « Dixi, pronuntiabo adversus me injustitias meas
+Domino, et tu remisisti impietatem cordis mei
+<pb ed="PL" n="483D"/> <note>(Psal. XXXI, 5)</note>,
+»  sermonem talem habuit, qualem
+certe vix faceret Origenes in carne. Ibidem igitur
+aliquandiu commorans, quaeque sui officii libertate
+plenaria tractans, mare iterum introivit, et sic ducente
+Domino portum S. Aegidii sanus cum suis
+<pb ed="PL" n="484A"/>
+omnibus et incolumis attigit, ubi a venerabili abbate
+Hugone ac illius monasterii fratribus undecunque
+confluentibus cum maxima laude est et honore susceptus.
+Qualiter quoque inibi quam bene, quam
+largissime ab eis fuerit diutius pertractatus, satis
+manifestum est. Illic omnes episcopi atque monachi,
+nobiles atque ignobiles cujuscunque ordinis,
+pari modo conveniunt, quippe pro suo modulo deservire
+parati. Abbas Cluniacensis D. Pontius adveniens,
+cum munusculis aliis triginta equitaturas
+praeparavit; decem vero abbas S. Aegidii cum donariis
+aliis: cum quibus et cum aliis equitavit dominus
+papa per terram illam. In viciniis quoque illis,
+cooperantibus urbium vicinarum plurimis episcopis,
+ecclesiam S. Caeciliae de Stagello, ecclesiam
+<pb ed="PL" n="484B"/>
+S. Silvestri de Fillavo, S. Stephani de Tornaco dedicavit,
+et terminos lapideos infixit, quos absque
+maledictione perpetua, nulli unquam ad damnum
+vel loci vel alicujus rei transgredi quandoque licebit.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>17.</head>
+          <p>
+ Inde papa ingrediens absque mora, per Podium
+in Franciam properavit: et inter villas alias,
+ubi fuit vice B. Petri susceptus, Cluniacense adiit
+monasterium, in quo, juxta tanti loci potentiam et
+secundum quod apostolicum virum condecuit, receptus
+est, omnesque bene et optime intrarunt cum
+eo archiepiscopi et episcopi terrae, sed et reges et
+principes, tanquam si Petrum viserent, tam per se
+quam per nuntios cum non parvis muneribus sedule
+eum frequentabant. Qui omnes unanimiter a
+tanto Patre ac domino plenioribus brachiis charitatis
+<pb ed="PL" n="484C"/>
+amplexi, de laetis qui veniebant laetiores effecti,
+demum coelestibus ferculis medullitus epulati, redibant.
+Tractabat vir sanctissimus qualiter et his
+quos secum duxerat, et quos in urbe reliquerat in
+omnibus et per omnia provideret. Et quidem multa
+jam ad libitum, Domino juvante, peregerat, cum jam
+quasi in portum fere se deductum congaudens, subita
+passione correptus, quam a costa Graeci pleuresin
+appellari jusserunt, suis ac multis fratribus
+undique convocatis, facta confessione ac sumpto
+corpore cum sanguine Redemptoris, et juxta formam
+monasticam strato terrae corpusculo, sancta
+illa anima carne soluta est, hinc ad coelum Petro
+duce conscendens. Corpus honorabiliter intra limen
+<pb ed="PL" n="484D"/>
+Cluniacensis coenobii requiescit in pace. Amen.
+Quem Romani, qui aderant et qui Romae remanserant,
+clerus omnis ac populus et defleverunt tunc,
+et quasi patrem justitiae, nolentes consolari, deflebant;
+et cessavit episcopatus dies 15.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

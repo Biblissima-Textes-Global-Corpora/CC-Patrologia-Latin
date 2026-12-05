@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Responsio ad Augustinum monachum</title>
+      <author><persName>Dinothus abbas</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Dinothus abbas</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">80</biblScope>
+        <biblScope unit="column" from="21C" to="24A"/>
+        <idno type="mlat-text">8139</idno>
+        <idno type="mlat-source">DinAbb.ReAdAuM</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1294/3136/8139"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Responsio ad Augustinum monachum</head>
+<p>
+          <pb ed="PL" n="21C"/>Notum sit et absque dubitatione vobis quod nos
+omnes sumus et quilibet nostrum obedientes et subditi
+<pb ed="PL" n="22C"/>
+ecclesiae Dei, et papae Romae, et unicuique vero
+Christiano [et] pio ad amandum unumquemque
+<pb ed="PL" n="23A"/>
+in suo gradu in charitate perfecta, et ad juvandum
+unumquemque eorum, verbo et facto fore filios
+Dei; et aliam obedientiam quam istam non scio debitam
+ei quem vos nominatis esse papam, nec
+esse patrem patrum: vindicari et postulari, et istam
+<pb ed="PL" n="24A"/>
+obedientiam nos sumus parati dare et solvere ei et
+cuique Christiano continuo. Praeterea nos sumus
+sub gubernatione episcopi Caerlegionis super Osca
+qui est ad supervidendum sub Deo super nobis, ad
+faciendum nos servare viam spiritualem.
+</p>
+</div>
+</div></body></text></TEI>

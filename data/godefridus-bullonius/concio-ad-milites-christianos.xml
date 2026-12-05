@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Concio ad milites Christianos</title>
+      <author><persName>Godefridus Bullonius</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Godefridus Bullonius</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">155</biblScope>
+        <biblScope unit="column" from="391C" to="392C"/>
+        <idno type="mlat-text">10533</idno>
+        <idno type="mlat-source">GodBul.CoAdMiC</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2062/5497/10533"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Concio ad milites Christianos</head>
+<p>
+          <pb ed="PL" n="391C"/>Si ita, ut nobis nuntiatum est, peccatis nostris
+exigentibus, Domino permittente, de dominis et fratribus
+nostris hostes nominis et fidei Christianae
+triumphaverunt, nihil aliud restare video, viri illustres,
+quam ut cum eis moriamur, aut tantam Domino
+Jesu Christo illatam ulciscamur injuriam.
+Mihi, credite, quia nec vita, nec salus morte, vel
+quolibet aegritudinis genere, charior est, si tantorum
+principum sanguis impune effusus est super
+terram; aut tanta Deo devoti populi strages maturam
+non invenerit ultionem. Videtur ergo mihi quod
+<pb ed="PL" n="392C"/>
+hostes de praesenti aliquantulum elati victoria, imprudentius
+se habebunt; et de sua virtute praesumentes,
+per nos ad urbem redire, praedam et manubias
+inferre non verebuntur. Nos ergo, si tamen,
+ita vobis videtur, hic simus parati; et justam causam
+foventes, de obtinenda victoria, in eo cui militare
+nos credimus, spem certam habeamus: et hostes,
+si per nos redire voluerint, in ore gladii, hostium
+more suscipiamus, injuriae memores illatae, et
+a paternis virtutibus non degeneres.
+</p>
+</div>
+</div></body></text></TEI>

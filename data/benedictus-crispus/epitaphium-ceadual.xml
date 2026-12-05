@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium Ceadual</title>
+      <author><persName>Benedictus Crispus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Benedictus Crispus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">89</biblScope>
+        <biblScope unit="column" from="375B" to="376B"/>
+        <idno type="mlat-text">8364</idno>
+        <idno type="mlat-source">BenCri.EpiCea</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1374/3348/8364"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium Ceadual</head>
+
+<l>
+<pb ed="PL" n="375B"/>Culmen, opes, sobolem, pollentia regna, triumphos,</l>
+<l rend="indent">Exuvias, proceres, moenia, castra, lares,</l>
+<l>Quaeque patrum virtus, et quae congesserat ipse</l>
+<l rend="indent"> Armipotens Cedual, liquit amore Dei,</l>
+<l>Ut Petrum, sedemque Petri, rex cerneret hospes,</l>
+<l rend="indent">Cujus fonte sacras sumeret albus aquas.</l> 
+<l>Splendificumque jubar radianti carperet haustu</l>
+<l rend="indent">Ex quo vivificus fulgor ubique fluit.</l> 
+<l> Percipiensque alacer redivivae praemia vitae,</l>
+<l rend="indent">Barbaricam rabiem, nomen et inde suum</l>
+<l>Conversus convertit ovans, Petrumque vocari</l>
+<l rend="indent">Sergius antistes jussit et ipse Pater.</l> 
+<l>
+<pb ed="PL" n="376B"/>Fonte renascentem quem Christi gratia purgans</l>
+<l rend="indent">Protinus albatum vexit in alta poli.</l> 
+<l>Mira fides regis, clementia maxima Christi,</l>
+<l rend="indent">Cujus consilium nullus adire potest!</l> 
+<l>Sospes enim veniens supremo ex orbe Britanuo</l>
+<l rend="indent">Per varias gentes, per freta, perque vias,</l>
+<l>Urbem Romuleam vidit, templumque verendum</l>
+<l rend="indent">Aspexit Petri, mystica dona ferens.</l> 
+<l>Candidus inter oves Christi sociabilis ibit,</l>
+<l rend="indent">Corpore nam tumulum, mente superna tenet.</l> 
+<l>Commutasse magis sceptrorum insignia credas,</l>
+<l rend="indent">Quem regnum Christi promeruisse vides.</l> 
+
+</div>
+</div></body></text></TEI>

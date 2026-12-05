@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Dictum Rheticii de baptismo</title>
+      <author><persName>Augustinus Hipponensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Augustinus Hipponensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1844">1844</date>
+        <biblScope unit="volume">6</biblScope>
+        <biblScope unit="column" from="45B" to="46C"/>
+        <idno type="mlat-text">6805</idno>
+        <idno type="mlat-source">AugHip.DiRhDeB</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/900/250/6805"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Dictum Rheticii de baptismo</head>
+<p>
+          <pb ed="PL" n="45B"/>Rheticium <note>(inquit S. Augustinus)</note>, ab Augustoduno
+episcopum, magnae fuisse auctoritatis in Ecclesia
+tempore episcopatus sui, gesta illa ecclesiastica,
+<pb ed="PL" n="45C"/>
+nobis indicant, quando in urbe Roma, Melchiade
+apostolicae sedis episcopo praesidente, cum aliis
+judex interfuit, Donatumque damnavit, qui prior
+auctor Donatistarum schismatis fuit, et Caecilianum,
+<pb ed="PL" n="46B"/>
+episcopum Ecclesiae Carthaginensis, absolvit. Is, cum
+de baptismo ageret, ita locutus est:</p>
+<p> « Hanc igitur principalem esse in Ecclesia indulgentiam
+<pb ed="PL" n="46C"/>
+neminem praeterit, in qua antiqui criminis
+omne pondus exponimus, et ignorantiae nostrae facinora
+prisca debemus, ubi et veterem hominem
+cum ingenitis sceleribus exuimus. » 
+
+</p>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Proclamatio</title>
+      <author><persName>Fulbertus Carnotensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Fulbertus Carnotensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">141</biblScope>
+        <biblScope unit="column" from="353A" to="354A"/>
+        <idno type="mlat-text">9880</idno>
+        <idno type="mlat-source">FulCar.Procla</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1811/4848/9880"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Proclamatio</head>
+<p>
+          <pb ed="PL" n="353A"/>In spiritu humilitatis et in animo contrito ante
+sanctum altare tuum et sacratissimum corpus et
+sanguinem tuum, Domine Jesu, Redemptor mundi,
+accedimus, et de peccatis nostris, pro quibus juste
+affligimur, culpabiles coram te nos reddimus. Ad te,
+Domine Jesu, venimus, ad te prostrati clamamus,
+quia iniqui et superbi, suisque viribus confisi, undique
+super nos insurgunt. <hi>Terras Sancti Joannis et
+Sancti Stephani invadunt, depraedantur et vastant.</hi> 
+Pauperes tuos cultores earum in dolore et fame atque
+nuditate vivere faciunt. Tormentis etiam et
+gladiis occidunt: nostras etiam res unde vivere
+debemus in tuo sancto servitio, et quas beatae animae
+huic loco pro salute sua reliquerunt, diripiunt, nobis
+etiam violenter auferunt. Ecclesia tua haec, Domine,
+<pb ed="PL" n="353B"/>
+quam priscis temporibus fundasti, et in honore
+<pb ed="PL" n="354A"/>
+sanctorum Joannis apostoli et Stephani protomartyris
+tui sublimasti, sedet in tristitia, nec est qui consoletur
+eam et liberet, nisi tu, Deus noster. Exsurge,
+Domine Jesu, in adjutorium nostrum, conforta nos
+et auxiliare nobis. Expugna impugnantes nos. Frange
+etiam superbiam illorum qui hunc locum et nos affligunt,
+et affligere cupiunt. Tu scis, Domine, qui
+sunt illi, et nomina eorum; corpora et corda, antequam
+nascerentur, tibi sunt cognita. Quapropter
+eos, Domine, sicut scis, justifica in virtute tua; fac
+eos recognoscere, prout tibi placet, sua malefacta,
+et libera nos in misericordia tua. Ne despicias nos,
+Domine, clamantes ad te, sed propter gloriam nominis
+tui et misericordiam visita nos in pace, et
+erue nos a praesenti angustia.
+</p>
+</div>
+</div></body></text></TEI>

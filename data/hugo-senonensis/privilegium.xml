@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Privilegium</title>
+      <author><persName>Hugo Senonensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hugo Senonensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">178</biblScope>
+        <biblScope unit="column" from="1847C" to="1848C"/>
+        <idno type="mlat-text">11112</idno>
+        <idno type="mlat-source">HugSen.Privil22</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2219/6071/11112"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Privilegium</head>
+<p>
+          <pb ed="PL" n="1847C"/>Ego HUGO, Dei gratia Senonensis archiepiscopus,
+notum omnibus fieri volo praesentibus et futuris
+quod Heloissa Paraclitensis abbatissa interventu
+religiosorum virorum concessit Blesensi comitissae,
+laude et voluntate totius capituli sui, locum Pomerii
+ad construendam abbatiam, statutis inter se quibusdam
+conventionibus quas duximus adnotandas.
+Statutum itaque fuit et divisum quod haec prima
+abbatissa Pomerii, quae nunc est constituta, domina
+Gertrude nobilis et honesta femina, quae canonice
+electa fuit apud Paraclitum de dominabus ejusdem
+Ecclesiae; caeterae, quae post ipsam primam substituentur
+in eodem loco, canonice eligentur secundum
+aliarum consuetudinem Ecclesiarum, et assumentur
+de ipsa Ecclesia, si in ea potuerint inveniri.
+Sin autem, transibunt ad Ecclesiam Paracliti,
+et de ea sibi assument abbatissam, et ad aliam per
+electionem non licebit eis pertransire Ecclesiam,
+quoniam alium ordinem nisi Paraclitensem non licebit
+eis observare. Abbatissa vero Paracliti semel
+in anno ibit Pomerium, et sedens in capitulo
+<pb ed="PL" n="1848C"/>
+emendabit, si quid fuerit emendandum de ordine,
+vel de aliqua re ad ordinem pertinente. Pro concessione
+sane praedicti loci dedit comitissa ecclesiae
+Paracliti tres modios frumenti per singulos annos
+in molendino suo Pruvini sub Crevecor, laude quidem
+filiorum suorum comitum Henrici, Theobaldi
+et Stephani, promisitque rem juste garantire. Et
+hoc fuit ad voluntatem abbatissae Paraclitensis et
+totius capituli sui. Promisit et abbatissa Paracliti,
+promisit et comitissa, quod nec per dominum papam
+nec per alium aliquem quod factum fuerat aliquo
+modo immutaretur; sed et conditiones inter utramque
+Ecclesiam superius designatae a neutra parte
+abolerentur. Harum conventionum mediatorem me
+posuerunt et abbatissa et comitissa, atque benigna
+utriusque partis postulatione in manu accepi rem,
+sicuti fuerat simpliciter ac devote celebrata, opitulante
+Domino, in finem permanere. Ut autem et
+modernis et successurae posteritati firmum et ratum
+habeatur, auctoritate sigilli nostri muniri fecimus
+sub chirographi divisione.
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Rhythmus satyricus</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="753" to="754C"/>
+        <idno type="mlat-text">10422</idno>
+        <idno type="mlat-source">AucInc.RhySat</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5388/10422"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p>Hos rhythmos ex ms. codice Belvacensi eruit venerabilis vir Godefridus Hurmannus, canonicus Belvacensis.
+Landricus, qui praecipuus scenae artifex, est filius Bodonis, comitis Nivernensis, dominus Dunensis,
+contra quem Fulco Nerra graves gessit discordias. Landricus <hi>vir iniquus, dolo et omni malitia repletus</hi> 
+dicitur in capite 7 De gestis consulum Andegavensium. Qui mores recte huic loco quadrant. Idem hic
+dictus <hi>Achitophel, Crassus, Architriclinus, et Eglon.</hi> Adversarius ejus Odo, Campaniae comes, <hi>Lapis in Sion</hi> 
+appellatus. <hi>Nabuzardan,</hi> ipsiusmet fautor, videtur esse Hugo Belvacensis, qui <hi>inter ipsum regem</hi> Robertum <hi>ejusque conjugem nequam semen odii sparsit, suique gratia praemii reginam ei fecerat odiosam, tantam
+a rege gratiam consecutus, ut comes palatii haberetur,</hi> 
+ ex iisdem gestis in tomo X. Spicilegii, pag. 466.
+Adalbero, episcopus Laudunensis, alio nomine <hi>Ascelinus, vetulus traditor et falsus episcopus Lauduni</hi> dictus,
+quod Carolum ducem Lothariensium, cujus consiliarius erat, cujus in verba juraverat, die Coenae Dominicae,
+anno 990, Hugoni, regi Francorum, portis Lauduni nocte patefactis, tradidit. Is antea Lotharii regis
+favore anno 977 Roriconi in sedem Laudunensem successerat. Vixit ad annum circiter 1030. Quo tempore
+Widonem clericum, Beroldi Suessionensis episcopi nepotem, sibi successorem contra praescripta canonum
+allegit: qua de re Geraldi Cameracensis antistitis graves epistolae exstant, tum ad ipsum Adalberonem, tum
+ad Ebalum metropolitanum, tum ad Beroldum Suessionensem. Forsan is est Wido cui gratiam sive apud
+regem, sive apud reginam Constantiam Landricus praeripuisse hic perhibetur. Idem ipse clericus est dictus,
+ob idque, nempe quod regia gratia cecidisset, <hi>tristis.</hi> Hinc missi legati Calam, et Cala Worchias et Parisios,
+ubi rex versabatur, ut gratiam resarciret. Idem Landricus <hi>Henrico tollit feminam,</hi> id est Constantiam
+<pb ed="PL" n="753"/>
+reginam ejus matrem, quae Henrico adversabatur. Constantia petit Vasconiam: cum interim Achitophel
+seu Landricus Bertam, ob consanguinitatis et affinitatis vinculum a Roberto Gregorii V judicio antea separatam,
+in regium torum (quod aliunde incognitum) reduxit, atque Roberti filios Hugonem monachum,
+Henricum aedituum, Robertum episcopum fieri machinabatur, Pruvini ipse promissione ob malas artes a
+Berta delusus. Is mihi videtur hujus aenigmaticae satyrae sensus; qui si quibusdam minus arridet, alium afferant,
+per me licet, meliorem. Certe quod Landricus Robertum regem facere episcopum meditabatur, non
+de alio quam de Roberto Roberti regis filio interpretari vix caetera sinunt: cum id in ipsum patrem agitare
+longe esset a Landrici animo, qui Bertam ei reconciliaverat. Hugo <hi>Absalon</hi> dici videtur ob decoram
+formam et caesariem, qui Landrici consilia spreverit. <hi>Lapis ille in Sion,</hi> qui Landricum <hi>spiritualiter contrivit,</hi> 
+non alius, ut jam dixi, quam Odo Campaniae comes, Landrici adversarius et debellator, ex lib. De gestis
+consulum Andegavensium, cap. 8. Nec mirum, quod Constantiam reginam, Odonis sororem, Landricus,
+Odonis aemulus, ex aula deturbare sategit, idque tandem re vera perfecit. Caeterum Berta in Roberti amores
+redire meditabatur, teste Odoranno, cum Robertus iter Romanum aggressus est. At diversum videtur
+fuisse istud factum, quod rhythmi hujus auctor hoc loco commemorat, cum tempus et aliae circumstantiae
+non conveniant.
+<l>
+<pb ed="PL" n="753A"/>Orbis magni monarchiam dolus Landrici nititur</l>
+<l>Per energiae studium solemniter evertere.</l> 
+<l>Est lapis unus in Sion, quem dicunt petram scandali.</l> 
+<l>Quae cecidit super caput Achitophel jam septies</l>
+<l>Sed cum cadit lapis semel, cadit vi septenaria:</l>
+<l>Contritum spiritaliter Burgundionem vidimus.</l> 
+<l>Achitophel Burgundia aetati nostrae reddidit,</l>
+<l>Multum crinitus Absalon cujus sprevit consilium.</l> 
+<l>Intrat saepe palatia versipellis regalia,</l>
+<l>Occultat nasum pellibus, pectus subdendo fraudibus.</l> 
+<l>Jam Catilina nequior amicis praebet osculum;</l>
+<l>Sed praetendit decipulas sapore fellis ebrias.</l> 
+<l>Alter Jugurtha loquitur, non ex fide, sed de fide,</l>
+<l>Pro veris amicitiis reddens inimicitias.</l> 
+<l>
+<pb ed="PL" n="753B"/>Ad regum pergens solium, Ceges salutat, non amat:</l>
+<l>Sed est quasi tugurium alto cucumerario.</l> 
+<l>Non est auditus in Thevan, nec inventus in Corbanan,</l>
+<l>Prior risus in vultibus, amicis ignorantibus.</l> 
+<l>Sed didicit episcopus, quod tristis fuit clericus:</l>
+<l>Itur a Chela Worchias, a Worchiis Parisius.</l> 
+<l>Crassi risus commotio est regni perturbatio:</l>
+<l>It juxta saepem mingere qui reges scit seducere.</l> 
+<l>Statum subvertit principum, hostis Francorum procerum,</l>
+<l>Diffusis currens ratibus, sicut Crassus vulpennius.</l> 
+<l>Non percipit Adalbero, Achitophel cur rideat:</l>
+<l>Vulpes portat in pectore, qui suis nescit parcere.</l> 
+<l>
+<pb ed="PL" n="753C"/>Dolis armatus justifer [ <hi>f.,</hi> furcifer] Heinrico tollit feminam,</l>
+<l>
+<pb ed="PL" n="754A"/>Prius Widoni gratiam, timens sponsae prudentiam.</l> 
+<l>Uxor petit Vasconiam, Achitophel malitiam,</l>
+<l>Dum per jurandi sarcinam totam conturbat patriam.</l> 
+<l>Honoris fundit terminum, intrans Regis palatium,</l>
+<l>Henricus sit aedituus, dicit Bodonis filius.</l> 
+<l>Fiat rex Hugo monachus, rex Robertus episcopus;</l>
+<l>Habens hic vitam simplicem, alter vocis dulcedinem.</l> 
+<l>Obscura fraudum legio regnat Landrici stomacho,</l>
+<l>Cujus munit sententias Nabuzardan auctoritas.</l> 
+<l>Cachinnis ostendit dolum, respectus et periculum:</l>
+<l>Acuta sunt novacula perfidiae duritia.</l> 
+<l>Promissionis scissio praesentatus in subdolo,</l>
+<l>Verborum sub membraculo in mendoso volutabro.</l> 
+<l>Saliva mista fraudibus ejus versatur fraudibus:</l>
+<l>
+<pb ed="PL" n="754B"/>Sermones cum periculis ejus versantur syllabis.</l> 
+<l>Herodiadis nuptias renovavit illicitas:</l>
+<l>Incesta propter basia spereat Pruvini moenia.</l> 
+<l>Architriclinus impius gavisus est pro moenibus:</l>
+<l>Potentiorem fieri se credidit pro nuptiis.</l> 
+<l>Dormivit rex in lectulo, Landrici pontificio:</l>
+<l>Dormit Bertae promissio, irascitur Burgundio.</l> 
+<l>Eglon noster novissimus, cujus ut non turpissimus:</l>
+<l>Multis est fastus dapibus, non placet Pruvinensibus.</l> 
+<l>Secundum lunam patitur, spe varia confringitur:</l>
+<l>Pruvinum nunquam perdidit, quod habere non potuit.</l> 
+<l>Plumbi scribatur lamina, ne transeat memoria:</l>
+<l>Ut posteri sint providi, si post mortem surrexerit.</l> 
+<l>Achitophel prosperitas est Europae captivitas,</l>
+<l>
+<pb ed="PL" n="754C"/>Qui pejor fit quotidie, periturus tardissime.</l> 
+</p>
+</div>
+      </div></body></text></TEI>

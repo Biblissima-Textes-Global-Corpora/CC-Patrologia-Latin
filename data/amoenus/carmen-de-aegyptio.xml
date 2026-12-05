@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Carmen de Aegyptio</title>
+      <author><persName>Amoenus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Amoenus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1844"/>
+        <biblScope unit="volume">61</biblScope>
+        <biblScope unit="column" from="1079" to="1080C"/>
+        <idno type="mlat-text">7708</idno>
+        <idno type="mlat-source">Amoenu.CaDeAe</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1125/2716/7708"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Carmen de Aegyptio</head>
+
+<pb ed="PL" n="1079"/>
+<l>
+<pb ed="PL" n="1079C"/>Navita cum quidam Tyrrhenum curreret aequor,</l>
+<l>Fert iter ad Romam, qui velificante volatu</l>
+<l>Turbinis impatiens oritur violentia venti,</l>
+<l>Exiliunt fluctus, feriunt cava vela rudentes.</l> 
+<l>Nutat pinus iners, rapitantur signa chiruscis,</l>
+<l>Lenis et antennae coeuntia cornua frendent,</l>
+<l>Artis inops, stupidus resilit de puppe magister.</l> 
+<l>Stant, unde armatura cadit, fragor aequoris urget.</l> 
+<l>Prora bibit; dum nauta vomit, perit ars, jacet usus,</l>
+<l>Spes fugit, ira premit, rapitur lux, morsque minatur</l>
+<l>Casibus in dubiis, certi vergente salute.</l> 
+<l>
+<pb ed="PL" n="1080C"/>Dum trepidant omnes, Aegyptius haec ait unus,</l>
+<l>Quin et dum Christi charismata senserat exsors:</l>
+<l>Martini Deus, eripe nos! Mox dira procella</l>
+<l>Corruit, et pelagi tumor altus ad ima resedit.</l> 
+<l>Sternitur unda rati, liquidi stetit area campi,</l>
+<l>Atque immota loci jacuerunt murmura ponti.</l> 
+<l>Gurgitis optati trabe curritur aequor amicum,</l>
+<l>Littoris ora legunt flabris data vela secundis,</l>
+<l>Atque petens portum, vada complet nauta celeusma,</l>
+<l>Sic bene pro meritis famulo dat Christus honores,</l>
+<l>Cujus eunte fide terras, mare, sidera supplet.</l> 
+
+</div>
+</div></body></text></TEI>

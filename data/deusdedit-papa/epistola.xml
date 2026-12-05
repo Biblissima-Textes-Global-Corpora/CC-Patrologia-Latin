@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola</title>
+      <author><persName>Deusdedit papa</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Deusdedit papa</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">80</biblScope>
+        <biblScope unit="column" from="361B" to="362B"/>
+        <idno type="mlat-text">8138</idno>
+        <idno type="mlat-source">DeuPap.Episto100</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1293/3135/8138"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>
+<pb ed="PL" n="361B"/> <hi>Deusdedit, sanctae Romanae et apostolicae Ecclesiae
+episcopus, Gordiano, Hispalensis Ecclesiae coepiscopo
+et fratri dilectissimo.</hi> </head>
+<p>Pervenit ad nos diaconus vester, vestrae sanctitatis
+epistolam ferens, quod quidam viri etiam et mulieres,
+praeterito Sabbato paschali die, prae magno populorum
+incursu, nescientes, proprios suos filios suscepissent
+ex lavacro sancto. Cupis ergo scire si pro
+tali accidente ratione debeant viri et mulieres ad
+suum proprium redire usum, an non. Nos vero
+moesti hac in re inquisivimus priorum patrum
+nostrorum dicta. Invenimus autem in archivis hujus
+apostolicae sedis jam talia contigisse in ecclesiis
+Dauriae, Ephesiorum, simulque Hierosolymae, et
+etiam aliarum civitatum. Episcopis etiam earum civitatum
+ab hac apostolica sede volentibus scire utrum
+viri et mulieres redirent ad proprium torum, beatae
+memoriae sanctissimi Patres, Julius, Innocentius, et
+Coelestinus, cum episcoporum plurimorum et sacerdotum
+<pb ed="PL" n="362B"/>
+consensu [conventu], in ecclesia beati apostolorum
+principis prohibentes talia perscripserunt, et
+confirmaverunt, ut nullo modo jam se in conjugium
+reciperent mulieres aut viri quicunque aliqua ratione
+susceperunt natos proprios; sed separarent se,
+ne, suadente diabolo, tale vitium peccati inolescat
+[innotescat] per mundum, et universorum error accrescat.
+Scitis quia quomodo sunt septem dona Spiritus
+sancti, ita sunt septem dona baptismi, a primo
+pabulo sacrati salis et ingressu sanctae ecclesiae usque
+ad confirmationem [consummationem] Spiritus sancti
+per chrisma. Ab hoc ergo primo Spiritus sancti dono
+usque ad septimum nullus Christianus suam commatrem
+in conjugium suscipere debet; et qui praesumpserit,
+anathematis vinculo religetur in perpetuum,
+nisi poenitentiam egerit digne. Mulieres vero, cum
+separatae fuerint pro hac illicita re, a propriis viris
+totam praecipimus recipere dotem, quam in die nuptiali
+receperunt; et post expletum annum recipiant
+alium virum, similiter et vir uxorem.
+</p>
+</div>
+</div></body></text></TEI>

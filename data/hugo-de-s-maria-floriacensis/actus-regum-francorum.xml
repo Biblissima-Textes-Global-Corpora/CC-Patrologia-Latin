@@ -1,0 +1,1875 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Actus regum Francorum</title>
+      <author><persName>Hugo de S. Maria Floriacensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hugo de S. Maria Floriacensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">163</biblScope>
+        <biblScope unit="column" from="873A" to="912B"/>
+        <idno type="mlat-text">10781</idno>
+        <idno type="mlat-source">HuDeSMa.AcReFr</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2156/5743/10781"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>INCIPIT PROLOGUS IN LIBRO QUI MODERNORUM REGUM FRANCORUM CONTINET ACTUS.</head>
+<p>
+          <pb ed="PL" n="873A"/>Matildi gloriosae imperatrici Hugo indignus monachus
+patris Benedicti Floriacensis cenobii tenporali
+ pariter et eterna felicitate letari. Presentem
+libellum vobis ideo, domina mea, deflorare decrevi,
+ut generis vestri sublimitas posteris innotescat et
+attavorum vestrorum nobilitas venturis seculis intimetur.
+Quo etiam in libro modernorum regum
+Francorum actus vobis breviter explanare curabo,
+eorum videlicet qui post Lugdovicum imperatorem
+regnaverunt in Franciam, ad deliniendum animum
+vestrum. Quae nusquam historia seriatim digesta,
+sed hac illacque quibusdam in codicibus inserta
+et aliis tractatibus interfusa tenetur, eo quod
+nemo usque modo eam curavit in unum corpus adgregatam
+congerere et in unius libri formam redigere.
+<pb ed="PL" n="873B"/>
+In hoc preterea prologo vobis vestrorum attavorum
+splendidam genealogiam recensere curabo,
+et eorum pariter actus inter prefatorum regum gesta
+breviter enarrabo, et quae sit stirpis vestrae generositas,
+lucide nescientibus declarabo. Rollo igitur,
+de cujus sanguine processistis, Danorum dux inclitus
+extitit; qui Karoli Calvi regis Francorum tenporibus
+ post imperatoris Lugdovici decessum per Sequanam
+intravit in Galliam; et ingressus in eam,
+totam sibi vindicavit Neustrïam, quae nunc Normannia
+vocitatur. Rolloni vero successit filius nomine
+Guillelmus, et Guillelmo Richardus, princeps nobilis
+atque magnificus. Hic quoque Richardus genuit alterum
+Richardum, virum Deo carum atque sanctissimum.
+Et iste Richardus genuit Rotbertum, et
+<pb ed="PL" n="873C"/>
+Rotbertus Guillelmum Angolorum regem inclitum,
+qui memoratum regnum sua sibi subjugavit industria,
+quod nullus Romanorum imperatorum
+ausus est aggredi preter Claudium et Julium
+Cesarem. Nullus rex nostrorum temporum hoc
+Guillelmo fuit felicior ac moderacior. Ejus magnanimitatem
+et magnificenciam nemo laudare sufficit,
+quibus ille usque ad terminos terrae super
+omnes evi nostri reges ac principes apparuit gloriosus.
+Pauci posthac reges, sicut reor, illum imitabuntur
+et ejus affluencia et morum elegantia perfruentur,
+quibus eum Deus in hac vita felixque
+fortuna ditavit. Hujus quoque fuit heres ac filius
+<pb ed="PL" n="874A"/>
+Henricus, Anglorum rex magnificus, pater vester.
+Hec in transcursu de vestra sufficiat dixisse prosapia
+et de progenie celsitudinis vestrae. Porro ego
+dudum amitae vestrae, relictae videlicet comitis Stephani
+Carnotensis, codicem unum de gestis Romanorum
+imperatorum deflorare curavi, qui continet
+Francorum adventum in Galliam, et regum antiquorum
+ejusdem gentis refert prosapiam usque
+ad Karolum Magnum et ejus filium Lugdovicum.
+Quorum Karolus Magnus sua industria Romanorum
+sibi vindicavit imperium, et decedens suo reliquit
+filio Lugdovico. Lugdovicus vero cum quatuor genuisset
+filios, illud eis divisit. Unde inter eos magna
+discordia pullulavit, et tres germani, Lotharius videlicet,
+Lugdovicus atque Pipinus, contra fratrem
+<pb ed="PL" n="874B"/>
+suum Karolum dimicaverunt atrociter, anno secundo
+obitus Lugdovici, apud Fontanidum campum,
+cupientes eum Franciae regno privare. Sed non valuerunt.
+Prevaluit enim adversus eos Francorum
+exercitus. Ab illo tamen die usque nunc manet regnum
+Francorum ab imperio Romanorum sejunctum
+atque divisum. Nam Lotharius Germaniam et
+Italiam sortitus est et Romam et Ravennam regias
+urbes cum nomine imperatoris, Lugdovicus vero,
+germanus ipsius, Bajoariam et Saxoniam, et Pipinus
+Aquitaniam atque Vasconiam, et Karolus Franciam,
+Burgundiam et minorem Britanniam atque
+Neustriam; sed et Aquitaniam ipse sibi postmodum
+adquisivit. Cujus Karoli regis genealogiam in subsequenti
+libro sigillatim per singula capitula denotabo
+<pb ed="PL" n="874C"/>
+usque ad Lugdovicum hujus prosapiae regem
+ultimum, qui sine liberis decessit. Post cujus obitum
+proceres Franciae provexerunt super se Hugonem
+Magnum, magni cujusdam Hugonis ducis Franciae
+filium. Cujus etiam catalogum ordine suo subjiciam,
+et horum omnium actus pariter usque ad
+presentis temporis regem domnum Lugdovicum,
+clementissimi regis Philippi filium, Deo annuente
+sicut promisi paucis sermonibus conprehendam.
+Ejus vero actus meo inculto stilo contaminare non
+audeo. Nam quod scribo brevi sermone concludo
+[nullum rhetoricae facundiae fucum interserens].
+Sed et illa quae vobis deflorare curamus non a nobis
+<pb ed="PL" n="875A"/>
+accepimus, sed a multis codicibus nostro sudore
+decerpsimus ad suplementum historiae illius cujus
+supra meminimus et quam sicut promisimus
+nuper edidimus. Vos autem munus vobis oblatum
+<pb ed="PL" n="876A"/>
+favorabiliter queso suscipite, et auctoritatis vestrae
+signo corroborare curate. Valete. Deus omnipotens
+sua vos gratia benedicat et prole facundet et
+prosperitate semper letificet. Amen.</p>
+<p>
+          <emph> <hi>Explicit prologus.</hi> </emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>INCIPIT LIBER.</head>
+
+<pb ed="PL" n="875"/>
+<div type="textpart" n="1">
+          <head>1. </head>
+<p>
+            <pb ed="PL" n="875Asq"/>Karolus igitur Calvus, Lugdovici Pii imperatoris
+filius, post bellum Fontanidum Francorum obtinuit
+regnum, anno incarnacionis divinae 842, et
+regnavit annis ferme 38. Qui [] cum esset vir gloriosus
+atque magnanimus valde, edificavit in regno suo
+Conpendium villam, et eam Karnopolim suo de nomine
+vocari precepit; quam etiam preciosa domini
+nostri Jesu Christi sindone nobiliter insignivit.
+Obtulit etiam idem serenissimus rex sancto martiri
+Dionisio unum de clavis quibus in cruce fuit
+adfixum corpus dominicum et quandam ligni sanctae
+crucis portiunculam cum quadam particula spineae
+coronae nostri Redemptoris. Hac [] preterea
+tempestate Willelmus comes Arvernorum et dux
+Aquitanorum Cluniacensem edificavit abbatiam. Girardus
+etiam, quidam comes inclitus Burgundiae,
+duas construxit ecclesias, Vizeliacensem scilicet et
+Pultariensem. In quarum una sancta Maria
+Magdalena nunc habetur humata, et in altera idem
+Girardus postmodum est tumulatus. Eodem quoque
+tempore Ebbo, nobilis partium princeps Biturigensium,
+sanctae Dei genitricis Mariae Dolensem edificavit
+abbatiam. Giraldus preterea, quidam vir magnae
+<pb ed="PL" n="875C"/>
+sanctitatis ac preclarae nobilitatis, Aureliacum
+construxit cenobium.</p>
+        </div>
+<p>Anno proinde incarnacionis dominicae 858, Lotharius
+imperator aversa valitudine correptus, imperii
+sui temperamentum dereliquit, et tunsoratus et monachus
+factus apud Placenciam obiit, relinquens
+<pb ed="PL" n="875D"/>
+filio suo Lugdovico Italici dignitatem imperii.
+Karolus autem rex Francorum audiens obisse fratrem
+suum Lotharium <hi>[Ann. Bertin. a. 869]</hi>, Viridunum
+venit, ibique plures regni Romani proceres
+<pb ed="PL" n="876Asq"/>
+sibi se conmendantes suscepit. Indeque venit Mettis
+Nonas Septembris. Ubi etiam Adventicium ejusdem
+urbis episcopum et Franconem Tungrensem presulem
+et Attonem Viridunensem pontificem cum aliis
+proceribus multis iterum in sua commendatione
+suscipiens, imperiali corona meruit coronari,
+5 Idus mensis ipsius. Forte tunc Lugdovicus,
+Lotharii defuncti imperatoris filius, et alter Lugdovicus
+Germaniae rex, hostili tenebantur expedicione
+prepediti cum Saxonibus universis, qua Vinidos,
+qui e regione Saxonum habitant, debellabant;
+quos et vicerunt et prospere reversi sunt.</p>
+<p> <hi>[Ib. a. 872.]</hi> Anno denique incarnationis dominicae
+870, Lugdovicus, Lotharii imperatoris filius,
+Romae coronatus est, ab Adriano ejusdem urbis
+pontifice, indeque in partes perrexit Beneventanas. <hi>[Ib. a. 870.]</hi> 
+ Karolus vero eodem anno Viennam
+obsedit et cepit; et inde rediens, nativitatis dominicae
+festivitatem apud beati Medardi monasterium celebravit. <hi>[Ib. a. 872.]</hi> 
+ Ipsa proinde tempestate Basilius,
+quem Michael Constantinopolitanus imperator
+sibi consortem asciverat, ipsum interfecit, et ejus
+sibi imperium usurpavit. His etiam diebus Dani
+<pb ed="PL" n="875Csq"/>
+pyraticam exercentes, duce Alstagno per portum
+Flandrensium emergentes, vi magna Franciam invaserunt,
+et Vermendense atque Noviomense territorium
+ita penitus attriverunt, ut et sancti Quintini
+martyris monasterium flammis exurerent et nichil
+extra portam civitatis Noviomensis illesum et incontaminatum
+relinquerent. Sed et omnes ad quas pervenire
+potuerunt ecclesiae extra municionem locatae
+ab eis sunt favillatae. Erat quippe Francia militum
+presidio nuda, quia ejus robur in bello Fontanido
+nuper deperierat. Unde rex Karolus cum prefato
+tyranno fedus pepigit, et hostem, quem ferro nequibat,
+auro conpescuit. Quo federe securus Alstagnus
+a Francorum terra per oceanum pelagus Italiam
+tendens, Lunae portum attigit, et ipsam urbem continuo
+<pb ed="PL" n="876D"/>
+cepit. Qua potitus, per numerosa annorum
+curricula ibidem deguit, regique familiaris postmodum
+factus est, ex inimico amicus. Verum iste Alstagnus
+vulgo Gurmundus solet nominari.</p>
+<p>
+          <pb ed="PL" n="877A"/> <hi>[A. Bert. a. 872, 875, 876, 877.]</hi> Interea vero, id
+est anno incarnacionis Christi 873, Romae Adrianus
+papa defungitur, et Johannes ejusdem urbis archidiaconus
+ei substituitur. Porro anno incarnacionis
+divinae 876, papa Johannes Karolum regem, ut Romam
+tenderet invitavit, et venientem in ecclesia
+sancti Petri favorabiliter coronavit. Tunc etiam secundo
+imperiali corona coronatus et imperator Romanorum
+est appellatus. Anno quoque incarnacionis
+dominicae 877, Johannes papa Papiam venit, ibique
+illi Karolus obviam abiit, et Crucifixi magnam
+imaginem ex auro puro factam per eum Sancto Petro
+transmisit. <hi>[Hist. Sen.]</hi> Sed cum inde remearet,
+vitam veneno finivit; et Vercellis deportatus, in
+beati Eusebii basilica est sepultus; ubi et requievit
+<pb ed="PL" n="877B"/>
+annis 6. Sed demum ad Sanctum Dionisium est delatus,
+et ibidem honorifice tumulatus. [ <hi>A. Bert.</hi> ]
+Lugdovicus vero patrem suum Karolum audiens esse
+defunctum, proceres Franciae sibi protinus conciliare
+curavit, dans eis abbacias et comitatus et villas
+secundum cujusque postulacionem. Timebat enim
+propter suam ineptiam Francorum amittere regnum.</p>
+<p>Precedenti tamen anno, qui fuit annus incarnacionis
+dominicae 876, dum rex Karolus nepotis sui jus
+sibi subigere temptat, Danorum gens perfida per
+oceanum pelagus Sequanam ingressa, regnum Francorum
+secundo cepit infestare. Quorum Danorum
+erat dux Rollo, vir potentissimus, supranominati
+Gurmundi regis et archipyratae propincus. Qui primo
+<pb ed="PL" n="877C"/>
+inpetu sui adventus statim sibi Rothomagum subjugavit.
+Deinde fere per unum annum Parisiorum
+obsedit civitatem; sed tamen illam capere non potuit.
+Interim tamen Bajocas evertit, et urbem Meldensem
+expugnavit. Verum post annum unum, quo vaginam
+suae habitacionis egressus fuerat et omnem oram
+maritimam incendiis et rapinis contaminaverat, ab
+Anglorum rege invitatus, insulam illam expeciit, et
+per triennium ibi demoratus, eandem gentem sibi
+firmo federe colligavit. Quae res et vires ejus non
+mediocriter auxit et magnam rerum copiam ei subministravit.
+Porro Karolo Calvo successit filius ejus
+Lugdovicus.</p>
+<div type="textpart" n="2">
+          <head>2.</head>
+          <p>
+ Lugdovicus igitur post patris obitum obtinuit
+regnum Francorum anno incarnacionis divinae 877,
+<pb ed="PL" n="877D"/>
+et regnavit annis circiter tribus. [ <hi>A. Bert.</hi> et <hi>H. Senon.</hi> ]
+Hujus temporibus, anno videlicet incarnacionis
+dominicae 878, Johannes papa cum Formoso
+Portuensi episcopo veniens in Galliam, in Trecassina
+<pb ed="PL" n="878A"/>
+civitate generale sinodum celebravit. [ <hi>A.
+Flor.</hi> ] Anno vero sequenti eclipsis lunae contigit,
+cum esset luna 14 Idus Octobris. Eodem quoque
+mense secuta est etiam solis eclipsis, cum esset luna
+23. Et [] ipso anno Rollo, cujus supra meminimus,
+Anglorum auxilio fretus, per Sequanam et Ligerim
+perque Varumnam, tria majora Franciae flumina,
+quae oceano influunt, emergens secundo, tripertito
+exercitu, jam non more pyratico, sed libere
+terrestri prelio, Franciam pervadendo cepit infestare.
+Cooperuerunt itaque Dani superficiem terrae
+sicut locustae, nec erat facile cuiquam hominum eos
+prohibere. Igitur de navibus exilientes et huc vel
+illuc more rabidorum luporum discurentes, die natalis
+sancti baptistae Johannis urbem Namneticam
+<pb ed="PL" n="878B"/>
+adorsi concremant, et Gunhardum presulem
+sacra missarum sollempnia peragentem super aram
+martiris Ferreoli, quae est ad levam edis beati Petri
+apostoli matris eeclesiae ejusdem civitatis, obtruncant
+ <note>(an. 843)</note>. Demum vero urbe succensa
+ac depopulata, quasi tenpestas valida ceperunt hac
+illacque discurrere et omnia per quae vagabantur
+prosternere. Et Andegavensi urbe conflagrata,
+civitatem quoque Turonicam obsederunt. Sed tunc
+ab hostili pervasione beatissimi Martini meritis
+meruit liberari, cujus corpus paulo ante introductum
+fuerat intra menia ipsius urbis. Ipsum tamen sancti
+Martini monasterium, quod juxta urbem erat, concrematur;
+clerici fugantur, monachi disperguntur,
+et venerabile corpus sancti Martini Autissiodorum
+<pb ed="PL" n="878C"/>
+cum honore defertur <note>(an. 853)</note>. Hac etiam seviente
+procella urbs Cenomannica devastatur, et
+cenobium sanctae virginis Scolasticae extra murum
+urbis situm exustum est. Sed corpus ipsius sanctae
+virginis intra ejusdem urbis sinum est positum
+et conservatum. Multa preterea sanctorum corpora
+a Britannia et a Neustria in Galliam sunt translata
+et per urbes munitas atque castella locata; ubi
+etiam adhuc retinentur humata. Nam omnes fere
+clerici sive monachi terrae illius, tam crudeli clade
+perterriti, tutiora loca pecierunt, secum suas perferentes
+reliquias cum ecclesiasticis ornamentis. Eodem
+ quoque tempore Karoli Magni palacium, quod
+dicebatur Cassinogilum, inter Droht fluvium et Varumnam
+<pb ed="PL" n="878D"/>
+positum, dissipatum est et eversum.
+</p>
+          <p>
+            <pb ed="PL" n="879A"/>Porro Lugdovicus in tota vita sua nil strenue
+gessit. Regno tamen vix triennio potitus decessit,
+relinquens filium suum sibi successorem Karolum
+nondum adultum . Cui posuit tutorem et procuratorem
+Odonem, Roberti Andegavorum comitis
+filium [cf. <hi>H. Sen</hi> ]. Quem etiam postmodum regni
+proceres ad reprimendum impetum Danorum, qui
+tunc Franciam infestabant, regem, et fratrem ejus
+Robertum ducem inferioris constituere Burgundiae <note>(an. 888)</note>.
+Ille vero et regnum susceptum per annos
+12 ab hostibus diligenter tutare curavit, et pupillum
+Karolum clementer donec adolesceret educavit. Quibus
+<pb ed="PL" n="879B"/>
+expletis, anno incarnationis divinae 891 decessit;
+et Karolus jam adultus illi successit. Erat
+etiam in illis diebus in superioris Burgundiae partitibus
+alter nobilis dux, nomine Richardus, [HUGO
+VIRD.] qui ab exsecucione justiciae Justiciarius appellabatur;
+et erant ei tres filii, Rodulfus videlicet,
+Boso et Hugo. Quorum Rodulfus postmodum rex
+Franciae fuit, et Boso Galliae superioris quae Comata
+vocatur. In Romana vero cathedra Johanni papae
+Leo successit, et Leoni Benedictus, et Benedicto
+Gregorius quintus.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>3.</head>
+          <p>
+ Karolus vero, qui Simplex cognominatur, paternum
+cepit disponere regnum anno incarnacionis
+dominicae 891, et regnavit annis ferme 30. Cujus
+ in diebus Rollo Danorum dux, conscensis
+navibus, per Sequanam et Sagunnam, Galliae maxima
+ flumina, tendens ad superiora, Burgundiae et
+Arvernorum fines intravit, et usque ad Clarmuntem
+Arvernorum urbem totam regionem diversis calamitatibus
+<pb ed="PL" n="880A"/>
+replevit, et copiam rerum omnium exinanivit.
+His etiam diebus Parisius, Meldis, Belvacus et
+ceterae urbes Franciae vastantur et depopulantur.
+Tunc etiam <note>(an. 865)</note> sepenominatus Rollo per provinciam
+Senonensem ad inferiora descendens, Floriacum
+venit. [DIEDERICUS.] Verum [ ante biduum
+quam illuc pertingeret, ejus adventus ad
+noticiam Floriacensium pervenit monachorum. Qui
+statim Aurelianis citissime fugiendo pervenerunt,
+et intra ipsam urbem, in ecclesia sancti presulis
+Aniani, sancti Benedicti preciosum ac venerabile
+corpus deposuerunt, donec ille malignancium
+impetus pertransiret. Erat enim tunc Aureliana
+civitas et bellicosis civibus plena et muris firmissimis
+diligenter accinta. Inpius autem ille cetus Danorum
+<pb ed="PL" n="880B"/>
+ Floriacum adveniens, sexaginta ibi sacri
+ desiderii monachos repperit et quosdam cum
+eis ecclesiae servitores; quos mox gladio trucidavit,
+ipsumque sancti patris Benedicti cenobium prius
+devastatum effera rabie concremavit. Sed eadem
+nocte pius pater Benedictus in sompnis apparuit
+cuidam comiti nomine Gissilolpho, qui ejusdem
+monasterii erat advocatus, et dixit ad eum:
+ « Eia comes! quare te tanta timiditas sive ignavia
+oppressit, ut tuae advocationis locum Floriacum ita
+dimitteres indefensum, ut servi Domini ibi jaceant
+inhumati, a gentilibus interfecti? »  Cui comes:
+ « Quis, inquid, es tu, pater? »  At ille:  « Ego sum
+frater Benedictus, qui de Beneventanis finibus in
+Galliam translatus, propriam requiem in Cassino
+<pb ed="PL" n="880C"/>
+ monte sprevi, et hunc locum Floriacensis
+monasterii elegi, ut lucerna disciplinae monasticae
+per meam corporalem coessentiam universae innotesceret
+Galliae. Surge ergo quantocius, et esto vir
+fortis et belliger robustus, et insequere dorsa crudelium
+paganorum, qui et locum meum violaverunt
+et igni combusserunt, insuper et monachos meos
+et collibertos interfecerunt, et impune, pro pudor!
+evaserunt. »  Ad hec comes:  « Quomodo, inquid,
+possum vel insequi quos jubes vel predam
+excutere, qui non habeo tempus congregandi satellites
+meos? »  Cui pater sanctus:  « Noli, inquid,
+<pb ed="PL" n="881A"/>
+anxiari propter paucitatem militum! tantum accelera,
+et arripe clipeum cum his qui tibi adsunt hominibus,
+et insequere velocius, nichil metuens, quia
+ego ero tecum ut ambiam latera tua; et immunis
+ab hostium telis, victor famosus reverteris. »  His
+dictis, comes evigilavit; secumque quae viderat
+et audierat prudenter pertractans, celeriter surgit,
+et arreptis armis, cum suis hostes insequitur, tanti
+patris animatus sponsione. Maximoque impetu
+subito super eos irruit, et hostes adgressus,
+captivos emancipavit, predam excussit, et victor letabundus
+absque lesione aliqua est regressus.
+Qua expleta victoria, Floriacum est ingressus, et
+non sine lacrimarum copia interemptorum tumulavit
+corpora, illud psalmigrafi conmemorans:  « Effuderunt
+<pb ed="PL" n="881B"/>
+sanguinem sanctorum, et non erat qui sepeliret. » 
+Quod factum postmodum pervenit ad noticiam
+Karoli regis Francorum videlicet qualiter
+comes Gissilolphus, sancti Benedicti advocatus, cum
+paucis hostium multitudinem prostravisset, predam
+excussisset, vinctos enodatos reduxisset, et victor
+illesus remeavisset. Moxque predictus comes advocatus
+ ante regem affuit, remque per ordinem
+sicut egerat illi retexuit, testem sibi advocans
+Deum, quia in hora congressionis beatissimus pater
+Benedictus, monachili habitu revestitus, caballum
+cui insidebat conscendit, et in tota illa congressione,
+uti pius propugnator promiserat, frenum
+tenuit et equum rexit scutumque rotavit et illum
+illesum cum suis omnibus ab hostili acie reduxit.
+<pb ed="PL" n="881C"/>
+Quod audiens rex, Dominum glorificavit, et Floriacum
+perveniens, lamentum desolacionis dedit; et
+post hec munificencia regali copiosum subsidium
+restaurationis adhibuit. Data denique, ut dignum
+erat, tocius restaurationis uberrima copia, in
+unius anni spacio pene totum monasterium in pristinum
+renovatum est modum. Porro quedam ecclesia
+intra castrum Floriacum erat constructa et in
+honore sancti Petri apostolorum principis consecrata,
+quae divina gratia ab incendio remanserat inviolata.
+Evoluto denique anno [], monachi qui ad
+Aurelianam confugerant urbem, consilium inierunt,
+ut beati corpus Benedicti in inicio adventus Domini
+ab urbe Aurelianensi navigio reportarent, et illud
+in prefata sancti Petri basilica, quae intacta ab igne
+<pb ed="PL" n="881D"/>
+remanserat, eo usque collocarent, donec eorum officinae
+regulari more perficerentur. Statuto igitur
+die conventus episcoporum et abbatum non minimus
+Aurelianis advenit, quatinus thesaurum Domini,
+sancti corpus videlicet Benedicti, secundum condictum
+ proprium reportarent ad locum. Acceperunt
+igitur viri timorati sacrum corpus sancti Benedicti,
+et imposuerunt navi. Quae cum tantae sanctitatis
+<pb ed="PL" n="882A"/>
+honus suscepisset, miro modo totum illud
+Ligeris spacium, quod ab Aurelianensi civitate usque
+ad Floriacum protenditur, sursum versus absque
+gubernatore et humano remige sine offendiculo decurrere
+cepit, ut crederes Christum in navi cum
+apostolis sedentem et elementis potestative inperitantem.
+Depositis igitur sacris pignoribus in antefata
+sancti Petri basilica, celebratoque sollempniter
+divino misterio, quique in sua rediere cum gaudio.
+Ipsa vero dies pridie Nonas Decembris esse
+dinoscitur, in qua, quamdiu hujus mundi spera volvitur,
+honor et memoria tantae gloriae per totam
+Galliam celebratur.
+</p>
+          <p>
+            <pb ed="PL" n="882C"/>Post paucos denique dies prefatus Rollo disposuit
+obsidere Carnotum. Preerat urbi eodem tempore
+sacerdos venerandus nomine Wantelinus. Qui
+audiens advenientium opinionem hostium perfidorum,
+orabat sanctam Dei genetricem Mariam, ut
+illam ab imminenti periculo protegeret civitatem.
+Expeciit eciam ambos Burgundiae duces, scilicet
+Richardum atque Robertum, et Pictavensem marchionem
+Eubalum, petens ut suo adventu miseris
+<pb ed="PL" n="882D"/>
+civibus prestarent auxilium. Et cum inde redisset,
+Rollo veniens cum numerosa hominum caterva, urbem
+fortiter inpugnare cepit. Et cum jam eam intrare
+pararet, ecce Dei nutu Richardus dux cum
+Francis et Burgundionibus hostes adgressus, cepit
+eos repente proterere et incautos hac illacque dispergere.
+Wantelinus etiam bajulans reliquias sanctae
+Dei genetricis, egressus patentibus portis una
+<pb ed="PL" n="883A"/>
+cum ferratis militibus, urgebat eos adtencius. Sicque
+prefatus tyrannus Dei virtute superatus et victus,
+cum magno detrimento Rodomum est regressus.</p>
+<p>Quem Franco ejusdem urbis archiepiscopus videns
+divino verbere graviter afflictum, ut eum consolaretur
+accessit. Et primum quidem ejus animum blandis
+sermonibus delinivit, ac demum de suis malis actibus
+studuit increpare, et ad extremum cepit illum
+ad fidei et religionis catholicae cultum sagaciter invitare.
+At Rollo ejus sermonibus emollitus et Dei verbere
+pariter castigatus, illi protinus adquievit.
+Quod memoratus episcopus festinanter regi Karolo
+nunciare curavit; videlicet quod sepefatus tyrannus
+Dei esset gratia mitigatus et cor ejus ad christianismum
+suscipiendum aliquatenus emollitum.
+<pb ed="PL" n="883B"/>
+Aderat ibi forte, cum hec predictus regi referret
+episcopus, Rotberbus Burgundiae dux; qui per
+eundem episcopum Rolloni mandare curavit, quod si
+christianus effici vellet, ipse eum ex sacro fonte
+susciperet et ei suum nomen inponeret. Itaque tandem
+res ad effectum perducta est. Loco quippe et
+tempore prefinito, dux Rotbertus cum ceteris Galliae
+proceribus ad eum veniens, illum a sacro fonte levavit,
+et imponens ei suum nomen, eum magnificis
+muneribus honoravit. Demum vero rex Karolus desponsavit
+illi filiam suam nomine Gillam, dans illi
+jure beneficii Neustriam. quam nunc Normanniam
+vocitamus, a fluvio Andelle usque ad oceanum mare.
+Anno ergo incarnacionis dominicae 912, Franco
+Rothomagensis archiepiscopus catholica fide diligenter
+<pb ed="PL" n="883C"/>
+inbutum sepefatum Rollonem unda baptismatis
+purificavit, et dux Rotbertus illum a salutifero
+fonte suscepit. Et ex illo tempore mansit memoratus
+princeps Christi fidelissimus cultor, cujus ante
+fuerat crudelissimus persecutor. Baptizatus autem
+est anno 36, cum Franciam venerat depopulaturus.</p>
+<p>Ipso proinde anno corpus beati Martini ab Altisiodero
+ad Turonicam relatum est urbem. Cujus ecclesiam
+nuper concrematam optimates urbis reedificaverunt,
+et ne leviter amplius ab hostibus opprimeretur,
+muro cinxerunt.</p>
+<p>Rex quoque Karolus pontem mirae firmitatis super
+Sequanam extrui fecit, positis in utrisque capitibus
+castellis artificiose fundatis, ubi presidia collocavit.
+<pb ed="PL" n="883D"/>
+Quibus patratis, materiam []. quietis arripuit; et ocio
+desidiaque resolutus. <hi>[FLOD. a. 920.]</hi> Haganonem
+quendam militem de mediocribus sibi consiliarium
+adsumens, procerum suorum consilium spernere cepit.
+Igitur Hagano, quem insperatae opes nimium
+provexerant, lateri ejus adsistens, regni negotia disponebat.
+Quod omnes pene Francorum proceres videntes
+et indigne ferentes, regem deseruerunt. Herbertus
+etiam Vermendensium comes montem Laudunum
+illi abstulit <note>(an. 920)</note>. Memoratus quoque
+<pb ed="PL" n="884A"/>
+Rotbertus Burgundiae dux contra eum rebellare cepit;
+et veniens ab Burgundia cum valida militum
+manu, super Axona fluvium sua temptoria fixit. <hi>[FLOD. a. 922.]</hi> 
+ Karolus vero resedit super fluviolum
+Saram. Sed cum cotidie ducis Rotberti virtus
+excresceret, regis autem decresceret, Karolus cum
+amico suo Haganone trans Mosam latenter proficiscitur. <hi>[HUGO FLAV.; FLOD. l. l.]</hi> 
+ Porro post hec prefatus
+Rotbertus a quibusdam Galliae episcopis diademate
+regio se coronari, partim minis, partim extorsit
+blandiciis, anno incarnacionis dominicae 924.
+Eodem etiam anno Herveus Remorum archiepiscopus
+obiit, et Sevulfus, ejusdem ecclesiae archidiaconus,
+illi successit.</p>
+<p>
+            <pb ed="PL" n="884B"/> <hi>[FLOD. a. 923.]</hi> Sequenti vero anno rex Karolus
+cum sui regni Lothariensibus Mosam transiens, contra
+prefatum regem Rotbertum ad Attiniacum venit.
+Rotbertus quoque rex contra eum processit, et super
+Axonam sub urbe Suessonica sua fixit temptoria. Sed
+Karolus cum suis Lothariensibus repente super eum
+irruit. Ibique Rotbertus in ipso belli exordio non minori
+fortunae impetu destitutus quam fuerat elatus,
+perimitur <note>(an. 923)</note>. [HUGO VIRD.] Verum ubi post
+bellum Lotharienses ad sua reversi sunt, Herbertus
+comes regem Karolum dolo cepit et Perona direxit,
+ibique illum per totum quinquennium vinculis tenuit
+inretitum. Finito vero quinquennio ibidem Karolus
+spiritum exalavit, et in ecclesia beati Fursei tumulariam
+<pb ed="PL" n="884C"/>
+habuit sepulturam <note>(an. 929)</note> [cf. <hi>Hist. Sen.</hi> ].</p>
+<p>[HUGO FLAV.] Habebat prefatus rex filium nomine
+Lugdovicum, ex Agiva Anglorum regis susceptum
+filia. Qui metuens paternae calamitatis involvi procella,
+mare transiens latuit in Anglorum terra. Vacillabat
+igitur Gallia, cum Hugoni, Roberti nuper defuncti
+ducis filio, qui post pro bonis actibus magni
+nomen promeruit, puerilis obsisteret etas quominus
+regias assumeret infulas, et Herberti cunctos teneret
+odium. Unde quidam regni proceres adunati Rodulfum,
+Richardi Justiciarii filium, a Burgundia evocatum,
+regio sublimavere solio <hi>[cf. AIMOIN. FLOR. c. 3]</hi>.</p>
+<p>[FLOD. h. a.] Prefati preterea Karoli regis temporibus,
+id est anno incarnacionis dominicae 922, Berengarius
+<pb ed="PL" n="884D"/>
+Longobardorum imperator regno ab optimatibus
+suis exturbatus est, et Rodulfus Cisalpinae
+Galliae rex ab eis in regnum susceptus. Hac preterea
+tempestate Rollo, qui et Robertus, princeps
+Normannorum, senio confectus et longa milicia fatigatus,
+defunctus est <note>(an. 927)</note>, relinquens filium
+suum Guillelmum sibi successorem. Circa hoc quoque
+tempus <note>(an. 936)</note> obiit Henricus imperator, et
+Otho ejus filius successit ei. <hi>[FLOD. 937.]</hi> Defunctus
+est etiam Rodulfus Jurensium et Cisalpinae
+<pb ed="PL" n="885A"/>
+Galliae rex, et successit illi filius ejus Conradus.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>4.</head>
+          <p>
+ Rodulfus igitur, Richardi ducis filius, sicut
+premissum est, regno Francorum potitus est adhuc
+superstite Karolo rege, anno incarnacionis dominicae
+926, et regnavit annis 16. Hic regni solium
+assequtus, ei in cohercendis malefactoribus fuit severus
+et in regno tuendo sagacissimus. [HUGO FLAV.]
+Hic denique primo regni sui anno in Aquitaniam est
+profectus <hi>[an. 924.--FLOD.]</hi>, eo quod Willelmus comes
+ejusdem provinciae dedignabatur illi se subdere.
+[FLOD.]. Igitur tandem pervenere ambo supra Ligerim
+in pagum Augustidunensem, et discurrentibus
+utrimque viris nobilibus, comes prefatus regi se subdidit.
+Unde rex illi Bituricensem pagum cum civitate
+donavit. In eodem etiam loco dedit Hugoni, filio
+<pb ed="PL" n="885B"/>
+defuncti ducis Rodulfi, Cenomannensium civitatem.
+</p>
+          <p>Eodem etiam anno Huni Berengario duce, quem
+Langobardi dudum a regno suo depulerant, Italiam
+depopulantur, et Papiam urbem opulentam et populosam
+igne succendunt. Quibus patratis, juga montium
+ transeuntes, Galliam infestare ceperunt <hi>[cf.
+FLOD. a. 926]</hi>. Ab ipsis quippe multa monasteria
+sunt destructa, et eorum terrore corpus sancti Remigii
+intra Remensis civitatis menia fuit delatum atque
+transpositum. <hi>[Ib. a. 924.]</hi> Verumptamen Rodulfus
+Cisalpinae Galliae rex et Hugo Viennensis comes,
+eos per devia montium agitantes, Tholosanam
+provinciam petere compulerunt. Ubi prefatus
+Berengarius a suis perimitur, et ita Gallia ab eorum
+<pb ed="PL" n="885C"/>
+infestatione liberatur.</p>
+<p>Anno proinde regni prefati regis Rodulfi quinto
+Herbertus Vermendensium comes defecit ab illo. <hi>[Ib. a. 931.]</hi> 
+ Rex vero Rodulfus, juncto sibi Hugone
+Magno, quoddam ejus castellum Dominicum nomine
+cepit et diruit. Porro sexto regni ipsius anno Raimundus
+et Herminigaudus, potentissimi Gothiae principes,
+necnon et Lupus Wasconum comes regis vassalli
+efficiuntur. <hi>[Ib. a. 932, 933.]</hi> Sed et Vienna civitas
+Burgundiae illi reddita est. Per idem etiam tempus
+comes Normannorum Guillelmus, Rollonis filius,
+sepefato regi Rodulfo se commisit proprio voto.</p>
+<p>Anno vero incarnacionis dominicae 931, Britones
+in Cornu Galliae constituti, adversus Normannos, quibus
+subditi erant, insurgentes, ducem illorum interemerunt
+<pb ed="PL" n="885D"/>.
+ <hi>[Ib. a. 931.]</hi> Quod audiens Willelmus
+Normanniae princeps, terram illorum hostiliter
+intrans duriter devastavit. Et Berengerium quidem,
+eorum ducem potentissimum, sibi reconciliavit,
+Alanum vero, alterum ducem illorum, a terra fugavit,
+et sic totam Britanniam denuo sibi vi vindicavit.</p>
+<p>[HUGO FLAV.] Rex vero Rodulfus anno incarnacionis
+<pb ed="PL" n="886A"/>
+dominicae 936, sine liberis est defunctus []. Quod
+audiens rex Anglorum Altannus, Willelmo principi
+Normannorum legatos cum muneribus misit, ut Lugdovicum,
+Karoli Simplicis filium, cum consilio procerum
+Francorum patris revocaret in regnum <note>(an. 936)</note>.
+[FLOD.] Quod ille gratanter suscepit et feliciter consumavit.
+Cum Hugone enim Magno et comite Herberto
+aliisque Francorum proceribus prefatum juvenem
+apud Boloniam ipsis maris littoribus contiguam
+ suscepit, et usque ad montem Laudunum
+perduxit. In [] cathedra vero Romanae ecclesiae Johanni
+papae Leo, et Leoni Stephanus, et Stephano
+Martinus, et Martino successit Agapitus. Hoc preterea
+floruerunt in tempore famosi Galliae episcopi Adalbero
+Mettensis et Fulbertus Carnotensis</p>
+        </div>
+<div type="textpart" n="5">
+          <head>5.</head>
+          <p>
+ Lugdovicus igitur, Karoli filius Simplicis, coronatus
+est favore prefatorum principum ab Artaldo
+Remorum archiepiscopo, anno incarnacionis domini
+nostri Jesu Christi 936, et regnavit annis ferme 18.
+[FLOD. HUGO. FLAV.] Hic desponsavit sororem suam
+nomine Mathildem Conrado regi Burgundiae, dans ei
+jure dotalicii Lugdunensem Burgundiae urbem.
+<pb ed="PL" n="886C"/>
+Dedit etiam partem regni Lothariensis Otthoni imperatori;
+Ottho vero dedit illam Henrico fratri suo. Rex
+vero Lugdovicus imperatoris Otthonis sororem nomine
+Gerbergam duxit uxorem. Hugo quoque, Roberti
+ducis filius, alteram Othonis sororem, Henrici
+imperatoris filiam, sortitur uxorem.
+</p>
+          <p>[FLOD.] Anno denique incarnacionis dominicae 937,
+celi pars ardere visa est, et Hungarorum persecutio ab
+eadem parte per Franciam est insecuta; qua villae et
+agri sunt depopulati, et domus et basilicae sunt conflagratae.
+Eodem etiam anno Rodulfus Jurensis et
+Cisalpinae Galliae rex obiit, et ei parvulus filius Conradus
+in regno successit.</p>
+<p> <hi>[Ib. a. 940.]</hi> Regni quoque Lugdovici anno quinto
+Hugo Magnus Remorum obsidens urbem, Artaldum
+<pb ed="PL" n="886D"/>
+ipsius urbis episcopum a sua sede depulit, et Hugonem,
+Herberti comitis filium, ei sustituit. Sequenti
+vero anno comes Herbertus est defunctus et apud
+Sanctum Quintinum sepultus <note>(an. 943)</note>. Odo etiam
+abbas Cluniacensium ac Floriacensium Turonis eodem
+defunctus est anno. Qui dum esset vir eloquens
+et litterarum sciencia pollens, inter alia quae fecit
+<pb ed="PL" n="887A"/>
+opuscula, sermonem etiam illum de sancto edidit
+Benedicto, cujus istud est exordium: <hi>Festiva beatissimi
+Benedicti sollemnitas.</hi> Post cujus decessum
+beatus Majolus suscepit regimen Cluniacensis ecclesiae.</p>
+<p>[FLOD.] Hac preterea tempestate, anno videlicet incarnationis
+dominicae 943, Arnulfus comes Flandrensium,
+Guillelmum, Rollonis filium, principem
+Normannorum, ad colloquium invitatum, mala fraude
+peremit apud castellum Pinchiniacum juxta fluenta
+Somene. Erat Guillelmo ex concubina filius
+nomine Richardus. Rex vero Lugdovicus, audita
+nece prefati principis, cogitabat, quomodo illam Normanniae
+partem quae jacet super Sequanam suum redigeret
+in dominium. Tunc accersito Hugone Magno,
+<pb ed="PL" n="887B"/>
+dedit ei Ebroicacensem et Bajocacensem Normanniae
+urbes tali condicione, ut de reliquo honore sibi adjutor
+existeret, quatinus jam dictam Normanniae partem ipse
+rex ad suum retorquere posset dominium. Condicto
+denique die abiit rex, ut obsideret Rothomagensem et
+Hugo Bajocacensem Normanniae urbes. Bernardus
+denique quidam Normannus in illis diebus, vir valde
+callidus et versutus, arcem custodiebat Rothomagensem.
+A quo rex Rothomagum veniens pacifice receptus
+est. Verum regi in urbe moranti prefatus dolose
+suggessit Bernardus, ut memoratum ducem Hugonem
+a Bajocacensi obsidione recedere faceret et
+totam Normanniam in suum dominium retineret.
+Quod rex statim facere curavit. Unde discordiae fomes
+inter regem pullulavit et ducem. Proinde Hugone
+<pb ed="PL" n="887C"/>
+ab urbe discedente, rex ilico eam ingreditur.
+Et dum ibi paucis diebus suum refecisset exercitum,
+rursus Rotdomum remeavit. Et assumens ibi
+sepefatum adolescentem Richardum, secum usque
+Laudunum perduxit. Sed dum demum a rege neglegenter
+tractaretur, quidam miles ejus Osmundus nomine
+ipsum adolescentem Richardum furto sublatum
+perduxit primum ad castrum Codiciacum, ac
+demum restituit hominibus atque parentibus suis.
+Quod ubi rex conperit, Rodomum reversus, susceptus
+est pacifice. Interea vero Normanni miserunt ad
+regem Danorum nomine Aygroldum, ut Richardo
+comiti suo consanguineo, quem rex exheredare volebat,
+succurrere festinaret. Qui continuo affuit, et
+<pb ed="PL" n="887D"/>
+regi Ludovico mandavit, ut sibi obviam ad colloquium
+veniret. Deceptus igitur rex consilio Bernardi
+comitis Silvanectensis et alterius Bernardi Rothomagensis,
+cujus supra meminimus, qui fraudem noverant,
+venit obviam pagano Aygroldo regi Danorum,
+nichil suspicans mali. Perfidus autem Aygroldus super
+regem ad se venientem repente irruit, eumque
+inparatum inveniens, pene omnes ejus milites interemit.
+Statimque ex Lugdovici parte interfectus est
+<pb ed="PL" n="888A"/>
+Herluinus, Monasterioli castri comes nobilissimus,
+et cum eo strenuissimi comites undeviginti
+militesque non pauci. Quod cernens rex Lugdovicus,
+solus fugere cepit; sed a Normannis, quod sibi
+esse fideles sperabat, est retentus et sub custodia
+Rhodomo positus. Tunc regina Girberta Hugonis
+Magni expetivit suffragia. Quam ille reverenter suscepit,
+et demum de regis ereptione tractare cepit.
+Porro Normanni filios regis dari sibi obsides quesierunt,
+nec aliter regem se dimissuros asseruerunt. <hi>[FLOD. a. 945.]</hi> 
+ Mittitur ad reginam pro pueris.
+Illa minorem regis filium mittens, majorem denegat
+se esse missuram. Datur igitur obses regis minor
+filius; et ut rex dimittatur, Wido etiam Suessionorum
+episcopus sese pro obsidem dedit. Tunc rex
+<pb ed="PL" n="888B"/>
+sepedictum adolescentem Richardum de terra Normannorum
+revestivit, et sic a Normannia recessit.
+Hugo vero Magnus regem a Normannis suscipiens,
+nequaquam liberum abire permisit; sed comiti Tetbaudo
+suo illum conmisit vassallo. Qui tamdiu illum
+custodia septum tenuit, donec rex montem Laudunum
+Hugoni Magno habendum concessit.</p>
+<p> <hi>[Ib. a. 946.]</hi> Post hos autem dies Theotilo, Turonicae
+urbis venerandus episcopus, ad Laudunum
+montem causa exigente properavit. Sed dum ad propria
+remearet, in ipso itinere gravi cepit egritudine
+deficere. <hi>[Ib. a. 945.]</hi> Et cum jam ultimum exalaret
+spiritum, apparuit signum quoddam luminis
+per aera discurrens, cubitum longitudinis habere visum,
+cujus lumine ad depellendas noctis tenebras
+<pb ed="PL" n="888C"/>
+sufficienter perfuncti sunt qui funus ejus deducebant.
+Talique potiti solamine, per milia fere ducenta
+Turonicam usque corpus ejus pertulerunt ad
+urbem. Sicque in monasterium sancti Juliani, quod
+idem vir sanctus summa instituerat religione, juxta
+sepulcrum donni Odinis abbatis reverenter est humatus;
+et exinde ipsum templum divinis miraculis
+illustratur.</p>
+<p> <hi>[Ib. a. 947.]</hi> Anno denique decimo regni Lugdovici
+ipse rex Aquisgrani palatio cum Ottone imperatore
+sanctum pascha celebravit, et ab eo magnifice muneratus
+in Franciam remeavit. <hi>[Ib. a. 949.]</hi> Proinde
+rex Lugdovicus anno regni sui terciodecimo Laudunum
+inprovisus aggreditur, et nocturno silencio
+<pb ed="PL" n="888D"/>
+muro machinis latenter ascenso et dirutis portarum
+seris, oppidum ingreditur. Turrim tamen, quam ipse
+nuper ad portam castri fundaverat, capere non potuit;
+quam ideo a civitate seclusit, ducto intresecus
+muro. Hugo vero hoc conperto ilico illo affuit; et
+introducens in arcem custodes cum sufficiente victu,
+obviam perrexit Conrado Lothariensium duci.
+Dux vero inter regem et Hugonem treucas posuit
+usque ad mensem Augustum. Indeque reversus rex
+<pb ed="PL" n="889A"/>
+Lugdovicus, Remis revertitur; ubi Adalbertus, filius
+comitis Herberti, ad eum veniens, ipsius vassallus
+efficitur. <hi>[Ib. a. 951.]</hi> Demum vero anno quintodecimo
+regni sui ipse rex Lugdovicus Aquitaniam cum
+exercitu peciit. Sed antequam ingrederetur eam, Karolus
+Constantinus Viennae princeps et Stephanus
+nominatissimus Arvernorum episcopus ad eum venientes,
+sui efficiuntur. Guillelmus Pictavensis etiam
+illi obviam venit, et ejus se felicitate commisit. Post
+hec quoque rex Lugdovicus anno regni sui decimo
+nono egressus a monte Lauduno, Remensem veniebat
+ad urbem. <hi>[Ib. a. 954.]</hi> Et ecce antequam ad
+Axonam fluvium pervenisset, apparuit ei quasi lupus
+gradiens ante illum. Quem eum insequeretur, admisso
+vivaciter equo, prolapsus graviter conteritur,
+<pb ed="PL" n="889B"/>
+ac inde Remis defertur. [HUGO FLAV.] Ibique diu langore
+protracto decubans, defunctus est, et sepultus
+apud Sanctum Remigium, duobus liberis superstitibus,
+Lothario scilicet et Karolo [], quos ei genuerat
+Gerberga, soror Othonis imperatoris. Quorum Lotharius
+patri successit, Karolus vero privatus senuit.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>6.</head>
+          <p>
+ Lotharius igitur, Lugdovici filius [FLOD.], Remis
+ab Artaldo archiepiscopo consecratus patri successit,
+anno incarnacionis divinae 954, et regnavit
+annis viginti et tribus. Porro anno incarnacionis
+dominicae 956, Richardus, filius Guillelmi
+principis Normannorum, filiam Hugonis ducis duxit
+uxorem. [FLOD.; <hi>Hist. Sen.</hi> ] Eodem tamen anno memoratus
+<pb ed="PL" n="889C"/>
+dux, Hugo videlicet Magnus, est defunctus
+et apud Sanctum Dionisium tumulatus, relinquens
+filios tres, quos ei genuerat filia imperatoris Othonis,
+Hugonem, Othonem et Henricum. Quorum Hugo
+ducatum Franciae sortitus est, et Otho Burgundiae.
+[HUGO FLAV. FLOD.] Anno proinde incarnacionis
+divinae 962, Henricus imperator Romam
+pergens, ab Otthaviano papa, qui Agapito successerat,
+imperiali corona coronatus est. Verum non
+multo post Romani a sua sede depulerunt memoratum
+papam Otthavianum [cf. HUGO FL.], et substituerunt
+ei Johannem quendam. Quod audiens
+imperator Romam rediit, et prefatum Johannem judicio
+synodali deposuit. [FLOD.] Eodem etiam anno
+<pb ed="PL" n="889D"/>
+Vulfaudus [] abbas ecclesiae sancti Benedicti Floriacensis presul efficitur Carnotensis. Cujus viri temporibus Mabbo quidam Britannorum episcopus beatissimi confessoris et presulis Pauli corpus a Britannia ad Floriacense detulit cenobium cum multis ornamentis.
+</p>
+          <p>
+            <pb ed="PL" n="890B"/>Sequenti vero anno Normannorum comes Richardus
+ depopulatus est Carnotensem et Dunensem
+terram super comitem Tetbaldum. Tetbaldus quoque
+Normannicos fines ingressus, Ebroicacensem cepit
+<pb ed="PL" n="890C"/>
+civitatem. Sed dum inde revertitur, Richardus
+transmeato amne ad casas Hermentrudis in portu
+fluminis Seccanae super eum irruit, et superatum de
+terra sua effugavit. Demum quoque Danos, Alanos
+et Deiros sibi in auxilium advocans, tamdiu prefatum
+debellavit Tetbaldum, donec ipse Tetbaldus
+Ebroicacensem illi reddidit civitatem. Quibus patratis,
+barbari a Richardo bene remunerati, relicta
+Gallia reversi sunt ad propria.</p>
+<p>Hac preterea tempestate <note>(an. 1030)</note> Rodulfus,
+Conradi regis filius, sine liberis defunctus est. Cujus
+sororem nomine Gillam Henricus imperator sortitus
+uxorem, ipsius regnum suum posuit in dominium
+.</p>
+<p>[HUGO FLAV.] His etiam ferme diebus obierunt Odo
+<pb ed="PL" n="890D"/>
+Turonorum et Herbertus Meldorum et Trecorum comites
+et Willelmus Pictavorum. Rex quoque Lotharius
+anno regni sui vicesimo tertio vivendi finem
+fecit; successitque ei filius ejus Lugdovicus <note>(an. 986)</note>.
+[ <hi>Hist. Sen.</hi> ] Obiit autem Lotharius rex anno incarnacionis
+dominicae 976, et sepultus est Remis
+apud Sanctum Remigium.</p>
+<pb ed="PL" n="891A"/>
+</div>
+<div type="textpart" n="7">
+          <head>7. </head>
+          <p>
+Lugdovicus itaque, Lotharii filius, regnum
+Francorum adeptus anno incarnacionis divinae 986,
+regnavit annis duobus. [ <hi>Hist. Sen.</hi> ] Porro iste Lugdovicus
+ sine sobole defunctus est <note>(an. 991)</note>, et
+sepultus Compendio in basilica beati Cornelii martyris.
+Quo mortuo, patruus ejus Karolus cupiens
+nepoti succedere, a proceribus Franciae et maxime
+ab Ascelino Laudunensi episcopo pessimo proditore
+--prefati enim Karoli esse consiliarius videbatur--
+apud urbem Silvanectensem custodiae traditus
+est cum duobus filiis suis Karolo atque Ludovico <note>(an. 991)</note>.
+In qua positus custodia non multo post
+defecit. Quo defuncto, modo dicti duo adolescentes
+ad inperatorem Romanum fugerunt, apud quem et
+defuncti sunt. <hi>[AIMOINUS FLOR. II, 1.]</hi> Franciae vero
+<pb ed="PL" n="891B"/>
+proceres Hugonem Franciae ducem, Magni Hugonis
+filium, assumentes, Noviomo illum regio sublimavere
+solio, eodem anno, quo prefatus rex obiit Lugdovicus <note>(an. 987)</note>.
+Sicque deficiente secunda regum
+Francorum linea, translatum est regnum in terciam
+generacionem, Dei hoc optante judicio, qui quos
+vult elevat et quos vult humiliat. Merovingi quippe
+a Meroveo rege quondam illi reges nuncupabantur,
+qui primi regnaverunt in Franciam. Quae progenies
+regum perduravit usque ad regem Hildricum, qui
+etiam alio nomine Childericus nominatur. Cujus palatio
+prefuit Pipinus, filius Karoli Tuditis. Porro
+rex Childericus cum esset inutilis et ineptus, judicio
+Zachariae Romani pontificis a Francorum proceribus
+in monasterium est detrusus et monachili tunica
+<pb ed="PL" n="891C"/>
+palliatus, et Pipinus regali solio sublimatus. Pipino
+vero successit filius ejus Karolus Magnus, qui eciam
+postmodum Romanorum extitit imperator. Sed et
+Karolo successit Lugdovicus Pius imperator. Qui
+cum quatuor genuisset filios, imperium suum illis
+divisit; unde inter eos magna discordia crevit; et
+commissum est ab eis bellum Fontanidum in Burgundia
+die ascensionis dominicae. In quo prelio
+magnus ex utraque parte contritus est exercitus.
+Karolus tamen, eorum frater junior, quem ceteri
+fratres exheredare volebant, victoriam obtinuit; et
+ab illo die usque in hodiernum diem regnum Francorum
+manet ab imperio Romanorum sejunctum ac
+separatum. De cujus Karoli regis stirpe fuerunt omnes
+isti reges, quorum hic actus expressimus, usque
+<pb ed="PL" n="891D"/>
+ad Lugdovicum istum, de quo modo pauca premisimus;
+qui cum sine liberis decessisset, proceres
+Franciae, sicut etiam paulo ante premisimus, provecxerunt
+super se Hugonem Magnum, Hugonis ducis
+Franciae filium.
+</p>
+        </div>
+<div type="textpart" n="8">
+          <head>8. </head>
+<p>
+            <pb ed="PL" n="892A"/>Hugo igitur Francorum dux, Hugonis Magni
+filius, regni Francorum dignitatem adeptus anno
+incarnati verbi 987, regnavit annis circiter 11.
+[] [Porro iste Hugo ascivit sibi in consorcium
+regni Hugonem filium suum, qui a quibusdam
+Capet solet appellari. Qui cum septem annis cum
+patre regnasset, decessit adhuc superstite rege genitore
+suo.]</p>
+        </div>
+<p>[HUGO FLAV.] Anno denique incarnacionis dominicae
+983, imperator Otho secundus est defunctus
+[et Aquisgrani sepultus], et successit ei filius
+ejus tercius Otho. Qui cum in Romana sede papam
+constituisset, Johannes Crescentius, unus de nobilibus
+Romanorum, illum apostolica sede privare
+presumpsit. Quod prefatus audiens imperator, Romam
+venit, et papam illum sicut presumptorem et
+destructorem sanctae Romanae ecclesiae violenter ac
+turpiter a sede deposuit, et occiso Crescencio, Gerbertum
+ibidem ordinari precepit. Qui propter scienciam
+<pb ed="PL" n="892C"/>
+qua pollebat quasi per quosdam gradus in ecclesia
+sancta per intervalla temporum meruit exaltari.
+Nam primum Remensium, ac demum Ravennacium
+adipisci meruit presulatum; ad ultimum
+vero apostolica sublimitatus est in cathedra, ubi
+etiam sedit per annorum multa curricula.</p>
+<p>Anno eciam incarnacionis divinae 988, imago
+Crucifixi intra urbem Aurelianensem in ecclesia
+sanctorum apostolorum Petri et Pauli posita lacrimare
+visa est. Sequenti vero anno memorata civitas
+igne conflagrata est. Sed Arnulfus ejusdem urbis:
+venerabilis episcopus sua sollercia sanctae Crucis
+reparavit ecclesiam. Ipsa etiam tempestate Roma
+maxima ex parte igne conbusta est, et ecclesia
+sancti Petri vastari cepit ab eodem incendio. Et cum
+<pb ed="PL" n="892D"/>
+jam ibi nichil humana prevalerent auxilia et trabes
+lamminis aereis coopertae arderent, omnis plebs urbis
+ibidem adcurrens apostolorum cepit implorare
+suffragium. Et mox ignis sopitus est et extinctus.</p>
+<p>Anno [] proinde incarnacionis dominicae 994 
+<pb ed="PL" n="894A"/>,
+ecclesia sancti Martini Turonis concremata
+est. Pro qua Herveus, ejusdem ecclesiae thesaurarius,
+vir nobilis atque sanctissimus, extruxit a
+fundamentis hanc quam nunc cernimus ecclesiam
+miro decore. Porro rex Francorum Hugo anno regni
+sui undecimo Miliduni defungitur <note>( <hi>an.</hi> 996)</note>, et in
+ecclesia sancti Dionisii tumulatur, relinquens sibi
+successorem filium suum Rotbertum.</p>
+<div type="textpart" n="9">
+          <head>9.</head>
+          <p>
+ Rotbertus igitur, Hugonis regis filius, patri suo
+<pb ed="PL" n="894B"/>
+successit in regno anno incarnacionis dominicae
+995, et regnavit annis 34. Hic [] fuit vir mansuetus
+et admodum litteratus, habuitque uxorem sapientem
+nomine Constanciam, filiam Guillelmi Tholosani
+comitis, quae genuit ei quatuor filios, Hugonem
+videlicet, Henricum, Odonem atque Robertum.
+Iste proinde rex anno incarnacionis dominicae 997,
+Burgundiam cum triginta milibus hominum intravit,
+et Guillelmum comitem Transsagunnanum,
+qui ab eo defecerat, graviter devastavit, et ejus terram
+sibi vi maxima subjugavit.
+</p>
+          <p>[HUGO FLAV.] Anno denique incarnacionis Christi
+1002, imperator Otho tercius est defunctus, et successit
+ei filius ejus Henricus. Porro iste Henricus
+anno regni sui septimo, incarnacionis vero
+dominicae 1011, a Benedicto papa in urbe
+Romana imperiali corona meruit coronari.</p>
+<p>
+            <pb ed="PL" n="894D"/>Anno quoque incarnacionis dominicae 1003, Abbo
+ venerabilis Floriacensium abbas propter zelum
+regularis disciplinae, quem sectabatur, apud
+quamdam ipsius cenobii possessionem in Wasconia
+<pb ed="PL" n="893A"/>
+sitam martirizatus est. Ad cujus nunc tumulum
+divina gratia magna fiunt miracula. Cui successit
+domnus Gaulinus [, qui etiam postmodum Bituricensium
+obtinuit presulatum. Cujus temporibus,
+anno scilicet incarnacionis Christi 1026,
+concrematum est Floriacense cenobium; sed insistente
+memorato Gaulino archipresule Biturigensium,
+infra biennium est restauratum et enceniatum.
+Extruxit etiam ibidem ipse Gaulinus turrim
+ex quadris lapidibus ad occidentalem prefatae ecclesiae
+plagam; sed tamen eam morte preventus consummare
+non potuit. Intulit proinde in eadem
+ecclesia porcionem non modicam sudarii domini
+nostri Jesu Christi, et inclusit illam in aurea dextra,
+<pb ed="PL" n="893B"/>
+quam his versibus decorari fecit extrinsecus:
+<l>
+<pb ed="PL" n="893Bsq"/> <hi>Gaudia leta fert manus ista,</hi> </l>
+<l> <hi>Sindone Christi plena refulgens.</hi> </l>
+Fecit et alia multa, quae recensere per singula
+longissimum est.</p>
+<p>
+            <pb ed="PL" n="895A"/>Sed et Rotbertus rex regnum suum venustavit
+edificiis magnis et ecclesiis sanctis. Aedificavit []
+enim in urbe Aurelianensi basilicam sancti Aniani
+ et ecclesiam sanctae Mariae matris Domini inter
+murum et vallum. Sancti quoque Hylarii capellam
+edificavit ante palacium suum. In Aquilina
+etiam silva sancti Leodegarii extruxit ecclesiam, et
+sancti Medardi apud Vitriacum castrum. Sancti quoque
+Reguli basilicam edificavit in urbe Silvanectensi,
+et apud Augustidunum sancti ecclesiam Cassiani.
+Construxit etiam duas ecclesias sanctae Dei genetricis
+Mariae, unam in Stampensi castro et alteram in
+<pb ed="PL" n="895B"/>
+Pisciaco. Parisius denique construxit ecclesiam
+sancti Nicholai in palacio suo. Hujus etiam in diebus
+Fulco comes Andegavensium edificavit cenobium in
+honorem sancti Sepulchri in territorio suo. Idem
+quoque comes Fulco dimicavit cum Odone comite
+Carnotensium apud Pontilevium, ubi nunc
+habetur ecclesia sanctae Dei genetrici dicata. Iste
+Odo fuit Tetbaudi comitis filius, ex sorore Herberti
+Trecorum comitis progenitus. Et is Odo genuit alterum
+Odonem ex Berta, filia Conradi regis Burgundiae.
+Sed et comes Fulco genuit Gaufridum Tuditem.
+Porro iste Gaufridus construxit in suo territorio
+sanctae Trinitatis cenobium apud Vendocium castrum.</p>
+<p>
+            <pb ed="PL" n="895C"/>Anno preterea incarnacionis divinae 1026, Richardus,
+primi Richardi filius, Iherosolimam proficiscens,
+<pb ed="PL" n="895D"/>
+700 peregrinos secum duxit, quibus omnibus
+subsidia victus sufficienter amministravit.
+Iste etiam in Fiscannensi cenobio monachos posuit,
+et eis ad usum cotidianarium predia multa contulit.
+Qui ex hac vita decedens <note>(an. 996)</note>, reliquid sibi
+<pb ed="PL" n="896A"/>
+successorem filium suum Rotbertum. [HUGO FLAV.]
+Hac preterea tempestate firmata est pax quae treuga
+vocitatur. Statutum est etiam in sexta feria et in
+sabbato a carnibus abstinere.</p>
+<p>Porro [] rex Rotbertus cum jam se senio gravari
+conspiceret, Hugonem filium suum participem sui
+constituit regni <note>(an. 1017.--Cf. Ann. Flor.)</note>. Verum
+modo dictus Hugo sexto regni sui anno defunctus
+est <note>(an. 1025)</note>. Rex quoque Rotbertus non
+multo post Miliduni defungitur <note>(an. 1031)</note>, et apud
+Sanctum Dionisium sepelitur, relinquens sibi
+successorem filium suum Henricum. <hi>[Ann. Flor.
+a. 1013.]</hi> Porro instante obitu regis Rotberti pluviarum
+inundatione diversis in regionibus flumina
+excrevere; sed pre ceteris Liger suas metas preteriit,
+<pb ed="PL" n="896B"/>
+ita ut villas penetraret et casas everteret et ovilia
+cum ovibus raperet et ruricolarum nonnullos pueros
+interficeret. Cometes etiam septimo Idus Marcii
+per trium dierum spacium apparuit. Et sequenti
+anno grando mense Julio vineas et arbores contrivit.
+Unde e vestigio per triennium subsecuta tam
+valida fames, ut mures et canes ab hominibus vorarentur
+.</p>
+<pb ed="PL" n="896C"/>
+</div>
+<div type="textpart" n="10">
+          <head>10. </head>
+          <p>
+Henricus [] igitur patri suo succedens in regno
+anno incarnacionis dominicae 1032 [1031], regnavit
+annis 27. Hujus mater Constancia magnam
+regni porcionem post funus mariti in suum conabatur
+retinere dominium, urbem scilicet Silvanectensem
+et Senonensem et castellum Bistisiacum
+<pb ed="PL" n="896D"/>
+et Donnum Martinum et Puteolum et Milidunum
+et Pisciacum et Codiciacum. Multos etiam
+Franciae et Burgundiae proceres sibi conciliaverat et
+a filii fidelitate sejunxerat. Quod [] Henricus non
+tulit, sed adorsus Pisciacum, mox illud suum retorsit
+<pb ed="PL" n="897A"/>
+ad dominium. Demum vero Puteolum obsedit
+et cepit. Quod cernens Constantia, ab eo dextram expeciit.
+Post haec autem aggressus est rex Odonem
+comitem, et abstulit illi Gorniacum castrum.
+Senonicae quoque urbis partem, quam illi regina
+Constantia dederat, ad suum postmodum retorsit
+dominium.
+</p>
+          <p>
+            <pb ed="PL" n="897C"/>[HUGO FLAV.] Per [] idem quoque tempus, hoc est
+anno incarnationis Christi 1037, supradictus comes
+Canpaniae, Odonis filius, cum esset nepos ex sorore
+Rodulfi regis Burgundiae, et Rodulfus sine liberis
+decessisset, in honorem ejus irruit, et fines Burgundiae
+subintrans, obtinuit civitates et castella usque
+ad Jurum et ad montem Jovis, obseditque
+Viennam. Quae ea condicione ei a civibus reddita
+est, ut prestituto termino in eadem urbe rex appellari
+et coronari debuisset. Infra hoc tamen terminum
+expedicionem movit in regnum Lotharingiae,
+et Bar castrum cepit; et dimissis ibidem <choice><sic>guingentis</sic><corr>quingentis</corr></choice>
+militibus, ad alia se convertit. Porro Rodulfus rex
+Burgundiae regnum imperatori reliquerat cum lancea
+<pb ed="PL" n="897D"/>
+sancti Mauricii, quod erat insigne regni Burgundiae.
+Audiens vero imperator, Odonem Burgundiam
+invasisse, misit contra eum Gozelonem ducem
+tocius primae Reciae, qui et exercitum ejus fudit et
+ipsum Odonem multis laceratum vulneribus interfecit
+<note>( <hi>an.</hi> 1037)</note>. Ejus tamen corpus Turonis est perlatum
+ac tumulatum. Cui successere filii duo, Tetbaudus
+<pb ed="PL" n="898A"/>
+et Stephanus. Quorum Tetbaudus Carnotensem
+et Turonensem sortitus est urbes, et Stephanus
+factus comes Meldensium et Trecassinorum.
+Sed hii ambo postmodum, juncto sibi comite Vadensium
+Rodulfo viro bellicosissimo, contra regem
+Henricum rebellare ceperunt. Sed rex primum cum
+Stephano congressus, illum superavit, comite Rodulfo
+bellica sorte retento. Demum vero incitavit
+Goffridum Tuditem comitem Andegavensium contra
+Tetbaudum. Qui regis assensu urbem obsedit Turonicam.
+Quod audiens Tetbaudus, cum suis viribus
+ilico affuit. Cum quo Gaufridus congressus, illum
+protinus superavit et cepit cum septingentis et
+sexaginta militibus. Quem etiam tandiu vinculis tenuit
+compeditum, donec ab illo prefatam extorqueret
+<pb ed="PL" n="898B"/>
+civitatem.</p>
+<p>
+            <pb ed="PL" n="898C"/>Interea vero rex Medandicum Galerannum
+devicit et exheredetavit. Ipso etiam tempore Hugo
+Bardulfus, vir non contemnendae virtutis ac nobilitatis,
+contra regem Henricum Pitueris castrum
+munivit. Sed rex biennio illud obsidens ad dedicionem
+conpulit, et memoratum Hugonem honore
+spoliatum de terra effugavit.</p>
+<p>[HUGO FLAV.] Anno preterea incarnacionis dominicae
+1035, comes Rotbertus, Richardi principis Normannorum
+<pb ed="PL" n="898D"/>
+heres et filius, a Hierosolima rediens,
+apud Niceam urbem defunctus est, relinquens
+sibi successorem Willelmum filium suum. Qui a
+Normannis exheredatus, ad regem Henricum venit
+in Franciam, a quo benigne suscipi et postmodum
+feliciter meruit heredari. Anno [] quippe incarnacionis
+dominicae 1047, sepedictus rex Henricus cum
+<pb ed="PL" n="899A"/>
+tribus tantum milibus armatorum commisit bellum
+cum 30 milibus Normannorum, et eos superavit,
+et memoratum adolescentem Guillelmum eis vi
+superposuit.</p>
+<p>[HUGO FLAV.] Precedenti tamen tempore, hoc est
+anno incarnacionis dominicae 1045, Henricus imperator
+duxit uxorem Agnetem, Gillelmi comitis Pictavensis
+<pb ed="PL" n="899B"/>
+filiam, apud Bysuncium urbem. Per idem
+quoque tempus Leo papa in Galliam venit <note>(an. 1050)</note> 
+et ecclesiam sancti Remigii Remis consecravit.</p>
+<p>Rex etiam accepit in conjugium filiam regis
+Russorum Annam, quae [] ei tres genuit filios, Philippum
+videlicet, Hugonem atque Rotbertum. Quorum
+Rotbertus inmatura morte decessit. Ipse proinde
+rex Henricus construxit ecclesiam ante menia
+Parisiacae urbis, in honorem sancti Martini.</p>
+<p>
+            <pb ed="PL" n="899C"/>Hac denique tempestate quidam miles Normannus
+nomine Richardus, vir quidem strenuus et ingenuus,
+sed non magnae nobilitatis, cum quibusdam militibus
+suae gentis oracionis causa montem Garganum
+expeciit. Sed cum peragrata Apulia animadvertisset
+<pb ed="PL" n="899D"/>
+ homines ejusdem terrae esse desides et inertes,
+ibidem remansit et socios suos secum retinuit <note>(an. 1016-1017)</note>.
+Demum vero mandavit hominibus
+suae terrae, ut, si vellent diviciis et honoribus
+ditari, ad eum confluerent. At illi deni ac viceni ceperunt
+crebro ad eum confluere. Inter quos nepos
+prefati Richardi Rotbertus eo profectus est. Qui
+<pb ed="PL" n="900A"/>
+cum numero viribusque valde crevissent, magnam
+provinciae partem sua sibi subposuere industria.
+Verum memoratus Rotbertus cum esset vir ingenii
+acrioris, Siciliam et Calabriam postmodum suo sibi
+subjecit ingenio. Et cum vivendi finem fecisset <note>(an.
+1085)</note>, duos reliquit filios, Rotgerium et Buiamundum.
+Quorum Rotgerius dux nobilis fuit, et Buiamundus
+pene totum orbem fama suae replevit industriae.</p>
+<p>In Romana vero cathedra Leoni papae Benedictus,
+et Benedicto Johannes, et Johanni Clemens
+successit <note>(an. 1046)</note>. Porro contra istum Clementem
+Romani insurrexerunt, et eum a sua cathedra
+pepulerunt. Sed Henricus imperator hoc audiens
+Roman venit, et illum suae sedi restituit. Eodem tamen
+<pb ed="PL" n="900B"/>
+anno memoratus imperator ex hac vita decessit <note>(an. 1056)</note>,
+et Henricus tercius illi successit.
+Papae quoque Clementi Victor, et Victori
+Stephanus, et Stephano successit Nicholaus. Rex []
+autem Henricus anno incarnacionis dominicae
+1058 Philippum filium suum duodennem
+consecrari fecit die pentecostes Remis a Gervasio
+archiepiscopo, astantibus viginti duobus Franciae,
+Burgundiae et Aquitaniae archiepiscopis et episcopis
+et abbatibus multis. Affuerunt eciam duo Nicholai
+papae legati, Hugo videlicet Bisunciensis archiepiscopus
+et Hermenfredus Sedunensis episcopus.
+Sequenti vero anno (1060) defunctus est rex sepedictus
+Henricus, et apud Sanctum Dyonisium tumulatus,
+<pb ed="PL" n="900C"/>
+relinquens [] filio suo regi Philippo nondum
+adulto tutorem comitem Flandrensium Balduinum,
+virum sibi fidelissimum et honestum.</p>
+</div>
+<div type="textpart" n="11">
+          <head>11. </head>
+<p>
+            <pb ed="PL" n="900D"/>Philippus igitur regnum assecutus est Francorum
+anno incarnationis divinae 1059, regnavitque
+annis ferme 40. Cujus mater Anna, Henrici relicta,
+<pb ed="PL" n="901A"/>
+nupsit Rodulfo comiti, viro nobili et generoso.</p>
+        </div>
+<p>Et cum nondum esset rex Philippus adultus, quidam
+proceres Franciae Hispaniam intraverunt, et
+Barbastam urbem expugnaverunt atque ceperunt.
+Hac etiam tenpestate, hoc est anno incarnacionis
+dominicae 1065 [1066] cometes apparuit per trium
+spacia mensium; et eodem anno Willelmus comes
+Normannorum Anglis bellum indixit. Siquidem rex
+Anglorum Eduardus, cum non haberet filium,
+adoptaverat prefatum Willelmum, et suum ei reliquerat
+regnum [cf. HUGO FL.]. Quo defuncto, quidam
+comes Anglorum Hairaldus illum sibi preripuerat.
+Unde prefatus Willelmus copiosum adunavit exercitum,
+et cum septingentis navibus eo navigavit <hi>[an.
+<pb ed="PL" n="901B"/>
+1066]</hi>. Hairaldus autem audiens memoratum Willelmum
+Angliam intrasse, cum magno exercitu ei
+occurrit. Conmissum est igitur praelium, et pugnatum
+est acriter utrimque; sed tandem superatus est
+Hairaldus et occisus. In quo prelio habuit prefatus
+Willelmus in agmine suo centum quinquaginta milia
+hominum. Post bellum autem ilico Willelmus Lundoniam
+ expeciit, ibique die natalis Domini receptus
+et coronatus est.</p>
+<p>Hoc etiam anno (1067) Turonensium et Andegavensium
+proceres suo principi Gaufrido bellum intulerunt,
+et eum in ipsa quinta feria, quae parasceven
+antecedit, intra civitatem Andegavensium
+ceperunt custodiae et mancipaverunt. Hujus maliciae
+et prodicionis capita fuerunt frater ipsius Gaufridi
+<pb ed="PL" n="901C"/>
+Fulco et Gaufridus de Pruliaco et Rotbertus
+Burgundio et Adelardus Ticio, Rainaldus quoque de
+castro Guntarii et Girardus Belrai filius. Super
+quos irruit divina ulcio ipsa eadem die. Nam plebs
+ejusdem urbis una conspiratione, hora circiter
+nona, Gaufridum de Pruliaco interfecit. Rainaldus
+etiam de castro Guntarii et Girardus Berlai filius
+ipsa eadem die perempti sunt, et Adelardus Ticio
+igne crematus et Rotbertus in frusta dissecatus.
+Fulco vero comes, qui fratris honorem
+sibi rapuerat, formidans ne rex Philippus pro perpetrata
+<pb ed="PL" n="902A"/>
+nequicia super eum irrueret et honore privaret,
+Vastinensem comitatum ei reliquid.
+Porro Gaufredus et Fulco nepotes fuere Gaufridi Tuditis.
+Vastinensis enim comes Albericus, pater eorum,
+fuit gener ipsius. Tudites vero sine liberis defunctus
+est.</p>
+<p>Hac etiam etate <note>(an. 1067)</note> Balduinus comes Flandrensium
+vita decedens, filium suum Balduinum sibi
+successorem reliquid. Verum Balduinus junior paucis
+patrem supervixit annis (1070) sed successit
+illi Rotbertus patruus ejus. Non multo post
+quoque defunctus est Vadensium comes Rodulfus <note>(an. 1074)</note>,
+et successit ei Symon filius ejus. Qui
+et ipse paucis diebus patrem supervixit; in quibus
+<pb ed="PL" n="902B"/>
+tamen satis strenue seculo militavit. Demum vero
+divinitus inspiratus, mundi ponpam in ipso juventutis
+suae flore propter Dei amorem deseruit, et in exilium
+perrexit, et Roman expeciit <note>(an. 1082)</note>. Ubi
+positus, ad Deum migravit, et in portica sancti Petri
+honorabilem adeptus est sepulturam. Ipsa etiam
+tempestate <note>(an. 1066)</note> quidam adolescens Tetbaudus
+nomine, clarus genere, de territorio Senonico, castro
+Provinno, heremum expeciit; ubi et deguit per
+annos fere septem. Quibus expletis decessit [et in
+eum Dei spiritus requievit]; quem in quibusdam
+locis sepe magnis miraculis glorificare dignatur.</p>
+<p>Hac iterum tempestate Sarraceni duce quodam
+rege Juffeto nomine mare transeuntes, terram
+<pb ed="PL" n="902C"/>
+Audefunsi regis Galliciae et Asturicae occupaverunt.
+Audefunsus vero cum eis prelium conmisit;
+sed superatus est. Qui cum sciret omnes Gallos ad
+bellum posse celeriter excitari, misit in Galliam,
+mandans proceribus regni, quia nisi sibi ferrent auxilium,
+cum Sarracenis fedus componeret et christianismum
+desereret. Quod audientes Franci, certatim
+se preparaverunt et eo perrexerunt. Sarraceni
+autem eorum audientes adventum, pavore perterriti,
+unde venerant remeaverunt. Franci vero Hispania
+pervagata reversi sunt ad propria.</p>
+<p>
+          <pb ed="PL" n="903A"/>Interea vero rex Anglorum Guillelmus edificavit
+Cadomense cenobium in territorio suo, ditans illud
+possessionibus multis <note>(an. 1066)</note>. Guido quoque comes
+Pictavensis in modo dicta urbe fundavit et construxit
+cenobium unum in honorem sancti Johannis.
+Hac etiam tempestate quidam monachus nomine
+Girardus extruxit secus Ligeris flumen in territorio
+Autissioderensi sanctae Dei genetricis Mariae cenobium,
+quod de Karitate vocatur. Alter quoque monachus
+nomine Giraldus, vir sanctissimus, edificavit
+alterum sanctae Dei genitricis Mariae cenobium intra
+Dordoniam et Varunnam in territorio Burdegalensi,
+quod Silvae majoris vocatur. Guillelmus etiam abbas
+Floriacensis ipsam quam regebat ecclesiam, multis
+incendiis devastatam et senio pregavatam, novo
+<pb ed="PL" n="903B"/>
+jecto edificare cepit fundamento, sed morte prereptus
+consummare non potuit. Proinde [] rex Philippus,
+jam juventute robustus, cepit uxorem filiam
+ducis Frisiae, quae genuit ei domnum Lugdovicum,
+presentis temporis regem, et ejus sororem nomine
+Bertam. Porro anno incarnacionis dominicae 1041,
+Nicholao papae successit Alexander. Circa hos
+preterea dies <hi><note type="reference">(circa 1089)</note></hi> obiit comes Tetbaudus, et
+succeserunt illi duo filii ejus Stephanus et Hugo.
+Quorum Stephanus factus est Blesensium Carnotensium
+atque Meldensium comes, et Hugo Trecassinorum.
+Guillelmo quoque regi Anglorum <hi>(+ 1087)</hi> tres
+successere filii, ex Mathilde Balduini Flandrensium
+comitis sorore progeniti, scilicet Rotbertus, Guillelmus
+et Henricus, et Adela soror eorum. Quorum
+<pb ed="PL" n="903C"/>
+Rotbertus, quem privatus genuerat, factus est comes
+Normannorum; Guillelmus vero, quem rex factus
+genuerat, regnum ejus est assecutus. Adela autem
+soror eorum sortita est virum nomine Stephanum,
+comitem Carnotensium, Blesensium atque Meldensium.</p>
+<p>
+          <pb ed="PL" n="904A"/>Anno denique incarnacionis divinae 1074 [1073]
+Alexander papa decessit, et Hildebrandus,
+Romanae ecclesiae archidiaconus, illi successit, qui
+altero nomine Gregorius septimus appellatur. Consecratus
+est autem sine consensu et licencia imperatoris.
+Quod imperator moleste tulit. Papa vero
+noviter consecratus concilium celebravit <note>(an. 1074)</note>,
+in quo inter alia decreta talem sentenciam promulgavit <note>(HUGO VIRD. VIII, 412)</note>:
+ « Si quis episcopus
+vel abbas episcopatum vel abbatiam de manu alicujus
+laicae personae susceperit, nullatenus inter
+episcopos vel abbates recipiatur, nec ulla ei audiencia
+concedatur, nisi illam dignitatem, quam inlicite
+<pb ed="PL" n="904B"/>
+presumpsit, deseruerit. »  Quod decretum
+imperator tanquam adversus se prolatum existimavit.
+Interea vero Saxones contra imperatorem
+facta conspiracione <note>(an. 1077)</note> ducem quendam
+Rodulfum nomine regem creaverunt. Qui ilico ad
+papam direxit, pollicens illi, se omnem subjectionem
+servaturum fideliter, si suum illi favorem inpenderet.
+Cujus sponsionem papa libenter amplexatus
+est. Celebratoque postmodum alio concilio <note>(an.
+1080)</note>, Henricum imperatorem et omnes ejus fautores
+exconmunicavit, et regnum Italiae et Theuthonicorum
+ex Dei parte et sua ei interdixit, et ut
+nullus christianus ei sicut regi obediret prohibuit.
+Inprecatus est etiam, ut nec ipse nec fautores ejus
+in aliqua belli congressione aliquas vires vel victoriam
+<pb ed="PL" n="904C"/>
+obtinerent. Rodulfo vero ex parte Dei et sua
+ut regnum regeret concessit, et absolutionem omnium
+peccatorum suorum tam illi quam omnibus
+sibi fideliter adherentibus indulsit, et suam largitus
+est benedictionem. Imperator tamen non multo
+post cum Rodulfo congressus, illum peremit <note>(an.
+1080)</note>. Demum vero furens atrociter Romam venit
+anno incarnacionis dominicae 1084, et illam cepit
+et muros subvertit, et papam in turre Crescentis
+inclusit, et Ravennorum archipresulem ordinari
+precepit et in ecclesia sancti Petri sedere constituit,
+et eum Clementem appellari fecit. Gregorius
+vero inclusus in turre Crescentis, misit legatum ad
+Rotbertum ducem Apuliae, ut veniret et obsidionem
+<pb ed="PL" n="904D"/>
+ solveret. Quod ut imperator rescivit, ab
+<pb ed="PL" n="905A"/>
+Urbe cum prefato papa Clemente recessit. Post ejus
+discessum Rotbertus affuit, et papam Gregorium
+secum usque Salernum perduxit; ubi et deguit,
+donec ex hac vita migravit <note>(an. 1085)</note>. Quo apud
+Salernum ita decedente, clerus et populus, qui ei
+adherebat, Desiderium, montis Casini abbatem,
+in loco ipsius papam ordinaverunt, eumque Victorem
+nominaverunt. Qui non multo post defunctus est <note>(an.
+1088)</note>, adhuc Clemente superstite; et successit ei Odo
+Hostiensis episcopus, qui Urbanus est appellatus.</p>
+<p>Hac preterea tempestate, anno videlicet incarnationis
+dominicae 1087 quidam Barenses egressi ab
+Italia Anthiochiam negociandi gratia navigabant.
+Quo dum tenderent, Mirream ad urbem cum
+tribus navibus applicuerunt. Invenientesque illam
+<pb ed="PL" n="905B"/>
+Christi cultoribus vacuam--Turci quippe illam devastaverant
+--graviter doluerunt. Tunc divinitus
+animati fregerunt sepulchrum santi Nicholai <note>(an.
+1087)</note>, et tulerunt inde sanctissima ossa ipsius, et
+suam detulerunt ad urbem. In qua postmodum
+novam aedificantes ecclesiam, illud venerabile thesaurum
+deposuerunt. Anno preterea incarnationis
+divinae 1100 rex Anglorum Guillelmus,
+magnifici regis Guillelmi successor et filius, dum
+venationem exercet in silva quae adjacet Vindoniae
+urbi, a quodam milite sagitta percussus interiit.
+Ille tamen miles qui sagittam jecit illum inscientem
+percussit. Cervum quippe sagittare parabat; sed sagitta
+retrorsum acta regem insperate percussit et illum
+inopinabiliter interemit. Quod divino nutu contigisse
+<pb ed="PL" n="905C"/>
+non dubium est. Erat enim rex ille armis
+quidem strenuus atque munificus, sed nimis lascivus
+et flagiciosus. Verum, antequam interiret, magnis
+sibi signis preostensis, si voluisset, corrigi
+debuisset. Nam dum sibi subitus peccatis suis exigentibus
+immineret interitus, in eadem insula in
+qua manebat sanguinis unda fetida per spacium
+unius diei emanavit ipso presente, quod dicebatur
+ejus portendere mortem. Ipso etiam tempore apparuerunt
+alia signa stupenda in eadem insula, quibus,
+sicut jam dictum est, terreri et vitam suam
+corrigere debuisset. Quae juventa stolidus et honore
+superbus contempsit, et semper incorrigibilis
+mansit. Unde Dei justo judicio subita et intenpestiva
+morte preventus occubuit. Cui successit frater
+<pb ed="PL" n="905D"/>
+ejus junior Henricus, vir sapiens atque modestus.</p>
+<p>Precedenti tamen tempore, anno videlicet incarnacionis
+dominicae 1098 cum esset luna 25, stellae
+de celo cadere visae sunt pridie Nonas Aprilis, a
+media nocte usque ad auroram. Et eadem
+<pb ed="PL" n="906A"/>
+nocte Giraldus abbas Silvae majoris migravit ad
+Dominum. Eodem etiam anno (1095) Urbanus
+papa venit in Galliam, et magnum apud Clarummontem
+concilium mense Novembrio celebravit.
+Imperium enim orientale a Turcis et Pincenatis
+graviter infestabatur, et jam Capadocia minor et
+major et Frigia major et minor et Bithinia simul
+et Asia, Galacia quoque et Libia et Pamphilia et
+Isauria et Licia et insulae principales illarum regionum,
+Chio videlicet et Mithilena, ab eis captae
+tenebantur, et fiebant cotidie diversae cedes christianorum
+et derisiones in Christum dominum et in
+religionem nostram. Unde papa memorato concilio
+exortatus est Gallorum gentem, quam noverat bellicosissimam,
+ut viriliter oppressis fratribus succurrerent,
+<pb ed="PL" n="906B"/>
+ne eorum temporibus christianismus in
+Orientis partibus penitus deperiret. Asserebatque,
+gloriosam et ineffabilem mercedem in celo assecuturos
+esse eos omnes, qui cruce Domini insigniti
+propter hoc negocium exequendum peterent
+sanctum sepulchrum. Monebat etiam, ut
+antequam barbari Constantinopolitanam urbem
+sibi subjicerent, eo festinarent; in qua est statua,
+ubi Christus fuit ligatus et flagellatus, et
+clamis coccinea, qua fuit indutus, et spinea corona
+qua fuit coronatus, et flagellum quo fuit
+flagellatus, et arundo quam pro sceptro tenuit, et
+vestimenta quibus antequam crucifigeretur expoliatus
+fuit, et quedam porcio crucis in qua confixus
+pependit, et clavi quibus affixus fuit, et aliae simul
+<pb ed="PL" n="906C"/>
+sanctae reliquiae, quae magnum omnibus christianis
+generarent detrimentum si amitterentur. Denique
+omnes episcopi qui ibi aderant testabantur, omnes
+illos admiscendos sanctorum martyrum collegio,
+qui ab instanti procella christianismum defenderent,
+et absque dubio gloriosam in hoc seculo famam in
+eternum et in celo mercedem ineffabilem consecuturos.
+Ortabantur etiam, ut universi armis muniti
+succurrerent totis viribus pietatis fratribus christianis
+in periculo constitutis. Igitur non multo post
+videres inmensam plebis multitudinem a tota occidentali
+plaga catervatim eo voto spontaneo tendere,
+exercitum videlicet equitum ac peditum cum
+diversis telis et armis. Non pueros inprudentia, non
+<pb ed="PL" n="906D"/>
+senes debilitas, non mulieres sexus inbecillitas domi
+tenebat; sed omnes divinitus inspirati, non alicujus
+regis vel principis potestate conpulsi, explere
+tam laboriosum negocium alacriter properabant.
+Cum viris gradiebantur et feminae, necnon et pueri
+parvi. Potentiores tamen inter hos omnes et fama
+<pb ed="PL" n="907A"/>
+celebriores hii fuisse noscuntur. Ademarus
+Podiensis episcopus, Raimundus comes Sancti Egidii,
+Hugo frater regis Philippi, Rotbertus comes
+Normannorum, et alter Rotbertus comes Flandrensium
+et frater ejus Godofredus de Bolonia, Stephanus
+quoque comes Carnotensium, et Balduinus frater
+Rotgerii ducis Apuliae, et Bujamundus, et Tancredus
+ejus consobrinus, et Petrus quidam heremita,
+qui peditum magnum conducebat exercitum. Sed et
+cum his erant plures alii proceres ex diversis regionibus,
+quorum nomina nunc sigillatim recensere
+non necessarium est. Quos omnes, ubi Constantinopolitanam
+ad urbem convenere, suscipiens
+imperator magnis opibus honoravit, adeo ut munerum
+ipsius eorum nemo fuerit expers. Illi vero inde
+<pb ed="PL" n="907B"/>
+egressi, post multos labores ad Antiochiam pervenerunt <note>(an. 1098)</note> 
+ et eam per spacium octo mensium
+obsederunt. Quibus evolutis, et pluribus hinc et
+inde cotidianis concursibus interfectis, Deo auxiliante
+eam intraverunt. Turcus enim quidam, qui
+portam ipsius urbis custodire videbatur, tradidit
+eam illis, intromittens in ipsa latenter ante crepusculum
+lucis comitem Bauduinum et Bujamundum
+cum exercitu copioso. Quod cives videntes,
+timore percussi fugerunt confestim ad municionem.
+Preerat urbi amiralius nomine Cassianus.
+Qui protinus ad soldanum Persiae transmisit,
+ut ei succurreret. Porro christiani urbe potiti, magnam
+gentis profanae multitudinem detruncaverunt.
+Illi vero qui municionem intraverant novum circa
+<pb ed="PL" n="907C"/>
+se murum extruentes, magnis intus sese viribus
+defendebant. <hi>[Gesta IV, 21. Cf. BALD.]</hi> Soldanus autem
+Persiae Curbaram nomine, audiens quod
+christiani Antiochiam cepissent, congregavit exercitum
+magnum, in quo erat ammiralius Iherosolimitanus
+et rex Damasci, Turcique et Arabes et Sarraceni
+et Publicani et Agulani multi <note>(C. 23-33.)</note> Et
+ecce jam tercia dies inluxerat, quod christiani civitatem
+intraverant, cum ille perfidorum ibidem affuit
+exercitus. Nostri vero urbe egressi, instructi et armati
+eis curaverunt occurrere. Commissum est ergo
+prelium magnum in ipso civitatis introitu et protractum
+usque ad vesperum, et ex utraque parte
+cesi multi mortales. Sed ubi nox advenit, nostri intra
+<pb ed="PL" n="907D"/>
+muros se receperunt, et hostes haut longe sua
+fixere temptoria. Verum ipsa nocte quidam nostrorum,
+periculo quo artabantur intus et exterius perterriti,
+turpiter per murum se demittentes, fugere
+quam Deo spem suae salutis committere maluerunt.
+Illi vero qui remanserunt artabantur fortiter per
+dies 30, dum illi qui in municione erant positi eos
+urgerent desuper vehementer, et illi qui de foris
+erant pabulandi causa illos progredi modis omnibus
+<pb ed="PL" n="908A"/>
+prohiberent. Itaque ceperunt eis victualia deficere,
+et corripuit illos miserabilis fames. Unum enim ovum
+15 denariis vendebatur, et una gallina solidis 15,
+sed et caseus unus quatuor libris denariorum, et
+modicum panis uno bisancio, et una nux uno denario.
+Folia fici et cardui quidam pro summis edebant
+deliciis, et quidam caballorum et asinorum et
+camelorum carnibus vescebantur, et nonnulli coria
+animalium coquebant et manducabant. Et cum ita
+affligerentur per dies 30, quadam die in ipso diei
+crepusculo divinis sacramentis premuniti, omnes
+unanimes foras eruperunt et sex acies contra hostes
+ordinaverunt. In prima acie fuit Hugo Magnus cum
+his qui aderant Francis, et in secunda dux Godefredus
+cum hominibus suae terrae, et in tercia Robertus
+<pb ed="PL" n="908B"/>
+Normannus cum Normannis, et in quarta
+episcopus Podiensis cum Aquitanis, et in quinta
+Tancredus cum Langobardis et Italiae viris; et in
+sexta fuit Bujamundus seorsum cum agmine copioso,
+ut si forte christianos ab hostibus urgeri conspiceret,
+confestim se eis conjungeret et amminiculum
+ ferret. Videbatur quippe inter reliquos
+principes esse vir astuciae singularis. Porro intus
+Sancti Egidii comes remanserat Raimundus, vir
+egregius, cum aliquantis custodiens temptoria christianorum,
+ne Turci de municione descendentes
+ea sibi caperent aut comburerent. Curbaram quoque
+in duobus cuneis totum suum divisit exercitum.
+Tunc signo elato conflixere acies compositae, et
+cesi sunt plurimi ex utraque parte; sed tandem
+<pb ed="PL" n="908C"/>
+Curbaran Dei virtute perterritus fugit. Quod cernentes
+nostri, magno ad celum clamore sublato eis
+viriliter insistebant. Tunc et illi qui temptoria custodiebant
+ certatim omnes fugae se crediderunt, relinquentes
+temptoria sua. Nostri vero eos persequentes,
+quantum eis in ipsa die virium fuit ad insequendum
+et manus eorum valuerunt ad occidendum,
+tantum hostium prostraverunt, tantaque fuit cedes
+barbarorum illorum, ut vix pauci de tanto remanerent
+exercitu. Multi qui adfuerunt testati sunt, se
+vidisse exercitum magnum prodire de montaneis,
+quem precedebant sancti martires Georgius, Demetrius
+atque Mercurius, habentes equos albos et vexilla
+gerentes candida, qui una cum christianis barbarorum
+<pb ed="PL" n="908D"/>
+urgebant exercitum. Igitur hostibus innumerabilibus
+inopinabiliter fugatis et cesis, versus
+est christianus populus ad tentoria diripienda. Ubi
+multum auri repertum est et argenti, vini quoque
+et frumenti et farinae copia multa. Sed et equorum,
+mulorum, asinorum, camelorum, boum et ovium
+ibidem est inventa grandis numerositas. Quam colligens,
+ad civitatem tendebat alacris Deo amabilis
+populus universus. Tunc illi qui in arce erant hoc
+<pb ed="PL" n="909A"/>
+videntes, confestim se ducibus reddiderunt, inpetrata
+sibi vita et abeundi licencia. Demum vero
+paucis diebus reparati, ceperunt duces pariter tractare,
+cuinam suorum conmitterent urbem, donec
+peragerent iter sancti sepulcri. Et tandem tradita est
+conservanda Bujamundo, assensu tocius populi et
+consilio procerum sapientum. Interea vero Podiensis
+episcopus defunctus est et reverenter ibidem tumulatus.
+Actum est autem hoc bellum anno incarnacionis
+divinae 1098. Porro nocte illa quae bellum
+precessit, a parte aquilonis lux ingens in celo ardens
+apparuit, a prima noctis vigilia donec illucesceret,
+portendens humani sanguinis effusionem,
+qui in crastinum effundendus erat. Capta est igitur
+et retenta Antiochia a populo Dei tanta facilitate,
+<pb ed="PL" n="909B"/>
+quanta non potuisset capi ab ullo mortali imperatore,
+nisi Dominus voluisset. Est enim ampla et
+fortis, et clauditur duobus firmissimis muris. Est
+etiam capud tocius Syriae, et continet in se monasteria
+60; archiepiscopus quoque urbis ipsius preminet
+156 episcopis. Clauditur proinde ab oriente
+quatuor magnis montaneis, et ab occidente vallatur
+Farfar. Verum, dum operiuntur ibi milites Christi
+tempus oportunum, quo peragerent conpetenter iter
+sancti sepulcri, quidam miles nomine Raimundus
+Piletus, aggregatis sibi sociis, circumjacentem provinciam
+graviter devastavit. Comes quoque Sancti
+Egidii Abaram et Marram urbes munitissimas expugnavit
+et cepit. Godefridns etiam de Bolonia retinuit
+<pb ed="PL" n="909C"/>
+sibi Rohes et quedam castella quae erant per girum.</p>
+<p>Hiemis denique recedente tempore et veris remeante <note>(an. 1099)</note>,
+omnis Deo dilectus exercitus
+coadunatus est apud Antiochiam, et inierunt consilium,
+ut incoatum perficerent iter. <hi>[Gesta, c. 35-39.]</hi> 
+Tunc deinde progressi accelerabant ut ceptum peragerent
+iter. Et multis in itinere civitatibus captis,
+tandem Iherosolimam obsidione cinxerunt. Obsessa
+est itaque 8. Idus Junii; et obsedit eam Rotbertus
+comes Normanniae ad septenPorrotrionalem plagam urbis
+ipsius, juxta beati Stephani prothomartiris templum.
+Post eum vero fixit sua temptoria alter Rotbertus
+Flandrensium comes. Ab occidente quoque obsedit
+eam dux Godefridus et Tancredus, et a meridie,
+qua mons eminet illi, comes Sancti Egidii. Obsessa
+<pb ed="PL" n="909D"/>
+est itaque firmiter per sex epdomadarum intervallum.
+Intra quas epdomadas everterunt murum primum;
+duplici enim muro cingebatur. Transactis
+autem jam epdomadibus sex, feria sexta epdomadis
+septimae <note>(Jul. 15)</note>, hora itidem sexta, divinitus animatus
+christianus exercitus, scalis interiori muro
+applicatis, primum insiluit in eam ab illa parte qua
+residebat dux Godefridus et Eustachius frater ejus.
+<pb ed="PL" n="910A"/>
+Quod cives conspicientes et eis resistere non valentes,
+stupidi passim fugere hac illacque ceperunt.
+Christiani vero eos more pecudum detruncabant, et
+alii portas succidebant. Patefacto igitur introitu, introivit
+reliqua fidelium multitudo. Tunc cives majori
+formidine repleti atque turbati, tenplum Salomonis
+expecierunt. Christiani vero eos persequebantur
+feriendo et occidendo Redundabat sanguis
+ubique, sed maxime circa templum, ita ut milites
+Christi usque ad cavillas pedum in eo consisterent.
+Quod cernens ammiralis urbis, qui erat in turre David,
+tradidit se comiti Raimundo. Comes vero et
+eum et eos pariter qui cum eo erant inlesos conduxit
+usque ad Ascalonem. Porro milites Christi in ipso
+Domini templo auri et argenti et lapidum preciosorum
+<pb ed="PL" n="910B"/>
+invenere copiam magnam. [BALDERICUS]. Sed
+et in domibus urbis inventa est ab eis magna et
+inestimabilis gaza. Patrato ergo divina virtute tam
+preclaro triumpho, abierunt omnes gaudentes et pre
+nimio gaudio flentes ad Jesu Christi et Salvatoris
+nostri sepulcrum, obtuleruntque ibi dona devocionis
+suae. Altera vero die cesorum cadavera congregaverunt.
+Quorum moles tanta esse visa est, ut murorum
+altitudinem adequare videretur. Quae igne
+subposito conflagraverunt, ne fetor ipsorum aerem
+corrumperet et eis molestiam generaret. Igitur ille
+Deo amabilis christianorum exercitus in tota hac via
+inestimabili est usus successu. Nam cum nullo
+hostium agmine est congressus quod non exuperaverit,
+<pb ed="PL" n="910C"/>
+nullam urbem obsedit quam non expugnaverit,
+nullam gentem est aggressus quam non calcaverit.
+Unde magnam gloriam suis sibi meritis
+adquisivit. Nullus enim regum aut imperatorum per
+tam longum terrae spacium suos hostes invasit, aut
+adversus tantas gentes tam feliciter dimicavit. Quis
+naves, quis equos, quis arma, quis sumptus tantis
+hominum milibus preparare potuisset? Patet igitur,
+patet plane, quia solus Deus hunc triumphum per
+christianae plebis manum ideo voluit exercere, ut
+eorum fama longius diffunderetur ac cresceret.
+Ipse quippe sua virtute omnes illas gentes, si voluisset,
+potuisset subvertere aut uno temporis momento
+ad inferna demergere vel per suos angelos
+funditus extirpare. <hi>[Gesta c. 39.]</hi> Porro milites Christi
+<pb ed="PL" n="910D"/>
+regia virtute potiti, Godefridum, virum strenuum et
+honestum, regio diademate redimitum ibi reliquerunt,
+ut et hostes finitimos expugnaret et christianis
+circumquaque remanentibus in oportunitatibus subveniret.
+Consecraverunt etiam ibidem patriarcham
+quendam Arnulfum, clericum satis industrium ac
+benignum. Porro Iherosolima urbs regalis est [inter
+montes sita, habens ad occasum turrim David et ab
+<pb ed="PL" n="911A"/>
+orientali parte templum et a meridie montem Calvariae
+]. Est etiam quasi tocius orbis umbilicus,
+et habundat satis mediterraneis copiis nec fraudatur
+maritimis. Continet etiam in se domini et Salvatoris
+nostri sacrosanctum sepulcrum omnibus christianis
+excolendum. In ea quoque quondam sancta
+pullulavit ecclesia, et eam dominus noster Jesus
+Christus suo sanguine dedicavit. De qua hec tenuiter
+prelibavimus, quoniam plenitudinem hujus historiae
+scriptam esse alias jam cognovimus.</p>
+<p>Philippi vero regis adhuc temporibus, anno scilicet
+incarnationis dominicae 1102, defunctus est
+rex Iherosolimorum Godefridus, et successit ei frater
+ejus Balduinus. Obiit quoque Henricus imperator
+anno incarnacionis dominicae 1106.</p>
+<p>
+          <pb ed="PL" n="911B"/>Anno [] proinde incarnacionis dominicae 1108. rex
+Francorum Philippus, vir mitis et sapiens, Miliduni
+ positus decessit 3. Nonas Augusti,
+anno vitae suae 53, regni vero sui 41, et sepultus
+est apud Floriacense cenobium in ecclesia sanctae
+Dei genitricis Mariae et sancti pariter Benedicti, successitque
+ei filius ejus rex et miles strenuissimus
+Lugdovicus. Anno quoque eodem mortuus est Andefunsus
+rex Hispaniae, vir bellicosus et sapiens.</p>
+<p>
+          <pb ed="PL" n="912A"/>Hec modernorum regum actus scire volentibus
+nudis scripsi verbis atque simplicibus, multas res
+<pb ed="PL" n="912B"/>
+memorabiles exiguo claudens in codice. Obmitto
+tamen in hac historia multa quae scio, et multa quae
+nusquam apud Latinos repperiuntur. Unde liber iste
+minus quam debet continere videtur. Hinc tamen
+sciri potest series temporum et alia plura scitu dignissima.
+Sed hec cuncta, scio, despicient illi apud
+quos civica litterarum disciplina peregrinatur, et
+quorum scurrilitati comes est negligencia sive desidia,
+et illi simul qui breviata contempnunt, et quibus
+solent prolixa generare fastidium. Verumptamen
+hec omnia illis poterunt prodesse, quibus gratissimum
+est plurima nosse.</p>
+<p>
+          <emph> <hi>Explicit historia nova Francorum</hi>.</emph>
+</p>
+</div>
+</div></body></text></TEI>

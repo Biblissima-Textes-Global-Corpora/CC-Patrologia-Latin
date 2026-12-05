@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Hymni</title>
+      <author><persName>Elpis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Elpis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1847">1847</date>
+        <biblScope unit="volume">63</biblScope>
+        <biblScope unit="column" from="537A" to="538A"/>
+        <idno type="mlat-text">7750</idno>
+        <idno type="mlat-source">Elpis.Hymni4</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1140/2757/7750"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>HYMNUS I.</head>
+
+<pb ed="PL" n="537A"/>
+<l rend="indent">Decora lux aeternitatis auream</l>
+<l>Diem beatis irrigavit ignibus,</l>
+<l>Apostolorum quae coronat Principes,</l>
+<l>Reisque in astra liberam pandit viam.</l> 
+<l rend="indent">Mundi magister, atque coeli Janitor,</l>
+<l>Romae Parentes, Arbitrique Gentium,</l>
+<l>Per ensis Ille, Hic per Crucis victor necem</l>
+<l>Vitae Senatum laureati possident.</l> 
+<l rend="indent">O Roma felix, quae duorum Principum</l>
+<l>Es consecrata glorioso sanguine:</l>
+<l>Horum cruore purpurata, ceteras</l>
+<l>Excellis orbis una pulchritudines.</l> 
+<l rend="indent">Sit Trinitati sempiterna gloria,</l>
+<l>Honor, potestas, atque jubilatio,</l>
+<l>
+<pb ed="PL" n="538A"/>In unitate, quae gubernat omnia,</l>
+<l>Per universa saeculorum saecula. Amen.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>HYMNUS II.</head>
+<l>Beate Pastor Petre, clemens accipe</l>
+<l>Voces precantum, criminumque vincula</l>
+<l>Verbo resolve, cui potestas tradita</l>
+<l>Aperire terris coelum, apertum claudere.</l> 
+<l rend="indent">Egregie doctor, Paule, mores instrue,</l>
+<l>Et nostra tecum pectora in coelum trahe:</l>
+<l>Velata dum meridiem cernat Fides,</l>
+<l>Et solis instar sola regnet Charitas.</l> 
+<l rend="indent">Sit Trinitati sempiterna gloria,</l>
+<l>Honor, potestas, atque jubilatio,</l>
+<l>In unitate, quae gubernat omnia</l>
+<l>Per universa aeternitatis saecula. Amen.</l> 
+
+</div>
+</div></body></text></TEI>

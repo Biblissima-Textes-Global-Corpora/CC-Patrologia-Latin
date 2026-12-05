@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Testamentum</title>
+      <author><persName>Domnolus Cenomanensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Domnolus Cenomanensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">72</biblScope>
+        <biblScope unit="column" from="649D" to="652B"/>
+        <idno type="mlat-text">7958</idno>
+        <idno type="mlat-source">DomCen.Testam4</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1222/2958/7958"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Testamentum</head>
+<p>
+          <pb ed="PL" n="649D"/>Venerabili ecclesiae Cenomanicae clero Domnolus
+episcopus.</p>
+<p>Congruum nobis fuit ut votum desiderabile in
+charitatis vestrae notitiam poneremus: quia si consensus
+vester desiderium cordis nostri et decreta
+annuerit, credimus nullius ullo unquam tempore
+contrarietate a nobis pariter firmata posse convelli.
+<pb ed="PL" n="650D"/>
+Cum ergo pro salute populi vel custodia civitatis reliquias
+sanctorum martyrum Vincentii et Laurentii,
+intercedente praesumptione, ausi fuerimus deferre;
+sicut cum Dei adjutorio vel vestro eisdem locum dignitatis
+ereximus in culmine, ita petimus ut vestro
+pariter ditetur et munere. Et si sensus vester nobis
+contulerit charitatem hanc, paginola donationis,
+<pb ed="PL" n="651A"/>
+quam Aunulfum diaconum perficere unanimiter rogavimus
+conscribendam, vestro quaesumus ut firmetur
+robore: ut [quidquid nos] per hanc paginolam
+donationis constat delegasse, noncupata basilica habeat,
+teneat, possideat, [nec] quicunque loci hujus
+dignitatem perceperit, jure haereditario perpetualiter
+sibimet vindicet possidendum. Si ullo unquam
+tempore, aut pontifex civitatis, aut quaelibet persona,
+a nobis donata vel tradita de dominatione basilicae
+hujus abstrahere voluerit, incurrat maledictionem
+pro benedictione, et Domini nostri Jesu
+Christi, et sanctae Mariae semper virginis, et sanctorum
+apostolorum, vel omnium sanctorum martyrum,
+confessorum atque virginum, incurrat offensam;
+et voluntas nostra perpetim, auxiliante
+<pb ed="PL" n="651B"/>
+Domino, capiat firmitatem. Hoc ergo inserendum
+rogavi, ut qui voluntati meae obvius esse voluerit,
+maledictionem illam incurrat, quam propheta in
+<pb ed="PL" n="652A"/>
+psalmo centesimo octavo Judae cantavit; et praesens
+pagina maneat inconvulsa, quam pro rei firmitate
+manu propria subscripsi, et dominis et fratribus
+meis muniendam rogavi. Actum in Cenomanica civitate,
+anno undecimo regni domni nostri Chilperici
+regis, pridie Nonas Martii.</p>
+<p>Domnolus episcopus subscripsit. Germanus episcopus
+rogante clero subscripsit. Andoveus Andegavorum
+episcopus rogante Domnolo episcopus subscripsit.
+Leodulfus presbyter subscripsit. Aunulfus
+presbyter subscripsit. Leodericus presbyter subscripsit.
+Dinanius presbyter subscripsit. Drantius
+presbyter subscripsit. Injuriosus presbyter subscripsit.
+Meterius presbyter subscripsit. Cennius
+diaconus subscripsit. Romolus diaconus subscripsit.
+<pb ed="PL" n="652B"/>
+Datdeus diaconus subscripsit. Sennonteus diaconus
+subscripsit. Noso diaconus subscripsit.
+</p>
+</div>
+</div></body></text></TEI>

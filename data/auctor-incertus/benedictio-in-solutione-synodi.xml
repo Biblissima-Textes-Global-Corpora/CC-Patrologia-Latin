@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Benedictio in solutione synodi</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">147</biblScope>
+        <biblScope unit="column" from="153A" to="154A"/>
+        <idno type="mlat-text">10176</idno>
+        <idno type="mlat-source">AucInc.BeInSoS</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5144/10176"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Benedictio in solutione synodi</head>
+<p>
+          <pb ed="PL" n="153A"/>Christus Dei Filius, qui est initium et finis, complementum
+vobis tribuat charitatis. Amen.</p>
+<p> <emph>245</emph> Et qui vos [ <hi>ms.,</hi> nos] ad expletionem [ <hi>al.,</hi> 
+absolutionem] hujus fecit pervenire concilii, absolutos
+vos efficiat ab omni contagione delicti. Amen.</p>
+<p>Ab omni reatu liberiores effecti, absoluti [ <hi>al.,</hi> adjuti]
+etiam per donum Spiritus sancti, felici reditu
+vestrarum sedium cubilia repetatis illaesi. Amen.</p>
+<p>Semper proficiat cura vestra, ut quando judex venerit
+<pb ed="PL" n="154A"/>
+evigilet fides vestra, vigilantiae praemium de
+Domino receptura. Amen.</p>
+<p>Detque vobis potestatem praedicandi in populo, et
+quod aliis ore praedicatis, corde semper teneatis.
+Amen.</p>
+<p>Exaudiat vos Dominus in tempore orationis vestrae,
+et det vobis consilium rectitudinis, ut evadere mereamini
+supplicium Acherontis. Amen.</p>
+<p>Quod ipse praestare dignetur.
+</p>
+</div>
+</div></body></text></TEI>

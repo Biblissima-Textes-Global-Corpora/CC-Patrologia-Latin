@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Promissio apud Carisiacum</title>
+      <author><persName>Carlomannus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Carlomannus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="791B" to="792B"/>
+        <idno type="mlat-text">9686</idno>
+        <idno type="mlat-source">CaLuIiG.PrApCa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/20413/4657/9686"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>Petitio episcoporum ad domnum Karolomannum regem, quando ei se commendaverunt in Carisiaco</hi> V <hi>Idus Septembris, anno</hi> 882.</head>
+
+<pb ed="PL" n="791B"/>
+<p>A vobis perdonare petimus, ut unicuique de nobis
+et ecclesiis nobis commissis, secundum primum
+capitulum quod novissime in Carisiaco domnus
+imperator avus vester a se et a Patre vestro servaturum,
+consentientibus fidelibus illius ac patris vestri
+atque apostolicae sedis legatis, legente Gauzleno,
+denuntiavit, canonicum privilegium et debitam legem
+atque justitiam conservetis, et defensionem exhibeatis,
+sicut rex in suo regno <choice><sic>uuicuique</sic><corr>unicuique</corr></choice> et episcopo
+et ecclesiae sibi commissae per rectum exhibere
+debet, et quemadmodum continetur in scripto quod
+in Ferrariorum monasterio coram altare sancti Petri
+perdonastis, et manu propria una cum fratre vestro
+confirmastis.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head> <hi>Promissio domni Karolomanni regis aa supradictam petitionem.</hi> </head>
+
+<pb ed="PL" n="792B"/>
+<p>Promitto et perdono vobis, quia unicuique de vobis
+et ecclesiis vobis commissis, secundum primum capitulum
+quod novissime in Carisiaco domnus imperator
+avus meus a se et a patre meo servaturum,
+consentientibus fidelibus suis ac patris mei atque
+apostolicae sedis legatis, legente Gauzleno, denuntiavit,
+canonicum privilegium et debitam legem atque
+justitiam conservabo, et defensionem, quantum potuero,
+adjuvante Domino, exhibebo, sicut rex in suo
+regno unicuique episcopo et ecclesiae sibi commissae
+per rectum exhibere debet, et quemadmodum continetur
+in scripto quod in Ferrariorum monasterio
+coram altare sancti Petri perdonavi. In hoc, ut vos
+mihi secundum Deum et secundum seculum sic fideles
+adjutores et consilio et auxilio sitis, sicut vestri
+antecessores boni meis melioribus praedecessoribus
+extiterunt, secundum scire et posse.
+</p>
+</div>
+</div></body></text></TEI>

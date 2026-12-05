@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Constitutio Ariminensis</title>
+      <author><persName>Henricus II imperator</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Henricus II imperator</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">140</biblScope>
+        <biblScope unit="column" from="229D" to="232A"/>
+        <idno type="mlat-text">9833</idno>
+        <idno type="mlat-source">HeIiIm.ConAri</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1793/4804/9833"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Constitutio Ariminensis</head>
+<p>
+          <pb ed="PL" n="229D"/>Quoniam legibus cautum est ut nemo clericus jurare
+praesumat, alibi vero reperitur scriptum ut
+omnes principales personae in primo litis exordio
+subeant juramentum calumniae, nonnullis legum peritis
+res venit in dubium utrum clerici jusjurandum
+<pb ed="PL" n="230D"/>
+praestare debeant, aut alii personae hoc officium liceat
+delegare; quia illud constitutionis edictum, ubi clerici
+jurare prohibentur a Marco [Marciano] Aug.
+Constantino p. p. de Constantinopolitanis clericis
+promulgatum fuisse videtur, idcirco ad alios clericos
+<pb ed="PL" n="231A"/>
+pertinere non creditur. Ut ergo ista dubietas ab omnibus
+penitus auferatur, nos illam divi Marci [Marciani]
+constitutionem ita interpretari decrevimus, ut
+ad omnium Ecclesiarum clericos generaliter pertinere
+judicetur. Nam cum divus Justinianus jure decrevit
+ut canones Patrum vim legum habere oporteat, et in
+nonnullis Patrum canonibus reperiatur ut clerici
+jurare non audeant, dignum est ut totus clericalis
+ordo a praestando jurejurando immunis esse procul
+<pb ed="PL" n="232A"/>
+dubio censeatur. Quapropter nos, utriusque, videlicet
+divinae et humanae, legis intentione servata, decernimus
+ut non episcopus, non abbas, non presbyter,
+non cujuscunque ordinis clericus, non aliquis monachus
+vel sanctimonialis, in quacunque controversia,
+sive criminali, sive civili, jusjurandum compellatur
+qualibet ratione subire, sed suis idoneis advocatis
+hoc officium liceat delegare.
+</p>
+</div>
+</div></body></text></TEI>

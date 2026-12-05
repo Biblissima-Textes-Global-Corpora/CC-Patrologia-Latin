@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola</title>
+      <author><persName>Auctor incertus (Liberius papa?)</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus (Liberius papa?)</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1844">1844</date>
+        <biblScope unit="volume">8</biblScope>
+        <biblScope unit="column" from="1395B" to="1395B"/>
+        <idno type="mlat-text">6830</idno>
+        <idno type="mlat-source">AuInLiP.Episto11</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/912/275/6830"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola</head>
+
+<p>Studens paci et concordiae ecclesiarum, postea
+quam litteras charitatis vestrae de nomine Athanasii et
+caeterorum factas ad nomen Julii bonae memoriae episcopi
+accepi; secutus traditionem majorum, presbyteros
+urbis Romae Lucium, Paulum et Helianum e latere
+<pb ed="PL" n="1395B"/>
+meo ad Alexandriam ad supradictum Athanasium
+direxi, ut ad urbem Romam veniret: ut in praesenti
+id quod Ecclesiae disciplina exstitit <note>(f. exigit)</note>,
+in eum statueretur. Litteras etiam ad eumdem per
+supradictos presbyteros dedi, quibus continebatur,
+quod si non veniret, sciret se alienum esse ab ecclesiae
+romanae communione. Reversi igitur presbyteri
+nuntiaverunt eum venire noluisse. Secutus denique
+litteras charitatis vestrae, quas de nomine supradicti
+Athanasii ad nos dedistis, sciatis his litteris, quas ad
+unanimitatem nostram dedi, me cum omnibus vobis
+et cum universis episcopis Ecclesiae catholicae pacem
+habere: supradictum autem Athanasium alienum esse
+a communione mea, sive ecclesiae romanae et consortio
+litterarum ecclesiasticarum..
+</p>
+</div>
+</div></body></text></TEI>

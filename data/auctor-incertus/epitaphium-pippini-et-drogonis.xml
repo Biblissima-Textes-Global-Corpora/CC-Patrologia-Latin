@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium Pippini et Drogonis</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">121</biblScope>
+        <biblScope unit="column" from="983D" to="984D"/>
+        <idno type="mlat-text">9127</idno>
+        <idno type="mlat-source">AucInc.EpPiEtD</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/4104/9127"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium Pippini et Drogonis</head>
+
+<l>
+<pb ed="PL" n="983D"/>Quisque videns nostras solerti corde figuras,</l>
+<l rend="indent">Perspice quam subito defluat orbis bonos.</l> 
+<l>Rege sati fuimus, nomen qui nomine duxit</l>
+<l rend="indent">De Magni Magnus, de Karoli Karolus,</l>
+<l>Nec licuit totum vitae complectier annum,</l>
+<l rend="indent">Sed rapuit nostras debita mors animas.</l> 
+<l>
+<pb ed="PL" n="984D"/>Si genitor nostram dignaris visere tumbam,</l>
+<l rend="indent">Rex nostros obitus ne doleas petimus.</l> 
+<l>Terris sublati, placida regione locati,</l>
+<l rend="indent">Cum sanctis requie perpetua fruimur.</l> 
+<l>Vos nostri memores felices este parentes.</l> 
+<l rend="indent">Hoc Pippinus ego posco, simulque Drogo.</l> 
+
+</div>
+</div></body></text></TEI>

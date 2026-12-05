@@ -1,0 +1,3036 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Regula clericorum</title>
+      <author><persName>Petrus de Honestis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Petrus de Honestis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">163</biblScope>
+        <biblScope unit="column" from="703B" to="748D"/>
+        <idno type="mlat-text">10796</idno>
+        <idno type="mlat-source">PeDeHo.RegCle</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2165/5758/10796"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>PROLOGUS.</head>
+<p>Divini cultus amore in unum collecti, fratres charissimi, coepistis nobiscum diligenter inquirere utrum
+quis sanctorum Patrum propheticae et apostolicae doctrinae servans exempla, et scrutans interna, clericis
+in unum commorantibus, certam fixamque et sufficientem regulam et ordinis canonici singularum varietatum,
+quaeque negotia continentem dictaverit. Ubi sicut monachis in Regula monastica, sic clericis modus
+conversandi, et singula necessaria faciendi, ac quaeque debita, et ordini canonico congruentia, exhibendi
+haberetur certissimus. Quae omnia sic disposita, ut vestro sacro conventui visa sunt fore necessaria, quia
+invenire nequivistis, divina inspirante gratia, haec singula nobiscum pro captu et viribus vestris, partim ex
+divinae Scripturae aut sanctorum conciliorum auctoritate, partim ex usu quorumdam religiosorum virorum,
+aut locorum, partim prout melius arbitrari potuimus, coepistis statuere, statuta vestrae solummodo congregationi
+tradere, et tradita semper tenenda mandare. Quibus servandis cum sanctitas vestra satis intenderet,
+coepit super quibusdam eorum oblivione et diversitate immemorum oriri dubietas. Qua de re charitati
+vestrae mihi injungere placuit, ut haec omnia quae vel ex auctoritate divinarum Scripturarum, seu sanctorum
+conciliorum, vel ex consuetudine regularium locorum, sive virorum, vel ex vestrae devotionis religioso
+affectu, aut provido arbitrio, nobiscum vestris siquidem servanda tradidistis in unum digesta transcriberem;
+ne alicujus occasione ignaviae, vel mutari, vel relinqui unquam statuta deberent. Et ideo licet tantae
+rei me imparem et quasi inscium noverim, elegi tamen magis vestris praeceptionibus superbiam declinando
+obtemperare quam invidorum carpentes irrisiones evitare. Haec ergo quia ad pleniorem divinae legis observationem
+sancti Spiritus gratia favente, conscripta vestrae solummodo congregationi, prout petitis, servanda
+tradidimus etsi incomposita, tamen quia a nobis statuta, et vestro rogatu jussuque dictata sunt, benigne
+quaeso suscipite, suscepta servate, ut per ista ad altiorum praeceptorum verticem scandere, et postremo
+coelestis regni gloriam consequi valeatis; adjuvante Domino nostro Jesu Christo, qui cum Patre et Spiritu
+sancto vivit et regnat in saecula saeculorum. Amen.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>LIBER PRIMUS.</head>
+<div type="textpart" n="1">
+          <head>CAP. I. <hi>Quod clericorum ordo, levitarum et apostolorum vices teneat; et eorum vitam imitari, propriis quoque facultatibus, necnon voluntatibus renuntiare debeant.</hi> </head>
+<pb ed="PL" n="703B"/>
+<p>Clericorum ordinem in Ecclesia tribus leviticae locum
+tenere, et apostolicae dignitatis jura servare, et
+officia gerere, nemo sane sapiens dubitat. Unde certum
+est, eos levitarum, et apostolorum regulas et
+vitas imitari debere: quorum noscuntur locum tenere,
+dignitatem habere et officia gerere. Quae enim
+lex levitis, et quae a Domino regula datur apostolis,
+hanc eamdem catholicis pariter clericis, usque in
+finem mundi vices eorum supplentibus, indictam,
+<pb ed="PL" n="704B"/>
+nequaquam ambigitur. Equidem quod levitis interdicitur,
+adhuc in umbra gradientibus, quomodo nobis
+conceditur jam in veritate persistentibus, cum
+multa legamus illis fuisse permissa, quae nobis procul
+dubio sunt prohibita? Aaron itaque, et filiis ejus,
+caeterisque levitis a Domino dicitur:  « In terra filiorum
+Israel nihil possidebitis, nec habebitis partem
+inter eos; ego enim pars et haereditas vestra in medio
+filiorum Israel <note>(Num. XVIII)</note>. »  Et paulo post
+subsequitur:  « Filiis Levi dedi omnes decimas
+Israelis in possessionem pro ministerio, quo serviunt
+mihi in tabernaculo foederis <note>(ibid.)</note>. »  Et de
+<pb ed="PL" n="705A"/>
+eisdem post pauca:  « Nihil aliud possidebunt, decimarum
+oblatione contenti, quas in usus eorum et
+necessaria separavi <note>(ibid.)</note>. »  Et haec quidem in Veteri.
+In Novo autem Testamento, quid cuique sui
+discipulatus perfectioni adhaerere volenti dixerit, audiamus:
+ « Si vis perfectus esse, vade, et vende
+omnia quae habes, et da pauperibus, et veni, sequere
+me <note>(Matth. XIX)</note>. »  Et alibi:  « Qui non renuntiat
+omnibus quae possidet, non potest meus esse discipulus <note>(Luc. XIV)</note>.
+»  Et in alio loco, cum apostolos ad
+praedicandum mitteret, prohibuit eis, dicens:  « Nolite
+possidere aurum vel argentum <note>(Matth. X)</note>. » 
+Quod se Petrus implesse evidenter ostendit, dicens:
+ « Argentum et aurum non est mihi <note>(Act. III)</note>. »  Hoc
+etiam caeteros apostolos fecisse testatur idem Petrus,
+cum pro se et aliis eondiscipulis suis interrogat
+<pb ed="PL" n="705B"/>
+Dominum dicens:  « Domine, ecce nos reliquimus
+omnia, et secuti sumus te, quid igitur erit nobis? » <note>(Matth. X.)</note> 
+ Cui, et in quo omnibus idem facientibus
+respondens Dominus dicit:  « Amen, amen dico vobis:
+quod vos, qui reliquistis omnia, et secuti estis
+me, in regeneratione cum sederit Filius hominis in
+sede majestatis suae, sedebitis et vos super sedes
+duodecim, judicantes duodecim tribus Israel. Et
+omnis, qui reliquerit domum, aut patrem, aut matrem,
+aut fratres, aut sorores, aut agros propter
+me, centuplum accipiet, et vitam aeternam possidebit <note>(ibid.)</note>.
+»  Haec levitis, et haec apostolis mandata
+sunt utrisque; una regula, et eadem lex praecipitur;
+utrisque possessio tollitur, terrena facultas interdicitur.
+<pb ed="PL" n="705C"/>
+Qui ergo alii regula et lege ista tenentur, nisi
+clerici, qui levitarum Domini, et discipulorum Christi
+locum tenent, ministerium implent, vices servant,
+ordines habent? Ad hoc etiam mandatum tenendum,
+et perpetuo implendum, Ecclesiis suis pretia peccatorum,
+vota et oblationes fidelium, primitias ac decimas
+rerum Deus dari instituit; quatenus ii, qui
+divino cultui mancipati propriis facultatibus exspoliantur,
+sibi statuta perpetuo stipendia haberent,
+unde vivant, Ecclesiae serviant, et pauperum necessitatibus
+subministrent, atque studiosius quaeque sui
+ordinis ministeria impleant, nulliusque rei, vel necessitatis
+occasione ab his unquam se separent,
+aut saecularibus negotiis intendant. Ex his igitur
+patenter ostenditur, Christo militantibus clericis
+<pb ed="PL" n="705D"/>
+fore illicitum et terrenas facultates tenere, et res
+Ecclesiae sumere; in saeculo patrimonium habere, et
+Ecclesiarum portionem suscipere. Cui sententiae
+confirmandae aptatur illud Apostoli:  « Nemo militans
+Deo implicat se negotiis saecularibus; ut placeat
+cui se probavit <note>(I Tim. II)</note>. »  Et illud Salomonis:
+ « Vae peccatori ingredienti duabus viis! »  <note>(Eccli.
+II.)</note> Quapropter qui Christi discipulatum sequi
+voluerit, saecularibus negotiis renuntiare debebit;
+et qui semel sacer effectus, et de sacro vivere coepit,
+jam ad vivendum sacris uti praecipitur. Sed ne soli
+hoc super vita et regula catholicorum clericorum
+videamur sentire, accedant et alii testes in idem
+consentientes, viri religiosissimi, et omni scientia
+<pb ed="PL" n="706A"/>
+plenissimi: Hieronymus videlicet, Augustinus, et
+Prosper, et quid super hoc dixerint, vel intellexerint,
+audiamus. Hieronymus ad Nepotianum, de vita
+et moribus clericorum inter caetera scribit, dicens:
+ « Clericus, qui Christi servit Ecclesiae, interpretetur
+primo vocabulum suum, et nominis definitione praelata,
+nitatur esse quod dicitur. »  Si enim <hi>cleros</hi> Graece,
+Latine <hi>sors</hi> appellatur, propterea vocantur clerici
+quia de sorte sunt Domini: vel quia Dominus ipse
+sors, id est pars Ecclesiarum est, et quia vel ipse
+clericus pars Domini est, vel Dominum partem habet,
+talem se exhibere debet, ut ipse possideat Dominum,
+et ipse possideatur a Domino. Qui possidet
+Dominum, et cum Propheta dicit:  « Pars mea
+Dominus <note>(Psal. XV)</note>; »  nihil extra Dominum habere
+<pb ed="PL" n="706B"/>
+potest. Quod si quispiam aliud habuerit praeter Dominum,
+pars ejus non erit Dominus; verbi gratia,
+si argentum, si possessiones, si variam supellectilem;
+cum istis partibus Dominus pars ejus fieri non
+dignatur. Si autem ego pars Domini sum, et funiculus
+haereditatis ejus, nec accipio partem inter caeteras
+tribus; sed quasi levita et sacerdos vivo decimis:
+et altari serviens, altaris oblatione sustentor; habens
+victum et vestitum his contentusero, et nudam
+crucem nudus sequar. »  Et post pauca in eadem
+epistola eidem scribit, dicens:  « Procuratores atque
+dispensatores domorum alienarum atque villarum,
+quomodo possunt esse clerici, qui proprias jubentur
+contemnere facultates? »  Hucusque Hieronymus.
+Augustinus autem in nono decimo capitulo libri de
+<pb ed="PL" n="706C"/>
+Verbis Domini sic scribit, dicens:  « Venerunt autem
+et publicani ad Joannem, ut baptizarentur ab
+eo, et dixerunt ad eum: Magister quid faciemus? At
+ille dixit eis: Nihil amplius exigatis, quam quod
+constitutum est vobis. Et post pauca interrogaverunt
+eum milites: Quid faciemus et nos? Ait illi Joannes:
+neminem concutiatis, neque calumniam faciatis,
+sed contenti estote stipendiis vestris <note>(Luc. III)</note>. » 
+Hic, jam cognoscere se debet omnis homo, qui militat.
+Non enim tantum de his militantibus Scriptura
+loquitur, qui armata militia detinentur, sed quisquis
+militiae suae cingulo utitur, dignitatis suae miles
+ascribitur. Atque ideo haec sententia potest dici,
+verbi gratia, militibus et protectoribus, cunctisque
+rectoribus, et quicunque stipendia sibi publice data
+<pb ed="PL" n="706D"/>
+consequitur; si amplius quaerit, tanquam calumniator
+et concussor Joannis sententia condemnatur. » 
+Et paulo post addit, dicens:  « Nam et clericus
+catholicus hac sententia retinetur. Si enim non
+contentus stipendio fuerit, quod de altario Domino
+jubente consequitur, sed exercet mercimonia, intercessiones
+vendit, viduarum munera libenter amplectitur,
+hic magis negotiator videtur esse quam clericus,
+et caetera. Qui (ut facta ejus magis loquerentur,
+quam lingua) in domo ipsa episcopi statuit monasterium
+clericorum; ecce quomodo vivimus. Nulli
+licet in societate nostra habere aliquid proprium;
+sed forte aliqui habent? nulli licet, si qui habent,
+faciunt quod non licet. »  Haec Augustinus. Sed nunc
+<pb ed="PL" n="707A"/>
+quid inde beatus senserit Prosper, audiamus:  « Proinde
+quem possidendi, inquit, delectat ambitio,
+Deum, qui possidet omnia quae creavit, expedita
+mente possideat, et in eo habebit quaecunque sancti
+habere desiderant; sed quoniam nemo possidet Deum,
+nisi qui possidetur ab eo; sit ipse primitus Dei possessio,
+et efficietur ei Deus possessor, et portio. »  Et paulo
+post subjungit, dicens:  « Quid ultra quaerit, cui omnia
+suus creditor sit? aut quid ei sufficit cui ipse non
+sufficit? »  Et post pauca in eodem capitulo:  « Quis,
+inquit, cui Deus dignatur esse possessio, aliquid
+aliud quaerit? aut quis prae amore illius omnia, quae
+putantur magna, non contemnit? Ergo qui Deum
+vult possidere renuntiet mundo, ut sit illis Deus
+beata possessio. Nec renuntiet mundo is, quem terrenae
+<pb ed="PL" n="707B"/>
+possessionis delectat ambitio; quia, quandiu
+sua non relinquit, mundo, cujus bona retinet, servit.
+Et utique non potest mundo servire, simul et
+Deo; ac sic propterea voluit Deus cultores suos
+omnibus renuntiare, propter quae diligitur mundus,
+ut exclusa cupiditate mundi, divina in eis charitas
+possit augeri vel perfici. Et ideo decimas frugum
+atque primitias, primogenita et sacrificia pro peccato,
+vel vota, quae sibi Deus jussit offerri, sacerdotibus
+ac ministris distribui debere constituit, ut
+devotissimo populo necessaria ministrante, ipsi
+Creatori, ac pastori suo liberis mentibus ministrarent. » 
+Hucusque Prosper. Nunc jam igitur ista de
+propriis facultatibus renuntiandis sufficiant. Quod
+autem, fratres charissimi, propriis etiam voluntatibus
+<pb ed="PL" n="707C"/>
+renuntiare debeatis, evidenter Dominus in
+Evangelio ostendit, dicens:  « Si quis vult post me
+venire, abneget semetipsum, et sequatur me <note>(Matth.
+XVI)</note>. »  Et:  « Qui voluerit animam suam salvam facere,
+perdet eam; et qui perdiderit eam propter me,
+inveniet eam <note>(Joan. V)</note>. »  Et in alio loco:  « Non veni
+facere voluntatem meam, sed voluntatem ejus qui
+misit me <note>(Matth. XVI)</note>. »  Et alibi sacra perdocemur
+Scriptura:  « Fili, avertere a voluntatibus tuis <note>(Eccli.
+XVIII)</note>. »  Nam sicut alibi dicitur:  « Voluptas habet
+poenam, necessitas parit coronam <note>(ibid.)</note>. »  Et
+in alio loco praecipitur:  « Post concupiscentias tuas
+non eas <note>(ibid.)</note>; »  quas qui sequuntur, quid de eis
+per Prophetam dicitur, audiant:  « Corrupti, et abominabiles
+<pb ed="PL" n="707D"/>
+facti sunt in voluntatibus suis <note>(Psal. XIII)</note>. » 
+Unde idem Propheta voce praelatorum suscepta scribit,
+dicens:  « Subjecit populos nobis, et gentes sub
+pedibus nostris <note>(Psal. XLVI)</note>. »  His ergo exemplis,
+fratres, commoniti, aliis pro Deo subesse non recusemus,
+sed prorsus nostris voluntatibus renuntiatis,
+Christi voluntatem alieno, sed spirituali ac discreto
+arbitrio in omnibus exsequamur.</p>
+</div>
+
+<div type="textpart" n="2">
+          <head>CAP. II. <hi>Quid prae omnibus canonici imitari debeant.</hi> </head>
+<p>Ante omnia igitur propheticis evangelicis et apostolicis
+monitis edocemur, Dominum Deum nostrum,
+toto corde, tota anima et tota virtute <note>(Deut. VI)</note>: et
+proximos nostros ut nosmetipsos diligere <note>(Matth.,
+XXII)</note>. Ex his enim duobus mandatis tota lex pendet
+et prophetae. Non ergo occidant, non aliquem odio
+<pb ed="PL" n="708A"/>
+habeant, non adulterent, furtum non faciant, alienam
+rem non concupiscant, falsum testimonium non
+dicant, quidquid sibi optant fieri, hoc alteri exhibeant;
+et quod sibi nolunt, alteri non faciant. Non
+sint superbia tumidi, luxuriae et ebrietati non serviant.
+Fratribus non detrahant <note>( <hi>ex Regul. S. Benedict.</hi> 
+c. 4)</note>; libidini et impudicitiae penitus resistant;
+iracundiam temperent, invidiam abjiciant. Non sint
+vaniloqui, non pigri, non susurrones, non murmuratores,
+non somnolenti, non vinolenti, non nimis
+edaces, non maledici; maledicentibus benedicant,
+persequentibus et calumniantibus ex effectu orationis
+suffragium praebeant; malum pro malo non reddant,
+sed bonum pro malo restituant, vindictam non requirant,
+laesi non laedant, omnem injuriam et offensam
+<pb ed="PL" n="708B"/>
+dimittant; solis occasum iracundiae occasu praeveniant.
+Juramenta absque inevitabili necessitate nec
+aliis faciant, nec ab aliis exigant; fraudes et dolositates
+caveant; usuris nequaquam inserviant; malum
+sibi imputent, bonum soli Deo attribuant; discordiam
+fugiant; discordantes ad concordiam revocent;
+audiant dicentem Apostolum:  « Non in comessationibus
+et ebrietatibus, non in cubilibus et impudicitiis,
+non in contentione et aemulatione; sed induimini
+Dominum nostrum Jesum Christum <note>(Rom. XIII)</note>; » 
+sobrie et juste ac pie vivant, ab omni malo declinantes,
+et facientes bonum; saeculi negotia cuncta
+prorsus abjiciant, illud attendentes apostolicum:
+ « Nemo militans Deo implicat se negotiis saecularibus,
+ut placeat ei cui se probavit <note>(II Tim.II)</note>. »  Ament
+<pb ed="PL" n="708C"/>
+praeterea jejunium, pauperes recreent, hospites colligant,
+nudos vestiant, infirmos visitent, mortuos
+sepeliant, tribulantibus subveniant, dolentes consolentur,
+cum flentibus fleant, cum gaudentibus gaudeant,
+charitatem non derelinquant; pacem, si fieri
+potest, cum omnibus habeant; diem judicii timeant,
+vitam aeternam per omnia concupiscant; spem suam
+Deo committant, amori Christi nihil praeponant;
+praelatorum suorum imperiis per cuncta obediant;
+proprio episcopo in omnibus secundum canonum
+institutionem obtemperent; postremo spiritualibus
+doctrinis operam tribuant; lectionibus, psalmis,
+hymnis, canticis, et caeterorum bonorum operum
+exercitiis vigilanter insistant; aversos revocent,
+<pb ed="PL" n="708D"/>
+conversos vita et doctrina ad meliora pertrahant;
+religionem ac propositum suum nequaquam illicitis
+actibus deturpent, contubernia feminarum nullatenus
+appetant; vanis oculis, infreni lingua, tumido
+quoque ac petulanti gestu, et dissolutis renibus non
+incedant; spectaculis et pompis saecularibus non
+intersint; aleae, aut quibuslibet venationibus minime
+inserviant; pretiosas vestes se habere non delectentur;
+turpium lucrorum occupationes nequaquam
+appetant; saecularia officia prorsus abjiciant; pro
+divinae medicinae beneficiis munera non suscipiant,
+pudorem et verecundiam mentis simplici habitu, incessuque
+ostendant; obscoenitatem non solum operum,
+sed et verborum penitus exsecrentur; viduarum
+et virginum frequentes visitationes fugiant;
+<pb ed="PL" n="709A"/>
+castimoniam inviolati corporis perpetuo conservare
+studeant; nulloque jactantiae studio semetipsos extollant;
+postremo vitiis omnibus resistant ac renuntient,
+virtutibus adhaereant, atque eas semper possideant;
+legi divinae, et sanctarum Scripturarum
+monitis obtemperent, corpus castigent, delicias non
+ament, iram non perficiant, tempus iracundiae non
+servent, fictam pacem non tribuant; veritatem corde
+et ore proferre studeant <note>(Regul. Bened. c. 4)</note>; orationibus
+et officiis divinis assistentes, hoc cordibus
+psallant, quod ore proferunt, actus vitae suae omni
+hora custodiant; cogitationes malas ad Christum
+allidant, et senioribus suis patefaciant; verba vana
+aut otiosa, vel risui apta nullatenus proferant;
+multiloquium, risumque et maxime excussum fugiant;
+<pb ed="PL" n="709B"/>
+dicente Domino in Evangelio:  « Vae vobis qui
+ridetis, quoniam flebitis! »  <note>(Luc VI.)</note> Et in Propheta:
+ « Stultus in risu exaltat vocem suam <note>(Eccli. XXI)</note>. » 
+Lectioni et orationi sine intermissione incumbant.
+Praeterita mala semper in oratione Deo cum gemitu
+confiteantur, et ab his penitus non desistant, carnis
+desideria non perficiant: voluntatem propriam odio
+habeant, et Christi voluntatem in omnibus impleant;
+praelatorum suorum ordinationibus et jussionibus
+non resistant, etiamsi ipsi, quod absit! aliter agant,
+recolentes illud Domini praeceptum, dicentis:  « Quae
+dicunt facite, quae faciunt, facere nolite <note>(Matth.,
+XXIII)</note>. »  Juniores spiritualiter diligant, seniores
+honorent; pro inimicis in Dei amore exorent; invicem
+<pb ed="PL" n="709C"/>
+se diligant; vicissim sibi secundum ordinem
+charitatis officio subministrent; gravitatem non
+solum in loquendo vel operando, sed et in eundo
+vel stando teneant; decorem morum, sanctitatem,
+honestatem non solum actionum, sed et locutionum
+habeant; omnes, quibus se junxerint, sale sapientiae
+condiant et eos suis exemplis ad meliora trahant.
+Postremo omnia, quae Veteris, vel Novi Testamenti
+series narrat, confiteantur et credant, servent et
+doceant. Ad horum ergo, fratres charissimi, et
+his similium observationem haec omnia, quae me
+vestra charitas scribere compulit, vobis facienda
+statuistis; quorum etsi aliqua videantur quasi alia,
+pro his tamen servandis, et animabus salvandis honestisque
+conversationis moribus imitandis sunt
+<pb ed="PL" n="709D"/>
+inventa. Ista ergo, benigne rogo, suscipite, suscepta
+servate et in servando persistite, quatenus per haec
+ad plenioris arcem sanctitatis, et ad summam religionis
+perfectionem, et post vitae praesentis labores
+ad gloriam sempiternae beatitudinis pervenire mereamini.</p>
+</div>
+
+<div type="textpart" n="3">
+          <head>CAP. III. <hi>Quod his exemplis fratres commoniti, propriis facultatibus et voluntatibus renuntiaverint.</hi> </head>
+<p>His vos divinarum Scripturarum monitis, fratres
+charissimi, et sanctorum Patrum parentes exemplis,
+cuncta saeculi negotia, et mundum cum pompis suis
+reliquistis, propriis rebus et voluntatibus ac terrenis
+facultatibus renuntiastis, et hanc regulam a
+societate vestra perpetuo tenendam statuistis; quatenus
+qui hic voluntatis propriae desideriis restitistis,
+<pb ed="PL" n="710A"/>
+et rebus saecularibus renuntiastis, illic sanctae
+vestrae vestrae voluntatis plenissima desideria effectu
+comprehendatis, et perennis vitae inaestimabiles, et
+assiduas delicias sine fine possideatis.</p>
+</div>
+
+<div type="textpart" n="4">
+          <head>CAP. IV. <hi>Quod unus praeesse caeteris debeat.</hi> </head>
+<p>Quod autem in unaquaque congregatione canonica
+unus eligendus sit, qui caeteris praeesse debeat, et
+usus ecclesiasticus divinitus inspiratus exigit, et in
+Veteri, et in Novo Testamento evidenter ostenditur:
+cum Moysen, et post Moysen Josue, omnibus filiis
+Israel, et Aaron caeteris Levitis, Petrum quoque caeteris
+discipulis Dominus praeposuerit.</p>
+</div>
+
+<div type="textpart" n="5">
+          <head>CAP. V. <hi>Qualis esse debeat, qui ad prioratum eligitur.</hi> </head>
+<p>Qualis esse debeat, qui praefertur, trina Domini
+<pb ed="PL" n="710B"/>
+interrogatio, et trina Petri manifeste monstrat responsio.
+Cum enim pascendarum ovium cura illi
+committitur, ter Dominus interrogat Petrum, si diligat,
+et ter Petrus respondet, quia amat; et ter Dominus
+jubet, ut pascat <note>(Joan. XXI)</note>. Trinam igitur
+Domini interrogationem trina Petri de dilectione
+responsio, et trinam ejus responsionem trina pascendi
+gregis injunctio sequitur. Sed nunc quomodo
+trina dilectio in eligendis haberi debeat, videamus.
+Trinam itaque dilectionem ille habet, qui Deum et
+quae Dei sunt, mente credit et amat; voce confitetur
+et praedicat; opere imitatur et servat. Trina autem
+tunc fit interrogatio, cum sicut debemus, exquirimus,
+praevidemus et discutimus, utrum eligendus
+hanc trinam dilectionem habeat. Quod si cordis
+<pb ed="PL" n="710C"/>
+fidem et dilectionem, competens sermo, et actus
+foris ostendat, trinae interrogationi jam satisfacit
+trina responsio. Cui etiam bene ter pascendi gregis
+cura injungitur, quia quisquis oves pascendas suscipit
+cordis jugi vigilantia prospicere, vocis officio
+monere et defendere, et actuum exemplis semper
+eas ad Christum debet pertrahere. Illi ergo recte
+pascendi gregis cura injungitur, qui in mente plenam
+habet fidem, et dilectionem interius, et in voce
+perfecte monendi, libere arguendi, prudenter exhortandi
+scientiam, et possibilitatem exterius: et
+qui opere quaecunque loquitur, servat et sequitur.
+Nec quisquam pro qualibet culpa, si jam satisfecerit,
+in hoc officio recusandus est; cum et Petro post
+<pb ed="PL" n="710D"/>
+trinae negationis lacrymabilem satisfactionem, quia
+trina in eum dilectio patuit, gregis a Domino injuncta
+sit pastio. Haec igitur trinae dilectionis
+forma, fratres charissimi, in primo pastore, non ab
+alio quam a Christo praesignata, in eligendis est
+praevidenda, non solum prioribus, sed et omnibus
+personis in Ecclesia praeferendis.</p>
+</div>
+
+<div type="textpart" n="6">
+          <head>CAP. VI. <hi>Ut post prioris obitum intra tres vel quatuor hebdomadas eligatur alius.</hi> </head>
+<p>Sanctitas vestra, dilectissimi fratres, summopere
+rogo, semper ut studeat, ne quandoque haec vestra
+congregatio ultra tres vel quatuor hebdomadas
+priore viduata remaneat <note>(S. Ben. Reg. cap. 58)</note>; sed
+intra hunc terminum collectis in unum fratribus, et
+diligenter super eligendo pertractatis omnibus, si sit
+<pb ed="PL" n="711A"/>
+cunctorum minimus, ille tamen concorditer eligatur
+ab omnibus, qui fide et sanctitate praestantior,
+discretione prudentior, charitate ferventior, scientia
+quoque, si fieri potest, sit plenior; quique fratrum
+animas et corpora sapienter custodire, regulariter
+regere sciat et valeat. Quod si in eligendo ex diversitate
+personarum orta fuerit inter fratres discordia,
+in tantum ut ultra statutum terminum differatur
+electio, tunc praelati Ecclesiae statuto in communi,
+cum oratione et jejunio eum eligant, quem ad hoc
+meliorem cognoverint, et cujus electioni plures et
+meliores fratres consenserint.</p>
+</div>
+
+<div type="textpart" n="7">
+          <head>CAP. VII. <hi>Qualiter ordinetur electus.</hi> </head>
+<p>Cum ergo prior ordinatur, praeparatis ad missam
+officiis, et persolutis Horae tertiae laudibus, fratribus
+<pb ed="PL" n="711B"/>
+astantibus, prosternat se in medio is qui ordinandus
+est; cui praepositus, vel major presbyter per jussum
+et consensum fratrum, dicat ista, vel similia
+verba:  « Frater N., injungunt tibi fratres tui ex obedientia,
+ut de caetero corporibus et animabus eorum
+secundum Deum subministres. »  Ad quae ille haec
+vel alia similia subsequenter respondeat:  « Quia
+voluntati Dei et jussioni vestrae parere debeo, onus
+quod imponitis, non recuso, sed pro charitate suscipio,
+et secundum Deum portare promitto. » 
+Moxque a fratribus respondeatur <note>(S. Ben. Reg. cap.
+58)</note>: <hi>Suscepimus Deus,</hi> et caetera, ut moris est, cum <hi>Gloria,</hi> 
+ et <hi>Kyrie eleison</hi> ter, et oratione Dominica,
+et capitulis competentibus. Deinde sequitur haec,
+vel alia similis oratio:
+<l>
+<pb ed="PL" n="711C"/> <hi>Oratio super priorem.</hi> </l>
+          </p>
+<p> « Omnipotens sempiterne Deus, benignitatis tuae
+clementiam suppliciter petimus, ut hic famulus
+tuus semper sibi tuae opis sentiat adesse suffragium,
+quatenus gregem tuum sic in praesenti regat, atque
+custodiat, ut in futuro felicitatis aeternae praemia
+cum ipso pariter percipere valeat. Per Dominum
+nostrum, etc. Amen. »  Et exinde in loco prioris
+sedeat, et prioratus sui officium gerat.
+</p>
+        </div>
+
+<div type="textpart" n="8">
+          <head>CAP. VIII. <hi>Quid prior post ordinationem suam facere debeat.</hi> </head>
+<p>Ordinatus itaque prior, fratrum in congregatione
+jam susceptorum, et animas, et corpora canonice
+regere, et suscipiendos debet canonice suscipere.
+Primo itaque qualiter fratrum susceptio, deinde
+<pb ed="PL" n="711D"/>
+qualiter susceptorum gubernatio fieri debeat, ostendamus.</p>
+</div>
+
+<div type="textpart" n="9">
+          <head>CAP. IX. <hi>Qualiter, et in qua aetate parentes filios suos Ecclesiae tradere valeant.</hi> </head>
+<p>Si quis fidelis laicus filium suum intra aetatem
+annorum quatuordecim <note>(S. Ben. Reg. cap. 58)</note>, per
+devotionem Ecclesiae offerre et divino cultui mancipare
+voluerit, praesente priore cum fratribus, repraesentet
+eum ante altare in his, vel similibus verbis:
+ « Ego, fideli animo hunc filium meum N. Deo
+omnipotenti, et his sanctorum pignoribus trado, et
+vestrae fraternitati in omnibus associo, ac sanctitati
+nutriendo committo. »  Ponatque super altare chartulam
+continentem eadem verba. Post haec puero
+<pb ed="PL" n="712A"/>
+prostrato, vel posito ante altare dicatur versus: <hi>Suscepimus Deus,</hi> 
+ cum <hi>Gloria,</hi> et <hi>Kyrie eleison,</hi> et
+oratione Dominica, et capitulis congruentibus. Sequatur
+oratio competens, quae habetur in sequentibus.
+Post tres itaque vel quatuor ablactationis annos,
+si sic parvus offertur, clericus effectus ab omnibus
+diligatur ut filius. Post annos vero quatuordecim,
+non potest pater eum offerre, nisi filius voluerit.
+Hujus enim aetatis hominibus, invitis quoque parentibus,
+licitum est habitum religionis suscipere,
+quem elegerint. Qui ergo sui juris sunt, vel in se,
+vel in suo tradendo, et se frequenter ad clerum vestrum
+suscipi postulaverint, non indiscrete suscipiantur,
+quia, secundum Apostolum:  « Non omni
+spiritui credendum est, sed magis probetur utrum
+<pb ed="PL" n="712B"/>
+sit ex Deo <note>(I Joan. IV)</note>. »  Probationis autem modum
+et tempus certum, non statuimus, sed in prudentia
+et arbitrio prioris, vel pariter fratrum semper statuendum
+dimittimus. Aliter namque probandi sunt
+parvi, aliter magni, aliter sani et fortes, aliter infirmi
+et debiles; aliter divitiis et deliciis, aliter laboribus
+et inopiis assueti; aliter quorum vita secura
+seu dubia; scientia certa vel incerta; voluntas nota
+vel incognita. Quorum omnium distinctione perspecta,
+prioris diligentia vigilanter attendat, et prudenti
+arbitrio modum et tempus probationis, secundum
+quod cuique convenit, statuat. Qui probati, si
+suscipiendi videntur, legalem ante omnia de patrimoniis
+et rebus suis, si habeantur, dispositionem
+faciant; ea vel propinquis relinquentes, vel pauperibus
+<pb ed="PL" n="712C"/>
+erogantes, vel Ecclesiae offerentes. Qua facta
+et frequenter prius regula, quam servaturi sunt,
+audita, deducantur in choro, et clerici secundum
+usum et ordinem efficiantur. Post haec praesentibus
+fratribus, prostrati in medio, legant chartulam continentem
+haec vel similia verba:  « Ego, N., meipsum
+omnipotenti Deo offero, et servitium ac stabilitatem
+meam his sanctorum pignoribus, obedientiam quoque
+praelatis hujus Ecclesiae secundum Deum, et
+ordinem vestrum in eo promitto. »  Moxque fratres,
+Deo gratias respondentes, subjungant versum: <hi>Suscepimus Deus,</hi> 
+ pro more cum <hi>Gloria</hi> et <hi>Kyrie
+eleison</hi> ter, et oratione Dominica, et capitulis competentibus,
+deinde oratio haec sequatur, vel similis:
+<l>
+<pb ed="PL" n="712D"/> <hi>Oratio super professum.</hi> </l>
+          </p>
+<p> « Famulum tuum, Domine, quaesumus, pro tui
+nominis amore saeculo renuntiantem benigne suscipias,
+et Spiritus tui gratia perfundas; qua confirmatus
+et peccatis omnibus absolutus, promissa perseveranter
+impleat et ad vitam aeternam perveniat. » 
+Deinde conjunctus fratribus, sub omnibus ante se
+ingressis, hilariter maneat, et susceptum ordinem
+semper implere et fideliter tenere studeat. Quod si
+ante quatuordecim annos orbatus parentibus venerit,
+teneatur inter pueros, et nutriatur. Post hanc
+autem aetatem facta dispositione, si quid habet, et ad
+clericatum et ad professionem modo superius comprehenso
+suscipiatur.
+</p>
+        </div>
+
+<div type="textpart" n="10">
+          <head>CAP. X. <hi>De susceptione omnium clericorum non ordinatorum, notorum quoque et incognitorum.</hi> </head>
+
+<pb ed="PL" n="713A"/>
+<p>Si quis vero clericus non habens ordines, nec Ecclesiae
+alicui professione propria, vel paterna traditus <note>(S. Ben. Reg. cap. 60 et 61)</note>,
+vestro collegio
+se sociari petierit, et in petendo perseveraverit,
+probetur primo, ut supra significavimus; deinde
+regula perlecta vel audita, et intellecta, si cuncta se
+servaturum promiserit, episcopi, aut etiam archidiaconi,
+seu archipresbyteri sui acquisita licentia,
+per consensum earumdem personarum: illius episcopatus,
+in cujus dioecesi se recipi deprecatur,
+susceptionis ei aditus non negetur. Quod si majores,
+vel minores etiam gradus habuerit, post probationem
+factam, et regulam frequenter auditam canonice
+<pb ed="PL" n="713B"/>
+petitus ac dimissus, suscipiatur ad professionem,
+secundum quod superius diximus. Si autem
+peregrinus seu de incognitis partibus clericus
+se recipi rogaverit, non cito audiatur, nec quandoque
+ejus petitioni annuatur, nisi habeat commendatitias,
+quae certe sint sui episcopi, litteras in quibus
+vita ejus, et votum, gradus, et episcopalis licentia
+innotescat. Is ergo cura diligentissima per
+prolixa tempora probatus in omnibus, regula quoque
+frequenter audita, suscipi debeat, praesentis
+Ecclesiae episcopo permittente, secundum superiorem
+modum professione facta suscipiatur in fratrum
+collegio.</p>
+</div>
+
+<div type="textpart" n="11">
+          <head>CAP. IX. <hi>Ut in aggregandis fratribus modus teneatur pro quantitate ecclesiasticae facultatis.</hi> </head>
+<p>
+            <pb ed="PL" n="713C"/>Praelati Ecclesiarum summopere studeant, ne in
+congregatione sibi commissa, vel plures admittant
+quam Ecclesiae facultates exigant; vel eos, quibus
+possunt sufficere, avaritiae causa relinquant. In minimis
+namque locis pauci admittendi sunt numero,
+sed magni scientia, virtute et merito, ut quod fratrum
+paucitas denegat, multitudo scientiae, virtutis
+et meriti subministret.</p>
+</div>
+
+<div type="textpart" n="12">
+          <head>CAP. XII. <hi>Ut noviter suscepti caeteris subesse non erubescant.</hi> </head>
+<p>Suscepti itaque fratres <note>(S. Ben. Reg. cap. 63)</note> 
+aliis ante se ingressis, licet minoris gradus, vel aetatis,
+aut scientiae sint, subesse tamen non erubescant,
+et sub ipsis ferre jugum obedientiae non recusent.
+<pb ed="PL" n="713D"/>
+Quia satis melius est hic humiliari, ut in futuro
+exaltemur, quam hic exaltari, unde postremo
+humiliemur. Et quanto plus hic pro Christo nomine
+subjicimur, tanto plus in futuro sine dubio exaltabimur.
+Quapropter nulli unquam recusandum est,
+humilibus etiam et abjectis personis reverentiam
+ferre, in quibus veraciter Christo cognoscimus ministrare.</p>
+</div>
+
+<div type="textpart" n="13">
+          <head>CAP. XIII. <hi>Quod prior minimos etiam, et nuper ingressos, aliis praeferre debeat, si hoc fratrum utilitas deposcat.</hi> </head>
+<p>Quod si prior de minimis etiam et nuper ingressis
+aliquos <note>(S. Ben. Reg. cap. 63)</note>, ut praesint, posse
+congregationi prodesse cognoverit, non solum eos
+praeferre non interdicimus, sed et mandamus. Quoniam
+<pb ed="PL" n="714A"/>
+praepositi Ecclesiarum non sunt personaliter
+constituendi vel eo ordine quo suscepti sunt in
+fratrum collegio, sed pro vitae meritis et donorum
+spiritualium praerogativis, ut ii semper praesint, qui
+verbo doctrinae, et opere sanctitatis, et bonos ad
+meliora animent, et malos a perversitate revocent.</p>
+</div>
+
+<div type="textpart" n="14">
+          <head>CAP. XIV. <hi>Qualiter praelatis subjecti obedire debeant.</hi> </head>
+<p>Omnia quaecunque secundum Deum et sanctam
+fratrum conversationem praelati mandaverint, subditi
+quique humiliter, libenter et sine mora suscipiant,
+alacriter impleant, et diligenter ac sine murmuratione
+perficiant. « Hilarem namque, ait Apostolus,
+datorem diligit Deus <note>(II Cor. IX)</note>. »  Sicut
+<pb ed="PL" n="714B"/>
+ergo hilarem diligit, ita sine dubio tristem et murmurantem
+odit. Et ideo murmurationem et inobedientiam
+omni loco et tempore, ut ratio exigit,
+damnandam penitus esse censemus. Quapropter
+nihil a fratribus cum tristitia vel murmuratione
+fiat, sed cuncta seniorum mandata festive percipiant,
+et cum alacritate perficiant. Quod si etiam
+impossibile videatur quod injungitur, suscipere
+quidem hoc fratres non recusent, exemplo Christi
+commoniti:  « Qui Patri obediens, mortem etiam
+suscipere non recusavit. »  Verum qui hujus perfectionis
+normam sequi non possunt, cum praecepti
+observatione gravari incipiunt et ad impossibile veniunt,
+senioribus suis hoc humiliter denuntient;
+quos praelati non spernant, sed vinculo importabilis
+<pb ed="PL" n="714C"/>
+oneris solvant; ne, quod absit, si aliter fecerint,
+et illi importabile onus levi deponant, ut credo,
+peccato, et isti ex numero eorum efficiantur de
+quibus dictum est:  « Imponunt onera gravia et
+importabilia, digito autem suo nolunt ea movere <note>(Matth. XXV)</note>.
+» </p>
+</div>
+
+<div type="textpart" n="15">
+          <head>CAP. XV. <hi>Quod canonici nihil habere vel possidere, dare vel accipere minime debeant.</hi> </head>
+<p>Cum hujus nostrae congregationis fratres non
+solum facultatibus <note>(S. Ben. Reg. cap. 38)</note>, sed et
+voluntatibus propriis in ipsa ordinis susceptione renuntiaverint,
+et se per promissam obedientiam penitus
+aliorum potestati et imperiis in Christo et
+pro Christo subdiderint, certum est eos nihil habere
+<pb ed="PL" n="714D"/>
+vel possidere, dare vel accipere sine sui prioris
+licentia debere. Quod si propinquus, vel amicus
+quilibet fratrum cuiquam aliquid offerre voluerit,
+primo quidem priori insinuetur, et sic suscipiatur,
+si ipse mandaverit. De quo tamen nihil fiat
+aliud, nisi quod priori placuerit.</p>
+</div>
+
+<div type="textpart" n="16">
+          <head>CAP. XVI. <hi>Quomodo fratres ad se venientes alloqui debeant.</hi> </head>
+<p>Si qui advenientes cum aliquo fratrum loqui quaesierint,
+et prior ex charitate vel necessitate concesserit,
+tribuatur ei socius prudens et providus, in
+quo nulla sit mali suspicio, quo praesente quidquid
+audiendum est, audiat; et quidquid respondendum
+est, respondeat. Si quid tamen secretius dici oporteat,
+illis non negetur, de quorum stabilitate nequaquam
+<pb ed="PL" n="715A"/>
+ambigitur. Pueris autem, et his, quorum vita
+dubia est, minime concedatur, nisi testis, ut dictum
+est, adfuerit.</p>
+</div>
+
+<div type="textpart" n="17">
+          <head>CAP. XVII. <hi>Si fratres litteras mittere rel suscipere debeant.</hi> </head>
+<p>Si quando prior necessarium viderit aliquem
+fratrum cuiquam litteras mittere <note>(S. Ben. Reg. cap.
+54)</note>, ipse eas fieri, factas perlegi, perlectas a quo voluerit
+portari praecipiat. Quod si cuiquam eorum
+litterae ab aliis missae deferantur, non is cui mittuntur,
+sed aliquis de praelatis eas suscipiat, priori
+dandas. Quas cum prior apertas perlegerit, illi etiam
+cui missae sunt, et aliis ostendat, si oportuerit</p>
+</div>
+
+<div type="textpart" n="18">
+          <head>CAP. XVIII. <hi>Si hi, qui litterati sunt, docere aliquid audeant.</hi> </head>
+<p>
+            <pb ed="PL" n="715B"/>Si qui canonicorum humilia sentientes, non arrogantiam
+habentes, in tantum fuerint litteris eruditi,
+et divinarum Scripturarum scientia pleni, ut
+inde aliquid utilitatis afferre valeant, et prior justum
+probaverit, et necessarium viderit, omni prorsus invidiae
+et odii remoto fomite, concedat eis, vel praecipiat
+in his laborare, quorum scientiam magis necessariam
+utilemque perspexerit.</p>
+</div>
+
+<div type="textpart" n="19">
+          <head>CAP. XIX. <hi>Quod praelati animas et corpora subditorum regere debeant.</hi> </head>
+<p>Praelati itaque Ecclesiarum, jugi cura super sibi
+commissos fratres invigilent, et eorum non solum
+animas, sed et corpora sic regere, tueri et pascere
+studeant, ut nullius necessitatis causa peccandi occasionem
+inveniant. Et sicut eis cuncta necessaria
+<pb ed="PL" n="715C"/>
+praelati subministrare non desistunt, ita et ab ipsis
+cura instantissima totius ordinis observationem indesinenter
+exquirant. Sed cum omnis fere observatio
+ordinis intra claustri moenia principaliter fieri
+soleat, ubi grex Dominicus communiter commorari,
+et majorum jussis obtemperare praecipitur: ante
+omnia quid sit claustrum, et quas in eo officinas fieri
+oporteat, conscribamus, ut post, quae in his agenda
+sint, liberius prosequamur.</p>
+</div>
+
+<div type="textpart" n="20">
+          <head>CAP. XX. <hi>De claustro et ejus officinis.</hi> </head>
+<p>Quid sit claustrum, ipsa sui nominis explanatione
+cognoscitur. Claustrum namque dicitur clausum
+atrium <note>(S. Ben. Reg. cap. 66)</note>, eo quod Ecclesiae
+atrium muris, vel aliis parietibus undique claudendum
+<pb ed="PL" n="715D"/>
+sit, intra quod cunctae canonicorum officinae et
+omnia eorum usibus aedificia necessaria fiant; id est
+sacrarium, armarium, capitulum, vestiarium, dormitorium,
+digestorium, calefactorium, refectorium,
+coquina, cellarium, molendinum, pistrinum et camera;
+loca quoque senum et infirmantium; loca
+quoque, si fieri potest, puerorum et adolescentium
+sub munitissima adhuc disciplina manentium, ne
+forte, si morentur cum fratribus, impedimento sint
+legentibus ac meditantibus. Quod si hoc non potest
+fieri in remotiori parte claustri, eos esse sub magistro
+et custode prior instituat, ubi, sub eorum
+arcta custodia manentes, quaecunque necessaria
+sunt addiscant, et quaeque mandantur, perficiant.</p>
+</div>
+
+<div type="textpart" n="21">
+          <head>CAP. XXI. <hi>De aedificiis familiae.</hi> </head>
+
+<pb ed="PL" n="716A"/>
+<p>Fiant extra haec intra ejusdem claustri moenia ab
+his perparum disjuncta aedificia <note>(S. Ben. Reg. cap.
+57)</note>, ubi omnes artifices, ac laboratores Ecclesiae
+cunctaque prorsus familia omnes necessitudines suas
+habere, et quique sua officia gerere, vel quae ad officia
+sua gerenda pertinent, servare valeant.</p>
+</div>
+
+<div type="textpart" n="22">
+          <head>CAP. XXII. <hi>De interiori claustro, et de districtione fratrum.</hi> </head>
+<p>Claustrum vero interius canonicis deputetur solummodo,
+ubi ipsi sine omni inquietudine commorantes,
+Deo fideliter serviant, propositi sui rectum
+tramitem teneant, ordinem proprium impleant, praelatorum
+jussis incessanter obediant, vicissim sibi
+<pb ed="PL" n="716B"/>
+charitatis officio secundum ordinem serviant, et ab
+universis illicitis, et ordini ac proposito eorum contrariis
+penitus abstineant. Quisque ergo loco sibi
+deputato sedeat, praepositi sui jussis obtemperans;
+nec inde ei ad aliam partem sine illius praecepto declinare
+liceat, quoniam instabilitatis vitium est, cum
+non urgeat necessitas nunc esse hic, nunc illic: cum
+isto nunc, nunc cum illo agi et confabulari, et hoc
+sine dubio instinctu diaboli agitur, ut fratres, qui
+legere et inde meditari, psallere et orare, aut aliquid
+operari debuerant, ab his aversi ad inania peccando
+deducantur, ne perficiant. Quapropter hoc vitium
+a fratribus abscindatur radicitus, et qui eo in conventu
+utitur, sic inde judicetur, ut de caetero alii
+nequaquam hoc attentare audeant. Sint ergo canonici
+<pb ed="PL" n="716C"/>
+gravitatis amici, dicente Propheta:  « In populo
+gravi laudabo te <note>(Psal. XXXIV)</note>. »  Nec cito in verbum
+prorumpant, nec cito de loco in locum se moveant,
+nisi cum praelati praeceptio mandat, vel ordo, aut
+necessitas, seu divinae legis obedientia postulat. Ambulantes
+vero, non cursim, aut indecenti, seu tumido
+gressu incedant. Verba autem scurrilia, vana
+et otiosa, risumque moventia, nusquam si potest
+fieri, proferant; confabulationibus nequaquam incumbant.
+Excussum risum non solum in claustro,
+sed et in omnibus locis a se penitus abscindant, recolentes
+illud evangelicum:  « Vae vobis qui ridetis,
+quoniam flebitis <note>(Luc. VI)</note>. »  Illud etiam Salomonis:
+ « Risus dolore miscebitur <note>(Prov. XIV)</note>. »  Et:  « Stultus
+in risu exaltat vocem suam <note>(Eccli. XXI)</note>. »  Sanctis
+<pb ed="PL" n="716D"/>
+vero lectionibus vacent, divinis officiis aliis, sacris
+doctrinis pro prioris jussu discendis insistant, psalmis,
+hymnis et canticis spiritualibus incumbant;
+privatis quoque orationibus, si vacet, cum licentia
+tamen intendant. Faciant quandoque et aliquid operis
+in claustro decentis fieri, quod fratres legentes,
+vel psallentes, aut de divina Scriptura meditantes
+vel aliis sanis doctrinis insistentes nequaquam impediat.
+De claustro vero sine prioris, vel ejus vicem
+fungentis licentia nequaquam exeant: egressi ultra
+quam sibi statutum fuerit, absque inevitabili necessitate,
+morari non audeant. Soli nunquam eant,
+bonosque eis praelatus socios tribuat, sine quibus nec
+ipsi alios, nec alii ipsos alloquantur.</p>
+</div>
+
+<div type="textpart" n="23">
+          <head>CAP. XXIII. <hi>De foris mittendis fratribus.</hi> </head>
+
+<pb ed="PL" n="717A"/>
+<p>Tales fratres, optimis tamen deputatis sociis <note>(S.
+Ben. Reg. cap. 50 et 57)</note>, praelati pro quolibet negotio
+gerendo, seu responso reportando vel accipiendo,
+foras mittere studeant, in quibus nulla sit mali
+suspicio, et qui injuncti negotii causam prudenter
+agere et sapienter perficere valeant. Foras ergo
+euntes, nihil indecens, nihil reprehensibile, nihilque
+prorsus ordini, ac proposito suo contrarium dicant
+aut faciant, sed potius omne, quibus se junxerint,
+sale sapientiae condiant et ad meliora sanctae conversationis
+exemplis trahant. Virorum autem secreta
+consilia his qui foras mittuntur, non negamus,
+si oportet, illis tamen de quorum vita et stabilitate
+non ambigitur. De mulierum vero secreta allocutione,
+<pb ed="PL" n="717B"/>
+non meum, sed Hieronymi consilium audiant
+dicentis:  « Si propter officium clericatus aliqua mulier
+visitatur, nunquam domum solus introeas, solus
+cum sola secreto, vel absque arbitro, vel teste
+non sedeas; si familiarius est aliquid loquendum,
+habet nutricem, majorem domus, virginem, viduam,
+maritatam: non est tam inhumana, ut nullam praeter
+te habeat, cui se credere debeat. Non ergo mulierum
+secreta allocutio clericis conceditur, nisi forte
+probatis presbyteris, cum earum confessiones suscipiunt.
+Matres tamen, et sorores, vel amitas, et eas
+tantum personas, in quibus nulla est mali suspicio,
+fratres vitae probabilis alloqui non negamus. » </p>
+</div>
+
+<div type="textpart" n="24">
+          <head>CAP. XXIV. <hi>Ut clerici foras non mittantur ad ea quae per laicos possunt fieri.</hi> </head>
+<p>
+            <pb ed="PL" n="717C"/>Quod si tales et tam fideles laici ex ipsa familia
+habeantur, per quos omnia vel quaedam exteriora
+negotia possint prudenter fieri, ad ea quae per ipsos
+valent perfici, clerici nequaquam mittantur.</p>
+</div>
+
+<div type="textpart" n="25">
+          <head>CAP. XXV. <hi>Quod jussu prioris liceat fratribus in hortis laborare, vel aliquid tale operari.</hi> </head>
+<p>Quod si talis sit locus, et prior ad usus fratrum
+aliquos de congregatione sibi commissa quandoque
+in hortis laborare, vel aliquid tale, quod oporteat
+alibi operari mandaverit, mandatis praeceptum fideliter
+et alacriter, ac sine mora impleatur acceptum.</p>
+</div>
+
+<div type="textpart" n="26">
+          <head>CAP. XXVI. <hi>Quid foras mittendi, cum egrediuntur vel regrediuntur facere, debeant.</hi> </head>
+<p>
+            <pb ed="PL" n="717D"/>Cum vero aliquis clericus pro injuncti causa mandati
+egreditur, inclinato capite, benedictionem petat;
+cui prior benedicens, dicat:  « Angelus Domini
+bonus comitetur tecum, et omnipotens Dominus
+prosperum faciat iter tuum; »  vel aliquid aliud simile.
+Ubi autem ille responderit:  « Amen; »  abscedat,
+dicens:  « Vias tuas, Domine, monstra mihi,
+et semitas tuas edoce me <note>(Psal. II)</note>; »  cum <hi>Gloria Patri,</hi> 
+etc., sive alia similia. Completa igitur sui itineris
+causa, rediens, ecclesiam adeat, et cum breviter
+oraverit, exeat, et inclinato capite, fratribus et, si
+liceat, benedictione petita, mox ad priorem pergat,
+et ab eo itidem benedictione suscepta, quid fecerit
+et quid sibi de injuncto mandato contigerit, humiliter
+referat. Mane vero, sive post nonam, is qui de
+<pb ed="PL" n="718A"/>
+via venit accedat in capituli medio, et coram fratribus
+se corde, voce et actione peccasse pronuntiet,
+flexisque genibus, et corpore prostrato dicat:
+ « Mea culpa, peccavi; »  et fratres respondeant:
+ « Parcat tibi Deus: »  qui tam diu genua flectens
+hoc dicat et fratres hoc respondeant, quousque
+praelatus eum stare praecipiat et pro admissorum
+qualitate satisfactionis injungat sententiam, sive in
+psalmis, sive in jejuniis, vel aliis aliquibus obedientiis,
+si priori placuerit. Quod ergo pro admissorum
+satisfactione sibi injungitur, qua hora vel
+quo tempore prior jusserit, impleat. Quod si perpauci
+psalmi sunt, mox ut de capitulo egreditur,
+antequam benedictionem petat, eorum numerum
+exsolvat. Quo persoluto, egrediens benedictionem
+<pb ed="PL" n="718B"/>
+more solito exquirat. Quandocunque ergo foras
+diriguntur, hunc modum in eundo et redeundo tenere
+debebunt.</p>
+</div>
+
+<div type="textpart" n="27">
+          <head>CAP. XXVII. <hi>Qualiter fratres ad visitandos infirmos, ad concordiam faciendam, ad animas exhortandas, vel ad aliquod bonum disponendum, mitti debeant.</hi> </head>
+<p>Si autem fratres propter officium clericatus infirmos
+visitare, concordiam inter discordes facere,
+aut ad aliquem locum pro exhortandis animabus,
+vel rebus aliquibus inbono disponendis ire oporteat;
+de sapientioribus et sanctioribus, duos vel tres, aut
+plures, si necesse fuerit, praecipiat ire praelatus; ut
+quaecunque necessaria viderint, sancte et sapienter
+<pb ed="PL" n="718C"/>
+perficiant. Qui si longe pergere debeant, in eundo
+et redeundo, ut superius dictum est, faciant.</p>
+</div>
+
+<div type="textpart" n="28">
+          <head>CAP. XXVIII. <hi>Si ad parentes ire oporteat.</hi> </head>
+<p>Si quem fratrum patrem, vel matrem, aut propinquos
+suos visitare prior, sive ex charitate, sive ex
+aliqua necessitate permiserit, tali eum magistro vel
+socio deputet, cujus praesentiam timeat, et cui reverentiam
+ferat; a quo et in cavendis custodiam, et
+in necessitatibus solatium, et in omnibus suffragium
+habere valeat. Quod si talis est persona, de qua nulla
+sit suspicio, sine magistro eum, non tamen solum,
+ire concedat. Nunquam enim frater aliquis solus,
+nec enim pueris, vel perversis hominibus associatus,
+ad aliquem locum, nisi sit firmissimus et in
+<pb ed="PL" n="718D"/>
+perfectione probatus, ire permittatur, sed socios
+bonos, et probi testimonii viros, si fieri potest, prior
+tribuat, cum quibus fratres secure mittantur. Qui
+euntes et redeuntes in benedictione petenda et satisfactione
+exhibenda, modum superius comprehensum
+servent et teneant.</p>
+</div>
+
+<div type="textpart" n="29">
+          <head>CAP. XXIX. <hi>Quod fratres cum fratribus privata consilia facere non debeant.</hi> </head>
+<p>Si qui fratres cum quibusdam aliis fratribus, vel
+unus cum uno privata consilia facere praesumpserit,
+exceptis priore, et praeposito, ac presbyteris, quibus
+prior confessiones dandas instituerit, et semel, bis
+et ter commoniti non corriguntur, regulari correptioni,
+velut ordinis praevaricatores, subjaceant.</p>
+</div>
+
+<div type="textpart" n="30">
+          <head>CAP. XXX. <hi>De carnali dilectione non habenda, et de disciplina taliter, vel aliter peccantium.</hi> </head>
+
+<pb ed="PL" n="719A"/>
+<p>Quod si quisquam in hoc sacro vestro collegio
+aliquem immoderate, et carnaliter dilexerit, ejusque
+causam diligentius quam aliorum curaverit, vel prae
+caeteris defendere, seu laudare contra ordinem praesumpserit;
+vel puerum, sive juvenculum aliquem
+usque ad impudicum tactum insecutus fuerit, et hoc
+ad fratrum cognitionem pervenerit, multis, duris,
+ac patentibus verborum ac verberum correctionibus
+coarctatus, ac diuturnis jejuniorum, et orationum
+laboribus fatigatus, talem hujus offensae disciplinam
+ad tempus sustineat, ut caeteri hoc excogitare pertimescant.
+Unde in conventu tanta debet semper
+esse custodia, ut pueri et juvenculi facile juvenibus
+<pb ed="PL" n="719B"/>
+non credantur, nisi illis quorum vita in omnibus
+invenitur probatissima. Si tamen, quod absit, quod
+cuiquam contigerit, et congregationi occultum fuerit,
+verum ad unius vel quorumdam agnitionem
+pervenerit, hoc priori solummodo nuntiandum fore
+decernimus, ut per ipsum correptus, occultis medicinae
+fomentis sanetur, qui occulte deliquerit. Si
+quis vero hoc, vel alio modo peccaverit et a nemine
+deprehensus fuerit, et ipse peccatum suum agnoscens,
+priori revelaverit, quia ipse se reprehendit et
+recognovit, levioris disciplinae satisfactione sanabitur.
+Quod si verecundia ductus, vel terrore perterritus,
+priori hoc revelare noluerit, alicui presbyterorum,
+quem prior fratrum confessiones suscipere
+<pb ed="PL" n="719C"/>
+mandaverit, hoc manifestet, et secundum ipsius judicium
+de peccato suo poenitentiam faciat. Et cavendum
+quod is qui sine omni accusatione peccatum
+suum manifestaverit, leviori; is vero qui accusatus
+non negaverit, aliquantulum majori; qui autem accusatus
+negaverit, cum tandem convictus, vel confessus
+fuerit, satis acriori vindictae subjacere debebit.
+Illa tamen peccata, quae turpia sunt et obscoena,
+seu gravia, et quorum exempla multum officiunt,
+nisi ad aures tantorum venerint, ut jam celari non
+possint, occulta satisfactione sanari debebunt. Quod
+si celari nequeunt, manifesta, ut jam dictum, curatione
+sanentur. Quae autem levia sunt et minuta,
+atque aperta, et quae omnes fere ex fragilitate frequentant,
+secundum praescriptum modum manifesta
+<pb ed="PL" n="719D"/>
+accusatione et satisfactione in capitulo emendanda
+censemus.</p>
+</div>
+
+<div type="textpart" n="31">
+          <head>CAP. XXXI. <hi>De his qui voluerint sub habitu canonico arctiorem, vel solitariam vitam ducere.</hi> </head>
+<p>Si qui fratres sub eodem canonico habitu arctiorem,
+vel solitariam vitam ducere optaverint, praelatis
+suis devotionem propriam insinuare debebunt;
+quorum curae et studio pertinebit qualitatem respicere
+personarum, ne illi forte hoc aggredi cupiant,
+qui ex debilitate naturae, aetatis, aut diuturnitate
+consuetae debilitatis, insuetum vigiliarum atque jejuniorum
+pondus portare non possunt. His ergo
+perspectis, illis quidem non interdicimus annuendum,
+qui cum velint et quaerant, virium subministrante
+vigore hoc valeant. Verum si hoc Ecclesiae
+<pb ed="PL" n="720A"/>
+detrimentum, vel confratribus spirituale, vel corporale
+inferat damnum, consulimus penitus denegandum.
+Pro his itaque quibus erit hoc perpetim, vel
+temporaliter concedendum, habeatur in remotiori
+loco undique munita, et clausa ecclesia, circa quam
+fiant cellulae, in quibus ii tales commorentur, secundum
+prioris jussum viventes et ejus in omnibus
+sequentes arbitrium.</p>
+</div>
+
+<div type="textpart" n="32">
+          <head>CAP. XXXII. <hi>De virtute silentii.</hi> </head>
+<p>His ita praemissis, de silentio quidquid Domini
+concessu, fratres proposuerint, subjungamus. Non
+solum namque clericis, sed et Christianis laicis silentii
+virtus tenenda esset, nisi propria vel aliena
+necessitas, sive charitas corporalis aut spiritualis
+loqui compulerint. Cum enim cessante necessitate
+<pb ed="PL" n="720B"/>
+vel charitate verbum quis emittit, otiosum est quod
+depromit: a quo cavendum fore Dominus in Evangelio
+testatur, dicens:  « De omni verbo otioso reddetis
+rationem in die judicii <note>(Ephes. IV)</note>. »  Quid autem
+sit verbum otiosum, Apostolus prohibendo exponit,
+dicens:  « Inutilis sermo de ore vestro non procedat <note>(Matth. XXII)</note>.
+»  Quapropter ut ab illicitis abstinere
+possimus, a licitis quandoque cessandum est. Ad
+tollenda igitur de ore vestro verba illicita, justum
+est ut designemus certa loca et tempora, ubi et
+quando a licitis etiam, secundum propositum vestrae
+sanctitatis, abstinere debeatis.</p>
+</div>
+
+<div type="textpart" n="33">
+          <head>CAP. XXXIII. <hi>Ut in ecclesia, refectorio et dormitorio silentium teneatur.</hi> </head>
+<p>
+            <pb ed="PL" n="720C"/>In ecclesia igitur, cum ad divina officia peragenda
+intramus et stamus, et regularis usus, et majorum
+auctoritas, divini quoque officii reverentia debere
+teneri silentium insinuat. Idem etiam cum
+ad manducandum in refectorio, vel communiter
+bibendum; et in dormitorio cum ad simul dormiendum
+intramus vel stamus, regularis cautela
+monstrat esse tenendum.</p>
+</div>
+
+<div type="textpart" n="34">
+          <head>CAP. XXXIV. <hi>Quod omni tempore, a vesperis usque in mane cum ad capitulum veniunt, teneatur silentium.</hi> </head>
+<p>A vespertinis horis omni tempore usque ad alterum
+diem, cum mane fratres secundum morem de
+capitulo egrediuntur, summum silentium teneant.
+Aestivo autem tempore, id est a Pascha usque ad
+<pb ed="PL" n="720D"/>
+autumnale aequinoctium, ab hora sexta usquequo
+post nonam de capitulo egrediuntur fratres, itidem
+sileant. Hiemali vero tempore, id est ab aequinoctio
+autumnali usque ad Pascha, si bis fratres reficiant,
+ab hora sexta quousque post nonam de capitulo
+egrediuntur; si, semel quousque post nonam,
+non solum fratres, sed servitores pransi de ecclesia,
+et postea de capitulo egressi fuerint, silentium
+teneant. In Quadragesima tantum ab hora nona usquequo
+die altera solvatur capitulum, itidem teneatur
+silentium.</p>
+</div>
+
+<div type="textpart" n="35">
+          <head>CAP. XXXV. <hi>Quod in quibusdam diebus extra dictum modum teneatur silentium.</hi> </head>
+<p>Praeter haec sanctitati vestrae statuere placuit ut
+in summis festis, toto die Parasceve, silentium in
+<pb ed="PL" n="721A"/>
+claustro non solvatur. In praecipuis quoque et popularibus
+festis, ac cunctis diebus Dominicis, omnes
+omnino, quousque de capitulo post nonam egrediantur,
+silentium tenant, nisi usus, vel ordo Ecclesiae,
+charitas aut necessitas loqui compellat.</p>
+</div>
+
+<div type="textpart" n="36">
+          <head>CAP. XXXVI. <hi>Ut in tempore silentii in claustro sine sono fiant omnia, absque inevitabili necessitate.</hi> </head>
+
+<pb ed="PL" n="722A"/>
+<p>Quoties in claustro tenetur silentium, absque
+certa necessitate, sine sono legendum et psallendum;
+et quidquid ibi agitur, agendum est.</p>
+<p>
+            <emph>
+              <pb ed="PL" n="721"/> <hi>Explicit liber primus.</hi> </emph>
+
+</p>
+        </div>
+      </div>
+
+
+<div type="textpart" n="3">
+        <head>LIBER SECUNDUS.</head>
+        <pb ed="PL" n="721-2"/>
+        <head>INCIPIT PROLOGUS LIBRI SECUNDI.</head>
+
+<pb ed="PL" n="721-3"/>
+<p>His super quibusdam fratrum observationibus pertractatis, modum quoque binae et unius refectionis,
+abstinentiam insuper, et usus carnis ac sanguinis, ovorum et casei, piscis et olei, atque vini, pulmentorum
+quoque qualitatem et numerum, certamque panis et vini mensuram. Quae omnia, fratres charissimi, divina
+gratia inspirante, nobiscum tenere statuistis, scribere inter has alias vestri ordinis regulas procuravimus.</p>
+
+
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM. <hi>Quomodo vivendum sit inter octavas Nativitatis, Apparitionis et Resurrectionis.</hi> </head>
+
+<pb ed="PL" n="721B"/>
+<p>Ab ipsa Dominicae Nativitatis, Apparitionis et Resurrectionis
+die usque in earumdem octavis, omne
+jejunium exclusistis, sed et carnem fratribus comedendam
+nequaquam interdixistis; exceptis quarta
+et sexta feria, in quibus tantum usum sanguinis
+non abstulistis.</p>
+</div>
+
+<div type="textpart" n="2">
+          <head>CAP. II. <hi>Quomodo vivendum sit ab octavis Resurrectionis usque ad Pentecosten, et ab octava Nativitatis usque ad Epiphaniam.</hi> </head>
+<p>Ab octava vero Resurrectionis et Nativitatis usque
+ad Pentecosten et Epiphaniam, omne itidem jejunium
+abstulistis; exceptis illis diebus in quibus jejunandum
+fore, vel auctoritas praecipit, vel usus
+<pb ed="PL" n="721C"/>
+monstrat Ecclesiae. Intra hos tantum paschales et
+natalitios dies, quarta et sexta feria ac sabbato,
+carnis esum, ut in aliis temporibus, abnegastis,
+sed sanguinis usum quarta feria et sabbato concessistis.</p>
+</div>
+
+<div type="textpart" n="3">
+          <head>CAP. III. <hi>Qualiter vivendum sit ab ipsa die Pentecostes usque ad Nativitatem S. Joannis.</hi> </head>
+<p>Ab ipso die sancto Pentecostes usque ad Nativitatem
+S. Joannis Baptistae, carnis usum et sanguinis
+dimisistis, et secunda, quarta ac sexta feria jejunandum
+proposuistis.</p>
+</div>
+
+<div type="textpart" n="4">
+          <head>CAP. IV. <hi>Qualiter vivendum sit a Nativitate S. Joannis Baptistae usque ad aequinoctium autumnale.</hi> </head>
+<p>A Nativitate autem S. Joannis Baptistae usque ad
+<pb ed="PL" n="721Csq"/>
+festivitatem S. Matthaei, carnis et sanguinis usum
+quarta et sexta feria, ac Sabbato interclusistis, et
+sexta feria jejunandum statuistis.</p>
+</div>
+
+<div type="textpart" n="5">
+          <head>CAP. V. <hi>Qualiter vivendum sit ab aequinoctio autumnali usque ad Kalendas Novembris, et ab octavis Epiphaniae usque ad Septuagesimam.</hi> </head>
+<p>A festivitate S. Matthaei usque ad Kalendas Novembris,
+et ab octavis Epiphaniae usque ad Septuagesimam,
+<pb ed="PL" n="722B"/>
+secunda, quarta et sexta feria jejunandum
+indixistis; et eisdem feriis ac Sabbato, carnis et
+sanguinis usum interclusistis.</p>
+</div>
+
+<div type="textpart" n="6">
+          <head>CAP. VI. <hi>Quod jejunandum sit a Kalendis Novembris usque ad Nativitatem Domini, et a Septuagesima usque ad sanctum Pascha.</hi> </head>
+<p>A Kalendis Novembris usque ad Nativitatem Domini,
+et a Septuagesima usque ad sanctum Pascha,
+usu carnis et sanguinis penitus intercluso, semel in
+die reficiendum devotio vestra firmavit.</p>
+</div>
+
+<div type="textpart" n="7">
+          <head>CAP. VII. <hi>De jejunio Quatuor Temporum et vigiliarum.</hi> </head>
+<p>Quarta, et sexta feria, ac Sabbato Quatuor Temporum,
+et in vigiliis, aliisque jejuniis antiquitus et
+universaliter institutis, sine dubio non solum canonicis,
+<pb ed="PL" n="722C"/>
+sed et omnibus Christianis jejunandum est;
+caeteris vero diebus atque temporibus, bis vobis in
+die reficiendum indulsistis.</p>
+</div>
+
+<div type="textpart" n="8">
+          <head>CAP. VIII. <hi>De usu ovorum et casei.</hi> </head>
+<p>A Quinquagesima usque ad sanctum Pascha et
+ab Adventu usque ad Nativitatem Domini, et in cunctis
+legitimis jejuniis, omni remota occasione, ovorum
+et casei usum penitus vobis abstulistis. Ab ipso
+autem die sancto Pentecostes usque ad Nativitatem
+S. Joannis Baptistae, et a Kalendis Novembris usque
+ad Adventum Domini; et a Septuagesima usque ad
+Quadragesimam, quarta et sexta feria, ab ovis et
+caseo, nisi festum in novem lectionibus venerit,
+abstinendum censuistis.</p>
+</div>
+
+<div type="textpart" n="9">
+          <head>CAP. IX. <hi>Quale jejunium occasione festi solvi debeat.</hi> </head>
+
+<pb ed="PL" n="722D"/>
+<p>His, fratres, superaddendum putavi, quae et quibus
+ex causis jejunia solvi, et quae semper inviolabiliter
+custodiri debeant. Omni tempore, die quo
+festum vel octavam in novem lectionibus celebramus,
+binae refectionis usum nulla vetat auctoritas,
+exceptis legitimi jejunii diebus atque temporibus.</p>
+</div>
+
+<div type="textpart" n="10">
+          <head>CAP. X. <hi>Si occasione festi alicujus, carnis et sanguinis usus reddi debeat.</hi> </head>
+
+<pb ed="PL" n="723A"/>
+<p>A prima Dominica post Resurrectionem usque ad
+Pentecosten, et ab octava Dominicae Nativitatis
+usque ad Epiphaniam, et ab octava Epiphaniae usque
+ad Septuagesimam, et a Nativitate S. Joannis usque
+ad Kalendas Novembris, si feria sexta festum, vel
+octava in novem lectionibus venerit, sanguinis usum
+non abstulistis; si autem secunda, vel quarta feria,
+aut Sabbato venerit, legitimis exceptis jejuniis, carnis
+usum concessistis, ut praemissum est.</p>
+</div>
+
+<div type="textpart" n="11">
+          <head>CAP. XI. <hi>Quae sint legitima jejunia.</hi> </head>
+<p>Tempora igitur legitimi jejunii sunt a quarta
+feria quinquagesimalis hebdomadae, quae dicitur
+Capitulum jejunii, usque ad sanctum Pascha. Quantuor
+<pb ed="PL" n="723B"/>
+tempora quoque et vigiliae a sanctis Patribus
+statutae; et si quae alia perenniter tenenda, sancta
+indixit, vel indictura est quandoque Ecclesia. In
+quibus omnibus si festum in novem lectionibus
+venerit, celebrari quidem debet, sed jejunium solvi
+non potest.</p>
+</div>
+
+<div type="textpart" n="12">
+          <head>CAP. XII. <hi>Quibus diebus a vino et pulmento simul, vel a pulmentis tantummodo, vini usura servata, abstineatur.</hi> </head>
+<p>Cum in omnibus legitimi jejunii diebus canonicis
+a vino et pulmentis abstinendum fore suaderet
+religio, et id loci hujus positio, et nostri temporis
+fragilitas in conventu posse servari non sinat,
+hoc rogamus et monemus, charissimi, ut his
+cum parcitate utentes, et vitium in nobis concupiscentiae
+<pb ed="PL" n="723C"/>
+perimamus, et corporis vires sic sustentemus,
+qui ordinem nostrum plene servare, et in
+laude Dei ministerium et officium nostrum gratanter
+viriliterque implere possimus. In his tamen
+perpaucis diebus, id est in antiquitus et universaliter
+statutis vigiliis, et in sexta feria a Quinquagesima
+usque ad Pascha, et in sexta feria Quatuor
+temporum, a vino et pulmentis abstinendum censuistis,
+crudas tamen herbas et poma, si habeantur,
+indulsistis. In quarta feria autem Quatuor temporum
+et in sexta a Kalendis Novembris usque ad
+Natalem Domini, et in quarta feria totius Quadragesimae
+et praecedentis hebdomadae, pulmentis ablatis
+vini tantummodo usum, cum pomorum et herbarum
+<pb ed="PL" n="723D"/>
+additamentis indulsistis.</p>
+</div>
+
+<div type="textpart" n="13">
+          <head>CAP. XIII. <hi>De discretione habenda in reddendo vino, vel pulmento, et ex quibus causis discretio haec fieri debeat.</hi> </head>
+<p>Discretionem tamen fieri in aliquibus horum non
+negastis, si prior forte necessarium viderit. Quae si
+fiat die quo vinum interdictum est, vini tantummodo
+usum reddi sufficiat. Si autem fiat die quo,
+vino concesso, pulmentum intercluditur, unius pulmenti
+concessio sufficiat. Die vero quo vini et
+unius pulmenti usus conceditur, si oportuerit, addi
+et aliud pulmentum non negastis. Sunt enim dies
+quidam, in quibus unum solummodo pulmentum
+fratribus dandum censuistis: scilicet feria sexta
+a Pentecoste usque ad Nativitatem S. Joannis; et
+<pb ed="PL" n="724A"/>
+a Septuagesima usque ad Quinquagesimam; et
+quarta feria a Kalendis Novembris usque ad Nativitatem
+Domini; et Sabbato Quatuor temporum.
+Hanc igitur discretionem in uno, vel in pluribus
+faciat, vel causa magni laboris, vel aestus aut frigoris
+major solito nimietas, vel praecedentis seu sequentis
+diei impletum, seu implendum jejunium,
+vel imminentis festivitatis laboriosae, et optime exhibendum
+officium, vel paschalis, aut festivi temporis
+celebratio, vel nimia fratrum imbecillitas, sive
+advenientium fratrum necessaria charitas.</p>
+</div>
+
+<div type="textpart" n="14">
+          <head>CAP. XIV. <hi>Si legitimi jejunii diebus festum novem lectionum veniat.</hi> </head>
+<p>Quod si festum populare in his diebus in novem
+lectionibus celebrandum venerit, vino et uno, aut
+<pb ed="PL" n="724B"/>
+si festum praecipuum fuerit, duobus vel tribus quadragesimalibus
+pulmentis uti concessistis.</p>
+</div>
+
+<div type="textpart" n="15">
+          <head>CAP. XV. <hi>Quod caeteris diebus, duo fratribus pulmenta parentur.</hi> </head>
+<p>His igitur supradictis jejuniorum diebus exceptis,
+caeteris diebus, sive jejunii, sive binae refectionis,
+si facultas suppetat, duo fratribus parentur pulmenta.
+Verum in praecipuis festivitatibus et summis
+solemniis tria fratribus pulmenta, si fieri possit, praebenda
+statuistis.</p>
+</div>
+
+<div type="textpart" n="16">
+          <head>CAP. XVI. <hi>De usu piscium et olei.</hi> </head>
+<p>Esus autem piscium et usus olei nullo tempore
+nulloque die excluditur, quo alicujus pulmenti et
+vini usus conceditur</p>
+</div>
+
+<div type="textpart" n="17">
+          <head>CAP. XVII. <hi>De mensura panis et vini, et de qualitate pulmentorum.</hi> </head>
+
+<pb ed="PL" n="724C"/>
+<p>Mensuram panis, et vini, ac pulmentorum aeque
+fratribus minoribus et majoribus dandam, et usus
+regularium locorum indubitanter expostulat, et,
+ut credo, majorum sanxit auctoritas. Quamvis
+enim in apostolorum Actibus Lucas referat, dicens:
+ « Distribuebatur autem singulis, prout unicuique
+opus erat <note>(Act. II)</note>, »  haec tamen par, et cunctis
+sufficiens est statuenda mensura; qua, etsi quibusdam
+superflua uti non licet, nisi in sufficientia. <note>(S. Ben. Reg. cap. 30, et 40.)</note> 
+ Quod autem minus
+egentibus vel plus abstinentibus residuum fuerit,
+hospitalis frater singulis diebus id pauperibus erogandum
+suscipiat. Diebus itaque jejuniorum singulis
+<pb ed="PL" n="724D"/>
+fratribus unam libram panis propensam, et
+tres vini; diebus vero binae refectionis, panis
+unam et mediam, et vini quinque, sicut ipsi experti
+estis nobiscum, vobis visum est posse sufficere.
+Pulmentorum autem aequalitatem coquinae
+hebdomadarii, si autem aliter nequeunt, pro arbitrio
+diligenter provideant. Si tamen alicui, vel per incuriam,
+vel jussum ex discretione aliquid plus, vel
+delicatius apponitur, nullus prorsus inde murmurare
+praesumat.</p>
+</div>
+
+<div type="textpart" n="18">
+          <head>CAP. XVIII. <hi>De lectore hebdomadario.</hi> </head>
+<p>Lecturus per omnem hebdomadam frater <note>(S.
+Ben. Reg. cap. 28)</note>, die Dominica expleta missa,
+adhuc presbytero altari astante accedat in medio,
+et inclinato capite dicat ter:  « Domine, labia mei
+<pb ed="PL" n="725A"/>
+aperies <note>(Psal. L)</note>, »  et caetera ejusdem versiculi.
+Fratribus respondentibus, et post vicem tertiam <hi>Gloria Patri</hi> 
+ subsequentibus. Deinde presbyter praesentibus
+fratribus secundum morem, versiculos et
+orationem perficiat. Hic itaque per totam hebdomadam
+fratribus manducantibus et religiose silentium
+tenentibus, omni sono et murmuratione
+remota, divinas Scripturas perlegat. Et post fratrum
+refectionem cum servitoribus pariter prandeat.
+Servitores igitur sic omnia omnibus subministrent,
+ut nullius necessitatis occasione aliquem
+prorumpere in vocem oporteat. Si quid tamen quaerendum
+est, signo magis quam voce petatur;
+priori vero, vel cui ipse jusserit, aliquoties fratres
+reficientes pro aedificatione breviter et plane alloqui
+<pb ed="PL" n="725B"/>
+non interdicitur. Fratribus quoque sero ad
+collationem in capitulo convenientibus, idem lector
+de sanctorum Vitis et Patrum Collationibus lectionem
+semper redditurus est. Qui Sabbato cum in
+refectorio lectionem ad mandati charitatem sero
+perfecerit, adhuc fratribus sedentibus, ante prioris
+mensam accedens, reverentiam exhibeat. et sic lectionis
+suae hebdomadam compleat.</p>
+</div>
+
+<div type="textpart" n="19">
+          <head>CAP. XIX. <hi>De hebdomadariis coquinae, et de mandato in Sabbatis faciendo, et de charitate exhibenda.</hi> </head>
+<p>Hebdomadarii vero coquinae Sabbato congregatis
+fratribus in capitulo ad sonum tabulae pro mandato
+faciendo <note>(S. Ben. Reg. cap. 35)</note>, ii qui egressuri
+sunt, accedant in medio, et incurvati fratribus
+<pb ed="PL" n="725C"/>
+reverentiam exhibeant. Deinde per priorem vel
+vicem ejus fungentem, inchoatis antiphonis fratrum
+pedes abluant et abstergant. Ii vero, qui intraturi
+sunt, aquam ad lavandum deferant, et post
+ablutionem projiciant. Deinde exeuntes, ante capitulum,
+aqua per alios fratres allata, et gausape
+porrecto manus abluant et abstergant. Post haec
+qui pedes laverunt, aquas ad manus abluendum;
+qui vero detulerunt aquas, gausape afferant ad abstergendum.
+Fratrum ergo manibus ablutis, qui
+ingressuri sunt, accedant in medio, et incurvati
+dicant tribus vicibus:  « Benedictus es, Domine
+Deus, qui adjuvisti me et consolatus es me. » 
+Fratribus idem respondentibus, et <hi>Gloria</hi> post tertiam
+<pb ed="PL" n="725D"/>
+vicem subsequentibus. Deinde completa oratione
+secundum morem cum versiculis, in locis
+suis sedeant. Tunc qui intraturi sunt, in medium
+veniant et incurvati dicant, tribus vicibus:  « Deus,
+in adjutorium meum intende: Domine, ad adjuvandum
+me festina <note>(Psal. LXIX)</note>, »  fratribus itidem
+respondentibus. Completis itaque cum oratione
+versiculis, ibidem incipiatur lectio, sed in refectorio
+prius ex more a fratribus charitate exhibita
+compleatur, ut jam diximus. Verum in vigiliis
+summorum festorum, et in summis ac majoribus
+festis, si in Sabbato veniant, mandatum relinquendum:
+charitatis tamen usum et introitum et
+exitum hebdomadariorum in his statuistis exhibendum.
+Praeter haec in summis et magnis solemniis,
+<pb ed="PL" n="726A"/>
+eorumque vigiliis, charitatem sero ad collationem
+fieri proposuistis; ita ut per priorem in
+summis, per praepositum vero fiat in praecipuis. Et
+cavendum ut in festis ac vigiliis lectio ad dies eosdem,
+et in Sabbatis ad mandati et diei Dominicae
+mysterium, si habeatur, pertineat.</p>
+</div>
+
+<div type="textpart" n="20">
+          <head>CAP. XX. <hi>De mandato in coena Domini exhibendo.</hi> </head>
+<p>Cum itaque mandatum, ut diximus, in Sabbatis
+soleat fieri, in Coena tamen Domini, ob reverentiam
+magistri nostri et Domini, qui die eadem id
+mandans exhibuit, honestissime ubique Ecclesia
+celebrandum summa devotione instituit. Quod vos
+sequentes charissimi in lavandis pedibus advenientium
+pauperum, et eleemosynis dandis praecipue
+vobis per totum hunc diem vacandum censuistis:
+<pb ed="PL" n="726B"/>
+Vestris quoque laicis conversis post coenam in capitulo
+deductis, id idem per vosmet agendum, et
+in refectorio charitatem exhibendam statuistis. Post
+haec mandatum clericorum die eodem per priorem
+agatur et per praepositum. Caetera vero agantur
+pro ejusdem diei usu et ordine.</p>
+</div>
+
+<div type="textpart" n="21">
+          <head>CAP. XXI. <hi>De vestimentis, calceamentis ac lectualibus fratrum.</hi> </head>
+<p>Vestimenta et calceamenta, necnon et lectualia,
+aestivo et hiemali tempore, quot et qualia sunt necessaria,
+vesterarius praebere fratribus summopere
+studeat. In quibus dandis, et loci situm, temporis
+quoque, et singularum personarum qualitatem prospiciat.
+In frigidis namque locis plura indumenta,
+<pb ed="PL" n="726C"/>
+in calidis vero pauciora sunt praebenda, et quae nec
+nimio decore, nec insolita vilitate canonicum habitum
+dehonestent. In nostris igitur partibus, visum
+est vobis singulis fratribus singulas pelles agninas
+et singulas cappas, unum diploidem et duo paludamenta,
+duas interulas, duo paria femoralium,
+duo caligarum pro aestu et frigore competentium,
+duo pedulium, unum subtelarium posse sufficere.
+Habeant et in lectis culcitram, capitale, linteolum,
+cultram, et coopertorium ovinum, sive lineum.
+Habeant praeter haec singuli unam, vel, si fieri
+potest, duas cottas lineas, et singulas ovinas sive
+agninas pelliceas, si facultas suppetat et necessitas
+exigat. His igitur omnibus fratres pro necessitate
+et temporis qualitate tam diu utantur, quam diu
+<pb ed="PL" n="726D"/>
+in sufficientia necessitatis decenter aptari possint,
+ac reparari. Ille vero, cui ex necessitate ultra communem
+regulam, aliquid concessum tribuitur, non
+super hoc laetetur, sed doleat sibi infirmanti concedi
+per indulgentiam, quod firmioribus negatur ex
+regula. Quidquid enim prior cuiquam necessarium
+viderit, hoc sibi exhibere debebit; quod alteri, si
+necessarium non esse perspexit, negabit, etiamsi
+ipse quaesierit. Hinc enim Lucas in apostolorum
+Actibus scribit, dicens:  « Distribuebatur autem,
+prout unicuique opus erat <note>(Act. II)</note>. »  Singulis itaque,
+pro viribus, pro aetate, necessitate ac qualitate sua
+ministrandum est. Unde si prior, hac discretione
+perspecta, quibusdam aliter quam statutum fuerit
+fieri praecipiat, non inde sit in congregatione murmuratio,
+<pb ed="PL" n="727A"/>
+quia aperte divinae legi est obvius qui
+vel invidia, vel gulae illecebris, infirmorum consuetudinem
+exigit, quam sibi necessariam non sentit.
+Illis tamen qui ab hac infirmorum consuetudine
+valeant ad istam firmitatis virtutem consurgere,
+sed ut delicatius vivant se sic esse patiuntur,
+sine dubio et hic peccatorum cumulatur magnitudo,
+et illic poenarum praeparatur atrocitas.</p>
+</div>
+
+<div type="textpart" n="22">
+          <head>CAP. XXII. <hi>De aegrotantibus et morientibus.</hi> </head>
+<p>Statuatur intra claustra canonicorum domus ad
+sustentationem infirmorum, ubi fratres congruenter
+necessitatibus eorum subministrare, et illos visitare,
+ac divinarum Scripturarum frequenti admonitione
+valeant consolari. Non tamen passim omnibus ad
+eos accedere licet, nisi his quibus a priore praecipitur;
+<pb ed="PL" n="727B"/>
+nec prior alios mittat, nisi qui vel eis utiliter
+ministrent, vel eos sapienter consolentur et aedificent.
+Hi ergo si febrem continuari, vel languorem
+merescere persenserint, tunc advocato priore, seu
+praeposito et presbyteris, ad hoc officium deputatis,
+plenam de peccatis suis confessionem faciant, sicque
+praemissa de praeteritis culpis secundum prioris jussum
+satisfactione, et in futuro sui emendatione, susceptaque
+ab omni conventu benedictione, et peccatorum
+absolutione, fideliter per eos quibus injunctum
+est, custodiantur, ut eos in cunctis necessitatibus
+suis ministros aptissimos habeant; qui semel
+saltem in die cum visitantibus se fratribus confessionem
+faciant, atque orationis benedictionem ab eis
+<pb ed="PL" n="727C"/>
+semper exquirant. Quod si languor magis magisque
+increverit, per presbyteros aqua benedicta aspersis,
+oleo sancto perungantur, et Christi corporis et sanguinis
+perceptione muniantur. Fratres quoque studiose
+ac suppliciter pro eorum liberatione et absolutione
+in communi Dei exorent clementiam. Quod
+si ad occasum venerint, item jactetur ibidem aqua
+sancta, adducaturque crucis signum. Cumque ab
+ipsis, si fieri possit, adoratum fuerit, ponatur, et
+maneat ibi usque ad eorum transitum; deinde assistentes
+fratres cuncta secundum ordinem officia
+peragant. Qui ut obierint, loti vestiantur interulis,
+et super eos cottis lineis, pedesque induantur calceolis;
+post haec involuti linteolis pro more ponantur
+in lectis. Caetera vero fiant de ipsis portandis et sepeliendis,
+<pb ed="PL" n="727D"/>
+et de officiis gerendis, sicut in ordine continetur.
+Quibus expletis, fratres eorum poenitentiam
+intra septimum, vel trigesimum diem in missis,
+psalmis, eleemosynis, sive jejuniis perficiant. De
+missis autem et psalmis intra centesimum vel annum
+cantandis, et de vigilis exhibendis, ac de pauperibus
+ex eorum portiunculis pascendis, et de anniversariis
+celebrandis, ac deferendo ad tumulos,
+cuncta fiant, prout prior statuerit, vel usus, aut ordo
+docuerit.</p>
+</div>
+
+<div type="textpart" n="23">
+          <head>CAP. XXIII. <hi>De custodia eorum infirmorum qui invalescunt, et de medicina eis non neganda.</hi> </head>
+<p>Si autem aegrotantes fratres invalescere coeperint,
+sic per eos, quibus prior injunxerit, usque ad sanitatis
+restaurationem custodiantur, regantur ac pascantur,
+<pb ed="PL" n="728A"/>
+ut nullius rei indigentia et nullius necessitatis
+occasione murmurare valeant; ipsi tamen
+quae haberi nequeunt, desistant penitus exigere.
+Quod si ea quae noxia sunt requirunt, eorum voluntati
+nequaquam annuatur. « Aliquando enim,
+ut dicit B. Augustinus, etiamsi noceat, prodesse creditur
+quod delectat. Qua in re pro infirmorum custodia
+etiam in talibus medici consulantur. Non
+enim medicinae fomenta, quae a Deo credimus esse
+concessa, infirmis neganda sunt, si administret
+facultas, cum tamen animarum medicina praecesserit.
+Nec minori cura custodiendi sunt infirmi tempore
+recreationis, quam tempore languoris; tunc
+enim custodiuntur ne pejorentur: nunc autem recreantur,
+ut meliorati in statum pristinum restaurentur.
+<pb ed="PL" n="728B"/>
+Qui, ubi tempus restaurationis advenerit,
+praesentibus fratribus in capitulum veniant, et accedentes
+in medium accusent se super peccatis, et
+negligentiis, et ordinis corruptionibus, quae omnia
+infirmitatis occasione contraxerint; et sic secundum
+modum superius descriptum, satisfactionis suscepta
+sententia, ad propria loca, et fratrum societatem, ac
+ordinis observationem redeant. Si quis autem quietem,
+vel delicatiorem vitam diligens, ad ordinis observationem
+venire distulerit, et hoc custodi in
+veritate claruerit, tam acri disciplinae subjaceat, ut
+caeteri hoc agere pertimescant. Non tamen haec ita
+dicimus, ut eos in ordinis observatione fratribus
+jungi velimus antequam valeant, sed ne vitium
+<pb ed="PL" n="728C"/>
+gulae aut simulationis incurrant. Quapropter custos
+summopere studeat, ut si fieri possit, nec ante plenam
+valetudinem eos ad ordinis observationem redire,
+nec eos, ubi vere potuerint, hoc differre permittat. » </p>
+</div>
+
+<div type="textpart" n="24">
+          <head>CAP. XXIV. <hi>De usu balneorum et sanguinis diminutione.</hi> </head>
+<p>Si quibus fratribus balneorum, vel minutionis
+usus pro conservatione vel restauratione sanitatis
+necessarius fuerit, exhibendus est eis, etiamsi ipsi
+noluerint; quatenus per corporeae salutis confirmationem
+fortiores inveniantur in omnem ordinis observationem.
+Si qui tamen hoc ex vitio, vel frequentius
+quam oporteat, quaesierint, nequaquam ejus
+majorum prudentia annuat. Minutorum autem custodia
+<pb ed="PL" n="728D"/>
+sit usque in tertium hoc modo: Qui minuendi
+sunt post tertiam, vel Quadragesimali tempore post
+nonam minuantur. Die igitur illa, et nocte sequenti
+officiis interesse non compellantur; psalmos tamen
+aliquantos cantare moneantur. A prima autem diei
+secundi usque ad primam diei tertii, officia quidem
+audire, non tamen facere constringantur. Ast post
+primam diei tertii, in capitulum veniant, et pro negligentiis
+suis sese accusantes, satisfactionis sententiam
+suscipiant, et in ordines suos exinde redeant;
+attamen usque in hanc horam pro facultate
+domus largioribus et valentioribus epulis pasti, vel
+in domo infirmorum, vel in privatis locis sub custode
+permaneant; usus quoque balneorum, si qua
+custodia necessaria fuerit, non negetur.</p>
+</div>
+
+<div type="textpart" n="25">
+          <head>CAP. XXV. <hi>De senibus et itidem de infirmis.</hi> </head>
+
+<pb ed="PL" n="729A"/>
+<p>Statuatur et alia domus ubi senes maneant: cum
+jam et frigiditate naturae, et debilitate nimia, servare
+communem regulam non permittuntur. Hi
+ergo pro aetate, pro necessitate et debilitate a custodibus
+suis regantur, pascantur et sustententur;
+qui neque jejuniorum, neque vigiliarum regulae,
+sicut nec infirmi, subjaceant; nec officiis interesse
+compellantur, si nequeant; attamen psalmos cantare
+et orare moneantur. Quod si facultas suppetat,
+fiat ibi capellula inter domus utrorumque, ubi ipsi
+missas aliaque officia breviata, si priori placuerit,
+audiant.</p>
+</div>
+
+<div type="textpart" n="26">
+          <head>CAP. XXVI. <hi>De pueris et adolescentibus, qui nutriuntur.</hi> </head>
+<p>
+            <pb ed="PL" n="729B"/>Pueri vero et adolescentes qui in congregatione
+canonica nutriuntur et erudiuntur, sub uno conclavi,
+optimis deputati magistris, commorentur; a quibus
+sic arctissime constringantur, ut nemini eorum in
+aliqua parte divertere, vel alicubi, sine majoris custodia,
+liceat pergere. Qui omnes non solum discipuli,
+verum etiam magistri deputentur seniori probatissimo,
+qui eos otiis vel confabulationibus vacare
+nequaquam permittat, sed in bonis moribus
+instruat, in sancta conversatione nutriat, in cunctis
+ecclesiasticis disciplinis erudiat, ut Ecclesiae utilitatibus
+ipsi quandoque parere, et ad ecclesiasticos
+gradus digne valeant promoveri. Hi ergo semper divinis
+intersint officiis, et in choro majoribus fratribus
+<pb ed="PL" n="729C"/>
+recti assistant, et ibidem tempore sedendi in
+subselliis suis sedeant, cunctaque secundum usum
+et ordinem faciant. In capitulo quoque cum fratribus
+conveniant, sed ingredientes statim cum seniore
+et magistris ad scholas properent, et quae necessaria
+sunt, addiscere studeant. In refectorio quoque, quique
+in parte, et in loco suo erecti coram fratribus
+manducent ad mensam. In dormitorio etiam cum
+fratribus dormiant: ita ut eorum lecti, majorum
+lectis habeantur intermisti. In scholis itaque sint
+semper, cum silentium non tenetur; fratribus autem
+<pb ed="PL" n="730A"/>
+sub silentio manentibus in statuto loco claustri sint
+sub senioris et magistrorum suorum custodia, omnem
+ordinem pro possibilitate sua servantes, et divinorum
+officiorum disciplinis ac sanctis lectionibus
+insistentes; attamen usque ad annos sexdecim jejuniorum
+regulae non subjacebunt. In scholis item
+sint usque ad annos sexdecim: vel quousque hymnos,
+psalmos, cantum, et secundum usum Scripturarum
+optime legere didicerint. Exinde autem de
+scholis educti, cum fratribus, secundum ordinem
+quo in congregatione admissi sunt, maneant. Quod
+si prior in quadam claustri parte scholas teneri
+congruum vel necessarium viderit, hoc ipse, quod
+magis expedire cernitur, nisi fratribus contrarium
+fuerit, faciat.</p>
+</div>
+
+<div type="textpart" n="27">
+          <head>CAP. XXVII. <hi>Si qui artis grammaticae disciplina erudiri debeant.</hi> </head>
+
+<pb ed="PL" n="730B"/>
+<p>Quod si prior aliquos horum, vel etiam majorum,
+ardentiores in Dei servitio, ac vera religione, et paratiores
+ad omnem obedientiam, et ordinis observationem,
+et ad adjuvandum fortiores, ad discernendum
+providiores, et fratrum animabus, ac corporibus
+utiliores esse in veritate perspexerit, et eos felicioris
+ingenii et prudentioris consilii veraciter cognoverit,
+si ipse justum judicaverit, contemptis libris
+turpibus et fallacibus, ad divinas Scripturas discendas
+et intelligendas, artis grammaticae disciplina eos
+erudiri praecipiat. In his itaque personarum nulla
+fiat acceptio, sive perspectio; nisi Ecclesiae, vel animarum
+<pb ed="PL" n="730C"/>
+suarum utilitas aliter deposcat.</p>
+</div>
+
+<div type="textpart" n="28">
+          <head>CAP. XXVIII. <hi>De laicis litteratis in granaiori aetate susceptis.</hi> </head>
+<p>Si quos viros litteratos in grandiori aetate fratres
+susceperint, et eos prior post primum, vel secundum
+annum in cantandi disciplina frustra laborare
+viderit, inutili labore sublevatos, eos ad alta adhibeat,
+quae magis competunt, et fratribus sint utiliora.</p>
+<p>
+            <emph> <hi>Explicit liber secundus.</hi> </emph>
+
+</p>
+        </div>
+      </div>
+
+
+<div type="textpart" n="4">
+        <head>LIBER TERTIUS.</head>
+        <pb ed="PL" n="729"/>
+        <head>INCIPIT PROLOGUS LIBRI TERTII.</head>
+
+<pb ed="PL" n="729sq"/>
+<p>His igitur de variis canonicorum negotiis praemonstratis, horarum quoque canonicarum numerum atque
+mysterium, quas divino Spiritu afflati sancti Patres instituerunt, sicut a majoribus nostris didicimus, et
+usus habet Ecclesiae, pluresque alias necessarias fratrum observationes, obedientiarum quoque locationes
+ac locorum susceptiones prosequamur.</p>
+
+
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM. <hi>De septem horis canonicis antiquitus statutis, et de prima novo tempore adinventa.</hi> </head>
+
+<pb ed="PL" n="729D"/>
+<p>Septem horas antiquitus statutas testatur David
+<pb ed="PL" n="730D"/>
+psalmographus, dicens:  « Septies in die laudem dixi
+tibi <note>(Psal. CXVIII)</note>; »  ut tot essent laudum exhibitiones
+in die, quot et ipsi dies. Nec enim vetustas merebatur
+<pb ed="PL" n="731A"/>
+octavae horae habere celebrationem, quae
+nondum mortuorum perennem meruerat habere resurrectionem.
+Has ergo septem horas, id est vigilias
+matutinas, tertiam, sextam, nonam, vesperam et
+completorium, singulis diebus canonici debent, antiquorum
+sequendo vestigia, devotione nimia celebrare.
+Primam quoque, licet novo tempore sit statuta,
+non tamen debent minori devotione venerari.
+Has itaque octo horas Spiritus sanctus per antiquos
+et modernos Patres bene in Ecclesia diebus singulis
+celebrari instituit; ut quia dies decursione viginti
+quatuor horarum perficitur, singulae tres horae proprias
+laudes haberent, quarum exhibitione Trinitas
+sancta semper coleretur, et noster interior homo
+peccato cogitationis, locutionis et actionis semper
+<pb ed="PL" n="731B"/>
+purificaretur, quo et ipse dignius Trinitati adhaerere
+mereretur. Quae ideo ad octonarium surgunt, ut universalis
+resurrectionis gaudium praesignent: in quo
+a peccatis omnibus liberi ipsius Trinitatis mysterium
+plenissima cognitione videbimus, et exinde cum ipsa
+sine fine gaudebimus.</p>
+</div>
+
+<div type="textpart" n="2">
+          <head>CAP. II. <hi>De nocturnis vigiliis.</hi> </head>
+<p>Hae igitur horae certis diei horis ob certi causam
+mysterii celebrari statutae sunt. Vigiliae namque ideo
+in nocte aguntur, quia vastator angelus nocte pertransiens,
+Aegyptiorum primogenita percussit <note>(Exod.
+IX)</note>, Israelem a dominatu eorum eripuit. Et Dominus
+Jesus Christus in nocte saevientium Judaeorum est
+nequitiae traditus. Christianus quoque populus in
+<pb ed="PL" n="731C"/>
+nocte Paschae principaliter baptizatus ab animarum
+morte eripitur. Ne ergo Aegyptiorum periculis, et
+Judaeorum nequitiae misceamur, neve Israeliticae liberationis,
+et nostrae per baptismum, Dominicae
+quoque traditionis horam laudibus vacuam relinquamus,
+et cum Paulo et Sila nocturnae laudis orationibus
+absolvamus <note>(Act. XV)</note>; et ut vigilantes, si
+Dominus ea hora venerit, inveniamur, valde opportunum
+est, ut nocturnis horis exsurgentes, sacris
+orationibus et divinis laudibus insistamus. Quod se
+fecisse testatur David, dicens:  « Memor fui in nocte
+nominis tui, Domine <note>(Psal. CXVIII)</note>. »  Et paulo post
+in eodem psalmo:  « Media nocte surgebam ad confitendum
+tibi <note>(ibid.)</note>. »  Et Isaias:  « De nocte, inquit,
+vigilat spiritus meus ad te, Deus <note>(Isa. XXVI)</note>. »  Et Dominus
+<pb ed="PL" n="731D"/>
+ad nocturnas vigilias in Evangelio nos exhortans,
+dicit:  « Beati sunt servi illi, quos cum venerit
+dominus, invenerit vigilantes <note>(Luc. XII)</note>. »  Et quod
+ipse verba confirmaret exemplis, testatur Evangelista:
+ « Jesus erat in oratione pernoctans <note>(Luc. VI)</note>. » </p>
+</div>
+
+<div type="textpart" n="3">
+          <head>CAP. III. <hi>De matutinis laudibus.</hi> </head>
+<p>Matutinae autem laudis officium, licet novo tempore
+primitus, et ut quidam ferunt in Bethlehemitico
+monasterio, ubi Dominus pro salute nostra de
+Virgine natus est, statutum fuerit, tamen omnis Ecclesia
+consuetudinem cultus ejus gratanter sumit, et
+solemniter celebrat; quod a sancto Spiritu non dubitatur
+factum, ut hora illa, quam Dominus splendore
+suae resurrectionis perlustravit, et qua nostrae
+gratiae lux, et sol justitiae fidelibus ortus est, divinis
+<pb ed="PL" n="732A"/>
+laudibus et semper excoleretur officiis. Nam et
+ideo Dominus quasi in fine noctis, et in exordio diei
+a mortuis resurgere voluit, ut nobis patenter ostenderet,
+quod per Resurrectionem ejus, vetustatis caligo
+finem acciperet, et lux novitatis ac gratiae,
+aditusque felicitatis aeternae inveniret exordium. Hoc
+etiam tempore, testante B. Isidoro, a fidelibus spes
+futurae resurrectionis creditur, quando justi a morte
+quasi a sopore somni resurgentes aeternae lucis et
+felicitatis principio sicut sol fulgere incipient. Quod
+tempus, etiam apud antiquos venerationi fuisse testatur
+et ille vetus psalmographus, dicens:  « In matutinis
+meditabor in te, quia fuisti adjutor meus <note>(Psal. LXII)</note>.
+»  Et illud:  « Praevenerunt oculi mei ad
+te diluculo, ut meditarer eloquia tua <note>(Psal. CXVIII)</note>. » 
+<pb ed="PL" n="732B"/>
+Et alibi:  « Repleti sumus mane misericordia tua <note>(Psal. LXXXIX)</note>.
+»  Et illud:  « Mane oratio mea praeveniet
+te <note>(ibid.)</note>. » </p>
+</div>
+
+<div type="textpart" n="4">
+          <head>CAP. IV. <hi>De prima.</hi> </head>
+<p>Prima vero, licet novo tempore in Oriente apud
+monasteria Palaestinorum primitius statuta et inventa,
+tamen quia omnis eam suscepit Ecclesia, pro
+eo quod a Spiritu sancto non dubitatur adjuncta,
+summa pariter devotione et laudum exhibitione celebranda
+est. Quae bene post solis ortum agitur, ut
+hora illa, in qua primo mulieribus Christi Resurrectio
+per angelos <note>(Matth. XXVIII)</note>, atque per mulieres
+apostolis nuntiata est <note>(Marc. XVI; Joan. XX)</note>, non
+sit divinis laudibus et dignis officiis aliena. Et hoc
+satis videtur rationabile, ut prima hora diei divinis
+<pb ed="PL" n="732C"/>
+officiis et sanctis orationibus debeamus insistere,
+quatenus et eo quod de tenebris ad lucem venimus,
+Deo gratias referamus; et, ut ipse per totam diem
+corda, et corpora nostra in viam salutis et justitiae
+dirigat, rogitemus. Et quia omnis virtus, omnis sanctitas,
+omnis justitia ad laudem et honorem Dei, et
+in Jesu Christi nomine debet semper inchoari, recte
+diei, qua lucis operatio signatur, exordium laudibus
+divinis debuit consecrari. Et notandum quod Spiritus
+sanctus hanc horam non per apostolos, vel antiquiores
+Patres, non etiam per majorem Ecclesiam voluit
+statui, sed novo tempore per subjectos Ecclesiae filios
+statuendam, mira piaque providentia reservavit, ut
+nobis videlicet innotescat Spiritum Domini hanc
+<pb ed="PL" n="732D"/>
+sibi virtutem reservasse, ut per quoscunque, et
+quandocunque inspirante eo, aliquid rectum et
+sanctum in Ecclesia statutum fuerit, non jam abjectione
+personarum, aut temporis novitate quisquam
+rejicere audeat, sed amorem inspirantis et statuentis
+Dei per hominem diligenter amplectatur, et teneatur.</p>
+</div>
+
+<div type="textpart" n="5">
+          <head>CAP. V. <hi>De tertia, sexta et nona</hi> </head>
+<p>Horam tertiam, sextam et nonam Danielem etiam,
+et tres pueros supplicationibus Domino devovisse
+sacra testatur historia. Quorum imitatione nos his
+horis dignissimum est divinis officiis insistere,
+quamvis novo tempore et ob aliorum causas mysteriorum,
+multo nobis sint celebriores. Denique
+horam tertiam sanctus Spiritus, quia tertia est in
+Trinitate persona, sua descensione celeberrimam
+<pb ed="PL" n="733A"/>
+reddidit et laudibus divinis dignissimam fecit <note>(Act.
+II)</note>. In qua descensione tantum sancti Spiritus gratiam
+adfuisse asserunt, ut omnium linguis omnes
+apostoli loquerentur, et unumquemque apostolum
+quacunque una lingua loquentem, omnium linguarum
+praesens diversitas simul intelligeret. Quatenus
+daretur intelligi quod Spiritus Domini sub unius
+Ecclesiae gremio conjungeret et uniret, quos superbia
+diabolici spiritus in terris aedificatione diviserat.
+Bene etiam tertia hora Spiritus sanctus descendit,
+quia tertio tempore Christus omnem mundum innovavit,
+et suae gratiae luce perfudit. His etiam de causis
+sanctorum Patrum auctoritas hanc nostram prae
+omnibus aliis ad missas celebrandas statuit fore legitimam,
+in qua quia iterum peccavimus, iterum
+<pb ed="PL" n="733B"/>
+quasi Christi morte redimimur; et Eucharistiae velut
+sancti Spiritus perceptione item innovati ad puram
+et novam vitam tertii temporis quasi altero
+Christi transitu spirituali operatione deducimur.</p>
+<p>
+            <emph> <hi>De sexta.</hi> </emph>
+          </p>
+<p>Horam vero sextam Christus crucifixionis suae
+passione sacravit, et laudum exhibitione celebrem
+fecit. Et bene hora sexta pati Christus voluit, ut
+sexta aetate vitae aditum per crucem et passionem
+suam nobis reservatum ostenderet, et hominem
+sexta die creatum, sed diaboli studio perditum, sexta
+hora, sextaque aetate sanguine proprio salvatum redimeret.</p>
+<p>
+            <emph> <hi>De nona.</hi> </emph>
+          </p>
+<p>Horam autem nonam Christus ideo morte sua celebrem
+<pb ed="PL" n="733C"/>
+fecit, ut nos a morte redemptos ad societatem
+beatorum spirituum, qui novem ordinibus distinguuntur,
+reduceret. Qui bene sole ad occasum
+vergente moritur, quia infideles Judaei cum oriente
+solem justitiae perdiderunt et ad tenebras peccatorum
+devenerunt. Hanc etiam horam Petrus et Joannes
+claudi sanatione sacrarunt Hac insuper hora
+primitus in Cornelio via salutis gentilitati ostensa
+est <note>(Act. XIII)</note>. Has igitur horas pro tantorum causa
+mysteriorum fideles Christi debent summa devotione
+venerari et dignis laudibus celebrare.</p>
+</div>
+
+<div type="textpart" n="6">
+          <head>CAP. VI. <hi>De hora vespertina.</hi> </head>
+<p>Vespertinae laudis officium, quod in fine diei et occasus
+lucis agitur, et veterum ritus sacrificiorum
+<pb ed="PL" n="733D"/>
+monstrat esse celebrandum, dicente David:  « Elevatio
+manum mearum sacrificium vespertinum <note>(Psal. CXL)</note>.
+»  Vespere, mane et meridie narrabo
+nomen tuum. Et Dominus Jesus Christus, qui hora
+eadem coenantibus discipulis sancti corporis et
+sanguinis sui communionem primitus tradidit et
+eam ex illo jam tempore perpetuo tenendam mandavit.
+Qui etiam post resurrectionem suam, hora
+eadem discipulis apparuit et eos ad credendum confirmavit.
+Proinde nos hora eadem Deo laudis officium
+offerre debemus, ut fine cujusque diei laudibus concelebrato,
+vitae nostrae omniumque nostrarum operationum
+finem Deo mystica observatione consecremus,
+uti tantorum mysteriorum comparticipes esse
+mereamur.</p>
+</div>
+
+<div type="textpart" n="7">
+          <head>CAP. VII. <hi>De completorio</hi> </head>
+
+<pb ed="PL" n="734A"/>
+<p>Completorium autem dicitur, eo quod diurnos
+actus perficiat, et completis laboribus membra fessa
+in quietem resolvat. Qua hora merito divinarum
+laudum officia jubemur persolvere; ut videlicet
+quidquid in die carnis fragilitate attrahente peccavimus,
+earumdem laudum exhibitione mundetur;
+quatenus priusquam membra dentur sopori, in pectoribus
+nostris mundum Deo habitaculum praeparemus.
+Quod se fecisse testatur David psalmographus,
+dicens:  « Si ascendero in lectum strati mei,
+si dedero somnum oculis meis, et palpebris meis
+dormitationem, donec inveniam locum Domino, tabernaculum
+Deo Jacob <note>(Psal. CXXXII)</note>. »  Hac etiam
+hora Dominus Jesus post coenam assumptis tribus
+<pb ed="PL" n="734B"/>
+discipulis in montem Oliveti ad orandum exiit <note>(Matth. XXVI)</note>,
+ubi ternis orationibus Patrem precatus
+est, quod eum a Judaeorum insidiis nocte eadem
+positis dignaretur eripere. Non quod se minime eripiendum
+ignoraverit, sed ut nos suo confirmati
+exemplo hac hora divinis laudibus insistamus, et
+ipsam Trinitatem voce et mente supplici deprecemur,
+quod nos a nocturnis hostis insidiis et illusionibus
+liberare dignetur.</p>
+</div>
+
+<div type="textpart" n="8">
+          <head>CAP. VIII. <hi>Unde horarum istarum officia conficiantur.</hi> </head>
+<p>Ad harum ergo horarum laudes perficiendas assumuntur
+principaliter psalmi Davidici centum
+quinquaginta, et sex Veteris Testamenti cantica.
+<pb ed="PL" n="734C"/>
+Hymnus quoque trium puerorum, et tria evangelica
+Cantica, unum a Zacharia, alterum a Maria, tertium
+a Simeone edita, oratio Dominica, Symbolum apostolorum,
+litaniae Graecorum, laus Hebraica, Trinitatis
+glorificatio, hymnus ecclesiasticus et horarum
+propriae inchoationes. Praeter haec omnium canonicorum
+librorum Novi et Veteris Testamenti Scripturae,
+homiliae quoque et sermones sanctorum doctorum,
+Vitae etiam et certae passiones sanctorum. His omnibus
+adjiciuntur hymni Ambrosiani, invitatoria,
+antiphonae, responsoria cum versibus suis. Responsoriola
+et versiculi, benedictionum insuper petitiones,
+et ipsae benedictiones; certae lectionem terminationes,
+gratiarumque et laudum exhibitiones, confessiones
+quoque peccatorum, et quaedam supplicationum
+<pb ed="PL" n="734D"/>
+capitula de canonicis scripturis abstracta;
+salutationes insuper, et orationes earumque inchoationes,
+et certae terminationes; responsio quoque
+hebraica, et ultimae absolutiones. Haec ergo omnia
+qualiter per singulas horas, dies, hebdomadas et
+tempora distinguantur, qualiterve agantur, usus
+monstrat Ecclesiae. Horarum autem officiorum diversitas
+fit pro die festo, hora et tempore: aliter
+enim fiunt diebus ferialibus. aliter diebus Dominicis,
+aliter privatis festis, aliter summis praecipuis et
+popularibus solemniis, aliter paschalibus temporibus,
+aliter quoque diebus intra octavas, vel intra
+summorum festorum continuationes conclusis. Verum
+in aliquibus horum plurima quorumdam officiorum
+pro temporibus diversis et locis invenitur
+<pb ed="PL" n="735A"/>
+varietas, quam in singulis partibus majorum Ecclesiarum,
+et rectior ordo, et usus edoceat.</p>
+</div>
+
+<div type="textpart" n="9">
+          <head>CAP. IX. <hi>Quae dicuntur festa privata, quae popularia, quae praecipua, quae summa.</hi> </head>
+<p>Privata igitur festa illa dicimus, quae cum a populis
+non custodiantur, a clericis tantum in tribus
+lectionibus celebrantur. Popularia autem, quae a
+plurium partium populis custodita, ab eorumdem
+locorum clericis in novem lectionibus excoluntur.
+Praecipua vero sunt, quae ab omnibus populis Christianis
+et Ecclesiis catholicis ubique magna devotione
+celebrantur. Summa autem principaliter sunt
+quinque Christi solemnia, Nativitas, Apparitio, Resurrectio,
+Ascensio, Pentecostes. Quibus vestrae
+sanctitati ex devotionis proposito festum omnium
+<pb ed="PL" n="735B"/>
+Sanctorum, et praesentis ac principalis vocabuli, in
+quadam fere pari celebratione officiorum addere
+placuit.</p>
+</div>
+
+<div type="textpart" n="10">
+          <head>CAP. X. <hi>De ordine lectionum totius anni.</hi> </head>
+<p>In Septuagesima ponunt Eptaticum usque ad
+quintum decimum diem ante Pascha. Quinta decima
+die ante Pascha, ponunt Jeremiam usque
+in Coenam Domini. In Coena Domini legunt tres
+lectiones de Lamentatione Jeremiae: <hi>Quomodo sedet
+sola civitas;</hi> et tres de tractatu S. Augustini
+in psalmo sexagesimo tertio: <hi>Exaudi, Deus, orationem
+meam eum deprecor;</hi> tres de Apostolo, ubi
+ait ad Corinthios: <hi>Convenientibus vobis in unum;</hi> 
+secunda: <hi>Similiter postquam coenavit;</hi> tertia: <hi>De
+spiritualibus autem nolumus ignorare, fratres.</hi> In Parasceve
+<pb ed="PL" n="735C"/>
+tres de Lamentatione Jeremiae, et tres de
+tractatu S. Augustini in psalmo sexagesimo tertio, et
+tres de Apostolo, ubi ait in Epistola ad Hebraeos: <hi>Festinemus ingredi;</hi> 
+ secunda lectio: <hi>Omnis namque
+Pontifex;</hi> tertia lectio: <hi>De quo nobis grandis est sermo.</hi> 
+In Sabbato sancto tres de Lamentatione, et tres
+de tractatu S. Augustini, et tres de Apostolo, ubi ait
+in Epistola ad Hebraeos: <hi>Christus assistens pontifex.</hi> 
+In Pascha Domini, homilias ad ipsum diem pertinentes.
+Infra hebdomadam homilias. In octavis Paschae ponunt Actus apostolorum, et Epistolas canonicas,
+et Apocalypsim usque in octavas Pentecostes. In
+octava Pentecostes ponunt Regum et Paralipomenon
+usque ad Kalendas Augusti. In Dominica prima
+mensis Augusti ponunt Salomonem usque ad Kalendas
+<pb ed="PL" n="735D"/>
+Septembris. In Dominica prima Septembris ponunt
+Job usque in medium Septembris; ibi ponunt
+Tobiam, Judith, et Esther, et Esdram usque ad Kalendas
+Octobris. In Dominica prima mensis Octob.
+ponunt librum Machabaeorum usque ad Kalendas
+Novembris. Hinc ponunt Ezechiel, et Daniel, et minores
+prophetas usque in Adventum Domini. Dominica
+prima de Adventu ponunt Isaiam usque in Natalem
+Domini. In vigiliis Natalis Domini legunt tres
+lectiones Isaiae: <hi>Primo tempore, Consolamini, Consurge.</hi> 
+Deinde sermones et homilias ad ipsum diem
+pertinentes. In festivitate sancti Stephani, sancti
+Joannis, sanctorum Innocentium, sancti Silvestri,
+sermones ad eosdem dies pertinentes. In octava Natalis
+<pb ed="PL" n="736A"/>
+Domini homilias de ipso die. In Dominica prima
+post Natalem, ponunt epistolas Pauli usque in Septuagesimam.
+In Epiphania lectiones tres Isaiae, <hi>Omnes sitientes, Surge, Gaudens.</hi> 
+ Deinde leguntur
+sermones, vel homiliae eidem diei pertinentes.</p>
+</div>
+
+<div type="textpart" n="11">
+          <head>CAP. XI. <hi>De ordine missarum.</hi> </head>
+<p>Legitima hora missarum est tertia, atque nona.
+In omnibus namque legitimis jejuniis missa hora
+nona, caeteris vero diebus hora tertia, secundum
+usum et ordinem celebranda est. Nam quod post
+nocturnas Dominicae Nativitatis vigilias, et quod
+Sabbato sancto in exordio paschalis noctis, et quod
+diebus Dominicis ac majoribus festis, quodque diebus
+ferialibus mane pro defunctis ante primam, vel
+post primam, et quod quandoque legitimis jejuniis
+<pb ed="PL" n="736B"/>
+mane, vel apud quosdam hora tertia cantatur, ob
+certae necessitatis vel mysterii causam, fieri non
+dubitatur. Aliis autem horis, licet missa non inveniatur
+in canonibus statuta, usus tamen Ecclesiae
+habet, missam ab ortu solis usque ad tertiam, et a
+nona usque ad vesperam posse pro necessitate celebrari.
+Diebus ergo Dominicis et summis festis, propriae
+quae habentur missae cantari debebunt. In festis
+vero praecipuis, popularibus et privatis, si propriae
+habentur missae, cantentur; si vero propriae
+non habentur, de communi convenientia dicantur.
+In legitimis quoque jejuniis propriae habentur missae,
+quas cantare debemus exceptis paucis vigiliis,
+in quibus de communi convenientia missae cantantur.
+Infra octavas etiam summorum, sive ut quibusdam
+<pb ed="PL" n="736C"/>
+placet, praecipuorum festorum, missas de eisdem
+festis plurimorum usus assueverat agendas. In
+hebdomada tamen Paschae et Pentecostes, propriae
+quae habentur missae cantentur; caeteris vero diebus
+dicatur missa praecedentis Dominicae; tamen si
+feria quarta aut sexta habentur propriae missae, vel
+epistolae, aut evangelia, dicantur. Missam quoque
+pro defunctis mane vestro conventui semper fore
+dicendam statuistis, exceptis Dominicis, et festis in
+novem lectionibus celebrandis et diebus inter octavas
+summorum festorum conclusis. Praeter haec in
+omnibus summis festis, et in illis praecipuis de quibus
+duae missae habentur, mane ante primam missam
+in conventu cantandam statuistis. Verum in
+<pb ed="PL" n="736D"/>
+aliis praecipuis, cunctisque popularibus festis, ac
+diebus Dominicis, ac legitimis jejuniis, missam his
+astantibus clericis vel laicis, qui ex qualibet causa
+hora tertia vel nona ad missam non possunt occurrere,
+canendam disposuistis. Missae igitur omnes,
+quas in conventu decrevistis esse dicendas, si facultas
+suppetat, semper cum officiis suis secundum
+usum et ordinem Ecclesiae, ac temporis congruentiam,
+diacono et subdiacono ministrantibus decantentur.</p>
+</div>
+
+<div type="textpart" n="12">
+          <head>CAP. XII. <hi>De hora collationis.</hi> </head>
+<p>Hora collationis, cum dies longi sunt et noctes
+breves, circa solstitium aestivale, agatur temperius,
+id est solis adhuc radio apparente. Cum vero dierum
+brevitas noctes fecerit longiores, agatur tardius,
+<pb ed="PL" n="737A"/>
+id est cum lux diei tenuata legendi facultatem
+tollere coeperit. Quae tantum hora ordinatim augeatur
+et minuatur, id est secundum augmentum vel
+decrementum dierum ac noctium. Verum quando
+mandatum agendum, et quando aliqua praecellens
+solemnitas imminet, in qua tempestivius solito
+surgendum sit, ipsa collationis hora solito agatur
+temperius.</p>
+</div>
+
+<div type="textpart" n="13">
+          <head>CAP. XIII. <hi>Qua hora noctis vigilias agere debeamus.</hi> </head>
+<p>Omni tempore in quantum servari potest, diebus
+ferialibus, transactis duabus partibus noctis, tertia
+adhuc restante ad vigiliarum officia peragenda surgendum
+est. In diebus autem Dominicis, aliisque
+solemniis pro usu, pro modo quoque et quantitate
+<pb ed="PL" n="737B"/>
+officiorum surgendum est; quatenus omni die festivo
+et feriali tempore, suo cuncta divina officia modo
+debito, peragi valeant. Aestivo tamen tempore pro
+parvitate noctium lectiones in nocturnis vigiliis breviandae
+sunt; hiemali vero pro earum longitudine
+lectiones prolongandas censemus, nisi quandoque pro
+importabili nimietate frigoris brevientur.</p>
+</div>
+
+<div type="textpart" n="14">
+          <head>CAP. XIV. <hi>Quo ordine vel tempore agantur matutinae et caeterae horae.</hi> </head>
+<p>Peractis autem vigiliis omni tempore, tacto, si liceat,
+signo, matutinae laudis agantur officia. Prima
+vero, tertia, sexta, nona, vesperae et completorium
+pro usu et ordine competentibus horis, per singulos
+dies gerantur et tempora; ita tamen ut in his et in
+omnibus semper eorum quae instant, necessitas dierum
+<pb ed="PL" n="737C"/>
+quoque et officiorum quantitas prospiciatur et
+qualitas.</p>
+</div>
+
+<div type="textpart" n="15">
+          <head>CAP. XV. <hi>De his quae in capitulo agenda sunt vel dicenda.</hi> </head>
+<p>Cum fratres post primam, in capitulo mane conveniunt,
+lector petita benedictione, mensis terminum
+aetatem lunae, feriam sequentis diei et festa
+more solito pronuntiet. Quibus pronuntiatis fratres
+consurgant, et finitis solitis ejusdem horae versiculis,
+iterum sedeant et lectionem de canonicae vitae institutionibus,
+sive de festo ejusdem diei, si summum
+vel praecipuum fuerit, audiant. Qua finita,
+lectiones et responsoria sequentis diei lector singula
+singulis fratribus assignans, pronuntiet. Deinde
+prior petita benedictione a fratribus, dicat quidquid
+<pb ed="PL" n="737D"/>
+necessarium viderit, vel in exhortandis animabus,
+vel in ipsius Ecclesiae rebus locandis, aut aliquibus
+canonicis negotiis pertractandis; nullusque ibi, excepto
+priore et praeposito, loqui praesumat nisi jussus,
+aut interrogatus, sive erectus. Et cum unus ibi
+loquitur, caeteri taceant et loquentis verba ad finem
+usque intendant. Si quis autem fratrem suum in
+sancta professione transgressionis culpam incurrisse
+cognoverit, regulari more ex charitate consurgens,
+humiliter proferens, dicat:  « Ille frater noster contra
+ordinem fecit; »  cujus vocem accusati mox sequatur
+erectio, in mediumque accessio; tum ille culpa
+ejus nominatim expressa sedeat; iste vero terrae
+prostratus dicat: <hi>Mea culpa, peccavi.</hi> Et fratres
+<pb ed="PL" n="738A"/>
+respondeant: <hi>Parcat tibi, Deus;</hi> quod ille se
+erigens, iterumque prosternens, atque eadem proferens
+tandiu faciat, donec prior cum stare praecipiat,
+et sententiam satisfactionis injungat, certamque
+ei horam vel diem assignet, qua ipse injunctionis
+debitum perfecisse debeat. Haec autem eadem
+fieri post nonam, si in capitulum conveniatur, non
+interdicimus, cum priori placuerit. Hunc itaque
+modum satisfactionis accusati, vel per se confessi,
+semper tenere debeant.</p>
+</div>
+
+<div type="textpart" n="16">
+          <head>CAP. XVI. <hi>De summis festis in capitulo nuntiandis, et de confessione ac remissione vicissim danda.</hi> </head>
+<p>Summa autem festa cum venerint, quinto vel
+quarto antea die, peractis prius omnibus quae in
+<pb ed="PL" n="738B"/>
+capitulo gerenda mane post primam jam scripsimus,
+quidam de fratribus, cui prior injunxerit, accedat
+in medium et, petita benedictione, dicat:
+ « Quinto vel quarto die proxime futuro, fratres
+charissimi, illam festivitatem Domini nostri Jesu
+Christi celebraturi, sanctificamini, et estote parati. <hi>Tu autem Domine,</hi> 
+ etc. Fratribus itaque mediocri
+voce <hi>Deo gratias</hi> respondentibus, subjungat idem
+lector secundum quod a praeposito statutum fuerit;
+qui fratres invitatorium, lectiones, responsoria et
+quaeque alia in officiis necessaria, dicere, cantare
+vel legere debeant. Quibus pronuntiatis fiat omnium
+excessuum patens confessio, quam poenitentiae et
+satisfactionis sequatur injunctio, ante festi ejusdem
+celebrationem, si fieri potest, implenda. Si quis tamen
+<pb ed="PL" n="738C"/>
+aliquid private confiteri voluerit, confiteatur
+priori sive presbyteris per priorem ad hoc officium
+deputatis. Remissionem quoque fratres sibi invicem,
+et omnibus absentibus, qui offendere voto et absolutione,
+qua possunt, exhibeant. Quod satis esset
+laudabile, et ordini congruens, si etiam in singulis
+Sabbatis et praecipuorum festorum vigiliis fieret.
+Cantaturi igitur et lecturi, his vel aliis diebus quibuslibet,
+quae cantanda sunt et legenda, praevideant;
+etsi necesse sit aliquid in his quaerere, certae personae
+a priore designentur, a quibus licita hora hoc
+exquirere debeant, quique id eis humiliter et studiose
+exhibeant.</p>
+</div>
+
+<div type="textpart" n="17">
+          <head>CAP. XVII. <hi>De plurimis fratrum orationibus et observationibus.</hi> </head>
+<p>
+            <pb ed="PL" n="738D"/>De ternis vero orationibus nocte ante vigilias,
+mane ante primam, sero post completorium, et de
+precibus post matutinas et vesperas agendis; de
+canticis graduum dicendis, de matutinis quoque et
+vesperis sanctorum; de horis sanctae Mariae, si fraterna
+devotio habeat; de vigiliis, matutinis, missis
+et vesperis pro defunctis exhibendis; de psalmis
+poenitentialibus mane dicendis; de aliis psalmis post
+horas cantandis; de ordine praeterea intrandi ecclesiam
+vel capitulum, et exeundi; de ordine cundi,
+standi, loquendi vel silendi in claustro; de ordine
+communiter dormiendi et surgendi, communiter
+edendi et potandi; de praeparatione ministrorum
+qui ad missam servituri sunt; de lavandis manibus
+<pb ed="PL" n="739A"/>
+et capitibus pectinandis; de signis tangendis et tabulis;
+de significandis horis divinis; hora quoque
+collationis et refectionis; de vicaria fratrum subministratione;
+de ordine Dominicalium vel quarumcunque
+processionum; postremo de omnibus intra
+ecclesiam et fratrum officinas agendis, quaecunque
+necessaria sunt, usus et ordo vel institutio insinuet
+majorum.</p>
+</div>
+
+<div type="textpart" n="18">
+          <head>CAP. XVIII. <hi>Quod prior super his omnibus debet esse sollicitus.</hi> </head>
+<p>Cum sit prioris proprium cuncta interiora et exteriora
+per se et per alios semper inquirere, inquisita
+perspecta subtiliter discutere, discussa sapienter
+tractare, statuenda statuere, facienda imperare, vitanda
+negare, quid cuique congruat, loqui singulis,
+<pb ed="PL" n="739B"/>
+prout opus fuerit, subministrare; corrigenda quaeque
+sapienter corrigere; peccantibus pro modo
+culpae, modum etiam satisfactionis injungere; ut
+nec asperitas quemquam ab emendatione retrahat,
+et lenitatis nimietas neminem invitum solvat; et si
+foris aliquando necesse sit asperitatem monstrare,
+intus tamen in animo semper servare humilitatem.
+Lectioni cum sibi vacat insistere, orationibus incumbere,
+fratres in unum collectos sanctarum Scripturarum
+saepe fluentis irrigare; de vita et moribus
+clericorum, et proprii ordinis observatione frequenter
+instruere, virtutes et exempla sanctorum eis ad
+imitandum proponere; peccantes poenarum supplicio
+enumerando terrere, bene agentes ad desideria percipiendae
+felicitatis accendere; singulis quibusque
+<pb ed="PL" n="739C"/>
+advenientibus pro suis necessitatibus et personarum
+qualitate, si facultas suppetat, subministrare:
+postremo, confratrum omnium animarum et corporum
+vigilanti studio curam gerere, et omnes res
+Ecclesiae, mobiles et immobiles, spirituales et corporales
+custodire, regere atque disponere, et cunctis
+cunctas necessitudines et congruentias subimplere.
+Et cum unus homo tanta portare non possit,
+necesse est ut sub ipso aliorum statuantur personae,
+quibus onera divisa portari et omnia necessaria
+congruenter fieri valeant. Siquidem Moyses cum totius
+Israelis onus regiminis portare non posset,
+consilio etiam incircumcisi hominis, viros ex omni
+Israel prudentes elegit, quos super populum tribunos,
+<pb ed="PL" n="739D"/>
+centuriones, quinquagenarios et decanos ad
+finiendas lites et disceptationes tollendas constituit,
+majora sibi tantummodo finienda reservans. Hoc
+ergo, charissimi, exemplo commoti, in prioris auxilium
+ex prudentioribus viris personas prudenter
+eligendas statuistis; qui onera singula interius atque
+exterius ad animarum et corporum necessitatem
+supplendam, ad ordinem quoque observandum,
+pertinentia levius divisa portarent.</p>
+</div>
+
+<div type="textpart" n="19">
+          <head>CAP. XIX. <hi>De praeposito.</hi> </head>
+<p>Eligendum itaque de confratribus virum unum
+censuistis, fratres charissimi, qui sit voluntate purus,
+sermone discretus, actione sanctus, ordinis
+scientia et observatione praeclarus, et si fieri potest,
+divinarum Scripturarum sufficienter imbutus notitia;
+<pb ed="PL" n="740A"/>
+quem patientiae virtus, charitatis dilectio, vitae
+quoque perornet religio; qui caeteris sub priore
+praepositus, praelationis suae in gerendis officiis, in
+fratribus regendis et custodiendis, in ordine servando
+et regula pervigilem gerat custodiam. Hic
+ergo officiorum qualitatem, usum et ordinem, singulasque
+varietates fratres edoceat; hic solita officia
+designari in tabulis, secundum usum et ordinem,
+postmodum in capitulo coram fratribus pronuntianda
+praecipiat; pulmenta quoque fratribus praeparanda,
+et quaeque illis apponenda coram hebdomadariis
+et cellarario statuat. Vestimenta autem et
+calceamenta ne dari differantur tempore necessario
+studeat; singulorum quoque obedientias intus et
+foris, si juste regantur, regulariter impleantur,
+<pb ed="PL" n="740B"/>
+provideat. Omnium ergo interiorum et exteriorum
+curam sub prioris consilio et jussione habeat, et
+quaecunque necessaria sunt, ipso absente dicat et
+faciat, majoribus tamen negotiis prioris judicio reservatis;
+caetera autem omnia hujus officio pertinentia,
+et hic nominatim non expressa, usus ipse et
+ordo edoceat. In quibus omnibus sic sui utatur jure
+regiminis, ut a Domino justitiae praemium consequatur
+gloriae.</p>
+</div>
+
+<div type="textpart" n="20">
+          <head>CAP. XX. <hi>De minoribus praepositis statuendis, seu magistris, et disciplina peccantium.</hi> </head>
+<p>Statuat quoque praeter hunc prior sub isto ad fratrum
+custodiam, et alios magistros sive praepositos,
+si necessarium viderit, quibus singulis proprium locum
+assignet in claustro, ubi ipsi residentes, fratres
+<pb ed="PL" n="740C"/>
+sibi commissos hinc inde statutos in bono nutriant,
+in sanctis moribus instruant, et eos lectionibus,
+hymnis, canticis aliisque ecclesiasticis doctrinis, sive
+utilitatibus incumbere, in loco stare et proprium ordinem
+servare compellant, et a suis oculis nullatenus
+eos sine certa necessitatis causa separari vel abire
+permittant. Postremo eos non solum ab opere perversitatis
+et malitiae, sed ab usu otiosae loquacitatis
+immunes custodiant, et in omni religione sanctitatis
+et honestae gravitatis perfectos exhibeant. Quibus, si
+quae necessaria fore perceperint, hoc priori, sive
+praeposito innotescant, quatenus si facultas suppetat,
+eorum omnis impleatur absque dilatione necessitas.
+Si quos autem de sibi commissis vagos, vel otio aut
+<pb ed="PL" n="740D"/>
+inutili loquacitate vacantes, vel ordinem proprium
+servare nolentes, vel suis praelatis inobedientes esse
+perspexerint, et eos semel, bis, et ter commonitos
+emendare nequiverint, tunc ipsos corrigendos praeposito
+appraesentent. Quos itidem praepositus semel,
+bis, et ter commonitos, si nequaquam emendare potuerit,
+coram fratribus in capitulo repraesentet. Quod
+si se nec per priorem correxerint, omnibus supponantur
+et ab omnibus injurientur; postremo fraterno
+consortio et communione privati, jejuniis macerentur:
+et si personarum patitur qualitas, verberentur.
+Si vero nec sic emendantur, in carcerem jejuniis
+longis castigandi retrudantur, vel majoris Ecclesiae
+sive episcopi judicio dimittantur. Hi ergo, qui dimissi,
+vel in carcerem retrusi fuerint aut clam per
+<pb ed="PL" n="741A"/>
+se recesserint, si quando poenitentia ducti satisfactionem
+promiserint et veniam postulantes impetraverint,
+primo quidem per longum probentur exterius,
+et si vere apparuerint poenitentes, in infimo saltem
+loco quandoque suscipiantur interius. Hunc modum
+correptionis, fratres charissimi, non solum in clericis,
+verum etiam in professis laicis tenendum, vestra
+charitas censuit.</p>
+</div>
+
+<div type="textpart" n="21">
+          <head>CAP. XXI. <hi>De obedientias tenentibus, sive suscipientibus.</hi> </head>
+<p>Qui vero obedientias domus pro fratrum utilitate
+atque servitio susceperint, sub prioris et praepositi
+cura ac potestate permaneant. Et quidquid eis ipsi,
+vel ipsis absentibus, alii praelati supplentes vices eorum
+mandaverint, sine dilatione observent et impleant.
+<pb ed="PL" n="741B"/>
+Si quid autem admiserint, secundum prioris
+jussum et ordinis usum, ad culpae modum satisfaciant.
+Qui vero superbi, aut negligentes, aut avari,
+seu prodigi; susurrores, aut fures, vel quoquo modo
+rei Dominicae vastatores inventi fuerint, aut sibi
+praesidentium mandata contempserint, vel aliquid
+alicui, quod dare debuerant, ex odio subtraxerint,
+vel quidquam contra usum et ordinem gratiae singularis
+amore, quod non erat opportunum tradiderint,
+prior eos a suis officiis removeat, et injuncta illis
+poenitentia, et satisfactionis sententia, alios in eorum
+locis subroget, qui haec vigilantius puriusque peragentes,
+Christo et confratribus suis fideliter administrent.
+Ad porrigenda igitur singulis fratribus intus
+necessaria, quidam ex valentioribus et prudentioribus
+<pb ed="PL" n="741C"/>
+fratribus eligantur viri, quorum unus sacrarium,
+alter cameram, tertius cellarium, quartus refectorium,
+quintus vestiarium regenda ac custodienda
+suspiciant. Quicunque ergo ad aliquam harum
+vel similium obedientiam suscipiendam accesserit,
+veniat in medium capituli, et prostratus incipiat
+psalmum: Deus, in adjutorium meum intende <note>(Psal. LXV)</note>;
+quem cum fratres compleverint, cum
+oratione Dominica, et capitulis, atque oratione competenti
+surgat, et genibus flexis suscipiat de manu
+prioris regulam, vel alium libellum, sic dicentis:
+ « Nos hujus obedientiae curam atque laborem ad salutem
+animae tuae, in poenitentiam et remissionem
+peccatorum tuorum ex fratrum consensu, pro charitate
+te ferre praecipimus. »  Et exinde ejus obedientiae
+<pb ed="PL" n="741D"/>
+curam summa industria, prudentia et consilio
+gerat atque perficiat. Quibus vero hae tales obedientiae
+pro aliqua offensa auferuntur, vel qui ab eis voluntate
+prioris sublevantur, prostrati in medio accusent
+se super omnibus quae in his subministrandis admiserunt,
+incipiantque psalmum quinquagesimum,
+quem dum fratres perfecerint, cum oratione Dominica,
+et capitulis, atque oratione competenti, assurgant,
+et quantitatem poenitentiae, quam prior injunxerit,
+hilari animo suscipiant, et susceptam intra
+jussum tempus perficiant.</p>
+</div>
+
+<div type="textpart" n="22">
+          <head>CAP. XXII. <hi>De sacrista.</hi> </head>
+<p>Ad sacristae igitur obedientiam oratorium, sacrarium,
+armarium, et omnia quae in eis facienda sunt
+<pb ed="PL" n="742A"/>
+vel reponenda, cunctaque necessaria vel congruentia
+pertineant. Hic ergo oratorium pro usu et ordine
+mundet, illuminet, custodiat, et competenti hora claudat
+atque aperiat, nihilque ibi indecens agat aut recondat,
+vel agi aut recondi permittat; dicente Domino:
+ « Domus mea domus orationis vocabitur <note>(Matth. XXI)</note>.
+»  Oleum autem sanctum, corpus Domini,
+capsas cum sanctorum reliquiis, in ecclesiis post se
+consistere nemo dubitat. Alia quoque minuta, si
+ecclesiastica, et nihil indecorum praebentia; et divinis
+obsequiis quotidie necessaria esse non reprobamus,
+si oporteat. Chorum vero tanta vigilantia, si
+fieri potest, semper sacrista custodiat, ut nulli inde
+exeundi aut intrandi locus pateat, nisi quis orationis
+aut devotionis causa, vel offerendae oblationis aut
+<pb ed="PL" n="742B"/>
+Eucharistiae sumendae, seu fraternitatis clericorum
+percipiendae humiliter intrare quaesierit. Ad missarum
+vero solemnia presbyter ante ostium chori populorum
+oblationes suscipiat, ibique eis Dominici
+corporis ac sanguinis mysterium tradat. Quod si populus
+magnus fuerit et ad altare accedere voluerit,
+non prohibeatur. Verum clericis adhuc in choro residentibus,
+ad altare mulieribus aditus, si fieri potest,
+non concedatur. Quidquid ergo in cera, oleo et
+incenso aut vestibus ad usum altarium, vel ministrantium
+necessarium fuerit oblatum, sacrista ad
+supplendam obedientiae suae necessitatem, in sacrario
+reponenda suscipiat. Altarium autem, vel altaribus
+ministrantium, vestimenta, ornamenta, cunctaque
+prorsus ecclesiae utensilia in sacrario teneantur
+<pb ed="PL" n="742C"/>
+clausa atque recondita; quae quidem partim diebus
+certis, partim singulis, hora statuta, sicut necessarium
+fuerit, et ordo atque usus poposcerit, a
+sacrista ministrantibus aliisque fratribus his opus
+habentibus assignentur, quae expletis officiis cuncta
+subtiliter requisita, denuo suscipiat reponenda. Praeter
+haec, libros quosque sacrista sub sui custodia
+clausos in armario habeat, et quos in ecclesia fratribus
+in officiis necessarios scierit, ipse apponat, ipse
+denuo et reponat. Quos vero in claustro fratribus noverit
+opportunos, ponat in loco statuto, de quo fratres
+quos voluerint libros accipiant, et in quo post
+horam eos reponere debeant, a sacrista item suscipiendos
+et recondendos. Quidquid ergo ad libros
+scribendos seu aptandos vel reparandos necessarium
+<pb ed="PL" n="742D"/>
+fuerit, apud se sacrista habeat, ut, et qui non habentur
+libri, fieri; et qui habentur, aptari seu reparari
+semper valeant. Studeat praeterea sacrista summopere,
+ut horas canonicas tam in die quam in
+nocte sic discrete secundum usum et ordinem, et
+praelatorum arbitrium, pro temporis qualitate, pro
+diei celebritate, pro officii quantitate significet, ut
+omnia necessaria congruenter fieri valeant. Hic etiam
+dormitorii illuminandi, claustri mundandi, et capituli,
+et omnia mandatis agendis necessaria consecrandi
+curam habere debebit. Haec igitur omnia sacrista
+provideat, et quaeque his vel in his necessaria
+usus, vel ordo, aut majorum documenta monstraverint,
+summa semper industria tempore suo sapienter
+<pb ed="PL" n="743A"/>
+efficiat. Quae cuncta si sacrista solus portare nequiverit,
+adjutores ei prior dare debebit, per quos
+ejus onera divisa levius cuncta portari valeant, et
+impleri.</p>
+</div>
+
+<div type="textpart" n="23">
+          <head>CAP. XXIII. <hi>De camerario.</hi> </head>
+<p>Camerarius itaque habeat loca firma clausione
+munita, opportuna ostia et fenestras, unde his qui
+intus vel foris sunt necessaria ministrentur, habentia;
+ubi aurum, argentum ferrum, aes, omniaque
+metalla, et universa numismata undecunque advenientia
+et cuncta quae fiunt, corporeis officiis interiorum
+et exteriorum ex his necessaria fieri omniaque
+vasa manualia, lapidea, fictilia et lignea, interioribus
+item et exterioribus officiis deputanda, plura,
+et si fieri potest, multiplicia teneantur recondita.
+<pb ed="PL" n="743B"/>
+Omnia igitur horum quaecunque fratribus ad peragenda
+sua officia intus vel foris necessaria fuerint,
+omni procul dilatione ac murmuratione remota, libens
+camerarius praebeat, vel perpetim, si oporteat
+quotidianis usibus relinquenda, vel si necesse non
+est, iterum ad se, expletis operibus, reducenda. Quaecunque
+autem de rebus sibi commissis quotidianis
+usibus intus vel foris necessaria fuerint, sic distribuantur
+ab eo ut jam ad ipsorum custodiam, quibus
+dantur, pertineant; quae vetustate consumpta cum
+nova iterum dantur, camerario, si sint utilia restituantur,
+vel reparanda, vel ad aliquem usum habenda,
+ne de rebus ecclesiae, quod prodesse potest,
+aliquid pereat. Quod si qua fuerint perdita, vel casu
+fracta, et non reparata, pro his alia tribuantur; verum
+<pb ed="PL" n="743C"/>
+ii, quorum culpa fracta, aut perdita fuerint,
+secundum prioris judicium, digna satisfactione poeniteant.
+Si quid autem in aliqua obedientia defuerit,
+iste si habeat vel habere valeat, aut dato aut pretio
+supplere debebit. Camerarius igitur cuncta sibi pertinentia
+interioribus et exterioribus officiis necessaria,
+vel propriis expensis facta vel pretio comparata semper
+habere se studeat; quatenus nullo unquam tempore
+cujusquam occasione necessitatis a sui ordinis
+observatione et divini cultus servitio fratres se subtrahere
+valeant.</p>
+</div>
+
+<div type="textpart" n="24">
+          <head>CAP. XXIV. <hi>De cellerario.</hi> </head>
+<p>Sint et cellaria intra claustri moenia constituta,
+refectorio, coquinae et pistrino, in quantum fieri potest,
+<pb ed="PL" n="743D"/>
+propinqua, ubi fratrum cuncta esui vel potui
+necessaria sub clave reposita maneant, cum omnibus
+vasis et utensilibus, quae sunt his reponendis ac praeparandis
+necessaria. Talis itaque a praelatis eligatur
+cellerarius, qui sit vir prudens, charitate, humilitate
+et patientia plenissimus, non avarus, non prodigus,
+non violentus, non edax nimium, non superbus,
+non tardus, sed moribus honestus, ac Deum
+timens, vitiis carens, virtutibus haerens, justo nec
+largior, nec tenacior; qui stipendia fratrum fideliter
+servet et cura vigilanti dispenset; qui nec verborum
+asperitate vel tarditate, nec rei dandae diminutione
+vel dilatione, nec turbidi vultus ostensione fratres
+in administrando conturbet. Omnibus ergo dulcis
+appareat et quosque ad se venientes benigne suscipiat,
+<pb ed="PL" n="744A"/>
+et cuique, prout opus viderit, subministret. Eos
+vero, quorum necessitati nequit satisfacere, dulcium
+verborum consolatione studeat refovere. De infirmis
+etiam sit sibi cura non modica, ut quidquid eis ab
+illorum custodibus petitur, si habeat vel habere valeat,
+sub festinatione tribuat; et si certa ad hoc persona
+statuta non fuerit, coquis praecipiat ut pro
+velle et necessitate infirmantium et custodum jussione
+hoc celeriter et aptissime praeparent. Coquina
+ergo et pistrinum sibi invicem sint contigua, et refectorio
+propinqua; et cum omnibus vasis et <choice><sic>utensitibus</sic><corr>utensilibus</corr></choice>
+suis sub cellerarii custodia deputata. Injungendum
+igitur est a praelatis, coquis atque pistoribus, ut
+ipsi per omnia cellerario obediant, et ei de omnibus
+rebus sibi commissis rationem reddant; a quo etiam
+<pb ed="PL" n="744B"/>
+quaecumque sibi necessaria exigant atque accipiant.
+Cellerarius itaque frequenter eos moneat, et artis
+suae officia diligenter edoceat, ipsisque abundanter
+elaboret ostendere, quam gravis culpa sit res Ecclesiae
+per negligentiam perdere, seu furtim, quod omnium
+nequissimum est, diripere. Coqui autem pervigili
+cura omnia, quae fratrum esui sunt necessaria,
+praeparent, et ea mundissime ac accuratissime peragant
+pro jussu cellerarii et fratris hebdomodarii.
+Cellerarius itaque, cui haec omnia commissa sunt, vasa,
+armamenta, seu utensilia pistrini, coquinae et cellarii,
+si perdantur aut fragantur, seu veterascant, restaurare
+et innovare per camerarium, reparare etiam per
+seipsum, si potest, studeat. Coqui igitur et pistores
+propria loca pistrino et coquinae contigua habeant,
+<pb ed="PL" n="744C"/>
+ubi de officiis suis alterutrum se juvent, et ubi simul
+manducent ac maneant, et cuncta ad se pertinentia
+peragant.</p>
+</div>
+
+<div type="textpart" n="25">
+          <head>CAP. XXV. <hi>De refectorio et refectorario.</hi> </head>
+<p>Refectorium quoque fratrum deputetur cuidam,
+qui id ovanter suscipiat, susceptum diligentissima
+cura custodiat. Fiant ergo, et habeantur in refectorio,
+et circa refectorium omnia quaecunque fratribus
+comesturis vel potaturis pro usu, et regulari
+ordine vestrae conversationis esse opportuna noscuntur.
+Quae omnia et quibus omnibus necessaria refectorarius
+studiose curare et diligenter hora congruenti
+exhibere debebit. Refectorarius itaque summopere
+studeat ut nihil in refectorio indecens, nihilque
+<pb ed="PL" n="744D"/>
+stomachis fratrum noxium appareat, sed
+frequenter mundatum et decenter praeparatum fratres
+semper inveniant. Ipse quoque mensas congruenti
+hora aperiat, et panis ac vini a cellerario
+suscepti debitam mensuram, caeteraque fratribus in
+manducando necessaria locis singulorum apponat;
+et omnia, quae ibi sunt opportuna, pro usu et ordine
+diligenter faciat. Qui omnia, quae vel veterascunt,
+vel casu aliquo perduntur seu franguntur, a vesterario
+et camerario innovari vel restaurari semper
+exigat; vetera vel fracta illis cuncta restituat.</p>
+</div>
+
+<div type="textpart" n="26">
+          <head>CAP. XXVI. <hi>De vesterario.</hi> </head>
+<p>Ordinetur et praeter istos de fratribus vesterarius,
+qui super fratrum vestimentis, et calceamentis ac
+<pb ed="PL" n="745A"/>
+lectualibus summam semper diligentiam habeat.
+Hic itaque intra claustri moenia, loca habebit munitione
+secura, ubi linum vel lana, panni, pelles et
+coria, vestimenta, et calceamenta, nec non et fratrum
+lectualia, et quaecunque his aptandis, faciendis et
+reparandis sunt necessaria, aliaque his congruentia
+salve et secure teneri et conservari valeant. Ad hunc
+ergo pertineat horum, quandiu reparari possunt,
+reparatio, et cum innovanda sunt, omnium innovatio.
+Hic etiam omnia, quae abluendis corporibus
+vel lavandis, aut tondendis seu radendis fratribus,
+et quaecunque curandis eis in medicinis, vel medicamentis
+sunt opportuna, si facultas suppetat, apud
+se habeat, ut fratres haec omnia, cum necessarium
+fuerit, praeparata inveniant. Huic prior unum vel
+<pb ed="PL" n="745B"/>
+plures adjutores, si necesse sit, tribuat, cum quibus
+vestimenta et calceamenta fratrum frequenter excutiat;
+quique lectis eorum singulis quibusque diebus
+coaptandis studeant; quique cum fratres mutantur,
+mutatoria colligentes, in vestiario deportent condenda,
+hora statuta, ad abluendum lavandariis
+danda, et lota item suscipienda, et in vestiario recondenda;
+et tempore mutandi singula singulorum
+lectis apponenda. Quibus singulis vestimentis singulorum
+nomina actuali opere inscribere studeat,
+ut quisque vestes sibi proprias assignatas, non alias
+suscipiat. His quinque obedientiis statutis interius,
+sic ea quae foris sunt, prior disponere studeat. ut in
+nullo Ecclesia suarum rerum patiatur detrimenta;
+<pb ed="PL" n="745C"/>
+et omnia, quae foris necessaria sunt, congruenter
+fieri valeant.</p>
+</div>
+
+<div type="textpart" n="27">
+          <head>CAP. XXVII. <hi>De procuratore rerum exteriorum.</hi> </head>
+<p>Statuatur itaque vir strenuus ex fideli Ecclesiae
+familia, qui subtiliter et prudenter omnem Ecclesiae
+possessionem in aquis et paludibus, si habentur, in
+silvis, pratis, vineis et terris regat atque provideat;
+et si fieri potest, quot sint coloni vel possessores, et
+quid quisque quantumque possideat; et quid quisque
+quantumque, et quando Ecclesiae reddere debeat,
+memoriter agnoscat; vel scriptum apud se,
+ne oblivione tradatur, habeat, omniaque, quae super
+his sunt necessaria, per se, et villicos ac succursores
+sciat, et sub consilio prioris ordinet atque perficiat.
+Locationes autem rerum immobilium, procuratore
+<pb ed="PL" n="745D"/>
+consultius ordinante, consentientibus fratribus,
+per priorem fiunt, si earum ordinatio juste et
+utiliter facta fuerit. Hic igitur chartulas possessionum
+in loco munitissimo per aliquem fratrum, cui
+prior injunxerit, custoditas frequenter legat vel audiat,
+ut ex his locationes et redditus possessionum
+agnoscat, ne oblivionis incuria suarum rerum detrimentum
+patiatur Ecclesia.</p>
+</div>
+
+<div type="textpart" n="28">
+          <head>CAP. XXVIII. <hi>De custodia rerum mobilium.</hi> </head>
+<p>Statuatur et alius fidelissimus laicus, qui summam
+curam gerat super omnibus bestiis usui fratrum necessariis
+et universis armentis, eorumque pastoribus
+atque nutritiis, ut ipse eis quaecunque sunt jubenda
+jubeat, statuenda statuat, requirenda requirat,
+et eorum in omnibus custos et rector providus
+<pb ed="PL" n="746A"/>
+fiat. Postremo, quaecunque singulis quibusque armentis
+et bestiis fuerint opportuna, iste cura pervigili
+impleat; et quaeque horum custodibus necessaria
+per se vel per alios exhibeat. Quidquid igitur
+de hac, vel de aliis obedientiis fructuum, vel pretiosum,
+vel cujusquam rei fratrum usui opportune
+excipi vel haberi contigerit, illis detur servandum
+vel exponendum ad quorum obedientias noscitur concedendum.
+Sic etiam omnia omnibus necessaria ab
+illis sunt exquirenda a quibus habentur dispensanda.</p>
+</div>
+
+<div type="textpart" n="29">
+          <head>CAP. XXIX. <hi>De negotiatore Ecclesiae.</hi> </head>
+<p>Ordinetur praeter istos et alius vir fidelissimus,
+qui per se vel per alios, et quae emenda sunt, emat
+et quae vendenda sunt, vendat. Emendorum ergo
+pretium et camerarius tribuat, et venditorum idem
+<pb ed="PL" n="746B"/>
+recipiat. Negotiator ergo Ecclesiae talis sit, ut nunquam,
+vel raro decipi valeat et studiose neminem
+ipse decipiat. Qui nec, ut charius vendat, nec ut vilius
+emat, ore suo fallaciam proferat, vel juramentum
+ab his exigat aut ipse exhibeat.</p>
+</div>
+
+<div type="textpart" n="30">
+          <head>CAP. XXX. <hi>De obedientia familiarium.</hi> </head>
+<p>Omnes itaque familiares praelatis suis obediant,
+et quaecunque jubentium mandata hilariter, ac sine
+mora, et murmure perficiant. Nullus in ecclesiastica
+familia inveniatur inutilis, nullus otiosus, sed
+omnes operentur, omnes Ecclesiae utilitatibus deserviant,
+attendentes illud Apostoli: <hi>Qui non laborant,
+non manducent.</hi> Pueri tamen, et senes infirmi,
+et debiles non constringantur agere vel operari quae
+nequeunt. Omnium ergo aetatem, scientiam et vires
+<pb ed="PL" n="746C"/>
+prior praevideat, et singulis singula officia domui
+necessaria, et illis pro viribus, et scientia competentia
+dividat, et super eos, qui prudentiores sunt,
+magistros per quos regantur, statuat; et sub quorum
+cura jussu, arbitrioque, atque industria, injuncta
+sibi officia cuncta perficiant. Omnia autem quae in
+vestimentis, calceamentis et victualibus, quaeque officiorum
+suorum usibus sunt necessaria, magistri
+eorum provideant, provisa inveniant, et inventa
+ipsis tribuant. Quae omnia ab illis inquirant, ad
+quorum obedientias illa noverint pertinere. Hi igitur
+omnes cum suscipiuntur, prostrati ante altare, promittant
+fidelitatem suam illis sanctorum pignoribus,
+obedientiam quoque secundum Deum praelatis ejusdem
+<pb ed="PL" n="746D"/>
+Ecclesiae. Post haec a fratribus pro more suscepti,
+de caetero pro jussu vivant et fideliter serviant.</p>
+</div>
+
+<div type="textpart" n="31">
+          <head>CAP. XXXI. <hi>De claustro et de porta canonicorum custodienda.</hi> </head>
+<p>Claustrum autem interius tanta semper observatione
+custodiatur, ut nulli unquam interiorum inde
+exeundi, sed et nulli exteriorum intrandi in eo, nisi
+secundum statutum ordinem facultatem habeat. Si
+qui tamen fideles, et religiosi, laici, clerici ad interiora
+loca conspicienda, et fratres visitandos ex devotione
+intrare quaesierint, non negamus eos extra
+horam silentii per priorem vel praepositum intromitti.
+Qui fratrum benedictione suscepta, et locis
+optatis perspectis, vel statim exeant, vel si prior
+hoc utile viderit, in remotiori loco cum ipsis aliquantulum
+<pb ed="PL" n="747A"/>
+convocatis prudentioribus, et ab ipsis
+optatis fratribus, sedeant; et ubi breviter eos pro aedificatione
+animarum, ipse, vel cui ipse jusserit, allocutus
+fuerit, benedictione item fratrum suscepta,
+deducantur extra et charitate quidem eis necessaria,
+in hospitali; vel si tales viri sunt, ut sic oporteat,
+in alio loco ad hoc statuto; exhibita, dimittantur in
+pace. Aliter autem, nec ipsi fratribus, nec fratres
+ipsis in claustro jungi permittantur. Mulieres autem
+in officinas clericorum intrare, nedum stare penitus
+exsecramur. Foris ergo domus statuatur a fratrum
+officinis disjuncta, ubi ex charitate eis exhibeatur
+quod necessarium fuerit. Quod si eis aliquid a fratribus
+dici oporteat, et prior concesserit, plures
+simul ad eas accedant nec soli cum eis
+<pb ed="PL" n="747B"/>
+loqui praesumant, nisi testes coram affuerint.
+Claustrum itaque interius a congruentiori parte,
+et, si fieri potest juxta Ecclesiam, aditum habeat;
+juxta quem fiat locus, in quo advenientes quasque
+necessarias, vel jussas personas canonici permissione
+prioris canonice alloquantur. Juxta portam igitur
+exteriorem, portarium prior stare instituat, quatenus
+nemo extraneus nisi interrogatus et jussus, intrandi
+licentiam habeat. Interioris autem ostii custodiam
+prior uni fratrum attribuat, quod ita diligenter
+custodiat, ut nullus intrandi vel exeundi licentiam
+inveniat, nisi quem prior vel ordo postulaverit.
+Hic igitur diebus singulis sero hora collationis
+ostio serrato, clavem priori aut praeposito debitam
+<pb ed="PL" n="747C"/>
+tribuat; quam prima hora sequentis diei, item ab
+eo tenendam per totum diem suscipiat.</p>
+</div>
+
+<div type="textpart" n="32">
+          <head>CAP. XXXII <hi>De colligendis hospitibus, et quibusque advenientibus.</hi> </head>
+<p>His itaque interius exteriusque sic dispositis
+studeant, necesse est, praelati Ecclesiarum praeparare
+aliquod receptaculum parum disjunctum ab
+officinis familiarium exterius, ubi hospites, et quique
+advenientes honeste ac decenter suscipiantur;
+et singulis eorum a magistro et custodibus ejusdem
+hospitii pro qualitate sua ac necessitate fidelissime
+serviatur. Ad sustentandam ergo secundum loci possibilitatem
+quorumcunque advenientium necessitatem,
+committantur magistro hospitii cunctorum
+reddituum quarumcunque rerum Ecclesiae, omnium
+<pb ed="PL" n="747D"/>
+que eorum, quae ad victum pertinent decimae, et
+cunctarum oblationum, et eleemosynarum partes,
+<pb ed="PL" n="748A"/>
+in usus pauperum et advenientium, dispensatione
+fidelissima exponendae. Sit ergo custos hospitii vir
+boni testimonii, charitatis, discretionis et virtute
+prudentiae plenissimus. Hic ergo quid cuique congruat,
+in manducando, in bibendo, in pedibus lavandis,
+in lectis praeparandis et caeteris necessitatibus
+exhibendis provideat et providens exhibeat. Praelatorum
+autem vigilet industria, ne is, cui hospitium
+commiserint, res pauperibus erogandas ad usus
+suos, vel suorum praesumat expendere; et Judas
+damnationis se participem faciat, qui loculos habens,
+ea quae mittebantur, in usus suos retorquebat
+abscondite. Ipse vero cum aliis sibi ad receptum
+pauperum deputatis expensas proprias secundum
+modum caeterorum ex communi suscipiat, ne si de
+<pb ed="PL" n="748B"/>
+rebus erogandis suas, et sibi servientium necessitates
+suppleat, pauperum et advenientium opportunitatibus
+subvenire non valeat. Quod si horum curam
+neglexerit et res dispensandas illicite tractaverit,
+multo severius caeteris admittentibus, a priore judicandus
+et ab hoc officio removendus; et in loco
+ejus alius est ordinandus, qui hoc sancte et perfecte,
+ac secundum Deum jussumque prioris exhibeat.</p>
+</div>
+
+<div type="textpart" n="33">
+          <head>CAP. XXXIII. <hi>Quod absente priore, et praeposito, minores praepositi vices eorum supplere debeant.</hi> </head>
+<p>Horum itaque capitulorum, et totius ordinis disciplina,
+et observatio, et omnium rerum intus et
+foris dispositio, per majores praelatos Ecclesiae fiat.
+Verum istis absentibus, minores praepositi vices
+eorum supplere, et omnium interiorum et exteriorum
+<pb ed="PL" n="748C"/>
+curam habere debebunt.</p>
+</div>
+
+<div type="textpart" n="34">
+          <head>CAP. XXXIV. <hi>Quod ex his ad majorum praeceptorum observationem ascendere, et vitae perpetuae gaudia percipere quis valeat.</hi> </head>
+<p>Haec sunt, fratres charissimi, quae, sicut petistis
+et statuistis, vestro sacro conventui, auxiliante Christo,
+servanda descripsimus; quae si cum simplicitate,
+puritate et alacritate cordis tenentes sine intermissione
+servaveritis, facilius ad altiora sanctitatis
+opera scandere, et Christi cohaeredes ac vitae perpetuae
+participes esse poteritis. Verum in his et in
+omnibus quodcunque prior secundum Deum in anima
+vel corpore expedire, prodesse vel nocere, uni
+vel omnibus perspexerit, concedendi vel jubendi,
+<pb ed="PL" n="748D"/>
+auferendi, et quaecunque necessaria dicendi vel
+statuendi potestatem habebit.
+</p>
+</div>
+      </div>
+</div></body></text></TEI>

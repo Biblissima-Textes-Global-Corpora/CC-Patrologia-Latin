@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Diploma</title>
+      <author><persName>Deoduinus Leodiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Deoduinus Leodiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">146</biblScope>
+        <biblScope unit="column" from="1445C" to="1448A"/>
+        <idno type="mlat-text">10131</idno>
+        <idno type="mlat-source">DeoLeo.Diplom19</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1904/5099/10131"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Diploma</head>
+<p>
+          <pb ed="PL" n="1445C"/> Ego Deoduinus, Dei gratia Leodicensis episcopus,
+notum esse volo tam praesentibus quam futuris,
+qualiter post libertatem Hoiensis ecclesiae, quam
+Maternus beatae memoriae episcopus consecrando
+primitiavit, adjecerim libertatem etiam villae. Praefatam
+siquidem ecclesiam a fundamentis ad laquearia,
+a laquearibus et ultra reaedificavi, quam
+etiam in auro, argento, gemmis et praediis, pro modulo
+meo ditavi, et de Agar Saram esse feci.</p>
+<p>Praenominata vero villa pro libertate sua ad sumptus
+<pb ed="PL" n="1445D"/>
+ecclesiae necessarios, omnia mobilia sua primo
+mihi tertiavit; qua libertate ut amplius frueretur,
+<pb ed="PL" n="1446C"/>
+postmodum dimidiavit.</p>
+<p>Prima libertas haec est, quod defuncto in pace
+episcopo, usque ad plenariam alterius institutionem,
+Burgenses villae, bona fide et bono consilio, castrum
+Hoiense de reditibus villae conservabunt. Si vero
+nos, vel aliquis successorum nostrorum praescriptam
+libertatem, vel aliqua jura eorum (quod absit) infringere
+tentaverit, concedimus et statuimus ut
+dux Lotharingiae, et alii tam clerici quam laici subnotati
+ad conservandam libertatem, et jura eorum
+<pb ed="PL" n="1446D"/>
+(admonitione tamen praemissa) eis efficaciter assistere
+non omittant.</p>
+<p>
+          <pb ed="PL" n="1447A"/>Die tertio dedicationis Hoiensis ecclesiae, haec
+omnia supradicta a meipso corroborata sunt et confirmata,
+sub anathematis vinculo, et a compatre meo
+et cooperatore Lietberto Cameracensi episcopo, et
+ab omnibus sacerdotibus inibi astantibus. Et ne in
+posterum prece vel pretio ista possent immutari, impressione
+<pb ed="PL" n="1448A"/>
+sigilli nostri praedicta voluimus communiri,
+sub assensu et testimonio tam clericorum quam
+laicorum.</p>
+<p>Acta sunt haec anno Domini 1066 indictione IV,
+pontificatus nostri anno XVIII, regni vero Henrici XI.
+</p>
+</div>
+</div></body></text></TEI>

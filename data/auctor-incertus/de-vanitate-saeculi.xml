@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De vanitate saeculi</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1841">1841</date>
+        <biblScope unit="volume">40</biblScope>
+        <biblScope unit="column" from="1214" to="1214"/>
+        <idno type="mlat-text">7380</idno>
+        <idno type="mlat-source">AucInc.DeVaSa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/822/7380"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>De vanitate saeculi</head>
+
+<p>In hac vita positi, fratres, ita agite, ut cum hinc
+migraveritis, et caro vestra a vermibus coeperit devorari
+in sepulcro, anima ornata bonis operibus
+cum sanctis omnibus laetetur in coelis. Retrahat vos
+a malis operibus vel peccatis, interitus eorum quos
+praemisistis . . . . . Et erit tunc quanto quis amplius
+alio hic obediens Deo fuit, tanto ampliorem illic
+mercedem accipiet: quantoque hic amplius Deum
+amavit, tanto propius eum videbit. Benedicamus igitur
+Dominum Deum nostrum, fratres, qui ad laetitiam
+spiritualem congregavit nos. Simus in humilitate
+<pb ed="PL" n="1214"/>
+cordis semper, et gaudium nostrum penes ipsum sit.
+Non de prosperitate aliqua hujus saeculi inflemur; sed
+noverimus felicitatem nostram non esse nisi cum ista
+transierint. Modo gaudium nostrum, fratres, in spe
+futura sit, totum desiderium vita aeterna sit, omnia
+suspiria nostra Christo anhelent. Ille unus pulcherrimus,
+qui foedos dilexit ut pulchros faceret, desideretur:
+ad illum unum curratur, illi ingemiscatur; <hi>et
+dicant semper, Magnificetur Dominus, qui volunt pacem
+servi ejus <note>(Psal. XXXIV, 27)</note>
+          </hi>.
+</p>
+</div>
+</div></body></text></TEI>

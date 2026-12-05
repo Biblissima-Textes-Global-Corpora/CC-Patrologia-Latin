@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Privilegium ecclesiae Matisconensis</title>
+      <author><persName>Urbanus II</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Urbanus II</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="271B" to="272B"/>
+        <idno type="mlat-text">10464</idno>
+        <idno type="mlat-source">UrbIi.PrEcMa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2032/5430/10464"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Privilegium ecclesiae Matisconensis</head>
+<p>
+          <pb ed="PL" n="271B"/>In nomine Verbi incarnati. Omnibus sanctae Dei
+Ecclesiae filiis sit notum quod, anno ab Incarnatione
+Domini nostri Jesu Christi millesimo nonagesimo
+sexto, et die XVII mensis Octobris, apud Matisconem,
+felicis recordationis domnus Urbanus Dei providentia
+papa secundus, per suas apostolicas multa
+et laudabilia privilegia atque indulta monasterio S.
+Petri prope civitatem Matisconensem contulit et
+inter caetera motu proprio excommunicat et maledicit
+aeternaliter omnes homines cujuscunque conditionis
+<pb ed="PL" n="272B"/>
+existant, qui praefatum monasterium, canonicos
+et omnia ejus membra temere et indebite molestant,
+atque qui eorum privilegia, libertates, bona,
+possessiones, decimas, oblationes, instrumenta,
+immunitates, statuta, redditus, praedia et exemptiones
+inordinate et injuste retinent. Cunctis autem eidem
+monasterio sua bona et jura servantibus, sit pax
+Domini nostri Jesu Christi atque apostolorum Petri
+et Pauli. Amen.
+</p>
+</div>
+</div></body></text></TEI>

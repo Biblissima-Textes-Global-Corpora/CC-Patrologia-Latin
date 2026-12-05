@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Prologus</title>
+      <author><persName>Joannes Moschus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Joannes Moschus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">74</biblScope>
+        <biblScope unit="column" from="123" to="123"/>
+        <idno type="mlat-text">8038</idno>
+        <idno type="mlat-source">JoaMos.Prolog5</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1261/3037/8038"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Prologus</head>
+
+<p>Joannes Moschus dilecto suo in Christo Sophronio Sophistae.</p>
+<p>Pratorum faciem verno maxime tempore esse jucundissimam, fili charissime, perspicuum omnibus est;
+quam scilicet omnigenum florum grata varietas efficit, intuentium in se provocans aspectum, ac praetereuntes
+detinens, ipsosque varie pascens; namque arridet oculis, ac mulcet olfactum. Hujus vero prati pars rosarum
+rubore vernat, pars item albescens liliis, ab aspectu roseo intuentes ad se facile advocat. Alia <emph>863</emph> item ex
+parte violae rutilant, coloreque suo purpuram regis imitantur. Prorsusque varius ac differens florum innumerabilium
+aspectus atque fragrantia undique gratiam pullulat. Hujusmodi praesens quoque opus arbitrare, sancte
+ac fidelissime fili Sophroni; quippe reperies in eo virtutes sanctorum virorum qui temporibus nostris
+claruere, ac juxta Psalmistae sententiam, secus decursus aquarum plantati sunt <note>(Psal. I)</note>. Qui cum omnes Deo
+accepti maxime gratique fuerint, alius tamen alio virtutis genere magis decoratur, atque ex hac suavi varietate
+virtutum grata venustas amoenaque facies surgit. Ex his ego flores pulcherrimos decerpens, coronam
+tibi ex immarcescibili ac perenni prato contexui, fidelissime fili, eamque tibi ac per te omnibus offero.</p>
+<p>Quamobrem praesens quoque opus Pratum appellare placuit, propter oblectationem, suaveolentiam, et utilitatem
+<pb ed="PL" n="123"/>
+quam ex eo legentes capient. Virtus enim, vitae morumque honestas est, ad quam non sola divinarum.
+rerum meditatio fidesque recta ducit, verum et aliorum conversatio, vitaque virtutibus plena in scriptis tradita.
+Quocirca hoc mihi negotium assumpsi confidens in Domino, fili charissime, idque vestrae charitati persuasum
+esse cupiens, quia apis in morem, utilia quaeque ac vera prosecutus, sanctorum Patrum recte facta,
+pro animarum lucro descripsi.
+</p>
+</div>
+</div></body></text></TEI>

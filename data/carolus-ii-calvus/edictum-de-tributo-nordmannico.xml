@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Edictum de tributo Nordmannico</title>
+      <author><persName>Carolus II Calvus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Carolus II Calvus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="679D" to="682A"/>
+        <idno type="mlat-text">9701</idno>
+        <idno type="mlat-source">CaIiCa.EdDeTrN</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1576/4672/9701"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p>
+            <pb ed="PL" n="679D"/> <hi>Haec exactio a Nortmannis, qui erant in Sequana
+tempore Karoli regis, de suo regno fuit facta, ut ab
+ipsius regno recederent.</hi> </p>
+<p>Unusquisque episcopus qui habet abbatiam, aut
+<pb ed="PL" n="680D"/>
+abbas qui similiter habet abbatiam, aut comes qui
+aeque habet abbatiam, de suo manso indominicato,
+similiterque et de vassallorum, accipiat de manso
+indominicato denarios duodecim; de manso ingenuili
+<pb ed="PL" n="681A"/>
+quatuor denarios de censu dominicato, et quatuor de
+sua facultate; de servili vero duos denarios de censu,
+et de sua facultate duos. De omnibus vero ecclesiis,
+unusquisque episcopus vel abbas de sua solummodo
+potestate accipiant, de presbyteris a quocumque
+plurimum solidos quinque, et de unoquoque juxta
+quod possibile fuerit; ita ut a quo plurimum, quinque
+<pb ed="PL" n="682A"/>
+solidos, a quo minimum, quatuor denarios De
+ecclesiis vero quas comites et vassalli dominici
+habent, seu de illis qui cum seniore nostro pergere
+debent, sive qui remanserint, episcopus in cujus
+parrochia consistunt secundum praetaxatum modum
+accipere procurabit. De ecclesiis vero imperatricis
+episcopus similiter accipiet praetaxato modo.
+
+</p>
+        </div>
+      </div></body></text></TEI>

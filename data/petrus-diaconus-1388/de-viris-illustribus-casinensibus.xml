@@ -1,0 +1,1919 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De viris illustribus Casinensibus</title>
+      <author><persName>Petrus diaconus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Petrus diaconus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">173</biblScope>
+        <biblScope unit="column" from="1005" to="1062B"/>
+        <idno type="mlat-text">11028</idno>
+        <idno type="mlat-source">PetDia.DeViIlC</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1388/5989/11028"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>MURATORII PRAEFATIO.</head>
+<p>Primus qui hunc Petri Diaconi Casinensis monachi et bibliothecarii libellum e tenebris in publicam lucem
+deduxit, fuit Joannes Baptista Marus, Romanus, S. Angeli in foro Piscium canonicus, qui descriptum
+ex ms. codice bibliothecae Barberinae una cum supplemento Placidi monachi Casinensis, suisque notis,
+edidit Romae anno 1655. Tum recusus est liber in bibliotheca Patrum, tom. XXI, pag. 345. Parisiis quoque
+anno 1666, ac demum in Bibliotheca ecclesiastica a cl. viro Joanne Alberto Fabricio, Hamburgi anno 1718.
+Auctoris nobile genus, acta, et scripta nihil est quod ego recenseam, quum, praeter alios de ecclesiasticis
+scriptoribus agentes, Marus ipse in notis multa de eo attulerit, ut actum agerem, si plura referrem.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>ILLUSTRISSIMO ET REVERENDISSIMO D. J. BAPTISTAE BARSOTTO DE PUCCINIS Praeposito Isnensi, protonotario apostolico, sacrae Caesareae Majestatis consiliario, ac eminentissimi cardinalis ab Harrach cubili praefecto.</head>
+<p> <hi>Accedit ad te, Illustrissime domine, libellus iste gemina de causa, sponte mea, et jure suo: etenim tantam
+humanitatem, sapientiam, nobilitatemque in te omnes suspicimus, ut non minus orbis universus litteratorum
+tibi per benevolentiam connectatur, quam olim catena Homerica tellus coelo conjuncta fuit; neque
+id mirum mihi, qui singularem tuam indolem perspexi, per quam instauratur apud nos Pythagoricus ille
+concentus, quem apud superos auditum veteres memorant. Virtutibus scilicet ac nobilitate abundas, quae
+tam jucunde, tam amabiliter tam canore penes homines accipiuntur, ut harmoniam plusquam terrestrem efficiant.
+Testatur genus et proavos tuos non modo Lucensis patria, quae agnoscit in tuis sanguinem suum, sed
+illa nobilium animarum parens et altrix Polonia, quae Joannem Baptistam Puccinum avum tuum Italicorum
+secretorum apud Augustum Sigismundum conspexit et participem et interpretem; quem in Germaniam ad
+Ferdinandum II Caesarem aliosque complures principes legavit regiae voluntatis administrum gratum omnibus
+nec sine ornamento ac praerogativa ab ipso Caesare principibusque dimissum. Tuas vero virtutes, si per modestiam
+licet, non sola Roma, non sola Germania, sed omnes pene provinciae ad quas fama tuae dexteritatis pervenit,
+laudant et probant. Bohemia certe debet tantum tuae fidei ac prudentiae, ut eminentissimus Pragae archiepiscopus
+non alium delegerit ac velit Romae suarum rerum curatorem quam te. Nunquam orationis finem facerem,
+si vellem reliqua et innata vel collata tibi a principibus ornamenta describere; et praeterea tuae modestiae
+injuriam facerem, et fortasse feci; sed haec fuere indicanda ut constaret libellum istum sponte sua ad te accedere.
+Magnes est virtus; non modo corda, sed etiam opuscula hoc magnete trahuntur.</hi> </p>
+<p> <hi>Verum non modo sponte sua, sed etiam jure suo ad te properat, tibique debetur. Quisnam ignorat quantum
+ames sacram Divi Benedicti familiam? quanta mediteris ad illius splendorem augendum? quanta pietate Sublacense
+coenobium frequentes, colas et venereris? nec immerito. Hic enim summus ille Christianae Sanctimoniae
+athleta et magister per ingens miraculum venenata pocula elusit, Stygias insidias evasit, tam insignis deque Ecclesia
+optime meriti ordinis fundamenta jecit; quodque stupendum est, tot in dies e coelo largitur fluenta
+gratiarum, ut videatur esse locus hujusmodi officina coelestis liberalitatis, ut omittam summorum pontificum
+Paschalis II, Urbani V, Leonis IX, Clementis III et VI, Eugenii IV, Joannis X, Benedicti VI, ac ipsius
+sancti Gregorii Magni testimonia, quibus Sublacense Benedicti sacrarium commendatur, tanquam et Ecclesiae
+thesaurus, et Benedictinae Familiae seminarium.</hi> </p>
+<p> <hi>Porro hic liber est scriptus a Petro Diacono monacho ac bibliothecario Casinensi, nec aliud complectitur
+quam notitiam lucubrationum, moresque vivorum illustrium Casinensium, hoc est propria et immortalia ornamenta
+ejusdem ordinis, cui tu tantum tribuis, adeoque ad te jure suo accedit, tuo etiam patrocinio et aere sublevandus.
+Vale.</hi> </p>
+<p>
+          <emph>Joannes Baptista MARUS F.</emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="3">
+        <head>J. BAPTISTAE MARI PRAEFATIO.</head>
+
+<pb ed="PL" n="1005"/>
+<p>
+          <pb ed="PL" n="1005A"/>Dialogos Victoris papae tertii, olim Desiderii
+abbatis Casinensis, inter blattas et tineas conflictantes,
+annis praeteritis e Vaticana bibliotheca depromptos,
+cum in lucem protraxerimus, quidam
+diobolaris sciolus illis perlectis, virtutes Casinensium
+nos nimis extollere conquestus est; critica
+fronte asserens perpauca aut nulla fuisse ea ad quae
+perscribenda et pervulganda ingenium Casinenses
+contulerint; neminemque fere se in gravioribus conscribendi
+laboribus exercuisse, honestissimae gloriae
+stimulis concitatum aliquid exarasse. Hactenus nimis
+profecto patienter hominem insulsius obtrectantem
+audivimus, cujusque etiamsi omnia dicta referre
+vellemus, plane esset otio nostro abuti, praesertim
+cum scriptis prodigia se editurum elato supercilio
+promiserit.
+<l> <hi>O rem ridiculam, Cato, et jocosam,</hi> </l>
+<l> <hi>Dignamque auribus, et tuo cachinno!</hi> </l>
+        </p>
+<p>
+          <pb ed="PL" n="1005B"/>Licet enim ordo monasticus semper obtrectatores
+suos habuerit, ut recte prodiderunt SS. Hieronymus
+pluribus in locis, et Chrysostomus in illo praeclaro
+vitae Monasticae Clypeo, et alii antiquiores; nunquam
+tamen audacius hoc nostro saeculo id factum est ab
+impudentibus haereticis, apud quos in tantam devenit
+detestationem idem monasticus ordo, ut nonnulli
+solo intuitu a librorum quamvis optimorum lectione
+abstineant, quod monachi nomine sint tantum
+praenotati; locumque etiam proverbio plerumque
+faciant, <hi>monacho indoctior,</hi> quae risum quoque movere
+possent Heraclito obstinate lugenti: imo nec
+defuit quidam misogramma, qui in detestationem
+atque derogationem monachorum scribere non erubuerit,
+verecundante charta, et ipso atramento in minium
+verso ad tantum impudentiae promptuarium,
+nonnullos sanctos Patres monastico titulo designatos,
+ut opera eorum in dubium revocaret, nunquam
+fuisse in monachorum numerum adscitos; dementissime
+existimans tam solidum validumque esse
+<pb ed="PL" n="1005C"/>
+hoc unicum, enerve ac ficulneum argumentum, ut
+exsolutus perinde fuerit onere caetera probandi. Et,
+quamvis nimis falsa non sint refellenda, ne videantur
+posse esse credibilia, ut recte dixit sanctus
+Athanasius epistola ad Epictetum, approbante santo
+Epiphanio haeres. 77; attamen nos, ne in superbiam
+vel ignorantiam silentium (licet noscamus
+quam nobis sit curta supellex) iste nugivendulus
+accepturus sit; haud ignorantes insuper multos
+homines esse judicii parum firmi, qui nihil audiunt
+leguntve quod non credant, nisi refutatum sciant;
+nulla interposita mora, memores Ulpiani sententiae
+de verb. signif. l. 22. § 1: <hi>Minus solvit, qui tardius
+solvit: nam et tempore minus solvitur;</hi> praeclarique
+etiam magni auctoris dicti: <hi>Barbaris cunctatio servilis:
+statim exsequi, regium:</hi> opusculum istud pro
+re nata inter tenebras delitescens de Viris illustribus
+Casinensibus a clarissimo viro <hi>Petro</hi> Diacono monacho
+ac bibliothecario ejusdem coenobii conscriptum, hactenus
+<pb ed="PL" n="1005D"/>
+ineditum, a pluribusque viris eruditis diu quoque
+expetitum, nobis e celeberrima Barberina bibliotheca
+suppeditatum singulari humanitate ac beneficentia
+V. clar. Caroli Moroni, ad maledicta istius obtrectatoris
+evertenda ipsumque convincendum, tibi
+vero, benigne lector, et bono publico promulgandum
+duximus; cui etiam ob argumenti similitudinem
+<pb ed="PL" n="1006A"/>
+adjungimus Supplementum manu exaratum virorum
+pariter illustrium Casinensium, per <hi>Placidum</hi> Romanum
+monachum, ac diaconum ejusdem archisterii
+conflatum. Parvum quidem atque exiguum fatemur
+(neque enim res tam numero et magnitudine, quam
+pretio et pondere, aestimandae sunt), sed accurate
+cogitateque scriptum a nostro Petro, qui anno 1115,
+quo in vivis agebat, multa prodidit quae historiam
+Ecclesiae illustrant, ut legere est apud Leonem Ostiensem
+in Chronico Casinensi, cujus tertium librum
+ipse supplevit, et quartum ei adjecit: pergratum
+ac utilem futurum etiam iis qui scientiarum studiis
+ducuntur, auctorum librorumque cognitione capiuntur.
+Multa sane in hoc opusculo, maximeque in
+nostris indicantur notis, quae publicam merentur
+lucem, dum ex abditis diversorum educitur veterum
+scriptorum notitia, quorum libri intercidisse credebantur;
+qua spreta librorum auctorum notione, in
+tenebris forsan perpetuo jacuissent; et, ut tumulus
+<pb ed="PL" n="1006B"/>
+corpus contegit, sic nomen eorum in omnem fere
+aetatem obruisset, eorumque dein lucubrationes in
+privatis sepultae bibliothecis remansissent, magno
+certe rei litterariae damno; cum hac tempestate magna
+doctrinae pars existimanda sit, scire qui libri
+auctorum legendi, qui non legendi sint. Necessarium
+enim est haud ignorare qui scripserint, et de
+quibus scripserint, fontesque nosse unde hauriri
+possint ea quae vel ad scientias alendas, virtutes
+procreandas, vel detestanda vitia, magno usui sint
+futura; cum absque Bibliothecis ferme inermis sit
+religio, et inanis sapientia. Haec autem consideratio,
+et per se jucunda, ac ingenuo homine digna est, cum
+ad delectum auctorum, tum ad excitandos animos
+studiosorum plurimum faciat: quemadmodum Miltiadis
+trophaea Themistoclem dormientem excitabant;
+sic doctorum hominum volumina, quae in hoc
+libello commemorantur, ad laborem, laudemque studiosorum
+animos inflammare debebunt. Et sicut
+<pb ed="PL" n="1006C"/>
+omni solatio viri docti privari videntur, cum illis
+lectio interdicitur, ut olim nonnullis irrogatum hoc
+poenae genus legitur a Tiberio apud Suetonium: <hi>Quibusdam,</hi> 
+ inquit, <hi>custodia traditis, non modo studendi
+solatium ademptum, sed etiam sermonis, et colloquii
+usus:</hi> sic omne solamen ex lectione recipiunt.
+Fassus est id Angelicus Doctor, qui sacrarum litterarum
+monimenta tanti faciebat, ut de more diceret, <hi>se unius B. Chrysostomi <choice><sic>homitias</sic><corr>homilias</corr></choice>, urbi Parisiensi
+divitiis omnibus refertissimae, sed vel ipsis imperiis,
+serio anteponere.</hi> 
+ Libri profecto velut studiorum
+instrumenta medullitus delectant, colloquuntur,
+consulunt, et viva quadam nobis, atque arguta familiaritate
+junguntur. <hi>Sola denique scripta sunt, quae
+mortales quadam famae immortalitate perpetuant, et
+actibus veterum, quos traducunt ad posteros, nullam
+permittunt obrepere vetustatem;</hi> docet Petrus Blesensis
+epist. 77. Unde vere Martialis:
+<l> <hi>Chartis, nec furta nocent, nec saecula praesunt,</hi> </l>
+<l> <hi>Solaque non norunt haec monumenta mori.</hi> </l>
+
+<pb ed="PL" n="1006D"/>
+Possidius namque in calce Vitae sancti Augustini,
+ejus perpetuam fore memoriam ob libros conscriptos,
+haud falsus vates confirmavit; adducto etiam
+hoc saecularis poetae de se loquentis epitaphio, quod
+tumulo suo adscribi voluit:
+<l> <hi>Vivere post obitum vatem, vis nosse, viator?</hi> </l>
+<l> <hi>Quod legis, ecce loquor: vox tua nempe mea est.</hi> </l>
+
+<pb ed="PL" n="1007A"/>
+Praeterea operae pretium est nosse, non solum innumerabiles
+fere monachos ex hac nobilissima academia
+Casinensi prodiisse cujusvis doctrinae genere
+refertos; verum etiam assidua fuisse diligentia, pietate
+ac intentione, sanctorum Patrum, aliorumque
+virorum doctorum volumina exscribendi; ut postea
+in rebus dubiis ad Mss. codices et antiquos impressos,
+ex quibus verae lectiones restituuntur, tanquam
+ad oracula quaedam tutissime viri docti, ac eruditi
+confugere valerent; quod lege caverunt prudentissimi
+imperatores Theodosius et Valentinianus, lib. 
+ I. Cod. Theodos., De responsis prudentum: cum
+non modo auctoribus plerisque deficimur, sed etiam
+hi, qui ad manus, non aeque omnes emendati sunt.
+Unde plane ridiculi censeri debent, qui emendatone,
+an inemendato libro utantur, sua nihil putant interesse;
+cum certe si depravatis utimur codicibus,
+nil aliud supersit, nisi, ut Ixioni similes umbram
+pro re, errorem pro scientia amplectamur. Praemissa
+hac igitur animadversione, subnectenda venit haec observatio,
+<pb ed="PL" n="1007B"/>
+tantam nempe diligentiam in accurate exscribendo
+fidelium illam prisci aevi pietatem adjunxisse;
+ut nec promiscue omnibus Evangelium, Psalterium
+aut Missale exscribere licitum fuerit; sed perfectae
+aetatis homines huic muneri eligebantur, ut errores
+magis caverent. Quod notatum legitur in capitulari
+Aquisgranensi, cap. 72: <hi>Si opus est Evangelium, vel
+Psalterium, et Missale scribere, perfectae aetatis homines
+scribant cum omni diligentia.</hi> Et quidem nullus
+labor, qui manibus exercetur, magis monachis convenit,
+quam officium scribendi; cum illud sit manu
+hominibus praedicare, digitis linguas aperire, salutem
+mortalibus tacitam dare. Vide quae Gerson late
+disputavit integro libro De laude scriptorum, hoc est
+exscriptorum, sive amanuensium; ac Trithemium,
+qui pariter integrum De laudibus ipsorum conscripsit
+librum: adi Theophilum Raynaudum societatis
+Jesu, alterum pene Didymum Chalcenterum de
+bonis, ac malis libris partit. III, erotem. 4, fol. 309.
+<pb ed="PL" n="1007C"/>
+Tantaque etiam industria, ac studio incredibili insuper
+usi esse traduntur, ut continuo velut uno opere
+eamdem incudem diu noctuque tundentes, scriptos
+Codices aliqui artificiose conglutinarent, mira animi
+attentione corrigerent alii, rubro caeteri exornarent,
+Theodosii imperatoris exemplum imitantes, qui cum
+a publicis vacaret, libros sacros tanta elegantia
+scriberet, ut Calligraphi nomen inde acceperit; testis
+est Raderus in Aula sacra, cap. 6. Imo illotis
+manibus sacros codices contingere piaculum ulterius
+existimaverunt. Quod simile quidpiam etiam a Gentilibus
+factitatum reperimus, ita tamen, ut praeter
+manus, etiam pedes, auresque lustrarent. Plutarchus,
+orat. II, De esu carnium, ita loquitur: <hi>Quanquam
+nos fortasse peccamus, qui libros istos attingimus
+non lustratis manibus, pedibus, auribus.</hi> Quam
+vero gratus divinae bonitati esset labor iste exscribendi,
+perspicuo ac evidenti miraculo declaratus
+agnoscitur; dum Trithemius memorat, De
+<pb ed="PL" n="1007D"/>
+laudibus scriptor. man., cap. 6, fuisse in quodam
+coenobio Benedictinorum quemdam monachum,
+qui in scribendis ad ornatum bibliothecae voluminibus,
+sedulum, elaboratumque ponebat studium; ita
+ut quotiescunque a divino potuisset vacare officio,
+ad secreta cellae se conferens huic sancto labori
+insisteret; unde et multa sanctorum opuscula cum
+ingenti devotione descripserit. Hujus mortui ossa
+cum post multos annos exhumarentur, tres digiti
+dextrae manus, quibus tot volumina scripserat, tam
+integri et incorrupti inventi sunt, ac si eodem tempore
+sepulcro fuissent impositi; reliquum autem
+corpus, ut moris est, consumptum ad ossa fuerit.
+Simile etiam factum de Richardo Anglo Praemonstratensi
+legere est apud Caesarium lib. XII, cap. 47.
+Hinc viri pietate ac eruditione insignes, divinam
+providentiam tanti habere laborem istum exscribendi
+animadvertentes (ne multa sanctorum Patrum,
+ecclesiasticorumque scriptorum monumenta perirent,
+<pb ed="PL" n="1008A"/>
+quod facile evenisset, nisi monachorum opera ad
+posteros fuissent transmissa) in florentissimam academiam
+Casinensem, veluti litterarum tunc temporis
+seminarium, innumerabilem pene Mss. ac impressorum
+copiam transtulerunt; ita ut hodie in tota
+Italia nulla sit paulo celebrior bibliotheca, quae non
+aliqua ex parte ipsorum nobilibus thesauris locupletetur.
+Vide quae notavit noster Petrus in Auctario
+histor. Casinens. lib. III, cap. 62, edit. Venetae, de
+libris, quos solum Desiderius abbas, deinde Victor
+Papa tertius, exscribi curavit; et tunc non immerito
+fidem nobis dabis; velleque propterea sacrum Asceterium
+Casinense eruditionis merita laude spoliare,
+est rem manifestam negare, non secus atque olim
+Zeno motum e rerum natura sustulit, nivi candorem
+detraxit Anaxagoras; et Soli concessam ab omnibus
+astronomis magnitudinem Epicurus. Facessant denique
+haec ludicra risu potius despicanda, quam
+disputatione seria confutanda; et producamus, post
+<pb ed="PL" n="1008B"/>
+fabulam tantam istius polymythi sycophantae, id,
+quod illustris ille ecclesiasticae antiquitatis praeco
+cardinalis Baronius tom. IX anno 716, suis Annalibus
+de Casinensibus intexuit: <hi>Sed et illud,</hi> inquit, <hi>absque trepidatione mendacii asseri jure potest: nullum
+unquam toto Christiano Orbe exstitisse aliquando
+monasterium, ex quo tot viri sanctitate conspicui, atque
+doctrina, tanta numerositate, ad regimen sanctae
+apostolicae sedis adsciti fuerint; ut plane dici possit
+fuisse idem aliquando seminarium sacrorum antistitum,
+prout quae suo loco dicturi sumus manifeste
+docebunt.</hi> 
+ Vertat nunc igitur se in omnes formas
+Proteus iste, et Casinensium academiam, ut libet,
+oppugnet simul cum iis qui in ipsa faece ignorantiae
+volutati, omnibusque pudoris repagulis perfractis,
+otiosam appellarunt, omnisque rei litterariae expertem
+etiam crediderunt. Haec tibi, benigne Lector,
+significare voluimus, umbraticos impugnatores, dentesque
+Theoninos Casinense archisterium coenobitarum
+sanctitate, ac doctrina celeberrimum non
+<pb ed="PL" n="1008C"/>
+metuere, cum tantorum doctorum refugium sibi ipsi
+patere videat; totque ex se tanquam praeclaros genuisse
+filios, qui ingenii sui monumentis, omnique
+<choice><sic>honarum</sic><corr>bonarum</corr></choice> litterarum genere Christi Ecclesiam locupletarunt.
+Veritas defensore non eget, et mendacium
+plerumque cadere nullo impellente, ac se ipsum
+subvertere, dixisse Augustinum memor esto. Demum
+ne mireris obnixe precamur, si non cunctos noster
+Petrus scriptores Casinenses, et omnes eorum, quorum
+meminit, lucubrationes recensuerit; praesertim
+cum pedem e navigio ponere animus ei non fuerit;
+quod facile dignoscimus e scriptis ejus, uti e vestigio
+Hercules: sed pro certo habendum, multa diversorum
+Scriptorum monumenta, superstite Petro, adhuc
+in diversis privatis bibliothecis latitasse, omniaque
+propterea legere, aut expiscari ex animi sententia
+non valuisse; maxime hominem publicis, privatisque
+negotiis districtum, commodiori tempore omnes annotaturum.
+Et si forte, mi lector, haec minus ad
+<pb ed="PL" n="1008D"/>
+gustum tuum; en patrocinium: scias quod ab indiligentiae
+crimine tueri eum possumus, non solum
+exemplo, quod neque Trithemius, aut Pantaleo,
+aut Cornelius Callidus, cum de Germanis, neque
+Sammarthanus cum de Gallis; neque Ferd. Matamorus,
+cum de Hispanis; neque Folieta, cum de
+Liguribus; neque Miraeus, cum de Flandris; neque
+Hebediesu, cum de Chaldaeis <note>(beneficio Vir. Clar.
+Abrahami Ecchellensis ex tenebris, atque obscura
+caligine anno praeterito eductus, eruditissimisque
+notis illustratus)</note>, neque alii, cum de civibus suis, aut
+sociis scriberent, omnes tunc simul complexi sunt;
+quos majori forsan adhibita diligentia, aut fortuna
+magis propitia complecti potuissent: verum etiam
+sententia Varronis, qui aiebat neminem reprehensum
+esse, qui stipulam reliquisset ad spicilegium
+quod confirmavit Columella de re rustica: <hi>In magna
+silva,</hi> inquiens, <hi>boni venatoris est, feras indagare:
+quamplurimas capere, neque cuiquam culpae fuit non
+<pb ed="PL" n="1009A"/>
+omnes cepisse,</hi> praesertim, cum munere suo quisquis
+bene fungitur, si avido lectori famem utcunque sedat,
+quamvis non penitus eximat. Et ut rem dicamus,
+si olim civem unum servanti civica donabatur,
+quamnam coronam plectere debebunt musici omnes <foreign xml:lang="greek">κισσοφόροι</foreign>
+ nostro Petro, dum non unius, sed plurium
+illustrium virorum nomina ab interitu vindicavit,
+thesaurosque elucidavit invisos? Uni sapienti
+notum est, quanti res quaeque taxanda sit. Denique
+superfluam rem etiam nos non agere, cum jam de
+scriptoribus Casinensibus Trithemius, Arnoldus
+Wion, aliique abunde quoque id praestiterint, in
+eorum indice non tam sollicitos fuisse, inscius ne
+sis, quin multos non agnoverint; et quos agnovisse
+se referunt, singula accurate eorum postea non recitasse
+opuscula. Fruere igitur, studiose Lector,
+Casinensium laboribus, tibique persuadeas: quod si
+amor, studiumque litterarum te incendit (licet fateamur
+ingenue, multos litterarum cepisse taedium,
+quia vident ea facta esse inimicorum retia, quae honesti
+<pb ed="PL" n="1009B"/>
+erant animi instrumenta) ex polymathiae Casinensis
+thesauris aliqua istorum heroum litterariorum
+scripta transcribere, vel excusa cum Mss. conferre;
+scito nostris temporibus librorum pretium te non
+remoraturum; sicuti de Platone legitur, qui tres
+<pb ed="PL" n="1010A"/>
+Philolai Pythagorici libros decem millibus denarium,
+etiam in difficultate rei familiaris, est mercatus, ex
+quibus plura in suum deinde Timaeum usurpavit, ut
+auctor est jurisconsultus Gallus Antiq. Roman.
+lib. IV par. 2, cap. 16, et de Aristotele, qui creditur
+libros pauculos Speusippi emisse tribus talentis Atticis,
+quorum summa fit apud Romanos H. S. duo
+et septuaginta millia, teste A. Gellio lib. III, cap. 17.
+Nec etiam animum tuum perturbatum, ignavumque
+reddere debebit exemplum Nicolai V, summi pontificis,
+qui ducatorum quinque millia ad se Evangelium
+divi Matthaei Hebraicum afferenti promiserat, ut
+scribit Eckius homil. de Sancto Matthaeo; cum Casinenses
+non inducti pecunia, sed studio gloriae divinae,
+benevolentia, ac liberalitate paratos se offerunt
+tibi illa prodere; et tanquam te veterum scriniorum
+excussorem, manuscriptorumque exemplarium conquisitorem
+agnoscentes, ad illa evulganda cohortabuntur,
+impellent, gratique animi calcaribus insuper
+perurgebunt. Reminisci quoque te volumus, favore,
+<pb ed="PL" n="1010B"/>
+non odio, dignam hanc nostram esse propensissimam
+bene de republica litteraria merendi voluntatem:
+dum totum nostrum studium hisce thesauris reperiendis,
+tuo et bono publico impendimus. Ave mi
+lector, et fave.
+</p>
+      </div>
+
+<div type="textpart" n="4">
+        <head>DE VIRIS ILLUSTRIBUS CASINENSIS COENOBII.</head>
+<div type="textpart" n="1">
+          <head>PROLOGUS.</head>
+<pb ed="PL" n="1009Bsq"/>
+<p>Coactus assiduis tuis imperiis, Pandulphe praesul
+venerande, arduam, difficillimamque rem apicibus
+exarare sum orsus; illustrium scilicet virorum Casinensis
+archisterii librum. Opusculum isto in tempore
+<pb ed="PL" n="1009C"/>
+novum, oblivionique pene jam traditum; quod
+utinam qui perspexerint, cum quanta cordis id moestitia
+scripserim, advertere valeant: nam stupor, et
+hebetudo ingens nostri opplevit pectoris arcem, cur
+a sexcentis ferme jam annorum curriculis in Casinensi
+gymnasio non exstiterit, qui hunc vilibus saltem
+mandaret schedulis librum, et hoc non causa
+inscitiae, sed laborem, ac detrahentium linguas fugiendo
+accidit. Nunc enim illud Deiloqui est consummatum
+oraculum: in quo perspicimus homines semetipsos
+amantes, et quae sua sunt quaerentes, non
+quae Jesu Christi, detractionique ardentissime operam
+dantes. Et primo quidem a Tranquillo, Graecoque
+<pb ed="PL" n="1010Bsq"/>
+Apollonio coeptum, sed ab illustrissimis viris
+Hieronymo, Gennadio, atque Isidoro apud Romanos
+ad finem est usque perductum. Et quamvis ab aliis
+nihil est tam operose actum, quod non Hieronymi
+eloquentia superet; post istorum tamen e mundo
+<pb ed="PL" n="1010C"/>
+recessum, nullus inventus est, qui illud ad calcem
+perduceret. Guido praeterea noster institutor, moribus
+vitaque praecipuus, ante hoc ferme septennium,
+opusculum scribere aggressus est illud; sed laboriosum
+inibi videns jacere materias ea dimisit facilitate
+qua coeperat: quod si ille, longe me in sermone
+sensuque praepollens, rem coeptam dimisit, ego qui
+acumine mentis iners, sermoneque impolitus, et variis
+rebus sum implicatus, quid acturus sum? Sed
+ad ea quae imminent, stylus sequens vertatur.</p>
+</div>
+
+<div type="textpart" n="2">
+          <head>CAPUT PRIMUM. DE SANCTO BENEDICTO.</head>
+<p> Benedictus monachorum institutor, vir egregius
+<pb ed="PL" n="1011A"/>
+ac post apostolos singularis, provinciae Nursiae exstitit
+oriundus, ex patre Eupropio nomine, matre
+Abundantia, avo Justiniano, nutrice Cyrilla. Postquam
+duodecim monasteria, Christo adjuvante,
+construxit temporibus Justiniani imperatoris, praedictas
+cellas sub praepositis ordinans, divino ad se
+facto responso, duobus angelis comitantibus, ad
+Evangelium praedicandum, paganosque ad Christum
+convertendos, Casinum advenit; ubi templa idolorum
+destruens, coenobium construens, circummanentes
+paganos ad Christum convertit. Scripsit autem
+jam senex in eodem Casinensi coenobio monachorum
+regulam, discretione praecipuam, sermone luculentam,
+epistolas vero duas; primam ad Remigium
+Rhemensem archiepiscopum; secundam ad
+<pb ed="PL" n="1012A"/>
+Maurum suum discipulum, quem in Galliis ad praedicandum
+direxerat, elegantissimo sermone composuit.
+Fuit autem temporibus Anastasii, Zenonis, Justini,
+et Justiniani imperatorum; sepultus vero est
+in Casino in ecclesia Sancti Joannis Baptistae ante
+altare, ubi a toto orbe venerabiliter honoratur.</p>
+</div>
+
+<div type="textpart" n="3">
+          <head>CAPUT II. DE FAUSTO.</head>
+<p> Faustus ejusdem Patris discipulus, septennis
+in Casino oblatus, et a sanctissimo Benedicto cum
+Mauro Casinensi praeposito in Gallias directus, post
+suam reversionem, beati Mauri Vitam ex jussione
+Abbatis Theodori lucidissime valde composuit. Claruit
+autem temporibus supradictorum imperatorum,
+sepultus autem est in monasterio Lateranensi.</p>
+</div>
+
+<div type="textpart" n="4">
+          <head>CAPUT III. DE MARCO.</head>
+
+<pb ed="PL" n="1013A"/>
+<p> Marcus Patris Benedicti discipulus, et Casinensis
+monachus, vir egregius, et in Scripturis apprime
+eruditus. De adventu sanctissimi Benedicti ad
+Casinum; de situ loci, constructioneque coenobii
+elegantissimos versu composuit.</p>
+</div>
+
+<div type="textpart" n="5">
+          <head>CAPUT IV. DE SEBASTIANO.</head>
+<p> Sebastianus B. Benedicti monachus, Hieronymi
+doctoris egregii Vitam describens, legendam Ecclesiis
+tradidit: in qua, quae ei a puero institutio,
+quale in <choice><sic>juveutute</sic><corr>juventute</corr></choice> studium, quae in senectute ei
+scientia fuerit, lucidissime satis demonstrat.</p>
+</div>
+
+<div type="textpart" n="6">
+          <head>CAPUT V. DE SANCTO SIMPLICIO.</head>
+
+<pb ed="PL" n="1013B"/>
+<p> Simplicius sanctissimi Benedicti discipulus, ac
+<pb ed="PL" n="1014A"/>
+post eum in Casino abbas effectus: Regulam, quam
+suus magister ediderat, publice legendam omnibus
+monachis tradidit. Versus quoque nonnullos de eadem
+re descripsit. Fuit vero temporibus Justini Junioris,
+sepultus autem in Casino, juxta corpus B. Benedicti.</p>
+</div>
+
+<div type="textpart" n="7">
+          <head>CAPUT VI. DE LAURENTIO.</head>
+<p> Laurentius ejusdem coenobii monachus, scientia
+antecessorum suorum post sanctissimum Benedictum
+nulli inferior, factus episcopus, beati Mauri
+vitam, ac Castrensis episcopi passionem versibus
+adornavit: historiam quoque Sancti Wenceslai, et
+<pb ed="PL" n="1014B"/>
+sermonem de beati Benedicti vigilia elegantem composuit.</p>
+</div>
+
+<div type="textpart" n="8">
+          <head>CAPUT VII. DE CYPRIANO.</head>
+
+<pb ed="PL" n="1015A"/>
+<p> Cyprianus presbyter sub Petronace abbate in
+eodem coenobio monachus factus, de B. Benedicti
+miraculis hymnum in ejus festivitate cantandum
+<pb ed="PL" n="1016A"/>
+descripsit. Claruit autem temporibus Leonis, Constantini,
+et Hirenes imperatorum.</p>
+</div>
+
+<div type="textpart" n="9">
+          <head>CAPUT VIII. DE PAULO.</head>
+<p> Paulus Aquileiensis patriarchii diaconus, regisquo
+<pb ed="PL" n="1017A"/>
+Desiderii notarius, sub Theodemario abbate ad
+Casinum perveniens, monasticumque schema suscipiens,
+sanctitate, gravitate suo tempore singularis,
+philosophia quoque a pueritia eruditus, composuit
+in laudem beatissimi Benedicti versus elegiaco metro
+digestos; hymnos quoque sancti Johannis Baptistae,
+sanctique Benedicti; versus ad Carolum imperatorem,
+ad Arichis Beneventanum principem;
+<pb ed="PL" n="1018A"/>
+sanctique Fortunati episcopi vitam eleganter descripsit;
+homilias quoque quinquaginta, sancti pontificis
+Gregorii Vitam; in Regula sancti Benedicti expositionem;
+ac de ingressu Langobardorum in Italiam,
+origine regnoque eorum, historiam valde luculentam
+edidit. In historia autem Eutropii quam plurima
+adjunxit. Universas etiam lectiunculas a principio
+mundi usque ad suam aetatem, una cum annali computo
+<pb ed="PL" n="1019A"/>
+rhythmice composuit. Fuit, autem temporibus
+Caroli imperatoris. Sepultus est in eodem coenobio
+juxta ecclesiam sancti Benedicti ante capitulum.</p>
+</div>
+
+<div type="textpart" n="10">
+          <head>CAPUT IX. DE HILDERICO.</head>
+<p> Hildericus, ejusdem Pauli Diaconi auditor, de
+origine praeceptoris sui vita, institutione, doctrina,
+religione, habitu, lucidissimos versus composuit.</p>
+</div>
+
+<div type="textpart" n="11">
+          <head>CAPUT X. DE THEOPHANIO.</head>
+<p> Theophanius diaconus, vir eruditissimus ac
+disertissimus, de constructione coenobii Domini Salvatoris
+de adventu sancti Benedicti ad Casinum, ac de
+<pb ed="PL" n="1020A"/>
+miraculis per eum inibi factis, et in laudem sanctae
+Dei genetricis, et de constructione monasterii sanctae
+Mariae in Plumbariola versus mirificos edidit.</p>
+</div>
+
+<div type="textpart" n="12">
+          <head>CAPUT XI. DE BASSATIO</head>
+<p> Bassatius Casinensis coenobii abbas, vir
+Scripturis sanctis deditus, et notitia ecclesiastici
+dogmatis sufficienter instructus, composuit nitido
+satis et aperto sermone quosdam tractatus: fuit
+autem tempore Ludovici imperatoris</p>
+</div>
+
+<div type="textpart" n="13">
+          <head>CAPUT XII. DE S. BERTARIO.</head>
+<p> Bertarius, supradicti Bassatii discipulus, ac
+<pb ed="PL" n="1021A"/>
+post eum abbas Casinensis effectus; vir genere et
+litteris nobilis, honestatis, religionis ac martyrii corona
+perspicuus. Scripsit non contemnenda opuscula,
+sed praecipua sunt illa quae abbas jam constitutus
+edidit. De sancto Luca Evangelista sermonem:
+de beata Scholastica homiliam descripsit: librum
+quoque difficillimum sententiarum tam Veteris quam
+Novi Testamenti patravit ipsumque <hi>anticimenon</hi> appellavit.
+De vita autem, et obitu ac miraculis sanctissimi
+Benedicti, necnon ad Angelbergam Augustam
+aliosque suos amicos versus mirificos fecit. Sed
+cum peccatis Christicolarum exigentibus, justo Dei
+judicio Italia ab Ismaelitis devastaretur, solusque
+contra eorum saevitiam ob defensionem Christianorum
+per decem et septem annos et . . . . acerrime expugnaret,
+<pb ed="PL" n="1021B"/>
+consilio Sarraceni habito clam navem ascendunt;
+et ad monasterium Domini Salvatoris,
+quod situm est ad pedem Casini montis venientes.
+<pb ed="PL" n="1022A"/>
+Ecclesiam intrant, ibique Bertharium martyrem
+Christi reperiunt. Cumque ad eum venissent, dixerunt:
+Tu es Bertharius, qui usque nunc Christianos
+defendisti, ac pro illorum liberatione ad imperatorem
+bis ultra montes perrexisti? justum est ergo ut
+pro eis mortem suscipias, ac pro fide Dei tui. Haec
+cum dixissent, ab eisdem Sarracenis juxta altare
+sancti Martini pro fide Christi capite truncatus est.
+Passus est autem temporibus Ludovici imperatoris:
+sepultum vero est ejus sacratissimum corpus juxta
+ecclesiam Sancti Joannis Baptistae in capitulo Casinensi.</p>
+</div>
+
+<div type="textpart" n="14">
+          <head>CAPUT XIII. DE AUTHPERTO.</head>
+<p> Authpertus ejusdem coenobii abbas, vir disertus
+<pb ed="PL" n="1022B"/>
+et valde eruditus, inter multa et praeclara ingenii
+sui monumenta in laudem S. Mathiae apostoli,
+necnon de Purificatione sanctae Dei Genitricis, aliorumque
+<pb ed="PL" n="1023A"/>
+sanctorum, homilias valde pulchras composuit.
+Fuit autem temporibus Lotharii imperatoris.</p>
+</div>
+
+<div type="textpart" n="15">
+          <head>CAPUT XIV. DE ERCHEMPERTO.</head>
+<p> Erchempertus diaconus, parvulus et ipse B.
+Benedicto oblatus, de destructione et renovatione
+Casinensis coenobii, necnon de Ismaelitarum incursione
+historiam necessariam satis composuit. Fuit
+vero tempore Ludovici imperatoris.</p>
+</div>
+
+<div type="textpart" n="16">
+          <head>CAPUT XV. DE JOANNE.</head>
+
+<pb ed="PL" n="1024A"/>
+<p> Joannes supradicti Casinensis coenobii abbas,
+vir nobilis carne et spiritu. De persecutionibus
+ejusdem coenobii, et de miraculis inibi factis,
+Chronicam succinctam, sed valde necessariam
+loco descripsit. Sepultus vero est in monasterio
+Capuano.</p>
+</div>
+
+<div type="textpart" n="17">
+          <head>CAPUT XVI. DE THEODORICO.</head>
+
+<pb ed="PL" n="1025A"/>
+<p> Theodoricus Casinensis gymnasii presbyter,
+vir inter Scriptores ecclesiasticos non immerito
+praedicandus, historiam sancti Confessoris Christi
+Firmani, et hymnum in laudem beatissimi Mauri
+venusto stylo descripsit.</p>
+</div>
+
+<div type="textpart" n="18">
+          <head>CAPUT XVII. DE STEPHANO.</head>
+
+<pb ed="PL" n="1026A"/>
+<p> Stephanus S. R. E. pontifex, vir eruditissimus
+ac singularis, prius quidem S.  R. E. cancellarius
+ac dicti Casinensis coenobii abbas effectus, post
+Richerii transitum carne simul et spiritu nobilissimus,
+dum causa consecrationis suae ad urbem Romam
+<pb ed="PL" n="1027A"/>
+pergeret, defuncto Victore Ecclesiae praesule, a
+cardinalibus et episcopis Romanus pontifex eligitur.
+Scripsit apud Constantinopolim adversus Michaelem
+ejusdem Urbis abusivum patriarcham una cum
+Uberto librum De corpore Domini, in quo omnia,
+quae Graeci adversus Latinorum sacrificium delatrabant,
+destruxit. Alium etiam librum de eadem re
+edidit adversus quemdum monachum Constantinopolitanum.
+Claruit vero temporibus Constantini et
+Henrici imperatorum; sepultusque est in civitate
+<pb ed="PL" n="1028A"/>
+Florentiae, ubi multa signa usque in hodiernum
+diem per eum Deus patrare non cessat.</p>
+</div>
+
+<div type="textpart" n="19">
+          <head>CAPUT XVIII. DE VICTORE.</head>
+<p> Victor, et ipse apostolicae sedis pontifex,
+Casinensis abbas, compunctione timoris Dei plenus,
+castitate singulari, professione et opere monachus,
+in nuptiis sponsam suam relinquens, eremum petiit,
+ibique sanctae religionis habitum sumpsit: cujus
+fugam rabido furore insequentes parentes, eum
+<pb ed="PL" n="1029A"/>
+repertum veste monastica exuunt, militaribusque
+illum tegminibus induentes, ad ejus genitricis domum
+Samnium usque deducunt. Inde igitur, nacta
+quadam hora aufugiens, Sanctae Trinitatis coenobium
+petiit. Inde igitur Magellae eremum, ac dein montem
+Casinum adveniens, monasticam isthic consecrationem
+accepit. Factus deinde abbas, totum Casinum
+coenobium renovavit. De miraculis praeterea, quae a
+B. Benedicto et a monachis Casinensibus gesta sunt,
+una cum Theophilo diacono libros edidit quatuor.
+Cantum etiam B. Mauri composuit, in quibus qui
+vuit artis grammaticae tramitem, et monochordi sonori
+Magade reperiet notas. Factus dehinc sedis
+apostolicae pontifex scripsit ad Philippum regem
+Francorum, ad Ugonem Cluniacensem abbatem
+<pb ed="PL" n="1029B"/>
+quamplures epistolas. Claruit autem temporibus
+imperatorum Michaelis, Constantini, Alexii, atque
+<pb ed="PL" n="1030A"/>
+Henrici. Sepultus vero est in absida capituli Casinensis.</p>
+</div>
+
+<div type="textpart" n="20">
+          <head>CAPUT XIX. DE ALPHANO.</head>
+<p> Alphanus Salernitanus archiepiscopus, et
+Casinensis coenobii monachus, vir in Scripturis sanctis
+eruditus, et notitia ecclesiasticorum dogmatum
+ad plenum instructus. Composuit nudo et lucidissimo
+sermone passionem Sanctae Christinae, Hymnos
+praeterea de eadem virgine duos; de Sancto Benedicto
+versus ad Pandulphum Marsorum episcopum;
+cantus S. Sabinae; versus Sanctae Christinae, S. Petri
+Apostoli; in laudem monachorum Casinensium. De
+situ constructione ac renovatione ejusdem coenobii;
+metrum saphicum hendecasyllabum de S. Mauro;
+<pb ed="PL" n="1030B"/>
+item ejusdem hymnos; de sancto Matthaeo hymnos
+tres; de sancto Fortunato duos; de sancto Nicolao;
+<pb ed="PL" n="1031A"/>
+ad Attonem episcopum Theatinum; ad Gisulphum
+principem Salernitanum; ad Sigismundum monachum
+Casinensem; ad Guilielmum ejusdem loci
+grammaticum; ad Guidonem fratrem principis Salernitani;
+ad Goffridum Aversanum episcopum; ad
+Hildebrandum archidiaconum Romanum; ad Romualdum
+causidicum Salernitanum; ad Roffridum
+monachum Casinensem: metrum heroicum in honorem
+sanctorum duodecim fratrum; confessionem
+metricam ejus; versus de Ecclesia Sancti Joannis
+Baptistae in Casino; epitaphia quamplurima virorum
+insignium, et alia quae in nostram notitiam non venerunt.
+Fuit autem temporibus supradictorum
+imperatorum; sepultus vero est apud Salernum.</p>
+</div>
+
+<div type="textpart" n="21">
+          <head>CAPUT XX. DE AMATO.</head>
+
+<pb ed="PL" n="1032A"/>
+<p> Amatus episcopus, et Casinensis monachus,
+in Scripturis disertissimus, et versificator admirabilis.
+Scripsit ad Gregorium papam versus De gestis
+apostolorum Petri et Pauli, et hos in quatuor libros
+divisit: fecit et De laude ejusdem pontificis; De duodecim
+lapidibus, et civitate coelesti Hierusalem.
+Historiam quoque Northmannorum edidit, eamdemque
+in libros octo divisit. Fuit autem temporibus
+supradictorum imperatorum.</p>
+</div>
+
+<div type="textpart" n="22">
+          <head>CAPUT XXI. DE ALBERICO.</head>
+<p> Albericus diaconus, vir illis temporibus
+<pb ed="PL" n="1033A"/>
+singularis. Scripsit librum dictaminum et salutationum;
+hymnos in sancti Nicolai, in musica Dialogum;
+librum De virginitate sanctae Mariae; contra
+Henricum imperatorem De electione Romani pontificis;
+De astronomia; hymnos in S. Crucis, in
+Ascensionis, in sancti Pauli, in sancti Apollinaris;
+Vitam S. Scholasticae, homiliam ejus, et hymnos;
+in Assumptionis S. Mariae hymnos tres; in sancti
+Petri hymnos; Vitam S. Dominici, passionem S.
+Modesti et S. Caesarii; librum De dialectica. Temporibus
+vero ejus facta est synodus in urbe Roma
+adversus Berengarium diaconum Ecclesiae Andegavensis,
+qui, inter multa quae astruere nitebatur,
+dicebat sacrificium corporis et sanguinis Domini
+figuram esse: cumque ei nullus resistere valeret,
+<pb ed="PL" n="1033B"/>
+idem Albericus evocatur ad synodum: quo dum venisset,
+post varia conflictationum genera, cum pars
+parti non cederet, idem Albericus, accepta hebdomadae
+unius licentia, librum adversus eumdem diaconum
+De corpore Domini edidit sanctorum Patrum
+testimoniis roboratum, in quo omnes assertiones
+ejus destruxit, aeternaeque oblivioni tradidit. Fecit
+et versus in vitam S. Scholasticae, rhythmum in
+Pascha, De die judicii, et De poenis inferni; rhythmum
+De gaudio paradisi; epistolas quoque quamplurimas
+ad Petrum Ostiensem episcopum; De die
+mortis; De monachis. Composuit et alia quae in
+nostram notitiam non venerunt. Fuit autem temporibus
+supradictorum imperatorum. Sepultus vero
+est in urbe Roma juxta ecclesiam Sanctorum Quatuor
+<pb ed="PL" n="1033C"/>
+Coronatorum.</p>
+</div>
+
+<div type="textpart" n="23">
+          <head>CAPUT XXII. DE ARIALDO.</head>
+<p> Arialdus Casinensis presbyter scripsit eleganti
+sermone quosdam tractatus; fuit autem eo
+tempore quo et Albericus.</p>
+</div>
+
+<div type="textpart" n="24">
+          <head>CAPUT XXIII. DE CONSTANTINO.</head>
+
+<pb ed="PL" n="1034A"/>
+<p> Constantinus Africanus, ejusdem coenobii monachus,
+philosophicis studiis plenissime eruditus,
+Orientis et Occidentis magister, novusque effulgens
+Hippocrates. De Carthagine, e qua ipse oriundus
+erat, egrediens, Babyloniam petiit, in qua grammaticam,
+dialecticam, physicam, geometriam, arithmeticam,
+mathematicam, astronomiam, necromantiam,
+musicam, physicamque Chaldaeorum, Arabum,
+Persarum, Saracenorum plenissime edoctus est:
+inde discedens Indiam adiit, eorumque se studiis
+erudiendum tradidit: et dum Indorum artes ad
+plenum edoctus fuisset, Aethiopiam petiit, ibique
+rursus Aethiopicis disciplinis eruditur. Cumque
+<pb ed="PL" n="1034B"/>
+affatim eorum studiis repletus fuisset, Aegyptum
+profectus est, ibique omnibus Aegyptiorum artibus
+ad plenum instruitur. Completis igitur in ediscendis
+hujusmodi studiis triginta et novem annorum curriculis,
+Africam reversus est. Quem cum vidissent ita
+ad plenum omnibus gentium studiis eruditum, cogitaverunt
+occidere eum: quod Constantinus agnoscens,
+clam navem ingressus Salernum advenit, ibique
+sub specie inopis aliquandiu latuit: deinde a
+fratre regis Babyloniorum, qui tunc ibidem advenerat,
+agnitus, ac in magna honorificentia apud
+Robertum ducem habitus est. Exinde vero Constantinus
+egrediens, Casinense coenobium petiit, atque
+a Desiderio abbate libentissime susceptus monachus
+<pb ed="PL" n="1034C"/>
+factus est. In eodem vero coenobio positus, transtulit
+de diversis gentium linguis libros quamplurimos,
+in quibus praecipue sunt Pantegnum, quod
+divisit in libros duodecim, in quo exposuit quid medicum
+scire oporteat; practicam, in qua posuit
+qualiter medicus custodiat sanitatem, et curet infirmitatem,
+quam divisit in libros duodecim; librum
+<pb ed="PL" n="1035A"/>
+duodecim graduum; Diaetam ciborum; librum febrium,
+quem de Arabica lingua transtulit; librum
+De urina; De interioribus membris; De coitu;
+Viaticum, quem in septem divisit partes, primo De
+morbis in capite nascentibus, dehinc De morbis
+faciei, De instrumentis, De stomachi et intestinorum
+infirmitatibus, De infirmitatibus hepatis, renum,
+vesicae, splenis et fellis. De his quae in generativis
+membris nascuntur; De omnibus quae in exteriori
+cute nascuntur, exponens aphorismi librum: Tegni,
+Megategni, Micotegni, Antidotarium; disputationes
+Platonis et Hippocratis in sententiis. De simplici
+medicamine, De Gynaecia, id est de membris ac
+corporibus feminarum; De pulsibus; prognostica;
+De experimentis; glossas herbarum et specierum;
+<pb ed="PL" n="1035B"/>
+Chirurgiam; librum De medicamine oculorum. Hic
+vir quadraginta annis in ediscendis diversarum
+gentium studiis explevit, novissime vero senex, et
+plenus dierum in Casino obiit. Fuit autem temporibus
+supradictorum imperatorum.</p>
+</div>
+
+<div type="textpart" n="25">
+          <head>CAPUT XXIV. DE ATTONE.</head>
+<p> Atto Constantini Africani auditor, et Agnetis
+imperatricis capellanus, ea, quae supradictus Constantinus
+de diversis linguis transtulerat, cothurnato
+sermone in Romanam linguam descripsit.</p>
+</div>
+
+<div type="textpart" n="26">
+          <head>CAPUT XXV. DE PANDULPHO.</head>
+<p> Pandulphus Ostiensis episcopus; parvulus et
+ipse in Casino B. Benedicto oblatus, scripsit sermones
+<pb ed="PL" n="1035C"/>
+de totius anni festivitatibus; rhythmum quoque
+in laudem sanctae Mariae composuit, et alia nonnulla
+quae nostris in manibus necdum venerunt. Fuit
+vero temporibus Alexii, Joannis, Henrici, Lothariique
+imperatorum.</p>
+</div>
+
+<div type="textpart" n="27">
+          <head>CAPUT XXVI. DE PANDULPHO.</head>
+<p> Pandulphus Capuanus presb. in Casino sub
+Desiderio abb. monachus factus, divina saecularique
+litteratura eruditus, scripsit ad Petrum Salernitanum
+<pb ed="PL" n="1036A"/>
+abbatem librum De calculatione, versus De termino
+Paschae Hebraeorum; De circulo solari ad concurrentes
+inveniendos; De cyclo lunari, De feria Paschae
+Hebraeorum invenienda; ad annos Domini inveniendos;
+qualiter sint inveniendae indictiones; De
+luna cujusque diei invenienda absque Embolismorum
+contrarietate; quomodo fallunt qui se scire putant,
+quot horis vel punctis luna in unaquaque nocte
+luceat; quibus modis cursus solis dividatur; quomodo
+efficiatur bisextus; ad ferias Kalendarum inveniendas;
+qualiter vel unde regulae ad ferias mensium inveniendas
+praecedant; quomodo regula terminorum
+Hebraeorum ex cursu solis inveniatur; ad feriam uniuscujusque
+diei inveniendam; De quatuor temporibus,
+in quibus datariis solstitia veraciter esse debeant: ubi
+<pb ed="PL" n="1036B"/>
+aequinoctia veraciter credantur esse; quomodo Adventus
+Domini sit inveniendus; ut littera hebdomadarum
+per totum annum memoriter inveniatur;
+quomodo Christus sit passus in tertio Kalendas
+Aprilis; quomodo anni ab origine mundi omnes fallunt;
+qualiter luna quintadecima non potest ad illam
+diem, qua facta fuit, pertinere; De assumptione
+sanctae Mariae; De Agnete imperatrice. Fuit autem
+temporibus Michaelis et Alexii imperatorum.</p>
+</div>
+
+<div type="textpart" n="28">
+          <head>CAPUT XXVII. DU LANDENULPHO.</head>
+<p> Landenulphus Capuanus sub Desiderio abbate
+monachus factus est. Scripsit sermone simplici librum,
+qui appellatur . . . . . . , in quo introduxit Dominum,
+et virginem Mariam, ac sanctissimum Benedictum
+<pb ed="PL" n="1036C"/>
+justis ac peccatoribus loquentes. Fuit eo
+tempore quo et Alphanus.</p>
+</div>
+
+<div type="textpart" n="29">
+          <head>CAPUT XXVIII. DE ODERISIO.</head>
+<p> Oderisius primus Casinensis abbas, humilitate
+summus, castitate pudicus, spirituali lumine
+praeditus, versificatorque mirabilis. Scripsit nonnulla
+quae, quia prae manibus habentur, omitto referre.
+Fuit autem temporibus supradictorum imperatorum.</p>
+</div>
+
+<div type="textpart" n="30">
+          <head>CAPUT XXIX. DE BENEDICTO.</head>
+
+<pb ed="PL" n="1037A"/>
+<p> Benedictus qui et Guaiferius, Salernitatus,
+sanctitate et religione conspicuus, suavis eloquio,
+ingenio magnus, sermone facundus. Scripsit ad
+Trojanum episcopum Vitam sancti Secundini, et
+cantum ejus; versus in laudem Psalterii; De miraculo
+illius qui se ipsum occidit, et per beatum
+Jacobum vitae redditus est; De conversione quorumdam
+Salernitanorum; De laude sancti Martini; in
+laudem sancti Secundini; Hymnos de eodem; homiliam
+<pb ed="PL" n="1038A"/>
+De Adventu: sermones De Nativitate Domini;
+De Epiphania; De Coena Domini; De Septuagesima;
+De ramis Palmarum; Passionem sancti Lucii papae.
+Claruit autem temporibus Alexii et Henrici imperatorum
+ac Desiderii abbatis.</p>
+</div>
+
+<div type="textpart" n="31">
+          <head>CAPUT XXX. DE LEONE.</head>
+<p> Leo Ostiensis episcopus et bibliothecarius a
+pueritia in Casino oblatus, sanctitate, et monasticis
+disciplinis ad plenum imbutus, et in divinis Scripturis
+apprime eruditus. Fecit sermones de Pascha, de
+<pb ed="PL" n="1039A"/>
+Nativitate; historiam Peregrinorum; historiam Casinensis
+archisterii divisam in libros quatuor; Vitam
+sancti Mennatis, et alia quamplurima, quae in nostram
+non venere notitiam. Fuit autem temporibus
+supradictorum imperatorum.</p>
+</div>
+
+<div type="textpart" n="32">
+          <head>CAPUT XXXI. DE LEONE.</head>
+<p> Leo S. R. E. cardinalis diaconus, et Casinensis
+coenobii monachus, insignis studio, ac eloquentia,
+scripsit ex nomine Urbani papae quamplures
+epistolas, fecit et registrum ejus.</p>
+</div>
+
+<div type="textpart" n="33">
+          <head>CAPUT XXXII. DE GREGORIO.</head>
+<p> Gregorius Tarracinensis episcopus parvulus
+et ipse in Casino oblatus, memoria tenax, ingenio
+<pb ed="PL" n="1039B"/>
+vivax, tantae fuit gravitatis, suavitatis ac eloquentiae,
+ut a nonnullis Columna Ecclesiae diceretur. Scripsit
+passionem sanctorum Casti et Cassii; passionem
+sanctae virginis Restitutae; Vitam S. confessoris
+Christi Gerardi; homiliam de assumptione sanctissimae
+Dei genitricis Mariae; cantus sanctorum Casti
+et Cassii; hymnos eorum; versus de transitu peregrinorum
+<pb ed="PL" n="1040A"/>
+ad sepulcrum Domini, et captione Hierosolymitanae
+urbis, rogatu Berardi Valvensis, pulcherrimos
+fecit. Historiam Jonae; versus de dedicationibus
+ecclesiarum festivitateque Paschali; de sancto
+Andrea; homilias de totius anni festivitatibus. Fuit
+autem temporibus Alexii, Henrici, ac Joannis imperatorum;
+sepultus vero est apud Pipernensem ecclesiam.</p>
+</div>
+
+<div type="textpart" n="34">
+          <head>CAPUT XXXIII. DE GREGORIO.</head>
+<p> Gregorius Sinuessanus episcopus, et Casinensis
+monachus, magnus ingenio, praeclarus eloquentia.
+De captione Casinensis coenobii versus descripsit
+mirificos, in quibus introduxit B. Benedictum
+ad monachos Casinenses loquentem. Composuit
+<pb ed="PL" n="1040B"/>
+et multa alia, quae in nostras manus minime
+venerunt. Fuit vero supradictis imperatoribus; sepultus
+est in episcopatu suo.</p>
+</div>
+
+<div type="textpart" n="35">
+          <head>CAPUT XXXIV. DE BRUNONE.</head>
+<p> Bruno Signiensis episcopus, et Casinensis
+abbas, insignissimus, et splendidissimus Ecclesiae
+<pb ed="PL" n="1041A"/>
+defensor et doctor, inter multa et praeclara ingenii
+sui monumenta scripsit rogatu Signiensium canonicorum
+Expositionem super Psalterium, super Genesim,
+super Exodum, super Leviticum, super Numerum,
+super Deuteronomium, super Cantica canticorum, super
+Judicum. Fecit et sermones hos: de laudibus Ecclesiae
+in dedicatione templi, de paradiso, de arca Noe, de
+tabernaculo foederis, de templo Salomonis, et de
+muliere, per quam Ecclesia significatur. De civitate
+sancta Hierusalem; de basilicis quae ab episcopis
+dedicantur. Item de Evangeliis: de ornamentis
+ecclesiae, de fide, de spe, de charitate, de quatuor
+virtutibus, de humilitate, de misericordia, de pace,
+de patientia, de castitate, de obedientia, de abstinentia.--Ubi
+Ecclesia ornatur, de novo mundo, de
+<pb ed="PL" n="1041B"/>
+coelis novis, de nubibus novis, de montibus novis,
+de arboribus novis, de potestatibus novis, de mari
+et piscatoribus novis, de avibus novis, de fluminibus
+novis, de animalibus novis; de festivitatibus
+festivitatum, id est de Sancta Trinitate sermones
+tres; de Nativitate Domini, de Circumcisione, de
+Epiphania, de octava Epiphaniae, de Palmis, de
+Coena Domini, de Pascha, de Ascensione Domini,
+de Pentecoste, de Nativitate sanctae Mariae, de Annuntiatione,
+de Purificatione, de Assumptione ejus;
+de virginibus sermones tres, de martyribus sermones
+septem: homiliam in festivitatibus confessorum,
+aliam in festivitate sancti Benedicti, cum
+sermonibus duobus de pontificibus; quatuor de
+sancto angelo; de apostolis homilias quinque, de
+<pb ed="PL" n="1041C"/>
+pluribus martyribus tres, de uno martyre duas, de
+dedicatione ecclesiae, in Adventu Domini, Dominica
+secunda de Adventu, Dominica tertia, de Annuntiatione
+beatae Mariae homilias duas: de Dominica
+quarta de Adventu; in vigilia Nativitatis Domini, in
+die homilias tres, in sancti Stephani, in sancti
+Joannis Evangelistae, in festivitate Innocentium,
+Dominica prima post Natalem Domini, in octava
+Domini, in Epiphania; Dominica prima post Epiphaniam,
+Dominica tertia, quarta et quinta. In
+Purificatione sanctae Mariae, in Septuagesima, in
+<pb ed="PL" n="1042A"/>
+Sexagesima, in Quinquagesima, in Cinere et cilicio.
+Feria sexta et Sabbato in capite Quadragesimae
+usque in Coenam Domini homilias quadraginta. In
+Coena Domini, sabbato sancto, in festivitate Paschali,
+in feria secunda, tertia, quarta, quinta et sexta, et
+Sabbato in octavis Paschalibus, in Dominica prima,
+secunda, tertia et quarta post octavas Paschae in
+processione majori; in festivitate apostolorum Philippi
+et Jacobi, in Inventione sanctae crucis, in
+sancto angelo, in Ascensione Domini, in Dominica
+prima post Ascensionem Domini, in Pentecoste,
+Dominica prima post octavam Pentecosten, Dominica
+secunda, tertia, et quarta; In S. Joannis Baptistae,
+in vigilia apostolorum Petri et Pauli, et in
+die eorum, in Dominica prima post natalem apostolorum
+<pb ed="PL" n="1042B"/>
+cum homiliis viginti quatuor. In S. Laurentio,
+in Assumptione sanctae Mariae, S. Matthaei, vigilia
+S. Andreae, et in die ejusdem; sermonem de sancta
+Scholastica; sermonem de translatione S. Stephani
+e civitate Constantinopolitana ad arcem Romanam:
+versus in laudem sanctae Mariae; homiliam in decollatione
+sancti Joannis Baptistae, in Nativitate sanctae
+Mariae. Fuit autem temporibus supra dictorum imperatorum.
+Sepultus est in episcopatu suo apud
+civitatem Signinam.</p>
+</div>
+
+<div type="textpart" n="36">
+          <head>CAPUT XXXV. DE JOANNE.</head>
+<p> Joannes Medicus, supradicti Constantini
+Africani discipulus et Casinensis monachus, vir in
+physica arte disertissimus ac <choice><sic>cruditissimus</sic><corr>eruditissimus</corr></choice>; post
+<pb ed="PL" n="1042C"/>
+Constantini sui magistri transitum aphorismum edidit
+physicis satis necessarium. Fuit autem supradictis
+imperatoribus. Obiit autem apud Neapolim,
+ubi omnes libros Constantini sui magistri reliquit.</p>
+</div>
+
+<div type="textpart" n="37">
+          <head>CAPUT XXXVI. DE PAULO.</head>
+<p> Paulus e Liguria Romanorum provincia ortus,
+et ab ipsa infantia occulto Dei judicio lumine
+privatus, et ob hanc rem litteris et philosophicis
+studiis ignarus, tantum usque in hodiernum diem
+<pb ed="PL" n="1043A"/>
+de se miraculum praebuit, ut ab omnibus alter Didymus
+appelletur. Hic postquam scripsit altercationem
+Romanorum et Graecorum, quae facta est in
+civitate Constantinopolitana sub Oderisio abbate,
+Casinense coenobium adiit temporibus Paschalis II
+papae, et Alexii imperatoris; super Isaiam, super
+Jeremiam, et super reliquos prophetas; super Psalterium,
+super Matthaeum, super Marcum, super
+Lucam, super Joannem, super Epistolas Pauli, super
+Apocalypsim. Non solum autem grammaticam,
+verum et reliquas artes auditu tantum plenissime
+corde tenus didicit. Scripsit etiam Vitam S. Ebizzonis
+monachi Casinensis, qui Hilarioni similis fuit.
+Exstant et alia ejus librorum volumina, quae in nostras
+manus nondum venerunt. Obiit autem apud
+<pb ed="PL" n="1043B"/>
+Tiburtinam civitatem.</p>
+</div>
+
+<div type="textpart" n="38">
+          <head>CAPUT XXXVII. DE BERNARDO.</head>
+<p> Bernardus Casinensis monachus liberalibus
+studiis optime eruditus descripsit miracula S. confessoris
+Christi Amici Casinensis monachi; fecit et
+alia multa quae recensere superfluum duximus.
+Obiit autem nostro pene sub tempore.</p>
+</div>
+
+<div type="textpart" n="39">
+          <head>CAPUT XXXVIII. DE JOANNE.</head>
+<p> Joannes Diaconus, divina et humana scriptura
+<pb ed="PL" n="1044A"/>
+peritissimus, fecit versus in laudem sanctae
+Dei genitricis et virginis Mariae, et alia quamplurima,
+quae ad nostros obtutus nondum venere.</p>
+</div>
+
+<div type="textpart" n="40">
+          <head>CAPUT XXXIX. DE PETRO.</head>
+<p> Petrus diaconus institutor meus, declamator
+insignis e civitate Theanensi, de qua oriundus erat,
+egrediens, Casinum advenit, abque Oderisio abbate
+monachus factus est. Scripsit praeterea in eodem
+coenobio positus, sermonem de Septuagesima, de
+Dedicatione Ecclesiae, de Nativitate Domini: de
+Epiphania, et alios quam plurimos.</p>
+</div>
+
+<div type="textpart" n="41">
+          <head>CAPUT XL. DE LANDENULPHO.</head>
+<p> Landenulphus parvulus in Casino sub Desiderio
+<pb ed="PL" n="1044B"/>
+abbate beato Benedicto oblatus, ac in divinis
+Scripturis plenissime doctus, et in earum sensibus
+subtilissima exercitatione limatus, de renovatione
+Casinensis coenobii, seu archisterii, ac regimine
+Desiderii versus mirificos fecit, quos idem Desiderius
+abbas in circuitu capituli et claustri describi
+praecepit.</p>
+</div>
+
+<div type="textpart" n="42">
+          <head>CAPUT XLI. DE GUIDONE.</head>
+<p> Guido Casinensis presbyter, vir in humana
+eruditione clarissimus, religione et vita probatissimus,
+<pb ed="PL" n="1045A"/>
+scripsit historiam Henrici imperatoris, visionem
+Alberici monachi Casinensis; versus de fortuna
+ejusdem. . . . . praeterea quae in Historia Casinensi
+deerant, a temporibus scilicet Oderisii primi usque
+ad hunc diem, adjunxit.</p>
+</div>
+
+<div type="textpart" n="43">
+          <head>CAPUT XLII. DE ROBOA.</head>
+<p> Roboas diaconus, parvulus in Casino a Girardo
+abbate susceptus, scripsit rogatu quorumdam
+amicorum suorum sermones de totius anni festivitatibus,
+ac Vitam S. confessoris Christi Leonardi.</p>
+</div>
+
+<div type="textpart" n="44">
+          <head>CAPUT XLIII. DE PETRO.</head>
+<p> Petrus Romanae Ecclesiae subdiaconus, et
+Casinensis monachus, parvulus et ipse in Casino
+<pb ed="PL" n="1045B"/>
+susceptus, rogatu Petri diaconi, ac bibliothecarii,
+passionem beati Marci versibus adornavit.</p>
+</div>
+
+<div type="textpart" n="45">
+          <head>CAPUT XLIV. DE RAYNALDO.</head>
+<p> Raynaldus Casinensis subdiaconus parvulus
+beato Benedicto oblatus, vir valde eruditus, et versificandi
+scientia antiquis per omnia comparandus,
+<pb ed="PL" n="1046A"/>
+scripsit ad Petrum Diaconum ac bibliothecarium
+sanctissimi Severi Casinatis episcopi in laudem
+versus; Versus quoque de Vita beati Benedicti, ac
+beati Mauri. Hymnos in laudem sancti confessoris
+Christi atque pontificis Severi.</p>
+<p>Ex supplemento Petri Diaconi De viris
+illustribus
+</p>
+        </div>
+
+<div type="textpart" n="46">
+          <head>CAPUT XLV. DE GELASIO.</head>
+<p> Gelasius sedis apostolicae pontifex, parvulus
+in Casino sub Desiderio abbate beato Benedicto
+oblatus, et ab Alberico philosopho edoctus. Scripsit
+in eodem coenobio positus passionem sancti Erasmi,
+sanctaeque Anatoliae; passionem quoque sancti
+Caesarii versibus adornavit. Factus dehinc S.  R.  E. 
+<pb ed="PL" n="1046B"/>
+cancellarius descripsit Registrum Paschalis papae II;
+demum vero in apostolica sede pontifex factus,
+Henricum imperatorem propter investituram Ecclesiarum
+excommunicavit, atque pro ordinandis ecclesiasticis
+negotiis Galliam ingressus, apud Cluniacense
+coenobium obiit.</p>
+</div>
+
+<div type="textpart" n="47">
+          <head>CAPUT XLVI. DE JOANNE.</head>
+
+<pb ed="PL" n="1047A"/>
+<p> Joannes Tiburtinus a Girardo abb. in Casino
+susceptus, scripsit sermone simplici sermones de
+totius anni festivitatibus; fecit et alia nonnulla, quae
+in nostram notitiam non venerunt. Obiit autem
+temporibus Lotharii imperatoris.</p>
+</div>
+
+<div type="textpart" n="48">
+          <head>CAPUT XLVII. DE PETRO.</head>
+
+<pb ed="PL" n="1048A"/>
+<p> Petrus Diaconus Casinensis chartularius ac
+bibliothecarius, quinquennis sub Girardo abbate
+beato Benedicto oblatus a patre Aegidio, natione
+Romano, atque sub eodem abbate per octo ferme
+annos eruditus est. Anno vero Incarnat. Dominicae
+<pb ed="PL" n="1049A"/>
+1128. aetatis autem ejus 21, cum Oderisius Girardi
+abbatis successor abbatiam reliquisset, ad exsilium,
+aemulorum suorum faciente invidia, directus est.
+In ipso autem dum esset exsilio, rogatus ab Adenulpho
+ejusdem urbis comite, descripsit ad Oderisium
+abbatem passionem beati Marci et sociorum
+ejus. Vitam egregii confessoris Falconis. Vitam
+sancti Placidi discipuli sancti Benedicti. Vitam
+sancti Apollinaris abbatis. Vitam sanctorum Guinizonis
+et Januarii. Rhythmum de novissimis diebus,
+in quo juxta litteram videtur secutus esse apostolum
+Joannem, cum idem Petrus sciret juxta quod ibidem
+scriptum est, finitum pro infinito. Destructionem et
+restaurationem Atinae urbis in beati Marci adjunxit
+historiam. Scripsit etiam sermones hos: De festivitate
+B. Marci sermones octo; sermonem in vigiliam
+<pb ed="PL" n="1049B"/>
+ejus; de vigilia SS. Nicandri, et Marciani; sermonem
+de Coena Domini; duos in Parasceve, in Sabbato
+sancto; homiliam de sancto Benedicto; in
+Pascha, in Ascensione, in Octava sancti Benedicti,
+in Pentecoste, in festivitate sancti Joannis Baptistae,
+de sancto Petro et Paulo, de sancto Laurentio; in
+vigilia sanctae Mariae. Librum illustrium virorum
+coenobii Casinensis; miracula Casinens. monachorum,
+quae scripta adhuc minime erant, descripsit.
+Historiam de eversione, seu restauratione coenobii
+beati Mauri ex jussione abbatis Senioretti emendavit,
+in qua et prologum scripsit. Fecit et prologum
+in libro Privilegiorum, ex rogatu Raynaldi
+<pb ed="PL" n="1050A"/>
+subdiaconi Casinensis; de S. Nicandro sermonem;
+de translatione sancti Stephani protomart. a civitate
+Constantinopolitana ad urbem Romam; De ortu et
+vita justorum coenobii Casin.; in festivitate omnium
+Sanctorum; de Nativitate Domini sermones duos;
+de sancto Stephano; Chronica caenobii Casin. a renovatione
+ecclesiae Beati Martini a Desiderio facta,
+usque ad hunc diem. Astronomiam ex veteribus libris
+collegit, Solinum De miraculis breviavit. De
+generibus lapidum pretiosorum librum exaravit.
+Expositionem Regulae in quatuor libros divisit.
+Scholia in Veteri Testamento, epistolas duas ad
+Lotharium imperatorem, ad Richizam imperatricem;
+librum notarum ex parvo ampliorem fecit. Vitruvium
+de Architectura mundi abbreviavit. Librum
+Heve [Evacis] regis Arabum De lapidibus transtulit.
+<pb ed="PL" n="1050B"/>
+Hymnum de sancta Christina, Vitam sancti Constantii
+episcopi, epistolam ad Conradum imperatorem,
+visionem Alberici monachi Casin. corruptam
+emendavit. Scripsit et Vitam sancti Severi episcopi
+et Confess. ex rogatu Raynaldi subdiaconi Casin. De
+sancto Nicandro et Marciano sermonem de translatione,
+et chronicam consulum, dictatorum et imperatorum
+composuit. Translationem beati Marci in
+civitate Atina, et ejus miracula exaravit. Cantus
+beati Marci composuit, et sanctorum Nicandri et
+Marciani. Obiit autem in Casino, et ibi sepultus
+est.</p>
+<p>
+            <emph> <hi>Explicit liber de Viris illustribus Casinensibus.</hi> </emph>
+
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="5">
+        <head>SUPPLEMENTUM VIRORUM ILLUSTRIUM MONASTERII CASINENSIS CONFLATUM PER DOMNUM PLACIDUM ROMANUM MONACHUM ET DIACONUM CASINENSEM.</head>
+<div type="textpart" n="1">
+          <head>CAPUT PRIMUM. DE RICHARDO.</head>
+<pb ed="PL" n="1049C"/>
+<p> Richardus, Casinensis abbas et cardinalis,
+<pb ed="PL" n="1050C"/>
+scripsit expositionem super Regulam sanctissimi Patris
+nostri Benedicti. Claruit anno Dom. 1256, et
+sepultus est Casini, cum sedisset annis septem.</p>
+</div>
+
+<div type="textpart" n="2">
+          <head>CAPUT II. DE BERNARDO.</head>
+
+<pb ed="PL" n="1051A"/>
+<p> Bernardus Gallus abbas Casinensis. Scripsit
+et ipse super Regulam sancti Benedicti. Edidit quoque
+Speculum monachorum. Fecit etiam regesta
+duo, unum collationum beneficiorum et officiorum;
+alterum, omnium inquisitionum, jurium et bonorum
+<pb ed="PL" n="1052A"/>
+in castris et villis monasterii Casinensis. Floruit
+anno 1272. Sepultus vero est in Casino, cum sedisset
+annis viginti duobus.</p>
+</div>
+
+<div type="textpart" n="3">
+          <head>CAPUT III. DE IGNATIO.</head>
+<p> Ignatius Florentinus, monachus monasterii
+Florentiae, et abbas Casinensis, nobilitate insignis,
+<pb ed="PL" n="1053A"/>
+et in divinis, et humanis scientiis apprime eruditus.
+Scripsit sermonem pulcherrimum in honorem sanctissimi
+Benedicti, eumque coram magno monasterii
+et populi coetu habuit, quando solemniter capta est
+possessio monasterii Casinensis sub Eusebio Mutinensi
+ejusdem coenobii abbate, anno Domini 1505.
+Scripsit et carmen saphicum in honorem et laudem
+sanctissimae Trinitatis. Edidit quoque hymnos in
+honorem sancti Bertharii martyris et abbatis Casinensis.
+Claruit temporibus Leonis X, cujus dicebatur
+affinis. Sepultus vero est in abbatia civitatis
+Florentiae, cum sedisset annos novem in hac Casinensi
+abbatia.</p>
+</div>
+
+<div type="textpart" n="4">
+          <head>CAPUT IV. DE BENEDICTO.</head>
+<p>
+            <pb ed="PL" n="1053B"/> Benedictus de Sancto Severino monachus
+Casinensis, in philosophia et divinis scripturis apprime
+eruditus. Fuit temporibus Caroli V, et sepultus
+est in Casino.</p>
+</div>
+
+<div type="textpart" n="5">
+          <head>CAPUT V. DE JUSTINO.</head>
+<p> Justinus Hispanus monachus professus monasterii
+S. Justinae, et hujus coenobii abbas nonagesimus
+septimus, vir in philosophia et divinis scientiis
+doctissimus, ac historiae amator. Fuit temporibus
+Caroli V imperatoris; sepultus est in monasterio
+Sanctae Justinae, cum sedisset anno uno in hoc coenobio.</p>
+</div>
+
+<div type="textpart" n="6">
+          <head>CAPUT VI. DE AUGUSTINO.</head>
+<p>
+            <pb ed="PL" n="1053C"/> Augustinus Paduanus monachus professus
+monasterii S. Justinae, et abbas Casinensis nonagesimus
+nonus, vir in philosophia ac divinis scientiis
+<pb ed="PL" n="1054A"/>
+doctissimus. Floruit temporibus supradicti imperatoris.
+Obiit Brixiae, et sepultus est in monasterio
+Sancti Faustini, cum sedisset in abbatia Casinensi
+annis tribus.</p>
+</div>
+
+<div type="textpart" n="7">
+          <head>CAPUT VII. DE INNOCENTIO.</head>
+<p> Innocentius de Novaria, professus monachus
+monasterii Florentiae, et hujus monasterii abbas
+centesimus quartus, vir disertus et valde eruditus
+in divinis Scripturis, verum in philosophia et mathesi
+versatissimus. Claruit temporibus Caroli V et
+Maximiliani imperatorum. Obiit Venetiis, et sepultus
+est in monasterio S. Georgii, cum sedisset in
+hoc monasterio annis tribus.</p>
+</div>
+
+<div type="textpart" n="8">
+          <head>CAPUT VIII. DE ANGELO</head>
+
+<pb ed="PL" n="1054B"/>
+<p> Angelus Sangrinus abbas et restaurator coenobii Casinensis, sub Vincentio Neapolitano abbate
+hujus monasterii. Monachus ab adolescentia in Casino
+factus est, vir reverendus, et omni bonitate et
+sanctitate redimitus, religione et vita probatus, et
+in divinis scripturis versatissimus, poeta insignis et
+admirabilis. Scripsit innumera pene opera, inter
+quae haec tantum brevitati consulens referam: Carmen
+heroicum de ineffabili Jesu nomine; Meditationes
+septem in septem novissima verba Jesu Christi,
+eodem genere carminis exaratas; similiter De misericordia,
+amore et bonitate Dei erga peccatores;
+De spe peccatoris in Deum; Speculum peccatoris;
+paraeneses sex in hebdomada sancta; de nominibus
+<pb ed="PL" n="1054C"/>
+Jesu; de contemptu divitiarum, et vanitate humanae
+vitae; elegias duodecim de Jesu pietate, et amore in
+peccatores; triumphum divini amoris; carmen saphicum
+<pb ed="PL" n="1055A"/>
+in Nativitate Domini, et in omnes alias ejusdem
+festivitates: epicaedium in mortem Domini;
+de Jesu beneficiis in homines. Scripsit et librum
+unum diverso carminum genere de laudibus beatae
+Mariae virginis. Exstant quoque libri duo, in quibus
+celeberrima nonnulla sanctorum et sanctarum sacra
+vario describuntur metro, eorumque gesta hymnidicis
+proferuntur modulis. Aureas etiam, divinasque
+sententias ex Davidis psalmis excerptas elegiaco
+carmine conscripsit. Insuper Vitam sanctissimi Patris
+nostri Benedicti, carmine heroico conscripsit;
+elegias duodecim de Passione Domini; paraphrasim
+vario metri genere excultam in Psalterium Davidis
+regis; de martyrio monachi; Vitam B. Guillelmi
+anachroretae carmine sapphico; Vitam S. Patris
+<pb ed="PL" n="1055B"/>
+Benedicti, sanctorum Mauri, Placidi et Joannis Baptistae
+carmine heroico; Vitam aliam S. Benedicti
+carmine sapphico, et soluta oratione moralem expositionem
+continentem; tractatum orationis quadraginta
+horarum, et Psalterium gloriosae Virginis Mariae
+carmine sapphico. Scripsit etiam quamplura
+alia poetica, quae longum esset singula enarrare.
+Edidit etiam dialogos, homilias, et sermones multos
+soluta oratione. Vivit usque hodie et septuagesimum
+octavum excessit annum.</p>
+</div>
+
+<div type="textpart" n="9">
+          <head>CAPUT IX. DE HONORATO.</head>
+<p> Honoratus Hiserniensis, ex familia Fascitella,
+in Casino monachus susceptus est sub Vencentio
+Neapolitano. Postea vero creatus est episcopus de
+<pb ed="PL" n="1055C"/>
+Insula in Calabria; Vir in Graecis, humanis, et divinis
+litteris versatissimus, poeta insignis. Scripsit
+quamplurima opera, quae temporum calamitate ad
+manus nostras non devenerunt. Floruit temporibus
+Caroli V et Maximiliani imperatorum.</p>
+</div>
+
+<div type="textpart" n="10">
+          <head>CAPUT X. DE GREGORIO.</head>
+
+<pb ed="PL" n="1056A"/>
+<p> Gregorius de Viterbio, monachus Casinensis,
+utriusque juris doctissimus. Floruit temporibus dictorum
+imperatorum, et sepultus est in Casino.</p>
+</div>
+
+<div type="textpart" n="11">
+          <head>CAPUT XI. DE BENEDICTO.</head>
+<p> Benedictus Canophilus Sangrinus, monachus
+in Casino factus est sub Ignatio Florentino, abbate
+Casinensi, vir utriusque juris doctissimus. Scripsit
+quamplurimos libros in jure canonico; edidit quoque
+Repertorium quoddam in jure civili, et extractum
+de foro fori, et foro poli, qui quidem est impressus.
+Claruit temporibus Caroli V, et sepultus est in Casino.</p>
+</div>
+
+<div type="textpart" n="12">
+          <head>CAPUT XII. DE CHRYSOSTOMO.</head>
+
+<pb ed="PL" n="1056B"/>
+<p> Chrysostomus de S. Gemiliano Calaber, monachus
+Casinensis factus sub Chrysostomo Neapolitano
+abbate, postea archiepiscopus Ragusinus creatus
+est; vir sanctitate insignis, reformator monasteriorum
+insulae Melitae prope Ragusium, in scientiis
+doctissimus; sed et in Graeca lingua valde eruditus.
+Transtulit diversos tractatus e Graeco in Latinum
+sermonem. Claruit temporibus supradicti imperatoris.
+Obiit Ragusii temporibus nostris, et sepultus est
+in suo archiepiscopatu.</p>
+</div>
+
+<div type="textpart" n="13">
+          <head>CAPUT XIII. DE FLAVIO.</head>
+<p>
+            <pb ed="PL" n="1056C"/> Flavius de Ferraria, monachus Casinensis,
+et postea episcopus Ravellensis, Graeca et Latina
+lingua valide instructus, a papa Julio III plurimum
+dilectus, atque ob hoc ab eodem episcopus creatus
+est. Floruit temporibus Maximiliani imperatoris.</p>
+</div>
+
+<div type="textpart" n="14">
+          <head>CAPUT XIV. DE SEVERO.</head>
+
+<pb ed="PL" n="1057A"/>
+<p> Severus Aversanus, in Casino monachus sub
+Chrysostomo abbate susceptus, vir in philosophia
+versatissimus, et in divinis Scripturis studiosissimus.
+Floruit temporibus supradicti imperatoris, et
+sepultus est in Casino in coemeterio S. Annae.</p>
+</div>
+
+<div type="textpart" n="15">
+          <head>CAPUT XV. DE LUCA.</head>
+<p> Lucas Fratensis monachus in Casino sub
+Chrysostomo abbate factus est. Vir acer ingenio, et
+in divinis Scripturis, et in philosophia doctissimus.
+Claruit temporibus Maximiliani imperatoris, et sepultus
+est in monasterio Sancti Benedicti Mantuanae
+dioecesis, in quo philosophiam publice docuit.</p>
+</div>
+
+<div type="textpart" n="16">
+          <head>CAPUT XVI. DE HIERONYMO.</head>
+
+<pb ed="PL" n="1057B"/>
+<p> Hieronymus patria Neapolitanus, ex nobili et
+illustri Caracciolorum familia oriundus, monachus
+ab adolescentia factus est sub Hieronymo de Monte
+Rubeo. Vir humilitate summus, castitate pudicus,
+prudentia, animi magnitudine, morum gravitate, ac
+religionis conversatione insignis: nobilis carne,
+sed nobilior spiritu, humanis et divinis litteris sufficienter
+instructus. Floruit temporibus nostris, et
+adhuc vivit, abbasque titularis existit.</p>
+</div>
+
+<div type="textpart" n="17">
+          <head>CAPUT XVII. DE PAULO.</head>
+<p> Paulus de Alta Villa, monachus in Casino
+susceptus sub Hieronymo de Placentia abbate; vir
+<pb ed="PL" n="1057C"/>
+in Graecis, Hebraicis et Latinis litteris doctissimus,
+memoria tenax, ingenio vivax. Fuit temporibus
+nostris, et sepultus est in Casino, in coemeterio S.
+Annae</p>
+</div>
+
+<div type="textpart" n="18">
+          <head>CAPUT XVIII. DE MATTHIA.</head>
+<p> Matthias de Bergamo Casinensis monachus,
+vir in divinis litteris versatus, et memoria adeo
+pollebat, ut plures Novi et Veteris Testamenti libros
+memoriter recitaret. Obiit temporibus nostris, et
+sepultus est in Casino, in coemeterio S. Annae.</p>
+</div>
+
+<div type="textpart" n="19">
+          <head>CAPUT XIX. DE BENEDICTO.</head>
+<p> Benedictus de Sancto Germano, in Casino
+<pb ed="PL" n="1057D"/>
+sub Hieronymo de Placentia abbate monachus factus
+est. Vir egregius, et ingenio magnus; in Latinis,
+Graecis et Hebraicis litteris valde eruditus; in
+philosophia autem et theologia doctissimus, adeo
+ut suis temporibus in nostra congregatione nemini
+fuerit secundus. Scripsit commentaria in Psalterium
+Hebraicum, in Epistolam Pauli ad Romanos; tractatum
+De usuris. Edidit quoque expositiones super
+Psalmos. Scripsit praeterea super libros Perihermenias,
+<pb ed="PL" n="1058A"/>
+priorum et posteriorum Aristotelis, super
+libros De anima ejusdem. Est quoque in lucem editus,
+et impressioni traditus ipsius tractatus De imitatione
+Ciceronis. Exstant disputationes in libros
+Praedicamentorum Aristotelis, et pulcherrimum illud
+opus quod inscribitur Proverbia animalium.
+Scripsit etiam Apologiam contra calumniantes ejus
+opera. Claruit nostris temporibus, et adhuc vivit.</p>
+</div>
+
+<div type="textpart" n="20">
+          <head>CAPUT XX. DE BERNARDO.</head>
+<p> Bernardus de Janua, monachus Casinensis
+factus est sub Hieronymo de Placentia, hujus monasterii
+abbate. Vir disertus et eruditus in philosophia
+et divinis Scripturis. Fuit temporibus Maximiliani
+imperatoris, et sepultus in Casino.</p>
+</div>
+
+<div type="textpart" n="21">
+          <head>CAPUT XXI. DE ANTONIO.</head>
+
+<pb ed="PL" n="1058B"/>
+<p> Antonius Frachensis monachus in Casino,
+sub Lauro de Mantua hujus coenobii abbate susceptus
+est. Vir acri et magno ingenio, in Graecis et
+humanis litteris versatissimus, in jure etiam pontificio
+valde instructus. Scripsit quoddam Repertorium
+Polyanthea dictum, alphabeti ordine distinctum
+pro archivio Casinensi; in quo quidem opusculo
+et jurisdictiones, et dignitates, et quaecunque
+bona fuerint vel sint monasterii Casinensis, facile
+est invenire. Edidit quoque librum quemdam confinium
+bonorum Casinensis coenobii, sed, morte praeventus,
+imperfectum reliquit; qui postea a me Placido
+Romano monacho Casinensi repurgatus et
+<pb ed="PL" n="1058C"/>
+perfectus fuit. Floruit temporibus Maximiliani imperatoris,
+et sepultus est in monasterio Sancti Liberatoris
+de Majella.</p>
+</div>
+
+<div type="textpart" n="22">
+          <head>CAPUT XXII. DE LUCA.</head>
+<p> Lucas Antonius de Firmo, in Casino sub
+Hieronymo de Placentia abbate monachus factus est,
+vir in philosophia et medicina doctissimus. Floruit
+temporibus supradicti imperatoris. Obiit Cajetae
+temporibus nostris, et sepultus est in monasterio
+Sancti Angeli.</p>
+</div>
+
+<div type="textpart" n="23">
+          <head>CAPUT XXIII. DE PIO.</head>
+<p> Pius patria Neapolitanus, ex nobili et antiqua
+<pb ed="PL" n="1058D"/>
+familia Lottheriorum civitatis Florentiae ducens
+originem, monachus in Casino factus est, sub Innocentio
+de Novaria hujus coenobii abbate. Vir religione,
+et bonitate perspicuus, in divinis Scripturis
+doctus, et notitia juris civilis, et ecclesiasticorum
+dogmatum sufficienter instructus. Qui cum 25 annis
+religiose et laudabiliter vixisset in nostra congregatione
+Casinensi, existens prior S. Severini in
+civitate Neapolis, a papa Gregorio XIII episcopus
+<pb ed="PL" n="1059A"/>
+Fundanus creatus est, de quo, quia adhuc vivit,
+meum judicium subtraham, ne in alterutram partem
+aut adulatio in me reprehendatur, aut veritas.</p>
+</div>
+
+<div type="textpart" n="24">
+          <head>CAPUT XXIV. DE THEOPHILO.</head>
+<p> Theophilus Senensis in Casino sub Angelo
+Sangrino abbate monachus factus est, vir ingenio
+perspicax, in scientiis valde eruditus, verum in philosophia,
+mathematica et theologia doctissimus,
+adeo ut suis temporibus in congregatione nostra
+Casinensi admirabilis haberetur. Floruit temporibus
+nostris, et adhuc vivit. Hic bis vocatus a Romano
+pontifice fuit, ut ejus opera in quibusdam ecclesiasticis
+negotiis uteretur. Edidit tractatum De nova
+restitutione Kalendarii.</p>
+</div>
+
+<div type="textpart" n="25">
+          <head>CAPUT XXV. DE BENEDICTO.</head>
+
+<pb ed="PL" n="1059B"/>
+<p> Benedictus Gapuanus in Casino sub Angelo
+Sangrino abbate monachus susceptus est, vir discretus,
+et valde eruditus in divinis et humanis litteris.
+Verum in scribendis carminibus in materna
+lingua poeta insignis, et nostris temporibus admirabilis.
+Edidit librum unum carminum materna
+lingua, in quo martyrium D. Agnetis, Agathae, Luciae,
+Justinae, et Catharinae decantat. Scripsit quoque
+eadem lingua et metro tractatum de cogitatione
+mortis; Triumphum martyrum, confessorum et
+virginum; librum unum piorum carminum diverso
+metri genere. Exstat etiam ejusdem tragoedia Jephtae
+ducis Israelitici populi. Scripsit et commentaria
+<pb ed="PL" n="1059C"/>
+in Dantem poetam. Edidit quoque librum unum epistolarum
+materna lingua. Floruit temporibus nostris,
+et adhuc vivit.</p>
+</div>
+
+<div type="textpart" n="26">
+          <head>CAPUT XXVI. DE JOANNE.</head>
+<p> Joannes Evangelista patria Neapolitanus, et
+nobili Mormiliorum familia oriundus, monachus in
+Casino ab Ignatio Neapolitano susceptus est. Vir
+ingenio perspicax, et divina et humana eruditione
+valde instructus. Verum in versificandi scientia
+antiquis per omnia comparandus. Scripsit quamplurimos
+tractatus Librum scilicet in quo continentur
+praecipuae Domini festivitates, vario metri
+genere illustratae; librum De laude gloriosae virginis
+Mariae, in cujus calce ejus Psalterium elegiaco carmine
+<pb ed="PL" n="1059D"/>
+concinitur; librum, qui nonnullorum sanctorum
+Vitas, hymnosque vario carminum genere continet.
+Exstat et alius ejusdem liber carminum, in
+quo illa praesertim opuscula continentur: De insigni
+Christianorum victoria contra Turcas, temporibus
+<pb ed="PL" n="1060A"/>
+Maximiliani imperatoris, et Pii V pontificis max.; De
+laudibus Casinensis juventutis; ibidemque liber odarum
+appenditur, et in fine continetur liber Tristium,
+ubi suas et amicorum aerumnas elegiace decantat;
+sunt et quatuor ejusdem eclogae. Scripsit praeterea
+innumera epigrammata; edidit quoque declamationes
+et sermones aliquot, homilias duas prosa oratione.
+Item expositionem in Epistolam divi Pauli ad
+Romanos, et in librum Perihermenias Aristotelis.
+Materna autem lingua quamplurima pia carmina de
+laudibus gloriosae virginis Mariae, et usque in praesentem
+diem scribit.</p>
+</div>
+
+<div type="textpart" n="27">
+          <head>CAPUT XXVII. DE THOMA.</head>
+<p> Thomas ab Ebulo, Casinensis monachus, sub
+<pb ed="PL" n="1060B"/>
+Angelo Sangrino abbate factus est. Vir prudentia et
+ingenio insignis, in Philosophia et divinis Scripturis
+doctissimus. Scripsit librum Synodalium; librum
+Examinis confessorum, et promovendorum ad sacros
+ordines, et eorum, qui mittendi sunt ad parochiales
+Ecclesias. Edidit quoque materna lingua
+Conciones quinquaginta. Floruit temporibus nostris,
+et adhuc vivit, et vicarius generalis in tota dioecesi
+Casinensi existit.</p>
+</div>
+
+<div type="textpart" n="28">
+          <head>CAPUT XXVIII. DE HIERONYMO.</head>
+<p>Hieronymus ex nobili Sersalium familia civitatis
+Cosentiae originem ducens, in Casino sub Hieronymo
+de Placentia hujus sacri coenobii abbate monachus
+effectus est. Vir callido quidem et subtili ingenio,
+<pb ed="PL" n="1060C"/>
+in humanis et divinis litteris mediocriter eruditus;
+verum in rerum humanarum experientia, et in peragendis
+negotiis insignis et admirabilis. Floruit
+temporibus nostris, et hujus Casinensis coenobii
+abbas exstitit, Sepultus vero est Parmae in monasterio
+Sancti Joannis Evangelistae, ubi capitulum
+generale nostrae congregationis celebratur. In anno
+Domini 1577.</p>
+</div>
+
+<div type="textpart" n="29">
+          <head>CAPUT XXIX. DE APOLLINARE.</head>
+<p>Apollinaris a Bauco ab adolescentia sub Lauro
+de Mantua abbate in Casino monachalem vestem
+induit, ubi per triginta ferme annos angelicam potius
+quam humanam vitam duxit. Hic vir vitae
+integerrimae, humanis et divinis litteris satis instructus,
+<pb ed="PL" n="1060D"/>
+adeo in Seripturis sacris deditus erat, ut
+exercitationis causa, atque ne otio torpesceret, ex
+Veteri et Novo Testamento, atque ex diversis
+catholicis orthodoxisque Patribus innumeras aureas
+sententias excerpserit et scripserit. Decanus
+<pb ed="PL" n="1061A"/>
+praeterea in hoc Casinensi monasterio existens,
+novitiorum curam invitus ac renitens suscepit.
+Tali igitur fungens officio, me, licet indignum,
+Casinensium monachorum coetui ascripsit, sub domino
+Matthia de Lignano, hujus coenobii abbate,
+cum viginti essem annorum, in anno Domini 1570.
+De hoc magistro meo illud silentio non praetereundum
+esse judicavi, quod ad vitae integritatem et
+puritatem pertinet. Nam talis ejus vita fuit, ut
+mortis suae tempore, in vigilia scilicet Nativitatis
+S. Joannis Baptistae, cum in missa, <hi>Gloria in excelsis
+Deo</hi> cantaretur in ecclesia, ejus anima ab ergastulo
+corporis egrediens in coelum ab angelis deferri
+cerneretur. Sepultus vero est in coemeterio S. Annae,
+anno Domini 1581.</p>
+</div>
+
+<div type="textpart" n="30">
+          <head>CAPUT XXX. DE ANDREA.</head>
+
+<pb ed="PL" n="1061B"/>
+<p> Andreas a Suessa, juvenis praeclarae indolis,
+et vivacis ingenii, de civitate Neapolitana, ubi a
+parentibus studiis litterarum erudiendus traditus
+fuerat, egrediens, Casinum advenit, atque ab Isidoro
+de Placentia hujus sacri coenobii abbate monachus
+factus est. Hic exiguus quidem corpore, sed
+ingenio magnus, ab ipso fere suae conversationis
+<pb ed="PL" n="1062A"/>
+initio, ob sui ingenii vivacitatem, et rerum mundanarum
+experientiam, cum singulari quadam prudentia
+ac solertia conjunctam, multis annis hujus
+nostri monasterii negotiis operam dedit. Inter
+multa praeclara ingenii sui monumenta, existens in
+regimine terrae nostrae Citrarii scripsit regesta
+duo omnium jurium et bonorum quae impraesentiarum
+in eadem terra a nostro monasterio possidentur.
+Humanis insuper et divinis litteris apprime
+eruditus, magnam sui apud omnes adhuc vivens exspectationem
+concitavit. Vivit etiam, et temporibus nostris
+hujus Casinensis monasterii praepositus existit.</p>
+</div>
+
+<div type="textpart" n="31">
+          <head>CAPUT XXXI. DE GREGORIO.</head>
+<p>
+            <pb ed="PL" n="1062B"/> Gregorius Cortesius Mutinensis abbas primum
+Sancti Petri de Perusio, deinde Sancti Benedicti
+de Mantua, et S.  R. E. cardinalis a papa Paulo
+tertio creatus, anno Dom. 1542. Vir utriusque
+juris doctor, et in divinis Scripturis valde instructus.
+Scripsit quamplurima carmina in laudem D.
+Petri, quae impressa reperiuntur. Obiit Romae, et
+sepultus est in ecclesia Sanctorum Apostolorum
+anno Dom. 1584.</p>
+<p>
+            <emph> <hi>Explicit supplementum domni Placidi Romani et diaconi De Viris illustribus coenobii Casinensis.</hi> </emph>
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

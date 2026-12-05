@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De inventione corporis S. Anastasii</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">149</biblScope>
+        <biblScope unit="column" from="431D" to="434A"/>
+        <idno type="mlat-text">10282</idno>
+        <idno type="mlat-source">AucInc.DeInCoS</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5249/10282"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>De inventione corporis S. Anastasii</head>
+<div type="textpart" n="1">
+          <head>13. </head>
+<p>
+            <pb ed="PL" n="431D"/>Notum, manifestum et certissimum, secundum
+relationem fide dignorum procerum loci sancti Martini
+<pb ed="PL" n="432D"/>
+de <hi>las Devotas,</hi> est quod corpus sancti Anastasii,
+quod fuit ignotum et inscitum ubi jacebat, fuit
+<pb ed="PL" n="433A"/>
+revelatum, VII Kalendas Julii, per modum qui sequitur.
+Fuit quaedam mulier devota dicti loci, quae
+plures vigilias in basilica Sancti Martini faciebat, et
+vox de coelo sibi dicebat: In loco ubi oras, corpus
+esse sancti Anastasii scias, et jacet. Et hoc semel,
+secundo et tertio sibi indixit. Propterea ipsa secura
+de revelatione, indixit sacerdotibus et clericis ac
+senioribus dicti loci qui, cum devotione et fiducia,
+locum ubi dixit profunde foderunt; sed non invenerunt.
+<pb ed="PL" n="434A"/>
+Et iterum vox de coelo eidem devotae mulieri
+dixit quod foderent profundius eumdem locum,
+et sanctum corpus invenirent. Et ita factum fuit, et
+invenerunt sanctum corpus; de cujus revelatione in
+supradicto loco fuit magna solemnitas, et fit quotidie,
+et de circumvicinis locis ad eamdem solemnitatem
+devote conveniunt, ad honorem et decorem
+ejusdem confessoris et monachi magistri sancti Anastasii,
+cujus anima paradisum possidet.
+</p>
+        </div>
+</div>
+</div></body></text></TEI>

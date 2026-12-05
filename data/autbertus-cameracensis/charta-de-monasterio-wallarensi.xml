@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta de monasterio Wallarensi</title>
+      <author><persName>Autbertus Cameracensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Autbertus Cameracensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">80</biblScope>
+        <biblScope unit="column" from="595D" to="597"/>
+        <idno type="mlat-text">8116</idno>
+        <idno type="mlat-source">AutCam.ChDeMoW</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1284/3113/8116"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta de monasterio Wallarensi</head>
+<p>
+          <pb ed="PL" n="595D"/>Autbertus, Dei gratia Cameracencis episcopus,
+universis Christi fidelibus salutem aeternam. Ad nostram
+curam et sollicitudinem pertinere non dubitamus,
+ut quod Ecclesiae sanctae fideles Christi pia largitione
+conferunt et dedicant, episcopali debeamus
+auctoritate consecrare et confirmare. Inde est quod
+praedium dictum Wallare, piissimi regis nostri Dagoberti,
+<pb ed="PL" n="596D"/>
+cum omnibus appendiciis suis, quod idem
+rex servo Dei Landelino Mauroso donavit in eleemosynam,
+pro anima patris sui Lotharii inclyti regis,
+ad construendum ibidem monasterium, in nostra
+suscepimus tutela et defensione, cum omnibus villis,
+terris, silvis, pratis, agris, aquis aquarumque decursibus
+ibidem assignatis, in nostra dioecesi constitutis;
+<pb ed="PL" n="597A"/>
+decimas omnes earumdem possessionum praedicto
+Landelino, et suis, Deo donante, successoribus
+in perpetuum concedentes, et potestatem eidem et
+<choice><sic>cgratiam</sic><corr>gratiam</corr></choice> indulgentes construendi monasterium, et
+ecclesiam fabricandi, et personas instituendi, quae
+secundum quod Angelus testamenti sibi donarit, de
+facultatibus assignatis poterunt sustentari. Qualemcumque
+fecerit ibidem ordinationem, ipsam ratam
+habemus et inconvulsam, inhibentes auctoritate nostra,
+ne super omnibus illis possessionibus quas supradictus
+rex loco memorato Wallari donavit, ibidem
+<pb ed="PL" n="597B"/>
+Deo militantibus molestiam aliquis inferat aut gravamen.
+<pb ed="PL" n="598A"/>
+Quod si qua saecularis ecclesiasticave persona
+contra hoc venire praesumpserit et easdem possessiones
+occupaverit, ipsam anathematis aeterni
+gladio ferimus, nisi resipiscat et occupata curaverit
+restaurare. Ut autem ista praefata regis illustris eleemosyna
+duret in perpetuum et ecclesiastica libertate
+potiatur, paginae praesenti sigillum nostrum fecimus
+apponi. Actum Castriloco, anno dominicae Incarnationis
+DCXLII ª, indictione XV, regni domini Dagoberti
+inclyti regis tertio decimo, Sigiberti filii ejusdem
+regis quarto.</p>
+<p>
+          <emph>
+            <pb ed="PL" n="597"/>Decesserat e vivis Dagobertus anno 638. Annus regni ejus 13 inceperat initio veris anni 634.</emph>
+
+</p>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Dissolutio Dalmatii episcopi</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="269C" to="270C"/>
+        <idno type="mlat-text">10407</idno>
+        <idno type="mlat-source">AucInc.DiDaEp</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5373/10407"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Dissolutio Dalmatii episcopi</head>
+<p>
+          <pb ed="PL" n="269C"/>Inde tanto dono rediens decoratus, Compostellanam
+Ecclesiam libertatis robore decoravit; sed quia
+non durat quem mors prosternere curat, octo dies
+durat quod nos dolor ejus adurat. Clerici ergo qui se
+de tot periculis ac tribulationibus ad portum quietis
+pervenisse putabant, quasi navis in medio maris
+ingruente tempestate de littore solet excuti, sic inter
+procellas hujus mundi huc illucque se quasi conspiciunt.
+Sed omnipotentis Dei clementia, quae secundum
+suae providentiae dispositionem dissoluta nave
+naufragantibus manum perfectae consolationis porrigit,
+gubernatorem nostrum catholicum regem domnum
+<pb ed="PL" n="270C"/>
+Ildefonsum, generumque ejus piissimum comitem
+domnum Raymundum cum uxore sua domina
+Urraca divinitus animavit ut eos de hujusmodi assiduis
+incursibus ad portum tranquillitatis misericorditer
+retraheret. Quod sic factum fuisse recte ordine
+describitur. Clerus et populus Ecclesiae beati Jacobi
+omnium beneficiorum quae dominus Didacus Gelmirides
+eis primitus fecerat non immemores existentes,
+tam importuna petitione januam misericordiae
+praedictorum principum suppliciter pulsare studuerunt,
+quid apud eorum gratiam eumdem domnum
+Didacum pro gubernatore ei domino impetrarunt.
+</p>
+</div>
+</div></body></text></TEI>

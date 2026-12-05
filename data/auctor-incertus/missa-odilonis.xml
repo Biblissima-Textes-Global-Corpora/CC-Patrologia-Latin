@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Missa Odilonis</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">142</biblScope>
+        <biblScope unit="column" from="1043B" to="1044B"/>
+        <idno type="mlat-text">9921</idno>
+        <idno type="mlat-source">AucInc.MisOdi</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/4889/9921"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>ORATIO.</head>
+
+<pb ed="PL" n="1043B"/>
+<p>Deus, qui beato Odiloni super gregis tui dedisti
+vigilare custodiam, da familiae tuae, quaesumus, ut
+ejus informetur exemplis cujus est instituta doctrinis.
+Per Dominum.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>SECRETA.</head>
+<p>Oblatum tibi sacrificium, quaesumus, Domine,
+beati Odilonis commendet oratio, quod nos et ab
+adversitatibus muniat et ad amorem tuum indesinenter
+accendat. Per Dominum.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>POSTCOMMUNIO.</head>
+
+<pb ed="PL" n="1044B"/>
+<p>Da, quaesumus, omnipotens Deus, ut, intercedente
+B. Odilone confessore tuo, quos pondus proprii
+reatus aggravat, coelestis mensae vigor attollat. Per
+Dominum.</p>
+</div>
+
+<div type="textpart" n="4">
+        <head>SUPER POPULUM.</head>
+<p>Da quaesumus, omnipotens Deus, per beati Odilonis
+ad te vestigia tendere, cujus nos magisterio
+dignatus es erudire. Per Dominum.
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Dodechinus abbas in additionibus ad Chronicon Mariani Scoti</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">148</biblScope>
+        <biblScope unit="column" from="1441A" to="1442A"/>
+        <idno type="mlat-text">10237</idno>
+        <idno type="mlat-source">AucInc.DoAbInA</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5204/10237"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Dodechinus abbas in additionibus ad Chronicon Mariani Scoti</head>
+<p>
+          <pb ed="PL" n="1441A"/>Anno 1090 Waltramus Megdeburgensis [ <hi>l.</hi> Naumburgensis
+seu Numburgensis] Ecclesiae antistes, cum
+esset favens praecipue Henrico regi, missis litteris
+ad Ludovicum comitem, suggerens ei ut se subdens
+saepe jam dicto regi tueretur partes ejus: in quibus
+litteris tanquam pro defensione ordinationis Dei, re
+autem vera favendo regi, laborans, beatae memoriae
+<pb ed="PL" n="1442A"/>
+Gregorio papae, et piae recordationis Rodolpho regi,
+et aliis principibus, qui jam in somno pacis requieverant,
+obloquendo detrectarat [detraxerat, <hi>vel</hi> 
+obtrectarat], dicens eos, quasi non fuerint, sic
+periisse; affirmans eis malum principium fuisse quos
+finem pessimum contigisset habuisse; quarum literarum
+modus iste est.
+</p>
+</div>
+</div></body></text></TEI>

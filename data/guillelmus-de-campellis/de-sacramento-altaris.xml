@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De sacramento altaris</title>
+      <author><persName>Guillelmus de Campellis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Guillelmus de Campellis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">163</biblScope>
+        <biblScope unit="column" from="1039B" to="1040B"/>
+        <idno type="mlat-text">10778</idno>
+        <idno type="mlat-source">GuDeCa.DeSaAl2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2153/5740/10778"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>De sacramento altaris</head>
+<p>
+          <pb ed="PL" n="1039B"/>De perceptione Eucharistiae diversi quidem usus
+sunt secundum aliquas causas, sed res eadem. Quod
+enim panis intinctus prohibitus est accipi, ex frivola
+causa fuit, scilicet pro buccella intincta quam Dominus
+Judae ad distinctionem porrexit; tamen cum
+fide bonum est. Item quod utraque species per se
+accipitur, eo fit ut memoria corporis quod in cruce
+visibiliter pependit, et memoria sanguinis, qui cum
+aqua de latere fluxit, arctius teneatur et quasi praesentetur.
+Tamen sciendum quod qui alteram speciem
+accipit, totum Christum accipit. Non enim
+accipitur Christus membratim vel paulatim, sed totus
+vel in utraque specie, vel in altera. Unde et infantulis
+mox baptizatis solus calix datur, quia pane
+uti non possunt, et in calice totum Christum accipiunt.
+<pb ed="PL" n="1039C"/>
+Dandus autem est calix eis, quia, sicut non
+potest ad vitam quis ingredi sine baptismo, ita nec
+sine hoc vitali viatico.</p>
+<p>
+          <pb ed="PL" n="1040B"/> <hi>Et post quosdam versus:</hi> Quod ergo dicitur utramque
+speciem opportere accipi, haeresis plane est.
+Quamvis enim utraque sacramenta ibi sint secundum
+fractionem, et odorem, et calorem, et saporem,
+tamen in utraque specie totus est Christus, qui post
+resurrectionem quidem ex toto est invisibilis, impassibilis,
+indivisibilis: ita ut nec sanguis sine
+carne, nec caro sine sanguine, nec utrumque sine
+anima humana, nec tota humana natura sine Verbo
+Dei sibi personaliter counito. Et ideo licet in alterutra
+specie totus sumatur; tamen pro causa praedicta
+sacramentum utriusque speciei ab Ecclesia
+immutabiliter retinetur. Sunt enim in Ecclesia sacramenta
+quae mutari licet: ut de aqua baptismi, de
+his speciebus, de oleo consecrationis.
+
+</p>
+      </div>
+</div></body></text></TEI>

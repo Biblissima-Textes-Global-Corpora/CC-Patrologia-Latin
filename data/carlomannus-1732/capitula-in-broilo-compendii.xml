@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Capitula in broilo Compendii</title>
+      <author><persName>Carlomannus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Carlomannus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="791C" to="792C"/>
+        <idno type="mlat-text">9688</idno>
+        <idno type="mlat-source">Carlom.CaInBrC</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1732/4659/9688"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p>
+            <pb ed="PL" n="791C"/> <hi>Haec capitula quae sequuntur, sunt promulgata a
+domno glorioso rege Karlomanno anno incarnationis
+dominicae</hi> 883, VIII <hi>Kal. Martias, feria 6, anno regni
+sui in Francia primo, in broilo Compendii palatii,
+de rapinis.</hi> 
+
+          </p>
+          <div type="textpart" n="1">
+              <head>1.</head>
+            <p>
+ Communi fidelium nostrorum consilio statutum
+habemus, ut rapinam nullus deinceps faciat, aut
+facienti consentiat.</p>
+          </div>
+<div type="textpart" n="2">
+            <head>2.</head>
+            <p>
+ Ut rapina quae retro est acta, cum omni diligentia
+emendetur, et condignam pro hoc harmiscaram
+is qui eam fecit sustineat.
+<pb ed="PL" n="792C"/>
+</p>
+          </div>
+<div type="textpart" n="3">
+            <head>3. </head>
+            <p>
+Ut si quis post hunc conventum et bannum
+nostrum rapinam faciens inventus fuerit, is cujus
+homo eam fecerit, eum ad legalem emendationem
+in praesentiam nostram adducat. Quod si eum adducere
+non potuerit, pro eo secundum statuta legum
+emendet. Eum autem qui justitiam fugerit, sciant
+omnes esse forbannitum, ita ut nullus eum nisi ad
+praesentandum recipiat.
+
+</p>
+          </div>
+        </div>
+      </div></body></text></TEI>

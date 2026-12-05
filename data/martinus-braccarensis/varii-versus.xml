@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Varii versus</title>
+      <author><persName>Martinus Braccarensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Martinus Braccarensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1849">1849</date>
+        <biblScope unit="volume">72</biblScope>
+        <biblScope unit="column" from="51C" to="52D"/>
+        <idno type="mlat-text">7983</idno>
+        <idno type="mlat-source">MarBra.VarVer</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1232/2983/7983"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>IN BASILICA.</head>
+
+<pb ed="PL" n="51C"/>
+<l>Post evangelicum bisseni dogma senatus,</l>
+<l>Quod regnum Christi toto jam personat orbe,</l>
+<l>Postque sacrum Pauli stylum, quo curia mundi</l>
+<l>Victa suos tandem stupuit siluisse sophistas,</l>
+<l>Arctous, Martine, tibi in extrema recessus</l>
+<l>Panditur, inque via fidei patet invia tellus.</l> 
+<l>Virtutum signis, meritorum et laude tuorum,</l>
+<l>Excitat affectum Christi Germania frigens,</l>
+<l>Flagrat et accenso divini Spiritus igne,</l>
+<l>Solvit ab infenso strictas Aquilone pruinas.</l> 
+<l>Immanes, variasque pio sub foedere Christi</l>
+<l>Asciscis gentes. Alamannus, Saxo, Toringus,</l>
+<l>Pannonius, Rugus, Sclavus, Nara, Sarmata, Datus,</l>
+<l>Ostrogothus, Francus, Burgundio, Dacus, Alanus,</l>
+<l>
+<pb ed="PL" n="51D"/>Te duce nosse Deum gaudent. Tua signa Sueves</l>
+<l>Admirans didicit fidei quo tramite pergat,</l>
+<l>Devotusque tuis meritis haec atria claro</l>
+<l>Culmine sustollens, Christi venerabile templum</l>
+<l>Constituit, quo clara vigens, Martine, tuorum</l>
+<l>Gratia signorum votis te adesse precatur.</l> 
+<l>
+<pb ed="PL" n="52C"/>Electum, propriumque tenet te Gallia gaudens</l>
+<l>Pastorem, teneat Gallaecia tota patronum.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>EJUSDEM IN REFECTORIO.</head>
+<l>Non hic auratis ornantur prandia fulcris:</l>
+<l rend="indent">Assyrius murex nec tibi sigma dedit.</l> 
+<l>Nec per multiplices abaco splendente cavernas,</l>
+<l rend="indent">Ponentur nitidae codicis arte dapes.</l> 
+<l>Nec scyphus hic dabitur, rutilo cui forte metallo</l>
+<l rend="indent">Crustatum stringat tortilis ansa latus.</l> 
+<l>Vina mihi non sunt Gazetica, Chia, Falerna,</l>
+<l rend="indent">Quaeque Sarapteno palmite missa bibas.</l> 
+<l>Sed quidquid tenuis non complet copia mensae,</l>
+<l rend="indent">Suppleat hoc petimus gratia plena tibi.</l> 
+</div>
+
+<div type="textpart" n="3">
+        <head>EPITAPHIUM EJUSDEM.</head>
+<l>
+<pb ed="PL" n="52D"/>Pannoniis genitus, transcendens aequora vasta,</l>
+<l>Galliciae in gremium divinis nutibus actus,</l>
+<l>Confessor, Martine, tua hac dicatus in aula</l>
+<l>Antistes, cultum instituit ritumque sacrorum;</l>
+<l>Teque, patrone, sequens famulus Martinus eodem</l>
+<l>Nomine, non merito, hic in Christi pace quiesco.</l> 
+
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,3573 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Chronicon Aldenburgense majus</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">174</biblScope>
+        <biblScope unit="column" from="1505" to="1566B"/>
+        <idno type="mlat-text">11036</idno>
+        <idno type="mlat-source">AucInc.ChAlMa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5997/11036"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>INTRODUCTION.</head>
+<p>
+          <pb ed="PL" n="1505"/> <hi>Nos anciennes abbayes et nos autres institutions religieuses avaient la coutume de rédiger en forme d' annales
+l' histoire de leurs maisons et d' y intercaler des faits contemporains de l' histoire profane. Telle est la
+forme des plus anciennes chroniques de nos monastères, de celles de Saint-Bavon et des Frères Mineurs à
+Gand, de celles de Tronchiennes, de Saint Bertin et de bien d' autres. Quelques siècles plus tard les Brandon,
+les De But et d' autres moines compilent les anciens chroniqueurs tant sacrés que profanes, et écrivent de nouvelles
+chroniques beaucoup plus étendues, auquelles ils donnent ordinairement le nom de leurs monastères. Sigebert
+de Gemblours eut l' honneur d' être fondu en partie dans toutes ces productions différentes, qu' on poussa
+très-souvent jusqu' à la création du monde.</hi> </p>
+<p> <hi>Brandon, moine des Dunes, écrivit la chronique la plus étendue: elle s' étendait de la création du monde
+à l' année 1414, et était divisée en trois parties, intitulées:</hi> Chronodromus seu Cursus Temporum. <hi>C' est surtout
+la troisième partie, commençant à l' année 800, qui est intéressante pour notre histoire, et Meyer ne
+craint pas de dire qu' il s' en est servi pour la composition de sa chronique. Une bonne copie de cette troisième
+partie se trouve aujourd' hui à la bibliothèque de Bourgogne; elle provient de l' abbaye de Saint-Pierre à Gand
+et a été acquise à la vente de la bibliothèque Lammens. D' autres copies ont été prises d' après celle-ci, mais
+elles sont souvent défectueuses par la négligence des copistes. Déjà, en 1659, l' auteur de la</hi> Bibliotheca Cisterciensis, <hi>Charles De Visch, s' était occupé de Brandon et s' était
+servi du manuscrit de Saint-Pierre, comme le prouve un manuscrit autographe de De Visch, dans lequel il dit:</hi> 
+Quam tertiam partem (Chronodromi) mihi commodavit R<hi rend="superscript">m</hi>
+          <hi rend="superscript">u</hi>
+          <hi rend="superscript">s</hi> D<hi rend="superscript">s</hi> abbas S<hi rend="superscript">i</hi> Petri in monte Blandinio juxta
+Gandavum, anno 1659. <hi>Le but que De Visch s' était proposé en empruntant le manuscrit de Saint-Pierre
+était de le comparer à la chronique d' Oudenbourg qui semblait contenir une partie de Brandon. Et en effet, il
+avait emprunté en même temps cette chronique comme le prouvent les paroles que voici, tirées du manuscrit autographe
+dont je viens de parler:</hi> Excerpta ex antiquissimo chronico MS. in pergamo abbatiae Aldenburgensis,
+conscripto per anonymum, mihi autem a Rº abbate Maximiliano d' Engien commodato, anno 1659. <hi>De Visch a copié plusieurs passages de ce manuscrit, qui font voir que c' est le même que nous publions ici en
+partie. Il soutient contre les moines d' Oudenbourg que l' écrivain de leur chronique était un plagiaire qui avait
+copié Brandon. It écrivit à ce sujet ce qui suit:</hi> 
+ Notandum quod in coenobio Aldenburgensi habeant partem
+<pb ed="PL" n="1507"/>
+primam etiamnum Chronodromonis nostri Brandonis, descriptam per monachum ejusdem loci; qui cum
+ad secundam pervenisset partem, omissis hinc inde plurimis, eorumdem loco inseruit totum chronicon
+sui monasterii et utramque partem 2ª<hi rend="superscript">m</hi> et 3ª<hi rend="superscript">m</hi> contraxit in unum tomum. Quo factum fuit ut tractu temporis
+monachi Aldenburgenses crediderint et etiamnum credant, totum opus conscriptum esse a quodam
+ex suis; quod propterea vocant Chronicon sui monasterii. Sed plagium lectori curioso deteget genuina
+pars tertia Chronodromonis Brandonis, quae asservatur Gandavi in Blandinio et Lovanii in collegio Atrebatensi;
+imo et satis clare hic Prologus quem proinde ad verbum hic descripsi ex ipso Aldenburgensi codice,
+quem diu penes me habui.</p>
+<p> <hi>Après un peu moins de deux, siècles, j' ai à l' exemple de De Visch, comparé la Chronique d' Oudenbourg
+avec une copie de celle de Brandon, appartenant aux Bollandistes, et j' ai trouvé vrai ce que cet auteur avance
+dans les lignes que je viens de citer. Le compilateur d' Oudenbourg dit en effet dans son prologue, qui est
+mot à mot le même que celui de Brandon, des choses qui ne peuvent appartenir qu' à cet auteur, Les phrases:</hi> Usque in finem TEMPORUM CURSUM hactenus caeptum perage, <hi>et,</hi> Ab anno dominicae incarnationis primo,
+hanc partem CHRONODROMONIS initiare tentavi, <hi>indiquent facilement le titre de Brandon que nous avons rapporté
+ci-dessus. La comparaison exacte des deux manuscrits m' a raffermi dans mon opinion; la majeure partie
+de la Chronique d' Oudenbourg est semblable au texte de Brandon, surtout à commencer du XIV<hi rend="superscript">e</hi> siècle.
+Jusqu' à cette époque l' écrivain d' Oudenbourg a consulté plusieurs ouvrages; mais, soit par fatigue, soit qu' il
+ne trouvât pas beaucoup d' ouvrages à peu près contemporains du XIV<hi rend="superscript">e</hi> siècle, il ne' s' est plus fait scrupule, et
+a copié littéralement Brandon jusqu' en 1400, en omettant toutefois la plus grande partie de ce que dit cet
+écrivain.</hi> </p>
+<p><note type="editorial" xml:lang="fr"> <hi>Le prologue qui se trouve dans la Chronique d' Oudenbourg est celui de la deuxième partie du Chronodrome;
+celui de la troisième partie ne s' y trouve pas. La raison de la préférence de l' auteur pour l' un plutoôt que
+pour l' autre est assez naturelle: il a commencé sa chronique à la naissance du Sauveur, par où commence
+aussi la deuxième partie de Brandon, et il a copié cette préface pour servir d' introduction à tout son ouvrage,
+laissant là celle de la troisième partie de Brandon, dans laquelle celui-ci explique tout le plan de ce qu' il
+a écrit précédemment. Le moine d' Oudenbourg n' aurait pas pu copier ce plan sans commettre une imprudence
+bien plus grande que celle d' avoir parlé, dans son Prologue du</hi> Chronodrome <hi>et du</hi> Cursus temporum.</note></p>
+<p><note type="editorial" xml:lang="fr"> <hi>Nous publions le Prologue de la troisieme partie afin qu' on soit à même de pouvoir juger ce que nous avançons
+et pour compléter la troisième partie, dont ce Prologue est le commencement.</hi> </note></p>
+<p> <hi>Le Chronodrome de Brandon est une compilation d' autres chroniques tant nationales qu' étrangères, car son
+ouvrage traite de l' histoire du pays et de celle des autres contrées de l' Europe. Il cite comme sources auxquelles
+il a puisé Sigeberg de Gemblours, Paul de Constantinople, Vincent de Beauvais, Martin de Pologne, Guillaume
+de Malmesbury, Jean Bocace, la Chronique de Cluny, Raban-Maur et deux ouvrages dont l' un est nommé</hi> Gesta <hi>et l' autre</hi> Imago speculi Flandriae. <hi>Il a en outre consulté beaucoup d' autres ouvrages, comme il le
+dit dans son Prologue. Le chroniqueur d' Oudenbourg a quelquefois puisé à d' autres sources que Brandon;
+j' ai eu soin de mettre en notes les variantes et les sources diverses où ces deux auteurs ont copié presque toujours
+littéralement ce qu' ils avancent.</hi> </p>
+<p> <hi>Il ne nous manque pas de chroniques qui traitent de notre pays, mais, je l' ai dit plus haut, elles se sont presque
+toutes copiées, et les variantes qu' on y a introduites ont donné occasion aux difficultés qu' on y rencontre.
+Pour ne parler que de l' histoire de la Flandre, nous avons Meyer, qui a réussi le mieux à nous donner une
+chronique exacte. Eh bien! Meyer a copié littéralement Brandon, Sigebert de Gemblours et quelques autres
+plus modernes. Qu' a fait Despars? Il a traduit Meyer d' après la première édition de Nuremberg. Custis a
+copié Despars, il y a un demi siècle, et tour à tour nos historiens sont venus donner un réchauffé l' un de l' autre.
+Tous ont cependant quelque chose qui leur est propre et qu' ils ont quelquefois puisé à des sources
+inconnues avant eux. Meyer avait eu accès aux dépôts d' archives; Despars avait joui de l' insigne privilége
+d' entrer dans les bibliothèques des monastères et de fouiller leurs anciens parchemins. Il n' est donc pas étonnant
+de lire dans ces auteurs des choses qu' on chercherait vainement ailleurs. La chronique flamande éditée
+par André Wyats est de tous ces ouvrages le plus complet et le plus exact peut-être, sous tous les rapports:
+elle est écrite d' après les ouvrages que nous venons d' énumérer,</hi> </p>
+<p> <hi>La partie contemporaine de chaque chroniqueur est celle qui mérite toujours le plus d' attention; l' écrivain y
+raconte ce qu' il a vu et qu' on contesterait difficilement sous le point de véracitée.  M. Lambin remarque très-bien
+dans la preéface à la Chronique de Jean Van Dixmude que des extraits de la partie contemporaine de chaque
+chroniqueur feraient une chronique exacte écrite par des contemporains. Celui qui se chargerait de pareille
+publication contribuerait pour une part bien large à la confection d' une histoire nationale.</hi> </p>
+<p><note type="editorial" xml:lang="fr"> <hi>In ouvrage traitant de la Flandre qu' on trouve reproduit dans beaucoup de chroniques des monastères, et
+que Brandon et le chroniqueur d' Oudenbourg ont aussi mis à profit, est la</hi> Genealogia comitum Flandrensium
+<pb ed="PL" n="1509"/> <hi>autrement connu sous te nom</hi> 
+ Flandria generosa. <hi>La chronique d' Oudenbourg est suivie d' une copie de cet
+ouvrage, que nous nous proposons de publier plus tard.</hi> </note></p>
+<p><note type="editorial" xml:lang="fr"> <hi>L' histoire des croisades, auxquelles les Belges ont pris une part très-grande, a été traitée par quantité
+d' écrivains. Les</hi> Gesta Dei per Francos <hi>nous en fournissent quelques-uns; d' autres se trouvent dans le</hi> Thesaurus
+anecdotorum. <hi>Les chroniqueurs y ont trouvé une moisson abondante et Brandon n' a pas fait défaut
+de transcription dès qu' il est parvenu à l' année 1096. L' écrivain d' Oudenbourg ne dit que peu de choses des
+croisades, mais il a ajouté à la page 150 une histoire de ces guerres lointaines ayant pour titre:</hi> Gesta
+Francorum Jherusalem expugnantium.</note></p>
+<p> <hi>L' auteur de notre chronique ne se fait pas connaître; Sanderus nous apprend que l' abbé Anianus en est
+l' auteur:</hi> Anianus, origine Casletanus, primum monachus Bergis ad S. Winocum, Chronicon universale
+ab initio mundi ad sua usque tempora, ad annum nempe Christi 1457 [scripsit.]. <hi>Sanderus est ici dans
+l' erreur, la chronique ne s' étend que jusqu' à l' année 1400; cet écrivain aurait mieux fait de dire qu' elle a été
+écrite en 1458, comme Anianus nous le dit au commencement de sa table des matières.</hi> </p>
+<p> <hi>Le ms. que nous publions est composé de 210 feuillets de vélin in-folio, à deux colonnes de 45 lignes, non
+compris quatre feuillets contenant le Prologue et la table des matières que l' auteur n' a pas paginés. Vingt-trois
+feuillets non paginés et de la même écriture précèdent la Chronique. Ces feuillets contiennent un mélange de
+notion de sphère et d' histoire sacrée et profane des premiers âges du monde.</hi> </p>
+<p> <hi>Deux grandes miniatures assez bien exécutées ornent ce volume; l' une en grisaille représente saint Arnould
+et sainte Godeliève qu' on dit avoir été sa parente. Cette miniature se trouve avant le calendrier; l' autre se
+trouve à la page 64 et représente Conon</hi>, <hi>chambellan de Robert le Frison, rendant l' église d' Oudenbourg
+à l' évêque de Tournai Rabodo. Ce petit tableau est peint en couleurs: au milieu se trouve l' église, à droite
+Conon sous les traits et le costume de Philippe le Bon; à gauche on voit saint Arnould et l' évêque Rabodo,
+suivis d' un moine. Le peintre qui s' est plu à représenter ici Philippe le Bon n' aurait-il pas peint l' abbé Anianus
+sous le costume de Rabodo?--Deux autres miniatures moindres et figurant des sujets religieux sont
+peintes sur le feuillet.</hi> 9.</p>
+<p> <hi>Une main du</hi> XVI<hi rend="superscript">e</hi> <hi>siècle a écrit sur plusieurs des marges inférieures des vers qui ont rapport aux faits cités
+dans les feuillets où ils se trouvent. Sanderus cite quelques-uns de ces vers, ce qui nous fait présumer qu' il a
+compulsé notre chronique en même temps que celle de Cabillau, dont il rapporte plusieurs passages</hi>.</p>
+<p><note type="editorial" xml:lang="fr"> <hi>Le chroniqueur d' Oudenbourg, à l' instar de Brandon, a écrit par ordre chronologique, en faisant précéder
+chaque article de l' année à laquelle il se rapporte. Nous avons suivi cet ordre dans cette publication, tant
+pour la conformité avec l' auteur que pour la facilité de la recherche des faits. Cet ordre naturel est suivi par
+presque tous nos chroniqueurs.</hi> </note></p>
+<p> <hi>Nous avons reproduit une partie de la vie de saint Arnould qui se trouve dans les Bollandistes, T. III du
+mois d' août, et que notre chroniqueur donne avec quelqae variantes. Les hagiographes se sont servis pour la
+publication de cette Vie, d' un ms. de l' abbaye de Ter-Doest, qui a été écrit d' après la Vie de saint Arnould
+composée par l' abbé Hariulphe. Cet abbé écrivit cette Vie d' après les témoignages du moine Everolphe, qui
+avait été lié d' amitié avec saint Arnould et d' après ceux d' Adzela et d' Arnould, l' une soeur, l' autre neveu du
+saint. Cette Vie qui se trouve presqu' en entier dans Surius, au 15 août, est attribuée à tort par cet écrivain à
+Liziard, évêque de Soissons, comme le prouve Mabillon dans ses</hi> Annales ordinis S. Benedicti, <hi>disant
+que les deux premières parties de la vie de saint Arnould sont d' Hariulphe et que la troisième, qui traite des
+miracles du saint, est sortie de la plume de Liziard. Notre chronique dit clairement, à l' année 1120, que
+l' abbé Hariulphe présenta la vie de saint Arnould aux évêques assemblés en concile à Beauvais. Elle avait
+été terminée par cet abbé en 1114, dit Mabillon, et dédiée à l' archevêque de Reims Rodulphe.</hi> </p>
+<p><note type="editorial" xml:lang="fr"> <hi>La commission royale d' histoire s' étant proposé de publier Brandon dans son</hi> Corpus chronicorum Belgii, <hi>nous avons omis dans cette publication-ci tout ce que notre chronique contenait de copié de cet écrivain, et cela
+pour ne pas publier deux fois le même ouvrage.</hi> </note></p>
+<p><note type="editorial" xml:lang="fr"> <hi>Les chartes et diplômes que nous donnons à la fin de l' ouvrage ont été en partie copiés sur les chartes reproduites
+<pb ed="PL" n="1511"/>
+dans un</hi> Factum <hi>publié au XVII<hi rend="superscript">e</hi> siècle, et portant pour titre:</hi> Briefve déduction des droits de
+l' abbaye d' Oudenbourg sur l' église paroissiale dudict lieu. <hi>Auber le Mire a publié quatre autres diplômes
+dans sa</hi> Notitia ecclesiarum Belgii <hi>et dans son</hi> Corps diplomatique.</note></p>
+<p> <hi>Il est dit dans cette</hi> Briefve déduction <hi>que vers l' an 700, du temps de Childebert, roi de France, saint Ursmar,
+II<hi rend="superscript">e</hi> abbé de Lobbes et apôtre de la Flandre, prêcha l' Évangile à Oudenbourg et y bâtit deux églises, celle de Saint-Pierre
+et celle de Notre-Dame. Ces églises furent détruites par les Normands, et leurs biens et dîmes donnés
+par les papes au comte de Flandre pour défendre la côte maritime contre l' incursion des barbares. Les
+comtes cédèrent ces biens aux seigneurs d' Oudenbourg, chambellans héréditaires des comtes de Flandre.</hi> </p>
+<p> <hi>Ce récit tiré de la petite Chronique, publiée par M, le docteur Malou, n' est étayé d' aucune pièce authentique.
+Les chartes les plus anciennes qui font mention d' Oudenbourg sont celles de saint Arnould; l' une, du
+5 des nones de mars 1084, l' autre, du 8 des calendes d' août 1087. L' on sait que saint Arnould fut envoyé
+par le pape en Flandre pour arranger les différends survenus entre le comte Robert le Frison, et les gens
+d' église et autres sujets. Wautier et Conon, l' un camérier, l' autre bouteiller du comte, étaient alors seigneurs
+d' Oudenbourg, ils cédèrent les églises du lieu au saint missionnaire, qui y mit des religieux. Ces
+chartes sont donc les pièces de fondation de l' abbaye.</hi> </p>
+<p> <hi>Pour ce qui concerne la haute antiquité que quelques-uns donnent à Oudenbourg, le pour et le contre de la
+question a été soutenu par les historiens. Au dire de Gramaye des fragments de vases renfermant des
+monnaies romaines, auraient été trouvés dans des restes d' anciennes murailles qu' on a démolies à Oudenbourg,
+ce qui prouverait le séjour des Romains en ce lieu. Plusieurs cartes anciennes représentent Oudenbourg
+comme étant un</hi> castrum, <hi>et y font même passer une voie romaine. Tout ceci sert à donner à cet
+endroit une haute antiquité, et il est probable que ce que les Normands ont démoli n' était que les restes d' un
+ancien</hi> castrum, <hi>malgré ce qu' en dit Lernatius:</hi> 
+<l>Sunt qui vastata Aldburgo Nordmanna per arma</l>
+<l>Affirmant, Brugas illius e lapide</l>
+<l>Muratas contra Danos; falluntur: ad usus</l>
+<l>Tales tunc lapidum nulla habita est ratio;</l>
+<l>Oppida nam vallo precingebantur acervo,</l>
+<l>Fidaque suggesto cespite obibat humus.</l>
+        </p>
+<p> <hi>Si ce que je viens d' avancer par rapport au</hi> castrum <hi>qui s' est trouvé à Oudenbourg a quelque lueur de
+vérité, on sera moins étonné de voir les Huns s' emparer de cette forteresse au milieu du v<hi rend="superscript">e</hi> siècle, lorsque ces
+barbares se rendirent maîtres de toutes les places fortes de la Belgique.</hi> 
+<l>In campos se, Belga tuos:</l>
+<l>Et jam terrificis diffuderat Attila campis</l>
+<l>Francus Germanum primum, Belgamque secundam</l>
+<l>Sternebat.</l>
+        </p>
+<p> <hi>Le lecteur trouvera des renseignements curieux sur les ravages d' Attila en Flandre, dans la Dissertation
+qui se trouve à la suite du</hi> Chronicon Aldenburgense, <hi>publié par M. le docteur Malou, qui a été empêché par
+ses nombreuses occupatious d' éditer lui-même cette Chronique. Je me suis chargé de cette tâche et j' ai donné
+à cet ouvrage le titre de</hi> Chronicon monasterii Aldenburgensis majus, <hi>par opposition à la petite Chronique.
+Puissent mes travaux être de quelque utilité aux sciences, et mes peines seront récompensées!</hi> </p>
+</div>
+
+<div type="textpart" n="2">
+        <head>PROLOGUS.</head>
+
+<pb ed="PL" n="1511sq"/>
+<p>
+          <pb ed="PL" n="1511A"/> <emph>1</emph> Jam vetustatis horrida squalescens in umbra
+lentoque labore tediatus pigricie soporans in lectulo
+contusum calamum fere tenus annotandi scriptorii
+in archa recluseram, inque profundum demersus
+soporem victus mercidusque jacens aiebam: Quid
+demens sudore excruciaris in tanto? Quid veterum
+monumenta tam excessivo vexaris labore? Frustra
+ex antiquorum ruinis novis litterulis cupis fama
+quesita precellere cum jam sit qui te rebus mortalibus
+<pb ed="PL" n="1512A"/>
+exuens corpusculum tuum convertat in cineres.
+Talibus ergo plerisque similibus suasionibus
+desidie pressus, caput quod in cubitum surrecturus
+erexeram in pulvinar reclinavi. Et ecce velut a tergo
+repente viros duos summa reverentia dignos, aspectu
+modestos et moribus astitisse conspector. E quibus
+unus pontificalis dignitatis <emph>2</emph> infula, alterum vero
+imperialis potestatis insignivit dyadema. Quos dum
+reseratis oculis, sompnoque omnino discusso acutius
+<pb ed="PL" n="1513A"/>
+intuerer, michi primus romanorum pontifex,
+beatus Petrus apostolus, Christi vicarius, simul et
+Octavianus, primus augustus, videbantur adesse,
+qui equo increpationis rigore meam sompnolentiam
+detestantes acriori me corripuere sermone. Quid,
+inquiunt, jaces ociorum professor? Quid falsa inhercie
+suasione torperis? An oblitus es hominem
+nasci ad laborem? Cepisti Cursum temporis paucaque
+veterum monumenta revolvere quibus gentilitas
+longius a via veritatis aberrans versabatur in umbra;
+et dum jam ultimum terminum devenisses quo
+planum tibi iter patebat in lucem, stulta seductus
+opinione consistis! Anne labori tuo satis est perpauca
+jam veterum hominum facta sicut hactenus
+et sub veteris peccati caligine denigrata scriptis
+<pb ed="PL" n="1513B"/>
+commendasse et non pocius sub gracia novi testamenti,
+mundo serenato, luce radiante divina, inclita
+jam tempora Christianorum retexere quibus evangelii
+veritate vulgata, qua nova illa Jerusalem,
+sponsa Christi ecclesia, stat firmiter radicata, nostri
+cujuslibetque milicie, nostrorumque successorum
+insignia fidei lucescunt in lumine? Ut nos nomen
+Christi summi Dei testamentum nobis nostrisque posteris
+ut veris heredibus delegatum, equa lance divisum
+uni spiritualium, alteri temporalium cedente
+rerum imperio divina auctoritate sumentes universum
+hunc mundum, nova Christi sanguinis aspersione
+renovatum gubernare jubemur. Tantaque nobis
+celitus est concessa potestas ut quidquid super
+terram alligare solvereve, nostre auctoritatis statuto
+<pb ed="PL" n="1513C"/>
+decrevimus, non absolvatur neque ligetur in
+celis. Nonne tibi narratione digna videntur ad exemplar
+virtutis carpendum romanorum pontificum, sacrosancte
+pastorum ecclesie statutorum, decretorum
+synodaliumque consiliorum sancita moderamina,
+quibus fides defenditur, heresis confunditur, <emph>3</emph> 
+ et fidelium undique mentes felici gubernatione
+reguntur. Et cum tocius impletur cure pastoralis
+officium, pastores cum grege, summi regis in aula
+pariter letentur in evum. Nonne et paulominus illustrium
+imperatorum romanorum atque grecorum,
+regum Francorum, Anglorum et aliorum nobilium,
+seu equa laude relatu digna censentur gestamina,
+juste sanctiones, leges, juraque plebiscita, quibuscum
+servatur concordia, transgressorum frenatus
+<pb ed="PL" n="1513D"/>
+discordia et dum equalitatis libra ponderante cuilibet
+tribuatur quod suum est totamque debiti civilis
+regiminis policia disponatur, principe cum populis
+feliciter eterna jucundantur in patria? Nunquid et
+gloriosa martirum certamina, sanctorum patrum
+virtutum exempla et virginalis castitatis continentie,
+<pb ed="PL" n="1514A"/>
+quibus hii omnes hac in peregrinatione mortali
+Deo et non viciis militasse noscuntur ceca putes
+oblivione calcare? Absit plane sed potius totis viribus
+cogites extollenda ut dum conaris in ipsis divinam
+ampliare gratiam, Deum ipsum tibi ampliatorem
+gratie munificum esse cognosces et ipsis
+quorum felicia facta retexes supplicibus, ut intercessoribus
+in extreme discussionis audiencia apud
+judicem pociaris. Et si omnino apud mortales mercedis
+perdatur imago, apud Deum sanctosque suos
+immortales ob ejus gratiam mortalibus laborasti
+perdi non potest. Qui quod optabilius est labori laboranti
+periturum munus impendit. Adde etiam et
+si a nullo mercedis retributio speraretur, velis tamen
+pocius vigilasse vacuus quam satur ocio torpuisse.
+<pb ed="PL" n="1514B"/>
+Has ergo tenebras pelle, ignaviam contere,
+fervensque consurge, et usque in finem temporum
+cursum hactenus ceptum perage, preterque lapsi
+temporis viros gloriosos, decoros, splendidos posteritati
+demonstra, ut eorum famam variis viis
+virtutum quesitum velud recentem revolventes defunctorum
+meritos testentur honores. Adde quod et
+legentibus aliud procures utilitatis antidotum cum
+pro horum que tue compilacionis <emph>4</emph> stilus exaggerat
+evidenti noticia plurium auctorum et hystoricorum
+necesse haberent laboriose perscrutari volumina.
+Et que sparsim vagando variis in codicibus
+perquirerent, seriatim in tuo valeant invenire compendio.</p>
+<p>Hiis autem ego verissimis redargutionibus verborumque
+<pb ed="PL" n="1514C"/>
+lepiditate linitus, a letifera mole corporis
+excitus, mee stoliditatis <choice><sic>oppinione</sic><corr>opinione</corr></choice> dampnata,
+tante reverentie virorum precepta, animo gratanti
+amplectens, ipsorum eam deprecaturus clemenciam,
+quatenus merite indignacionis nube dejecta
+purgate ignavie veniam concedentes, dispersos in
+haustum pectus spiritus revocarent. Sed ecce non
+aliter quam ex proviso nescio quibus ab horis advenerant
+tanquam officio functis celitus ut rebar
+abiere. Quamobrem in memetipso collectis paululum
+viribus, senciensque quibus modis excitet Deus insipidos,
+in vetus officium calamum novitatis assumpsi,
+singulisque regnorum titulis, annorum quoque
+numeris, veludi hucusque in sue dispositionis
+ordine, operis ut forma requirit, asscriptis, ab anno
+<pb ed="PL" n="1514D"/>
+dominice incarnationis primo hanc partem Cronodromonis
+iniciare temptans, varios rerum eventus,
+singulis distinguendo sub annis, usque divisionem
+dominice scilicet incarnationis annum millesimum
+quadringentesimum inclusive, divine gracie suffultus
+auxilio, percursurus.</p>
+<p>
+          <emph>EXPLICIT PROLOGUS.</emph>
+</p>
+</div>
+
+<div type="textpart" n="3">
+        <head>TABULA ISTIUS LIBRI SCRIPTI ANNO DOMINI MILLESIMO QUADRINGENTESIMO QUINQUAGESIMO VIIIº.</head>
+
+<pb ed="PL" n="1515"/>
+<list>
+<item>
+<pb ed="PL" n="1515sq"/>
+<div3>
+              <head>I. </head>
+ <emph>5</emph> <hi>Kalend: in quo reperiuntur anni.</hi> </div3>
+          </item>
+<item> II. <hi>Incarnationis domini nostri Jhesu Christi.</hi> </item>
+<item> III. <hi>Indictiones, epacte concurrentes.</hi> </item>
+<item> IV. <hi>Cyclus lunaris.</hi> </item>
+<item> V. <hi>Quarta decima luna. Littera dominicalis.</hi> </item>
+<item> VI. <hi>Dies dominicus;</hi> </item>
+<item> VII. <hi>Nec non luna ipsius diei:</hi> </item>
+<item> VIII. </item>
+<item> IX. <hi>De conceptione et incarnacione domini nostri Jhesu Xpristi.</hi> </item>
+<item> X. <hi>De passione domini nostri Jhesu Xpristi atque duodecim apostolorum.</hi> </item>
+<item> XI. </item>
+<item> XII. <hi>De ferocitate Herodis et Neronis.</hi> </item>
+<item> XIII. </item>
+<item> XIV. <emph>6</emph> <hi>De Alexandro et Syxto qui multa utilia ordinaverunt in sacrificio misse.</hi> </item>
+<item> XV. </item>
+<item> XVI. </item>
+<item> XVII. <hi>De sancto Leonide Martyre et Drogone filio suo.</hi> </item>
+<item> XVIII. <hi>De interfectione Galli et Volusiani.</hi> </item>
+<item> XIX. <hi>De sancto Sylvestro papa.</hi> </item>
+<item> XX. <hi>De Constantino imperatore et Helena matre sua.</hi> </item>
+<item> XXI. <hi>De synodo celebrato in Nicena civitate.</hi> </item>
+<item> XXII. <hi>De Juliano imperatore.</hi> </item>
+<item> XXIII. <hi>De Corporibus Abacuc et Michee prophetarum et de sancto Martino Turonorum episcopo.</hi> </item>
+<item> XXIV. <hi>De sancto Joanne Crisostomo et beato Jeronimo presbytero.</hi> </item>
+<item> XXV. <hi>De sanctis Augustino et Nichasio. Item de obitu Faramundi, primi regis Francorum et de Attila rege
+Hunorum.</hi> </item>
+<item> XXVI. <hi>De sancto Mamerto Viennensium episcopo.</hi> </item>
+<item> XXVII. <hi>De Clodoveo baptisato et sancto Remigio.</hi> </item>
+<item> XXVIII. <hi>De sanctis Benedicto et Mauro.</hi> </item>
+<item> XXIX. </item>
+<item> XXX. <hi>De visione Guntrani regis et de salvatione viri infidelis per mulierem fidelem et de tunica domini nostri
+Jhesu Xpristi.</hi> </item>
+<item> XXXI. <hi>De Brunechilda regina</hi> </item>
+<item> XXXII. <hi>De Bonifacio papa qui impetravit a Foca Cesare pantheon.</hi> </item>
+<item> XXXIII. <hi>De sancto Columbano et aliis sanctis.</hi> </item>
+<item> XXXIV. <hi>De sancto Amando et beata Rictrude et de edificatione monasterii sancti Bertini.</hi> </item>
+<item> XXXV. <hi>De prima consecratione templi sancti Petri atque beatae Marie Oudenburgensis a sancto Ursmaro
+episcopo.</hi> </item>
+<item> XXXVI. <hi>De destructione ville Oudenburgensis ab Atthila rege et quomodo comes Flandriae Brugensibus tribuit
+lapides murorum destructorum.</hi> </item>
+<item> XXXVII. <hi>De sancto Vinnoco filio regis Britanniae qui in Sithiu monasterio monachus efficitur.</hi> </item>
+<item> XXXVIII. <hi>De sanctis Eugenio, Wandregisilo, Leodegario, Amato et Philiberto abbate.</hi> </item>
+<item> XXXIX. <hi>Qualiter Heremarus dedit sancto Vinnoco Woormhout. Item de Beda presbytero.</hi> </item>
+<item>XL. <emph>7</emph> <hi>De obitu sanctorum Bertini, Ursmari et Vinnoci.</hi> </item>
+<item>XLI.</item>
+<item>XLII. <hi>De Beata Maria Magdalena et de genealogia Puppini, regis Francorum.</hi> </item>
+<item>XLIII. <hi>De Karlomanno qui nitebatur tollere ossa sancti Benedicti ab ecclesia Floriacensi.</hi> </item>
+<item>XLIV. <hi>Quomodo Karolus rex studium quod erat Rome transtulit Parisiis.</hi> </item>
+<item>XLV. <hi>De Lidrico primo florestario Flandriae.</hi> </item>
+<item>XLVI.</item>
+<item>XLVII. <hi>De bello quod gestum est in Ronciavalle.</hi> </item>
+<item>XLVIII.</item>
+<item>XLIX. <hi>De obitu Karoli magni, imperatoris Romanorum.</hi> </item>
+<item> L. </item>
+<item>LI. <hi>Qualiter corpus sancti Vinnoci de Woormhout ad Sithiu transfertur propter metum Danorum.</hi> </item>
+<item>LII. <hi>Qualiter Balduinus Calvus construxit Bruggiam de lapidibus ville Oudenburgensis.</hi> </item>
+<item>LIII. <hi>De constructione ordinis Cluniacensis et de gloriosa relacione corporis sancti Winnoci de Sithiu ad
+Bergas.</hi> </item>
+<item>LIV. <hi>De Otthone imperatore.</hi> </item>
+<item>LV.</item>
+<item>LVI. <hi>Quomodo corpora sanctorum Richarii et Walerici reducta sunt in monasteria sua.</hi> </item>
+<item>LVII. <hi>Quomodo Balduinus, comes Flandrie, invasit castrum quod vocatur Valenchianas, et de obitu Hagonis,
+regis francorum.</hi> </item>
+<item>LVIII. <hi>Quomodo Dani invasi sunt Angliam et de obitu Otthonis, ducis Brabancie.</hi> </item>
+        </list>
+
+<pb ed="PL" n="1517"/>
+<list>
+<item>LIX. <hi>De Balduino cognomento pulcra barba.</hi> </item>
+<item>LX. <hi>Qualiter Dani obsederunt Cantuariam in Anglia.</hi> </item>
+<item>LXI. <hi>De inaudito miraculo quod contigit in Saxonia.</hi> </item>
+<item>LXII. <hi>Quomodo basilica quodam ligno condita corruit ac postea Oudenburgenses novam ceperunt edificare in
+honore sancti Petri, principis apostolorum.</hi> </item>
+<item>LXIII. <hi>De obitu Leonis pape et de consecratione nove ecclesie sancti Petri in Oudenburch, nec non de constructione
+ecclesie Watinensis.</hi> </item>
+<item>LXIV. <hi>Quomodo Conon, camerarius Flandrie et Hasecca, ejus uxor, contulerunt sancto Arnulpho ecclesiam
+sancti Petri in Oudenburch quam tenebant in feudum,</hi> etc.</item>
+<item>LXV. <emph>8</emph> <hi>De obitu sancti Arnulphi et quomodo monachi sancti Medardi nitebantur clam aperire tumulum et
+furari corpus.</hi> </item>
+<item>LXVI. <hi>De consilio celebrato per Urbanum papam apud Claremontem et quomodo Affligemienses ingressi sunt
+monasterium sancti Andree juxta Brugis.</hi> </item>
+<item>LXVII. <hi>De constructione domus Cisterciensis.</hi> </item>
+<item>LXVIII. <hi>De translatione corporis sancti Nicholay et quomodo Robertus, comes Flandrie finivit vitam suam
+super pontem Meldensem equitando.</hi> </item>
+<item>LXIX. <hi>De fondatione monasteriorum Clarevallis, Pontiniaci atque Morimundi, ordinis cistercienses et de
+Balduino comite Flandrie cognomento Hapkin.</hi> </item>
+<item>LXX. <hi>De gloriosa elevacione corporis sancti Arnulphi, episcopi Suessionensis.</hi> </item>
+<item>LXXI.</item>
+<item>LXXII. <hi>Ordo templariorum incepit et ecclesia sancti Winnoci constructa est.</hi> </item>
+<item>LXXIII. <hi>De Karolo comite Flandrie Brugis occiso.</hi> </item>
+<item>LXXIV. <hi>De pietate Theobaldi, comitis Campanie et Blesensis.</hi> </item>
+<item>LXXV. <hi>Gesta Hariulphi abbatis monasterii sancti Petri Oudenburgensis contra abbatem et conventum monasterii
+sancti Medardi Seussionensis Rome in presentia Innocentii pape.</hi> </item>
+<item>LXXVI.</item>
+<item>LXXVII.</item>
+<item>LXXVIII</item>
+<item>LXXIX. <hi>De consilio generali Remis celebrato tempore Eugenii pape.</hi> </item>
+<item>LXXX. <hi>De obitu diversorum episcoporum et abbatum in Francia. Item epistola Adriani pape ad Fredericum
+imperatorem atque rescriptio Frederici ad Adrianum papam.</hi> </item>
+<item>LXXXI.</item>
+<item>LXXXII. <hi>De Frederico imperatore et Theodorico comite Flandrie.</hi> </item>
+<item>LXXXIII. <hi>De fundacione monasterii de Thosan et de translatione sancti Folquini.</hi> </item>
+<item>LXXXIV. <hi>De Philippo rege Francorum et Philippo comite Flandrie transcendentibus ad terram sanctam.</hi> </item>
+<item>LXXXV.</item>
+<item>LXXXVI.</item>
+<item>LXXXVII. <hi>De Henrico imperatore et obitu Celestini pape.</hi> </item>
+<item>LXXVIII. <hi>De bellis intestinis in Westflandria et quo anno ordo fratrum predicatorum incepit</hi> </item>
+<item>LXXXIX. <hi>De consilio generali Lateranensi celebrato tempore Innocentii pape.</hi> </item>
+<item> XC. <emph>9</emph> <hi>De elevatione preciosi corporis sancti Thome Cantuariensis et de confirmatione ordinis fratrum Vallis
+scolarium.</hi> </item>
+<item> XCI. <hi>De gloriosa translatione sancti Oswaldi regis, Idaberghe virginis et sancte Lewinne virginis et martiris,
+item de adventu romani cardinalis in Gallia.</hi> </item>
+<item> XCII. <hi>Quomodo Ludovicus, rex Francie, acquisivit spineam coronam Domini et de dispersione scolarium
+Parisiis.</hi> </item>
+<item> XCIII. <hi>De cruce signatis contra incolas hereticos de Breem et de gloriosa translatione beati Bertini abbatis.
+Item epistola imperatoris Frederici ad cardinalem.</hi> </item>
+<item> XCIV. <hi>Qualiter Petrus de Brena, templarius eximius, in partibus ultramarinis scripsit Henrico, archiepiscopo
+Remensi.</hi> </item>
+<item> XCV. <hi>De obitu Johanne comitisse Flandrie et de Margareta ejus sorore.</hi> </item>
+<item> XCVI. <hi>Quomodo Innocentius papa, celebrato consilio apud Lugdunum Gallie, excommunicavit et anathematisavit
+imperatorem Fredericum.</hi> </item>
+<item> XCVII. <hi>De confirmatione ordinis fratrum penitentie qui vulgariter fratres ae sacco nominantur.</hi> </item>
+<item> XCVIII. <hi>De pace facta Parisiis inter regem Francie et Anglie et de consecratione ecclesie de Dunis.</hi> </item>
+<item> XCIX. <hi>Epistola Petri regis Arragonensis ad dominum Karolum regem Sycilie et rescriptio ipsius domini Karoli
+predicto Petro regi. Item epistola domini Martini pape ad dominum Karolum, regem Sycilie.</hi> </item>
+<item> C. <hi>De obitu Martini pape.</hi> </item>
+<item> CI. <hi>Quomodo Soldanus Babilonie cepit civitatem Accharon.</hi> </item>
+<item> CII. <hi>Quomodo Guido, comes Flandrie, desponsavit filiam suam Philippam filio regis Anglie, ex qua re multe
+guerre processerunt.</hi> </item>
+<item> CIII. </item>
+<item> CIV. <hi>Bellum Curtracense.</hi> </item>
+<item> CV. </item>
+<item> CVI. <hi>Quomodo Johannes, dux Brabancie, venit ad exercitum Flamingorum, suadens eis pacem expetere a
+rege Francie.</hi> </item>
+<item> CVII. <hi>Quomodo templarii per totum regnum Francie capiuntur, puniuntur et comburuntur.</hi> </item>
+<item> CVIII. <hi>Quomodo Philippus, rex Francorum, indignatus est eo quod comes Flandrie distulerat sibi facere
+homagium per octo annos.</hi> </item>
+<item> CIX. <emph>10</emph> <hi>De inundatione aquarum in augusto; unde secuta est maxima caristia omnium rerum.</hi> </item>
+<item> CX. </item>
+<item> CXI. <hi>De maxima persecutione leprosorum per totum regnum Francie, et de obitu Roberti, comitis Flandrie,
+Ipris tumulato.</hi> </item>
+<item> CXII. <hi>Quomodo Ludovicus, comes Flandrie, dedit avunculo suo dominium aquae in Slusa, unde magna dissensio
+orta est.</hi> </item>
+<item> CXIII. <hi>Quomodo populares Flandrie insurgunt adversus magnates scabinos et curatores castellaniarum.</hi> </item>
+<item> CXIV. </item>
+        </list>
+
+<pb ed="PL" n="1519"/>
+<list>
+<item> CXV. <hi>Quomodo rex Francie Philippus venit in auxilium comitis Flandrie Ludovici et factum est bellum apud
+Casletum in vigilia beati Bartholomei apostoli.</hi> </item>
+<item> CXVI. <hi>De Ludovico de Bavaria imperatore.</hi> </item>
+<item> CXVII. <hi>De variis processionibus contra antipapam et Ludovicum de Bavaria.</hi> </item>
+<item> CXVIII. <hi>Qualiter Alphonsius, rex Hyspanie, sive Castelle, magnam guerram et diutinam contra Sarracenos
+tenuit.</hi> </item>
+<item> CXIX. <hi>Epistola quam Caliphes de Baldac misit Garbo regi ut destrueret totam terram Christianorum.</hi> </item>
+<item> CXX. <hi>De controversia inter Yprenses et Poperingenses. Item de confederatione Flamingorum cum rege Anglie
+ex quo processit bellum de Cressy.</hi> </item>
+<item> CXXI. <hi>Quomodo Ludovicus comes, filius Ludovici Nivernensis, venit in Flandriam, tractatumque de matrimonio
+ineundo cum filia regis Anglie, quod renuit; sed accepit sibi in uxorem filiam ducis Brabancie.</hi> </item>
+<item> CXXII. <hi>De pace et concordia inter Ludovicum, comitem Flandrie, et regem Anglie facta apud Dunkerke.</hi> </item>
+<item> CXXIII. <hi>Quomodo tres status obtulerunt Johanni, regi Francie</hi> XXX<hi rend="superscript">t</hi>ª <hi>millia armatorum ad sustinendam
+guerram suam in Normania et quomodo rex intravit secrete castrum Rothomagense, unde oritur bellum,
+ubi Johannes rex captus est cum multis nobilibus.</hi> </item>
+<item> CXXIV. </item>
+<item> CXXV. <hi>De discordia inter Ludovicum, comitem Flandrie et Wenceslaum, ducem Brabancie, pro villa Mechlinie
+et de treugis inter reges per totam Franciam.</hi> </item>
+<item> CXXVI. <hi>De confirmatione pacis inter reges.</hi> </item>
+<item> CXXVII. </item>
+<item> CXXVIII. <emph>11</emph> <hi>Quomodo Bertrandus Claykin duxit exercitum in Hyspaniam et ibidem captus est cum aliis
+multis.</hi> </item>
+<item> CXXIX. <hi>De matrimonio contracto inter Philippum, ducem Burgundie et Margaretam, comitissam Flandrie.</hi> </item>
+<item> CXXX. <hi>Quomodo Bertrandus Claykin cepit plures villas et oppida in Pictavia.</hi> </item>
+<item> CXXXI. <hi>De obitu Eduardi, regis Anglie et de adventu Karoli, regis Bohemie, imperatoris, ad regem Francie,
+qui eum ultra modum honorifice suscepit.</hi> </item>
+<item> CXXXII. </item>
+<item> CXXXIII. <hi>De obitu Gregorii pape et de discrepatione electionis. Item de comotione Gandensium contra Ludovicum,
+comitem Flandrie.</hi> </item>
+<item> CXXXIV. </item>
+<item> CXXXV. <hi>Quomodo pax facta inter comitem Flandrie Gandenses iterum turbare incepit.</hi> </item>
+<item> CXXXVI. <hi>Qualiter comes Flandrie abiit in Franciam deprecando regi Karolo auxilium.</hi> </item>
+<item> CXXXVII. </item>
+<item> CXXXVIII. <hi>De litteris missis a rege Anglie quod breviter succurreret Gandensibus. Item de obitu comitis Ludovici
+et de successione ducis Burgundie Philippi.</hi> </item>
+<item> CXXXIX. <hi>De pace tractanda inter Philippum, ducem Burgundie, comitemque Flandrie et Gandenses.</hi> </item>
+<item>CXL. <hi>Quomodo Philippus, dux Burgundie, flamingos suos subditos ad obedientiam pape Clementis variis
+viis inclinare nitebatur.</hi> </item>
+<item>CXLI. <hi>De profectione Johannis Nivernensis versus Hungarium ubi captus fuit.</hi> </item>
+<item>CXLII. <hi>Quomodo Ricardus, rex Anglie, paravit expeditionem ad Ibernienses.</hi> </item>
+<item>CXLIII. <hi>Quomodo Henricus de Lancaistre, veniens ex Normannia, intravit Angliam, capiendo plures villas,
+spoliandoque Ricardum a suo regno.</hi> </item>
+<item>CXLIV. CXLV. CXLVI. CXLVII.</item>
+<item>CXLVIII. <hi>De morte Ricardi, regis Anglie.</hi> </item>
+<item>CXLIX.</item>
+<item>CL. <hi>De gestis Francorum Jherusalem expugnantium.</hi> </item>
+<item>CLI. <hi>De conjurata pace Francorum apud Claremontem. Item de primo profectu christianorum. Item profectio
+comitum; id est Roberti Normannie, Roberti Flandrie et Stephani Blesensis. Item de adventu Francorum
+Constantinopolim.</hi> </item>
+<item>CLII. <hi>Quomodo Franci Nicenam civitatem obsederunt. Item de divisione christianorum</hi> <emph>12</emph> <hi>et de traditione
+Nicene civitatis. Item qualiter Turchi christianos infestant. Item de victoria christianorum et de miseria
+Turchorum.</hi> </item>
+<item>CLIII. <hi>Quomodo christiani Antiochiam obsiderunt; item de Francorum incommodo apud Antiochiam. Item
+de fame et inopia christianorum.</hi> </item>
+<item>CLIV. <hi>De angelica admonitione et de traditione Antiochie. Item de adventu regum paganorum apud Antiochiam.</hi> </item>
+<item>CLV. <hi>De sermone Podiensis episcopi et fuga Blesensis comitis. Item de visione angelica.</hi> </item>
+<item>CLVI. <hi>Nomina francorum principum. Item nomina Persarum. Item numerus Persarum exercitus. Item de
+fuga Turchorum et victoria gloriosaque ditacione christianorum. Secundum bellum Antiochie.</hi> </item>
+<item>CLVII. <hi>De obitu Podiensis episcopi. Item de contencione lancee invente in Antiochia.</hi> </item>
+<item>CLVIII. <hi>De obsidione Jherusalem. Item quibus virtutibus urbs sancta sit ornata.</hi> </item>
+<item>CLIX. <hi>Quomodo muros civitatis Jherusalem christiani ascenderunt.</hi> </item>
+<item>CLX. <hi>Qualiter comes Normanie destruxit muros civitatis una cum suis.</hi> </item>
+<item>CLXI. <hi>Quomodo christiani intraverunt civitatem Jherusalem euntes ad sepulcrum Domini. Item quomodo christiani
+obviam ad prelium proficiscuntur regi Babilonie cum exercitu.</hi> </item>
+<item>CLXII. <hi>Quomodo christiani interfecerunt hereticos. Item qualiter Dambertum in patriarcham elegerunt. Item
+qualiter Boamundus captus fuit.</hi> </item>
+<item>CLXIII. <hi>De obitu Godefridi, regis Jherusalem et de successione Balduini, fratris ejus. Item qualiter Balduinus
+ordinavit bellum contra Turchos. Item quomodo Balduinus comes fuit receptus in Jherusalem.</hi> </item>
+<item>CLXIV. <hi>Quomodo amisso lumine timor et tremor invaserunt christianos.</hi> </item>
+<item>CLXV. <hi>Quomodo patriarcha fecit sermonem populo Dei. Item quomodo luctus christianorum vertitur in gaudium.</hi> </item>
+<item>CLXVI. <hi>Quomodo rex Balduinus obsedit Assur. Item qualiter rex Babilonie proposuit extirpare Francos.</hi> </item>
+<item>CLXVII. <hi>Qualiter rex Balduinus obtinuit victoriam. Item quomodo rex Balduinus persolvit vota in Jherusalem.</hi> </item>
+<item>CLXVIII. <hi>Qualiter rex Babilonis obsedit civitatem Ramulam. Item septimum bellum Romanie.</hi> </item>
+<item>CLXIX.</item>
+<item>CLXX. <emph>13</emph> <hi>Qualiter rex Balduinus receptus est Joppe. Item de obsidione apud Tholomaidam.</hi> </item>
+        </list>
+
+<pb ed="PL" n="1521"/>
+<list>
+<item>CLXXI. <hi>Qualiter urbs Jherusalem commissa fuit christianis. Item de obitu Raymundi comitis. Item de exercitu
+babilonico.</hi> </item>
+<item>CLXXII <hi>Qualiter patriarcha ad bellum bajulavit crucem dominicam. Item de terre motu qui contigit in illis
+diebus.</hi> </item>
+<item>CLXXIII. <hi>Genealogia francorum regum, qui orti sunt de stirpe Paridis, videlicet Priami et Antenoris</hi> 
+CLXXIV, CLXXV, CLXXVI, CLXXVII.</item>
+<item>CLXXVIII. <hi>Genealogia comitum Flandrensium et seq.</hi> </item>
+<item>CLXXIX.</item>
+<item>CLXXXVI. <hi>De episcopis sub romano pontifice, qui non sunt in alicujus provincia constituti et seq.</hi> </item>
+<item>CLXXXVII.</item>
+<item> CXCI. <hi>Numerus et nomina summorum pontificum.</hi> </item>
+<item> CXCII. </item>
+<item> CXCIII. <hi>Nomina et numerus episcoporum Tornacensium.</hi> </item>
+<item> CXCIV. <hi>Nomina et numerus comitum Flandrensium.</hi> </item>
+<item> CXCV. <hi>Numerus et nomina Romanorum imperatorum.</hi> </item>
+<item> CXCVI. <hi>Numerus et nomina regum Francorum.</hi> </item>
+<item> CXCVII. </item>
+<item> CXCVIII. <hi>Genealogia sancti Arnulphi episcopi et confessoris et genealogia beati Winnoci, abbatis.</hi> </item>
+<item> CXCIX. <hi>Numerus et nomina abbatum istius monasterii et de eorum regimine.</hi> </item>
+        </list>
+
+</div>
+
+<div type="textpart" n="4">
+        <head>INCIPIT PROLOGUS TERCII LIBRI CHRONODROMONIS, ID EST CURSUS TEMPORUM SUPRA QUARTAM PARTEM.</head>
+
+<pb ed="PL" n="1521sq"/>
+<p>
+          <pb ed="PL" n="1521A"/> <emph>14-15</emph> Moris est imbecillium, minima quavis ex
+sarcina premi, eoque facilius ferre, quo propius terminus,
+finisque laboris arridet. Solentque longum ac
+laboriosum iter agentes, non solum aliquando subsistere
+cum plus quam medium peregerint, sudores detergere,
+corpus leviare, auram captare levem et sitim
+poculis sedare, verum etiam in terga retrorsum, facie
+versa, jam acta metiri spacia, et totum quod residuum
+est itineris, modici laboris pro termini gaudio
+reputantes, indefesse peragere. Quod cum paululum
+mecum ipse revolverem, trium jam partium
+insufficientis et ut timeo minus utilis, compilationis
+labore peracto, qua Cursus temporum, rerumque
+gestarum in ipsis ordinem <emph>16</emph> et hominum actus
+illustrium, doctorumve, singulis suis quibus evenerunt
+<pb ed="PL" n="1521B"/>
+annis, a mundi exordio, per quatuor scilicet
+millium annorum septingentorum sexaginta trium,
+usque Verbi humanati octingentesimum primum distinguens
+concluserim, quarte profecto sed ultime
+prohemialis disposicionis ordini tento continuationis
+stilum infixurus consederam: Et ecce pregustati
+tediosa laboris nimietas, virium mearum defectuosa
+debilitas et frequentium impedimentorum ex temporis
+qualitate me distrahentium impetuosa varietas,
+nec non exemplarium ex quibus precipue materia
+compilandorum emergeret excerpenda discors
+et penuriosa paucitas, vix stilum ab ulteriori progressu
+inchoati operis atque labore mentem servassent
+inertem, nisi confestim animadverterem quietem
+corporis inimicam, torporis matrem et ingenii
+<pb ed="PL" n="1521C"/>
+hostem fore, meque profecto operis propositi metam,
+finemque (si gracia detur Pneumatis almi) e vicino
+posse pertingere, dum laboris tedium diligencia pellat,
+<pb ed="PL" n="1522A"/>
+virium inopiam gracia relevet, variam temporis
+molestiam, mentis stabilitas regulet et precipue operis
+intenti completio et eorum que in ipso continentur
+utilitas legentibus, audientibusque proficiat;
+riparumque et fere nichil fecisse viderer, meritoque
+dendus, si veterum huc usque molimina, actus atque
+gestamina et ea que horum temporibus acciderint
+annali supputacione distincta recuderim et medio
+fere gradum figens in studio, uti laboris apostata,
+inclyta regum Francorum, Anglorum, Jherosolymorum
+et precipue Romanorum imperatorum,
+eorum videlicet qui nobili Francorum (magno authore
+Carolo) pullularunt ex sanguine ducum, comitum,
+ceterorumque virorum illustrium tempora posttergans
+et actus et presertim ea que presentibus
+<pb ed="PL" n="1522B"/>
+vicina temporibus evenerunt in Anglia, Francia et potissime
+Flandria, cujus incola censeor, quorum perplurium
+scribendi gracia stilum assumseram, ceca
+putarem oblivione <emph>17</emph> calcare et non pocius continuato
+compilacionis officio, usque presens in evum
+scripto tenus exarare. Et si non omnium, saltem
+horum, quorum exemplaria viderim, e quibus satis
+amplam rerum gestarum, si velim, possem enucleare
+materiam: ut sunt egregiorum virorum opuscula,
+videlicet: Sigeberti Gemblacensis, Pauli Constantinopolitani,
+Vincentii, Martini, Willelmi Malesberiensis,
+Johannis Bocatii et ejus qui novellam quamdam
+compilacionem edidit, que Imago speculi vocatur
+et si que plura. His ergo meam consolatus
+amentiam, quarte parti et ultime copulande calamum
+<pb ed="PL" n="1522C"/>
+libens infixi, hanc usque presens in evum (juvante
+gracia divina) per annos sexcentos et amplius
+complendo ducturus.</p>
+<p>
+          <emph>Explicit Prologus.</emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="5">
+        <head>CHRONICON.</head>
+
+<pb ed="PL" n="1523"/>
+<p>
+          <pb ed="PL" n="1523A"/> <emph>18-19</emph> Anno Domini DCCC, anno vero Karoli,
+regis Francorum, XXXº tercio Romani, qui ab imperatore
+Constantinopolitano jam diu animo desciverant,
+nunc accepta occasionis oportunitate quam
+mulier excecato imperatore Constantino filio suo eis
+imperabat, uno omnium consensu, Karolo regi imperatorias
+laudes acclamant, eumque per manus Leonis
+pape coronatus, Cesarem et Augustum appellant.
+Puppinum vero filium ejus regem Italie ordinatum
+collaudant. Amymurlin, rex Persarum, Karolo
+imperatori elephantem et multa munera mittit.
+Barchinona capitur. In Italia quoque Theate civitas
+capitur a Francis. Sanctus Salvius, archiepiscopus,
+veniens ab Aquitania ad fiscum Valentianas, a Vuinigardo,
+filio Gerardi, procuratoris ipsius fisci martirisatur
+<pb ed="PL" n="1523B"/>
+et super corpore ejus requirendo Karolus
+magnus imperator tertio divinitus <emph>20</emph> admonitus,
+corpus quidem inventum honorifice sepelivit. Interfectores
+autem ejus gravi pena multavit, nec tamen
+pro hoc in eos ultio Dei cessavit.</p>
+<p>Karolus imperator et rex Francorum per omne
+imperium suum legatos ad faciendum judicium et
+justitiam comitis dirigit et legis capitula viginti tria
+instituit. Moguntie pons quingentorum passuum longitudinis
+trans Rhenum quem Karolus imperator per
+decem annos ingenti labore de ligno construxerat,
+ita ut perpetuo durare posse videretur, ita in tribus
+horis conflagravit ut ne una quidem hastula super
+aquam remaneret. Karolus imperator filio suo Ludovico
+coronam imperialem imponit. Karolus imperator
+<pb ed="PL" n="1523C"/>
+per totas Galias consilio super statu ecclesiarum
+ab episcopis celebrari edicet. Unum fuit Moguncie,
+alterum Remis, tercium Turonis, quartum
+Cabilonis et quintum Arelati.</p>
+<p>
+          <emph> <hi>De obitu Karoli, anno xlvj.</hi> </emph>
+        </p>
+<p>Karolus imperator gloriosus, regno et imperio
+suo ampliato et pacato, statu quoque ecclesie sancte
+et religiose ordinato, anno regni sui xlvj<hi rend="superscript">t</hi>º, porro
+imperii sui xiijº, moritur et sepelitur Aquis, anno
+etatis sue lxxijº. Qui pro magnitudine operum agnominatus
+est magnus. Post quem Ludovicus, filius
+ejus, imperat annis xxvj. In archivis beati Medardi
+Suessionis de sepultura ejus, cum essem juvenis,
+quedam legi, sed sensum non latinitatem retinui.
+Ibi interfuit Leo papa cum proceribus romanis, multi
+<pb ed="PL" n="1523D"/>
+etiam episcopi et archiepiscopi, duces et comites,
+abbates etiam et alii innumeri. Corpus imperatoris
+defuncti vestibus imperialibus et festivis induentes,
+auream coronam capiti imposuerunt. Deinde super
+cathedram quasi vivum et judicem sedere fecerunt et
+super genua ejus textum quatuor evangelistarum,
+aureis litteris scriptum, collacaverunt, quem dextera
+manu, sinistra vero sceptrum tenebat. Catenulam
+<pb ed="PL" n="1524A"/>
+etiam auream diademati convingentes cathedre auree
+super quam sedebat, ne caput defuncti decideret
+affigentes, sentem quoque aureum quod <emph>21</emph> Romani
+ei fecerant, ante faciem ejus statuentes, arcum
+lapideum, in quo sepultus erat, aromatibus preciosis
+replentes, monumentum strenue sigillantes
+clauserunt. Obiit autem anno Domini dccc<hi rend="superscript">m</hi>º xiijº,
+xiiij kl<hi rend="superscript">s</hi> Februarii.
+</p>
+      </div>
+
+<div type="textpart" n="6">
+        <head>807.</head>
+<p>Karolus imperator Aquisgrani balnea aqua calida
+et frigida temperata sedule prenavit et ecclesiam
+beate Marie rotundam quam ibi edificaverat auro et
+argento, cunctisque ornatibus ecclesiasticis decenter
+ornavit, veterisque et novi testamenti historiam
+in ea depingi fecit et palatium similiter, quod ibi
+<pb ed="PL" n="1524B"/>
+edificaverat, ornavit, omnia bella que in Hyspania
+gesserat et etiam VII artes liberales miro modo ibi
+fecit depingi.</p>
+</div>
+
+<div type="textpart" n="7">
+        <head>809.</head>
+<p>Puppinus, filius Karoli magni, rex Italie, Veneciam
+bello subigit et non multo postea Mediolani
+obiit et Karolus imperator Veneciam Nichephoro
+Constantinopolitanorum imperatori reddidit.</p>
+</div>
+
+<div type="textpart" n="8">
+        <head>817.</head>
+<p>Turpinus archiepiscopus Remensis obiit. Sanctus
+Folquinus Tornacensis fit episcopus.</p>
+</div>
+
+<div type="textpart" n="9">
+        <head>819.</head>
+<p>Ludovicus imperator Brittones sibi subigit.</p>
+</div>
+
+<div type="textpart" n="10">
+        <head>823.</head>
+<p>Elevatio Sancti Ursmari confessoris celebratur.</p>
+</div>
+
+<div type="textpart" n="11">
+        <head>825.</head>
+<p>
+          <pb ed="PL" n="1524C"/>Flandrie comite Ingelramno mortuo ac apud Harlebeck
+sepulto, succedit ei Audacer, filius ejus, gubernavit
+annis xiij.</p>
+</div>
+
+<div type="textpart" n="12">
+        <head>827.</head>
+<p>Balduinus, abbas sancti Dyonisii sacrique palatii
+archicapellanus, Romam mittens, a papa Eugenio
+sancti Sebastiani martyris corpus accepit et Suessionis
+in basilica sancti Medardi collocavit.</p>
+</div>
+
+<div type="textpart" n="13">
+        <head>828.</head>
+<p> <emph>22</emph> Corpora Marcellini et Petri matyrum de Roma
+sublata et in Franciam translata, multis signis clarificata
+sunt. Corpus etiam sancti Gregorii pape ad
+urbem Suessionis translatum esse dicitur.</p>
+</div>
+
+<div type="textpart" n="14">
+        <head>832.</head>
+<p>Ludovicus imperator adversantes sibi alios exauctoravit,
+<pb ed="PL" n="1524D"/>
+alios bonis privavit, alios exiliavit ac per
+hoc filios et optimates suos magis contra se exacerbavit.</p>
+</div>
+
+<div type="textpart" n="15">
+        <head>833.</head>
+<p>Ludovicus imperator, a suis desertus ac proditus
+et in potestatem filiorum redactus, episcoporum judicio
+arma deposuit et ad agendam penitentiam inclusus
+est.</p>
+</div>
+
+<div type="textpart" n="16">
+        <head>835.</head>
+
+<pb ed="PL" n="1525A"/>
+<p>Ludovicus imperator statuit, monente Gregorio
+papa et omnibus episcopis assistentibus, ut in Gallia
+et Germania festivitas Omnium sanctorum in kl<hi rend="superscript">s</hi> novembris
+celebraretur. Reliquie Viti martiris a Parisius
+ad Corbeiam Saxonie transferuntur. Unde ipsi
+Franci testati sunt quod ab illo tempore gracia Francorum
+translata sit.</p>
+</div>
+
+<div type="textpart" n="17">
+        <head>837.</head>
+<p>Normanni Gallias graviter infestant. Dordracum
+vastant, Andworpiam et Witlant, emporium situm
+juxta ostium Mose fluminis, incenderunt. A Fresonibus
+tributum accipiunt. Illi Normanni, origine
+Dani fuerunt et dicti sunt Normanni quasi septentrionales.
+Audacer III<hi rend="superscript">s</hi> Flandrie <emph>23</emph> comes moritur
+<pb ed="PL" n="1525B"/>
+et apud Harlebeck sepelitur; cui successit Balduinus
+cognomento ferreus, filius ejus. Hic Flandriam
+gubernavit annis xl.</p>
+</div>
+
+<div type="textpart" n="18">
+        <head>862.</head>
+<p>Judith, filia regis Francorum Karoli calvi, Silvanectis
+rapitur a Balduino ferreo, comite Flandrie.</p>
+</div>
+
+<div type="textpart" n="19">
+        <head>864.</head>
+<p>Floruit hiis temporibus sanctus Odo Cluniacensis
+cenobii fundator.</p>
+</div>
+
+<div type="textpart" n="20">
+        <head>878.</head>
+<p>Ludovicus, filius Karoli, cognomento Baldus moritur
+in Compendio palatio; filii ejus, Ludovicus et
+Karlomanus, regnum ejus inter se diviserunt. Nortmannorum
+plus quam V millia a Ludovico et Francis
+in Gallia cesa sunt.</p>
+</div>
+
+<div type="textpart" n="21">
+        <head>879.</head>
+
+<pb ed="PL" n="1525C"/>
+<p>Balduinus, Odacri filius, cognomento ferreus, gener
+supradicti Karoli calvi et comes Flandrie obiit.
+Cui succedit filius ejus, Balduinus, cognomento calvus.
+Hic duxit Eltrudem, filiam regis Elgeri Anglie,
+ex qua genuit Arnulfum magnum, restauratorem
+Blandiniensis.</p>
+</div>
+
+<div type="textpart" n="22">
+        <head>880.</head>
+<p>Dam seu Nortmanni famosissimum Aquisgrani palacium
+cremant et Coloniam Agrippinam cum monasteriis
+et palaciis regni, villas quoque, habitatoribus
+interfectis, igne cremarunt. Nam precedenti
+anno civitatem <emph>24</emph> Atrebatum, Cameracum, Tornacum
+et omnia monasteria circa fluvium Scaldum et
+fluvium Yscart destruxerunt, incenderunt, accolas
+<pb ed="PL" n="1525D"/>
+autem terre aut captivarunt aut occiderunt.</p>
+</div>
+
+<div type="textpart" n="23">
+        <head>881.</head>
+
+<pb ed="PL" n="1526A"/>
+<p>Balduinus calvus, comes Flandrie, oppidum de
+Brugis in Flandria construit et tollens lapides de
+Oudenborg villa, quam quondam Atthila, rex Hunnorum,
+destruxit, inde oppidum Brugis munivit.
+Transtulit quoque corpus sancti Donaciani de civitate
+Remensi in villam Brugensem, uhi nunc reconditum
+cum honore recolitur.</p>
+</div>
+
+<div type="textpart" n="24">
+        <head>882.</head>
+<p>Godefridus et Sigifridus, reges Nortmannorum,
+cum inestimabili multitudine juxta Mosam, in loco
+Haslon, consederunt; Leodium, Trajectum, Tungris,
+Coloniam Agrippinam, Hemnacum adjacentibus castellis
+comburunt. Aquis in palacio equos stabulantes,
+oppidum et palacium incendunt. Sacri ordinis
+<pb ed="PL" n="1526B"/>
+ministri in utroque sexu ubi poterant oportunius
+latebant, et sanctorum corpora et pignora locis tucioribus
+absconderunt.</p>
+</div>
+
+<div type="textpart" n="25">
+        <head>887.</head>
+<p>Karolus imperator et rex Francorum, cum Nortmannos
+a Francia nequiret expellere, tandem facto
+federe, concessit eis regiones que erant ultra Sequanam,
+quarum incole contra se rebellabant; que
+prius Francia, a Normannis est Normannia denominata.</p>
+</div>
+
+<div type="textpart" n="26">
+        <head>888.</head>
+<p>Monasterium sancti Bertini tempestate dejectum.</p>
+</div>
+
+<div type="textpart" n="27">
+        <head>889.</head>
+<p> <emph>25</emph> Rodulphus, comes pagi Cameracensis, frater
+<pb ed="PL" n="1526C"/>
+Balduini, comitis Fandrensis, in natura commotus
+propter castella ab Odone rege sibi ablata, sancti
+Quintini et Perona dum depredari non cessat, abbaciam
+sancti Quintini, ab Heriberto comite in bello
+occiditur. Balduinus, comes Flandrensis, invasit civitatem
+Atrebatum et castrum sancti Vedasti sed
+sub celebritate amisit. Postea Odo rex venit ad
+quoddam castrum fluvium Ysam, quod Fera dicitur,
+ibique graviter infirmari cepit. Obtestatusque est ut
+Karolum in regno susciperent, mortuusque est ibi
+kal: januarii; corpus autem ejus est delatum apud
+sanctum Dyonisium, ibique honorifice sepultum.</p>
+</div>
+
+<div type="textpart" n="28">
+        <head>892.</head>
+<p>Normanni Parisius expugnare non valentes, Burgundiam
+<pb ed="PL" n="1527A"/>
+ aggrediuntur et Senonis urbem oppugnant
+sed non expugnant. Normanni a Senonis Parisius
+repetunt et inde repulsi per Matronam fluvium Trecas
+urbem incendunt et usque Virdinum et Tullum
+oppidum cuncta depopulantur. Castellum sancti
+Audomari igne consumitur.</p>
+</div>
+
+<div type="textpart" n="29">
+        <head>894</head>
+<p>In Burgundia claruit Berno, ex comite abbas
+Gigmacensis cenobii, a se fundati, qui etiam ex
+dono Ave comitisse construxit Cluniacum cenobium
+in cellam Gigmacensem. Normanorum residui
+transvadata Mosa Ribuariam et Ardennam vastando
+pervagantur trans mare recedunt.</p>
+</div>
+
+<div type="textpart" n="30">
+        <head>899.</head>
+<p>
+          <pb ed="PL" n="1527B"/>Karolus rex estivo tempore super Ysam, adunato
+exercitu, resedit tractaturus quid ageret de suis inimicis.
+Balduinus vero perrexit ad <emph>26</emph> ipsum placitum,
+valens sibi regem reblandiri ut Atrebatum quam
+ei tulerat redderet. Cumque hoc contradiceret Fulco,
+archiepiscopus Remensis atque Heribertus, Winethmarus
+improvise superveniens, Fulconi archiepiscopo
+cum suis complicibus, quod dictu nefas
+est, multis perfossus vulneribus interfecerunt XVI,
+kl. Julii, corpusque ejus Remis delatum atque in ecclesia
+beati Remigii positum est. Post hoc ordinante
+episcopo Hereneo Remis, synodoque facta, omnes
+interfectores episcopi dampnaverunt et a liminibus
+sancte matris ecclesie extorres reddiderunt.</p>
+</div>
+
+<div type="textpart" n="31">
+        <head>901.</head>
+<p>
+          <pb ed="PL" n="1527C"/>Gloriosa relacio corporis sancti Winoci abbatis
+et confessoris, fortissimique advocati Flandrie de
+Sithiu ad Bergas. Facta est denique translacio ista
+a comite Balduino calvo, qui ecclesiam in inferioribus
+ejusdem burgi construi fecit, que titulo confessorum
+Christi, Martini atque Winnoci, insignitam
+perfecit et canonicorum ministerio in ea cultui divino,
+die noctuque insistere devotissime instituit.</p>
+</div>
+
+<div type="textpart" n="32">
+        <head>903.</head>
+<p>Francone Leodiensium episcopo mortuo, Stephanus
+episcopus subrogatur; vir, sanctitate et sciencia
+clarus, qui vitam et passionem sancti Lamberti metrice
+ad Herimannum archiepiscopum edidit cantumque
+nocturnum de eodem metrice, cantumque de
+<pb ed="PL" n="1527D"/>
+sancta Trinitate et de invencione sancti Stephani,
+prothomartiris, dulci et regulari modulatione composuit.</p>
+</div>
+
+<div type="textpart" n="33">
+        <head>905.</head>
+<p>Karolus cognomento simplex, rex Francorum,
+filiam Eduardi, Anglie regis, Odgivam nomine, ducit
+uxorem. Ex qua genuit Ludovicum, qui post
+eum in Franciam regnavit.</p>
+</div>
+
+<div type="textpart" n="34">
+        <head>915.</head>
+
+<pb ed="PL" n="1528A"/>
+<p> <emph>27</emph> Karolus rex Francorum, Lotharingie regnum
+recepit</p>
+</div>
+
+<div type="textpart" n="35">
+        <head>916.</head>
+<p>Balduinus calvus, comes Flandrie, obiit et in
+Blandinio tumulum sumpsit; Markam vero ejus filii
+inter se diviserunt et Arnulphus, qui major natu
+erat, Flandriam, Adulphus vero civitatem Bononiam
+et regionem Taruanicam acceperunt, sed Adulpho
+primum defuncto, Arnulphus ejus comitatum simul
+cum Flandria tenuit. Rexit Flandriam Arnulphus
+annis xlvj.</p>
+</div>
+
+<div type="textpart" n="36">
+        <head>925</head>
+<p>Karolus rex Francorum a comite Heriberto capitur
+et in custodiam Perone truditur ob necem Roberti
+ducis ab eo perempti.</p>
+</div>
+
+<div type="textpart" n="37">
+        <head>928.</head>
+
+<pb ed="PL" n="1528B"/>
+<p>Ludovicus filius Karoli regis insidiantes sibi fugiens;
+per mare transit in Angliam, mater enim
+ejus fuerat filia regis Anglorum. Regnavit autem in
+Francia erumpnose annis xxxvij. Nam post hec
+verba rebellaverunt proceres Francorum contra
+eum, super omnes Hugo magnus, comes Parisiensis.</p>
+</div>
+
+<div type="textpart" n="38">
+        <head>931.</head>
+<p>Quidam Evrardus, qui urbem Bergas condidit,
+dedit Werhem sancto Winnoco. Temporibus Adololfi,
+incliti markisi, extitit quidam vir illuster
+Everardus nomine, qui urbem Beryas condidit propter
+seviciam latronum, ad munimen Christianorum
+qui ob honorem sancti Winnoci et spem vite manentis
+aliquam ecclesiam in hereditate sua eidem
+<pb ed="PL" n="1528C"/>
+concessit <emph>28</emph> sancto, quam emerat cum alode a
+quodam viro nomine Hemfrido consencientibus filiis
+ejus XXX lib. argenti.</p>
+</div>
+
+<div type="textpart" n="39">
+        <head>932.</head>
+<p>Hubaldus monachus et philosophus de cenobio
+sancti Amandi Elnonensis, qui de multis sanctis
+cantus dulci modulacione composuit, moritur.</p>
+</div>
+
+<div type="textpart" n="40">
+        <head>933.</head>
+<p>Adololfus comes Bolonie obiit. Arnulphus frater
+ejus comitatum recepit, qui duxit filiam Heriberti,
+Virmandorum comitis, nomine Adalam; de qua genuit
+Balduinum, qui juvenis, morbo variole, obiit.
+Hic duxerat filiam Herimanni saxonum ducis nomine
+Mathildem ex qua genuit Arnulphum. Mathildis vidua
+<pb ed="PL" n="1528D"/>
+relicta nupsit Godefrido, duci de Heyam, ex
+quo suscepit tres filios. Gezelonem ducem, Godefridum,
+Heselonem; Arnulphus vero filius ejus ex
+priore marito Balduino duxit filiam regis Berengarii
+Langobardorum, Raselamque et Susannam ex qua
+genuit Balduinum barbatum.</p>
+</div>
+
+<div type="textpart" n="41">
+        <head>961.</head>
+<p>Balduinus comes obiit et in Sithiu sepelitur.</p>
+</div>
+
+<div type="textpart" n="42">
+        <head>966.</head>
+
+<pb ed="PL" n="1529A"/>
+<p>Arnulpho sene Flandrensium comite mortuo, Marchisiam
+quam per XLVIIJ annos honestissime et
+gloriosissime gubernaverat, Lotharius, rex Francorum,
+graviter infestat et vastat. Post cujus longum
+et luctuosum obitum successit ei in comitatu Balduinus
+Barbatus, filius Arnulphi junioris, qui appellatus
+est fortis et pulcherrimus marchisus. Hic duxit
+Ogivam, filiam Giselberti comitis, de qua genuit
+Balduinum Insulanum.</p>
+</div>
+
+<div type="textpart" n="43">
+        <head>970.</head>
+<p> <emph>29</emph> Hugo magnus, comes Parisiensis et dux
+Francorum moritur et Hugo filius ejus, cognomento
+Capet, dux Francorum sub Lothario rege
+efficitur.</p>
+</div>
+
+<div type="textpart" n="44">
+        <head>973.</head>
+
+<pb ed="PL" n="1529B"/>
+<p>Monasterium sancti Bertini ceptum est edificari
+post combustionem.</p>
+</div>
+
+<div type="textpart" n="45">
+        <head>978.</head>
+<p>Ducatus Brabancie et Lotharingie post Fredericum
+datur Karolo fratri Lotharii, regis Francorum, multis
+insuper conducto beneficiis ut et ipse ab insolenciis
+desistat et fratris sui Lotharii regis motibus
+obsistat.</p>
+<p>
+          <emph> <hi>Quomodo corpora sanctorum Richarii et Walerici
+reducta sunt in monasteria sua.</hi> </emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="46">
+        <head>988.</head>
+<p>In gestis sanctorum Richarii et Walerici legimus
+quod corpora eorum translata sunt a suis ecclesiis
+in Flandriam et reposita in ecclesia sancti Bertini.
+<pb ed="PL" n="1529C"/>
+Causam translacionis obscure scriptam inveni, sed
+constat quod timore Northmanorum et Danorum,
+utpote ut tuciori loco ibi sint reposita. Castrum enim
+sancti Audomari in quo constat ecclesia sancti Bertini,
+illo tempore erat nobile et contra hostes satis
+munitum. Cum autem tempore Karoli regis cognomento
+simplicis, Nortmanni essent conversi ad fidem
+Christi, corpora sanctorum qui timore eorum translata
+fuerant in locis munitissimis reportata sunt a
+suis in suis ecclesiis. Cum autem monachi sancti
+Richarii et sancti Walerici corpora sanctorum suorum
+repeterent, monachi sancti Bertini illa per violenciam
+Arnulphi vetuli comitis detinebant. Tunc
+sanctus Walericus apparuit Hugoni, comiti Parisiensi,
+in sompnis et dixit ei: Vade ad Arnulphum,
+<pb ed="PL" n="1529D"/>
+comitem Flandrensium et dic ei ut remittat corpora
+nostra que sunt in ecclesia sancti <emph>30</emph> Bertini in nostris
+ecclesiis. Magis enim diligimus loca nostra
+quam aliena. Domine quis es tu? inquit, vel quis
+socius tuus? Ego enim, inquit, ille vocor Walericus,
+socius autem meus est Pontivensis Richarius. Age
+que tibi precepit Deus per me festinanter et ne dissimules.
+Et ut brevi sermone tamen concludam,
+abiit Hugo ad Arnulphum, que sibi mandata fuerant
+indicat. Arnulphus vero superbo animo corpora
+sanctorum reddere recusat. Tunc Hugo, comes Parisiensis,
+constanti animo Arnulpho comiti dixit:
+<pb ed="PL" n="1530A"/>
+Vide ut in illo die et in illo loco corpora sanctorum
+spontaneo animo honeste mihi deferas: quod si
+non feceris spontaneus, facies postea invitus. Tunc
+Arnulphus comes timore et patientia Hugonis constrictus,
+duas techas argento et auro decoravit et
+in illis sanctorum reliquias reposuit. Die condicto
+Hugo cum armato et copioso exercitu ad monasteriolum,
+quod castrum regis est Francorum, venit.
+Arnulphus autem comes audito adventu ejus cum
+magno exercitu sed inermis et humilis ei obvius
+venit. Corpora sanctorum Richarii et Walerici Hugoni
+decenter coaptata reddidit. Ille vero unumquodque
+in suo loco resignavit. Nocte vero subsequenti
+apparuit sanctus Walericus Hugoni in sompnis
+et dixit ei: Quia studiose egisti que precepta
+<pb ed="PL" n="1530B"/>
+sunt tibi, et nos ad loca nostra retulisti, tu in regno
+Francorum et successores tui usque in septimam
+generacionem regnabitis. In hac revelacione
+patenter ostenditur regni relacionem factam fuisse
+Domini voluntate.</p>
+</div>
+
+<div type="textpart" n="47">
+        <head>995.</head>
+<p>Anno quarto Henrici imperatoris et X<hi rend="superscript">m</hi>º Roberti
+Francorum regis, Balduinus, comes Flandrie, castrum
+imperatoris quod vocatur Valencianas, situm
+in marchia Francie et Lotharingie invasit. Imperator
+Henricus, hoc auditu, invitavit Robertum, regem
+Francie et Richardum, comitem Northmannorum,
+ad sui auxilium et obsidet castrum. Et quia
+imperator de illa obsidione inefficax rediit, contra
+Balduinum profectus, castrum Gandavum invadit
+<pb ed="PL" n="1530C"/>
+depopulata terra, aliquos Flandrensium primores
+capit. Inde Balduinus perterritus in Aquensi palacio
+imperatori satisfecit. Valencianas reddidit, datisque
+obsidibus cum sacramento fidelitatis, manus <emph>31</emph> ei
+dedit. Postea imperator sedicione coactus suorum,
+Valencianas Balduino beneficiavit, ut sibi contra
+motus suorum hominum auxilio esset. Postea ei
+Walacras addidit.</p>
+</div>
+
+<div type="textpart" n="48">
+        <head>1016.</head>
+<p>Otto dux Brabancie moritur et quia nullum sibi
+reliquit heredem, in ipso linea ducum Lotharingie,
+sive Brabancie, a progenie Karlomannorum et Karoli
+magni descendentium terminatur. Henricus vero imperator
+ducatum Brabancie dat comiti Godefrido,
+filio Godefridi Ardennensis. Hujus fuerunt fratres:
+<pb ed="PL" n="1530D"/>
+Gozelo, qui postea istum Godefridi ducatum Brabancie
+tenuit et Etzelo. Mater horum fuit Mathildis,
+olim comitissa Flandrie, uxor Balduini juvenis, que,
+mortuo Balduino, nupserat prefato Godefrido, comiti
+de Ardenne et de Enham et hos peperit sibi filios:
+Godefridum, Gazelonem et Hetzelonem. Godefridus
+igitur juvenis, primogenitus Godefridi et Mathildis, dono
+imperatoris, dux Brabancie factus, tenuit Brabanciam,
+Ardennam et terram de Enham, que nunc est
+de integritate comitatus Flandrie, licet ultra Scaldum
+sit. Fuit tunc in ea Brachantum castrum; est nunc
+in ea Geraldi mons, Ninniven et alia oppida multa;
+<pb ed="PL" n="1531A"/>
+jacet inter Gandavum, et Bruxellam et Adinghe. Pro
+hac terra fuit guerra inter imperatorem Henricum III
+et comitem Flandrie Balduinum pium, sive Insulanum,
+quia Balduinus eam invasit. Sed postea, pace interveniente,
+imperator eam Balduino dedit, addens
+eciam ei terram de Alost et terram IIIIº<hi rend="superscript">r</hi> officiorum,
+similiter et Walacriam in Zelandiam, que de jure
+tunc imperatoris erat. Lambertus vero, comes Lovaniensis,
+audiens Godefridum Brabanciam occupasse,
+defuncto jam Ottone duce, cujus ipse sororem
+habebat Gerbergam uxorem, voluit eam cum conjuge
+jure hereditario obtinere, sicque guerra diutina inter
+eos orta est. Sed postremo convenerunt bello apud
+Florines, ubi Lambertus occicus est. Posteri tamen
+hujus Lamberti Lovaniensem comitatem simul et
+<pb ed="PL" n="1531B"/>
+Bruxellensem longo postea tempore successione
+hereditaria possederant. Godefridus autem Brabanciam
+tenuit annis xiiij, imperatori Henrico semper
+fidelis, unde et ab ipso in subsidium Theodorici,
+comitis Hollandie, contra Fresones missus, ab ipsis <emph>32</emph> 
+ Fresonibus captus est et non multo postea solutus,
+mortuus est. Successit ei frater ejus Gozelo cujus
+fuerunt filii: Stephanus papa IX, qui post Victorem
+II factus est papa, Godefridus audax, una filia comitissa
+Bruxselle, alio nomine Reynel, comitissa
+Namurcensis. Post Gozelonem ducatum Brabancie
+tenuit filius ejus Godefridus, cognomento
+audax. Hic genuit Godefridum scrumosum et filiam
+Idam, que nupsit Eustacio, comiti Bononie, cujus
+filii fuerunt Godefridus de Bulioen, Balduinus, reges
+<pb ed="PL" n="1531C"/>
+Jherusalem et Eustacius comes Bononie. Audaci
+Godefrido duci successit in ducatu Brabancie filius
+ejus Godefridus scrumosus. Hic in civitate Ultrajectensi
+occisus est non relinquens haeredem; idcirco
+filius sororis sue Yde Godefridus de Bulioen in
+ducatu Brabancie sibi successit. Quo in regem Jerosolimorum
+promoto et ibidem defuncto, ducatus
+Brabancie datus est Godefrido cum barba ab imperatore
+filio Henrici comitis Bruxellensis et Lovaniensis,
+qui Henricus fuit filius Henrici Lovaniensis,
+qui fuit a quodam captivo in domo sua strangulatus.
+Hic fuit filius Lamberti Lovaniensis comitis, qui
+Lambertus fuit interfectus juxta Tornacum. Hic
+Lambertus fuit filius. Henrici comitis Lovaniensis,
+qui Henricus fuit filius Lamberti et Gerberghe,
+<pb ed="PL" n="1531D"/>
+sororis Ottonis quem jam defunctum diximus, filii
+scilicet Karoli inclyti ducis, qui fuit frater Lotharii,
+regis Francorum. Dum ergo iste Godefridus barbatus,
+dux Brabancie esset effectus, constat Brabancie
+ducatum ad duces de Karlomannorum et Karoli
+magni progenie derivatos regressum. Iste ergo Godefridus
+barbatus expulit de Lotharingia Henricum de
+Lemburch, genuitque Godefridum ducem, qui habuit
+Luthgardem, sororem imperatoris, de qua genuit
+idem Godefridus dux Brabancie Godefridum tercium,
+qui duxit uxorem Henrici de Lemburch filiam, ex qua
+genuit Henricum seniorem et Albertum episcopum
+Leodiensem. Henricus dux Brabancie factus gener
+ex Mathilde filia Mathei, comitis Bononie, fratris
+<pb ed="PL" n="1532A"/>
+Philippi, comitis Frandrie, Henricum II et Mariam imperatricem, uxorem Ottonis quarti et Mathildem
+comitissam palatini de Rheno, que postea fuit
+comitissa Hollandie et comitissam Ghelrie et Alvernie
+comitissam. Iste idem Henricus senior secundo
+nupsit filio <emph>33</emph> Philippi monoculi, regis Francie,
+Marie que peperit ei filiam, quam Theodoricus,
+comes de Cleve, duxit uxorem, unde nata est domina
+de Dorbi: indeque venerunt domina de Vorem et
+domina de Ghistella. Post Henricum seniorem successit
+in ducatu filius ejus Henricus, qui, ex nepte
+Frederici secundi, genuit Henricum III et ex alia
+uxore filia, sancte Elisabeth, ducisse Thuringie,
+genuit filium eciam nomine Henricum, lantgrave
+Thuringie, qui contra Stadinghos hereticos viriliter
+<pb ed="PL" n="1532B"/>
+pugnavit. Henricus ergo III<hi rend="superscript">u</hi>
+          <hi rend="superscript">s</hi> ducatum Brabancie
+suscipiens duxit uxorem Aleydam, filiam ducis Burgundie
+que peperit ei filium nomine Johannem. Ipse
+Johannes factus est tutor Aquisgrani. Anno domini 
+mº cc<hi rend="superscript">m</hi>º lxviij duxit uxorem filiam Guidonis, comitis
+Flandrie, de quo plures habuit filios, sed omnes in
+juventute mortui sunt, excepto uno qui dictus est
+eciam Johannes. Iste Johannes I<hi rend="superscript">u</hi>
+          <hi rend="superscript">s</hi> dux Brabancie
+effectus, bellum habuit apud Worout contra comitem
+Ghelrie et comitem de Lutzenburch et eorum coadjutores,
+et victoria potitus est. Hic genuit Johannem II ut
+diximus et filiam quam postea accepit comes de Lutzeuburch
+et genuit ex ea Henricum comitem de Lutzenlurch
+et postea imperatorem patrem regis Bohemie.
+Johannes II vero dux Brabancie effectus accepit uxorem
+<pb ed="PL" n="1532C"/>
+filiam regis Anglie cujus sororem comes de Baren
+accepit uxorem, unde predictus Johannes dux ibi vocatus
+ad nupcias, in hastiludio vulneratus et in patriam
+delatus, est defunctus. Bruxcelle juxta uxorem suam
+sepultus. Anno domini mº cc<hi rend="superscript">m</hi>º xciiij successit ei
+filius Johannes III ex filia regis Angliae natus. Hic
+accepit uxorem filiam Ludovici, regis Francorum,
+genuitque ex ea filios tres et filias totidem. Sed filii
+omnes immaturata morte sublati sunt. Filiarum vero
+una Johanna nupsit Willelmo, comiti Hollandie et
+postea a Fresonibus occiso, nupsit Venzelao, filio
+regis Bohemie et imperatoris, quo viduata atque
+hodie in Brabancia venerabili senectute plusquam
+nonagenaria principatur. Altera filia Margareta comiti
+nupsit Flandrie, scilicet Ludovico, unde nata est
+<pb ed="PL" n="1532D"/>
+Magareta filia, que nupsit Philippo duci Burgundie,
+cujus filii habentur illustres: Johannes dux Burgundie
+et comes Flandrie, Antonius dux de Lemburch,
+futurus eciam dux Brabancie post mortem
+Johanne ducisse <emph>34</emph> et Philippus comes Nivernensis.
+Tercia quoque Johannis ducis Brabancie filia nupsit
+comiti Ghelrie a quo viduata, domina manens de
+Tuernout, in senectute bona defuncta est. Hec est
+genealogia ducum Brabancie usque in annum dominice
+incarnationis m. cccc et v<hi rend="superscript">t</hi>
+          <hi rend="superscript">u</hi>
+          <hi rend="superscript">m</hi> deducta.</p>
+</div>
+
+<div type="textpart" n="49">
+        <head>1025.</head>
+<p>Balduinus cognomento pulcra barba filio suo Balduino,
+qui postea dictus est Pius, Athelam, filiam
+Roberti regis Francorum, associat in uxorem, ex
+<pb ed="PL" n="1533A"/>
+ quo nati sunt Balduinus Montensis et Robertus Friso
+et una filia, Mathildis, que postea nupsit Willelmo,
+filio ducis Normannie Roberti, qui Willelmus
+Angliam acquisivit et primus ex Normannis in ea
+regnavit ut suo tempore patebit</p>
+</div>
+
+<div type="textpart" n="50">
+        <head>1027.</head>
+<p>Anno mº xxvi<hi rend="superscript">t</hi>º Balduinus barbatus suscepta
+Flandrorum monarchia in superioribus ejusdem Bergensis
+burgi in monte scilicet qui usque ad id tempus
+mons Bahal dicebatur, castrum construeret et
+ecclesiam amplioris magnificencie juxta edificaret,
+quod fecisse estimatur quorundam opinione ut et
+remocior a communi burgensium degeret cohabitacione
+et sanctissima corporis membra in contiguam
+translata ecclesiam et frequencior inviseret et devocius
+<pb ed="PL" n="1533B"/>
+excoleret. Quod licet ut animo destinaverat pio
+devocione effectui mancipaverit, tamen ut in prefaciuncula
+hujus tomuli prescripsimus, res in contrarium
+cessit, cultusque Dei clericorum socordia
+omnino refriguit. Sed ubi hoc inclito marchioni
+innotuit bonum a progenitoribus institutum, sed pravorum
+inercia destitutum pociori concilio corrigere
+non dissimulavit. Senciens vero clericos et nobilitatis
+titulo prepollentes et voluptatibus assuetos facile non
+posse ad melius flecti, possessiones ejusdem ecclesie,
+que aliter non potuit, clericis vix hoc modo assencientibus,
+distribuit, illosque expellens, locum venerabili
+Roderico, abbati sancti Bertini, regendam
+delegavit.</p>
+</div>
+
+<div type="textpart" n="51">
+        <head>1028.</head>
+<p>
+          <pb ed="PL" n="1533C"/> <emph>35</emph> Cumque prememoratus Balduinus marchisus
+per omnia religioni studeret, monachosque sancti
+Bertini minus regulariter sed valde seculariter vivere
+condoleret, hunc Rodericum, in omnibus virum
+strenuissimum, de cenobio sancti Vedasti evocatum,
+ubi tunc temporis fervor pollebat religionis,
+abbatem ecclesie beati Bertini prefecit. Abbas vero
+Rodericus cum xx et uno anno probabiliter Sithiensi
+prefuisset cenobio, ex quibus fere vii Bergensi pastorali
+vice providit ecclesie, senciens se utrobique
+pondus ferre non posse, germanum quemdam abbatem
+Bergensibus monachis, ordinari fecit.</p>
+</div>
+
+<div type="textpart" n="52">
+        <head>1029.</head>
+<p>Canonici de Bergas sunt expulsi et locus datus
+<pb ed="PL" n="1533D"/>
+est domno abbati Roderico.</p>
+</div>
+
+<div type="textpart" n="53">
+        <head>1030.</head>
+<p>Roberto, rege Francorum mortuo, Henricus
+filius ejus regnat in Francia annis XXX. Balduinus,
+comes Flandrie, cognomento pulcra barba, moritur
+et apud Gandavum tumulatur in monasterio sancti
+Petri, successit ei in comitatu Balduinus pius sive
+<pb ed="PL" n="1534A"/>
+Insulanus. Qui insulanus ideo vocatur quia castrum
+quod in Insula dicitur condidit et templum sancti
+Petri in eo construxit. Qui Athelam Roberti regis
+Francorum filiam uxorem habuit tenuitque comitatum
+annis XXXIIIj.</p>
+</div>
+
+<div type="textpart" n="54">
+        <head>1034.</head>
+<p>Monasterium sancti Audomari est consumptum.</p>
+</div>
+
+<div type="textpart" n="55">
+        <head>1036.</head>
+<p>Monasterium sancti Petri et sancti Bertini igne
+consumitur.</p>
+</div>
+
+<div type="textpart" n="56">
+        <head>1050.</head>
+<p>Balduinus junior, comes, ducit Richildem, viduam
+Heremanni comitis <emph>36</emph> montensis et genuit ex ea
+duos filios Arnulphum et Balduinum. Inventio corporis
+sancti Bertini.</p>
+</div>
+
+<div type="textpart" n="57">
+        <head>1051.</head>
+<p>
+          <pb ed="PL" n="1534B"/>Elevatio santi Bertini VI nonas maii.</p>
+</div>
+
+<div type="textpart" n="58">
+        <head>1052.</head>
+<p>Henricus imperator venit ad fossatum. Balduinus
+comes invadens comitatum Hagionensium contra
+imperatorem rebellat.</p>
+</div>
+
+<div type="textpart" n="59">
+        <head>1054.</head>
+<p>Hoc anno Henricus, imperator Romanorum, filio
+suo Henrico puero quinqueni in regem Aquisgrani
+sublimato, contra Balduinum pium, comitem Flandrie,
+proficiscitur et Scaldum fluvium, Balduino
+fugiente, transiens omnia depopulatur et insuper
+apertis sibi clausule portis, multam cedem inimicorum
+facit, et ultra progressus Lambertum comitem,
+satellitem Balduini, cum multis perimit, multoeciam
+<pb ed="PL" n="1534C"/>
+Flandrensium primates exercitum suum prosequentes
+concludit intra urbem Tornacum et obsessos
+capit.</p>
+</div>
+
+<div type="textpart" n="60">
+        <head>1056.</head>
+<l>Anno milleno quinquageno quoque sexto</l>
+<l>Hujus opus templi ceptum dinoscitur esse,</l>
+<l>Lignea basilica fuerat quo condita prima.</l> 
+</div>
+
+<div type="textpart" n="61">
+        <head>1066.</head>
+<p>Alexander fit papa.</p>
+</div>
+
+<div type="textpart" n="62">
+        <head>1067.</head>
+<p> <emph>37</emph> Balduinus gloriosus obiit et Insulis sepelitur.
+Cui succedit Balduinus filius ejus.</p>
+</div>
+
+<div type="textpart" n="63">
+        <head>1069.</head>
+<p>Balduinus, cui Hasnoni jacet conditus, (cujus frater
+Robertus dictus Friso) duxit filiam Bernardi
+<pb ed="PL" n="1534D"/>
+saxonum comitis, Gertrudem viduam Florencii comitis
+Fresonum et cum ea ejus tenuit regnum. Hic
+accepta a patre ejus pecunia maxima, sacramento
+Flandriam abdicavit, quam jure hereditario fratri
+suo Balduino, ejusque successoribus concessit. In
+vita enim fratris Roberti siluit, sed post ejus obitum
+traditorum auxilio Arnulphum nepotem suum, comitem
+<pb ed="PL" n="1535A"/>
+ Flandrie, apud Cassel interfecit, regnumque
+ejus dolo obtinuit. Robertus normannus Flandriam
+subjicit, interfecto Arnaldo nepote suo apud Casletum
+et apud sanctum Audomarum sepulto.</p>
+</div>
+
+<div type="textpart" n="64">
+        <head>1070.</head>
+<l>Christi milleno simul anno septuageno</l>
+<l>Hoc templum sancti Petri Rabodone sacratur.</l> 
+<p>Hoc anno fuit martyrisata B. virgo Godeleva
+juxta Ghistellam sexto die julii a servis mariti sui.</p>
+</div>
+
+<div type="textpart" n="65">
+        <head>1072.</head>
+<p>Locus Watinensis in Flandria fundatur. Flandrie
+XIII<hi rend="superscript">s</hi> Robertus Friso senior annis V.</p>
+</div>
+
+<div type="textpart" n="66">
+        <head>1080.</head>
+<p>Hoc quoque tempore in cenobio sancti Medardi
+<pb ed="PL" n="1535B"/>
+Suessionis pollebat <emph>38</emph> signis et virtutibus beatus
+Arnulphus, qui pro miro sanctitatis fervore propositum
+reclusionis eligens et arcta nimis abstinentia
+se affligens, prophecie graciam divinitus accepit
+et ex recluso abbas ejusdem monasterii factus, ad
+ipsam reclusionem pro contemptu mundi et desiderii
+interne quietis postmodum rediit. Suessonico
+autem pontifice defuncto, electus est ad episcopatum
+et jussu pape Gregorii a sedis apostolice legato,
+Hugone, Lugdunensi archiepiscopo; in presulem
+est consecratus.</p>
+</div>
+
+<div type="textpart" n="67">
+        <head>1083.</head>
+<p>Hoc anno cenobium Affligemiense fabricari cepit
+et beati Livini corpus Gandavi translatum. Flandria
+quoque commota bellis et discordiis civilibus, quas
+<pb ed="PL" n="1535C"/>
+seditiones B. Arnulphus, episcopus Suessionum,
+missus a papa Gregorio VII, compescuit atque sedavit
+sanctis concionibus, piis exemplis atque sanctitate
+vite.</p>
+</div>
+
+<div type="textpart" n="68">
+        <head>1084.</head>
+<p>Anno Domini 1084 levatum est corpus B. Godeleve
+apud Ghistellam a dº. Radbodo, Noviorum episcopo,
+tercio kl. augusti, quod 1070, sexto die julii
+martyrisatum fuit.</p>
+</div>
+
+<div type="textpart" n="69">
+        <head>1087.</head>
+<l>Octogenus erat millenus septimus annus.</l> 
+<l>Dum terra corpus Arnulphus ponitur almi</l>
+<l>Hic per quem primo monachi tunc constituuntur.</l> 
+<p>Sanctus Arnulphus ex abbate sancti Medardi
+Suessionensis episcopus <emph>39</emph> factus apud Oudemborg
+in ecclesia sancti Petri divinis miraculis illustrata
+hoc anno feliciter migravit ad Dominum.</p>
+</div>
+
+<div type="textpart" n="70">
+        <head>1091.</head>
+
+<pb ed="PL" n="1536A"/>
+<p>Postquam patronus noster, beatus Arnulphus,
+servus Dei humanis rebus feliciter exemptus est,
+diversa miracula circa ejus exuvias a Domino peracta
+sunt ac plurime languentium sanitates condonate.
+Nam a primo tempore deposicionis ejus ardor
+fidei et devocionis tantus circa illum enituit, ut
+quicumque egrotantes per se vel per missos suos
+venirent ad sepulcrum ejusdem sancti Arnulphi et
+per circuitum colligentes pulverem volitantem reportabant
+sibi quasi certam medicinam. Ipsum vero
+pulverem cibis suis aut poculis immitentes, seu siccum
+pulverem lambendo sorbentes, a cunctis infirmitatibus
+evadebant et certissimum remedium vel
+locius assequebantur. Et hoc non quater, aut sepcies,
+<pb ed="PL" n="1536B"/>
+aut decies, sed milies evenisse notissimum est.</p>
+<p>Vidimus energumenum pessime vexatum cui cum
+pulvis ille nolenti in os fuisset injectus, mox hostem
+evasit et mentem recepit. Pulvis iste celeber non
+soli nostre Flandrie, sed omnibus finitimis regionibus
+grandem sue utilitatis noticiam comportavit.
+Anglia, Gallia, Scotia, Fresia, sic tenuerunt externe
+gentes, patrieque simul cinerem rapuerunt.</p>
+<p>Hec et hiis similia multa postquam sic fieri latius
+comperta sunt et rumor iste laudabilis Franciam
+penetravit cum et gratus odor ex ejus tumba jugiter
+emanaret, monachi sancti Medardi graviter condolentes
+quod tanti viri exuviis caruissent, consilium
+inierunt cum suo abbate Odone, ut quasi visitacionis
+gracia locum Aldenburgensem adirent et clam
+<pb ed="PL" n="1536C"/>
+tumulum ejus apperirent ut extracta ossa ad suum
+cenobium Suessionis sub omni celeritate deportarent.
+Ventum est eousque et paratis hujusce negocii <emph>40</emph> 
+ instrumentis noctu ceperunt aperire tumulum
+ejus a latere dextero. Mox ingens fragor celitus intonuit
+concutiens fodientes et nimium consternatos ad
+incepto deterruit. Illi paulo post recreati et ex occulta
+aeris passione id accedisse autumantes redierunt
+ad sepulcrum ut ceptum perficerent. Sed
+statim ut ceperunt fodere iteratus fragor terribiliter
+increpuit. At illi facti exanimes corruerunt in terram
+ac tandem resumpto anhelitu cum nimia formidine
+aufugerunt. Cumque de longe starent, suppresso
+murmure, musitantes subiit illos cogitacio ut
+<pb ed="PL" n="1536D"/>
+iteratam themeritatem tercio repeterent et an ullus
+cederet effectus denuo attemptarent. Adveniunt tremuli,
+applicant manus pavitantes, sed continuo
+<pb ed="PL" n="1537A"/>
+ intollerabili terrore jam tercio percelluntur. Alliduntur
+pavimento, palpitant exanimes et pene permotui,
+quid facient nesciunt. Horarum vero trium
+spacio evoluto ad sensum redierunt et nimium angustiatum
+fecerunt votum quod nunquam amplius
+attemptarent sanctum corpus vel ejus sepulcrum
+temerarie. Arnulphus vero, nepos ipsius sanctis
+presulis et primus abba Aldenburgensis hec patrare
+conatus est cum duobus monachis Godeberto, natione
+Aldenburgensi et Boldrado, Brugensi, quorum
+eciam conclamacione hec eadem sic gesta innotuerunt.</p>
+</div>
+
+<div type="textpart" n="71">
+        <head>1096.</head>
+<p>Anno ab incarnacione Domini mº xcvj, Philippi
+vero regis Francorum XXXVIº, via Jerosolimitana
+<pb ed="PL" n="1537B"/>
+incepta est, apud Clarummontem in Avernia per
+auctoritatem Urbani pape et exhortacionem Tymari,
+episcopi Podiensis. Affigunt igitur cruces in
+palliis suis duces, comites, potentes, nobiles, et
+ignobiles, divites et pauperes, liberi et servi, episcopi,
+clerici, monachi, senes et juvenes, eciam
+pueri et puelle, omnes uno animo, nullum ullo angariante
+undique concurrunt, ab Hyspania, a Provincia,
+ab Aquitania, Britannia, a Scotia, ab Anglia,
+a Nortmannia, a Francia, a Lotharingia a Burgundia,
+a Germania, a Langobardia, ab Apulia et
+ab aliis regnis. <emph>41</emph> Eminebant in hoc Dei hostico
+dux Lotharingie Godefridus et fratres ejus Eustasius
+et Balduinus, Anselmus de Ribodimonte, Balduinus,
+comes Montensis, Robertus, comes Flandrensis,
+<pb ed="PL" n="1537C"/>
+consobrinus ejus Stephanus, comes Blesensis. Hugo,
+frater regis Francorum, Robertus, comes Nortmannie,
+Raymundus comes sancti Egidii, Boamundus,
+dux Apulie et Tancredus. Exercitus Dei aggressus
+terminos paganorum viriliter agit. Primumque eis
+fecit bellum ad pontem Pharphar fluminis, IX kl.
+marcii, ubi multi Turcorum occisi sunt. Secundum
+eis fuit bellum apud Nicheam, iij nonas marcii, in
+quo eciam pagani victi sunt. Capta ergo Nichea,
+capta eciam Laodicia, cum essent plusquam trecenta
+millia armatorum in exercitu christianorum,
+tanta eis omnium rerum suppetebat copia, ut aries
+uno nummo, bos vix duodecim nummis <choice><sic>vinderetur</sic><corr>venderetur</corr></choice>
+ut ad longum habetur superius in Gestis Francorum
+<pb ed="PL" n="1537D"/>
+Jherusalem expugnantibus usque ad annum millesimum
+centesimum.</p>
+</div>
+
+<div type="textpart" n="72">
+        <head>1099.</head>
+<p>Affligemienses cenobite ingressi sunt monasterium
+sancti Andree juxta Brugis primum viij kl.
+marcii et factus est grex monachorum.
+<l>Anno milleno centeno quo minus uno</l>
+<l>Idibus in Julio completis sub Godefrido</l>
+<l>Jherusalem Franci capiunt virtute potenti.</l> 
+<l>Post hec transacti sunt octo quaterque viginti</l>
+<l>Cum Damascenus rex cepit eam Haladinus;</l>
+<l>Inde cruces primus capit annus et arma secundus.</l>
+        </p>
+</div>
+
+<div type="textpart" n="73">
+        <head>1111.</head>
+
+<pb ed="PL" n="1538A"/>
+<p>Robertus secundus, comes Flandrie, cum equitaret
+super pontem Meldensem cum multitudine militum,
+casu cecidit et conculcantibus <emph>42</emph> pedibus
+equorum ibi vitam finivit. Corpus ejus apud Atrebatum
+delatum est et in ecclesia sancti Vedasti sepultum.
+Cui successit filius ejus Balduinus, cognomento
+Hapkin, ex Clementia, ducis Burgundiorum
+filia, natus. Qui Balduinus accepit uxorem filium
+Alani, comitis Nannetensis, sive Britannie, sed inter
+eos consanguinitate reperta, jussu Paschalis
+pape separati sunt: que consanguinitas a Conone,
+Prenestino episcopo, in presencia pape hoc modo
+recitata est: Constancia, Francorum regina, uxor
+Roberti regis et Ermegardis, comitissa Avernensis,
+<pb ed="PL" n="1538B"/>
+sorores fuerunt; de Constancia nata est Adela, comitissa
+Flandrie; de Ermegarde altera Ermegardis
+comitissa. De Adela Robertus Friso, comes Flandrie.
+De Ermegarde Bertha comitissa. De Roberto
+alter Robertus, De Bertha Awisis, Nannetensis comitissa.
+De Roberto iste Balduinus et de Hawise
+comes Alanus, de quo ista juvencula. Ita Balduinus
+comes in diebus potens super omnes Francie principes,
+bellis frequentibus ita nobiliter Flandrensium
+comitatum gubernavit ut vicinis tyrannis undique
+terrorem inferret, comitatum autem Flandrie tenuit
+annis IX.</p>
+<p>Flandria et Burgundia longo terrarum situ disjuncte
+conjurant in apostasia proditoris Jude. Quidam
+proditores Flandrenses timentes dampnari pro
+<pb ed="PL" n="1538C"/>
+suo scelere dominum suum Karolum comitem Brugis
+jugulant in ecclesia sancti Donatiani ante altare
+psalmos canentem et elemosinas dantem. Unus atque
+idem sathanas uno atque eodem die simile nephas
+presumit in Burgundia; dampnati quidam
+dum diffident sue saluti utpote rei majestatis dominum
+suum Willelmum, comitem Sedunensium, gladiis
+confodunt in quadam ecclesia ante altare orantem.
+Actum secunda ebdomada quadragesime, feria
+tercia. Homicide hac illacque diffugientes diversis
+injuriis et digno satis sibi fine perierunt per industriam
+Ludovici, regis Francorum.
+</p>
+      </div>
+
+<div type="textpart" n="74">
+        <head>1112.</head>
+<p>Anno XXVIII Ludovici, regis Francorum, cenobium
+<pb ed="PL" n="1538D"/>
+sancti Vedasti atrebatensis concrematur cum
+claustro et officinis et magna oppidi parte, nec <emph>43</emph> 
+meminit aliquis nostra etate tot villas et civitates,
+tot castra, oppida vel municipia concremata fortuito
+igne, quam in hujus anni spacio combusta esse referunt.
+In Monte Castriloco ecclesia sancte Waldetrudis
+cum aliis duabus ecclesiis minoribus arsit
+cum toto pene oppido. Ecclesia eciam sancti Michaelis
+de periculo maris fulgurata arsit cum omnibus
+appendentibus sibi edificiis.</p>
+</div>
+
+<div type="textpart" n="75">
+        <head>1120.</head>
+<p>Balduinus, comes Flandrie, obiit et apud sanctum
+<pb ed="PL" n="1539A"/>
+ Bertinum sepelitur, cui successit Carolus, Roberti
+comitis ex sorore nepos, filius Canuti, regis Danorum.</p>
+<p>
+          <emph> <hi>De elevacione corporis sancti Arnulphi episcopi confessoris
+atque patroni nostri.</hi> </emph>
+        </p>
+<p>Postquam multa atque diversa superne gracie documenta
+de vita ac miraculis sanctissimi patris nostri
+ac defensoris Arnulphi ad aures domni Lamberti
+episcopi Tornacensis, sive ad noticiam fidelis
+populi lacius <emph>44</emph> pervenissent, idem episcopus iniit
+consilium Belvacense quinto decimo kl: novembris,
+cum quibusdam coepiscoporum suorum, quid facto
+opus esset ad tantam Dei magnitudinem. Intererant
+ibi episcopi Francorum, Guillelmus Cathalaunensis,
+columna doctorum, Joffredus, Carnotensis episcopus,
+<pb ed="PL" n="1539B"/>
+Deibertus Senonensis archiepiscopus, Aurelianorum
+episcopus, Parisiorum episcopus, Clarembaldus,
+Silvanectensis episcopus, Petrus, Belvacensis
+episcopus, Angelrannus, Ambianensis episcopus,
+Rodbertus, Atrebatensis episcopus, Johannes,
+Morinorum episcopus, Lambertus, Tornacensis
+episcopus, Borgardus, Cameracensis episcopus, Bartholomeus,
+Laudunensis episcopus, Lisiardus, Suessionensis
+episcopus, actor istius tractatus. Abbatum,
+archidiaconorum, prepositorum et copiosa
+cleri multitudo. Inter ceteros quoque adfuit Aldenburgensis
+abbas Hariulphus, ferens in manibus
+libellum de vita et moribus, miraculorumque gestis
+ipsius sancti viri Arnulphi; quem libellum dictus
+Lisiardus Suessionensis episcopus de manibus
+<pb ed="PL" n="1539C"/>
+ejus accipiens aperuit et apertum obtulit episcopis
+dicens: Ecce, Domini, libellus iste, me conscio,
+meque auctore de vita ejus conscriptus est,
+cui quod vera sint omnia que narrat, testimonium
+in fide perhibeo et de cujus miraculis et hic quosdam
+et domi plures valde testes veraces adhibeo.
+Hunc ergo libellum postulo a vobis diligenter considerari
+ut ex hujus noticia valeatis quid de illo
+agendum sit melius informari. Vestra autem sanctitas
+audiat judicium meum, quoniam si in diocesi
+mihi commissa pausaret, longum est quod in terra
+non jaceret. Tunc Guillelmus, Cathalaunensis episcopus,
+accepit libellum et inspiciens a principio
+vidit numerositatem capitulorum et ait ad episcopum
+<pb ed="PL" n="1539D"/>
+Tornacensem: Domine, quid amplius queritis?
+absque libello isto sufficit vobis testimonium
+<pb ed="PL" n="1540A"/>
+domni episcopi Suessionensis et clericorum ejus.
+Debet vobis magnam <emph>45</emph> fiduciam prebere iste talis
+abbas, cujus et etas suscipienda est et prudencia
+bene placet. Libellum vero istum, quia synodalibus
+negociis occupamur transcurrere non
+vacat.</p>
+<p>Joffredus, Carnotensis episcopus, ait: Domne
+Tornacensis, dico vobis in veritate, si Dominus talia
+vel semel fecisset circa aliquem predecessorum
+meorum, ego nec papam, nec legatum, nec vel archiepiscopum
+consulerem, sed tota constantia sanctum
+Dei, ut dignus est, exaltarem. Interim dum hec
+ab episcopis decernuntur, quidam nobiles magistri
+scolarum acceperant libellum et cursim perlegerant
+quedam gestorum capitula. Quidam ergo eorum recurrentes,
+<pb ed="PL" n="1540B"/>
+ubi erant episcopi, cum magna constancia
+fatebantur: Revera ex Deo non est qui hujus
+sancti exaltacioni contrarius est. Tunc Guillelmus,
+Cathalaunensium episcopus, ait: per Deum turpe
+est quod de re tam aperta dubitamus. Unde vos,
+Domne Tornacensis, cum Domini gracia, remota
+omni ambiguitate, statuite diem quo ad locum conveniatis
+et sanctum servum Domini de terra elevando
+honorifice recondatis. Lambertus, episcopus
+Tornacensis, ait: Ecce legatus in hac ipsa basilica
+cum archiepiscopo nostro Remensi vel Turonensi
+eminus residet: rogo vos placeat vobis ante illos
+venire vestram sentenciam illorum judicio confirmare.
+Episcopi dixerunt: In nomine Domini fiat.
+Ut ventum est, Lambertus episcopus dixit domno
+<pb ed="PL" n="1540C"/>
+Cathalaunensi: Rogo agite causam meam. Cumque
+ille brevi facundia ante legatum et archiepiscopos
+causam explicuisset, tam legatus Conon quam et
+Remensis archiepiscopus una voce responderunt:
+Judicium vestrae auctoritatis plene suscipimus et
+decretum vestri consensus corroboramus.</p>
+<p>Itaque episcopus Lambertus convocans abbatem
+designavit diem, quo Aldenborgh conveniret, id est
+kl. Maii, et viri Dei corpus sanctum de humo levatum
+juxta morem gallicane ecclesie ceu revera sanctum
+reponeret. <emph>46</emph> Dedit eciam litteras cum sigillo,
+quibus omnem Tornacensis diocesis populum
+ad tam sanctum officium convocaret.</p>
+<p>
+          <emph> <hi>Copia littere episcopi Tornacensis reperte in veteri
+capsa</hi>.</emph>
+        </p>
+<p>
+          <pb ed="PL" n="1540D"/>Lambertus Dei gracia Tornacensium et Noviomensium
+<pb ed="PL" n="1541A"/>
+episcopus, omnibus decanis ac presbiteris
+nostre diocesis salutem et benedictionem. Cooperante
+gracia spiritus decrevimus sacrum corpus
+sancti Arnulphi episcopi de terra levare; ad quod
+sacrum officium prima die mensis Maii preduce
+Christo, explendum plebes vobis comissas per singulas
+ecclesias a vestra charitate jubemus commoneri,
+ut devote conveniant, et Domini benedictionem
+pociantur apud Aldenborgh in ecclesia sancti
+Petri apostoli. Datum anno Domini millesimo centesimo
+vicesimo, indictione XIII.</p>
+<p>Fama volans, celeri currente meatu diversos populos
+has sedes visere fecit. Taceamus de Flandria;
+Walachrenses, Scoldanii, Bevelandenses, Antverpienses,
+Texandriani, Wasiani, Brabantini, Menapenses,
+<pb ed="PL" n="1541B"/>
+Morinenses, Bolonienses, vel ceterarum regionum
+plebes ubertim affuerunt. Tempore itaque
+prestituto advenit episcopus cum Tornacensi archidiacono
+honorabili Rodberto et magna copia cleri
+et prelato crucis tropheo, allato quoque sacro evangelii
+corpore cum cereis et odoribus, concinnente
+clero, aperitur tumulus viri sancti, eliguntur de
+pulveris situ ossa beata. Stabat calix consepultus
+super pectus ejus, jacebat et plumbea tabula sub
+calice pre pectore ejus, que tabula scripta tenebat
+nomen, patriam genus, militiam, conversionem, in
+abbatem promocionem, diem ordinacionis ejus in
+episcopum, diem transitus ejus de seculo isto ad
+Christum. Hec tabula a pectore sancti elevata et
+episcopo astante relecta, fecit <emph>47</emph> illi gaudia
+<pb ed="PL" n="1541C"/>
+magna, quoniam formidabat ne errore aliquo auctu
+non sanctum Arnulpum, quemlibet indignum, fratres
+sub nomine sancti elevarent. Similiter et pastoralem
+petalum cum episcopo demonstrassent, et
+gavisus plurimum. Ad ultimum cum sandalia auro
+intexta extracta vidisset, in lacrimas resolutus
+est. Ad suscipienda ossa et de sepulcro levanda fuerunt
+electi tres presbiterio functi, abbas Hariulphus,
+Godewinus monachus, Haghaninghus monachus.
+Cumque abba calvariam capitis e terra elevasset et
+in capsam ad hoc paratam posuisset, ecce manus
+ejus pingues et liquore olei infuse sunt reperta,
+tanquam si manus suas intinxisset in vas oleo plenum.
+Ecce coram Deo, quia verum est, et verum
+<pb ed="PL" n="1541D"/>
+fuit quod dicitur. Odor quoque magne suavitatis
+ibidem diffusus est, nec immerito: nam qui in vita
+mortali in omni loco Christi bonus odor existere
+studuit, non mirum, si jam coronatus a Deo ipso
+largiente, cui servivit, celesti odore meruit honorari.
+Interim reboat ecclesie sinus alme Trinitatis
+laudibus et usque dum beata ossa digno cultu amicta
+scrinio conderentur, tam episcopus quam clerus
+divinis operam dabant. Quibus scrinio illatis mox
+episcopus imposuit hymnum: Te Deum laudamus,
+te Dominum confitemur. Hoc vero hymno usque ad
+<pb ed="PL" n="1542A"/>
+nubes conjubilato, effertur sanctus extra sanctam
+ecclesiam ad stationem condictam, manu si quidem
+militari. Tanta etenim ad sanctum irruit hominum
+multitudo, ut nimirum sese conculcaret, impingeret,
+contunderet, et nemo pre amore sancti vel
+sibi alteri parceret. Ita devotio, sanctique desiderium
+methas racionis abjecerat, ut abba vel monachi
+ad sanctum appropinquare nulla racione valerent.</p>
+<p>Sane divina non defuerunt miracula, sed verus
+Deus in Trinitate unus, cui pure servierat sanctus
+Arnulphus, trinum miraculum ibidem exhibuit; nam
+quidam juvenis inimica vi possessus, et ob id in insaniam
+longo dudum tempore auctus, ibi ab inimico
+liberatus et sospitati corporis et libertati sensus
+<pb ed="PL" n="1542B"/>
+sui est donatus. Due quoque femine paralisi
+percusse, <emph>48</emph> ac membrorum officio penitus destitute,
+plenarie sanitati sunt restitute. Hec vero tria
+signa intra ecclesiam facta ad noticiam populi per
+plateas vel agros diffusi, non satis palam devenerunt
+quia densa plebium multitudo stipatim basilicam
+adeo impleverat, ut nemo ibi palam loqui,
+nemo ibi quoquam se vertere, nemo ibi nisi fremitus
+tumultuantis populi tunc posset audire.</p>
+<p>Deus de celo complacens sibi in suo sancto Arnulpho,
+dedit tunc signum eciam e celo. Etenim ab
+hora prima usque ad sextam plenam, visa est in
+celo spera ardens, quasi flamma ignis, que incumbebat
+super sanctum corpus viri beati, per
+transversum vero spere radiabat, velud aurum
+<pb ed="PL" n="1542C"/>
+purissimum in camino probatum, signum sancte
+crucis, que crux suo splendore vincebat omnem
+solis decorem, sua eciam longitudine superabat
+amplitudinem predicte spere, per IIIº<hi rend="superscript">r</hi> cornua ultra
+tendens et in uno fulgore velut aurum rutilans.
+Hoc certe signum in celo visum videtur signare
+celeste misterium. Quid enim spera figurat
+nisi orbis terrarum latitudinem? Et quid visio crucis,
+nisi terreni mortificationem designat corporis?
+Quid autem vel auri splendor indicat nisi
+eterne sapiencie claritatem et internam divini luminis
+contemplacionem. In spera vero apparuit
+flamma, quoniam per orbem scitur, ymo scietur
+quantum charitas Dei diffusa est in corde sancti
+<pb ed="PL" n="1542D"/>
+Arnulphi per Spiritum sanctum qui datus est illi.
+Jure ergo signum sancti Arnulphi glorificans in celo
+apparuit. Et nemo dicat, sanctum Arnulphum quis
+noverit? Nos dicimus quoniam optime notus est, qui
+jure celi dignus est nosci: nec enim fallit propheta,
+qui dicit: In memoria eterna erit justus.
+Spera igitur, que in celo apparuit, figuravit latitudinem
+bone fame; flammeus aspectus, ardorem caritatis
+interne. Crux significat martirium. Aureus
+splendor divine caritatis misticum intellectum. Longitudo
+crucis superans speram, intimat sanctam
+<pb ed="PL" n="1543A"/>
+ beate mortificacionis perseveranciam. Potuit dicere
+beatus et sanctus Arnulphus: Mea conversio in celis
+est. Potuit dicere: Omnia <emph>49</emph> mundi amabilia
+vel delectabilia, que reliqui, arbitror ut stercora.
+Talis vero talibus debuit declarari.</p>
+<p>
+          <emph> <hi>Sriptum repertum in antiquo Scrinio de elevacione
+corporis sancti Arnulphi</hi>.</emph>
+        </p>
+<p>Anno Dominice incarnationis millesimo centesimo
+vicesimo primo, indictione xiiiiª, Ludovico,
+rege Francorum, annis xiiij, Calixto papa romanam
+sedem tenente anno iiº, Carolo eciam Flandrensium
+comite anno secundo. Cenobium Aldenborgense desudante
+abbate Hariulpho annis jam quindecim et
+mensibus sex preter dies novem, levatum et translatum
+est sacrum corpus beati Arnulphi episcopi,
+<pb ed="PL" n="1543B"/>
+kal. maii, a Lamberto Tornacensi episcopo, quando
+romanus cardinalis presbyter Petrus de Leone hospitabatur
+apud sanctum Bertinum visitans has regiones.</p>
+<p>Alba, que in sacculo lineo seorsum jacet ipsius
+sancti fuerat, in qua consecratus est in episcopum
+et in qua usque ad finem vite missas cantavit.</p>
+<p>Tibia in alba posita de ipsius sacro corpore fuit,
+sed ex amore cogitaveramus eam forinsecus retinere
+donec nimia petentium importunitate coacti
+sumus in lectum recondere. Que nunc est in sacristia
+honorifice auro et argento decorata et vocata
+brachium sancti Arnulphi.
+</p>
+      </div>
+
+<div type="textpart" n="76">
+        <head>1121.</head>
+<p>Facta est autem hec translacio primo die mensis
+<pb ed="PL" n="1543C"/>
+maii, indictione xiiiiª, sub anno dominice incarnationis
+millesimo centesimo vicesimo primo, Francorum
+sceptra moderante Ludovico, filio Philippi,
+annis quatuordecim, sub papa Calisto, Remorum
+sedem tenente Rodulpho archiepiscopo. Flandrie
+comitatum agente Karolo, regis Danorum filio, cujus
+mater fuerat filia Roberti comitis. Cenobium
+Aldenburgense regente <emph>50</emph> Hariulpho abbate per
+anno jam xvi<hi rend="superscript">m</hi>. Animadversum est autem cum beati
+viri elevacione regioni Flandrensium advenisse frugum
+fecunditatem, corporum sanitatem, aurarum
+salubritatem, que antea per annos septem pluviarum
+inundacione et agrorum sterilitate, animalium
+quoque peste et hominum crebra mortalitate atrociter
+languerat.
+<l>Milleno centeno his deno quoque primo</l>
+<l>Presulis Arnulphi constat translacio facta.</l>
+        </p>
+</div>
+
+<div type="textpart" n="77">
+        <head>1124.</head>
+<p>Ecclesia sancti Winnoci cum omnibus appendiciis
+suis denuo combusta est et pene tota villa,
+nonis septembris.</p>
+</div>
+
+<div type="textpart" n="78">
+        <head>1127.</head>
+<p>Karolus comes Flandrie, anno viij principatus sui
+<pb ed="PL" n="1544A"/>
+Brugis est occisus a Burcardo servo suo coram
+sancto altari in quadragesima, cum psalterio in
+oracione procumbens, sacerdote sanctum canonem
+ad altare coram eodem principe decantante. Cum
+quo eciam occisi sunt. Themardus, castellanus de
+Broborgh et duo filii ejus Gillebertus et Walterus,
+dapifer quoque ipsius comitis nomine Walterus de
+Locres. Quo cognito, Ludovicus, Francorum rex,
+ad ejus ulcionem in Flandriam venit et multos de
+proditoribus de turri precipitari fecit et successorem
+Karolo ponit Willelmum, filium Roberti, comitis
+Normannorum, cognomento Cortheose, militem
+strenuissimum.</p>
+</div>
+
+<div type="textpart" n="79">
+        <head>1128.</head>
+<p>Willelmus, comes Flandrie, in obsidione Alost
+<pb ed="PL" n="1544B"/>
+vulneratus, infirmatur et monachus sancti Bertini
+effectus moritur et in ecclesia ad capud nepotis sui
+Balduini comitis sepelitur. Cui successit Theodericus,
+filius Theoderici, <emph>51</emph> ducis de Elzate, quem
+genuit ex Gertrude, filia Roberti, comitis Frisonis,
+relicta comitis Henrici Brussellensis. Hoc anno monasterium
+de Dunis cepit construi.</p>
+<p>
+          <emph> <hi>Incipiunt gesta Hariulphi, abbatis sancti Petri Aldenborgensis,
+contra abbatem sancti Medardi Suessionensis,
+Roma in presencia pape et cardinalium.</hi> </emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="80">
+        <head>1141.</head>
+<p>Aldenborgensis abbas Hariulpnus veniens Romam,
+prima die visitavit et officiis frequentavit basilicam
+beati Petri apostoli. Die secunda transiit in palacium
+Lateranense et secundum praeceptum ab episcopo
+<pb ed="PL" n="1544C"/>
+Noviomi acceptum primitus quesivit colloquium
+dompni Aymerici, summi cancellarii, probatissimi
+et ecclesiasticis legibus, palatinisque institutis adprime
+eruditi, a quo petivit consilium et auxilium
+dicens: Dompne venerande, vir dompnus noster
+Tornacensium et Noviomensium episcopus vobis rite
+benevolus mittit me ad vestram nobilem strenuitatem,
+ut primo omnium vobis offeram mee possibilitatis
+servitutem et ut vestro consilio precedam ante
+dompnum papam ad enarrandam totam adventus
+mei racionem. Nam quamvis ad dompnum papam
+omnis cause examinacio respiciat, vobis jure imponitur
+currus Israhel et auriga ejus. Quum vestra
+industria disponit omnia, componens minora, dirigens
+majora. Idcirco veniens opto ac peto uti benevolenciam
+<pb ed="PL" n="1544D"/>
+vestri consilii adipiscar, ut sic demum effectum
+veritatis et justicie promerear. Cancellarius
+ait: Frater, vel pocius Pater, non te nobis, sed nos
+tibi servire condecet, quum facies tua et canicies
+decora bonis similem te pretendunt. Idcirco queso
+ut caveas ne te aut per te nos verecundie jacula feriant.
+Abba pavefactus ait: De me pro Deo qualiter
+vobis verecundia veniret, qui novus adveniens et
+<pb ed="PL" n="1545A"/>
+omnibus ignotus <emph>52</emph> inter vos nihil gessi, unde
+vobis vel pocius michi, quamvis verecundia proveniat.
+Ille respondit: Quum tua senectus omnibus
+honori est et tuus sermo placidus ac facundus, nobis
+multum complacet, ideo cavemus et summo studio
+exoptamus, ut tecum totaliter agamus qualiter
+per te in omni loco odor bonus disseminetur et ille
+nequam sermo, qui ubique discurrit per te incipiat
+extingui, ut sicut hactenus dictum est, omnia venalia
+Rome, ita deinceps dicatur, omnia justissima
+Rome. Et hoc est quod prius dixi quum verecundia
+nos maneret, si te muneribus datis justificaremus,
+vel non datis promeremus. Proinde, vigilanter moneo,
+ne in Romano palacio, alicui persone aliquid
+des, aut promittas; quum si te novero fecisse et
+<pb ed="PL" n="1545B"/>
+nostro consilio et dompni pape carebis auxilio.
+Instanter enim contendimus ut hunc venenosum
+sibilum a nobis compescamus. Abbas dixit: Ultra
+modum insipiens essem, si contra mandatum vestrum
+faciens, consilio vestro me privarem. Sed tamen
+ad vestigia dompni pape veniens, quid aut
+quantum ponere debeo? Cancellarius dixit: Absit a
+vobis, ut illic aliquid ponere debeatis. Audiens hec
+abba, gavisus est multum, eo quod illi non suppetebat
+dativum. Tunc cancellarius Aymericus tenens
+manum abbatis, duxit illum ad consistorium palacii,
+ubi in tribunali residebat dompnus papa et cardinales
+a dextris ejus. Romanorum vero nobiliores calamistrati
+et cericis amicti circa vestigia ejus stabant
+vel sedebant. Ut autem viderunt cancellarium venientem,
+<pb ed="PL" n="1545C"/>
+mox surgentes fecerunt ei locum. Statim
+abbas provolvens se ad vestigia dompni pape, labiis
+vel oculis affixis, osculabatur pedes. Sentiens vero
+pontifex quam devoto et pio affectu abba se ageret,
+extensa manu levavit eum et dedit osculum, et requisivit
+dicens: Frater, quis es et unde vel qua causa
+te ad nos pertraxit? Videtur enim indecens ut homo
+tot dierum Romam venire cogeretur. Abbas respondit:
+Dompne multum indecens esset, nisi cause
+pondus impulisset; sed gravissimum pondus cause,
+portabile, nobis fecit pelagus vie. Ego enim sum
+abbas ille Flandrensis, quem dure insequitur
+dompnus abbas sancti Medardi Suessionensis, volens
+sibi subjicere nostrum locum, equidem nimis
+<pb ed="PL" n="1545D"/>
+injuste. Papa ait: Poterisne monstrare quod sit injuste?
+Abbas ait: Auxiliante <emph>53</emph> Deo confido et presumo
+me ostendere posse. Tunc abbas obtulit pontifici
+litteras episcopi Noviomensis et litteras abbatis
+Clarevallensis. Tunc papa dixit: Et est sanus ille
+nobis karissimus frater? Abbas non plane intelligens
+de quo papa requireret, dixit: Sanos et incolumes
+illos dimisimus. Papa dixit: Deo gracias.
+Tunc abbati dixit papa: Vade modo et provide tibi
+hospicium; cras vel sequenti venies ad nos et audiemus
+te. Episcopi ibi tunc presentes dixerunt:
+Vere dignus est audicione. Erant vero ibi tunc episcopi:
+archiepiscopus sancti Rufine, episcopus Hostiensis,
+episcopus Sigmensis, episcopus Ferentinus,
+episcopus Tuscanus et abbates plures, quorum una
+<pb ed="PL" n="1546A"/>
+vox hec erat: Ut dompnus papa misericorditer abbatem
+tractaret. Sed et nobiles Romanorum dixerunt:
+Per Dominum Deum multum peccatum fecit qui
+talem seniorem fatigari coegit. Abbas vero adorans
+papam recessit et ivit in hospicium non longe a palacio.
+Diebus vero sequentibus assidue frequentavit
+palacium, intrans et exiens et obtutibus pontificis
+seu cardinalium conventibus se ingerens, quatenus
+ipsa inoportunitate papam sollicitaret ad audiendam
+causam. Qui sepe dicebat abbati hylari vultu et benigno:
+Dompne abba, quomodo vobiscum est? Ille
+alacriter respondebat: Dompne, bene, et melius erit
+si vestra munificentia me respexerit. Papa dicebat:
+Sustine, nec fatigeris, quia quantum poterimus tuam
+voluntatem habebis. Non est enim usus nostre curie,
+<pb ed="PL" n="1546B"/>
+ut venerabilis persona huc veniens cicius remittatur,
+quin potius remorando et inter nostros spaciendo
+discat que non novit et agnovit dominacionem Romanorum
+equanimiter pati. Abbas dixit: Dompne, si
+tali intencione me differtis, in hoc gaudebo, sed vereor
+ne sacculus inanis victum neget diu moranti.
+Papa ait: Serva tibi reversuro victum, nam quandiu
+hic remanes potes convivari nobiscum. Abbas
+inflexo vultu ait: Grates ago tante promissioni.</p>
+<p>Cardinales igitur, Aymericus cancellarius, Gerardus
+sanctae Crucis, Ivo sancti Laurentii, Guido
+Pisanus, Gregorius centu et alii pociores sepe confabulabantur
+abbati. A quibus potissimum flagitabat
+ut dompno pape suggererent et suggerendo insisterent
+quatenus misertus abbatis locum et diem statueret.
+<pb ed="PL" n="1546C"/>
+Qui et publice dicebat: Vere Dompne si placeat
+vobis, valde dignum <emph>54</emph> ducimus audire et
+modificare causam ejus. Tandem nona die adventus
+sui posuit ei dompnus papa diem et locum, scilicet
+in cubiculo suo et convocatis cardinalibus, introductus
+est abbas in idem cubiculum, jussusque est
+sedere in scabello pedum pontificis, ubi sedebat et
+cancellarius, Tunc dompnus papa ait abbati: Vere,
+frater, compatimur et condolemus tibi, quam multum
+laborastis, contra vires etatis tue, nimiumque
+fatigatus es. Et ecce gracia tui convocavimus fratres
+nostros quibus coram referes rationes adventus tui
+et nos libenter audientes decernemus de consilio
+quid facto opus sit. Abba adorans papam ait:
+<pb ed="PL" n="1546D"/>
+Dompne pater, Domino omnipotenti gracias ago,
+quod misit in cor vestrum hanc dulcedinem ut tam
+benignam mihi impendere dignemini pietatem. Sed
+ut apcius sensiatis dolorem ne ducatis indignum
+audire meum quem parabolice induco sermonem.</p>
+<p>Vir junior etate duxit sibi sponsam omni libertate
+perspicuam, quam in eadem libertate favit et tenuit
+annis XXXV et mensibus V et ecce derepente consurgens
+quidam ferox adversarius dicit sponso jam seni:
+Servus michi eris quia sponsa tua in ancillam competit
+mihi. Cui sponsus quondam juvenis modo vetulus
+rudet. Cum patrum tuorum nullus unquam
+mei sit dominator, unde tibi hoc ut mei domineris?
+Ille tumide ait: Industria mea adquisivi te, nec
+poteris resistere, quum romanus papa jugo meo
+<pb ed="PL" n="1547A"/>
+supposuit colla tua. Cui inquid: Si dompnus papa
+jugum tuum imposuit collo meo, adhuc est in spe, nec
+est in re; certus sum enim quod ignorans fecit:
+inde restat ut excurram ad dompnum papam et
+utrum ita sit discutiam. Stomachatus ille ait: Tu discuties
+moribunde? jam halitum trahis extremum et
+requires curiam romanorum? Ille ait: Plane de mendaciis
+tuis arguam te et dolos excogitatos in presencia
+romanorum statuam ante faciem tuam. Huc usque
+parabola, quam sequitur explanacio verisimillima.</p>
+<p>Vir junior ducens sponsam signat abbatem de
+Aldenborgh, qui etate quidem junior promotus est
+canonice in officium abbatis, libere quidem et absolute;
+id est, sine fuco et macula alicujus contradictionis.
+Denique XXXV<hi rend="superscript">t</hi>º ordinacionis ejus anno,
+<pb ed="PL" n="1547B"/>
+surrexit dompnus abbas sancti Medardi <emph>55</emph> Suessionensis
+instigatus tam proprio zelo quam duorum
+clericorum, Rodulphi et Goduini insidioso dolo et
+impetravit a romano papa obliquas litteras quibus
+abbas Aldenborgensis urgeretur exire de loco suo.
+Papa vero non advertens in hoc quippiam doli, nec estimans
+abbatem sancti Medardi sibi velle mentiri, dedit
+litteras postulatas, que delate sunt abbati Aldenborgensi
+prima die mensis augusti. Senciens et cernens
+ille inopportunitatem et maliciam tante fraudis properanter
+cucurrit ad presentiam dompni pape Innocentii
+et facunda veritate denudavit exquisita contra se
+machinamenta abbatis Suessonici. Quibus auditis misericors
+utrisque condoluit sed dissimiliter: nam Aldenborgensi
+de sua injusta fatigacione, Suessonico
+<pb ed="PL" n="1547C"/>
+condoluit, quod cor ejus hostis antiquus tanta potuerit
+obligare fraudis nimietate. Hiis finitis papa dixit:
+Audivimus tuam parabolam, audivimus parabole
+explicationem et cernimus quod ad hoc tendit tuum
+studium, ut sponse diu conservate nullum ante nos
+fiat divorcium. Abbas ait: Si male convictus sum
+non recuso divorcium, si autem bene, quis nos separabit?
+Magis incumbit vobis prava rescindere,
+quam in Christo fundata dissipare. Papa dixit:
+Primo die adventus tui, promisisti te ostensurum
+de abbate sancti Medardi, quod injuste adversaretur
+tibi. Unde age nobiscum et dic quo nomine
+sancti sit sacratum oratorium vestrum. Abbas dixit:
+Sub honore duorum vestrorum, ymmo nostrorum
+<pb ed="PL" n="1547D"/>
+beatorum videlicet, Petri et Pauli apostolorum sacratum
+fuit oratorium nostrum. Fundus terre et
+ecclesia inibi fundata de jure Tornacensi ecclesie et
+de feodo comitis Roberti extitit et ad ecclesiam
+sancti Medardi nullatenus unquam pertinuit. Ecce
+veni, ecce laboravi, ob hoc peto ut vestra serenitas
+audiat me et compaciatur mihi. Sanctissimi romanorum
+pontifices, qui martirio vitam finierunt, in
+decretis suis statuerunt ut nemo absens condempnetur.
+Et ubi fuit sancte Romane ecclesie provisio
+sincera, quin contra primum decreta absentem me
+condempnatis? Papa dixit: Non te condempnavimus,
+sed libenter et honoranter te accipimus et audimus.
+Abbas dixit: Quando me non vocato vel audito ecclesia
+mihi canonice commissa spoliastis et alteri
+<pb ed="PL" n="1548A"/>
+sine examinacione contulistis, tanquam dampnatum
+me tenuistis.</p>
+<p> <emph>56</emph> Dominus papa dixit: si quid ignoranter circa
+te actenus erratum est, hoc totum rejicimus et tu
+rejice, sed et parce nobis, et de cetero prout compertum
+habuerimus veritatis justiciam gratanter tibi
+faciemus. Abbas ait: Grates Deo et vobis pro beneficiis
+factis et faciendis. Verum tamen istud nolo
+vos ignorare quod veniens de Flandria Romam
+quecumque gravia vel impossibilia pertuli, excellentia
+vestre michi majestatis incussit. In tota certe
+gente Francorum non erat potestas aut dominatio
+que me cogere posset Romam venire, sed magisterium
+apostolatus vestri, cui omnis homo subjici debet,
+me ut huc venirem pertraxit. Papa stupens ac
+<pb ed="PL" n="1548B"/>
+pene indignans erecta dextera signavit se dicens:
+Frater, pro Deo, quid dicis? Cancellarius in eodem
+scabello residens ait: Dompne abba, videte quoniam
+caute loquamini. Abbas dixit: Dompne pater, ex
+quo littere vestre, non vestre, quia false, sed vestre,
+quia vestro signo munite, michi allate fuerunt,
+nimio zelo zelatus sum pro injuria sancte romano
+ecclesie, vestrique nominis sub quo ille littere signate
+fuerant, quum omni dolo, omni mendacio,
+omnique fallacia plene fuerant et inde magis scandalizatus
+sum et conturbatus, quod ipse littere omni
+veritate carebant et tamen Domini apostolici bullam
+habebant. Sed licet ita fatear, romane tamen puritati
+nullam omnino fallaciam imputo, sed graviter ut nefas
+pacior, quod quelibet persona tam impudens fuerit
+<pb ed="PL" n="1548C"/>
+ut tam apertis mendaciis non horruerit fedare aures
+vestras, vos seducendo et me participare festinando.
+Ad hec dompnus papa ait: Recita nobis
+ipsas litteras, ut sciamus an merito fueris conturbatus.
+Tunc abbas recitavit: Innocentius episcopus
+servus servorum Dei, dilecto filio Hariulpho,
+Aldenborgensi abbati, salutem et apostolicam benedictionem.
+Non est laudandum quod altare contra
+altare erexeris et a fideli servo dissentiens commissum
+tibi talentum non augmentare sed in terram
+obruere studueris. Itaque, quum monachus sancti
+Medardi Suessionensis quondam fueris et a tua
+professione recedens, cellam in prioratum tibi
+commissam abbaciam tua tibi astucia feceris sancti
+Medardi monasterium tua obedientia, suaque ecclesiastica
+<pb ed="PL" n="1548D"/>
+spoliaveris, mandamus tibi auctoritate apostolica,
+ut, deposito baculo, abbati sancti Medardi
+te <emph>57</emph> ut suum monarchum, sibique jure obedientem
+celerius restituas, et capitulo fratrum sancti
+Medardi ecclesiam quam tulisti restituas.</p>
+<p>Ecce littere, ymmo ecce gravia mendacia, que
+luce clarius patet nunquam ita fuisse. Nam sancti
+Medardi monachus nunquam fui, cellam vel prioratum
+a capitulo vel ab abbatibus sancti Medardi
+nunquam accepi, a monasterio sancti Medardi nunquam
+vel unius oboli quadrantem tenui aut possedi.
+Salutem vero et benedictionem que primo versu
+littere sonuerunt amavi et adoravi atque super aurum
+et topazion dilexi, quum hiis anima mea impinguata
+plurimum exultavit. Sed qualiter ferre potui
+<pb ed="PL" n="1549A"/>
+vituperium tam immane et injuriam tam importabilem
+ut viderem vel nossem sacras aures summi
+pontificis sic infectas sibilo mendacii ut de culmine
+romani apicis transmitteret litteras in ultimos fines
+Flandrie regionis. Litteras dico veritate vacuas,
+falsitate plenas, opprobrium mittentis ubique resonantes.
+Tunc Dompnus papa ait: Eia! frater, si te
+sancti Medardi Monachum fuisse tanto tempore denegas,
+oportet ut dicas de quo monasterio in abbatem
+te credamus assumptum. Abbas ait: De monasterio
+optime vobis noto et sancte romane ecclesie
+familiaritate tota olim devotione applicito, id est,
+sancti Richarii de Pontivo, ubi sub anno dominice
+incarnationis mº cº vicesimo primo, indictione
+xiiij, contigit advenisse vobiscum dompnum Petrum
+<pb ed="PL" n="1549B"/>
+presbyterum Leonis; in eodem loco per dies xiij
+conversando; ubi vobis ambobus et clientibus vestris
+laute fuit ministratum; ubi eciam abbas Anscerus
+me ad obsequium vestrum invitavit, cum jam
+annos XVI<hi rend="superscript">i</hi>
+          <hi rend="superscript">m</hi> in cura abbacie expendissem. Ex illo,
+inquam, monasterio sub tempore Domini Paschalis
+pape II per Baldricum, Tornacensem episcopum,
+nec non per Lambertum, suum archidiaconum, postulatus
+et ab Abbate A. absolutus et sancte Tornacensis
+ecclesie condonatus ad ordinem abbacie, premissa
+fratrum electione, canonice processi, cum
+jam in eodem loco ante me duo abbates prefuissent
+Arnulphus et Gervinus, in quorum ordinacionibus
+sancti Medardi ecclesia nec consilium, nec auxilium
+prebuit, siquidem ad illam nichil pertinuit. Et papa
+<pb ed="PL" n="1549C"/>
+tunc intulit: Et illius vestri loci quis fuit fundator
+aut edificator? Abbas respondit: Dompne <emph>58</emph> illum
+locum, quantum ad cultum religionis fundavit quidam
+Dei servus nomine Arnulphus. Papa ait: Et
+quis fuit ille Arnulphus? Abbas ait: Episcopus fuit
+Suessionensis. Papa ait: Ante episcopatum qualis
+homo fuit? Abbas ait: Sancti Medardi monachus
+fuerat. Papa dixit: Cum dicis eum fuisse sancti
+Medardi monachum et loci vestri fundatorem,
+oportet proinde ut fatearis sanctum Medardum vestri
+loci possessorem. Abbas respondit: Nequaquam,
+o Domine, quia aliter currit ordo gestorum. Et imploramus
+ut placeat vobis audire, liceatque nobis referre
+rei continuacionem. Papa dixit: Nos tibi libenter
+<pb ed="PL" n="1549D"/>
+concedimus ut veritatem prosequaris, ita ut et nos
+de tua narracione sentiamus notitiam veritatis.
+Abbas respondit: Vir domini, sanctus Arnulphus
+nobilis genere, nobilior moribus, postquam militiam
+secularem reliquit, apud sanctum Medardum
+monachus fuit. Sanctitate autem et virtute plenus,
+de vita claustrali se redegit ad arduam vitam reclusionis,
+unde in abbatem assumptus, locum totum
+copia rerum et legibus mox reparavit. Vocatus
+autem vel pocius jussus a rege Philippo cum armata
+milicia in expedicione contra regis hostes exire,
+maluit in cellam reclusionis secedere. Consequenti
+tempore Gervasius, dapifer regis, carnalem suum
+germanum in ecclesia Suessionensi statuit episcopum
+sine electione cleri vel populi, et sine concilio
+<pb ed="PL" n="1550A"/>
+Romane vel Remensis ecclesie. Cujus introitus
+haud canonicus et vita nimis indecens brevi patuit
+dompno pape Gregorio septimo, qui non distulit
+Ursionem deponere et virum Dei Arnulphum reclusum
+in prefata ecclesia episcopum subrogare. Papa
+dixit: Ecce, monstrasti istum Arnulphum sanctum
+fuisse episcopum, sed quomodo ad locum vestrum
+fundandum pervenerit non monstrasti. Abbas dixit:
+Parata est monstratio, si presto sit audicio. Pontifex
+ait: Exequere. Tunc abbas: Comes, inquit,
+Rodbertus a suis proditus et sue prodicionis rancore,
+exacerbatus ipsum sue mortis reatum retorsit
+in quosdam nobilium clericorum, quos a Flandria
+expulit et officiis atque honoribus spoliatos, ad
+sanctam romanam ecclesiam convolare coegit. Quorum
+<pb ed="PL" n="1550B"/>
+afflictioni compaciens dompnus papa, misit
+virum Dei Arnulphum episcopum ad comitem Rodbertum
+pro reconciliacione eorumdem clericorum. <emph>59</emph> 
+ Quibus digne pacificatis subiit in mentem
+ipsius comitis et quorumdam optimatum, id est,
+Everardi Tornacensis et fratris suis Cononis atque
+Balduini Gandensis, ut eidem viro Dei ydoneam
+mansionem circa ecclesiam sancti Petri apostoli
+apud Aldenborg ordinarent. Vir autem Domini rectus
+et simplex de manu comitis illud donum recusavit
+omnino; quapropter evocatus a comite, tum
+temporis, Tornacensis episcopus, nomine Radbodus,
+iniit concilium cum clero suo et disposuit
+consultans quod ecclesiam sui juris alicui non traderet,
+nisi sub tali condicione ut statim abbacia
+<pb ed="PL" n="1550C"/>
+monachorum in eodem loco fieri inciperet. Abbacia
+utique, non cella. Precavebat enim jam tunc ne
+propter sanctum Arnulphum, quondam sancti Medardi
+monachum, aliqua querela moveretur; hiis
+dictis siluit abbas parumper et resumens dixit ad
+dompnum papam: Ecce, reverendissime pater, tali
+principio fundatur locus noster, nec sancto Medardo
+competit, nec a sancti Medardi abbatibus
+usque modo unquam repetitus fuit. Si quidem
+abbas iste Suessonicus nullam omnino justicie fiduciam
+habuit, sed instigatus a duobus clericis nostris
+insidiatoribus, hoc inconsulte presumpsit,
+qui dicebant ei: Quid tardatis? quid pavetis? Abbas
+iste permortuus non contradicet vobis. Clamate tamen
+<pb ed="PL" n="1550D"/>
+et recipietis totum. Non sunt vires, non sunt
+opes quibus vobis resistatur. Viriliter agite et videbitis
+corda eorum concuti forti pavore. Talibus
+incitamentis accensus dompnus abbas Medardensis
+et nostrarum rerum vel virium penuriam sperans
+fore victoriam suam, induit se armis mendacii.
+Nec timuit fallere summum pontificem, dummodo
+tali lucraretur rem indebitam sibi et nomen sibi acquireret
+fecisse quod antea nemo fecisset. Quod ut
+subtilius cernatis testamentum episcopi Tornacensis
+ab initio decretum simul et ipsius Arnulphi imploro
+ut coram legi jubeatur. Lecta sunt duorum munimenta
+episcoporum Radbodi et Arnulphi, quibus
+recitatis et diligenter consideratis dixit abbas ad
+papam: Ecce dompne, oculi vestri vident et aures
+<pb ed="PL" n="1551A"/>
+vestrae audiunt, sed et dompni Cardinales aperte
+percipiunt quod scriptura ista in presenti recitata
+sancto Medardo vel suis abbatibus omnino nichil
+attribuunt. Papa dixit: Vere nichil. Presentes ibi
+tunc episcopi cum Aymerico cancellario dixerunt:
+Ista munimenta <emph>60</emph> valde prohibent, ut abbati
+sancti Medardi nunquam amplius contra loquatur.
+Tunc abbas multum gavisus adoravit papam et conventum
+et postea dixit: Domini, de vobis post apostolos
+scriptum est: Nimis confortatus est principatus
+eorum. Et idcirco ille littere tantum me terruerunt
+ut nulla racione anima mea quiescere posset,
+nisi ego ipse tantillus ad vos venirem et argumenta
+falsitatis tenoremque veritatis vobis presens
+intimarem. Etenim in omni terra nesciebam personam
+<pb ed="PL" n="1551B"/>
+ante quam potuissem enucliare casus meos
+nisi romanum pontificem Christi vicarium, successorem
+Petri et omnium ecclesiarum patronum. Nam
+si considerans meam imbecillitatem, ad presentem
+curiam non venissem, appetitor nostri loci contemptorem
+me fortassis finxisset et vinculum excommunicationis
+in me initi elaborasset. Tunc dompnus
+papa ait: Ecce quamvis supra vires laboraveris,
+quamvis contra votum tuum res tuas expenderis,
+multum bene fecisti quod ecclesiam romanam expetisti.
+Ideo et nostram habebis graciam et tuam causam
+invenies prosperam, quam non titubando, sed
+docte progrediendo rationabiliter gestorum aperuisti
+nobis veritatem et in tuis verbis nullam ostendisti
+ambiguitatem. Amodo tam securus quiesce et volumus
+<pb ed="PL" n="1551C"/>
+ut deinceps nemo te compellat Romam venire.
+Abbas ait: Honorande pater, quum quidem magnificentia
+vestra magna est super me, opto ut eamdem
+in qua ordinatus sum mihi et successoribus meis
+confirmetis libertatem, ut locus noster qui modo
+premitur injuste, vestro privilegio munitus amplius
+non valeat vacillare. Papa dixit: Duo sunt que nobis
+et tibi resistunt, quod ecclesia tibi commissa
+presenti calumpnia premitur et tui episcopi petitio
+non habetur. Tue vero libertati simul et tui loci libenter
+assentimus, et necesse est ut sic tuam causam
+componamus qualiter et tu pace nostra gaudeas
+et instans adversarius locum juste querele invenire
+nequeat. Unde opus est ut te remoto, consilium cum
+<pb ed="PL" n="1551D"/>
+precibus nostris ineuntes ordinemus et tuam quietudinem
+et nostram defensionem. Et quia tibi nimium
+compatimur, id properanter expediemus. Hiis
+ita peroratis discessum est.</p>
+<p>Die sequenti jussit dompnus papa vocari abbatem
+et jussit cancellario ut abbati nunciaret consilium
+quod inventum esset. Dixitque cancellarius <emph>61</emph> abbati:
+Dompne frater, noster Dominus apostolicus
+cum tota curia sollicitatur pro vobis et pro vestra
+causa, si vultis acquiescere, ita est ordinatum ut
+salvo per omnia statu vestro eligantur tres religiose
+persone de terra Francorum, quibus Dominus papa
+sic injungat negocium vestrum, ut si ille vester molestator
+silere noluerit, coram illis personis proclamet
+et ipsi judicent inter vos, sitque illorum judicium
+<pb ed="PL" n="1552A"/>
+ratum atque irreprehensibile. Hoc vero ita
+fieri propter vestram commoditatem excogitavimus
+et ne Romam repetere egeatis, magnopere cavemus:
+nam dominus papa totaque simul curia ista
+vobis nimium condescendit, quin et vultu et sermone
+nobis omnibus complacetis. Et hoc quod secus
+pedes dompni nostri sedetis, honoris est delacio
+et eligendarum personarum optio in vestro ponitur
+arbitrio. Inclinando vultum respondit abbas: Per
+omnia gracias agens magis volo et opto ut dompnus
+papa seu curia sua hanc electionem faciat, sic tamen
+ut notos adversarios non opponat. Papa dixit:
+Et qui sunt tibi adversi? Respondit abbas: Dompnus
+Cathalaunensis et dompnus Atrebatensis. Papa
+subridens ait: Nos istis bene credimus et de illorum
+<pb ed="PL" n="1552B"/>
+veritate atque religiositate confidimus, quod nunquam
+tibi aliquid injustum facient. Abbas ait:
+Quamvis valde boni, tamen michi suspecti sunt;
+Cathalaunensis, quia sancti Medardi abbas fuerit,
+Atrebatensis, quia totam istam molestiam ipse concitaverit.
+Et ut Jeronimus dicit: Quid opus est
+certa relinquere et incerta sectari. Habet Francia
+alios viros non inferioris gratiae quorum judicium
+non pavesco. Papa dixit: Si hos rejicis, quos accipis?
+Respondit abbas: Si liceat dompnum Morinensem,
+dompnum Carnotensem et aut Laudunensem
+vel Suessionensem, accipio. Cancellarius ait: Non tibi
+dabitur dompnus Carnotensis, quia et a te longinquus
+et romanis negociis occupatissimus est. Nec Laudunensem,
+quum obtinuit ut nullo sibi causa preter
+<pb ed="PL" n="1552C"/>
+propria imponatur. Suessionensem idcirco non damus,
+ne inter ipsum et sancti Medardi abbatem litem
+aut discordiam seminasse dicamur. Provide
+bonos viros, qui sine simulacione judices episcopos
+vel abbates et quibus nulla suspicio ab aliqua parte
+imponatur, et sint judices hujus negocii. Abbas alacrior
+dixit: Libenter accipio dompnum abbatem
+Clarevallensem et abbatem sancti Remigii Remensis
+et abbatem <emph>62</emph> Cysterciensem. Cancellarius ait:
+Dominus papa non permittit fatigari abbatem Clarevallis
+quia egrotus est; abbas Cysterciensis, quia
+longinquus est; abbas sancti Remigii nimium vicinus
+est, et succenseretur ei si faveret tibi. Si juvaret
+alterum, diceretur fecisse ob copiam deliciarum:
+<pb ed="PL" n="1552D"/>
+sed esto; accipe dompnum Morinensem, simulque
+Atrebatensem et abbatem Premonstratensem. Abbas
+ait duos laudo, tercium si possim recuso, id est
+episcopum Atrebatensem. Papa dixit: Quid metuis
+de ipso, cum nos illum religiosum et sani consilii
+virum esse senciamus. Abbas ait: Idcirco metuo,
+quum pertinax est in zelo suo et imputatur ei instigacio
+hujus laboris mei. Papa ait: Admitte illum
+et nos spondemus quod tibi nullum inferet detrimentum.
+Rediens autem cum pace in Flandriam
+quia pervius est, visitabis eum et dices illi salutem
+ex me, adjiciesque: Dompne, Romanus pontifex
+indicit vobis sub ea fiducia quam habet de vobis ut
+nullatenus michi noceatis. Tunc abbas ad papam
+ait: Domine pater et tocius pastor, quandoquidem
+<pb ed="PL" n="1553A"/>
+vobis ita placet, licet valde nociturum admitto illum
+ob hoc ut intelligatis quod sic ut devotus filius
+vobis obedio. Papa dixit: Recte dicis et rectius
+agis, idcirco omnes favemus tibi. Itaque postquam
+sic dictum vel factum fuit jussit papa cancellario
+scribere litteras eidem abbati tribuendas et convertens
+papa vultum suum ad cardinales dixit eis voce
+clara: Mea fide homo iste magnifici cordis est. Cardinales
+dixerunt: Vere constanter et honeste atque
+curialiter peregit causam suam. Abbas ait: Domine,
+si me boni cordis esse sentitis, eo promptius
+bene michi facere debetis. Papa dixit: Vere nos
+tibi faciemus quecunque salva justicie romane prevaluerimus.</p>
+<p>Alia die cum venisset abbas ante conspectum
+<pb ed="PL" n="1553B"/>
+dompni pape, dixit illi subridens: Quid nunc frater:
+Vidisti litteras tibi factas? Abbas respondit:
+Domine, non vidi. Ecce, ait, apud cancellarium
+sunt; si vis, vade, et vide et renuncia nobis an
+tibi placeant. Ille abiit, vidit, legit, et renunciavit
+dicens: Bene placerent si dompnus Atrebatensis
+remotus fuisset; nam timor ille qui me semel cepit,
+a pectore nunquam recedit. Papa dixit: Tibi
+nostro concessu, duorum electio data est, minus
+non decet quam ut vel unius electio nobis tribuatur.
+Abbas ait: Et unius et omnium <emph>63</emph> electio vestro
+consistat arbitrio. Papa ait: Bene dicis, sed primo
+affectu te precamur et monemus, quum quidem moriturus
+es, ut animam tuam non perdas pro causa
+ista, sed si aliquid veritatis justitia tibi nota est,
+<pb ed="PL" n="1553C"/>
+quod sancti Medardi esse debeat, fatere nobis vis
+aperte. Vis secretius et nos bonam cum abbate illo
+tibi componemus concordiam nec aliqua ratione
+paciemur tuam inhoneste tractari caniciem? Tunc
+consurgens abbas stetit et ait: Domine pater et
+pastor tocius orbis, audite obsecro et intendite michi.
+Per illam vere fidei soliditatem in qua Petrus
+fundatus erat cum dixit: Tu es Christus filius Dei
+vivi, quod ego in causa ista justitiam ecclesie sancti
+Medardi nunquam scivi vel agnovi. Cum enim
+certissimum habeam beatum Medardum esse preciosum
+Domini confessorem cur res ejus minuerem
+vel negarem cum scirem inde mihi provenire dampnacionem.
+Absit hoc a me, absit ab omni Christiano
+ut tanta vesania me existimet occupari.
+<pb ed="PL" n="1553D"/>
+Cancellarius dixit ad papam: Vere Domine, licet
+non premeditatus, honestissime vobis et toti curie
+vestre satisfecit. Ob hoc judicamus quod causa ejus
+verax et justa debet haberi, quum non scrupulose
+sed luculenter ante vos et coram vobis cause sue
+raciones disseruit et nullum verbi anfractum offendit
+sed omnes sermones recto tramite decucurrit.
+Papa ait: Benedictus sit a Deo et a nobis. Abbas
+dixit ad Dominum papam: Recessurus peto ut confessionem
+meorum reatuum audire dignemini, ut
+qui peccator adveni, per vestram absolutionem purgatus
+abscedam. Cancellarius ait: Mea fide, rem
+justam petit. Papa adjecit: Libenter facimus. Abbas
+dixit: Si facitis, tollite moram. Ait papa: Fiat,
+<pb ed="PL" n="1554A"/>
+ecce sequere me. Statim surgens secessit in locum
+secretissimum: quem abbas insecutus fecit confessionem,
+accepit absolutionem et benedictionem
+et exire voluit. Papa subsistens ait: Volo frater et
+peto ut fratres nostros karissimos ex me salutes et
+de nostra incolumitate illos letifices, Abbas ait: O
+quam libenter si scirem qui sunt illi et si loca illorum
+pervia michi forent. Papa ait: Non quero ut
+deseras viam tuam, sed si forte etiam per annum
+tibi occurrerint memor esto petitionis mee. Abbas
+ait: Si placet, dicite qui sint? Et papa: Dompnus
+Lingonensis, dompnus Antisiodorensis, Carnotensis,
+Cathalaunensis, Atrebatensis, <emph>64</emph> Morinensis,
+Suessionensis, Laudunensis. Abbas ait: Et quare
+preteritis dompnum Noviomensem, cum vita ejus
+<pb ed="PL" n="1554B"/>
+nobilis reliquis sit utilior? Papa ait: Non pretereo,
+sed dilectas salutes illi mando. Abbas ait: De episcopis
+vobis cura, abbates prorsus spernitis? Papa
+ait: Et abbates et omnes religiosos exopto in Domino
+salutari, precipue de Claravalle et similes illis.
+Abbas dixit: Abbas sancti Remigii valde dignus
+est a vobis salutari, quum locum illum prout valebat
+tantumdem melioravit. Studiose ait: Illum et
+reverenter saluta, quum optime se exercuit in domo
+Domini. Quam maxime hoc deprecor ut venerandum
+fratrem et amicum nostrum Hugonem, Premonstratensem
+abbatem, sublimiter et sollicite salutes,
+illique pro beneficiis nobis ab eo sedulo impensis
+magnas grates vice nostra respondeas. Abbas
+ait: Domine, si vobis placet ut tantopere a me vice
+<pb ed="PL" n="1554C"/>
+vestra salutetur, tunc oportunum michi erit ut per
+eum locum redeam et illi paternitatis vestre mandatum
+presenti presens exhibeam. Papa ait; Optime,
+agis, nec aliquid poteras nobis impendere magis
+graciosum. Abbas dixit: Forsan dubitabit a vestra
+celsitudine talia michi fuisse imposita, nisi aliquod
+aptum signum ab ore vestro prolatum illi pretulero.
+Papa dixit: De libro sancti Augustini, de civitate
+Dei, quem bene scriptum, pulcre ligatum et ornatum
+nobis transmisit grates multas referimus. Et
+apud illos, nec Dominus, nec pontifex esse querimus
+sed inter fratres unus eorum esse et permanere
+exoptamus. Si quid tamen ex officio nostro illis
+prodesse potuerimus, revera ad hoc impigri et alacres
+<pb ed="PL" n="1554D"/>
+inveniemur. De cetero ut pro nobis et pro romana
+ecclesia apud Deum invigilent optamus et deprecamur.
+Pax tibi.
+</p>
+      </div>
+
+<div type="textpart" n="81">
+        <head>1159.</head>
+<p>Theodericus, comes Flandrie, tercia vice ab Jerosolimis
+revertitur. Sibilla autem comitissa uxor
+ejus ibi remansit et habitum religionis, consentiente
+viro, apud sanctum Lasarum sumpsit, ubi sancto
+fine quievit.</p>
+</div>
+
+<div type="textpart" n="82">
+        <head>1160.</head>
+<p>Matthaeus, filius Theoderici, comitis Flandrie, filiam
+Stephani, olim regis Anglie, sororem predicti
+comitis Bolonie jam defuncti, abbatissam <emph>65</emph> raptam
+de monasterio ubi erat Deo consecrata per
+violenciam Henrici, regis Anglorum, ducit uxorem
+<pb ed="PL" n="1555A"/>
+ et per eam obtinet comitatum Bolonie. Qua de causa
+a Sampsone, Remorum archiepiscopo et omnibus
+suffraganeis ejus excommunicatus est et a patre suo
+Theodorico comite et fratre Philippo, propter castellum
+Lens, quod adversus eos jure hereditario repetebat,
+nimium injuriatus.</p>
+</div>
+
+<div type="textpart" n="83">
+        <head>1178.</head>
+<p>Philippus, comes Flandrie, octobri mense reversus,
+a suis Flandrensibus favorabiliter est susceptus.
+Inter quos Brugenses oppidani piscem monstruosum
+jam pridem a piscatoribus captum et sale
+conditum obtulerunt. Habebat enim ad similitudinem
+avis rostrum permaximum et super caput cartillaginem
+gladio simillimam.</p>
+</div>
+
+<div type="textpart" n="84">
+        <head>1179.</head>
+<p>
+          <pb ed="PL" n="1555B"/>Rome celebratum est famosum concilium ab Alexandro
+papa. Philippus, filius Ludovici pii et religiosi
+regis Francorum, cum filiam Balduini comitis
+Haynonensis, neptem Philippi, comitis Flandrie,
+ex sorore duxisset uxorem, in festo Omnium Sanctorum
+Remis ab avunculo suo Willelmo, archiepiscopo
+Remorum, coronatur in regem.</p>
+</div>
+
+<div type="textpart" n="85">
+        <head>1180.</head>
+<l>Pons Aldenardi factus fuit arte Gherardi.</l> 
+<l>Ac ope Liberti duplici, de munere certi,</l>
+<l>Annus leticie fuit octogesimus m. c..</l> 
+</div>
+
+<div type="textpart" n="86">
+        <head>1181.</head>
+<p>Sanctus Folquinus, episcopus Morinensis, sanctitate
+preclarus, qui, in ecclesia sancti Bertini corpore
+quiescit, a duobus episcopis, dompno videlicet
+<pb ed="PL" n="1555C"/>
+Desiderio Morinensi et Petro Thelonensi, e veteri
+scrinio in <emph>66</emph> quo multis annis jacuerat, tertio
+transfertur et in novo feretro a dompno Symone abbate
+predicti loci honorifice fabricato recunditur,
+anno a transitu ejusdem sancti CCCº XXVIº, VI Junii.
+Alexander papa obiit, cui successit Lucius.
+Hoc anno orta est magna discordia inter Philippum,
+regem Francie et Philippum, comitem Flandrie.</p>
+</div>
+
+<div type="textpart" n="87">
+        <head>1185.</head>
+<p>Philippus, comes Flandrie, missis legatis in Hyspaniam,
+uxorem duxit filiam regis Portugalie,
+Mathildem nomine. Philippus, rex Francorum, instinctu
+Balduini, comitis Montensis in Philippum,
+comitem Flandrie, iterum insurgit; qua de re idem
+<pb ed="PL" n="1555D"/>
+Philippus, auxilio fretus Philippi, Coloniensis archiepiscopi,
+terram comitis Montensis ingreditur,
+eamque rapinis et incendiis magna ex parte depopulatur.
+Quod comperto, rex Francorum cum exercitu
+suo Viromandiam ingreditur, accedensque ad
+castrum quod Mons Desiderii dicitur, ipsius suburbana
+succendit; deinde Henrico rege Anglie mediante,
+vel pocius hyemis asperitate, qui jam instabat
+compellente, unusquisque ad propria est reversus.
+<pb ed="PL" n="1556A"/>
+Philippus, rex Francorum, non contempnende
+probitatis juvenis, cum exercitu suo Viromandiam
+ingreditur. Cui cum exercitu suo Philippus, comes
+Flandrie, usque Ambianis occurrit; sed comes non
+minus regie majestati quam proprio honori deferens,
+populorum eciam cedem coram Deo et hominibus
+sibi imputari formidans, partem Viromandie regi
+concessit, ut residuum sibi in pace tenendum confirmaret.
+Henricus rex, filius Frederici imperatoris,
+qui futurus sperabatur imperator, amitam regis
+Sicilie duxit uxorem.</p>
+</div>
+
+<div type="textpart" n="88">
+        <head>1188.</head>
+<p>Philippus, rex Francorum et Henricus, rex Anglie
+et comes Flandrie Philippus exhortacione Henrici,
+Albanensis episcopi, sedis apostolice legati,
+<pb ed="PL" n="1556B"/>
+cruces assumunt post Domini nativitatem. Idem vero
+episcopus postquam <emph>67</emph> totam Germaniam et Galliam
+ad vindictam Jerosolimitane destructionis armaverat
+et orationes publicas a dompno papa Gregorio
+institutas universis ecclesiis observandas tradiderat,
+tandem in Flandriam veniens, in territorio
+Atrebatensi apud Maroelles defingitur et auxilio
+Margarete regine, relicte Philippi, comitis Flandrie,
+Clarevallis transfertur. Dominica medie quadragesime,
+apud Moguntiam, generali curia congregata,
+Fredericus imperator cum multis episcopis et tocius
+regni sui principibus et innumerabili multitudine
+Theutonicorum cruces sumunt</p>
+</div>
+
+<div type="textpart" n="89">
+        <head>1189.</head>
+<p>Philippus, rex Francorum, assumpto secum Philippo,
+<pb ed="PL" n="1556C"/>
+comite Flandrie et Richardo Aquitanie, castella
+et villas regni Henrici, regis Anglie et incendit
+et destruit, quorum assultum rex Anglie non
+sustinens et de loco ad locum fugiendo eorum adventum
+devitans, tandem Cenomannis pervenit, ibique
+predicti principes insecuti sunt, super quo rex
+Anglie supra modum contristatus in infirmitatem
+decidit et ad Chynon usque perveniens diem clausit
+extremum. Hinc apud Fontem Ebraldi delatus, vix
+necessarios sumptus ille quondam dives et prepotens
+ad sepeliendum habens, ibi in monasterium sanctimonialium
+tumulatur.</p>
+</div>
+
+<div type="textpart" n="90">
+        <head>1198.</head>
+<p>Comes Flandrie et Haynonie Balduinus castrum
+<pb ed="PL" n="1556D"/>
+sancti Audomari quinque hebdomadarum obsidione
+clausit et rege Philippo nullum ferente subsidium
+cepit, et obtinuit. Arienses enim jam se sponte reddiderant
+in manus ipsius.</p>
+</div>
+
+<div type="textpart" n="91">
+        <head>1200</head>
+<p>Philippus, rex Francorum et Johannes, rex Anglorum,
+Balduinus quoque comes Flandrie et multi
+alii utriusque regni principes in marcis Francie et
+Normannie ad mutuum conveniunt colloquium. Ibi
+<pb ed="PL" n="1557A"/>
+ Ludovicus, puer, <emph>68</emph> filius regis Francorum, uxorem
+accepit filiam regis Hyspaniarum, quae erat filia sororis
+Johannis, regis Anglorum. Ibi pax firma firmata
+est inter reges et principes.</p>
+</div>
+
+<div type="textpart" n="92">
+        <head>1201.</head>
+<p>Post mortem comitis Flandrie Philippi, in territorio
+Furnensi inter Blavotinos et ingrikinos guerra
+per aliquot annos durat. Homicidia, incendia, rapine
+fiunt, nec est qui justicie manum apponat.
+XVI kl. Decembris quidam miles, Herbertus nomine,
+de Vulfrenghem, qui precipuus inter Blavotinos
+habebatur, castrum comitis in ipsa villa de Furnis,
+collecta parva manu suorum, incendit. Ob cujus
+facti audaciam tam ipse quam sue factionis coadjutores
+per bannum comitis Balduini et regine Portugallensis
+<pb ed="PL" n="1557B"/>
+per aliquot tempus ejecti sunt de terra et
+bona eorum confiscata.</p>
+</div>
+
+<div type="textpart" n="93">
+        <head>1202.</head>
+<p>Balduinus, comes Flandrie et Haynonie, Jerosolimam
+tendens, Venetiis hyemavit. Qui prius inimicam
+Venetiis gazarum civitatem subactam eis tradidit
+et sic ad illam nobilem munitissimam, opulentissimam
+et fere inexpugnabilem civitatem Constantinopolim
+expugnandam, de Dei confisus adjutorio,
+cum paucis accessit; in qua, expugnata secundo,
+in imperatorem eligitur et coronatur.</p>
+</div>
+
+<div type="textpart" n="94">
+        <head>1203.</head>
+<p>Maria, uxor predicti Balduini comitis, neptis
+Philippi illustris regis Francorum, virum suum
+insecuta, multa et gravia perpessa maris pericula,
+<pb ed="PL" n="1557C"/>
+tandem Acharon applicuit, ibique longa egritudine
+macerata spiritum exalavit.</p>
+</div>
+
+<div type="textpart" n="95">
+        <head>1205.</head>
+<p>Balduinus, imperator Constantinopolitanus, a
+Johanne, cognomento Blake, in conflictu inter se
+commisso captus fuit. Imperator attamen in <emph>69</emph> 
+captivitatem ductus, postea nostris nunquam comparuit.
+Quidam autem fabulantur quod post multos
+annos, post multam penuriam reversus sit, sed non
+est agnitus a filiabus et quia ignorabat tempus desponsacionis
+sue, vel ipse vel alius, qui menciebatur
+se ipsum esse, in Insulis suspensus fuit. Successit
+ei, anno sequenti, in imperio Henricus, frater
+ejus comes de Alencione. In comitatu vero
+<pb ed="PL" n="1557D"/>
+Flandrie et Haynonie Johanna, primogenita ejus
+filia, successit, quam in sua custodia et tutela rex
+Francie Philippus habuit, donec matrimonio eam
+copulavit Fernando, filio regis Portugalensis. Itaque
+Flandria pro parte Johanne filie attingens et
+Haynonia a rege Francie regebatur annis sex, usque
+ad adventum Fernandi. Mathildis vero, regina Portugalensis,
+vidua Philippi, olim comitis, de jure
+suo testamentali partem Flandrie usque ab obitum
+ejus tenebat. Videlicet Bergas, Casletum, Brugburch
+<pb ed="PL" n="1558A"/>
+cum territoribus adjacentibus, Insulam quoque et
+Duacum et alias plures villas hinc et inde jacentes.</p>
+</div>
+
+<div type="textpart" n="96">
+        <head>1213.</head>
+<p>Philippus, rex Francorum, collecto exercitu et
+navigio magno, cum multi eum in Angliam transfretare
+putarent, ipse, mutato ut videbatur proposito,
+totum exercitum suum in Flandriam duxit et
+acceptis obsidibus a melioribus castris, scilicet:
+Ipra, Gandavo et Brugis, in Franciam rediit. Post
+cujus recessum, comes Flandrie Ferrandus castra
+sua recepit. Postea domnus Ludovicus, primogenitus
+regis Francie, villam super mare, que dicitur Novusportus
+et quasdam alias, scilicet Balleolum et
+Stenfort, pro magna parte combussit et devastavit,
+ubi capti fuerunt innumerabiles utriusque sexus.
+<pb ed="PL" n="1558B"/>
+Deinde, paucis evolutis diebus, comes Flandrie civitatem
+Tornacum cepit, muris ejus in parte dirutis.
+Insula vero opidum ei redditum fuit, quod
+in brevi a domno rege Francie iterato combustum
+fuit.</p>
+</div>
+
+<div type="textpart" n="97">
+        <head>1214.</head>
+<p> <emph>70</emph> Johannes, rex Anglie, cum magno exercitu
+Pictavum venit et confederacione ei facta a Pictavensibus,
+castrisque redditis, domnus rex Francie
+nimium exacerbatus, domnum Ludovicum primogenitum
+et marescalum ibidem cum multis militibus
+ad resistendum ei transmisit. Stipendarios suos
+domnus rex Francie de castris Flandrie revocavit.
+Illi qui Casleti morabantur castello succenso recesserunt.
+<l>
+<pb ed="PL" n="1558C"/>Bis sescenteno Domini rex gallicus anno</l>
+<l>Bis quoque septeno Philippus ponte Bovino</l>
+<l>Flandrensem comitem Fernandum cepit et agmen</l>
+<l>Corruit Ottonis, in festo Panthaleonis.</l>
+        </p>
+</div>
+
+<div type="textpart" n="98">
+        <head>1215.</head>
+<p>Post hec, paucis interpositis diebus, Fernandus,
+comes Flandrie, cum magno exercitu terram Arnoldi,
+comitis Gisnensis, ingressus, apud Gisnes
+comitissa capta cum quibusdam suis et in Flandriam
+ducta, castellis de Gisnes, de Colewide et Sangathe
+magna ex parte dirutis, Bonham quoque, ejusdem
+comitisse castellum, post decimum diem obsidionis
+redditum fuit Hugoni de Bova, militi, qui ex
+parte regis Anglie comitem Flandrie adjuvabat et
+<pb ed="PL" n="1558D"/>
+ipse idem castellum funditus evertit. Deinde ad
+adventum domni regis Francie Flandrenses formidantes,
+castrum Aria quod aliquandiu obsederant,
+reliquerunt. Post modicum autem tempus, audito
+adventu Otthonis imperatoris, cum magno exercitu
+domno Philippo regi Francorum occurrerunt in
+Flandriam, apud pontem de Bovines, non longe a
+castro quod dicitur Insula et ibidem inconsulte cum
+eo congressi sunt. Domini vero dictante justicia,
+invictissimo regi Francie, domno Philippo, concessa
+<pb ed="PL" n="1559A"/>
+est victoria gloriosa, fugatoque Otthone, qui
+dicebatur imperator, capti fuerunt ex parte Flandrensium
+validiores ad arma et magis strenui, <emph>71</emph> 
+videlicet comes Flandrie Fernandus, comes Salesberie,
+Willelmus Longa spada et comes Bolonie
+Reynaldus et alii multi de melioribus Flandrie,
+pauci tamen interfecti fuerunt, quia fuga se liberaverunt.
+<l>Annis ter quinis conjunctis mille ducentis</l>
+<l>Per mare Flandrensis tellus submersa jacebat.</l>
+        </p>
+</div>
+
+<div type="textpart" n="99">
+        <head>1219.</head>
+<p>Mathildis, regina Portugalensis, uxor olim Philippi,
+comitis Flandrie, moritur et in Dunis monasterio
+sepelitur; tamen postea ad Claremvallem apud
+maritum suum collocatur translata.</p>
+</div>
+
+<div type="textpart" n="100">
+        <head>1223.</head>
+
+<pb ed="PL" n="1559B"/>
+<p>Igitur anno Domini mº ccº xxº iiiº facta est gloriosa
+translatio sancte Lewinne, virginis et martyris,
+a domno Adam, Morinensi episcopo, super montem
+qui dicitur Groneberch, quorum gloriose reliquie
+in feretro, ex auro et argento decenter fabricato,
+sunt recondite; ad quorum gloriosam translacionem
+interfuerunt multe venerabiles et religiose persone.</p>
+</div>
+
+<div type="textpart" n="101">
+        <head>1225.</head>
+<l>Bis sescenteno quinto quoque bis quoque deno</l>
+<l>Insula Bertramno pendente dolens fuit anno.</l> 
+</div>
+
+<div type="textpart" n="102">
+        <head>1227.</head>
+<p>Oppidum Brugense incendio miserabiliter comburitur.</p>
+</div>
+
+<div type="textpart" n="103">
+        <head>1228.</head>
+<p>
+          <pb ed="PL" n="1559C"/>Fernandus, comes Flandrie, qui per XII annos et
+sex menses Parisius in capcione regis Francorum
+detentus fuerat, multa redemptus pecunia liberatur
+circa Epyphaniam Domini.</p>
+</div>
+
+<div type="textpart" n="104">
+        <head>1233.</head>
+<l> <emph>72</emph> Adde triginta Jhesu tres annos mille ducentis</l>
+<l>Flandria debellat tunc millia quinque virorum</l>
+<l>Stadingorum; quos spoliat Brabantia cunctos</l>
+<l>Quorum regna furens Hollandia depopulata est.</l> 
+</div>
+
+<div type="textpart" n="105">
+        <head>1237.</head>
+<p>Facta est gloriosa translacio beati Bertini abbatis
+a domno Petro, episcopo Morinensi, tempore domni
+Jacobi tunc abbatis ejusdem ecclesie. Huic autem
+translacioni interfuerunt multe ecclesiastice persone
+et seculares, scilicet episcopus Atrebatensis,
+<pb ed="PL" n="1559D"/>
+abbas Guillelmus sancti Winnoci, abbas Johannes
+de Alchiaco, comes Ghisnensis et alii multi.</p>
+</div>
+
+<div type="textpart" n="106">
+        <head>1246.</head>
+<l>Sub quadraginta sex annis mille ducentis</l>
+<l>Parisius sexta feria post festa Naboris</l>
+<l>Rex et legatus discernendo comitatus,</l>
+<l>Uni Flandrensem, reliquo dat Hanoniensem</l>
+</div>
+
+<div type="textpart" n="107">
+        <head>1253.</head>
+<l>Bis sescenteno quinquageno tribus annis</l>
+<l>Conventus fuerat hic propter debita sparsus.</l> 
+<l>Bis c l m quoque ter i fuit annus quando subacta</l>
+<l>
+<pb ed="PL" n="1560A"/>Affuit Hollandis Fandria capta dolis</l>
+<l>Bis sescenteno quinquageno quoque terno</l>
+<l>Armis Zelandos invasit Flandria classe.</l> 
+<l> <emph>73</emph> Innumera cum gente robusta, milite forti</l>
+<l>Quos partim morti fortuna dedit truculente</l>
+<l>Non vis armorum, non hostis dextra, sed horum</l>
+<l>Vis divisa, maris jactatus et ira deorum.</l> 
+</div>
+
+<div type="textpart" n="108">
+        <head>1259.</head>
+<l>Bis sescenteno quinquageno quoque nono</l>
+<l>Octavis Petri Paulique simul, dominorum</l>
+<l>In dormitorium conventus primitus intrat.</l> 
+</div>
+
+<div type="textpart" n="109">
+        <head>1263.</head>
+<l>Bis sescenteno sex X trino quoque, regem</l>
+<l>Symonis auxilio de Montfort Anglia cepit,</l>
+<l>Qui virtute sua liberat se, Symone ceso</l>
+<l>
+<pb ed="PL" n="1560B"/>Tunc varius populus Brugis convenit in unum.</l> 
+<l>Ante parum stella fuerat tunc visa cometa</l>
+</div>
+
+<div type="textpart" n="110">
+        <head>1274.</head>
+<l>Bis sescenteno quarto quoque septuageno</l>
+<l>Gregorius denus convocat omne genus</l>
+<l>Lugduni, tale dans concilium generale.</l> 
+<l>Vult cruce signare populum, grecosque vocare,</l>
+<l>Atque reformare clerum, saccos nichilare,</l>
+<l>Sex annis que vorat decimam, bigamos inhonorat.</l> 
+</div>
+
+<div type="textpart" n="111">
+        <head>1276.</head>
+<l>Bis sescenteno sexto quoque septuageno</l>
+<l>Circa Leodium devastat Flandria terram.</l> 
+<l>Bis sescenteno sexto quoque septuageno</l>
+<l>Terremotus erat vigiliarum nocte Mathei</l>
+<l> <emph>74</emph> Bis sescenteno sexto quoque septuageno</l>
+<l>
+<pb ed="PL" n="1560C"/>Polrus dikatur Boomburch, Hem qui vocitatur,</l>
+<l>Postea bis deno polrus conjungitur alter.</l> 
+<p>
+          <emph> <hi>Epistola Petri, regis Aragonum, ad domnum Karolum,
+regem Sycilie, anno ab incarnatione Domini
+nostri Jhesu Christi millesimo ducentesimo octuagesimo
+secundo.</hi> </emph>
+</p>
+</div>
+
+<div type="textpart" n="112">
+        <head>1282.</head>
+<p>Magnifico principi domno Karolo, regi Jherusalem
+illustri, Petrus Dei gracia Aragonum et Sycilie
+rex. Cum venissemus ad partes Barbarie ad
+impugnandum Saracenos, misimus nuncios nostros
+ad romanam ecclesiam cum quibusdam nostris
+peticionibus, quarum nullam potuimus obtinere et
+postea venissemus in Syciliam, audientes gentem
+querelantem, quod vos gravastis eos et hostiliter
+impugnatis. Unde nostrum consilium implorarunt
+<pb ed="PL" n="1560D"/>
+et quia nolumus eos deficere, nec possumus propter
+uxorem et filios ad quos regnum ipsum jure hereditario
+noscitur pertinere; vos rogamus quatinus
+ab injuriis et molestiis hujusmodi desistatis. Et
+talibus datoribus presentium credatis in hiis que
+vobis dixerint ex parte nostra.</p>
+<p>
+          <emph> <hi>Rescriptio domini Karoli, regis Sycilie, Petro regi
+Arragonum, anno mº ccº octuagesimo iiº.</hi> </emph>
+
+</p>
+      </div>
+
+<div type="textpart" n="113">
+        <head>1283.</head>
+<p>Petro solo nomine regi Arragonum atque Sycilie
+ut dicit, Karolus Dei gracia Jherusalem et Sycilie
+<pb ed="PL" n="1561A"/>
+rex, ducatus Apulie, principatus Capue, <emph>75</emph> Andegavie,
+Provincie, Fonscalcarii, Antemodani comes,
+alme urbis senator. Si nomen tibi graviter acquisitum
+conservare volueris de spelunca quam nunc
+inhabitas, caput te decet emittere, si tua juventus
+experiendi sumat audaciam quanta strenuitas solet
+in nostris militibus inveniri quilibet avidissime te
+dixerint expectandum. Ne tamen mora virium tuarum,
+quod absit, impediat experientiam, cito locum
+quem nunc inhabitas auctore Domino visitabo</p>
+<p>
+          <emph> <hi>Epistola Domini Martini pape quarti ad dominum
+Karolum, regem Sicilie, anno Domini millesimo
+ducentesimo octuagesimo tercio.</hi> </emph>
+        </p>
+<p>Regi Sycilie illustri. Mortalibus hiis quos sincere
+caritatis zelus afficit esse solet gravius de carorum
+<pb ed="PL" n="1561B"/>
+inordinacione turbari, acerbius illorum errores
+arguere, illosque diucius increpare. Hunc ergo morem
+erga te, fili karissime, facti exigente qualitate
+prosequimur. Nunc presertim cum vices licet
+insufficientibus meritis geramus illius, qui quos diligit
+arguit et castigat, non indigne servamus. Quod
+est enim verbum in quo te audivimus nobis insciis
+et saltem ex hoc juris censura invito animo censendis
+tam themerarie consensisse. Videlicet ut cum
+P. rege Aragonum particulare certamen, ita quod
+tu centesimo milite, ac ipse similiter e regione
+conveniatis in illo et insimul confligatis inire promiseris
+et in subitacione spiritus previus juramento
+firmaveris communi concensu pariter in penam succumbentis
+partis, adjecto ut ille quem ex vobis
+<pb ed="PL" n="1561C"/>
+contigerit, in certamine ipso succumbere, si de illo
+vivus evadat, ex tunc nec regem Sycilie, nec alicujus
+terre dominum nominet, sed et toto tempore
+vite sue solus incedat, planicie Burdegalensi pro
+loco et Kalend. Junii pro termino ad id ut predicitur
+assignatis. An nescis quod regnum Sycilie a
+romana tenes ecclesia? Et es nobis et ipsi ad multa
+exinde, sub juramenti corporalis vinculo repetiti
+multociens obligatus? Ex quo satis advertisse debueras
+ipsius regni negocium tam contra <emph>76</emph> dictum
+regem Arragonum quam quoslibet eandem
+ecclesiam et te impugnantes in illo ipsius ecclesie
+non minus esse quam tuum. Unde igitur tanta
+presumptio? Quid tibi vis ista promptitas? Que
+<pb ed="PL" n="1561D"/>
+racio persuadet ut in te ac similiter circa defensionem
+regni proprie potencie ipsius ecclesie finem
+ponas? ymmo immense virtutis filius Dei vivi, qui
+discipulis suis, quos ipsius ecclesie jecit videlicet
+precipue fundamenta, Ego, inquiens, vobiscum
+sum usque ad consummacionem seculi, eidem ecclesie
+promisit potentiam perpetue astitricem. Prolecto,
+fili karissime, non est sermo iste, qui misericordiam
+provocet, sed iram excitet et furorem
+accendat. Est ne itaque inconsulte hoc actum?
+Suntne ista tue solite prudencie opera? Non tibi
+ad prudenciam putes ascribi, ymo ad imprudenciam
+potius imputari, quod prefatum regem Arragonum
+tibi prorsus viribus inequalem, ut de ceteris taceamus,
+qui velut desperatus censetur hoc agere,
+<pb ed="PL" n="1562A"/>
+utpote contra Dei justiciam ipsius ecclesie, tuam
+tuorumque potenciam desperans merito posse subsistere,
+tibi judicio bellice dampnateque sortis
+equasti. Quomodo potuit te inimici tam subdoli,
+tam insidosi, terram tuam fraudulenter ingressi
+adeo provocatio irritare, ut ad tam inordinata procederes,
+ad tam erronea prosilires, quasi te in
+eventu quoque nobis non consensientibus tue voluntatis
+arbitrio ab hiis possis absolvere, ad que
+ipsi ecclesie nobis nostris successoribus pro regno
+eodem tam solempniter es astrictus, tam obnixe
+teneris vel jure id negante amittere in eodem tibi
+commissum imperium, illud a te taliter abdicando.
+Non intendis ad tam indiscreta, quam themeraria,
+quam dampnosa te per hoc dicti regis Arragonum
+<pb ed="PL" n="1562B"/>
+prerumpere fecit iniqua sagacitas, sagaxque nequicia,
+ut scilicet regnum cum ipso, qui nullum
+jus habet in ipso, eventu quantum fuit in te pari
+commiseris et te consenciente in re tua sit tibi et
+ipsi par judicium, par exitus, par eventus. Ut ipse,
+quem sui graves et enormes excessus in eandem
+ecclesiam tuamque commissi magnificentiam culpis
+gravioribus obligant, brevis et equalis tibi et sibi
+pugne commertio penas redimat graviores, non
+tam equale quam idem cum passus injurias ipse
+tantas et tales inferens judicium subiturus. Ut tu
+cujus vires mundus majores non dabitat, tuas tam
+angustares spontaneus et suas illis in cujusdam
+non <emph>77</emph> laudande animositatis impetu insultus
+equares, ut te a recuperacione Sycilie quam non in
+<pb ed="PL" n="1562C"/>
+sui fortitudine brachii, sed in populi rebellione
+Syculi occupavit, quin verius de ipsorum rebellium
+ipsam occupatam jam tenentium manibus clandestinis
+insidiator et usurpator accepit sollicitudo
+hujus futuri conflictus abstraheret et tam ipse
+quam alii, qui forsan in tua persecutione non dormiunt,
+te maxime ipsius occasione conflictus absente
+suas liberius insidias prosequuntur. O fili
+karissime, si adesset tue presencie copia, si daretur
+mutuis hora narrantibus quam plenius commissas
+in premissis themeritates exprimeret lingua
+quam littera, quam amarius argueret, quam profundius
+increparet, quam clarius justas causas increpationis
+ostenderet vivus sermo quam scriptus.
+<pb ed="PL" n="1562D"/>
+Verum, quia in hiis increpacio affectu paterno sola
+non sufficit nisi et correctio subsequatur, ad remedium
+celeris correctionis intendimus, ad illud plenis
+desideriis suspiramus. Ideoque promissionem
+tuam prorsus illicitam et juramentum super ea
+prestitum, themerarium declarantes, et carere virtutibus
+te quia ad illorum non teneri observantiam
+decernentes, ab illis te nichilominus absolvendo
+quatinus processere de facto themeritates redeant,
+monemus, rogamus et hortamur attente in remissionem
+peccatorum, tibi suadentes et nichilominus
+sub debito nobis et ipsi ecclesie prestiti juramenti,
+factique vassallagii et homagii arcius injungentes,
+quatinus a prosecutione premissorum et juratorum
+taliter prorsus abstineas et omnimodo desistas.
+<pb ed="PL" n="1563A"/>
+ Nos enim universis et singulis Christi fidelibus, ne
+illa tibi prosequenda qualitercunque sic adeant, neve
+in illorum prosecutione tibi consilio, auxilio vel
+favore aut alio modo quovis assistant, districtius
+inhibemus. Et nichilominus in omnes secus quolibet
+modo presumentes cujuscunque sint preeminencie,
+condicionis, aut status; etiam si regalis vel
+imperialis, aut cujuslibet alterius secularis dignitatis
+honore prefulgeant, non obstante aliqua indulgencia
+sub quacunque forma vel expressione verborum
+eis, vel eorum alicui ab apostolica sede
+concessa, etiam si de ipsa oporteat plenam et
+expressam, sive de verbo ad verbum in nostris litteris
+fieri mencionem, ex nunc excommunicationis
+sententiam promulgamus. Et te, nisi predictis nostris
+<pb ed="PL" n="1563B"/>
+monitis et mandatis precise parueris, <emph>78</emph> 
+eandem summam incurrere decernimus ipso facto.
+Nullo tibi in hoc suffragaturo ejusdem sedis privilegio,
+vel que, cujuscunque tenoris vel expressionis,
+existant, quoad id omnino evacuamus.</p>
+</div>
+
+<div type="textpart" n="114">
+        <head>1326.</head>
+<p>Hoc anno pax que inter comitem et comitates
+fuerat prolocuta turbari cepit; nam dum juxta formam
+pacis inquireretur de forefactis utrobique per
+arbitros, et emendarentur singula juste, populares
+insequebantur arbitros predictos in multitudine armata
+et cum verbis contumeliosis querebant obtinere
+intentum specialiter super correctione cujusdam
+homicidii facti super mare per nobiles super
+inimicis suis, quod populares retorquebant in gravamen
+<pb ed="PL" n="1563C"/>
+communitatis comissum et volebant ut ad
+voluntatem eorum corrigerentur. Die ergo assignata
+in monasterio de Dunis, ut pacifice sine armis
+ibidem convenirent, venerunt illico in tanta
+multitudine populares cum capitaneis eorum Nicholao
+Zannekin et Sigero Johannis, armatique
+arbitri ad concordiam deputati non audebant comparere,
+nam videbatur eis quod iterum incipiebant
+insanire populares et verum fuit. Comes autem
+Ludovicus ab ipsis popularibus postea captus erat
+apud Curtracum. Hoc facto, advenit exercitus Brugensium
+Curtracum et statim comes eis est traditus
+captivus cum aliquibus militibus, qui comitem imponentes
+equo parvo fecerunt eum duci Brugis, ubi
+<pb ed="PL" n="1563D"/>
+firmiter et strictissime detineretur. Tandem post
+maximam stragem popularium per illos de Gandavo,
+qui erant ex parte comitis, Brugenses ad
+vocem populi comitem solverunt et deliberaverunt.
+Comes autem, promissa impunitate popularibus et
+indulgens eis que in ipsum acta fuerant, a captivitate
+solus venit in Gandavum et inde Parisius ad
+regem Francie accessit.</p>
+<p>
+          <emph>
+            <pb ed="PL" n="1564A"/> <emph>79</emph> <hi>Genealogia sancti Arnulphi episcopi et confessoris</hi> </emph>
+        </p>
+<p>Albertus, comes Namurcensis, habuit tres germanas
+sorores: Ludgardam, Godam, Ermengardam.
+Qui Albertus genuit Godefridum patrem Godefridi
+Namurcensis. Ludgardis genuit Emmonem
+et Ottonem fratrem ejus. Emmo genuit Arnulphum,
+comitem de Loo et Sophiam, ducissam de Hungaria.
+Ista Sophia genuit regem de Hungaria et ducissam
+de Huy. Otto frater Emmonis genuit Giselbertum de
+Duzas. Goda, soror Alberti comitis, genuit Meinsindam
+matrem sanctissimi Arnulphi, episcopi Suessonice
+civitatis in Francia.</p>
+<div type="textpart" n="1">
+          <head> <hi>Epythafium Hariulphi abbatis.</hi> </head>
+<l>Pontivo natus, pronus studiis Hariulphus,</l>
+<l rend="indent">Almi Richarii claustra puer subiit,</l>
+<l>
+<pb ed="PL" n="1564B"/>In quibus imbutus deceat qui nosse magistrum</l>
+<l rend="indent">Aldenburgensis tercius abba fuit,</l>
+<l>Rem sibi commissam pro viribus amplificavit.</l> 
+<l rend="indent">Crescere, Petre, tuis semper opes siciens</l>
+<l>Fratribus exemplum pretendens compatientis,</l>
+<l rend="indent">Multa nimis tacuit queque loqui decuit;</l>
+<l>Arnulphi vitam conscripsit presulis almi,</l>
+<l rend="indent">Civibus Aldenborg tale ferendo decus.</l> 
+<l>Ipsius et studio de terra membra levantur</l>
+<l rend="indent">Presulis ejusdem, auxiliante Deo,</l>
+<l>Pro quibus a Domino donetur rite corona,</l>
+<l rend="indent">Huic Hariulpho propiciante Deo.</l> 
+<p>
+            <emph> <emph>80</emph> <hi>Vita Hariulphi abbatis</hi>.</emph>
+          </p>
+<p>Hariulphus Benedictini coenobii Aldenburgi abbas,
+scripsit et inscripsit Guilielmo, Doroberniae in
+<pb ed="PL" n="1564C"/>
+Anglia episcopo, vitam sancti Arnulphi, Suessionensium
+episcopi, prout ea etiam nunc legitur
+inter Vitas sanctorum a Surio collectas, tomo V,
+ad 15 augusti; praetermissa tamen triplici praefatione
+quae in MS, quod apud Cistercienses juxta
+Noviodunum servatur, reperitur, ita incipiens:
+Domno Lamberto, Dei gratia episcopo Tornacensi
+etc. Scripsit praeterea vitam B. Gervini, secundi
+abbatis Aldenburgensis monasterii, cui et ipse in
+praelatura successit, ex quo facile conjiciendum,
+saeculo duodecimo hunc Hariulphum floruisse. Praedictae
+autem vitae, teste Molano, cum missali et
+pontificali sancti Arnulphi diu in praefata abbatia
+servata fuerunt, sed nescio an nunc adhuc supersint,
+<pb ed="PL" n="1564D"/>
+nam everso, anno 1578, haereticorum ac perduellium
+rabie, antiquo illo monasterio, religiosi
+variis in locis dispersi fuerunt, redierunt autem
+postea et nunc (initio saeculi XVIII) coenobium illud
+quod aliquo tempore paene interciderat cura et solertia
+praesentis praelati aliquo modo reflorescere incipit.</p>
+<p>
+            <emph> <hi>Vita Gasparis de Bovincourt</hi>.</emph>
+          </p>
+<p>Gaspar de Bovincourt, nobilis Arthesius, in juventute
+<pb ed="PL" n="1565A"/>
+sua in Aquicinctina abbatia religiosa vota
+emisit; deinde moribus ac prudentia singulari <emph>81</emph> 
+praeditus, dignus inventus est ut in abbatem eligeretur
+antiquissimi caenobii S. Petri Aldenburgi,
+tertio lapide a Brugensi urbe distantis. Vir erat
+per omnia gravis ac elegans, corporis habitu decorus,
+moribus laudabilis, ac patriae nostrae primoribus
+gratus, adeoque dignissimus ut in concessum
+ordinum Flandriae adsumeretur; eorum autem nomine,
+quarto praelatus sui anno, id est 1372, missus
+in Hispaniam ad potentissimum regem Philippum II,
+ut praesentem tunc temporis statum exponeret, magna
+solertia ac prudentia commissione sua functus
+est, retulitque ordinibus felicem missionis suae successum.
+Scripsit varia, inter quae ab authoribus
+<pb ed="PL" n="1565B"/>
+recensentur imprimis Itinerarium Jerosolymitanum
+et ad montem Sinai, in quo accurate omnia illa
+quae per longum illud iter illi memorabilia obvenerunt
+descripsit. Tractatum de Arithmetica, Exhortationes
+spirituales ad fratres ac denique versu gallico
+<pb ed="PL" n="1566A"/>
+librum unum de Providentia divina, alterum
+de sui ipsius cognitione, qui quidem praelo parati,
+jam erant approbati a doctissimo nostro Jacobo
+Pamelio, tunc temporis canonico S. Donatiani ac
+librorum censore, sed additionem praeclusit magni
+illius viri obitus, nam ubi phtisi laborans, mitiorem
+aerem quaerit et se transfert in villam Craneburgicam
+prope Brugas, ibidem vitae suae finem
+invenit 11 februarii, anno 1577, postquam abbatiae
+praefuisset septem annis, mensibus decem, diebus
+septem. Cadaver autem ad monasterium devectum
+ibidem in choro juxta summum altare, ad latus
+sinistrum, tumulatum fuit. Possevinus vero, in suo
+apparatu honorificam illius viri mentionem facit,
+nec immerito, nam praeter nobilitatem generis, Jerosolymitani
+<pb ed="PL" n="1566B"/>
+equitis titulum, dignitatem abbatialem,
+multarum linguarum notitiam ac dexteritatem
+in summis negotiis, commendabant eum infucata
+pietas, morum modestia ac eruditio non vulgaris.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Additamentum</title>
+      <author><persName>Augustinus Hipponensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Augustinus Hipponensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">101</biblScope>
+        <biblScope unit="column" from="299B" to="300C"/>
+        <idno type="mlat-text">8721</idno>
+        <idno type="mlat-source">AugHip.Addita2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/900/3698/8721"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Additamentum</head>
+<p>
+          <pb ed="PL" n="299B"/>Dum lectus fuit mihi ad mensam tractatus ille,
+subito venerunt in aures haec verba: [Si in mente
+tibi non venit Christus, dormit, excita Christum,
+recole fidem. Tunc in te dormit Christus, si verum
+illum filium Dei abnegas esse, si oblitus es passionis
+illius. Tunc in te vigilat Christus, si meministi passionem
+Christi.]</p>
+<p> <emph>915</emph> In praesenti disputatione si eveniat causa cum
+quolibet verba serere de adoptione et proprietate,
+quam dicunt in Christo esse, interrogandum est quae sit
+persona Filii Dei in aeterna nativitate? An sit unigenitus
+in illa persona, verus et proprius Filius Dei?
+Si inquisitor [ <hi>Forte,</hi> inquisitus, <hi>seu</hi> quaesitus] respondit:
+Certissime unigenitus est in illa persona, verus
+et proprius Filius Dei; statim habes respondere et
+captare eum ex suis verbis: Si unigenitus est in
+ea persona, quam aeternaliter habuit, utique in illam
+personam assumpsit humanitatem veram, ut
+esset unigenitus, proprius et verus Filius Dei, et
+nullum locum habet adoptio in illa persona. Nos
+<pb ed="PL" n="299C"/>
+sumus in persona adoptionis, ille est sicut fuit ante
+assumptionem humanitatis totus in persona proprietatis.
+Si adoptivus est in humanitate, et unigenitus
+<pb ed="PL" n="300B"/>
+in divinitate, absque omni dubio duas habet personas,
+nostram scilicet, qui sumus adoptivi Filii Dei,
+et suam, quam aeternaliter habuit.</p>
+<p>Item interrogandum est, si beatissima Virgo genitrix
+Dei vere dicatur? Vel si proprius sit filius ejusdem
+Virginis Christus in divina et humana natura?
+Si responderit inquisitor: Est ea ratione proprius
+et totus Christus in duabus naturis Dei Patris Filius:
+quia sicut humiliavit divinitas seipsam, ut esset
+unusquisque [ <hi>Forte,</hi> filius: <hi>verum videtur aliquid
+deesse</hi> ] hominis; ita exaltata est humanitas, ut
+esset verus Dei Filius. Si adoptiva est humanitas Deo
+Patri, adoptiva est divinitas Virgini matri, quia alia
+substantia est divinitas, alia est humanitas, et e contrario
+alia humanitas, alia divinitas. Illa, id est divinitas,
+propter hominem homo verus, et verus filius
+hominis: ista propter Deum, verus Deus et verus
+Filius Dei.</p>
+<p>Item si propter assumptionem, sicut solent illi dicere,
+humanitatis adoptivus est in humanitate, illius
+<pb ed="PL" n="300C"/>
+est siquidem adoptivus, qui assumpsit hominem, id
+est, Filii Dei. Sola namque Filii persona assumpsit
+hominem, id est, Filii Dei.
+
+</p>
+      </div>
+</div></body></text></TEI>

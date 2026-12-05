@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Carmen apologetica</title>
+      <author><persName>Pseudo-Julianus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Pseudo-Julianus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">96</biblScope>
+        <biblScope unit="column" from="811" to="814B"/>
+        <idno type="mlat-text">8603</idno>
+        <idno type="mlat-source">Pseudo.CarApo</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1435/3585/8603"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM EDITORIS HISPANI.</head>
+<p>
+            <pb ed="PL" n="811"/>Piget multa, lector, in haec duo subjecta carmina adnotare. Juliano nostro ab eodem Pseudo-Juliano attributa:
+neque id solum, sed et ab ipso conficta; cum ms. liber in bibliotheca sanctae Justae Toleti asservatus,
+ut ipse asserit, haec et alia multa sancti Juliani carmina continens, sicut et ipsa bibliotheca, merum
+commentum sit, ad confingendas, faciliusque obtrudendas fabulas excogitatum ab homine mortalium omnium
+mendacissimo. Verum ut fateamur quod res est, prioris carminis ad imperatorem directi (cujus exemplar
+ante Pseudo-Julianum nemo viderat) ansam confingendi praebuit Isidorus Pacensis in suis Chronicis ita
+scribens:  « Romam (Julianus) per suos legatos . . . . . iterum cum versibus acclamatoriis, secundum quod et
+olim transmiserat, de laude imperatoris, misit »  (Apologeticum), etc. Quem locum totidem fere verbis exscripsit
+Rodericus in sua Hispaniae historia. Unde illud Pacensis hauserit, ignoramus: certe Felix in elogio
+cum de Apologetico bis Romam misso loqueretur, versus nullos commemorat. Et en tibi Pseudo-Julianus
+carmen ipsum, a se solo feliciter repertum, statim obtrudit, quod nos nec dubitantes rejicimus propter levissimam
+proferentis auctoritatem. Alterum vero ad Sergium papam scriptum, atque ex eodem commentitio
+ms. erutum, multo magis supposititium est. Nullus enim historicus hujusmodi carmen ad sanctum pontificem
+missum ne innuit quidem, multo minus ad Sergium: quem Sergium de Apologetico loquentes, nec Pacensis,
+nec Rodericus commemorat; et ut commemorarent, a nobis ut assentiremus impetrari unquam poterit,
+repugnante historiae veritate. Constat enim ex Felice, quin et Julianus ipse testatur in concilio XV
+Toletano, anno 688 celebrato, Apologeticum se librum ante duos annos Romam misisse, scilicet anno 686
+cum mortuo Benedicto II, in Petri cathedra sedebat Joannes V, cui successit Conon vita functus anno 687,
+sub finem Septembris. Quomodo ergo ad Sergium Cononis successorem carmen cum Apologetico misisset
+Julianus? Spurium ergo et commentitium habendum est.</p>
+</div>
+      <div type="textpart" n="2" subtype="editorial-note">
+          <head>MONITUM PSEUDO-JULIANI.</head>
+
+<pb ed="PL" n="811B"/>
+<p>Papa Benedictus (II) offensus . . . . . novitate vocum,
+scilicet, quod <hi>voluntas genuit voluntatem,</hi> et quod <hi>Christus constaret ex tribus naturis,</hi> 
+ vel <hi>essentiis,</hi> 
+scripsit ad illum <note>(S. Julianum)</note> comiter, et verbotenus
+jussit latori, ut illum admoneret de propositionibus.
+Videns sanctus doctor aliquos scandalizatos
+esse novitate harum vocum, ad ipsum papam misit
+<pb ed="PL" n="812B"/>
+libellum responsorium cum Petro regionario notario,
+et simul quaedam carmina de imperii laude; quae
+ego excerpsi ex operibus sancti Juliani, quae sunt
+hujusmodi.
+<l>Latius imperii majestas praeterit orbem,</l>
+<l rend="indent">Si pietas adsit, pervolat astra super.</l> 
+<l>Caesaris ensis enim debet defendere sedem</l>
+<l rend="indent">Immotam Petri, cui Deus ipse praeest.</l> 
+<l>
+<pb ed="PL" n="813A"/>A quo suscepit vires titulique cacumen,</l>
+<l rend="indent">Nonne illi, o Caesar, ferre decebit opem?</l> 
+<l>Romani decus imperii juga regibus infert:</l>
+<l rend="indent">Illud agit populos, gentibus illud adest.</l> 
+<l>Justiniane, tuae frangatur robore dextrae</l>
+<l rend="indent">Barbarus omnis iners, perfidus omnis homo.</l> 
+<l>Caesare te celebres portet nova Roma triumphos,</l>
+<l rend="indent">Nomen ei invideat nobile Roma vetus.</l> 
+<l>Caesare te referat virides Ecclesia lauros,</l>
+<l rend="indent">Portet ab haeretica conditione decus.</l> 
+<l>Et Monothelitae subdant colla impia, papa</l>
+<l rend="indent">Pastor sancte, tibi, clavigeroque Petro.</l> 
+<l>Vincat, et aeterna sedes sacra pace fruatur,</l>
+<l rend="indent">Caesare te teneat, Justiniane, solum.</l> 
+<l>Vive diu, Caesar: quae dat Benedictus, adora</l>
+<l rend="indent">Jussa libens, felix sic quoque Caesar eris.</l> 
+Rescripsit Juliano, et adhuc mordet; et jussit Julianum,
+communicato consilio suo cum rege Egicane,
+cogi Toleti concilium episcoporum gentis Gotthicae
+<pb ed="PL" n="813B"/>
+et suae nationale et universale, primo anno regis
+Egicanis: et illic lectis epistolis explicuit se, et fecit
+alium Apologeticum cum carmine in laudem sancti
+papae Sergii, qui successerat post alios Benedicto,
+anno 687 missis etiam tribus viris sapientissimis
+sanctissimisque ex clericis sanctae ecclesiae Toletanae,
+ut res tanta postulabat, scilicet Felice archipresbytero,
+Ulisando archidiacono, Musairo primiclerio vel
+subdiacono, cum litteris, et libro Apologetico, ac
+carmine. Lectis litteris ac libro, approbavit eum
+sanctus papa Sergius, et legendum omnibus dedit;
+et actis gratiis de labore et pietate, remisit cum reliquiis,
+et sua benedictione nuntios cum litteris responsalibus.
+Carmina haec sunt deprompta ex ejusdem
+sancti Juliani epigrammatis, quae sunt in libro ms.
+sanctae Justae.
+<l>
+<pb ed="PL" n="814A"/>Ad te mitto libens codicem, sanctissime Sergi,</l>
+<l rend="indent">Qui regis innumeras et moderaris oves.</l> 
+<l>Inclyta pervasit nos laudum fama tuarum,</l>
+<l rend="indent">Quod bonus et clemens sis, pietatis amans.</l> 
+<l>Pectore, voce refers vivendique ordine Christum,</l>
+<l rend="indent">Cujus et in terris fungeris officio.</l> 
+<l>Vive diu nobis et mundo, candide Sergi;</l>
+<l rend="indent">Cui Julianus ovans oscula dat pedibus.</l> 
+<l>Accipe clementi, Sergi sanctissime, vultu</l>
+<l rend="indent">Scripta mea; excubias corrige, papa, meas.</l> 
+<l>Perlege quodcunque est, quod epistola nostra docebit,</l>
+<l rend="indent">Atque animo exiles curre labente notas.</l> 
+<l>Est censura Dei tua, quidquid dixeris ipse,</l>
+<l rend="indent">Hoc Deus in coelo duxerit esse ratum.</l> 
+<l>A Domino Christo summa est concessa potestas,</l>
+<l rend="indent">Claudere qui coelos, et reserare vales.</l> 
+<l>Ergo, pater Sergi, parvo benedicito fratri,</l>
+<l rend="indent">Ut fluat in nostrum gratia larga caput.</l> 
+<l>Regis Egicani, populi memorare fidelis,</l>
+<l rend="indent">
+<pb ed="PL" n="814B"/>Pontificum benedic plebibus inde tuis.</l> 
+<l>Rore tuo vernabit ager Hispanus abunde,</l>
+<l rend="indent">Catholicamque colet tempus in omne fidem.</l> 
+<l>Quam fera tempestas Phlegethontis turbine nulla</l>
+<l rend="indent">Auferet ex linguis pectoribusque piis.</l> 
+<l>Hei mihi! quam timeo ne nos malus implicet error,</l>
+<l rend="indent">Demur et infandis gentibus opprobrio.</l> 
+<l>Africa plena viris bellacibus arma minatur,</l>
+<l rend="indent">Inque dies victrix gens Agarena furit.</l> 
+<l>Ne meus iste metus sit verus, vindice Christo,</l>
+<l rend="indent">Ora pro populis, optime papa, tuis.</l> 
+<l>Ut Deus avertat nostra a cervice securim,</l>
+<l rend="indent">Detque pius veniam, te lacrymante, reis.</l> 
+</p>
+</div>
+      </div></body></text></TEI>

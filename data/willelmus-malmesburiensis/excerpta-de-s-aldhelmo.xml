@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Excerpta de S. Aldhelmo</title>
+      <author><persName>Willelmus Malmesburiensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Willelmus Malmesburiensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">89</biblScope>
+        <biblScope unit="column" from="85D" to="88B"/>
+        <idno type="mlat-text">8363</idno>
+        <idno type="mlat-source">BeWiMa.ExDeSAl</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2253/3347/8363"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head> <hi>Ex Bedae Hist. Eccles.</hi> V, 18.</head>
+
+<pb ed="PL" n="85D"/>
+<p>Anno dominicae incarnationis septingentesimo quinto,
+Alfridus, rex Northanhumbrorum, defunctus est,
+anno regni sui vicesimo necdum impleto; cui succedens
+in imperium filius suus Osredus, puer octo circiter
+annorum, regnavit annis undecim. Hujus regni
+principio antistes Orientalium Saxonum Hedda coelestem
+migravit ad vitam; bonus quippe erat ac justus,
+<pb ed="PL" n="86D"/>
+et episcopalem vitam sive doctrinam magis insito sibi
+virtutum amore quam lectionibus institutus exercebat.
+Denique reverendissimus antistes Pechtelmus, de quo
+in sequentibus suo loco dicendum est, qui cum successore
+suo Aldhelmo multo tempore adhuc diaconus
+sive monachus fuit, referre est solitus, quod in
+loco quo defunctus est, ob meritum sanctitatis ejus,
+multa sanitatum sint patrata miracula, hominesque
+<pb ed="PL" n="87A"/>
+provinciae illius solitos ablatum inde pulverem propter
+languentes in aquam mittere atque hujus gustum
+sive aspersionem multis sanitatem aegrotis et hominibus
+et pecoribus conferre; propter quod frequenti
+ablatione pulveris sacri fossa sit ibidem facta non
+minima.</p>
+<p>Quo defuncto, episcopatus provinciae illius in duas
+parochias divisus est: una data Danieli, quam usque
+hodie regit; altera Aldhelmo, cui annis quatuor strenuissime
+praefuit: ambo et in rebus ecclesiasticis et in
+scientia Scripturarum sufficienter instructi. Denique,
+Aldhelmus, cum adhuc esset presbyter et abbas monasterii
+quod Maildufi urbem nominant, scripsit, jubente
+synodo suae gentis, librum egregium adversus
+errorem Britonum, quo vel Pascha non suo tempore
+<pb ed="PL" n="87B"/>
+celebrant, vel alia perplura ecclesiasticae castitati et
+paci contraria gerunt, multosque eorum qui Occidentalibus
+Saxonibus subditi erant Britones ad catholicam
+<pb ed="PL" n="88A"/>
+dominici Paschae celebrationem hujus lectione
+perduxit. Scripsit et de Virginitate librum eximium
+quem in exemplum Sedulii, geminato opere, et versibus
+hexametris et prosa, composuit. Scripsit et alia
+nonnulla, utpote vir undecunque doctissimus: nam
+et sermone nitidus et scripturarum, ut dixi, tam liberalium
+quam ecclesiasticarum erat eruditione mirandus.
+Quo defuncto, pontificatum pro eo suscepit
+Forthere, qui usque hodie superest; vir et ipse in
+Scripturis sanctis multum eruditus.
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head> <hi>Ex Will. Malms. De Regg.</hi> </head>
+<p>Fecit duo monasteria: unum sibi, alterum sorori.
+Sororis coenobium appellatur Berekingum in latere
+Londoniae ad octo milliaria situm. Ibi illa Ethelberga
+vocata, habuit cohaerentes sibi sanctitatis et pietatis
+<pb ed="PL" n="88B"/>
+socias Hildelidam proximo loco successorem, ad quam
+exstat emissus beatissimi Aldhelmi de virginum
+laude Codex.
+</p>
+</div>
+</div></body></text></TEI>

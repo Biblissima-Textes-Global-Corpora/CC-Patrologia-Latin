@@ -1,0 +1,1761 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De scriptoribus ecclesiasticis</title>
+      <author><persName>Auctor incertus Mellicensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus Mellicensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">213</biblScope>
+        <biblScope unit="column" from="961" to="984D"/>
+        <idno type="mlat-text">11795</idno>
+        <idno type="mlat-source">AuInMe.DeScEc4</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2434/6745/11795"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>ADMONITIO.</head>
+<p>Anonymum hunc <hi>De scriptoribus ecclesiasticis,</hi> seu <hi>De viris illustribus,</hi> quem reipublicae litterariae bono
+nunc primum in lucem damus, <hi>Mellicensem</hi> dicimus, neutiquam propterea; quod certa nobis argumenta
+suppetant, auctorem hunc coenobitis Mellicensibus accensendi, sed ideo; quod in Bibliotheca manuscriptorum <hi>Mellicensi,</hi> 
+ ejusque codice chartaceo in quarto, nunc signato lit. R. num. 28 saeculo circiter quarto
+decimo exarato, hactenus asservatus, indeque a nobis depromptus fuit; cujusmodi quidem cognominandorum
+anonymorum exempla apud Freherum, Acherium, Chesnios, aliosque eruditos <hi>Rerum</hi> collectores,
+editoresque passim occurrunt. Caeterum, ut proprium auctoris nostri nomen, fortunamque assequeremur,
+nulli quidem in perquirendo labori pepercimus, sed frustra; nemine quoquam, nec illo ipso horum quidquam
+innuente. Fuisse <hi>monachum,</hi> et quidem <hi>Benedictinum,</hi> ex singulari quodam studio, quo Benedictinos
+<pb ed="PL" n="961"/>
+scriptores consectatur, et laudat, forte quis colligat. Ast nec hoc sat firmum. Certius quid statui de hominis
+aetate posse videtur, estque vero perquam simile, eum saeculo Christi duodecimo animum ad scribendum
+appulisse. Nam capite 91 Hermannum Contractum, qui anno 1054 obiit, in <hi>musica pene modernis
+omnibus subtiliorem</hi> exstitisse narrat, et capite 105 Manegoldum, Gregorio VII P. M. aequalem tanquam <hi>modernorum Magistrum magistrorum</hi> 
+ celebrat; cum tamen Rupertum capite 71 <hi>beatae memoriae</hi> abbatem
+Tuitiensem vocet. Mortuus est Rupertus anno Domini 1135. Imo videtur hic scriptor eodem fere tempore
+opus suum adornasse, quo Honorius Augustodunensis, et Sigebertus Gemblacensis nostras de Scriptoribus
+ecclesiasticis commentati sunt, quorum ille circa annum Dom. 1130 floruit, hic an. 1093 e vita excessit.
+Certe neutrius opus noster vel fama percepit, ut constat ex ejus praefatione, in qua praeter <hi>Hieronymum,
+Gennadium, Cassiodorum et Isidorum,</hi> quibus posterioribus et ipsis caruit, nullum alium illustrium virorum
+scriptorem sibi hactenus cognitum fuisse commemorat.</p>
+<p>Porro in referendis scriptoribus suis anonymus noster non ubique temporis rationem habuit, iis persaepe
+loco postpositis, quos aetate superiores fuisse notulae nostrae chronologicae, quas ad latus ascripsimus,
+palam faciunt. Quosdam memorat, eruditis viris fere adhuc ignotos, quales sunt: <hi>Joannes musicus
+Anglus, Paulus Judaeus Fuldensis coenobita, Symphorosius quidam, Albertus monachus</hi> forte <hi>Sigebergensis,
+Achelinus, seu Athelinus episcopus, Stephanus musicus, Manegoldus, Aribo Junior musicus, Fucraldus, Dietgerus,
+ex monacho Benedictino episcopus Metensis, Meginhardus episcopus Herbipolensis, in Cantica canticorum,
+Deusdedit cardinalis adversus Guibertinos, Gotschalcus monachus Dekingensis ord. S. B., Geraldus
+San-Blasianus in Silva Hercynia, Placidus Nonantulanus,</hi> etc. Iis etiam scriptoribus, quorum nomina editis
+Bibliothecis inserta sunt, non pauca nova, et plerisque omnibus hucusque incomperta opera attribuit.
+Cujusmodi sunt: <hi>S. Gregorii M. liber</hi> Florum, <hi>et liber</hi> Synodorum; <hi>Cassiodori liber</hi> De viris illustribus; <hi>Freculphi ep. Luxoviensis</hi> 
+ Explanationes in Genesim; <hi>Remigii Autissiodorensis</hi> in Genesin Commentarius; <hi>Pauli Orosii</hi> 
+ Opus in librum XII Prophetarum; <hi>Sancti Odonis Cluniacensis</hi> Dialogus de Musica; <hi>Haymonis
+episcopi Halberstadiensis,</hi> quem noster monachum <hi>Sancti Germani Autissiodorensem</hi> facit, Commentarius in
+Cantica canticorum; <hi>Christiani episcopi Apulorum</hi> Liber contra Berengarium; <hi>Fulberti Carnotensis</hi> Tractatus
+contra Judaeos et malos Christianos; <hi>Ivonis Carnotensis</hi> Martyrologium de sanctis ordinatissimum; <hi>presbyteri
+Constantiensis plura opera; Guitmundus Aversanus</hi> in Lucam; <hi>Anselmi Lucensis</hi> Opus immodicum in Psalterium;
+scripta <hi>a S. Udalrico Cluniacensi</hi> Vita sancti Hermani ex marchione monachi, etc. Denique consideratione
+et observatione dignissima sunt, quae de Ratramni, monachi Corbeiensis <hi>Opere de corpore et
+sanguine Domini</hi> habet, ut quibus Joannis Mabillonii de auctore sententia, Praef. in Saec. Bened. IV, P. II
+exposita egregie confirmetur. Sed haec omnia praestat integra erudito lectori servare ac relinquere; quem
+etiam rogamus, ut ampliorum, et eruditiorum Notarum, quibus noster non raro indiget, intermissionem
+condonet; illas enim temporis ac otii, has ingenii angustiae excluserunt.</p>
+<p>+Hoc Remigii opus nuper in Bibliotheca Garstensi O. B. in superiori Austria reperimus in cod. memb.
+fol. hoc titulo: <hi>Remigius in Bereschit.</hi> Incipit: <hi>Desiderius vocabatur episcopus,</hi> etc. Deinde textus: <hi>In
+principio creavit Deus,</hi> etc. <note>(Gen. I)</note>. <hi>Auctor hujus operis, sicut sancti doctores tradunt, cognoscitur
+fuisse Moyses,</hi> etc.</p>
+</div>
+      <div type="textpart" n="2">
+        <head>DE SCRIPTORIBUS ECCLESIASTICIS.</head>
+        <head>ANONYMI AUCTORIS IN LIBRUM SUUM DE SCRIPTORIBUS ECCLESIASTICIS PRAEFATIO.</head>
+<p>
+          <pb ed="PL" n="961A"/>Scriptorum illorum, qui virorum illustrium conscripsere
+catalogum, pro posse sequentes exemplum,
+tam scripta quam nomina sanctorum Patrum,
+quorum deinceps Ecclesiae Dei desudavit ingenium,
+litteris transmittemus in posterum. In quo nimirum
+negotio ordine quidem praepostero, sed necessario
+commutato, eos utcunque collegimus in unum, qui
+in actione missarum quidpiam statuere dicendum,
+videlicet propter Telesphorum, Gelasium, Sixtum,
+Clementem Alexandrinum, Alexandrum primum,
+Leonem Magnum, Gregorium primum, Gregorium
+tertium, Sergium; porro beatum Ambrosium Mediolanensem
+episcopum (cujus quidem beatus Hieronymus
+inter viros illustres meminit; sed non
+modo nulla librorum ejus judicia ponit, verum de
+<pb ed="PL" n="961B"/>
+ipso, quia videlicet adhuc ipse supererat, omnino
+suum judicium subtraxit) nos incognitum praeteriri
+non passi, ipsam hujus operis frontem tanti nominis
+titulo decrevimus insigniri. Sunt tamen et alii
+viri illustres Cassiodorus scilicet, et Isidorus, qui
+<pb ed="PL" n="962A"/>
+nihilominus de viris scripserunt illustribus, quorum
+libri, quia necdum ad nostras pervenerunt
+manus, quos posuerint, vel quos omiserint, penitus
+ignoramus.</p>
+<p>Inchoantes igitur a fine Gennadii, qui et ipse a
+fine Hieronymi initium fecit operis sui, quoscunque
+ex eo tempore quidpiam memoria dignum scripsisse
+deprehendimus, diligenter adnotare curavimus.
+Verum, ne quid desit curiositati legentium, judicavimus
+apponendum Bernagardium olim haereticum,
+Wichwertum Ravennatem exepiscopum,
+Urbanum secundum; non quod ad nos scripta eorum
+ulla pervenerint, vel certe ipsi aliquando aliquid
+scripserint, sed quod quisque eorum decentia
+nobis ingenii sui monumenta reliquit. Berengarius
+<pb ed="PL" n="962B"/>
+quidem, dum quandoque conversus, duobus apte
+versiculis catholicam fidem profiteri non distulit.
+Clemens vero, qui et Ewibertus, dum in legitimum
+Petri successorem invectus totidem nihilominus
+versibus satis eleganter lusit. Urbanus autem,
+<pb ed="PL" n="963A"/>
+dum eidem aemulo suo metro et ipse respondens,
+nihil eum de apostolica dignitate, praeter inane vocabulum,
+assecutum patenter ostendit. Sed si qui
+aliquando ea, quae a nobis scripta sunt, reprobant,
+<pb ed="PL" n="964A"/>
+imperitiam quidem, non autem studium reprehendant,
+simulque considerent, quia ubi nullus potest
+esse boni operis fructus, sufficit solus bonae voluntatis
+affectus.
+</p>
+      </div>
+
+<div type="textpart" n="3">
+        <head>INCIPIT LIBER.</head>
+<div type="textpart" n="1">
+          <head>CAP. I.</head>
+<pb ed="PL" n="963Asq"/>
+<p>Telesphorus papa VII qui beato Sixto,
+de quo subinde dicemus, in pontificatu successit,
+missas in sanctissimae Dominicae Nativitatis nocte
+constituit celebrari, et in tempore sacrificii <hi>Gloria
+<pb ed="PL" n="963B"/>
+in excelsis Deo,</hi> decantari. Hic sub Adriano principe,
+quemadmodum praedecessores sui Alexander, et
+Sixtus, Nonas Januarii martyrio meruit coronari.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>CAP. II.</head>
+<p>Gelasius papa in diebus Leonis, qui
+Marciano succedit in regnum, Romanam Ecclesiam
+nobiliter rexit, qui ad utilitatem Ecclesiae decreta
+multa constituit, multa utiliter scripsit. Qui etiam
+ad missas dicendarum modum et numerum instituit
+praefationum. Hujus pontificis temporibus liber
+Missalis conscribitur, qui et Gelasianus appellatur.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>CAP. III.</head>
+<p>Zosimus papa instituit Benedictionem
+cerei, qui in Sabbato sancto benedici solet a diacono,
+cujus benedictionis hujusmodi est initium: <hi>Exsultet jam angelica turba coelorum.</hi> </p>
+        </div>
+<div type="textpart" n="4">
+          <head>CAP. IV.</head>
+
+<pb ed="PL" n="963C"/>
+<p>Sixtus episcopus, qui beato Alexandro
+primo Romae successit in pontificatu, infra missarum
+solemnia <hi>Sanctus, sanctus, sanctus,</hi> decantari
+instituit, qui et ipse sub Adriano imperatore VIII,
+Idus Aprilis martyrio coronari promeruit.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>CAP. V.</head>
+<p>Clemens Alexandrinae Ecclesiae presbyter,
+praeceptor Origenis, diu in Alexandria scholam
+tenuit. Tam divina quam saeculari scientia claruit.
+Opuscula nonnulla luculento sermone composuit.
+Exstat illius de Pascha liber unus, de Jejunio dialogus
+unus, de Salvando divite unus, de Obtrectatione
+unus, de Canonibus unus, contra gentes unus,
+contra eos qui Judaeorum scrutantur errores unus.
+Mirae autem eruditionis et eloquentiae fuit. Orationem
+illam sacerdotis, quam <hi>Canonem</hi> dicimus, ipse
+<pb ed="PL" n="963D"/>
+composuit, quae et ab omni Ecclesia tanti est habita,
+ut in consecratione corporis Domini perpetuo
+jussa sit recitari. Habetur autem clarus Severi et
+filii ejus Antonini temporibus.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>CAP. VI.</head>
+<p>Alexander primus, natione Romanus,
+ex patre Alexandro de regione Capurtami oriundus
+passionem Domini miscuit in precatione presbyteri,
+cum missae debent celebrari. Unde habetur
+in Canone: <hi>Quam oblationem tu Deus,</hi> et quae sequuntur
+ex ordine. Hic quinto Nonas Maii sub
+Adriano principe cum Eventio, et Theodolo martyrium
+passus, migravit ad coelos.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>CAP. VII.</head>
+
+<pb ed="PL" n="964Asq"/>
+<p>Leo Magnus, apostolicus, declamator
+egregius fuit, qui verbo et exemplo Christianae
+religioni plurimum profuit. Porro sermonum illius
+incertus est numerus; quorum tamen de Adventu
+<pb ed="PL" n="964B"/>
+Domini, de Nativitate, de Apparitione, de Jejunio,
+de Passione, de sancta Pentecoste plurimi habentur.
+In sanctorum quoque natalitiis nonnulli habiti inveniuntur.
+Et hic augmentavit in Canone: <hi>Supplices
+te rogamus omnipotens Deus,</hi> et caetera, quae sequuntur
+ex ordine. Hic IV Kal. Julii sub Marciano
+principe plenus sanctitate quievit in pace.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>CAP. VIII.</head>
+<p>Gregorius Magnus, qui et primus,
+ex illustri senatorum prosapia oriundus, disciplinis
+liberalibus a puero institutus, Romanae sedis jam
+tunc apocrisiarius, positus Constantinopoli, rogatu
+Leandri Hispalensis episcopi, libros Moralium XXXVI
+scripsit, quos in septem partes divisit. Romae vero
+exorta pestilentia ipse adhuc archidiaconus septiformem
+<pb ed="PL" n="964C"/>
+Litaniam instituit, ac postmodum decedente
+Pelagio, Romanum pontificatum invitus obtinuit.
+Hic Agilulfi temporibus dialogum scripsit,
+eum reginae Theodelindae pro munere promisit. Homelias
+quadraginta etiam dictavit, et in Ezechielem
+tractatus viginti composuit, a cujus expositione
+audito Agilulfi regis adventu cessavit. Librum quoque
+curae pastoralis ad Joannem episcopum scribit;
+et librum alium, quem Flores appellari complacuit.
+Scribit et librum Responsionum ad Augustinum
+Anglorum episcopum. Librum quoque Synodorum
+composuit cum episopis Italiae de necessariis causis
+Ecclesiae. Alia vero opuscula nonnulla, quae scripsit,
+non habentur, quando aemulorum excandescente
+invidia de medio sublata fuisse perhibentur.
+<pb ed="PL" n="964D"/>
+Hic illud, quod in canone dicitur: <hi>Diesque nostros
+in tua pace disponas,</hi> dicendum apposuit, et Orationem
+Dominicam ad missam recitari constituit, congruum
+arbitratus, ut in consecratione Dominici
+corporis cum oratione hominis sacerdotis dicatur
+et oratio Dei et hominis Salvatoris. Quod quidem
+populus utpote novum et insolitum audiens, aegre
+tulit; cui protinus beatus pontifex humili responsione
+satisfecit; si dicenda est, inquiens, in consecratione
+corporis Christi oratio, quam quidam
+scholasticus humano sensu et homo composuit,
+quanto magis illa, quam Dei et hominum mediator
+<pb ed="PL" n="965A"/>
+instituit, qui et discipulos suos orare sic docuit?
+Scribit quoque in Cantica canticorum libellum explanationis
+ab exordio voluminis usque eo, ubi dicitur: <hi>Equitatui meo in curribus Pharaonis 
+ <note>(Cant. I)</note>
+            </hi>.
+Hic ergo sanctissimus pontifex Gregorius, Anglorum
+apostolus, cum missis doctoribus Anglos convertisset
+ad Dominum, anno Phocae imperatoris
+secundo, IV Idus Martiarum migravit ad Dominum.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>CAP. IX.</head>
+<p>Gregorius tertius annis octo Romanum
+tenuit pontificatum, qui et augmentavit in
+Canone: <hi>Intra quorum consortium.</hi> Hic decessit
+tempore Leonis imperatoris, IV Kal. Decembris.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>CAP. X.</head>
+<p>Sergius papa, natione Syrus, Antiochiae
+ex patre Tiberio ortus, in confractione corporis
+Domini, a clero et populo: <hi>Agnus Dei,</hi> statuit
+<pb ed="PL" n="965B"/>
+decantari.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>CAP. XI.</head>
+<p>Ambrosius Mediolanensis archiepiscopus,
+doctor Ecclesiae mirificus, sub Gratiano Augusto
+clarus, imo et in toto orbe terrarum notissimus,
+columna Ecclesiae, et haereticorum ruina, semper
+et ubique libere agens et loquens pro justitia;
+quippe qui nec Theodosio principi peccanti pepercit,
+non solum Mediolanensi, cui praefuit, sed et
+universae matri Ecclesiae, scribendo et docendo plurimum
+contulit. Scripsit de Spiritu sancto librum
+unum ad Gratianum Augustum. Scripsit quoque librum
+de fide, librum de Incarnatione Domini. Scribit
+de paradiso, scribit de virginibus, scribit de
+exsequiis fratris, scribit <hi>Hexaemeron,</hi> scribit de fuga
+saeculi, scribit de patriarchis, scribit de perpetua
+<pb ed="PL" n="965C"/>
+virginitate Matris Domini, scribit de Isaac et anima,
+scribit de bono mortis, scribit de Joseph, scribit apologiam
+de David; scribit super: <hi>Beati immaculati <note>(Psal. CXVIII)</note>
+            </hi>;
+scribit super: <hi>Domine, quis habitabit <note>(Psal. XIV)</note>
+            </hi>;
+scribit de morte Gratiani, scribit de
+morte Theodosii, scribit de jejunio, scribit de officiis,
+scribit super Isaiam, scribit super Apostolum, scribit
+super Lucam, scribit contra Auxentium haereticum,
+scribit ad Fritigernam, reginam Marcomannorum.
+Praeter ea plura ac diversa scribit opuscula,
+quae pro summis opibus computat et reservat Ecclesia,
+de qua non recedet ejus memoria, et nomen
+ejus requiretur in saecula. Hic beatissimus pontifex,
+doctor egregius, pietate praecipuus, invictus in
+<pb ed="PL" n="965D"/>
+adversis, in prosperis providus, post matutini et
+vesperae delectabiles exitus, ipse delectabilis omnibus,
+sub principibus Arcadio et Honorio quievit in
+Domino.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>CAP. XII.</head>
+<p>Joannes Constantinopolitanus, cognomento
+Chrysostomus, qui ab ingrata Ecclesia
+bis est depositus, et insuper annuente Theophilo
+archiepiscopo in exsilium missus, primo Origenis
+errore deceptus, sed Dei gratia praeventus, cooperante
+correctus, et Ecclesiae reconciliatus est. Hic
+tam Graeco quam Latino eruditus eloquio praeter
+<pb ed="PL" n="966A"/>
+sermones in festivitatibus habitos, stylo egregio
+scriptos, scribit super Epistolam ad Hebraeos, scribit
+nihilominus in Matthaeum egregium opus, scribit
+etiam librum de reparatione lapsi, et septem
+Homilias de laude Pauli apostoli; dialogum quoque
+Basilio habitum de honore sacerdotii. Hic sub
+praenotatis principibus celebris, celebrem sui memoriam
+dereliquit Ecclesiis.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>CAP. XIII.</head>
+<p>Epiphanius Salaminae episcopus,
+fide Catholicus, ingenio optimus, Joanni Chrysostomo
+pro eo, quod eum offenderat, duos in suo
+episcopatu presbyteros ordinando, non contemnendam
+dictavit epistolam ad catholicam fidem, pacisque
+custodiam cohortantem. Hanc beatus Hieronymus
+presbyter pro aedificatione legentium rogatu
+<pb ed="PL" n="966B"/>
+fratrum in Latinum vertit eloquium.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>CAP. XIV.</head>
+<p>Fulgentius episcopus, qui Ruspensi
+Ecclesiae praefuit sub Theoderico rege Gothorum,
+in confessione fidei et scientia claruit in Homiliis;
+declamator fuit, et sermones plurimos utiles recitavit
+ad populum (et) in posterum transmisit litteris.
+Scripsit quoque librum insignem de praedestinatione
+et fide, alium ad Trassamundum regem Vandalorum.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>CAP. XV.</head>
+<p>Annitius Manlius Severinus Boetius
+tam divina quam humana scientia clarus, qui et
+Romae consul fuit, super Hypermenias volumen
+insigne composuit. Aliud etiam de Musica scripsit,
+in quo profundum ejusdem artis subtiliter inquisivit.
+Et aliud nihilominus de fide sanctae Trinitatis
+<pb ed="PL" n="966C"/>
+scriptum dereliquit. Qui etiam ad Joannem papam
+contra Eutychen et Nestorium haereticos scribit. At
+ubi Theodericus rex Gothorum tyrannidem in Romanos
+exercuit, Boetius consul Graecis clam litteras
+misit, volens scilicet per illorum patrocinium
+subdere, et a regis tyrannide civitatem et cives,
+se quoque addito, liberare. Quod ubi rex impius
+comperit, quasi reum majestatis Ravennam in exsilium
+missum, in carcerem recludi jussit; in quo
+vir sapiens philosophica sibi consolatione adhibita,
+quinque libros per satyram edidit; in quibus, quia
+et se, et omnes lugentes consolari intendit, opus
+suum librum Consolationis inscripsit. Hic vir plurima
+posteris ingenii sui monumenta dereliquit.
+<pb ed="PL" n="966D"/>
+Duobus filiis in consulatu relictis, a rege nefario
+cum aliis pluribus gladio percussus occubuit.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>CAP. XVI.</head>
+<p>Magnus Aurelius Cassiodorus Romae
+consul, deinde senator, ad ultimum monachus, monasterium
+construxit. Tam divina quam saeculari
+littera clarus effulsit, <hi>Psalmos</hi> exposuit, libros Institutionum
+et Chronicam fecit. Librum de viris illustribus
+scripsit, epistolas Theoderici dictavit, insuper
+et tripartitam Historiam ordinavit.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>CAP. XVII.</head>
+<p>Arator Romanae Ecclesiae subdiaconus,
+qui sub papa Vigilio floruit, librum <hi>Actus
+<pb ed="PL" n="967A"/>
+apostolorum</hi> versibus scripsit, quem postmodum
+clero et populo, et apostolico publice legit.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>CAP. XVIII.</head>
+<p>Priscianus Caesariensis, grammaticus
+peritissimus fuit, qui et librum egregium de
+grammatica arte composuit. Errant autem, qui
+hunc in fide errasse confirmant, quasi qui librum
+Juliano Apostatae scripserit, et scriptum obtulerit,
+Errant, inquam, et patenter errant; neque enim
+Juliano scripsit imperatori, sed Juliano consuli fratri
+Symmachi soceri Boetii. Sed neque sub Juliano
+Apostata, qui adeo in fide desipuit, sed sub Justiniano
+Christicola Priscianus Caesariensis Constantinopoli
+floruit. A Juliano autem Caesare usque ad
+Justinianum imperatorem computantur anni ducenti
+viginti septem.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>CAP. XIX.</head>
+
+<pb ed="PL" n="967B"/>
+<p>Dionysius, abbas Romanus, sexto
+Justini principis anno Paschales Cyclos scripsit,
+quos a primo anno Diocletiani imperatoris inchoavit.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>CAP. XX.</head>
+<p>Benedictus, Pater venerabilis, post
+vitam eremiticam quam duxit in loco, cui Sublacus
+vocabulum est, in monte Cassino, doctrina claruit,
+et miraculis. Quo cum primo tenderet relicta priori
+habitatione, tres corvi, sicut in Longobardorum
+Historia legitur, quos pascebat quotidie, secuti
+sunt eum divina jussione. Cumque pervenisset ad
+quoddam bivium, duo angeli apparuerunt ei in specie
+duorum juvenum, ostendentes viam, per quam
+ad locum iret. In loco autem illo quidam Dei servus
+<pb ed="PL" n="967C"/>
+habitabat, cui vox de coelo dicebat:
+<l> <hi>His tu parce locis; alter amicus adest.</hi> </l>
+Cujus versiculi sensus talis est: Exi de hoc loco,
+amice, quia alius amicus debet hic habitare. Veniens
+itaque sanctus Benedictus in summitatem
+montis, in maxima se constrinxit abstinentia; ubi
+scripsit etiam monachorum Regulam, teste beato
+Gregorio, discretione praecipua, sermone luculento.
+In qua praeter alia sanctitatis ejus indicia satis
+ostenditur, quam coelestem in terris vitam duxit;
+quia vir sanctus non potuit aliter docere, quam
+vixit.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>CAP. XXI.</head>
+<p>Victor Capuanus episcopus librum
+insignem de Pascha composuit, in quo erratica
+<pb ed="PL" n="967D"/>
+Victorii scripta redarguit. Scripserat enim et
+ille jubente Hilario papa Paschales Cyclos, sed
+errore plenos, quos scriptis suis, ut diximus, destruxit
+Victor episcopus.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>CAP. XXII.</head>
+<p>Jordanis episcopus Chronicam de
+gestis Romanorum abbreviando descripsit, quam
+ab Adam inchoavit, et ad Justinum minorem Augustum
+usque perduxit.</p>
+        </div>
+<div type="textpart" n="23">
+          <head>CAP. XXIII.</head>
+<p>Victor Africanus episcopus, Wandalicae
+persecutionis historiam scribit; quae nimirum
+<pb ed="PL" n="968A"/>
+persecutio ejusdem postremo sui scriptorem involvit.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>CAP. XXIV.</head>
+<p>Paterius Gregorii Magni discipulus,
+colligit in unum testimonia Scripturarum, quae
+beatus papa Gregorius passim in suis tractatibus
+posuit, et posita protinus competenter exposuit.
+Habet enim hoc inter expositores alios quasi singulare,
+ut subintroducta de Scripturis testimonia soleat
+singillatim exponere; ad quae recolligenda idem
+scriptor animum intendit, quippe quae posteris non
+parum profutura putavit.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>CAP. XXV.</head>
+<p>Columba qui et Columbanus abbas,
+qui ex Hibernia oriundus, postquam cum discipulis
+suis Gallo, et aliis plura terrarum loca pertransiit,
+plures ad fidem Christi verbi exhortatione perduxit,
+<pb ed="PL" n="968B"/>
+plura etiam diversis in locis monasteria construxit,
+scripsit manu sua monachorum Regulam; ad quos
+etiam unam exhortatoriam brevem licet, sed de
+contemptu mundi copiose disserentem, dictavit
+epistolam.</p>
+        </div>
+<div type="textpart" n="26">
+          <head>CAP. XXVI.</head>
+<p>Isidorus Hispalensis episcopus,
+qui beato Leandro in episcopatu successit, multa et
+magna opuscula edidit. Nam inter alia Synonyma
+scripsit, et Abbreviationem temporum, quam ad
+Constantinum Heraclii filium perduxit. Librum quoque
+Etymologiarum, librum Officiorum et librum
+Virorum illustrium. Praeterea sermones plurimos,
+diversis temporibus habitos, stylo egregio scriptos
+transmisit ad posteros.</p>
+        </div>
+<div type="textpart" n="27">
+          <head>CAP. XXVII.</head>
+
+<pb ed="PL" n="968C"/>
+<p>Theodorus venerabilis Anglorum
+archiepiscopus a papa Vitaliano ordinatus et in
+Angliam missus, postquam in populo cui praeerat,
+verbo et exemplo pluribus saluti fuit, ad ultimum
+librum de reorum poenitentia, praecipua discretione
+conscripsit. Audiens etiam Constantinopolitanam
+Ecclesiam haeresi Euticetis valde turbatam, synodum
+collegit, et ubi omnium in fide catholica consensum
+audivit, hunc ad instructionem, memoriamque
+sequentium synodalibus litteris commendavit.
+Harum litterarum tale est exordium: <hi>In nomine
+Domini nostri Jesu Christi Salvatoris, imperantibus
+dominis piissimis regibus nostris.</hi> Earumdem
+vero talis est conclusio: <hi>Nos omnes subscribimus,
+qui cum Theodoro archiepiscopo fidem catholicam
+<pb ed="PL" n="968D"/>
+exposuimus.</hi> Hic de Tarso Ciliciae oriundus fuit, et
+multis virtutibus clarus quievit.</p>
+        </div>
+<div type="textpart" n="28">
+          <head>CAP. XXVIII.</head>
+<p>Petrus archiepiscopus Ravennas
+librum scripsit egregium sermonum super topazium
+et aurum obrysum pretiosum.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>CAP. XXIX.</head>
+<p>Adaman presbyter et abbas monachorum,
+qui erant in insula Hy, vir bonus et sapiens
+scientia Scripturarum nobilissime instructus,
+scripsit de locis sanctis librum, legentibus multis
+utillimum, cujus auctor erat docendo ac dictando
+<pb ed="PL" n="969A"/>
+Artwolfus Galliarum episcopus, qui orationis
+gratia Jerosolymam veniens, lustrata omni terra
+repromissionis, Damascum quoque, Constantinopolim,
+Alexandriam, insulas maris adiit; patriam
+quoque navigio repetens vi tempestatis in occidentalia
+littora Britanniae delatus, post multa ad eumdem
+Dei famulum Adamannum presbyterum venit,
+et quaecunque in locis sanctis digna memoria vidisse
+se retulit, hic litteris commendavit. Obtulit
+autem librum suum Abfrido rege Nordannbrorum,
+a quo etiam muneribus multis donatus, in
+patriam est remissus. Sed quia et libellum, et libelli
+auctorem paucos nostrorum legisse vel nosse
+dubium non est, quiddam ex eo, quasi per excessum
+excerpsimus, quod legentibus plurimum conducere
+<pb ed="PL" n="969B"/>
+potest; his duntaxat, qui de locis sanctis,
+in quibus patriarchae, prophetae et apostoli cum
+ipso Domino conversati sunt, ea tantum, quae lectione
+didicerunt, et norunt. Igitur de Bethlehem,
+quae <hi>domus</hi> est <hi>Panis</hi> angelorum, in quo Virgo virginum
+Verbum de se genuit incarnatum, scribit in
+hunc modum:</p>
+<p>Bethlehem civitas David in dorso sita est, angusta
+ ex omni parte, vallibus circumdata, ab oriente
+in occidentem mille passibus longa, humili
+sine turribus muro per extrema plani verticis instructo;
+in cujus orienti angulo quasi quoddam
+naturale semiantrum est, cujus exterior pars nativitatis
+Dominicae fuisse dicitur locus; interior Praesepe
+<pb ed="PL" n="969C"/>
+Domini nominatur. Haec spelunca tota interius
+pretioso marmore tecta supra locum, ubi Dominus
+natus specialius traditur, Sanctae Mariae grandem
+gestat ecclesiam. Scripsit item hoc modo de loco
+passionis et resurrectionis ipsius:</p>
+<p>Ingressus a septentrionali parte Jerosolymam urbem
+primum de locis sanctis pro conditione platearum
+divertendum est ad ecclesiam Constantinianam,
+quae Martyrum appellatur. Hanc Constantinus
+imperator, eo quod ibi crux Domini ab Helena
+matre reperta sit, magnifico et regio cultu construxit.
+Dehinc ab occasu Golgotana videtur ecclesia, in
+qua etiam rupis apparet illa, quae quondam ipsam
+affixam Domini corpore, crucem pertulit, argenteam
+modo pergrandem sustinens crucem, pendente
+<pb ed="PL" n="969D"/>
+desuper magna aerea rota cum lampadibus. Infra
+vero ipsum locum Dominicae crucis excisa in petra
+crypta est, in qua super altare pro defunctis honoratis
+sacrificium solet offerri, positis interim in
+platea corporibus. Hujus quoque ad occasum ecclesiae
+Anastasis, hoc est resurrectionis Dominicae
+rotunda ecclesia, tribus cincta parietibus, duodecim
+columnis sustentatur, inter parietes singulos
+latum habens spatium viae, quia tria altaria in tribus
+locis parietis medii continet, hoc est australis,
+et aquilonaris, et occidentalis. Haec bis quaternas
+portas, id est introitus per tres e regione parietes
+<pb ed="PL" n="970A"/>
+habet, e quibus quatuor ad Vulturnum, et quatuor
+ad Eurum spectant. Hujus in medio monumentum
+Domini rotundum petra excisum est, cujus culmen
+intrinsecus stans homo manu contingere potest,
+ab oriente habens introitum, cui lapis ille magnus
+appositus est, quod intrinsecus ferramentorum vestigia
+ostendunt usque in praesens. Nam extrinsecus
+usque ad culminis summitatem totum marmore
+tectum, summum vero culmen auro ornatum, auream
+magnam gestat crucem. In hujus autem monumenti
+aquilonari parte sepulcrum Domini in eadem
+petra excisum longitudinis septem pedum,
+trium mensura palmorum, pavimento altius eminet,
+introitum habens a latere meridiano, ubi die
+noctuque duodecim lampades ardent; quatuor intra
+<pb ed="PL" n="970B"/>
+sepulcrum, octo supra in margine dextro lapis,
+qui ad ostium monumenti positus erat, nunc fixus
+est, cujus pars minor quadratum altare ante ostium
+nihilominus ejusdem monumenti stat, major vero
+in orientali ejusdem ecclesiae loco quadrangulum
+aliud altare sub linteaminibus existit. Color autem
+ejusdem monumenti, et sepulcri albo et rubicundo
+permistus videtur.</p>
+<p>De loco quoque ascensionis Dominicae praefatus
+auctor hoc modo refert: Mons Olivarum altitudini
+montis Sion par est, sed latitudine et longitudine
+praestat, exceptis vitibus et olivis raro ferax arboribus,
+frumenti quoque et hordei fertilis, neque
+enim brucosa, sed herbosa et florida soli illius est
+qualitas, in cujus summo vertice, ubi Dominus ad
+<pb ed="PL" n="970C"/>
+coelos ascendit, ecclesia rotunda grandes ternas
+per circuitum cameratas habet porticus desuper
+tectas. Interior namque domus propter Dominici
+corporis meatum camerari et tegi non potuit, altare
+ad orientem habens angusto culmine tectum,
+in cujus medio ultima Domini vestigia coelo desuper
+patente, ubi ascendit, visuntur, quae cum quotidie
+a credentibus terra tollatur, nihilominus manet
+ eamdem adhuc speciem veluti impressis signata
+vestigiis servat. Haec circa, aera rota jacet
+usque ad cervicem alta, ab occasu habens introitum
+pendente desuper in cochleis magna lampade,
+totaque die, et nocte lucente. In occidentali ejusdem
+ecclesiae parte fenestrae octo totidemque e regione
+<pb ed="PL" n="970D"/>
+lampades in funibus pendentes usque Jerosolymam
+per vitrum fulgent, quarum lux corda intuentium
+cum quadam alacritate et compunctione
+pavescere dicitur. In die Ascensionis Dominicae per
+annos singulos missa peracta validi fulminis procella
+desursum venire consuevit, et omnes qui in
+ecclesia fuerint, terrae prosternere. De situ etiam
+Hebron, et monumentis patrum ita scribit:</p>
+<p>Hebron quondam civitas et metropolis regni David,
+nunc ruinis tantum, quid tunc fuerit ostendens,
+uno ad orientem stadio speluncam duplicem
+in valle habet, ubi sepulcra patriarcharum quadrato
+<pb ed="PL" n="971A"/>
+muro circumdantur capitibus versis ad aquilonem,
+et haec singula singulis tecta lapidibus instar
+silice dolatis; trium patriarcharum candidis,
+Adam obscurioris et vilioris operis, qui haud longe
+ab illis ad Borealem, extremamque muri illius partem
+pausat. Trium quoque feminarum viliores et
+minores memoriae cernuntur. Mambre collis mille
+passibus a monumentis iis ad Boream, herbosus
+valde, et floridus, campestrem habens in vertice
+planitiem. In Aquilonari parte quercus Abrahae
+[duorum hominum altitudinis truncus] Ecclesia
+circumdata est. Haec de opusculis exscerpta praefati
+scriptoris ad sensum quidem verborum illius, sed
+brevioribus, strictisque comprehensa sermonibus
+ad utilitatem legentium hic inservimus. Plura voluminis
+<pb ed="PL" n="971B"/>
+illius, si quem scire delectat, vel ipso illo
+volumine, vel in eo quod de illo venerabilis Beda
+ presbyter strictim excerpsit, epitomatice requirat.</p>
+        </div>
+<div type="textpart" n="30">
+          <head>CAP. XXX.</head>
+<p>Althelmus episcopus, cum adhuc
+presbyter esset, et abbas monasterii, quod Maildubi
+urbem Angli nuncupant, scripsit jubente synodo
+suae gentis librum egregium adversus errorem
+Britonum, quo vel pascha non suo tempore
+celebrant, vel alia plura ecclesiasticae castitati et
+paci contraria gerunt, multosque eorum, qui occidentalibus
+Saxonibus subditi, Britones ad catholicae
+Paschae celebrationem hujus lectione perduxit.
+Scripsit et de virginitate librum eximium, quem
+<pb ed="PL" n="971C"/>
+in exemplum Sedulii geminato opere et versibus
+hexametris et prosa composuit. Scripsit et alia nonnulla,
+utpote vir undecunque doctissimus. Nam et
+sermone nitidus, et scripturarum tam liberalium
+quam ecclesiasticarum erat eruditione mirandus.</p>
+        </div>
+<div type="textpart" n="31">
+          <head>CAP. XXXI.</head>
+<p>Beda Venerabilis presbyter et monachus,
+natione Anglus, sub Geolfrido abbate
+Christi tirocinio mancipatus, pluribus opusculis
+utilitatibus ecclesiasticis servivit. Verum tam de
+ipso quam de operibus ejus suum ipsius testimonium
+proferemus; quia et quod ex Anglia oriundus
+fuerit, et annos natus quatuor cura propinquorum
+in monasterium beatorum Apostolorum Petri et
+Pauli sacris litteris erudiendus Benedicto, ac deinde
+Geolfrido abbati traditus sit, quod cunctum ex
+<pb ed="PL" n="971D"/>
+eo tempus vitae in ejusdem monasterii habitatione
+peragens, omnem meditandis Scripturis operam
+dederit, quod inter observantiam disciplinae regularis
+et quotidianam in ecclesia cantandi curam
+semper aut scribere, aut discere, aut docere dulce
+habuerit, quod nono decimo vitae suae anno diaconatum,
+tricesimo presbyteratum jubente abbate
+suo susceperit, quanto etiam, ordine presbyteratus
+accepto, usque ad annum aetatis suae quinquagesimum
+nonum ex opusculis venerabilium Patrum
+breviter adnotaverit, sive etiam ad formam sensus
+<pb ed="PL" n="972A"/>
+et interpretationis eorum superadjecerit, in libro
+quem scribit de historia et gestis patriae, curavit
+ascribere. In principium, inquit, Genesis usque ad
+nativitatem Isaac, et ejectionem Ismaelis libros quatuor;
+de Tabernaculo et vasis ejus, ac vestibus
+sacerdotum libros quatuor; de aedificatione templi
+allegoricae expositionis sicut et caetera libros duos.
+Item in librum Regum triginta Quaestionum, in
+Proverbia Salomonis libros duos, in Canticum canticorum
+libros septem, in Isaiam prophetam, Danielem,
+duodecim Prophetas, et septem Jeremiae distinctiones
+capitulorum ex tractatu beati Hieronymi
+excerptas; in Esdram, et Nehemiam libros tres;
+in canticum Habacuc librum unum; in librum
+beati Patris Tobiae explanationes allegoricae, de
+<pb ed="PL" n="972B"/>
+Christo et Ecclesia librum unum; Capitula lectionum
+in Pentateuchum Moysi et Josuae, Judicum,
+in libros et verba Dierum, in librum beati Patris
+Job, in Parabolas, Ecclesiasten et Canticum canticorum;
+in Isaiam prophetam, Esdram quoque et
+Nehemiam; in Evangelium Marci libros quatuor;
+in Evangelium Lucae libros sex; Homiliarum Evangeliorum
+libros duos; in Apostolum quaecunque in
+opusculis sancti Augustini inveni, exposita cuncta
+per ordinem transcribere curavi; in Actus apostolorum
+libros duos, in Epistolas septem Canonicas
+libros singulos, in Apocalypsim sancti Joannis libros
+tres; item capitulum lectionum in totum novum
+Testamentum excepto Evangelio; item librum
+<pb ed="PL" n="972C"/>
+Epistolarum ad diversos, quarum de sex aetatibus
+una est, de mansionibus filiorum Israel unam;
+unam de eo, quod ait Isaias: <hi>Et claudentur ibi in
+carcerem, et post dies multos visitabuntur <note>(Isa.
+XXIV)</note>
+            </hi>. De ratione Bissexti unum, de Aequinoctio
+juxta Anatolium unum. Item de Historiis sanctorum
+librum vitae et passionis sancti Felicis confessoris
+de metrico Paulini opere in prosam transtuli;
+librum vitae et passionis sancti Anastasii male
+de Graeco translatum, et pejus a quodam imperito
+emendatum prout potui, ad sensum adcorrexi;
+vitam sancti Patris et monachi simul et antistitis
+Cudbrecti, et prius heroico, et postmodum plano
+sermone descripsi; Historiam abbatum monasterii
+hujus, in quo supernae pietati deservire gaudeo,
+<pb ed="PL" n="972D"/>
+Benedicti et Geolfridi, et Hey, et Berecti in libellis
+duobus; Historiam ecclesiasticam nostrae insulae,
+ac gentis in libris decem; Martyrologium de natalitiis
+sanctorum martyrum diebus, in quo omnes,
+quos invenire potui, non solum, quo die, verum
+etiam, quo certaminis genere, vel sub quo judice
+mundum vicerint, diligenter adnotare studui; librum
+Hymnorum diverso metro sive rhythmo, librum
+Epigrammatum heroico metro, sive elegiaco;
+de natura rerum, et de temporibus libros singulos;
+item de temporibus librum unum majorem, librum
+<pb ed="PL" n="973A"/>
+de Orthographia Alphabeti ordine distinctum;
+item librum de metrica arte, et huic adjectum
+alium de Schematibus sive tropis libellum, hoc est
+de figuris modisque, quibus Scriptura sacra contexta
+est.</p>
+        </div>
+<div type="textpart" n="32">
+          <head>CAP. XXXII.</head>
+<p>Zacharias apostolicus, utriusque
+eloquii peritus, quatuor libros Dialogorum beati
+Gregorii de Latino in Graecum vertit eloquium.</p>
+        </div>
+<div type="textpart" n="33">
+          <head>CAP. XXXIII.</head>
+<p>Petrus Damiani, cardinalis episcopus
+scripsit librum et nomine et dignitate gratissimum,
+et librum alium, qui inscribitur: <hi>Dominus
+vobiscum,</hi> contra eos qui dicebant, in actione
+missarum hunc salutationis modum a solitariis
+non esse servandum.</p>
+        </div>
+<div type="textpart" n="34">
+          <head>CAP. XXXIV.</head>
+<p>Paschasius, qui et Radbertus,
+<pb ed="PL" n="973B"/>
+fide et scientia clarus, scripsit de corpore Domini
+librum, cunctis per orbem fideliter amplectendum.</p>
+        </div>
+<div type="textpart" n="35">
+          <head>CAP. XXXV.</head>
+<p>Sedulius antistes ad Macedonium
+presbyterum magistrum suum libros duos de Veteri
+scilicet et Novo Testamento metro conscripsit heroico,
+quibus et prolixum prosaice scriptum praeposuit
+prologum.</p>
+        </div>
+<div type="textpart" n="36">
+          <head>CAP. XXXVI.</head>
+<p>Theodolus parentibus non infimis
+et Christianis editus fuit; puer in Italia adultus,
+in Graecia studuit. Eruditus igitur in utraque
+lingua cum esset Athenis, gentiles cum fidelibus
+altercantes audivit, quorum colligens rationes, reversus
+in allegoricam Eclogam contulit, quam morte
+<pb ed="PL" n="973C"/>
+praeventus non emendavit; unde paucos in opere
+ejus naevos invenimus. Qui dum sic posuit <hi>dic et
+Trojanum laudis scire secretum, se</hi> male corripuit.
+Demum tam morum quam scientiae honestate
+praeditus, sub clericali norma obiit. Inscribitur autem
+liber ejus Ecloga a capris, videlicet tracto vocabulo;
+quasi diceretur: egle logos, id est <hi>caprinus
+sermo;</hi> aut quia foeditatem vitiorum, quae
+per hoc animal significatur, reprehendit. Nonnulli
+etiam a <hi>egligon</hi> Graece, <hi>exercitium</hi> Latine interpretantur;
+quia collectis historiis, et fabulis
+multis componitur.</p>
+        </div>
+<div type="textpart" n="37">
+          <head>CAP. XXXVII.</head>
+<p>Gregorius Turonum archiepiscopus,
+doctor egregius, et historiographus plurimas
+<pb ed="PL" n="973D"/>
+conscripsit historias, et de miraculis sanctorum
+volumen egregium.</p>
+        </div>
+<div type="textpart" n="38">
+          <head>CAP. XXXVIII.</head>
+<p>Martinus Brachahensis archiepiscopus
+scribit ad Mironem regem libellum
+de quatuor virtutibus.</p>
+        </div>
+<div type="textpart" n="39">
+          <head>CAP. XXXIX.</head>
+<p>Caesarius Lirinensis monasterii
+monachus, et postmodum Arelatensis archiepiscopus,
+homilias numero decem exhortatorias monachis
+<pb ed="PL" n="974A"/>
+scripsit, in quibus omnibus de contemptu
+mundi copiose disseruit.</p>
+        </div>
+<div type="textpart" n="40">
+          <head>CAP. XL.</head>
+<p>Ado archiepiscopus Viennensis scribit
+inter alia Martyrologium de sanctis. Exstant
+epistolae Nicolai papae Adoni directae.</p>
+        </div>
+<div type="textpart" n="41">
+          <head>CAP. XLI.</head>
+<p>Albinus, qui et Alquinus officio presbyter,
+ingenio optimus, fide catholicus, scribit de
+grammatica, scribit de rhetorica, scribit de dialectica,
+scribit de astronomia, scripsit quoque librum
+de Trinitate. Scribit de octo vitiis ad Gwidonem
+comitem. Scripsit et super Joannem. Hic per septem
+ferias totidem ordinavit officia, octava, hoc
+est Dominica addita, ita plane, ut in Dominica de
+Sancta Trinitate, feria secunda de Sapientia, tertia
+vero de Spiritu sancto, quarta de angelis, quinta
+<pb ed="PL" n="974B"/>
+de charitate, sexta de sancta cruce, Sabbato de
+sancta Maria, de singulis denique suum singulorum
+agatur officium. Quod ideo commemorandum
+putavi, quod ordo ejusdem institutionis in multis
+hodieque servatur Ecclesiis. Scribit etiam Quaestiones
+in Genesim ad litteram.</p>
+        </div>
+<div type="textpart" n="42">
+          <head>CAP. XLII.</head>
+<p>Justus Viennensium archiepiscopus
+scribit ad Sergium papam librum explanationum
+in Cantica canticorum.</p>
+        </div>
+<div type="textpart" n="43">
+          <head>CAP. XLIII.</head>
+<p>Hetto venerabilis Augiensis coenobii
+presbyter temporibus Ludgwici mirabilem visionem
+cujusdam Augiensis monachi, nomine Wertini,
+quam eductus e corpore vidit, qui et reductus
+post triduum obiit, prosa describit. Idem postmodum
+<pb ed="PL" n="974C"/>
+Basileae episcopus factus, cum Hugone, et
+Ajone comitibus Constantinopolim missus suum
+describit Hodoeporicum.</p>
+        </div>
+<div type="textpart" n="44">
+          <head>CAP. XLIV.</head>
+<p>Waltfridus Strabo vir doctus,
+qui annis septem Augiensi monasterio praefuit, qui
+multa ingenii sui monumenta metro et prosa posteris
+tradidit. Eamdem ejusdem monachi visionem
+metro studiose descripsit.</p>
+        </div>
+<div type="textpart" n="45">
+          <head>CAP. XLV.</head>
+<p>Magnentius Rabanus Maurus, primo
+Fuldensis abbas, deinde Moguntinus archiepiscopus,
+scribendi studio admodum intentus, librum
+de mysterio Sanctae Crucis variis figuris, metroque
+composuit, quem Sergio papae transmisit. Scribens
+quoque super totum Vetus Testamentum nihil praetermisit
+intactum. Sed et super Matthaeum scribit
+<pb ed="PL" n="974D"/>
+volumen egregium; scribit et Computum; scribit
+in Ludwicum super cantica prophetarum; scribit
+super Apostolum.</p>
+        </div>
+<div type="textpart" n="46">
+          <head>CAP. XLVI.</head>
+<p> Hincmaurus reverendissimus Remorum
+archiepiscopus, scribit ad Carolum de collectis,
+de canonibus; de vita quoque et virtutibus
+sancti Remigii non contemnendum scripsit opusculum.</p>
+        </div>
+<div type="textpart" n="47">
+          <head>CAP. XLVII.</head>
+
+<pb ed="PL" n="975A"/>
+<p>Ratramnus vir doctus scripsit
+libellum cuidam principi de corpore et sanguine
+Domini, a cujus libelli interim laude cessamus,
+donec perlecto eo, si forte ad manum venerit, an
+sanae et catholicae fidei concordet, agnoscamus.</p>
+        </div>
+<div type="textpart" n="48">
+          <head>CAP. XLVIII.</head>
+<p> Laurentius, doctrina et scientia
+clarus, scribit librum de duobus temporibus,
+in quo plurima poenitentes poterunt invenire remedia.</p>
+        </div>
+<div type="textpart" n="49">
+          <head>CAP. XLIX.</head>
+<p>Rudolfus Fuldensis monasterii presbyter
+et monachus, doctor praecipuus, poeta etiam
+dictus, et historicus satis doctus, multis utiliter
+scriptis, octavo Idus Martii rebus excessit humanis.</p>
+        </div>
+<div type="textpart" n="50">
+          <head>CAP. L.</head>
+<p>Smaragdus abbas super epistolas et
+<pb ed="PL" n="975B"/>
+evangelia per singulas Dominicas distributa, utilissimum
+scripsit opusculum. Libellum quoque alium
+scribit, quem de diversis virtutibus collegit, et
+ei Diadema monachorum nomen imposuit; quia
+sicut diadema gemmis, ita hic liber fulget ornamentis.</p>
+        </div>
+<div type="textpart" n="51">
+          <head>CAP. LI.</head>
+<p>Ambrosius, qui et Autpertus, abbas
+ Agaunensis coenobii, explanationem scribit in
+librum Apocalypsis Joannis apostoli. Scribit etiam
+in modum Prudentii Psycomachiae, quod interpretatur <hi>pugna animae,</hi> 
+ librum De conflictu virtutum
+et vitiorum, quem et misit ad Lantfridum abbatem
+ac presbyterum in Bavaria constitutum.</p>
+        </div>
+<div type="textpart" n="52">
+          <head>CAP. LII.</head>
+<p>Julianus Toletanus episcopus, vir
+<pb ed="PL" n="975C"/>
+litteris apprime eruditus scribit Idalio episcopo Barcinonensi
+librum Prognosticorum de novissimis
+diebus, et initio futuri saeculi.</p>
+        </div>
+<div type="textpart" n="53">
+          <head>CAP. LIII.</head>
+<p>Bachiarius vir optimi ingenii, scribit
+ad Januarium librum De reparatione lapsi.</p>
+        </div>
+<div type="textpart" n="54">
+          <head>CAP. LIV.</head>
+<p>Regino abbas Brumiensis Chronicam
+scribit, quam a primo Incarnationis Dominicae
+anno inchoavit et ad millesimum quintum perduxit.</p>
+        </div>
+<div type="textpart" n="55">
+          <head>CAP. LV.</head>
+<p>Eucherius in divinis Scripturis admodum
+exercitatus scribit Quaestiones in librum
+Regum. Scribit nihilominus de forma spiritualis intellectus;
+et interpretatione nominum. Habetur et
+alius liber ab eo conscriptus, qui inscribitur De
+quaestionibus difficilioribus.</p>
+        </div>
+<div type="textpart" n="56">
+          <head>CAP. LVI.</head>
+
+<pb ed="PL" n="975D"/>
+<p>Marcellinus natione Romanus, Chronicam
+scripsit, in qua sagacis sui ingenii evidens
+indicium dedit.</p>
+        </div>
+<div type="textpart" n="57">
+          <head>CAP. LVII.</head>
+<p>Paulus monachus, monachorum Regulam
+scripsit, in cujus conscriptione cooperatorem
+habuit Stephanum collegam suum. Unde et
+eamdem Regulam sub utrorumque nomine placuit
+inscribi, exempli gratia: Incipit Regula Pauli et
+Stephani.</p>
+        </div>
+<div type="textpart" n="58">
+          <head>CAP. LVIII.</head>
+
+<pb ed="PL" n="976A"/>
+<p>Porcharius vir vitae venerabilis,
+abbas monasterii Lirinensis, qui beatum Caesarium
+Arelatensi Ecclesiae destinavit episcopum, scripta
+quaedam, quae monita nuncupare placuit, monachis
+scripsit, in quibus de contemptu mundi et breviter
+et diffuse disseruit: breviter verbis, sed diffuse sententiarum
+medullis. Hic, ut fertur, cum multitudine
+copiosi gregis sui a Saracenis captus et interemptus
+est.</p>
+        </div>
+<div type="textpart" n="59">
+          <head>CAP. LIX.</head>
+<p>Joannes musicus, natione Anglicus,
+vir admodum subtilis ingenii fuit, qui et libellum
+praestantissimum de musica arte composuit.</p>
+        </div>
+<div type="textpart" n="60">
+          <head>CAP. LX.</head>
+<p>Joannes, natione Romanus, Romanae
+Ecclesiae archidiaconus, vir acutus ingenio, sermone
+facundus, auctoritate et assensu beati Joannis
+<pb ed="PL" n="976B"/>
+apostolici de vita beatissimi Gregorii papae satis
+famosum scribit opusculum.</p>
+        </div>
+<div type="textpart" n="61">
+          <head>CAP. LXI.</head>
+<p> Fricholphus episcopus, scientia
+doctrinaque praecipuus, explanationes in Genesim
+scribit, et ab exordio mundi usque ad tempora Northmannorum
+veraces historias texuit.</p>
+        </div>
+<div type="textpart" n="62">
+          <head>CAP. LXII.</head>
+<p>Arnulfus presbyter et monachus
+monasterii Sancti Emmerammi Dialogum scribit
+Collectitii et Admonitii de virtutibus sanctorum, qui
+eodem in loco in pace sepulti novissimam exspectant
+tubam.</p>
+        </div>
+<div type="textpart" n="63">
+          <head>CAP. LXIII.</head>
+<p>Arbo qui et Cyrias Frisingensis
+episcopus, duo non parva de gestis sanctorum
+Emmerammi et Corbiniani scribit opuscula.</p>
+        </div>
+<div type="textpart" n="64">
+          <head>CAP. LXIV.</head>
+
+<pb ed="PL" n="976C"/>
+<p>Paulus Judaeus, Fuldensis monachus,
+vitam sancti Erhardi Ratisponensis episcopi, sed
+et de conversione sancti Pauli apostoli composuit
+prosam, quam vulgo dicunt sequentiam, cujus hoc
+est exordium: <hi>Dixit Dominus ex Basan <note>(Psal.
+LXVII)</note>
+            </hi>, etc.</p>
+        </div>
+<div type="textpart" n="65">
+          <head>CAP. LXV.</head>
+<p>Nocherus abbas Augiensis, vir
+fide et actibus clarus, litteris etiam apprime eruditus,
+in musica peritissimus fuit. Libellum, quem sequentiarum,
+usitato videlicet vocabulo nuncupari
+complacuit, composuit, cui praemittens prologum
+destinavit eum ad venerabilem Luitwardum Vercellensem
+episcopum.</p>
+        </div>
+<div type="textpart" n="66">
+          <head>CAP. LXVI.</head>
+<p>Remigius vir clarus, tam divinis
+quam saecularibus litteris sufficienter instructus,
+<pb ed="PL" n="976D"/>
+inter alia explanationem in Genesim scripsit. Sed
+et super Psalterium commentum insigne composuit.
+Habetur nihilominus et aliud ejus commentum,
+quod scripsit super Donatum.</p>
+        </div>
+<div type="textpart" n="67">
+          <head>CAP. LXVII.</head>
+<p>Paulus, vir doctus, scribit inter
+alia librum utilissimum, qui inscribitur de significatione
+verborum.</p>
+        </div>
+<div type="textpart" n="68">
+          <head>CAP. LXVIII.</head>
+<p>Egebertus Heresfeldensis, natione
+Suevigena, officio presbyter, inter alia scribit Vitam
+<pb ed="PL" n="977A"/>
+sancti Nemoradi confessoris, qui et claruit temporibus
+Chunradi imperatoris.</p>
+        </div>
+<div type="textpart" n="69">
+          <head>CAP. LXIX.</head>
+<p>Orosius venerabilis, ut putatur episcopus,
+scribit inter alia Commentum in librum
+duodecim prophetarum.</p>
+        </div>
+<div type="textpart" n="70">
+          <head>CAP. LXX.</head>
+<p>Erchardus monachus monasterii
+Sancti Galli, acuti satis ingenii, Gesta Walterii metro
+conscripsit heroico, tertio regnante Henrico.</p>
+        </div>
+<div type="textpart" n="71">
+          <head>CAP. LXXI.</head>
+<p>Amularius venerabilis Trevirorum
+archiepiscopus, scripsit inter alia De officiis eximium
+opus. Hujus operis imo et hujus auctoris meminit
+beatae memoriae Rudwertus abbas Tuitiensis
+in libro suo, quem scribit de officiis.</p>
+        </div>
+<div type="textpart" n="72">
+          <head>CAP. LXXII.</head>
+<p>Achelinus episcopus nonnulla edidit
+scripta, quae appellantur Aenigmata.</p>
+        </div>
+<div type="textpart" n="73">
+          <head>CAP. LXXIII.</head>
+<p>Symphrosius, vir eruditissimus,
+sermone ac scientia sua, nihilominus scribit Aenigmata,
+quae cum hodieque habeantur a pluribus,
+nos tamen necdum legendorum eorum copiam habere
+potuimus.</p>
+        </div>
+<div type="textpart" n="74">
+          <head>CAP. LXXIV.</head>
+<p>Zenophirus Constantinopolitanus
+episcopus scribit inter alia librum, qui inscribitur
+Chronographia.</p>
+        </div>
+<div type="textpart" n="75">
+          <head>CAP. LXXV.</head>
+<p>Otto venerabilis abbas Cluniacensium,
+ardentissimus amator monasticae religionis,
+qui monachorum gemma, qui discipulorum suorum
+gloria fuit, Dialogum satis utilem de Musica
+arte composuit. Scripsit praeterea librum praestantissimum,
+monachisque utilissimum, librum videlicet
+<pb ed="PL" n="977B"/>
+Occupationum.</p>
+        </div>
+<div type="textpart" n="76">
+          <head>CAP. LXXVI.</head>
+<p>Heymo, sapiens apud Antisiodorum
+ad sanctum Germanum sub professione monastica
+degens, multa et varia conscripsit opuscula.
+Scribit enim super Apostolum librum infinitae quantitatis.
+Scribit Explanationem egregiam in librum
+Apocalypsis. Scribit super Cantica canticorum.
+Scribit textum duodecim Prophetarum. Sed et super
+Evangelia plures scripsit tractatus.</p>
+        </div>
+<div type="textpart" n="77">
+          <head>CAP. LXXVII.</head>
+<p>Albertus monachus, Computista
+incomparabilis exstitit, qui et libellum insignem de
+computi regulis scripsit.</p>
+        </div>
+<div type="textpart" n="78">
+          <head>CAP. LXXVIII.</head>
+<p>Willeraminus abbas Eberspergensis,
+vita ac scientia irreprehensibilis, in componendis
+versibus acutum satis ingenium habuit.
+<pb ed="PL" n="977C"/>
+Nam et Canticum canticorum metro heroico luculenter
+exposuit.</p>
+        </div>
+<div type="textpart" n="79">
+          <head>CAP. LXXIX.</head>
+<p>Stephanus musicus, vir peritissimus,
+qui inter alia libellum praestantissimum
+de musica arte composuit.</p>
+        </div>
+<div type="textpart" n="80">
+          <head>CAP. LXXX.</head>
+<p>Gwido abbas, fide ac scientia incomparabilis,
+qui et multis in hac vita virtutibus
+floruit. Nam humanis rebus exemptus Sutriae et sepultus,
+<pb ed="PL" n="978A"/>
+sed postmodum per Henricum imperatorem
+Spiram translatus. Hic in diebus suis utilitatibus
+Ecclesiarum scribendo ac docendo plurimum contulit,
+atque inter alia nonnulla quae scripsit, opus
+eximium de Musica edidit, in qua ejusdem artis
+inquisitoribus suae subtilitatis evidens indicium
+dedit.</p>
+        </div>
+<div type="textpart" n="81">
+          <head>CAP. LXXXI.</head>
+<p>Bern musicus, pius ac doctus
+in monasterio Prumensi sub monastica professione
+deguit, quem postmodum Henricus Pius imperator
+abbatem Augiae constituit; qui gratanter acceptus
+a fratribus fratres dispersos recollegit, et a Lamperto
+Constantiensi episcopo consecratus, magna
+insignis pietate ac scientia praefuit annis quadraginta.
+Hic scripsit librum De institutione missarum,
+et de Musica opus praestantissimum. Vitam quoque
+sancti Udalrici Augustensis episcopi.</p>
+        </div>
+<div type="textpart" n="82">
+          <head>CAP. LXXXII.</head>
+<p>Husardus, qui et Carolus, vir
+illustris, scribit inter alia Martyrologium de sanctis.</p>
+        </div>
+<div type="textpart" n="83">
+          <head>CAP. LXXXIII.</head>
+<p>Bruno Segvensis episcopus, vir
+bonus et catholicus, utilem admodum tractatum
+edidit, in quo cunctis per orbem fidelibus gratiam
+et pacem imprecatus, a laude exorsus beatissimi
+papae Leonis, scribit nonnulla de Simoniacis, Simoniacorumque
+sacramentis. Rogatu quoque venerandi
+episcopi Magolonensis scribit quaedam mystica
+de Dedicationibus ecclesiarum, et aliis Ecclesiae
+sacramentis.</p>
+        </div>
+<div type="textpart" n="84">
+          <head>CAP. LXXXIV.</head>
+
+<pb ed="PL" n="978B"/>
+<p>Bruno alius, doctrina et scientia
+clarus, scribit nihilominus contra Simoniacos.
+Scribit super Psalterium praestantissimum opus.</p>
+        </div>
+<div type="textpart" n="85">
+          <head>CAP. LXXXV.</head>
+<p>Bruno Leucorum episcopus, qui
+et Leo IX apostolicus, scribit epistolam Leoni
+Constantinopolitano et Michaeli Acridano episcopis,
+docens eos servare unitatem spiritus in vinculo
+pacis. Hic in musica subtilissimus fuit, et inter
+cantus alios, quos plurimos edidit, Historiam beatissimi
+papae Gregorii satis artificiose composuit.</p>
+        </div>
+<div type="textpart" n="86">
+          <head>CAP. LXXXVI.</head>
+<p>Fredericus apocrisiarius Leonis
+IX papae, postmodum et ipse propter mutato
+in Stephanum nomine, scribit insignem tractatum
+contra haeresim fermentaceorum.</p>
+        </div>
+<div type="textpart" n="87">
+          <head>CAP. LXXXVII.</head>
+<p>Humbertus, Sanctae Rufinae episcopus
+<pb ed="PL" n="978C"/>
+fuit, qui contra haeresim praenotatam scriptis
+copiose disseruit.</p>
+        </div>
+<div type="textpart" n="88">
+          <head>CAP. LXXXVIII.</head>
+<p>Beringarius Turonis exortus,
+Andegavensis Ecclesiae archidiaconus, primo haereticus
+fuit; quippe qui sacramentum corporis et sanguinis
+Domini signum solummodo sacrae rei esse
+asseruit. Cujus etiam errorem nonnulli secuti a nomine
+Beringarii Beringariani sunt appellati. Qui
+<pb ed="PL" n="979A"/>
+videlicet Beringarius coelesti demum virtute et rationum
+veritate convictus, etsi non corde, scripto
+tamen renuntiavit eidem haeresi suae. Cujus juramenti
+formam papa Nicolaus universali concilio
+Romae congregato ab eodem accepit, quam et sancta
+Romana Ecclesia generaliter ab omnibus haereticis
+conversis exigere consuevit. Fertur tamen fidem
+catholicam de sacramento corporis et sanguinis
+Domini Salvatoris his confirmasse versiculis:
+<l> <hi>Constat in altari carnem de pane creari;</hi> </l>
+<l rend="indent"> <hi>Ipsa caro Deus est; qui negat hoc, reus est.</hi> </l>
+          </p>
+        </div>
+<div type="textpart" n="89">
+          <head>CAP. LXXXIX.</head>
+<p>Lantfrancus, Anglorum episcopus,
+mirae sanctitatis et eruditionis vir fuit, qui
+contra haeresim Beringariorum nonnulla memoria
+digna dereliquit.</p>
+        </div>
+<div type="textpart" n="90">
+          <head>CAP. XC.</head>
+
+<pb ed="PL" n="979B"/>
+<p>Christianus pontifex Apulorum, vir
+clarus scientia et sanctitate, contra eamdem haeresim
+disseruit invictissime.</p>
+        </div>
+<div type="textpart" n="91">
+          <head>CAP. XCI.</head>
+<p>Hermannus Contractus, Suevigena,
+philosophus in computatione subtilissimus exstitit,
+qui et librum de principalibus computi regulis
+scripsit. Scripsit et metrice librum, qui scribitur
+de conflictu Ovis et Lini. Scripsit item metrice
+alium in modum Theodoli. Scripsit et tertium nihilominus
+metrice de contemptu mundi. In musica
+sane pene modernis omnibus subtilior exstitit, et
+cantilenas plurimas de musica, cantusque de sanctis
+satis auctorabiles edidit. Chronicam quoque et
+gesta Chunradi et Henrici composuit; in quibus
+omnibus virtus illius satis enituit.</p>
+        </div>
+<div type="textpart" n="92">
+          <head>CAP. XCII.</head>
+
+<pb ed="PL" n="979C"/>
+<p>Bertholdus, qui ejusdem auditor, et
+discipulus exstitit, vitam Magistri, et Chronicam
+scribit.</p>
+        </div>
+<div type="textpart" n="93">
+          <head>CAP. XCIII.</head>
+<p>Folbertus Carnotensis episcopus,
+eruditionum praeceptor quoque Beringarii, cujus
+superius mentionem fecimus, scribit inter alia tractatum
+contra Judaeos et malos Christianos. Scribit
+Vitam sancti Aegidii. Scribit et sermonem de Nativitate
+sanctae Mariae, Matris Domini.</p>
+        </div>
+<div type="textpart" n="94">
+          <head>CAP. XCIV.</head>
+<p>Burchardus Wormatiensis episcopus
+scribit collectiones utilissimas de Canonibus.</p>
+        </div>
+<div type="textpart" n="95">
+          <head>CAP. XCV.</head>
+<p>Ivo Carnotensis episcopus scribit
+inter alia nonnulla, excerpta de canonibus. Scribit
+plurimas ad diversos epistolas. Scribit Martyrologium
+<pb ed="PL" n="979D"/>
+de sanctis. Scribit Sententias de divinis,
+officiis.</p>
+        </div>
+<div type="textpart" n="96">
+          <head>CAP. XCVI.</head>
+<p>Anselmus Cantuariensis archiepiscopus,
+scientia et moribus decenter ornatus, adhuc
+Beccensi monasterio praesidens, scribit Epistolam
+fratri Mauritio de fratre fugitivo, in qua
+quaestionem aliam addidit et enodavit, videlicet,
+qualiter malum nihil dicatur et sit, cum tamen videatur
+esse aliquid. Opus etiam aliud edidit, quod
+secundum materiam de qua editum est, Cur Deus
+homo, nominavit, et in duos libellos distinxit. Tres
+tractatus pertinentes ad studium sacrae Scripturae
+<pb ed="PL" n="980A"/>
+diversis fecit temporibus consimiles in hoc, quia
+facti sunt per interrogationem et responsionem, et
+persona interrogantis nomine discipuli, respondentis
+vero notatur nomine Magistri. Unus horum trium
+est de veritate; quid scilicet sit veritas, et in quibus
+rebus soleat dici, et quid sit justitia? Alius
+vero est de libertate arbitrii, quid sit? et utrum
+eam semper habeat homo, et quot sint ejus diversitates
+in habendo vel non habendo rectitudinem voluntatis,
+ad quam servandam data est creaturae rationali?
+Tertius autem est de quaestione, qua quaeritur,
+quid peccaverit diabolus, quia non stetit in veritate,
+cum Deus non dederit ei perseverantiam, quam nisi
+eo dante habere non potuit, quam si Deus dedisset,
+ille habuisset: sicut boni angeli illam habuerunt,
+<pb ed="PL" n="980B"/>
+quia Deus illis dedit? Quem tractatum quamvis ibi
+de confirmatione bonorum angelorum dixerit, de
+casu diaboli titulavit, cum illud contingens fuit,
+quod dixit de bonis angelis; quod autem scripsit
+de malis, ex proposito fuit questionis. Quartum
+denique simili modo edidit non inutilem introducentis
+ad dialecticam, cujus initium est: <hi>De grammatico,</hi> 
+quem, quia ad diversum ab his tribus studium
+pertinebat, istis non cognominat. Scribit
+praeterea duo non parva opuscula, Monologion
+scilicet, et Prosologion, quae ad hoc maxime fecit,
+ut, quod fide tenemus de divina natura, et ejus
+personis praeter incarnationem, necessariis rationibus
+sine auctoritate Scripturae probari possit.
+<pb ed="PL" n="980C"/>
+Scribit quoque de virginali conceptu, et originali
+peccato librum; scribit ad Urbanum papam II, librum
+de Incarnatione Verbi; scribit contra Graecos
+librum de processione Spiritus sancti. Scribit
+et epistolam Williramo Novemburgensi episcopo de
+dissensione Graecorum in sacrifico. Sed et super
+evangelium: <hi>Intravit Jesus in quoddam castellum <note>(Luc. X)</note>
+            </hi>,
+novam scribit explanationem, sanctae Dei
+Genitricis Mariae festivitati, et laudibus aptissime
+congruentem. De sanctis quoque ordinatissimum
+scribit Martyrologium.</p>
+        </div>
+<div type="textpart" n="97">
+          <head>CAP. XCVII.</head>
+<p>Gisilbertus abbas Westmonasterii
+dialogum scribit Judaei et Christiani, quem et discutiendum
+direxit eidem Anselmo Cantuariensi
+archiepiscopo.</p>
+        </div>
+<div type="textpart" n="98">
+          <head>CAP. XCVIII.</head>
+
+<pb ed="PL" n="980D"/>
+<p>Clemens qui et Gwibertus, Ravennaticae
+sedis episcopus, ac postmodum super
+Gregorium septimum per regem Henricum in Romanam
+Ecclesiam, licet invitus, juxta quosdam
+violenter, intrusus, nec Ravenna, nedum Roma
+bene usus, facundus tamen eloquio, acutus ingenio,
+tres in apostolatu sibi invicem succedentes
+supervixit. Qui et beato papae Urbano exsilium
+suum improperans haec metrice in eum verborum
+tela detorsit:
+<l> <hi>Diceris Urbanus, cum sis projectus ab urbe;</hi> </l>
+<l> <hi>Vel muta nomen, vel regrediaris in urbem.</hi> </l>
+          </p>
+        </div>
+<div type="textpart" n="99">
+          <head>CAP. XCIX.</head>
+
+<pb ed="PL" n="981A"/>
+<p>Urbanus secundus apostolicus,
+scientia et sanctitate magnificus, accepto hujusmodi
+improperio, sic metrice rescripsit eidem
+aemulo suo:
+<l> <hi>Clemens nomen habes, sed clemens non potes esse;</hi> </l>
+<l> <hi>Tradita solvendi, cum sit tibi nulla potestas.</hi> </l>
+Quibus nimirum verbis nihil eum de apostolica
+dignitate praeter vocabulum palam perhibet assecutum.</p>
+        </div>
+<div type="textpart" n="100">
+          <head>CAP. C.</head>
+<p>Anselmus Lucensis episcopus, vir per
+omnia catholicus, omnique ad unguem scientia
+praeditus, ac post mortem miraculis clarus, qui et
+beatum Gregorium VII, unice dilexit, contra Gwibertum,
+et sequaces ejus, opus eximium scripsit.
+Nam et super Psalterium opus immodicum scribit,
+<pb ed="PL" n="981B"/>
+in quo locis congruentibus contra Gwibertum et
+Henricum per apostropham disserit.</p>
+        </div>
+<div type="textpart" n="101">
+          <head>CAP. CI.</head>
+<p>Bernardus presbyter, vir doctus et
+catholicus cum collega sub Albano presbytero utilem
+habuit conflictum super incontinentia sacerdotum.
+Scribit deinde Apologeticum super decreta,
+quem venerabilis papa Gregorius ejusdem nominis
+septimus in Romana synodo promulgavit contra
+Simoniacos et incontinentes Altaris ministros. Scribit
+praeterea librum de potestate presbyterorum, de
+concordia officiorum librum, librum quoque de confessione.
+Adhuc etiam satis utilem scribit Chronicam.</p>
+        </div>
+<div type="textpart" n="102">
+          <head>CAP. CII.</head>
+<p>Guidmundus, qui et Christianus, primo
+in monasterio Stabulaus monachus fuit, ubi dum
+<pb ed="PL" n="981C"/>
+abbas constitui, atque ad alterum locum regendum
+mitti debuisset, aufugit, ignotamque provinciam
+appetens, ne posset agnosci, nomen mutavit in
+melius, assumens videlicet Christianitatis vocabulum,
+cunctis commune fidelibus. Tandem vero requisitus
+et repertus, sub Gregorio VII Aversae est
+factus episcopus, scripsitque fratribus supradicti monasterii
+explanationem egregiam super Evangelium
+secundum Matthaeum; in cujus explanationis prologo
+super Joannem quoque se scripturum pollicetur;
+sed utrum minime scripsit, an certe scripserit
+quidem, quod ad nos minime pervenerit, adhuc
+a nobis ignoratur. Scripsit tamen explanationem
+super Evangelium secundum Lucam.</p>
+        </div>
+<div type="textpart" n="103">
+          <head>CAP. CIII.</head>
+
+<pb ed="PL" n="981D"/>
+<p>Rudolphus abbas tum in aliis artibus,
+tum in musica acutissimis fuit, qui etiam
+inter alia Chronicam scribit.</p>
+        </div>
+<div type="textpart" n="104">
+          <head>CAP. CIV.</head>
+<p>Ekehardus abbas vir admodum doctus
+et religiosus exstitit, qui et suam nihilominus
+Chronicam scribit.</p>
+        </div>
+<div type="textpart" n="105">
+          <head>CAP. CV.</head>
+<p>Manegoldus presbyter modernorum
+magister magistrorum, strenuus assertor veritatis
+fuit, a qua nec promissis nec minis schismatici
+<pb ed="PL" n="982A"/>
+regis flecti potuit. Quin imo in dissensione illa,
+quae inter Gregorium septimum et Henricum quartum
+exorta fuit, pro tuenda justitia laboravit usque
+ad vincula. Exstat ad eum scripta quaedam exhortatoria
+Ivonis episcopi Carnotensis epistola. Hic
+textum Isaiae prophetae paginalibus clausulis distinxit;
+super Matthaeum vero glossas continuas
+<choice><sic>scirbit</sic><corr>scribit</corr></choice>. Scribit quoque super Psalterium opus praestantissimum
+super topazium et aurum obryzum
+pretiosum.</p>
+        </div>
+<div type="textpart" n="106">
+          <head>CAP. VI.</head>
+<p>Aribo Cirinus musicus musicam scribit,
+quam propter ejus mensurae celeritatem Capream
+nuncupavit: <hi>Velocius enim,</hi> inquit, <hi>currebat, cum
+venabar eam; quia voluntas Dei fuit, ut cito mihi
+occurreret, quod volebam.</hi> In hoc vero tractatu de
+<pb ed="PL" n="982B"/>
+ejusdem artis industria caeteris subtilius agit, in
+quo et Domini Wilhelmi misici ita meminit, dicens: <hi>Wilhelmus prius Emmerammensis Ratisponae
+monachus, nunc autem alibi abbas 
+ venerandus fistularum 
+ novam exquisivit mensuram, prioris intensionem
+convertens in remissionem, quam mecum
+communicavit. Nam meam dilexit parvitatem ultra
+parvitatis dignitatem, qui erat musicorum primus:
+modernus videlicet Orpheus, et Pythagoras.</hi> Hunc
+itaque tractatum pontifici suo obtulit, cui et scribit,
+sicut ait:
+<l> <hi>Aribo tractatum depinxit musicus istum,</hi> </l>
+<l rend="indent"> <hi>Atque dedit dono pontifici proprio.</hi> </l>
+          </p>
+        </div>
+<div type="textpart" n="107">
+          <head>CAP. CVII.</head>
+<p>Fucraldus musicus multam musicae
+<pb ed="PL" n="982C"/>
+artis notitiam habuit, qui et librum de musica
+scripsit.</p>
+        </div>
+<div type="textpart" n="108">
+          <head>CAP. CVIII.</head>
+<p>Wilhelmus abbas reverendissimus
+Bawariorum prosapia religiosis parentibus exortus,
+atque in monasterio sancti Emmerammi Ratisponae
+educatus, divina illum comitante clementia,
+tanta ingenii pollebant excellentia; ut cum eminentia
+honestorum morum simul emineret studio
+variarum artium. De quibus multa nobis sui mirabilis
+ingenii monumenta reliquit. Nam naturale horologium
+ad instar coelestis hemispherii excogitavit;
+naturalia solstitia, sive aequinoxia et statum mundi
+certis experimentis invenire demonstravit, quae omnia
+etiam litteris mandare curavit. Multas etiam
+quaestiones de computo probatissimis rationibus
+<pb ed="PL" n="982D"/>
+enodavit. Hic in musica peritissimus fuit, multaque
+illius subtilia antiquis doctoribus incognita
+elucidavit. Multos etiam errores in cantibus deprehensos,
+satis rationabiliter ad artem correxit. In
+Quadrivio sane omnibus pene antiquis videbatur
+praeeminere. Tractatum tamen unum de musica
+scripsit, quem Dei vocatione ad regendum Hirsaugiense
+coenobium tractus minime perfecit. Hic dominum
+Uldaricum Cluniacensis monasterii monachum
+<pb ed="PL" n="983A"/>
+incitavit ad scribendum consuetudines monachorum.</p>
+        </div>
+<div type="textpart" n="109">
+          <head>CAP. CIX.</head>
+<p>Dietgerus abbas a Latinis Theogorus,
+a Theutonicis quibusdam Theokarius dictus,
+domini Wilhelmi abbatis primo discipulus,
+deinde in monasterio sancti Georgii abbas tertius,
+ac tandem Metensis episcopus aliquantisper administrato
+episcopio sepultus est in Cluniaco. Et hic
+quoque Tractatum unum de Musica scribit, in quo
+de ejus inventione, et numeris, ac proportionibus
+juxta Arithmeticos breviter quidem, sed satis subtiliter
+agit.</p>
+        </div>
+<div type="textpart" n="110">
+          <head>CAP. CX.</head>
+<p>Udalricus Ratisponensis Ecclesiae
+canonicus, ac postmodum Cluniacensis monasterii
+monachus, multae scientiae multaeque patientiae vir
+<pb ed="PL" n="983B"/>
+exstitit, quippe qui multas corporis molestias immissas
+a Domino, multasque a falsis fratribus sibi
+irrogatas injurias patienter tulit. Hic multas scribit
+ad diversos epistolas, reprehendens eos qui erant
+reprehendendi, collaudans eos, qui erant exhortandi.
+Scripsit etiam venerabili Wilhelmo abbati
+epistolam, in qua reprehendit eum propter irregularem
+ejus, quam ex Germanicorum abbatum
+usurpatione, licet simpliciter, portabat cappam,
+docens eum non debere transgredi habitum sibi
+subditorum, cum sciret scriptum: <hi>Ducem te constituerunt,
+esto in illis, quasi unus ex illis</hi>. Tunc impleta
+est Scriptura, quae dicit: <hi>Corripe sapientem
+et diliget te; doce justum, et festinabit accipere</hi>.
+Continuo enim, ut una manu accepit epistolam,
+<pb ed="PL" n="983C"/>
+cappamque sensit reprehensam, cum altera manu
+nunquam reinduturus, abstraxit eam, nec distulit,
+donec perlegeret epistolam. Composuit quoque vitam
+et epitaphium Sancti Hermanni ex Marchione
+monachi filii ducis Berchtaldi fratris Gerhardi Costantiensis
+episcopi. Praeterea scripsit volumen
+consuetudinum Cluniacensium monachorum, quod
+pene legitur ubique terrarum.</p>
+        </div>
+<div type="textpart" n="111">
+          <head>CAP. CXI.</head>
+<p>Meginbardus Herbipolitanus episcopus
+scribit in Cantica canticorum explanationem,
+opus eximium.</p>
+        </div>
+<div type="textpart" n="112">
+          <head>CAP. CXII.</head>
+<p>Ponizo Sutriensis presbyter <hi>Gregorii</hi> 
+ septimi temporibus scribit excerpta de canonibus.</p>
+        </div>
+<div type="textpart" n="113">
+          <head>CAP. CXIII.</head>
+
+<pb ed="PL" n="983D"/>
+<p>Deusdedit cardinalis eisdem temporibus
+scripsit contra Guibertinos.</p>
+        </div>
+<div type="textpart" n="114">
+          <head>CAP. CXIV.</head>
+<p>Gotschalcus, monachus Dechingae,
+scripsit inter alia libellum quatuor sermonum,
+quorum primus de conceptione sancti Joannis
+<pb ed="PL" n="984A"/>
+Baptistae, secundus de sancta Maria, tertius de
+dispersione apostolorum, quartus de initio Evangelii
+secundum Matthaeum.</p>
+        </div>
+<div type="textpart" n="115">
+          <head>CAP. CXV.</head>
+<p>Placidus coenobii Nonantuliani
+prior, scribit contra investituras et iniquam potestatem
+quarti Henrici.</p>
+        </div>
+<div type="textpart" n="116">
+          <head>CAP. CXVI.</head>
+<p>Geraldus vir doctus apud monasterium
+Sancti Blasii monachus factus, vitam religiosam
+aliquandiu duxit, qui inter alia commentum
+super dialecticam scripsit. Scripsit praeterea
+satis utilium collectas sententiarum.</p>
+        </div>
+<div type="textpart" n="117">
+          <head>CAP. CXVII.</head>
+<p>Rudpertus Magnus, magnum et
+mirabile scientiae donum assecutus, apud Leodium
+in monasterio Sancti Laurentii regularibus disciplinis
+a puero institutus, deinde Sigibergensis
+<pb ed="PL" n="984B"/>
+monachus; ad ultimum Tuitiensis abbas constitutus
+anno Domini 1111 sub quarto Henrico scriba doctus
+scribere exortus, usque Lotharium tertium,
+et sub eo annis scripsit plurimis. Verum ubi vel
+quando, vel quomodo gratiam scribendi perceperit,
+ipse in opere suo, quod de gloria et honore Filii
+hominis fecit, libro duodecimo pandit. Librorum
+vero, quos scripsit, alios in archiepiscopi Coloniensis,
+alios Denonis, Sigibergensis abbatis,
+ac postmodum episcopi Ratisponensis nomine attitulavit
+pro eo, quod eum uterque illorum impulerit
+ad scribendum. Hic in libro de glorificatione
+Trinitatis et processione Spiritus sancti unam ad
+Honorium papam, in libro secundo de divinis officiis
+ad venerabilem Chunonem Ratisponensem, alteram
+<pb ed="PL" n="984C"/>
+scribit epistolam continentem omnem librorum suorum
+summam. Scribit ergo Commentum in Job,
+librorum decem tractatus; in Evangelium Joannis
+librorum quatuordecim. Opus de operibus sanctae et
+individuae Trinitatis, librorum quadraginta duorum,
+opus in Apocalypsim librorum duodecim, opus in
+duodecim minoribus prophetis librorum triginta,
+opus de victoria Verbi Dei librorum tredecim, opus
+de gloria et honore Filii hominis in Evangelium secundum
+Matthaeum librorum totidem, opus ex libris
+de glorioso rege David, et opus in Cantica
+canticorum septem libellis expliciunt. Scribit et
+opusculum trium libellorum sub Dialogo Judaei et
+Christiani de sacramento fidei, et opus de glorificatione
+<pb ed="PL" n="984D"/>
+Trinitatis et processione Spiritus sancti;
+libros quoque de Meditatione mortis quos paulo
+antequam moreretur, inchoavit et morte praeventus
+consummare non potuit. <hi>Hucusque codex Mellicensis.</hi> 
+</p>
+</div>
+      </div>
+</div></body></text></TEI>

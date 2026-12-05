@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistolae aliae</title>
+      <author><persName>Gozpertus Tegernseensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Gozpertus Tegernseensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="371C" to="372D"/>
+        <idno type="mlat-text">9795</idno>
+        <idno type="mlat-source">GozTeg.EpiAli</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1771/4766/9795"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>EPISTOLA PRIMA. AD UTONEM NEPOTEM SUUM.</head>
+
+<pb ed="PL" n="371C"/>
+<p>Abbas GOZPERTUS, humilis Dei famulus, UTONI
+dilecto nepoti salutem in Deo.</p>
+<p>Petimus vos per amorem Dei et sancti Quirini
+martyris sui, ut nobis decimam reddere praecipiatis
+quam debent hospites sancti Quirini in servitium
+habere, et pauperes in victum qui quotidie veniunt
+ad ejus monasterium. Timendum enim valde est,
+cum eleemosynam Ecclesiae Dei pauperibus Christi
+injuste tollitis, ut tollatur vobis a Deo quod licenter
+et sine peccati periculo habere potestis; quod vos
+Deus vitare concedat. Valete.
+</p>
+      </div>
+
+<div type="textpart" n="2">
+        <head>EPISTOLA II. AD COMITEM ADALP.</head>
+<p>
+          <pb ed="PL" n="371D"/>Nobilissimo comiti ADALP. GOZPERTUS abbas cum
+monachis sibi commissis, pignus superni salutaminis
+in Christo.</p>
+<p>Quanquam in ultimis regionibus saxosis silvosisque
+locis habitemus, celebris fama pietatis vestrae,
+quam in nos nostramque familiolam exercuistis,
+saepe saepius relatu plurimorum ad nos usque pervenit.
+Qui nullo alio servitio possumus aut sufficimus,
+<pb ed="PL" n="372C"/>
+nomen vestrum in libro vitae apud nos conscriptum
+habemus et quotidie supplicamus a Deo
+vobis remunerandum, pro cujus amore talia nobis
+nostrisque facitis. In talibus, ut praediximus, locis
+degentes, piscationis magnam penuriam patimur.
+Quocirca petimus, si in manu vestra anno praesenti
+piscatura est prosperata, nobiscum solita clementia
+partiri praecipiatis. Valete.
+</p>
+      </div>
+
+<div type="textpart" n="3">
+        <head>EPISTOLA III. AD ARNOLDUM NEPOTEM SUUM.</head>
+<p>GOZPERTUS abbas nominatus, quamvis indignus,
+seniori ARNOLDO, neptique nostrae conjugi vestrae
+Adalhaidae salutem in Deo summo.</p>
+<p>Necessitate maxima compulsi, amicorum nostrorum
+<pb ed="PL" n="372D"/>
+fida flagitamus auxilia, quia praesenti anno
+minime sufficiunt nobis victuum alimonia fructuum
+fertilitate, agrorum sterilitate suffocata. In omnibus
+rebus speramus vos nobis esse compatientes visceribus
+pietatis. Idcirco petimus ut in instanti periculo
+nobis subveniatis, et si aliquid grani dari praecipitis
+in nostrum victum vel familiae nostrae, pro pretioso
+dono auri vel argenti honorifice accipimus. Valete.
+
+</p>
+      </div>
+</div></body></text></TEI>

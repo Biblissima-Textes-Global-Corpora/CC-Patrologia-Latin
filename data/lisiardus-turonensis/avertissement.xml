@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Avertissement</title>
+      <author><persName>Lisiardus Turonensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Lisiardus Turonensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">174</biblScope>
+        <biblScope unit="column" from="1471A" to="1472B"/>
+        <idno type="mlat-text">11050</idno>
+        <idno type="mlat-source">LisTur.Averti</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2228/6011/11050"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p><note type="editorial" xml:lang="fr"> <hi>Cette petite chronique est extraite en partie de la vie de S. Arnould par Lisiard, évêque de Soissons, que
+a' autres attribuent à Hariulfe, III<hi rend="superscript">e</hi> abbé d' Oudenburg, en partie de la grande chronique n.s. et d' autres pièces
+inconnues; elle contient des faits que je ne trouve pas ailleurs, et ne s' écarte en rien de la vérité historique.
+L' auteur en est resté inconnu: elle a été transcrite sur une feuille de parchemin, au</hi> XVI<hi rend="superscript">e</hi> <hi>siècle, si je ne me
+trompe, ou tout au plus tôt à la fin du</hi> XV<hi rend="superscript">e</hi>, <hi>et fixée dans la grande chronique ms., à la tête du Catalogue des
+abbés, dont elle est en effet le préliminaire naturel comme elle forme la conclusion de la chronique précédente.</hi> </note></p>
+<p>
+            <pb ed="PL" n="1471A"/>Clarissimus presul Arnulphus, natione Flandrus,
+Fulberto ac Mainsinde ortus, eis scaldam in loco
+cui nomen Tydeghem, in agro ac decharchia Aldernardensi,
+nobilissimo equite; qui Baltheo dehinc a
+pio Balduino comite, dicto Insulano, donatus, Christo
+Servatori militare delegit. Reclusus in cenobio
+Divi Medardi, admiranda sanctimonia et incomparabili
+emicuit silentio, tribus totis annis, et sex
+mensibus nemini mortalium locutus. Abbas primum,
+deinde creatus episcopus Suessoniensis. Dum
+autem bellum gereret Robertus Frisius, contra nepotem
+suum Balduinum Insulensem, justum comitem
+ac heredem Flandrie, cui tunc, praeter alios,
+multi favebant ecclesiastici proceres; quos ipse
+Frisius, modis omnibus <choice><sic>persecutns</sic><corr>persecutus</corr></choice>, alios exilio,
+<pb ed="PL" n="1471B"/>
+alios morte aut bonis mulctabat. Ex quibus Arnulphus
+archidiaconus Morinorum et antistes divi Audomari,
+bonis omnibus spoliatus ac patria pulsus
+Romam profugit ad Gregorium VII. Qui papa Gregorius
+mox in Flandriam misit sanctissimum virum
+Arnulphum Suessoniensem episcopum, qui discordias
+compescendo, inter comitem et sacerdotes pacem
+composuit. Tunc rogante comite ac primoribus
+<pb ed="PL" n="1472A"/>
+viris, maxime Everardo Tornacensi et Conone ejus
+fratre ac Balduino Gandensi, multa B. Arnulphus
+circuit loca Flandrie, plebemque domestica seditione
+tumultuantem, sine intermissione sanctis concionibus,
+piis exemplis ac vitae sanctitate, magna ex
+parte sedavit, multoque quietiorem reddidit regionem.
+Anno vero 1084 praescriptus Conon, Roberti
+Frisonis cubicularius, Aldenburgensis ecclesiae gentilicium
+tenebat sacerdotium. Ceterum Hasecca ejus
+uxor, mulier religiosa, templum tantis miraculis
+insignitum diutius retinere formidabat. Quapropter
+Conon suasu uxoris Roberto comiti, Robertus decimus
+comes episcopo Rabodoni, Rabodo autem Arnulpho
+episcopo Suessionum idipsum templum tradidit,
+quod tandem S. Arnulphus, assentiente Roberto
+<pb ed="PL" n="1472B"/>
+comite statim convertit in cenobium Benedictinorum
+monachorum, sperans illic monachos
+per longam aetatem, sanctam ducturos vitam, acquirens
+sex monachos ex Affliginiensi monasterio, cum
+illis quatuor, quos ex Francia, cenobio de Flurs sibi
+procuravit. Post suam mortem 1087, constituit nepotem
+suum primum abbatem.
+
+</p>
+        </div>
+      </div></body></text></TEI>

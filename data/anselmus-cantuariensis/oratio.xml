@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Oratio</title>
+      <author><persName>Anselmus Cantuariensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Anselmus Cantuariensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">158</biblScope>
+        <biblScope unit="column" from="1035A" to="1036A"/>
+        <idno type="mlat-text">10629</idno>
+        <idno type="mlat-source">AnsCan.Oratio5</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1938/5592/10629"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Oratio</head>
+
+<pb ed="PL" n="1035A"/>
+<p>Domine Jesu Christe, Fili Dei vivi, qui ex voluntate
+Patris, cooperante Spiritu sancto, per mortem
+tuam mundum vivificasti, adoro et veneror hoc
+sanctum corpus tuum, et hunc sanctum sanguinem
+tuum, quod traditum, et qui effusus est pro multis
+in remissionem peccatorum. Deprecor clementiam
+tuam, misericors Domine, per horum virtutem, fac
+me unum de illis multis, et fac me haec sic sentire
+<pb ed="PL" n="1036A"/>
+per fidem et affectum, ut sentiam ea per salutis effectum:
+et absolve et libera servos et ancillas tuas,
+me et omnes qui mihi confessi sunt sua peccata,
+et pro quibus promisi vel obnoxius sum orare, et
+qui se sperant vel petunt meis orationibus apud te
+juvari, ab omni peccato et poena peccati; et fac
+Ecclesiam nostram continua tua protectione et consolatione
+laetari. Qui cum Deo Patre, etc
+</p>
+</div>
+</div></body></text></TEI>

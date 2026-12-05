@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta</title>
+      <author><persName>Annemundus Lugdunensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Annemundus Lugdunensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">87</biblScope>
+        <biblScope unit="column" from="473A" to="474A"/>
+        <idno type="mlat-text">8241</idno>
+        <idno type="mlat-source">AnnLug.Charta3</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1325/3234/8241"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>BREQUIGNY MONITUM.</head>
+<p>
+          <pb ed="PL" n="473A"/>Charta qua Annemundus, Lugdunensis praesul,
+Lugdunensi Sancti Petri parthenoni dona confert,
+vel collata confirmat, pugnat cum charta Girarti,
+quae nemini suspecta fuit. Ergo spurium censemus
+instrumentum quod Annemundo adscribitur. Sic
+censuerunt auctores Novae Galliae Christianae, t. IV,
+col. 283. In hoc autem praecipue pugnant ambo haec
+instrumenta, quod in charta Girarti monasterium
+Sancti Petri Lugdunensis ineunte sexto saeculo conditum
+<pb ed="PL" n="474A"/>
+dicatur, et id testatur recepta in hac Ecclesia
+traditio; Annemundi vero charta dona memorat
+collata huic monasterio tribus ante saeculis, per Albertum
+nobilissimum virum, qui ibi duas filias Deo
+dicaverat. Inditus Annemundo archiepiscopi titulus
+supposititio instrumento mirifice congruit.</p>
+<p>
+          <note>(Hanc chartam recudimus inter saeculorum VII et VIII
+ecclesiastica monumenta, tom. LXXXVIII, col. 1164.)</note>
+
+</p>
+      </div>
+</div></body></text></TEI>

@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Commonitorium</title>
+      <author><persName>Arnulfus Remensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Arnulfus Remensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="1545A" to="1546A"/>
+        <idno type="mlat-text">9758</idno>
+        <idno type="mlat-source">ArnRem.Common5</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1758/4729/9758"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Commonitorium</head>
+<p>
+          <pb ed="PL" n="1545A"/>Arnulfus, gratia Dei archiepiscopus.</p>
+<p>Quid tibi vis, praedonum Remensium scelerata
+manus? Nihilne te movent pupilli et viduae lacrymae,
+nec advocatus eorum? Velis nolis, Dominus tuus
+ipse testis, et judex, et gravis ultor, cujus judicium
+non effugies. Vide quid ante oculos ipsius egeris.
+Sanctam pudicitiam virginum non erubuisti; matronas
+etiam barbaris verendas nudas reliquisti;
+orphanum et pupillum non respexisti. Parvum tibi
+hoc: accessisti ad templum Matris Dei cunctis mortalibus
+reverendum; ejus atrium perfregisti, polluisti,
+<pb ed="PL" n="1546A"/>
+violasti; quod oculi tui viderunt, concupivisti;
+quod manus attrectare potuerunt, rapuisti. Et
+nos quidem contra divinum et humanum jus misericordia
+abutentes, quod cibi et potus abstulisti,
+non indulgemus, sed propter impia tempora non
+exigimus. Exigimus autem reliqua omnia quae pollutis
+manibus pervasisti, ac retines. Redde ergo,
+aut sententiam damnationis in pervasores rerum
+ecclesiasticarum a sacris canonibus promulgatam,
+eam in te latam, multotiesque ferendam, excipe.
+
+</p>
+      </div>
+</div></body></text></TEI>

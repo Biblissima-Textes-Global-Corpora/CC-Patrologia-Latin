@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Leges</title>
+      <author><persName>Wido Francorum</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Wido Francorum</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="801A" to="804B"/>
+        <idno type="mlat-text">9740</idno>
+        <idno type="mlat-source">WidFra.Leges</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1751/4711/9740"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p>
+            <pb ed="PL" n="801A"/> <hi>Incipiunt kapitula quae domnus Wido imperator
+addidit in Kalendas Madii civitate Ticinensi, anno
+imperii ejus primo, indictione</hi> VII.
+
+          </p>
+          <div type="textpart" n="1">
+              <head>1.</head>
+            <p>
+ Placuit nobis eciam summopere statuere,
+ut episcopi et comites uniti sint in suis paroechiis
+et comitatibus pro pace et salvatione in omnibus
+hominibus honoribus suis habitantibus, ita
+ut nullum praedonem, raptorem vel incestum permittant
+morari in suis sedibus vel concessis honoribus.
+Et si intellexerint, ex aliqua parte per eorum
+terminos velle aut debere transire exteros ad
+istius regni vastationem, obviam eis missos communitorios
+dirigant, ut pacifice sine praeda per eorum
+transeant terram. Vendere autem eis quae necessaria
+sunt faciant, non plus carum, sed secundum
+usum et consuetudinem terrae. Si vero noluerint adquiescere,
+<pb ed="PL" n="801B"/>
+sed praedas et rapinas exercuerint. quicquid
+alteri rapuerint, legaliter cum banno nostro ab
+episcopo et comite ejusdem loci emendare cogantur.
+Quod si exequi noluerint, statim ab episcopo excommunicentur.
+Postea vero si contigerit, ut comes loci
+populusque terrae super ipsos praedones venerint,
+et eos impedierint, et mortui fuerint, neque faida
+inde praecipimus crescat, neque compositio aliquando
+requiratur pro his qui ibidem occubuerint. Et si
+comes ejusdem loci hoc adimplere neglexerit, proprio
+honore privetur. Et si oportuerit et necesse
+fuerit ut in suo auxilio vicinum suum advocet comes,
+et ille se subtraxerit, similiter proprio
+privetur honore, et insuper 30 libras argenti comiti
+ persolvat.</p>
+          </div>
+<pb ed="PL" n="801C"/>
+
+<div type="textpart" n="2">
+            <head>2. </head>
+            <p>
+Quicumque igitur ex laicali ordine tam liberi
+quam servi homines in comitatu commanentes, a
+proprio comite vel a publica parte, id est ab his qui
+rem publicam agunt, ammoniti fuerint, si se subtraxerint
+ab adjutorio sui proprii comitis, et eum
+non adjuvaverint infra ipsum comitatum contra supervenientes
+praedones in suo comitatu, tertiam
+partem liberi ex suis mobilibus componant, servi
+autem 60 ictos vapulentur; si tamen probatum fuerit
+quod ipsis denuntiatum fuisset.</p>
+          </div>
+<div type="textpart" n="3">
+            <head>3.</head>
+            <p>
+ Nemo comes neque loco positus ejus neque
+<pb ed="PL" n="802A"/>
+sculdasius ab arimannis suis aliquid per vim
+exigat, praeter quod legibus constitutum est. Sed
+neque per suam forciam in mansione arimanni sui
+applicet, aut placitum teneat, aut aliquam violentiam
+faciat. Si vero de praedictis personis publicis
+ hoc irritum fecerit, honore proprio sive
+ministerio privetur, et secundum legem emendet.</p>
+          </div>
+<div type="textpart" n="4">
+            <head>4.</head>
+            <p>
+ Si igitur ex praecepto imperiali comes loci ad
+defensionem patriae suae suos arimannos hostiliter
+properare monuerit aut per se aut per
+suum missum, et aliquis eorum remanserit, exceptis
+ his quos episcopus in sua elegerit
+necessitate aut comes dimittere voluerit, nisi aliquis
+ sunnis et ceteris impedimentis quae legibus
+continentur detentus fuerit, widrigild suum componat.
+<pb ed="PL" n="802B"/>
+Et hoc nullus comitum aut actor publicus
+ potestatem habeat exigendum, nisi cum
+misso de palatio imperatoris.</p>
+          </div>
+<div type="textpart" n="5">
+            <head>5.</head>
+            <p>
+ De cartis vero interdicimus, nemini liceat
+alienas res praesumtive invadere occasione cartulae
+ab eo factae, qui vestituram legitimam non habens
+dignoscitur invasisse. Sed si quis adquisitor
+extiterit, non antea invadere alienas res, ecclesiae
+vel cujuspiam liberi hominis, praesumat,
+antequam auctor cartulae legali et judiciali diffinitione
+eas vendicet, et tunc demum cui vult liberam
+tradendi habeat facultatem. Et si quis ipsas
+sine lege invaserit, non solum ipsas res amittat,
+sed insuper bannum nostrum componat
+<pb ed="PL" n="802C"/>
+</p>
+          </div>
+<div type="textpart" n="6">
+            <head>6. </head>
+            <p>
+De cartis etiam vel quibuscumque scriptionibus
+ quae a quibusdam personis falsae appellantur,
+statuimus, si notarius supervixerit et
+testes, ut idem notarius cum legitimis sacramentalibus
+12, simul et cum ipsis testibus qui in
+eadem carta scripti sunt, ipsam cartam veram
+faciat. Similiter et cartae ostensor cum 12 sacramentalibus
+sicut legitime jurare valeat, ipsam cartam
+veram et idoneam faciat. Interpellator autem primum
+juret, quod se sciente nihil aliud nisi verissimam
+et justam in omnibus rationem exquirat. Si
+autem notarius se subtraxerit, et cartam suo scriptam
+<pb ed="PL" n="803A"/>
+ nomine idoneam minime potuerit confirmare,
+nulla redemtio ei concedatur, sed manum
+propriam amittat; et ostensor ipsius cartulae post
+rerum amissionem widrigild suum componat.
+Et si notarius defuerit, et testes supervixerint,
+ipse ostensor cartae cum ipsis testibus et cum 12
+sacramentatibus, sex suis propinquis, et ipse sit
+septimus, et quinque aliis idoneis, ostensis primum
+duabus aliis cartis manus collatione ab eodem
+notario descriptis, ipsam tertiam cartam per sacramentum
+veram et idoneam faciat.</p>
+          </div>
+<div type="textpart" n="7">
+            <head>7.</head>
+            <p>
+ Volumus praeterea atque sancimus, ut si quis
+liber homo legitimae uxori suae dum vixerit
+res suas per scriptum ad usumfructum dederit, et
+filios duos vel plures habuerit, et unus ex ipsis vel
+<pb ed="PL" n="803B"/>
+duo mortui fuerint, et filios vel filias reliquerit,
+aequaliter ipsas res, quas usufructuario praedicta
+uxor habuerit filii defuncti cum patruis suis, sicut
+ceteram hereditatem, ita usumfructum dividant.</p>
+          </div>
+<div type="textpart" n="8">
+            <head>8.</head>
+            <p>
+ Concedimus etiam, ut sicut mulieres cum
+<pb ed="PL" n="804A"/>
+viris suis venumdare et donare res suas possunt, ita
+et commutare valeant, ac familiam suam liberam
+facere.</p>
+          </div>
+<div type="textpart" n="9">
+            <head>9.</head>
+            <p>
+ Si quis judicibus nostris in judicio residentibus
+minas aut etiam convicia intulerit, eosque verbis aut
+factis turpiter dehonestaverit, widrigild illi componat
+quem laeserit. Si vero aliquis ex ipsis judicibus
+nostris pro ipso judicio falsidicos dixerit, vel
+pro ipsa intentione et causa quemlibet hominem
+ interfecerit, quinquaginta libras auri optimi
+componat, medietatem primam heredibus interfecti
+judicis et alteram medietatem camerae nostrae.
+</p>
+            <p> <hi>Codex Ambrosianus in margine haec addit:</hi> Ut
+mulier Langobarda, si vero. abuerit non potest facere
+nullum scriptum qui pertinet ad hereditandam
+<pb ed="PL" n="804B"/>
+sine interrogaciones parentes, et [si] viro non
+abuerit, potest facere cum consensu mundoaldo,
+sine interrogacione parentes; et si fuerit Romana et
+viro non abuerit, potest facere sola.
+</p>
+</div>
+        </div>
+      </div></body></text></TEI>

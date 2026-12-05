@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Chronicum</title>
+      <author><persName>Radbodus Trajectensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Radbodus Trajectensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">132</biblScope>
+        <biblScope unit="column" from="547A" to="548A"/>
+        <idno type="mlat-text">9392</idno>
+        <idno type="mlat-source">RadTra.Chroni20</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1643/4363/9392"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Chronicum</head>
+<p>
+          <pb ed="PL" n="547A"/>Anno ab incarnatione Domini 900 apparuit in coelo
+mirabile signum. Stellae enim visae sunt undique
+tanquam ex alto in horizontis imum profluere circa
+poli cardinem, omnes fere inter se concurrere:
+quod prodigium secutae sunt tristes rerum calamitates,
+aeris videlicet maxima intemperies, crebrique
+ventorum turbines, fluminum quoque terminos suos
+transgredientium, terribilis quaedam quasi cataclysmi
+imago; et, quod his pestilentius est, dirae hominum
+<pb ed="PL" n="548A"/>
+adversus Deum se extollentium tempestates.
+Hoc eodem anno, priusquam tamen Epactae mutarentur,
+Folco Remorum episcopus metropolitanus,
+et Zuentiboldus rex interfecti sunt: ac non multis
+antea diebus ego peccator Radbodus inter famulos
+sanctae Trajectensis Ecclesiae conscribi merui. Atque
+o utinam! cum eisdem aeternae vitae consortium merear
+adipisci.
+</p>
+</div>
+</div></body></text></TEI>

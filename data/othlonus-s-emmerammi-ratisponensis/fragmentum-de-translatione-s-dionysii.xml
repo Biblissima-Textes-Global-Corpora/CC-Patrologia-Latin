@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum de translatione S. Dionysii</title>
+      <author><persName>Othlonus S. Emmerammi Ratisponensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Othlonus S. Emmerammi Ratisponensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">146</biblScope>
+        <biblScope unit="column" from="387D" to="390A"/>
+        <idno type="mlat-text">10151</idno>
+        <idno type="mlat-source">OtSEmRa.FrDeTrS</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1386/5119/10151"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p> <hi>Fragmentum hoc, opusculis Othloni intersertum, ejusdem saeculi manu, qua ilia, exaratum est, ut adeo vix
+dubio locus sit ab eodem omnia auctore profecta esse, praesertim cum alias nihil in toto codice insit quod non
+sit certissime Othlonianum. Nec quempiam moveat, quod auctor fragmenti causam rumoris maximi sub temporibus
+modernis Noricis terris contigisse dicat, quae verba cum saeculo undecimo, quo Othlonus floruit, non
+congruant. Nam mediae aetatis scriptores ea phrasi,</hi> MODERNIS TEMPORIBUS, etc., <hi>in peramplo significatu usos
+fuisse notius est quam ut id allatis in medium pluribus exemplis firmari necessum sit.</hi> </p>
+<p>
+            <pb ed="PL" n="387D"/>Audite, fideles populi, causam rumoris maximi,
+quae sub temporibus modernis Noricis contigit terris.
+<pb ed="PL" n="388D"/>
+Beatissimus namque Dionysius, Athenis quondam
+episcopus, quem sanctus Clemens direxit in Galliam
+<pb ed="PL" n="389A"/>
+propter praedicandi gratiam, ibidemque martyrio
+coronatus comperitur et tumulatus. Hic idem sub
+tempore jam contiguo inde translatus est Norico
+in Emmerammi beati coenobium satis celebre et famosum.
+Sed hoc quali perpetratum constet modo,
+vobis breviter nuntiabo. Imperator fuit quidam eximius,
+nomine etiam Arnolfus, ex illius prosapia
+gloriosi pontificis quondam Arnolfi, clarissimam
+tenens carnis originem ejusdemque sequens virtutem.
+Ille ergo invitatus confinia petiit occidentalia
+commissurus bellum contra quasdam gentes jam Gallica
+regna prementes, quas incolae non illius provinciae
+<pb ed="PL" n="390A"/>
+per se valebant superare. Cumque per Omnipotentis
+auxilium ita vim deleret hostium, ut de
+exercitu eorum immenso non restaret vel unus
+homo, cum tanti triumphi gloria reversus venit
+ad urbem Parisius. Qua dum per dies aliquos resedisset
+et de diversis tractavisset, coepit hoc etiam
+secreto tractare omnimodisque explorare qualiter
+valeret corpus sanctissimi obtinere Dionysii. Ad haec
+multi respondentes quoque multa varia dabant consilia.
+Sed postremo quidam. . . Desunt caetera ob
+excisa aliquot e codice folia.
+
+</p>
+        </div>
+      </div></body></text></TEI>

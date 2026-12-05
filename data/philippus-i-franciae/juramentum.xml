@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Juramentum</title>
+      <author><persName>Philippus I Franciae</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Philippus I Franciae</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">159</biblScope>
+        <biblScope unit="column" from="841A" to="842A"/>
+        <idno type="mlat-text">10681</idno>
+        <idno type="mlat-source">PhIFr.Jurame5</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2115/5644/10681"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Juramentum</head>
+
+<p> « Audias, tu Lamberte, Atrebatensis episcope,
+qui hic apostolica vice fungeris: audiant archiepiepiscopi,
+et praesentes episcopi, quod ego Philippus,
+rex Francorum, peccatum et consuetudinem
+carnalis et illicitae copulae quam hactenus cum
+Bertrada exercui, ulterius non exercebo: sed peccatum
+istud et flagitium penitus et sine omni
+retractatione abjuro. Cum eadem quoque femina
+mutuum colloquium et contubernium, nisi sub
+testimonio personarum minime suspectarum, non
+habebo. Haec omnia, sicut litterae papae dicunt et
+vos intelligitis, sine omni malo ingenio observabo.
+Sic me Deus adjuvet, et haec sacrosancta Jesu
+Christi Evangelia. » </p>
+<p>Similiter et Bertrada cum excommunicationis
+vinculo solveretur, tactis sacrosanctis Evangeliis in
+<pb ed="PL" n="841A"/>
+persona sua hoc idem juravit sacramentum.</p>
+<p>Actum Parisius in praesentia domini Daimberti
+Senonensis, et Radulfi Turonensis, archiepiscoporum;
+domini quoque lvonis Carnotensis episcopi,
+Humbaldi Antissiodorensis episcopi, Joannis Aurelianensis
+episcopi, Gualonis Parisiensis episcopi,
+Manasse Meldensis episcopi, Baldrici Noviomensis
+episcopi, Lamberti Atrebatensis episcopi, Humberti
+Silvanectensis episcopi: abbatum quoque, Adae
+Parisiensis, Olrici similiter Parisiensis, Rainaldi de
+<pb ed="PL" n="842A"/>
+Prato sancti Germani Parisiensis, Rainoldi nihilo
+minus Stampensis: archidiaconorum etiam quamplurium,
+et honorabilium clericorum, et laicorum,
+non parva multitudine inibi consistentium.</p>
+<p>Taliter itaque ex apostolicae sedis auctoritate reincorporatus
+est Philippus rex Francorum sanctae catholicae
+Ecclesiae matri suae IV Nonas Decembris,
+indictione XIII, anno autem Dei Christi 1104, pontificante
+vero in sede Romana Paschali papa II,
+anno sexto.
+
+</p>
+      </div>
+</div></body></text></TEI>

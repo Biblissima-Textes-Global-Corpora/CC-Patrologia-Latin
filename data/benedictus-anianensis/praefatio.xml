@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Praefatio</title>
+      <author><persName>Benedictus Anianensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Benedictus Anianensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">103</biblScope>
+        <biblScope unit="column" from="715A" to="716B"/>
+        <idno type="mlat-text">8750</idno>
+        <idno type="mlat-source">BenAni.Praefa125</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1473/3727/8750"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Praefatio</head>
+
+<p>BENEDICTUS ultimus abbatum, abbatibus et monachis
+omnibus in Deo Christo salutem.</p>
+<p> Dum communi utilitati consulens attentius quae
+rerem quomodo utilius possem cunctis prodesse,
+<pb ed="PL" n="715A"/>
+coepi sanctorum Vitas regulasque legere Patrum.
+Quas dum sagaci intentione percurrerem, et eadem
+pene, quae a sancto Benedicto prolata sunt, verba
+in quibusdam locis, in quibusdam vero sensum
+eumdem cognoscerem, occurrit animo ea quae a
+tepidis segnibusque monachis dici assolet. Quid caeterae
+huic conferunt regulae? Quid ad me, quas non
+promisi, pertinet legere? et haec quidem dicunt
+ignorantes beatum Benedictum suam a caeteris assumpsisse
+Regulam, et veluti ex manipulis unum
+strenue contraxisse manipulum. Quapropter, seu
+propter eos qui eas habentes ignorant quibus in locis
+sit eorum concordia, placuit omnes ex omnibus
+in unum coarctari sententias quae cum Patris Benedicti
+concordare noscuntur Regula, quatenus unus
+<pb ed="PL" n="715B"/>
+ex multis collectus existeret codex. Ita duntaxat ut
+beati Benedicti praecederent, quibus sequentes caeterae
+necti possent. Quamobrem <hi>Concordiae Regularum</hi> 
+hic liber sortitus est nomen. Noverint tamen
+omnes qui hunc lecturi sunt librum, quoniam non
+vanae laudis instinctu, nec arrogantiae fastu, quasi
+meum post in toto orbe diffusam doctrinam in arenti
+<pb ed="PL" n="716A"/>
+rivulo cupiens ostendere nomen; sed dilectionis
+affectu, animae meae omniumque legere cupientium
+salutis augmento a me esse coeptum. Qua de re testem
+invoco non mei solummodo, sed omnium cordium
+cognitorem: quoniam ipse novit me non tumoris,
+sed charitatis causa hoc opus egisse. Quem
+totis viribus sedulo deprecor, ut, qui se daturum
+pro calice aquae frigidae mercedem promisit, meorum
+saltem pro hoc exiguo opere remissionem tribuat
+omnium peccatorum. Vos vero omnes, qui
+hunc audituri, lecturique estis librum, supplex
+exoro ut dum ex vobis spiritalia sumpseritis mella,
+pro meis reatibus Domino non dedignemini fundere
+precem: quatenus, dum vobis propriis laboribus
+merces largietur aeterna, meorum vel mihi vestro
+<pb ed="PL" n="716B"/>
+suffragio detur remissio peccatorum. Sumite ergo
+gratanter a nobis utilem vobis contractum libellum.
+Siquidem invictam robustis condidimus turrem,
+eamque praeclaris munivimus armis; invalidis vero
+multigenis ex floribus nectare assumpto lucidum
+depinximus favum.</p>
+<p>
+          <emph> <hi>Explicit praefatio.</hi> </emph>
+</p>
+</div>
+</div></body></text></TEI>

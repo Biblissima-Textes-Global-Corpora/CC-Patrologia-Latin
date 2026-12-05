@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Fragmentum adversus Sinleum</title>
+      <author><persName>Carolus Magnus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Carolus Magnus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">89</biblScope>
+        <biblScope unit="column" from="1263D" to="1264D"/>
+        <idno type="mlat-text">8370</idno>
+        <idno type="mlat-source">CarMag.FrAdSi</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1375/3354/8370"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Fragmentum adversus Sinleum</head>
+<p>
+          <pb ed="PL" n="1263D"/>Carolus, gratia Dei rex Francorum, vir inluster.
+Cum nos in Dei nomine Longlario villa, una cum
+obtimatibus, vel pontificibus, seu inlustribus viris
+ducibus, comitibus, sederenius ad universorum
+causas audiendas, vel recto judicio aterminandas,
+ibique veniens venerabilis vir Sturmio, abba de
+monasterio Fulda, ubi domnus et sanctus Bonifacius
+in corpore requiescit, homine aliquo, nomine Sinlei,
+interpellabat repetivitque, eo quod res illas in loco
+<pb ed="PL" n="1264D"/>
+qui dicitur Autmondistat, quod domnus rex Pippinos
+per suum praeceptum ad causam S. Bonifacii condonavit,
+una cum adjecentiis . . . . . . . . . . . . . . domibus,
+edificiis, pratis, silvis, aquis, aquarumque decursibus
+ac totum et integrum quidquid ad ipsa villa Autmondistat
+aficere videtur . . . . . . . . . . . .</p>
+<p>Actum quod fecit mense Novembris die III in
+anno IV regni nostri.</p>
+<p>Thiotgandus recognovit et subscripsit.
+</p>
+</div>
+</div></body></text></TEI>

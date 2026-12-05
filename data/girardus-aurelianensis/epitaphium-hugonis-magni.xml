@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium Hugonis Magni</title>
+      <author><persName>Girardus Aurelianensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Girardus Aurelianensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">141</biblScope>
+        <biblScope unit="column" from="935B" to="936B"/>
+        <idno type="mlat-text">9887</idno>
+        <idno type="mlat-source">GirAur.EpHuMa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1814/4855/9887"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epitaphium Hugonis Magni</head>
+
+<l>
+<pb ed="PL" n="935B"/>Sublatum viduae juvenem tibi, Francia, luge,</l>
+<l rend="indent">Quae caput extuleras damna tui lugeas.</l> 
+<l>Exue quidquid habes, festina scindere vestes,</l>
+<l rend="indent">Dilacerans crines da capiti cineres.</l> 
+<l>Indomitos dociles qui redderet arduus hostes,</l>
+<l rend="indent">Hugo, decus patrium flos cecidit juvenum.</l> 
+<l>Indolis extremae miro dilectus amore,</l>
+<l rend="indent">Nunc etiam luctus et dolor immodicus.</l> 
+<l>
+<pb ed="PL" n="936B"/>Celtiberi lacrymant, te regem Roma petebat,</l>
+<l rend="indent">O miserande puer! sed tumulatus hic es.</l> 
+<l>Aspectu pulcher, victis pius, hostibus acer,</l>
+<l rend="indent">Si fore vir posses, te Babylon tremeret.</l> 
+<l>Parthus et in pharetra propter te conderet arma,</l>
+<l rend="indent">Apparensque minor cederet orbis honor.</l> 
+<l>Pax igitur tibi sit, quae claudi limite nescit:</l>
+<l rend="indent">Lector ad hoc pronus quod repetat petimus.</l> 
+
+</div>
+</div></body></text></TEI>

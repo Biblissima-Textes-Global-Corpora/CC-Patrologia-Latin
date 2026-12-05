@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Vita II</title>
+      <author><persName>Pandulphus Pisanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Pandulphus Pisanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">179</biblScope>
+        <biblScope unit="column" from="31A" to="32A"/>
+        <idno type="mlat-text">11148</idno>
+        <idno type="mlat-source">PanPis.VitIi</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2162/6107/11148"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Vita II</head>
+<p>
+          <pb ed="PL" n="31A"/>Innocentius, natione Romanus, ex patre Joanne,
+de regione Transtiberina. Sedit annis XIII, mensibus
+VII, diebus VIII, et cessavit episcopatus dies II. Hic
+perrexit ad Rogerium ducem Apuliae cum exercitu
+Romanorum; sed cum suis, cum quibus fugam cepit,
+captus est ab eo. Hic condamnavit totam partem
+Petri Leonis cum ordinatione sua. Iste Petrus, Petri
+Leonis filius, a cardinalibus paucioribus est electus,
+et Anacletus dictus: hostiliter fecit aggredi Fracapanensium
+castra, et loca in quibus se Innocentius
+cum cardinalibus receperat. Sed quia sic nihil profecit,
+cum manu armata ecclesiam B. Petri apostoli
+adiit, et per violentiam habitam aureum crucifixum,
+pendentesque coronas auri et argenti, ac lapidibus
+pretiosis spoliavit. Cymborium quoque, quod S. Leo
+papa construxerat, destruxit. Hoc idem ad S. Mariam
+Majorem magno thesauro ditatam, et aliis Urbis ecclesiis
+<pb ed="PL" n="32A"/>
+fecit, cum quo thesauro postquam pene omnes
+Romanos corrupisset, Innocentius papa nullum subsidium
+in Urbe habens, cum cardinalibus in duabus
+galeis transivit in Franciam, et a rege Francorum
+honorifice receptus est, postquam in Claromonte et
+Remis celebrasset concilia. In reditu, pacificatis
+Januensibus et Pisanis, attendens quae sibi et Ecclesiae
+fecerant servitia magna, Januensem episcopum,
+qui sub Mediolanensi fuerat, fecit archiepiscopum,
+et Pisanum primatem totius Sardiniae. Hoc
+[Mox] coronato Lothario in imperatorem ambo simul
+intraverunt Apuliam, et fugato Rogerio Siculo, qui
+domno papae rebellis erat; Lotharius Christianissimus
+rediit in Teutoniam, papa Romam. Ubi solemni
+celebrato concilio sepultus est in Lateran. in concha
+porphyrica miro opere sculpta.
+</p>
+</div>
+</div></body></text></TEI>

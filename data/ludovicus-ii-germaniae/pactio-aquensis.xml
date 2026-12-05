@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Pactio Aquensis</title>
+      <author><persName>Ludovicus II Germaniae</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Ludovicus II Germaniae</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">138</biblScope>
+        <biblScope unit="column" from="741D" to="744A"/>
+        <idno type="mlat-text">9690</idno>
+        <idno type="mlat-source">CaIiCaL.PacAqu</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1743/4661/9690"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Pactio Aquensis</head>
+<p>
+          <pb ed="PL" n="741D"/>Anno incarnationis Domini nostri Jesu Christi 870,
+indictione III, pridie Nonas Martii, anno 32 Karoli
+gloriosi regis, Aquisgrani palatio hae pactiones inter
+ipsum et Hludowicum regem fratrem ipsius
+factae sunt.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head> <hi>Ingelramnus comes ex parte Karoli regis.</hi> </head>
+
+<pb ed="PL" n="742D"/>
+<p>Sic promitto ex parte senioris mei, quod senior
+meus Karolus rex, fratri suo Hludowico regi, talem
+portionem de regno Hlotharii regis consentit habere,
+qualem aut ipsi justiorem et plus aequaliorem, aut
+<pb ed="PL" n="743A"/>
+communes fideles eorum inter se invenerint. Nec
+eum in ipsa portione, vel in regno quod antea tenuit,
+per aliquam fraudem vel subreptionem decipiet aut
+forconsiliabit, si frater suus Hludowicus eandem firmitatem
+et fidelitatem, quam ex parte senioris mei
+illi habeo promissam, iste frater suus Hludowicus
+seniori meo ex parte sua, quandiu vixerit, inviolabiliter
+servaverit.</p>
+</div>
+
+<div type="textpart" n="3">
+        <head> <hi>Item Leutfridus comes ex parte Hludowici regis.</hi> </head>
+<p>Sic promitto ego ex parte senioris mei, quod senior
+meus Hludowicus rex, fratri suo Karolo regi,
+talem portionem de regno Hlotharii regis consentit
+habere, qualem aut ipsi justiorem aut plus aequaliorem,
+aut communes fideles eorum inter se invenerint.
+<pb ed="PL" n="744A"/>
+Nec eum in ipsa portione, vel in regno quod
+antea tenuit, per aliquam fraudem vel subreptionem
+decipiet aut forconsiliabit, si frater suus Karolus
+eandem firmitatem et fidelitatem quam ex parte senioris
+mei illi habeo promissam, iste frater suus
+Karolus seniori meo ex sua parte, quandiu vixerit,
+inviolabiliter servaverit.</p>
+<p> <hi>Haec eadem tertius Theodoricus comes ex parte
+gloriosi regis Karoli, et quartus Radulfus comes ex
+parte Hludowici prosecuti sunt.</hi> </p>
+<p> <hi>Isti praesentes fuerunt:</hi> Leutbertus archiepiscopus,
+Altfridus episcopus, Odo episcopus, Adalelmus
+comes, Ingelramnus comes, Liutfridus comes, Theodoricus
+comes, item Adalelmus comes.
+</p>
+</div>
+</div></body></text></TEI>

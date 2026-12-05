@@ -1,0 +1,2360 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Disciplina clericalis</title>
+      <author><persName>Petrus Alphonsus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Petrus Alphonsus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">157</biblScope>
+        <biblScope unit="column" from="671B" to="706D"/>
+        <idno type="mlat-text">10593</idno>
+        <idno type="mlat-source">PetAlp.DisCle</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2097/5556/10593"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p>(Juxta editionem principem Parisiis anno 1824 curante D. LABOUDERIE, Avenionensis Ecclesiae vicario
+generali, datam, typis Rignoux, in-12.--Tomis duobus seu partibus constat, quorum primus sub uno
+conspectu exhibet textum primigenium et versionem Gallicam, saeculi, ut videtur, decimi quinti ineuntis,
+cui titulus: <hi>La Discipline de Clergie.</hi> Incipit: <hi>Pierre Alphonse, serf de Jhesus-Crist, qui fist cestui livre,</hi> etc.
+Desinit: <hi>Cy fine Pierre Alphonse.</hi> Pars secunda, quae intitulatur. <hi>Le chastoiement,</hi> versionem veteram Gallicam
+ejusdem libri, metrice exaratam, exhibet. Incipit:
+<l> <hi>Qui veut honor en siecle aveir</hi> </l>
+<l> <hi>Premereiment deit saveir,</hi> etc.</l> 
+Prodiit postmodum Petri Alphonsi <hi>Disciplina clericalis</hi> curis Fr.  W. Val. Schmitt, Berolini 1827, apud
+Theod. Chr. Fr. Enslin.--Nos, utraque versione omissa, textum Latinum repraesentamus.)</p>
+</div>
+      <div type="textpart" n="2">
+        <head>PRAEFATIO</head>
+<p>
+          <pb ed="PL" n="671B"/>Dixit Petrus Anfunsus, servus Christi Jhesu,
+compositor hujus libri: Gratias ago Deo qui primus
+est sine principio, a quo omnium bonorum est
+principium, finis sine fine, totius boni complementum,
+sapiens qui sapientiam praebet homini et rationem,
+qui nos sua aspiravit sapientia, et suae rationis
+ammirabili illustravit claritate, et multiformi sancti
+Spiritus sui ditavit gratia, quia igitur me licet peccatorem
+Deus multimoda vestire dignatus est sapientia,
+ne lucerna michi credita sub modio tecta lateat.
+Eodem Spiritu instigante, ad multorum utilitatem
+hunc librum componere ammonitus sum, ipsum
+obsecrans ut huic libelli mei principio bonum finem
+<pb ed="PL" n="671C"/>
+adjungat, meque custodiat, ne quid in eo dicatur
+quod suae displiceat voluntati; amen. Deus igitur in
+hoc opusculo mihi sit in auxilium, qui me librum
+hunc componere, et in Latinum transferre compulit.
+Cum enim apud me saepius retractando humanae
+causas creationis omnimodo scire laborarem, humanum
+quidem ingenium inveni ex praeceptis Conditoris
+ad hoc esse deputatum, ut quamdiu est in hoc
+saeculo, in sanctae studeat exercitatione philosophiae
+per quam de creatore suo meliorem et majorem habeat
+notitiam, et moderata studeat vivere continentia,
+et ab imminentibus sciat sibi praecavere adversitatibus,
+eoque tramite gradiatur in saeculo, qui
+eum ducat ad regnum coelorum. Quod si in praefatae
+<pb ed="PL" n="671D"/>
+sanctae disciplinae notitia vixerit, hoc quidem pro quo
+creatus est, complevit, debetque perfectus appellari.
+Fragilem etiam hominis complexionem esse consideravi,
+quae, ne taedium incurrat, paucis instruenda
+est. Duritie quoque ejus recordatus ut facilius retineat
+<pb ed="PL" n="672B"/>
+quodammodo necessario mollienda et dulcificanda
+est, quia et obliviosa est, multis indiget quae
+oblitorum faciant recordari. Propterea libellum compegi,
+partim ex proverbiis philosophorum, et suis
+castigationibus Arabicis, et fabulis, et versibus,
+partim ex animalium et volucrum similitudinibus.
+Modum autem consideravi ne si plura necessariis
+scripserim, scripta oneri potius sint lectori quam
+subsidio et legentibus et audientibus desiderium et
+occasio ediscendi. Scientes vero per ea quae hic continentur,
+oblitorum reminiscantur. Huic libello nomen
+injungens, et est ex re, id est CLERICALIS DISCIPLINA.
+Reddit enim clericum disciplinatum. Vitandum
+<pb ed="PL" n="672C"/>
+tamen decrevi pro possibilitate sensus mei, ne
+quid in nostro tractatu inveniatur quod nostrae credulitati
+sit contrarium, vel a nostra fide diversum.
+Ad quod adjuvet me omnipotens Deus cui super nitor.
+Amen.</p>
+<p>Si quis tamen hoc opusculum humano et exteriori
+oculo percurrerit, et quid in eo quod humana parum
+cavit natura, viderit, subtiliori oculo iterum et iterum
+relegere moneo, et demum et ipsi, et omnibus
+catholicae fidei perfectis corrigendum appono: nihil
+enim in humanis actionibus perfectum putat philosophus.</p>
+<p>Enoch philosophus, qui lingua Arabica cognominatur
+Edric, dixit filio suo: Timor Domini sit negotiatio
+<pb ed="PL" n="672D"/>
+tua, et veniet tibi lucrum sine labore. Dixit
+quidam philosophus: Qui timet Deum, omnia timent
+eum; qui vero non timet Deum, ipse timet
+omnia. Dixit alius philosophus: Qui timet Deum, diligit
+eum; qui timet Deum, obedit Deo. Dixit Arabs
+<pb ed="PL" n="673A"/>
+in versu suo: Inobediens es Deo si simulas te Deum
+amare, et incredibile est; si vere eum amares, obedires
+ei; nam qui amat, obedit. Dixit Socrates discipulis
+suis: Videte ne sitis Deo obedientes et inobedientes
+in eodem. Dicunt ei: Enuclea nobis quid
+dicis. Qui ait: Dimittite hypocrisim; est enim hypocrisis
+coram hominibus simulare se obedire Deo,
+in occulto vero inobedientem esse. Dicit ei unus ex
+discipulis suis: Est-ne aliud genus hypocrisis unde
+homini cavendum sit? dicit Socrates: Est homo qui
+in aperto et non in occulto obedire se Deo
+ostendit, ut sanctus ab omnibus habeatur, et
+ab eis ideo plus honoretur. Est alius isto subtilior
+qui hanc relinquit hypocrisim ut majori deserviat.
+Cum enim jejunat, vel eleemosynam facit, et ab
+<pb ed="PL" n="673B"/>
+eo quaeritur si fecerit, respondet: Deus scit, vel
+non, ut in majori reverentia habeatur et dicatur
+quod hypocrita non est qui hominibus factum suum
+nolit propalari. Credo etiam paucos esse qui aliquo
+hujus hypocrisis genere non participent. Videte igitur
+ne hac seducti, laboris vestri praemio privemini,
+quod ne contingat omnia facite munda intentione,
+ne inde gloriam habere quaeratis. Dixit alius philosophus:
+Si Deo firmiter <choice><sic>immiteris</sic><corr>inniteris</corr></choice>, omnia erunt
+prospera quocunque ieris. Balaam, qui lingua Arabica
+vocatur Lucaman, dixit filio suo: Fili, ne
+sit formica sapientior te, quae congregat in aestate
+unde vivat in hieme. Fili, ne sit gallus vigilantior te,
+qui in matutinis vigilat, et tu dormis. Fili, ne sit
+gallus fortior te, qui justificat decem uxores suas, tu
+<pb ed="PL" n="673C"/>
+solam castigare non potes. Fili, ne sit canis corde
+nobilior te, qui benefactorum suorum non obliviscitur:
+tu autem benefactorum tuorum oblivisceris.
+Fili, ne videatur tibi parum unum habere inimicum,
+vel nimium mille habere amicos; dico tibi.
+</p>
+      </div>
+
+<div type="textpart" n="3">
+        <head>FABULA PRIMA.</head>
+<p>Arabs moriturus, vocato filio suo, dixit:  « Dic, fili,
+quot tibi, dum vixisti, acquisieris amicos? »  Respondens
+filius dixit:  « Centum, ut arbitror, acquisivi
+amicos. »  Dixit pater,  « quia philosophus dixit: Ne
+laudes amicum donec probaveris eum. Ego quidem
+prior natus sum, et unius dimidietatem vix mihi acquisivi;
+tu ergo centum quomodo tibi acquisisti?
+Vade igitur probare omnes, ut cognoscas si quis
+<pb ed="PL" n="673D"/>
+hominum tibi perfectus erit amicus. »  Dicit filius:
+ « Quomodo consulis? »  Dicit pater:  « Vitulum interfectum
+et frustatim comminutum in sacco repone,
+ita ut saccus forinsecus sanguine infectus sit, et cum
+ad amicum veneris, dic ei: Hominem, chare mi,
+forte interfeci, rogo te ut eum secreto sepelias,
+nemo enim te suspectum habebit, sicque me salvare
+poteris. »  Filius fecit sicut pater imperavit. Primus
+amicus ad quem venit, dixit:  « Fer tecum mortuum
+super collum tuum; sicut fecisti malum, patere satisfactionem,
+in domum meam non introibis. »  Cum
+autem per singulos sic fecisset, eodem responso
+omnes responderunt. Ad patrem rediens, renuntiavit
+quae fecerat. Dixit pater: Contigit tibi ut dixit philosophus:
+<pb ed="PL" n="674A"/>
+Multi sunt dum numerantur amici, sed in
+necessitate pauci. Vade ad dimidium amicum quem
+habeo, et vide quid dicat tibi. Venit, et sicut aliis
+dixerat huic dixit, qui ait:  « Intra domum, non est
+hoc secretum quod vicinis debeat propalari. »  Emissa
+ergo uxore cum omni familia sua, sepulturam fodit.
+Cum autem ille omnia videret parata, rem prout
+erat disseruit gratias agens. Demum retulit patri
+quae fecerat. Pater vero dixit:  « Pro tali amico philosophus
+ait: Hic est vere amicus qui te adjuvat
+cum tibi saeculum deficit. »  Dixit filius ad patrem:
+ « Vidisti hominem qui integrum sibi amicum lucratus
+fuerit? »  Tunc pater:  « Non vidi quidem, sed
+audivi. »  Tunc filius:  « Renuncia mihi de eo, si forte
+talem mihi acquisiero. »  At pater</p>
+</div>
+
+<div type="textpart" n="4">
+        <head>FABULA II.</head>
+
+<pb ed="PL" n="674B"/>
+<p>Relatum est mihi de duobus negotiatoribus quorum
+unus erat in Aegypto, alter Baldach, seque solo
+auditu cognoverant et per internuncios pro sibi necessariis
+mittebant. Contigit autem ut qui erat Baldach
+in negotiationem iret in Aegyptum. Aegyptiacus,
+audito ejus adventu, occurrit ei et suscepit eum
+gaudens in domum suam. In omnibus ei servivit
+sicut mos est amicorum per octo dies, et ostendit
+ei omnes manerias cantus quas habebat in domo
+sua. Finitis octo diebus infirmatus est, quod valde
+graviter dominus de amico suo ferens, accivit omnes
+medicos Aegyptiacos ut amicum viderent. Medici vero,
+palpato pulsu iterum et iterum respecta urina, nullam
+in eo cognoverunt infirmitatem, et quia per
+<pb ed="PL" n="674C"/>
+hanc corporalem cognoverunt infirmitatem, amoris
+sciunt esse passionem. Hoc agnito, dominus venit ad
+eum et quaesivit si qua esset mulier in domo sua
+quam diligeret. Ad hoc aeger: Ostende mihi omnes
+domus tuae mulieres, et si forte inter eas hanc videro,
+tibi ostendam. Quo audito, ostendit ei cantatrices
+et pedisequas quarum nulla ei placuit. Post
+hoc, ostendit omnes filias, has quoque sicut et
+caeteras omnino repulit atque <choice><sic>negglexit</sic><corr>neglexit</corr></choice>. Habebat
+autem dominus quandam nobilem puellam in domo
+sua quam jamdiu educaverat ut eam acciperet in
+uxorem, quam et ostendit ei. Aeger vero, aspecta
+hac, ait: Ex hac est mihi mori, et in hac mea vita.
+Quo audito, dedit puellam in uxorem aegro cum
+<pb ed="PL" n="674D"/>
+omnibus quae erat cum ea accepturus, et praeterea
+dedit ei quae erat daturus puellae si eam acciperet
+in uxorem. His completis, accepta uxore et his quae
+cum uxore acceperat, et negotiatione facta, rediit
+in patriam. Contigit autem post hoc Aegyptiacus
+omnia sua multis modis amitteret, et pauper effectus
+cogitavit apud se quod iret Baldach ad amicum
+suum quem ibi habebat ut sui misereretur. Iter
+ergo nudus et famelius arripuit, atque Baldach
+intempeste noctis silentio pervenit, pudor autem ei
+obstabat ne domum amici adiret, ne forte incognitus
+tali tempore expelleretur, templum vero quoddam
+intravit ut ibidem pernoctaret. Sed, cum ibi
+anxius multa diu secum volveret, occurrunt sibi duo
+<pb ed="PL" n="675A"/>
+viri prope templum in civitate, quorum unus alium
+interfecit, clamque aufugit. Multi igitur cives pro
+strepitu decurrentes, interfectum repperiunt et
+quaerentes quisnam homicidium perpetrasset, intraverunt
+templum sperantes homicidam reperire.
+Aegyptium vero reppererunt ibi, et sciscitantes ab
+eo quisnam virum interfecisset, audierunt ab ipso
+quia ego interfeci eum, paupertatem enim suam
+morte saltem finire cupiebat: Captus itaque incarceratus
+est. Mane autem facto producitur ante judices,
+et morte condempnatus ducitur ad crucem.
+Multi ergo de more occurrunt, quorum unus fuit
+amicus ejus cujus causa adierat Baldach. Hic acutius
+eum intuens deprehendit esse amicum quem in
+Aegypto reliquerat; reminiscens itaque bonorum
+<pb ed="PL" n="675B"/>
+quae sibi in Aegypto fecerat, cogitans quia post mortem
+retribuere illi non poterat, mortem pro illo
+se subire decrevit, voce ergo magna clamavit. Quid
+innocentem condempnastis, quove eum ducitis? non
+mortem meruit, ego virum interfeci. At illi injecerunt
+manus in eum, atque ligatum secum ad crucem
+traxerunt, aliumque a poena mortis absolverunt.
+Homicida vero in eodem agmine hoc intuens
+gradiebatur atque secum dicebat: Hunc interfeci
+et iste dampnatur. Hic innocens supplicio deputatur,
+ego vero nocens libertate fruor. Quaenam causa est
+hujus injustitiae? Nescio, nisi sola Dei patientia
+sit. Verum Deus judex justus impunitum nullum
+scelus dimittit. Ne igitur posterius in me durius
+vindicet, hujus me prodam criminis esse reum, sicque
+<pb ed="PL" n="675C"/>
+eos solvendo a morte, quod commisi luam peccatum.
+Objecitque se in periculo dicens: Me, me
+qui feci, istum dimittite innoxium. Judices autem
+non parum ammirantes, hunc, alio a morte absoluto,
+ligaverunt, jamque de judicio dubitantes, hunc
+cum reliquis prius liberatis ante regem adduxerunt
+eique omnia ex ordine referentes ipsum etiam hesitare
+compulerunt. Communi itaque consilio rex eis
+omne crimen quod sibi imposuerant condonavit, eo
+tamen pacto ut criminis sibi impositi causas patefacerent,
+at illi rei veritatem ei exposuerunt; communi
+autem consensu omnibus absolutis, indigena
+qui pro amico mori decreverat, ipsum in domum
+suam introduxit, eique omni honore pro ritu facto
+<pb ed="PL" n="675D"/>
+inquit: Si mecum manere acquiescis, omnia nobis,
+prout decet, erunt communia; si vero repatriare volueris,
+quae sunt mea aequa lance partiamur. At ille
+natalis soli dulcedine irretitus, partem totius substantiae
+quam ei obtulerat recepit, sicque repatriavit.
+His itaque relatis, inquit filius ad patrem: Vix poterit
+repperiri amicus.</p>
+<p>Dixit alius philosophus: Propter amicos non probatos
+provide tibi semel de inimicis et millies de
+amicis, quia forsan quandoque amicus fiet inimicus,
+et sic levius poteris requirere dampnum tuum. Item
+alius philosophus: Cave tibi a consilio illius a quo
+petis consilium, nisi sit tibi fidelis comprobatus.
+Item alius: Consule amico tuo in bonum quantum
+poteris, etsi tibi credere noluerit; justum enim
+<pb ed="PL" n="676A"/>
+est ut sibi consulas, licet rectum ut inconsultus
+tuum non sequatur consilium. Alius: Noli consilium
+tuum omni homini revelare; qui enim consilium
+tuum in corde suo retinet, sui juris est melius
+eligere. Alius: Consilium absconditum quasi in carcere
+tuo est retrusum; revelatum vero te in carcere
+suo tenet ligatum. Alius:  « Ne te associaveris
+inimicis tuis, cum alios possis repperire socios: quae
+enim male egeris notabunt, quae vero bona fuerint
+devitabunt. Dixit quidam versificator: Est una de
+adversitatibus hujus saeculi gravioribus libero homini
+quod necessitate cogitur ut sibi subveniat requirere
+inimicum. Quaesivit quidam a quodam Arabe quae
+major adversitas contigit tibi in hoc saeculo? Arabs:
+Necessitas compulit me convenire inimicum ut quae
+<pb ed="PL" n="676B"/>
+volebam mihi concederet. Alius: Ne te associes leccatori,
+cujus consortium est tibi dedecus. Alius: Ne
+glorieris in laude leccatoris, cujus laus est tibi vituperium,
+et vituperium laus. Quidam philosophus
+transiens per viam, alium philosophum repperit cum
+quodam leccatore jocantem, et ait: Sibi simile
+attrahere adamantis est. At ille inquit: Numquam
+me sibi adjunxi. Ad hoc transiens: Cur ergo ei
+applaudebas? At ille inquit: Non, sed magna necessitate
+cogitur etiam honestus homo latrinam
+adice. Alius philosophus: Fili, grave est arduas mentiones
+ascendere et ab eisdem descendere facile.
+Alius philosophus: Melior est inimicitia sapientis
+quam amicitia insipientis. Alius philosophus: Ne
+habeas pro magno amicitiam stulti, quia non est
+<pb ed="PL" n="676C"/>
+permanens. Alius philosophus: Dulcior est sapienti
+aspera vita inter sapientes, quam dulcis vita inter
+insipientes. Alius philosophus: Sapientiae duae sunt
+species, una naturalis, altera artificialis, quarum
+una non potest manere sine alia. Alius: Ne committas
+stultis sapientiam, quia eis esset injuriosum,
+neque sapientibus eam deneges, quia suum est eis
+conferre. Alius: Hujusmodi dona diversa sunt, quibusdam
+enim datur rerum possessio, quibusdam sapientia.
+Quidam enim loquens filio ait: Quid malles
+tibi dari, censum an sapientiam? Cui filius: Horum
+quodlibet alio indiget. Fuit quidam sapiens versificator
+egregius, sed egenus et mendicus, semper de
+paupertate sua amicis conquerens, de qua etiam
+<pb ed="PL" n="676D"/>
+versus composuit, talem sensum exprimentes: Tu
+qui partiris, monstra cur pars mea mihi desit. Culpandus
+non es, sed dic mihi quem culpabo, nam
+si constellatio mea est mihi dura, a te quoque id
+factum esse indubitabile est. Sed inter me et ipsam
+tu orator et judex es. Tu dedisti mihi sapientiam
+sine substantia, dic ergo mihi quid faciet sapientia
+sine substantia. Accipe partem sapientiae et da mihi
+partem pecuniae. Ne patiaris me illo indigere,
+dampnum cujus erit mihi pudori. Dixit alius philosophus:
+Tribus modis unus indiget alio. Cuicunque
+benefeceris, in eo major eo eris, quo non indigueris,
+par ipsius eris; quo vero indigueris, minor.
+Alius: Sapientia mortua corpora vivificat claritate
+sua, velut terra arida humiditate pluviae virescit.
+<pb ed="PL" n="677A"/>
+Alius: Claritas animae est sapientia, census vero
+est claritas corporis. Discipulus magistro: Quomodo
+me habendo inter sapientes discipulos computabor?
+Magister: Serva silentium donec sit tibi loqui necessarium.
+Maledicam linguam indictum emendat
+silentium; ait enim philosophus: Silentium est
+signum sapientiae, et loquacitas signum stultitiae.
+Ne festines respondere donec fuerit finis interrogationis,
+nec quaestionem in conventu factam solvere
+temptes, cum sapientiorem te ibi esse perspexeris,
+nec quaestioni alii cuiquam factae respondeas, nec
+laudem appetas pro re tibi incognita. Philosophus
+enim dicit: Qui de re sibi ignota laudem appetit,
+illum mendacem probatio reddit. Alius: Acquiesce
+veritati sive a te prolatae, sive tibi objectae. Ne glorieris
+<pb ed="PL" n="677B"/>
+in sapientibus verbis tuis, quia prout philosophus
+testatur, qui in suis verbis sapientibus
+gloriatur, stultus esse comprobatur. Alius: Qui prudenter
+inquirere voluerit solutionem, prudenter intelliget.
+Alius: Qui brevi tempore pro pudore disciplinam
+non patitur, omni tempore in pudore insipientiae
+permanebit. Alius: Non omnis qui sapiens
+dicitur sapiens est, sed qui discit et retinet sapientiam.
+Alius: Qui in doctrina defecerit, parum generositas
+sua ei proderit. Dogmate indiget nobilitas,
+sapientia vero experientia.
+</p>
+      </div>
+
+<div type="textpart" n="5">
+        <head>FABULA III</head>
+<p>ARABS: Quidam versificator prudens et facetus,
+sed ignobilis, cuidam regi versus suos optulit. Cujus
+notata prudentia, rex eum honorifice suscepit; huic
+<pb ed="PL" n="677C"/>
+igitur invidebant alii versificatores sua superbi generositate
+regi convenientes ita inquiunt: Domine
+rex, cur hunc tam vili ortum prosapia adeo magnificas?
+Ad hoc rex: Quem vituperare putastis, magis
+laudastis. Ipse vero qui vituperabatur haec adjunxit:
+Rosa ex spinis orta nequaquam blasphematur. Rex
+autem maximis honoratum muneribus eum dimisit.</p>
+<p>Contigit ut quidam versificator nobili ortus prosapia,
+parum disciplinatus, regi cuidam versus suos
+offerret. Quos acceptos rex male quidem compositos
+sprevit, nihilque sibi dedit. Inquit igitur versificator
+regi: Si non pro versibus, saltem pro generositate
+aliquid mihi tribuas. Rex ergo ait: Quis est pater
+tuus? At ille sibi indicavit. Ait rex: Semen in te
+<pb ed="PL" n="677D"/>
+degeneravit. At ille: Rex, saepe in frumento oritur
+siligo. Ad hoc rex: Te minoris generositatis quam
+patrem tuum probasti, illumque immunem sic dimisit.</p>
+<p>Alius versificator item venit ad regem, patre
+ignobili, sed matre generosa; incompositus equidem
+incompositos optulit versus. Cujus mater habebat
+fratrem litteratum et facetia splendidum. Rex autem
+eum nequaquam honorifice suscepit, quaesivit tamen
+ab eo cujus filius erat, at ille praetendit ei avunculum
+suum, unde rex in nimium risum se convertit.
+Aiunt ei sui familiares. Unde iste tantus risus
+procedit? Ait rex: Fabulam quandam in libro quodam
+legeram quam hic oculis conspicio. At illi:
+Quaenam est illa? Ait rex: Molum noviter natum
+<pb ed="PL" n="678A"/>
+vulpes in pascuis invenit, atque admirans ait: Tu
+quis es? Mulus dicit se Dei esse creaturam. Cui
+vulpes: Habesne patrem aut matrem? Mulus ait:
+Avunculus meus est equus generosus. Sicut ergo mulus
+non recognoscit asinum patrem suum, eo quod
+pigrum et deforme animal est, sic iste patrem suum
+confiteri erubescebat pro inertia sua incognitum.
+Rex tamen convertens se ad versificatorem ait:
+Volo ut indices mihi patrem tuum. At ille sibi indicavit.
+Cognovit igitur rex quia pater ejus vilis et
+indisciplinatus erat, et ait servis suis: Demus huic
+de rebus nostris, quia non degenerat.</p>
+<p>Arabs ait patri suo: Miror me legisse in temporibus
+praeteritis nobiles facetos sapientes honorari,
+modo vero soli honorantur leccatores. Ad quod pater:
+<pb ed="PL" n="678B"/>
+Ne mireris, fili, quia clerici clericos, generosi
+generosos, faceti facetos honorant, leccatores a
+leccatoribus venerantur. Filius: Vidi et aliud, quod
+clerici pro sapientia sua non sunt honorati, unde
+facti sunt leccatores, et ad magnum venere honorem.
+Tunc pater ait illi: Hoc quidem hac inertia temporis
+contigit. Ad quod filius: Edissere mihi, pater
+carissime, veram nobilitatis diffinitionem. At pater:
+Ut, inquit Aristoteles in epistola sua quam Alexandro
+regi composuit, meminit, qui cum ab eo quaereret
+quem sibi ex hominibus consiliarium faceret, taliter
+per epistolam respondit. Accipe, ait, talem qui septem
+liberalibus artibus sit instructus, industriis
+septem eruditus, septem etiam probitatibus edoctus,
+et ego aestimo hanc perfectam nobilitatem. At filius:
+<pb ed="PL" n="678C"/>
+Haec nobilitas in tempore meo non contigit, imo auri
+et argenti tota est quam video nobilitas, ut ait quidem
+versificator: Glorificant gazae privatos nobilitate,
+paupertasque domum premit altera nobilitate.
+Versificator quidam de adversitatibus saeculi quae
+superveniunt nobiles inquit: Dic illis qui pro adversitatibus
+quae nobis accidunt, nos contempnunt,
+quod saeculum nullis fecit contrarium nisi nobilibus
+tantum. Nonne vides quod mare devehit stercora et
+paleas, et pretiosi lapides in fundum vadunt? Nonne
+vides quod in coelo sunt stellae quibus nescimus numerum?
+At insuper nulla quidem patitur eclipsim,
+praeter solem et lunam. At pater: Ex temporis
+inertia accidit quod homines in divitiis solum judicant
+<pb ed="PL" n="678D"/>
+gloriandum. Unus ex discipulis interrogavit
+magistrum suum, dicens: Cum septem sint artes
+et septem probitates et septem industriae,
+vellem ut has mihi, sicut se habent, enumerares.
+Magister: Enumerabo. Hae sunt artes: dialectica,
+arithmetica, geometria, physica, musica,
+astronomia. De septima vero diversae sunt plurimorum
+sententiae quaenam sit; philosophi qui prophetas
+non sectantur, aiunt nigromantiam esse septimam.
+Aliqui ex illis qui prophetiis et philosophiae credunt,
+nolunt esse scientiam quae res naturales vel elementa
+mundana praecellit. Quidam qui philosophiae non
+student, grammaticam esse affirmant. Probitates
+vero hae sunt: equitare, natare, sagittare, cestibus
+certare, aucupare, scachis ludere, versificari. Industriae
+<pb ed="PL" n="679A"/>
+sunt ne sit vorax, potator, luxuriosus, vinolentus,
+mendax, avarus et de mala conversatione.
+Discipulus: Hoc tempore puto neminem hujusmodi
+esse. Correxit quidam philosophus filium suum: Cave
+mendacium, quia dulcius est carne voluchrum, cum
+aliis leve sit mendacium proferre, quare videtur
+grave veritatem dicere. Alius philosophus: Si dicere
+metuas unde poeniteas, melius est numquam dicere
+sic verecundia negandi, cave ne inferat tibi necessitatem
+mentiendi, quia honestius est rem negare quam
+longos terminos dare. Alius: si mendacio quilibet
+salvatur, multo magis veritate servatur.</p>
+<p>Accusatus quidam ductus est ante regem judicem,
+negansque crimen impositum tandem convincitur.
+Cui rex: Dupliciter punieris, semel pro crimine commisso,
+<pb ed="PL" n="679B"/>
+secundo pro crimine negato. Alius cum
+similiter accusatus quod commiserat non negavit,
+dixerunt regi qui astiterant, de crimine confesso
+judicium sumet. Non ita, rex inquit, quia philosophus
+dicit: Confitenti peccatum ratio est relaxare
+judicium, sicque liber factus a rege discessit. Socrates:
+Sicut homo mendax in principiis comitatu non
+convenit, sic a regno coelorum excludendus erit.
+Quidam philosophus dixit filio suo: Sicut ignis ignem
+non punit, sic malum malo non cedit; ut ignem
+aqua extinguit, sic bono malum quilibet destruit.
+Ne reddas malum pro malo, ne sis similis malo, sed
+redde bonum, ut melior sis malo. Alius philosophus:
+Ne confidas in malo si periculum evaseris ut aliud
+ineas, quia illud non facies ut simile pertranseas.
+<pb ed="PL" n="679C"/>
+Dixit Arabicus filio suo: Si videris quemlibet malis
+operibus praegravari, ne te intromittas, quia qui
+pendulum solverit, super eum erit.</p>
+</div>
+
+<div type="textpart" n="6">
+        <head>FABULA IV.</head>
+<p>Transiens quidam per sylvam, invenit serpentem
+a pastoribus extentum et stipitibus alligatum, quem
+mox solutum calefacere curavit. Calefactus serpens
+circa foventem serpere coepit, et tandem ligatum
+graviter strinxit. Tunc homo: Quid, inquit, facis?
+Cur malum pro bono reddis? Ad haec serpens: Naturam
+meam facio. Bonum, ait ille, tibi feci, et illud
+malo mihi solvis? Illis sic contendentibus, vocata
+est inter eos ad judicium vulpes, cui totum ut evenit
+ex ordine monstratum est. Tunc vulpes: De hac
+<pb ed="PL" n="679D"/>
+causa per auditum judicare ignoro, nisi qualiter inter
+vos primum fuerit ad oculum video. Religatur iterum
+serpens ut prius. Modo, inquit vulpes, o serpens, si
+potes evadere, discede; et, homo, de solvendo serpente
+noli laborare. Nonne legisti quia qui pendulum
+solvit, super illum erit.</p>
+<p>Dixit Arabs filio suo: Si gravatus fueris aliquo
+modo et facile possis liberari, non expectes, quia,
+dum expectabis liberari facilius, gravaberis amplius,
+et ne tibi contingat quod contigit gibboso de versificatore.
+Et quomodo, inquit filius?
+</p>
+      </div>
+
+<div type="textpart" n="7">
+        <head>FABULA V.</head>
+<p>Quidam versificator versus faciens praesentavit regi,
+et laudavit rex ingenium, jussitque ut donum pro
+<pb ed="PL" n="680A"/>
+facto exposceret. Qui donum tale expostulat ut se
+janitorem suae civitatis per mensem faceret, et ab
+omni gibboso denarium, de scabioso denarium, de
+monoclero denarium, et de impetiginoso denarium,
+et de hernioso denarium haberet, quod rex concessit
+et sigillo roboravit. Qui, ministerio suscepto,
+portae assedit et ministerium suum egit. Quadam die
+gibbosus bene capatus cum baculo portam intravit; cui
+versificator obvius denarium postulat, qui dare denegat.
+Versificatore vim inferente, dum caputium levat
+de capite, gibbosum deprehendit monoclerum esse,
+duos ergo denarios postulat a quo prius unum expetiit.
+Noluit dare, retentus est. Non habens auxilium fugere
+voluit, sed per caputium retractus, capite nudato
+apparuit scabiosus. Interrogat protinus tres
+<pb ed="PL" n="680B"/>
+denarios. Videns gibbosus neque fuga, neque auxilio
+se posse defendi, coepit vi resistere, defendensque
+se nudatis brachiis apparuit habens impetiginem;
+quartum vero denarium postulat. Cui defendenti
+cappam abstulit, et cadente illo in terram, herniosum
+comperit, quintum ergo denarium extorsit. Sic
+contigit ut qui unum dare noluit, quinque invitus
+dedit.</p>
+<p>Dixit philosophus filio suo: Fili, vide ne transeas
+per sedem gentis iniquae, transitus namque causa
+fit status, status occasio sessionis, sessio causa
+operis.
+</p>
+      </div>
+
+<div type="textpart" n="8">
+        <head>FABULA VI.</head>
+<p>Dictum est duos clericos de civitate exisse vespere
+ut expatriarentur. Venerunt ergo in locum ubi potatores
+<pb ed="PL" n="680C"/>
+convenerant. Dixit alter socio suo: Divertamus
+alia via, quia philosophus dicit non transeundum
+per sedem gentis iniquae. Respondit socius: Transitus
+non nocebit, si aliud non fuerit; et transeuntes
+audierunt in domo cantilenam. Sustitit alter retentus
+dulcedine cantus. Monuit socius ire, qui noluit. Recedente
+socio remansit solus, illectusque cantu domum
+intravit. Undique vocatus sedit, sedens cum
+aliis potavit. Et ecce praeco exploratorem civitatis
+fugientem sequens, post illum domum potantium intravit.
+Invento exploratore in illa domo, ipse et omnes
+capti sunt: Hic, inquit, hospitium hujus exploratoris
+fuit, hinc exiit, huc rediit, omnes conscii et socii
+fuistis hujus. Ducti sunt omnes ad patibulum, et
+<pb ed="PL" n="680D"/>
+clericus inter illos magna voce praedicabat omnibus:
+Quisquis iniquae gentis consortio fruitur, procul dubio
+mortis immeritae poenas lucratur.</p>
+<p>Fertur de duobus discipulis quod exeuntes de
+quadam civitate venerunt in locum ubi vox cujusdam
+feminae valde sonora audiebatur, verbaque cantus
+bene composita erant, et cantus ipse musice constructus
+valde delectabilis et amatorius insonuit.
+Sustitit alter cantilena retentus; cui socius: Divertamus,
+et diverterunt hinc, quia interdum volucris
+decipitur cantu quo ad mortem producitur, et iterum
+unus: Ista vox dulcior est illa quam ego et magister
+meus jampridem audieramus. Et qualis erat, inquit
+alter, et quomodo illam audistis? Evenit, dixit socius,
+quod a civitate exieramus, et sic vox una
+<pb ed="PL" n="681A"/>
+asperrima audiebatur, et cantus incompositus, verbaque
+inordinate sonabant, quique cantabat saepius
+per idem repetebat, et suo licet aspero cantu quasi
+delectabili detinebatur. Tunc mihi magister: Si verum
+est quod homines dicunt vocem bubonis hominis
+mortem portendere, tunc ista sine dubio vox bubonis
+homini mortem annuntiat. Cui ego: Miror, cum cantus
+sit tam horridus, cur iste tantum in illo delectatur. Et
+ille mihi: Non recordaris illius philosophi qui dicit:
+In tribus delectatur homo, et si bona non sunt, in
+sua voce, suo carmine, suo filio. Ut istud de se et de
+magistro narraverat, digressi sunt inde ambo.</p>
+<p>Dixit quidam philosophus filio suo: Sequere scorpionem,
+leonem, draconem, sed malam feminam
+non sequeris. Alius philosophus: Ora Deum ut te
+<pb ed="PL" n="681B"/>
+liberet ab ingenio nequam feminarum, et tu ipse ne
+decipiaris tibi provide. Dictum namque est de philosopho
+quod transiens in talem locum quo auceps
+rete retenderat avibus decipiendis, vidit mulierculam
+cum eo lascivientem; cui dixit: Qui aves decipere
+conaris, vide ne avicula factus hujus visco tenearis.
+Dixit quidam discipulus magistro suo: Legi in libris
+philosophorum quibus praecipiunt ut ab ingenio feminae
+perversae custodiat se homo, et Salomon in
+Proverbiis hoc idem admonet. Sed tu si super ingenio
+ejus sive de fabulis, sive de proverbiis aliquid
+memoriter tenes, vellem enarrando me instrueres.
+Faciam, inquit, tui causa libenter, sed vereor ne si
+qui nostra simplici animo legentes carmina quae de
+mulierum artibus ad earum correctionem et tuam
+<pb ed="PL" n="681C"/>
+et aliorum instructionem scribimus, viderint videlicet
+quomodo earum, nescientibus viris, suos advocent
+amasios, et complectentes deosculentur advocatos,
+et quae illarum expetit lascivia in ipsis expleant
+earum nequitiam in nos redundare credant.
+Discipulus: Ne timeas hoc, magister, quia Salomon
+in libro Proverbiorum, et multi sapientes pravos
+earum corrigendo mores talia scripserunt, nec culpam
+sed laudem inde promeruerunt. Tu similiter de
+illis scribens, rogata sine cunctatione demonstra.
+Tunc magister:</p>
+</div>
+
+<div type="textpart" n="9">
+        <head>FABULA VII.</head>
+<p>Perrexit quidam vendemiare vineam: quod uxor
+illius videns, intellexit illum circa vineam diutius
+<pb ed="PL" n="681D"/>
+moraturum, et misso nuncio convocat amicum, conviviumque
+parat. Accidit autem ut dominus ramo
+vineae in oculo percussus domum cito rediret, nihil
+de oculo percusso videns, veniensque ad portam
+domus suae ostium pulsavit. Quod uxor intelligens
+nimium perturbata convocatum amicum abscondit
+seorsum, domino suo postea aperire currit, qui intrans
+et graviter pro oculo tristis et dolens jussit
+cameram parari et lectum sterni, ubi ibi posset
+quiescere. Timuit uxor ne intrans cameram amicum
+latitantem videret, dixit ei: Quid tantum properas
+ad lectum? Dic mihi quid tibi sit prius. Narravitque
+ei totum ut acciderat. Permitte, inquit illa, karissime
+<pb ed="PL" n="682A"/>
+domine, ut oculum sanum medicinali arte
+confirmem et carmine, ne ita eveniat de sano ut mihi
+evenit jam de percusso, quia dampnum tuum commune
+est nobis. Apponens os suum ad oculum sanum
+tam diu fovit quousque a loco ubi erat absconditus
+amicus, viro nesciente, discessit. Tandemque se
+erigens: Modo, inquit, karissime vir, sis securus
+ne similiter de hoc oculo eveniat qualiter de altero
+evenit. Jam si placet, potes ad lectum descendere.</p>
+<p>Tunc discipulus ait magistro: Bene me instruxisti,
+et quod de illarum artibus retulisti desideranti animo
+commendatur, nec quod inde scio pro divitiis Arabum
+commutare volo, et si placet, progredere, et
+quod transferre in altum publicae amministrationis
+futurorum valeamus edissere. Faciam, inquit.
+</p>
+      </div>
+
+<div type="textpart" n="10">
+        <head>FABULA VIII.</head>
+
+<pb ed="PL" n="682B"/>
+<p>Dictum est de quodam qui peregre proficiscens
+commisit uxorem suam suae socrui. Uxor autem sua
+alium quemdam adamavit, et matri hoc indicavit,
+quae commota pro filia favit amori, et convocans
+eumdem coepit cum illo et filia epulari. Epulantibus
+illis supervenit maritus et ostium pulsavit. Et consurgens
+mulier procum abscondit et ostium postea
+domino aperuit. qui, postquam intravit, ut lectus
+sibi pararetur praecepit, nam quiescere volebat et
+lassus erat. Turbata mulier dubitavit quid faceret.
+Quod videns mater: Ne festines, inquit, filia, lectum
+parare donec monstremus lintheum marito tuo quod
+fecimus. Et extrahens lintheum vetula, quantum
+potuit unum cornu illius sustulit, et alterum filiae
+<pb ed="PL" n="682C"/>
+sublevandum dedit, sicque lintheo extenso delusus
+est maritus quousque qui latuerat egrederetur amicus.
+Tunc ait filiae suae: Extende lintheum super lectum
+mariti tui, quia manibus tuis et meis est compositum
+et contextum. Cui maritus: Et tu, domina,
+scis tale lintheum praeparare? Et illa: O fili, multa
+hujusmodi praeparavi.</p>
+<p>Ad haec discipulus: Mirabile quid audivi, sed vellem
+amplius me instrueres, quia quanto plus ingenium
+illarum attendo, tanto magis ad mei custodiam
+exacuor. Respondit magister: Adhuc tibi dicam, et
+sic tibi ad instructionem exempla nostra sufficient.
+Discipulus: Ut placet.
+</p>
+      </div>
+
+<div type="textpart" n="11">
+        <head>FABULA IX.</head>
+<p>
+          <pb ed="PL" n="682D"/>Relatum est, inquit iterum, quod quidam proficiscens
+commisit conjugem suam socrui suae servandam.
+Uxor autem introduxit amatum juvenem. Quibus
+epulantibus dominus veniens januam pulsavit.
+Surrexit itaque uxor et dimisit maritum intrare; sed
+mater cum amasio filiae remanens, quia locus ubi
+absconderetur non erat, quid faceret prius dubitavit.
+Sed dum filia suo aperiret ostium marito, arripuit
+vetula nudum gladium et commisit amasio, jussitque
+ut ante ostium in introitu mariti filiae suae stricto
+gladio staret, et si aliquid ei <choice><sic>mariturus</sic><corr>moriturus</corr></choice> loqueretur,
+nihil responderet. Fecit ut jusserat, et aperto ostio,
+ut illum maritus sic stare vidit substitit. Quis, inquit,
+<pb ed="PL" n="683A"/>
+tu es? Quo non respondente cum primum
+obstupuisset, tunc magis extimuit. Respondit intus
+vetula: Care gener, tace, ne aliquis te audiat. Ad
+haec ille magis mirans: Quid hoc est, inquit, cara
+domina? Tunc mulier? Bone fili, venerant huc tres
+persequentes istum, et nos aperto ostio hunc cum
+suo gladio intrare permisimus donec discederent
+qui illum interficere volebant, qui tunc timens te
+aliquem ex illis esse, stupefactus nihil tibi respondit.
+Et ait: Bene habeas, domina, quae hoc modo hunc
+liberasti a morte; et introiens advocavit amasium
+uxoris suae et secum sedere fecit, sicque dulcibus
+alloquiis delinitum circa noctem exire dimisit.</p>
+<p>Discipulus: Miranda dixisti, sed nunc magis illarum
+praesumptuosam miror audaciam. Volo tamen
+<pb ed="PL" n="683B"/>
+ut adhuc mihi de earum ingeniis, si non fuerit grave,
+dicas. Quantum enim magis dixeris, tantum majora
+mereberis. Ad quod magister: Nonne tibi sufficiunt
+ista? Tria tibi narravi, et tu nondum desinis instigare?
+Discipulus: Tria dicendo nimium auges recitando
+numerum, si pauca sonuerunt verba. Dic ergo
+unum quod longa verbositate meas repleat aures,
+et sic mihi sufficiet. Magister: Cave ne contingat
+inter nos quod inter regem et suum accidit fabulatorem.
+Discipulus: Quid, care magister, quid tandem
+accidit?
+</p>
+      </div>
+
+<div type="textpart" n="12">
+        <head>FABULA X</head>
+<p>Rex quidam suum habuit fabulatorem qui singulis
+noctibus quinque sibi narrare fabulas consueverat.
+Contigit tandem quod rex curis quibusdam sollicitus
+<pb ed="PL" n="683C"/>
+minime posset dormire, pluresque solito quaesivit
+audire fabulas. Ille autem tres super hoc narravit
+fabulas, sed parvas. Quaesivit rex plures. Ille vero
+nullatenus voluit, dixerat enim, sicut visum fuerat
+sibi, multas. Ad haec rex: Plurimas jam narrasti,
+sed brevissimas: vellem te aliquam rem narrare quae
+multis producatur verbis, et sic te dormire permittam.
+Concessit fabulator et sic incipit:</p>
+<p>Erat quidam rusticus qui mille solidos habuit. Hic
+autem proficiscens comparavit bis mille oves, singulas
+sex denariis. Accidit eo redeunte quod magna
+inundatio aquarum succresceret, qui cum neque per
+pontem, neque per vadium transire posset, abiit sollicitus
+quaerens quocum ovibus suis transvehi posset.
+Invenit tandem exiguam naviculam, et necessitate
+<pb ed="PL" n="683D"/>
+coactus duas oves imponens aquam transiit.
+His dictis fabulator obdormivit. Rex siquidem illum
+excitans ut fabulam quam inceperat finiret, commonuit.
+Fabulator ad hoc: Fluctus ille magnus est,
+navicula autem minima, et grex ovium innumerabilis,
+permitte ergo supradictum rusticum suas
+transferre oves, et quam incepi fabulam ad finem
+perducam.</p>
+<p>Fabulator etenim hoc modo regem longas audire
+fabulas gestientem pacificavit. Quod si amplius me
+praedictis etiam alia subtexere compuleris, jam dicti
+praesidio exempli me deliberare conabor. Discipulus:
+Dictum est in antiquis proverbiis quod non eadem
+compunctione dolet qui pro muneribus lacrimatur,
+<pb ed="PL" n="684A"/>
+et qui sui corporis dolere gravatur. Neque regem
+adeo dilexit fabulator sicut et tu me diligis. Voluit
+enim fabulis suis eum aliquantum seducere, sed praelibata
+mulierum ingenia pande. Magister.</p>
+</div>
+
+<div type="textpart" n="13">
+        <head>FABULA XI.</head>
+<p>Dictum est quod quidam nobilis progenie haberet
+uxorem castam nimium et formosam. Contigit forte
+quod orationis studio Romam vellet adire, sed alium
+custodem uxoris suae nisi semetipsam noluit deputare,
+illius castis moribus satis confisus et probitatis
+honore. Uxor vero caste vivendo et in omnibus prudenter
+agens remansit. Accidit tandem quod necessitate
+compulsa a domo sua propria suam conventura
+vicinam egrederetur, quae peracto negotio ad
+propria remeavit. Quam juvenis aspectam ardenti
+<pb ed="PL" n="684B"/>
+amore diligere coepit, et ad eam plurimos direxit
+nuncios, cupiens ab illa quantum amabat amari.
+Quibus contemptis eum penitus sprevit. Juvenis
+cum se sic contemptum sentiret, dolens adeo efficitur
+ut nimio infirmitatis onere gravaretur, saepius
+tamen illuc ibat quo dominam egressam viderat,
+desiderans eam convenire, sed nequaquam
+valuit efficere. Cui prae dolore lacrimanti fit obvia
+anus religionis habitu decorata quaerens quaenam
+esset causa quae eum dolore compelleret; sed juvenis
+quid in sua versabatur conscientia minime
+detegere volebat. Ad quem anus: Quanto quis infirmitatem
+suam medico revelare distulerit, tanto
+graviori morbo attritus fuerit. Quo audito narravit
+ex ordine quae acciderant et suum propalavit
+<pb ed="PL" n="684C"/>
+secretum. Cui anus: De his quae jam dixisti Dei
+auxilio remedium inveniam, et eo relicto ad propria
+remeavit. Quae caniculam quam apud se habebat,
+duobus diebus jejunare coegit. Die tertia panem
+synapi confectum jejunanti largita est, quae dum
+gustaret, pro amaritudine oculi ejus lacrimari coeperunt.
+Deinceps anus illa ad pudicae domum foeminae
+perrexit quam juvenis praedictus adamavit,
+quae honorifice pro magnae religionis specie ab ea
+suscepta est. Hanc autem sua sequebatur canicula.
+Cumque vidisset mulier illa caniculam lacrimantem,
+quaesivit quod haberet et quare lacrimaretur. Anus
+ad hoc: Cara amica, ne quaeras quid sit, quia adeo
+magnus dolor est quod nequeo dicere. Mulier magis
+instabat ut diceret, cui anus: Haec quam conspicis
+<pb ed="PL" n="684D"/>
+caniculam mea erat filia casta nimis et decora,
+quam juvenis adamavit quidam; sed adeo casta
+erat, ut eum omnino sperneret, et ejus amorem
+respueret. Unde dolens adeo efficitur, ut magna
+aegritudine stringeretur, pro qua culpa miserabiliter
+haec supra dicta filia mea in caniculam mutata est.
+His dictis prae nimio dolore erupit in lacrimas anus
+illa. Ad haec foemina: Quid, cara domina, similis
+peccati conscia, quid, inquam, factura sum? Me
+etenim dilexit juvenis, sed amore castitatis eum
+contempsi, et simili modo ei contigit. Cui anus:
+Laudo tibi, cara amica, ut quam citius poteris hujus
+miserearis et quod quaerit facias, ne et tu simili
+modo in canem muteris. Si enim scirem inter juvenem
+<pb ed="PL" n="685A"/>
+praedictum et filiam meam amorem, numquam
+in canem mutaretur filia. Cui ait mulier casta:
+Obsecro ut consilium hujus rei utile dicas, ne propria
+forma privata efficiar canicula. Anus: Libenter
+pro Dei amore et remedio animae meae, et quia
+misereor tui, hunc supradictum juvenem quaeram,
+et si quo invenire potero, ad te reducam. Cui gratias
+egit mulier, et sic anus artificiosa dictis fidem
+praebuit. Quem promisit reduxit juvenem, et sic eos
+adsociavit.</p>
+<p>Discipulos magistro: Numquam audivi tam mirabile
+quod et puto fieri arte dyaboli. Magister: Ne
+dubites. Discipulus: Spero quod si quis tam sapiens
+erit ut semper timeat se posse decipi arte mulieris,
+forsitan ab illius ingenio se custodire valebit. Magister:
+<pb ed="PL" n="685B"/>
+Audivi de quodam homine qui multum laboravit
+ut suam custodiret, sed nihil profuit. Discipulus
+magistro: Dic mihi quid fecit, ut melius sciam,
+si quam duxero, illam custodire. Magister:
+</p>
+      </div>
+
+<div type="textpart" n="14">
+        <head>FABULA XII.</head>
+<p>Quidam juvenis fuit qui totam intentionem suam
+et totum sensum et adhuc totum tempus suum
+misit ad hoc ut sciret omnimodam artem mulieris,
+et hoc facto voluit ducere uxorem. Sed primitus
+perrexit quaerere consilium et sapientiorem
+illius regionis adiit hominem. Qualiter custodire
+posset quam ducere volebat quaesivit uxorem.
+Sapiens vero hoc audiens sibi dedit consilium
+quod construeret domum altis parietibus lapideis,
+poneretque intus mulierem, daretque sibi satis ad
+<pb ed="PL" n="685C"/>
+comedendum et non superflua indumenta, faceretque
+ita domum quod non esset in ea nisi solum ostium
+solaque fenestra per quam videret, et tali altitudine
+per quam nemo intrare posset vel exire. Juvenis
+vero, audito consilio sapientis, sicuti ei jusserat
+egit. Mane vero cum juvenis exibat de domo, ostium
+firmabat et similiter quando intrabat. Quando autem
+dormiebat, sub capite suo clavem abscondebat. Hoc
+autem longo tempore egit. Quadam vero die dum
+juvenis iret ad forum, mulier, ut erat solita facere,
+ascendit fenestram et euntes et redeuntes intente
+aspexit. Hac una die cum ad fenestram staret, vidit
+quemdam juvenem formosum corpore atque facie,
+quo viso statim illius amore succensa fuit, et ut supra
+<pb ed="PL" n="685D"/>
+dictum est, custodita coepit cogitare quomodo et qua
+arte posset loqui cum adamato juvene. At ipsa plena
+ingenio ac dolositatis arte cogitavit quod claves domini
+sui furaretur dum dormiret, et ita egit. Haec
+vero assueta erat dominum suum unaquaque nocte
+inebriare vino ut securius ad amicum suum posset
+exire et suam voluntatem explere. Dominus vero
+illius philosophicis jam edoctus monitis sine dolo
+nullos esse muliebres actus, coepit cogitare quid sua
+conjux strueret frequenti et cotidiana potatione,
+quod ut sub occulto poneret se finxit ebrium esse.
+Cujus rei mulier inscia de lecto nocte consurgens,
+perrexit ad ostium domus, et aperto exivit ad amicum.
+Vir autem suus in silentio noctis suaviter
+<pb ed="PL" n="686A"/>
+consurgens, venit ad ostium et apertum clausit, firmavit,
+fenestram ascendit, stetitque ibi donec in
+camisia uxorem suam revertentem vidit, quae domum
+rediens ostium pulsavit. Vir mulierem suam
+audiens et videns, ac si nesciret interrogavit quis
+esset. At ipsa culpae veniam petens et numquam amplius
+se hoc facturum promittens nihil profecit, sed
+vir iratus ait quod eam non intrare permitteret, sed
+esse suum suis parentibus ostenderet. At ipsa magis
+et magis clamans dixit quod nisi ostium recluderet,
+in puteum qui juxta domum erat saliret et ita vitam
+finiret, sicque de morte sua amicis et propinquis rationem
+redderet. Spretis minis dommus suae mulieris,
+intrare non permisit. Mulier vero plena arte et
+calliditate sumpsit lapidem quem projecit in puteum,
+<pb ed="PL" n="686B"/>
+hac intentione ut vir suus audito sonitu lapidis in
+puteum ruentis putaret sese in puteum cecidisse, et
+hoc peracto mulier post puteum se abscondit. Vir
+simplex atque insipiens, audito sonitu lapidis in
+puteum ruentis, mox de domo egrediens, celeri
+cursu ad puteum venit, putans verum esse quod
+mulierem audisset cecidisse. Mulier vero videns
+ostium domus apertum, et non oblita est suae artis,
+intravit domum, firmatoque ostio ascendit fenestram.
+Ille autem videns se esse deceptum, inquit:
+O mulier fallax, plena arte dyaboli, permitte me intrare,
+et quidquid mihi foris fecisti me condonaturum
+tibi crede. At illa eum increpans introitumque
+domus omnino et sacramento denegans ait: O seductor,
+tuum esse atque tuum facinus parentibus
+<pb ed="PL" n="686C"/>
+tuis ostendam, quia unaquaque nocte es sollicitus
+ita furtim a me exire et meretrices adire; et ita egit.
+Parentes vero haec audientes atque verum existimantes
+increpaverunt eum, et ita mulier illa liberatae
+arte sua flagitium quod meruerat in virum detrusit,
+cui nihil profuit immo offuit mulierem custodisse.
+Nam iste etiam accidit cumulus miseriae quod existimatione
+plurimorum quod patiebatur meruisse
+crederetur, unde quidem bonis quampluribus pulsus,
+dignitatibus exutus, existimatione foedatus ob uxoris
+maliloquium, incestus tulit supplicium.</p>
+<p>Discipulus: Nemo est qui ab ingenio mulieris
+custodire se possit, nisi quem Deus custodierit, et
+haec talis narratio ne ducam uxorem magna est
+<pb ed="PL" n="686D"/>
+dehortatio. Magister: Non debes omnes mulieres
+credere tales esse, quoniam magna bonitas atque
+castitas in multis repperitur mulieribus, et scias in
+bona muliere bonam societatem repperiri posse.
+Bona mulier fidelis custos est et bona domus. Salomon
+in fine libri Proverbiorum suorum viginti duos
+versus de laude atque bonitate mulieris bonae composuit.
+Discipulus ad haec: Bene me confortasti,
+sed audisti tamen aliquam mulierem quae sui sensus
+ingenium niteretur in bonum mittere? Magister:
+Audivi. Discipulus: Refer mihi de illa, quia videtur
+mihi res nova. Magister:
+</p>
+      </div>
+
+<div type="textpart" n="15">
+        <head>FABULA XIII.</head>
+<p>Dictum fuit mihi quod quidam Hispanus perrexit
+<pb ed="PL" n="687A"/>
+Mech, et dum ibat pervenit in Aegyptum, qui deserta
+terrae intrare volens et transire, cogitavit quod pecuniam
+suam in Aegypto dimitteret, et antequam
+dimittere voluisset interrogavit si aliquis fidelis homo
+esset in illa regione cui posset committere pecuniam
+suam, et ostenderunt ei antiquum hominem nominatum
+probitate fidelitatis, cui de suo mille talenta
+commisit, demum perrexit, factoque itinere ad illum
+rediit cui pecuniam commisit, et quod commiserat
+ab eo quaesivit. At ille plenus nequitiae illum numquam
+antea se vidisse dicebat. Ille vero sic deceptus
+perrexit ad probos homines regionis illius, et quomodo
+tractasset eum homo ille cui pecuniam commiserat
+eis retulit. Vicini vero illius de eo talia audientes
+credere noluerunt, sed nihil hoc esse dixerunt.
+<pb ed="PL" n="687B"/>
+Qui vero pecuniam perdiderat, unaquaque die
+ad domum illius qui retinebat injuste pecuniam ibat,
+blandisque precibus eum deprecabatur ut pecuniam
+redderet, quod deceptor audiens, increpavit eum
+dicens ne amplius tale quid de eo diceret vel ad eum
+veniret, quod si faceret, poenas ex merito subiret.
+Auditis minis illius qui eum deceperat, tristis coepit
+redire, et in redeundo obviavit cuidam vetulae pannis
+heremitalibus indutae. Haec autem baculo suo fragiles
+artus sustentabat, et per viam laudando Deum lapides
+ne transeuntium pedes laederentur locabat. Quae
+videns hominem flentem, cognovit eum esse extraneum.
+Commota pietate in angiportum vocavit et
+quid ei accidisset interrogavit. At ille ordinate narravit.
+Foemina auditis verbis ejus inquit: Amice, si
+<pb ed="PL" n="687C"/>
+vera sunt quae retulisti, feram tibi inde auxilium.
+Et ille: Quomodo potes hoc facere, ancilla Dei? At
+illa inquit: Adduc mihi hominem de terra tua cujus
+factis et dictis fidem habere possis. At ille adduxit.
+Demum decepti socio praecepit decem cofros externis
+pretiosis depictos coloribus, atque ferro deargentato
+ligatos cum bonis seris emere et ad domum sui
+hospitis afferre, lapidibusque comminutis implere.
+At ipse ita egit. Mulier vero ut vidit omnia illa quae
+praeceperat esse parata, ait: Nunc decem homines
+perquire qui euntes ad domum illius qui te decepit
+mecum et cum socio tuo deferant scrinios unus post
+alium venientes ordine longo, et quam cito primus
+venerit ad domum hominis qui te decepit et requiescet
+ibi, veni et interroga pecuniam, et ego tam
+<pb ed="PL" n="687D"/>
+confido in Deum quod reddita tibi tua pecunia fuerit.
+At ipse sicuti vetula jusserat fecit, quae non oblita
+incepti quod praeceperat, iter incepit et venit cum
+socio decepti ad domum deceptoris et inquit: Quidam
+homo de Hyspania hospitatus mecum fuit et
+vult Mech adire, quaeritque antea pecuniam suam
+quae est in decem scriniis servandam alicui homini
+donec revertatur commendare: precor itaque ut
+mei causa in aede tua custodias, et quia audivi et scio
+te bonum hominem et fidelem esse, nolo aliquem
+alium praeter te solum hujus pecuniae commendatorem
+adesse. Et dum ita loqueretur venit primus
+deferens scrinium, aliis a longe apparentibus. Interim
+deceptus praeceptorum vetulae non oblitus, post
+<pb ed="PL" n="688A"/>
+primum scrinium sicut ei praeceptum fuerat venit.
+Ille vero qui pecuniam celaverat, plenus nequitiae et
+malae artis, ut vidit hominem venientem cui pecuniam
+celaverat, timens ne si pecuniam requireret,
+alius qui suam pecuniam adducebat non committeret,
+contra eum ita dicendo perrexit: O amice, ubi
+fuisti et ubi diutinasti? Veni et accipe pecuniam fidei
+meae jamdiu commendatam, quia inveni et amodo
+taedet me custodire. At ille laetus et gaudens recepit
+pecuniam gratias agens. Vetula, ut vidit hominem
+pecuniam suam habere, surrexit et inquit: Ibimus
+ego et socius meus contra scrinios nostros et festinare
+praecipiemus; tu vero expecta donec redeamus
+et bene serva quod jam adduximus. Ille autem laetus
+animo quod acceperat servavit, adventumque eorum,
+<pb ed="PL" n="688B"/>
+quod adhuc potest, expectavit, et ita bono
+ingenio vetulae reddita fuit viro summa pecuniae.</p>
+<p>Discipulus: Istud mirum fuit ingenium atque
+utile, nec puto quod aliquis philosophus subtilius
+cogitaret per quod levius vir suam pecuniam recuperaret.
+Magister: Bene posset philosophus suo
+facere naturali ingenio. Discipulus: Hoc bene credo;
+sed si aliquem philosophorum hujus modi reposuisti
+in cordis armariolo, largire mihi discipulo, et ego fideli
+memoriae commendabo, ut quandoque discipulis
+lacte philosophiae educatis delicatissimum largiri
+possim alimentum. Magister.
+</p>
+      </div>
+
+<div type="textpart" n="16">
+        <head>FABULA XIV.</head>
+<p>Contigit quod quidam homo habuit filium cui post
+mortem suam nihil praeter domum dimisit. Iste cum
+<pb ed="PL" n="688C"/>
+magno labore corpori suo vix etiam quae natura
+exigit suppeditabat, et tamen domum suam, licet
+magna coactus inedia, vendere nolebat. Habebat
+autem puer iste quemdam vicinum valde divitem
+qui domum emere cupiebat ut suam largiorem faceret.
+Puer autem nec prece, nec pretio vendere volebat.
+Quod postquam iste dives comperit quibus
+ingeniis et quibus artibus puero subtraheret domum
+cogitabat; at juvenis secundum posse suum familiaritatem
+ejus devitavit. Denique contristatus dives
+ille causa domus et quod non posset puerum decipere,
+quadam die venit ad puerum et inquit ei: O
+puer, accommoda mihi partem parvam tuae curiae
+pretio, quoniam in ea sub terra decem tonellos cum
+oleo custodire volo, et nihil tibi nocebunt, sed habebis
+<pb ed="PL" n="688D"/>
+inde aliquod sustentamentum vitae. Puer autem
+coactus necessitate concessit et dedit ei claves domus.
+Juvenis vero iterum more solito liberis liberaliter
+serviens victum perquisivit. At dives homo acceptis
+clavibus curiam juvenis suffodiens, quinque tonellos
+plenos oleo ibi recondidit et quinque dimidios, et hoc
+facto juvenem advocavit clavesque domus illi tribuens
+inquit: O juvenis, oleum meum tibi committo et in
+tua custodia trado. Juvenis simplex putans omnes
+tonellos esse plenos, in custodia recepit. At post
+longum tempus contigit quod in terra illa oleum
+carum fuit. Dives haec audiens puero inquit: O
+amice, veni et juva me oleum effodere quod tuae jamdudum
+mandavi custodiae, et laboris praemium accipies
+<pb ed="PL" n="689A"/>
+et tutelae. Juvenis audita prece cum pretio diviti
+concessit ut secundum posse suum eum juvaret.
+Dives non oblitus suae fraudis nequissimae, adduxit
+homines ut oleum emerent. Quibus adductis, terram
+aperuerunt et quinque plenos tonellos et quinque
+dimidios invenerunt. Perceptis talibus vocavit puerum
+ita dicendo: Amice, causa tuae custodiae amisi
+oleum; insuper quod tibi commisi fraudulenter abstulisti,
+quapropter volo ut mihi mea restituas. His
+dictis eum cepit et vellet nollet ad justitiam deduxit.
+Justitia eum videns accusavit, sed juvenis quid contra
+diceret nescivit, attamen inducias unius diei quaesivit,
+quod justitia, quia justum erat, concessit. In
+civitate autem illa morabatur quidam philosophus
+qui cognominabatur Auxilium egentium, bonus homo
+<pb ed="PL" n="689B"/>
+et religiosus. Juvenis audito bonitatis illius praeconio
+perrexit ad eum, quaesivitque ab eo consilium
+dicens: Si vera sunt quae de te mihi referentibus
+multis dicta sunt more domestico, fer mihi auxilium,
+etenim injuste accusor. Philosophus audita prece
+juvenis interrogavit si juste vel injuste accusarent
+eum. Juvenis vero quod injuste accusaretur firmavit
+sacramento. Audita rei veritate philosophus pietate
+commotus ait: Auxiliante Deo feram tibi auxilium;
+sed sicut a justitia respectum usque in crastinam
+diem accepisti, noli dimittere quin eas ad placitum,
+ero tibi paratus succurrere tuae veritati atque eorum
+nocere falsitati. Juvenis autem quod philosophus eum
+jusserat egit. Mane autem facto, venit philosophus
+ad justitiam, quem postquam vidit justitia ut sapientem
+<pb ed="PL" n="689C"/>
+et philosophum vocavit, vocatumque juxta se
+sedere fecit. Inde justitia vocavit accusantes et accusatum,
+praecepitque quod suorum recordarentur
+placitorum et ita fecerunt. Illis vero astantibus,
+justitia ait philosopho quod causas audiret et inde
+judicium faceret. Inde philosophus: Praecipe, justitia,
+clarum oleum de quinque tonellis plenis mensurari,
+et scias quantum sit tibi clari olei, et similiter
+de quinque dimidiis, et scias quantum ibi clari
+olei fuerit. Deinde spissum oleum de quinque plenis
+tonellis sit mensuratum et scias quantum spissi olei
+in eis sit, et similiter de quinque dimidiis facias
+mensurari, et scias quantum spissi olei fuerit ibi;
+et si tantum spissi olei inveneris in dimidiis tonellis
+<pb ed="PL" n="689D"/>
+quantum in plenis, scias oleum fuisse furatum. Et si
+in dimidiis tonellis inveneris talem partem spissitudinis
+qualem oleum clarum ibi existens exigit quod
+quidem et in plenis tonellis invenire poteris, scias
+oleum non fuisse furatum. Justitia haec audiens confirmavit
+judicium, factumque est ita, et hoc modo
+juvenis evasit sensu philosophi. Finitis placitis juvenis
+philosopho grates reddidit. Tunc philosophus
+ait illi: Numquamne illud philosophi audisti? Non
+emas domum antequam cognoscas vicinum. Ad hoc
+juvenis: Primum habuimus domum antequam juxta
+nos hospitaretur. Cui philosophus: Primum vendas
+quam maneas juxta malum vicinum.</p>
+<p>Discipulus: Tale judicium apparet esse philosophi,
+et hoc est gratia Dei, Merito vocatus est hoc
+<pb ed="PL" n="690A"/>
+nomine Auxilium miserorum. Iterum discipulus: Etsi
+jam audita mente sedeant, ad audiendum plura incitant.
+Magister inquit: Libenter tibi dicam, et sic
+inquit:
+</p>
+      </div>
+
+<div type="textpart" n="17">
+        <head>FABULA XV.</head>
+<p>Dictum fuit de quodam divite in civitatem eunte
+quod sacculum cum mille talentis deferret secum,
+et insuper aureum serpentem oculos habentem jacinctinos
+in sacculo eodem, quod totum simul amisit.
+Quidam vero pauper iter faciens invenit, deditque
+uxori suae, et quomodo invenisset retulit. Mulier
+hoc audiens ait: Quod Deus dedit custodiamus. Alia
+die per viam praeco ita clamando perrexit: Qui
+talem censum invenit reddat, et absque aliquo peccato
+centum talenta inde habeat. Haec audiens inventor
+<pb ed="PL" n="690B"/>
+census, dixit uxori: Reddamus censum et
+absque peccato centum talenta inde habeamus. Inde
+mulier ait: Si Deus illum voluisset hunc censum
+habere, non amisisset; quod Deus donavit custodiamus.
+Inventor census ut redderetur elaboravit, at
+ipsa omnino denegabat, et tamen vellet nollet mulier,
+dominus reddidit et quod praeco promiserat expetiit.
+Dives autem plenus nequitiae ait: Adhuc alium
+serpentem mihi deesse sciatis. Hoc prava intentione
+dicebat ut pauperi homini talenta non redderet promissa;
+pauper vero se nihil amplius invenisse dicebat.
+At homines civitatis illius diviti faventes pauperi
+derogantes inexorabile contra fortunam pauperis
+odium gerentes, illum ad justitiam provocaverunt.
+Pauper autem, ut supra dictum est, se nihil amplius
+<pb ed="PL" n="690C"/>
+invenisse dicebat. Sed dum sermo hujuscemodi
+pauperum divitumque per ora discurreret ministris
+referentibus tandem percussit ora regis. Quod simul
+audivit divitem et pauperem et pecuniam sibi praesentari
+praecepit. Adductis omnibus, philosophum
+scilicet Auxilium miserorum cum aliis sapientibus
+ad se vocavit, eisque accusatoris vocem et accusati
+audire et enodare praecepit. Philosophus haec audiens,
+commotus pietate pauperis ait: Auxiliante Deo te
+liberare conabor. Ad hoc pauper: Scit Deus quia
+reddidi quantum inveni. Inde philosophus ad regem:
+Si rectum judicium inde vobis audire placuerit,
+dicam. Rex haec audiens ut judicaret rogavit. Tunc
+philosophus regi: Iste homo dives bonus est multum,
+et non est credibile eum aliquid interrogare
+<pb ed="PL" n="690D"/>
+quod non amisisset; ex alia parte credibile mihi
+videtur quod iste pauper homo nihil amplius invenit
+quam reddidit, quia malus homo si esset, non quod
+reddidit redderet, imo totum celaret. Inde rex:
+Quid autem inde judicas, philosophe? Philosophus:
+Rex, sume censum, et da ex eo pauperi centum
+talenta, et quod remanserit serva donec veniat qui
+censum quaerat, quia non est hic cujus iste census
+sit, et iste dives homo eat ad praeconem et faciat
+interrogare sacellum cum duobus serpentibus. Regi
+autem placuit hoc judicium, atque omnibus ibi circumstantibus.
+Dives vero qui sacellum perdiderat,
+hoc audiens inquit: Bone rex, dico tibi in veritate
+censum istum fuisse meum, sed quia volebam pauperi
+<pb ed="PL" n="691A"/>
+homini quod praeco promiserat auferre, dixi mihi
+alium serpentem adhuc deesse; sed modo, rex, mei
+miserere et quod praeco promisit reddam pauperi.
+Inde rex censum reddidit diviti, dives pauperi.
+Ita philosophus sensu et ingenio pauperem
+liberavit.</p>
+<p>Discipulus: Apparet hoc esse ingenium philosophiae:
+hoc exemplo non est mirum quod de duabus
+mulieribus Salomon judicavit.</p>
+<p>Philosophus ait: Ne aggrediaris viam cum aliquo
+nisi prius eum cognoveris. Si quisquam ignotus tibi
+in via associaverit iterque tuum investigaverit, dic
+te velle longius ire quam disposueris, et si detulerit
+lanceam, vade ad dexteram; si ensem, ad sinistram.
+Arabs castigavit filium suum dicens: Sequere calles
+<pb ed="PL" n="691B"/>
+quamvis sint semitis longiores. Item accipe puellam
+in uxorem quamvis sit vetula, et iterum fer merces
+tuas ad magnas civitates quamvis vilius ibi vendere
+putes. Ad haec filius:</p>
+</div>
+
+<div type="textpart" n="18">
+        <head>FABULA XVI.</head>
+<p>Verum est quod dixisti de magnis viis, nam quadam
+die dum ego et socii mei perrexerimus ad urbem
+sole ad occasum propinquante et adhuc longe
+essemus a civitate, vidimus semitam quae secundum
+visum ituris ad civitatem promittebat compendium.
+Invenimus senem a quo requisivimus de itinere illius
+semitae: at senex ait: Propius semita ducit ad civitatem
+quam magna via, et tamen citius per magnam
+viam ad civitatem venietis quam per semitam.
+Haec audientes illum pro stulto habuimus, et magnam
+<pb ed="PL" n="691C"/>
+viam praetermittentes semitae declinavimus,
+quam insistentes ad dexteram et ad sinistram quanta
+fuit nox deerravimus, nec ad civitatem pervenimus.
+At si per callem tendissemus, procul dubio media
+nocte civitatem subintrassemus.</p>
+<p>Pater ad haec: Hoc nobis alia vice evenit cum
+pergeremus per magnam viam ad civitatem. Praeerat
+nobis fluvius quem quocumque modo transituri
+eramus antequam civitatem intraremus, sicque nobis
+iter agentibus in duas partes secta est via, quarum
+una ad civitatem per vadum, altera per pontem
+ducebat. Demum quemdam senem vidimus quem
+de duabus viis quae prius duceret ad civitatem interrogavimus.
+Senex ait: Brevior est via per vadum
+ad civitatem duobus miliariis quam via per pontem,
+<pb ed="PL" n="691D"/>
+sed tamen citius potestis ire per pontem. Et quidam
+ex nostris illum senem sicut vos vestrum antea deriserunt
+et per vadum iter aggressi sunt; sed eorum
+alii socios submersos dimiserunt, alii equos et sarcinas
+perdiderunt, quidam vero per amnem madefactos
+alios omnino amissos defleverunt, sed nos et
+senex noster qui per pontem transivimus sine impedimento
+et absque omni incommodo processimus et
+eos super ripam fluminis adhuc jacturam deflentes
+repperimus. Quibus flentibus et cum rastris et sagena
+ima fluvii perscrutantibus senex ait: Si nobiscum
+per pontem perrexissetis, non ita contigisset.
+Aiunt: Hoc fecimus quia viam tardare nolebamus.
+<pb ed="PL" n="692A"/>
+Ad haec senex: Nunc magis tardati estis, et illis
+relictis laeti subintravimus portas urbis. Tale est
+proverbium quod audivi: Magis valet longa via quae
+ad paradisum, quam brevis ad infernum.</p>
+<p>Arabs castigavit filium. Fili, si fueris in via cum
+aliquo socio, dilige eum sicut te ipsum, et ne mediteris
+aliquem decipere ne et tu decipiaris veluti
+duobus contigit burgensibus et rustico. Filius: Refer
+mihi ut aliquid utilitatis inde accipiant posteri.</p>
+</div>
+
+<div type="textpart" n="19">
+        <head>FABULA XVII.</head>
+<p>Dictum fuit de burgensibus duobus et rustico
+causa orationis Mech adeuntibus quod essent socii
+victus donec venirent Mech, et tunc defecit illis cibus
+ita quod non remansit eis quicquam nisi tantum
+farinae qua solum panem et parvum facerent. Burgenses
+<pb ed="PL" n="692B"/>
+vero hoc videntes dixerunt ad invicem: Parum
+panis habemus et noster multum comedit socius,
+quapropter oportet nos habere consilium quomodo
+sibi partem panis auferre possimus, et quod
+nobiscum debet soli comedamus. Deinde acceperunt
+hujuscemodi quod facerent panem et coquerent, et
+dum coqueretur dormirent, et quisquis eorum mirabiliora
+somniando videret, solus panem comederet.
+Haec artificiose dicebant quia simplicem rusticum
+ad hujusmodi fictitia deputabant. Et fecerunt
+panem quem coxerunt, demum jacuerunt ut dormirent.
+At rusticus, percepta eorum astutia, dormientibus
+sociis, traxit panem semicoctum, comedit et
+iterum jacuit. Unus de burgensibus sicut somno
+perterritus esset evigilavit sociumque vocavit, cui
+<pb ed="PL" n="692C"/>
+alter de burgensibus ait: Quid habes? At ille inquit:
+Mirabile somnium vidi, nam mihi visum fuit quod
+duo angeli aperiebant portas coeli et me sumentes
+ducebant ante Deum. Cui socius: Mirabile est hoc
+somnium quod vidisti; at ego somniavi quod a duobus
+angelis me ducentibus et terram findentibus in
+infernum ducerer. Rusticus hoc totum audiebat et
+se dormire fingebat; sed burgenses decepti decipere
+volentes ut evigilarent rusticum vocaverunt. Rusticus
+vero callide et ut territus esset respondit: Qui
+sunt qui me vocant? At illi: Socii tui sumus. Et
+rusticus: Redistis jam? At ipsi contra: Quo perreximus
+unde redire debeamus? Ad hoc rusticus:
+Nunc visum erat mihi quod duo angeli unum ex
+vobis accipiebant et aperiebant portas coeli, ducebantque
+<pb ed="PL" n="692D"/>
+illum ante Deum; deinde alium accipiebant
+duo alii angeli, et aperta terra ducebant in infernum,
+et his visis putavi neminem jam amplius rediturum,
+et surrexi et panem comedi.</p>
+<p>O fili! sic evenit eis qui socium decipere voluerunt,
+quia suo ingenio decepti fuerunt. Tunc filius: Ita evenit
+eis sicut in proverbio dictum est: Qui totum voluit,
+totum perdidit. Haec est autem natura canis cui faverunt
+illi quorum unus alii cibum auferre cupit, sed
+si naturam cameli sequerentur, mitiorem naturam
+imitarentur: nam talis est natura cameli, quando
+insimul datur praebenda multis, nullus eorum comedet
+donec omnes edant insimul; et si unus infirmatur
+<pb ed="PL" n="693A"/>
+quod nequeat comedere, donec removeatur
+alii jejunabunt. Isti burgenses postquam volebant
+animalem naturam sibi sumere, mitissimi animalis
+naturam sibi debuissent vendicare, et merito cibum
+amiserunt. Quin etiam hoc eis evenisse voluissem
+quod magistro meo narrante jamdudum audivi evenisse
+incisori regis pro discipulo suo proprium
+nomen Nediu, ut fustibus caederentur. Pater ad haec:
+Dic mihi, fili, quid audisti quomodo contigit discipulo,
+quoniam talis narratio animi erit recreatio.
+Filius:
+</p>
+      </div>
+
+<div type="textpart" n="20">
+        <head>FABULA XVIII.</head>
+<p>Narravit mihi magister meus quemdam regem
+habuisse incisorem qui diversos diversis temporibus
+aptos ei incidebat pannos. At ille discipulos sutores
+<pb ed="PL" n="693B"/>
+habebat quorum quisque artificiose suebat quod
+magister incisor regis incidebat. Inter quos unus
+erat discipulus nomine Nediu qui socios arte sutoria
+superabat. Sed die festo veniente rex suorum
+incisorem pannorum vocavit et pretiosas vestes sibi
+et familiaribus parari praecepit. Quod ut citius et
+sine impedimento fieret, unum de camerariis suis
+eunuchum cujus illud erat officium sutoribus custodem
+addidit, et ut eorum curvos ungues observaret,
+et eis ad sufficientiam necessaria ministraret rogavit.
+Sed in una dierum ministri calidum panem et
+mel cum aliis ferculis incisori et consociis comedendum
+dederunt, et qui aderant comedere coeperunt.
+Quibus epulantibus eunuchus: Quare absente Nediu
+comeditis nec illum expectatis? Magister inquit:
+<pb ed="PL" n="693C"/>
+Quia mel non comederet etiamsi adesset; et comederunt.
+Deinde venit Nediu et ait: Quare me absente
+comedisti, nec partem meam reservastis? Eunuchus
+ad haec: Magister tuus dixit quod mel non
+comederes etiamsi adesses. At ille tacuit et quomodo
+magistro suo illud recompensare posset cogitavit.
+Et hoc facto, magistro absente, Nediu secreto dixit
+eunucho: Domine, magister meus quandoque frenesim
+patiens sensum perdit et indiscrete circumstantes
+verberat et interimit. Cui eunuchus: Si scirem
+horam quando ei contingit, ne quid inconsulte ageret
+ligarem et loris corrigere constringerem. At Nediu
+ait: Cum videris eum huc et illuc aspicientem et
+terram manibus verberantem et a sua sede surgentem
+<pb ed="PL" n="693D"/>
+et scamnum super quod sedet manu rapientem, tunc
+scias eum esse insanum, et nisi tibi et tuis provideris,
+caput fuste dolabit. Talibus dictis Nediu sequenti die
+magistri sui forfices secreto abscondit, at incisor quaerens
+forfices et non inveniens coepit manibus terram
+percutere et huc et illuc aspicere et a sua sede surgere
+et scamnum super quod sedebat manu dimovere.
+Haec videns <choice><sic>cunuchus</sic><corr>eunuchus</corr></choice> statim suos vocavit clientes
+praecepitque incisorem ligari et ne aliquos verberaret
+graviter verberari. Sed incisor clamabat ita dicendo:
+Quid foris feci, ut quid talibus me affligitis verberibus?
+At illi acrius verberando tacebant. Quando
+autem lassi fuerunt verberando exosum vitae solverunt,
+qui respirans sed longo temporis intervallo
+<pb ed="PL" n="694A"/>
+quaesivit ab eunucho quid foris fecisset. Eunuchus ad
+hoc: Dixit mihi Nediu discipulus tuus quod quandoque
+insanires et non nisi vinclis et verberibus correptus
+cessares, et ideo te ligavi. Hoc audito incisor
+Nediu discipulum suum vocavit et ait: Amice,
+quando me novisti insanum? Ad hoc discipulus:
+Quando novisti me mel non comedere? Eunuchus et
+alii haec audientes riserunt, et utrumque merito
+poenas suscepisse judicaverunt.</p>
+<p>Ad hoc pater: Merito hoc illi accidit, quia si
+custodiret quod Moyses praecepit ut diligeret fratrem
+suum sicut seipsum, non hoc ei evenisset.</p>
+<p>Castigavit filium suum dicens: Vide ne imponas
+aliquod crimen socio tuo servo sive libero, ne ita
+tibi contingat sicut duobus joculatoribus contigit
+<pb ed="PL" n="694B"/>
+ante regem. Ad hoc filius: Narra mihi, pater, obsecro.
+Pater: Fiat.</p>
+</div>
+
+<div type="textpart" n="21">
+        <head>FABULA XIX.</head>
+<p>Venit quidam joculator ad regem, quem vocatum
+rex cum alio joculatore fecit sedere atque comedere;
+sed qui prius erat joculator coepit invidere
+supervenienti quem rex sibi praeferebat et omnes
+aulici. Quod ne duraret diu pudorem illi facere ut
+sic saltem aufugeret cogitavit. Itaque nescientibus
+aliis ossa latenter primus joculator coordinavit et
+ante socium posuit, finitoque prandio in opprobrium
+socium conjectans struem ossium regi ostendit et
+mordaciter inquit: Domine, socius meus omnium
+ossium istorum vestituram comedit. Rex vero torvis
+oculis respexit. Accusatus autem regi ait: Domine
+<pb ed="PL" n="694C"/>
+feci quod natura humana requirebat, carnes
+comedi et ossa dimisi; socius autem meus fecit quod
+sua natura scilicet canina inquirebat, quia comedit
+carnes et ossa.</p>
+<p>Dixit philosophus: Honora minorem te et da sibi
+de tuo sicut vis quod major te honoret et de suo tibi
+tribuat. Alius: Turpe quidem est multum diviti
+esse avarum, mediocri pulchrum esse largum. Discipulus
+ait: Diffinitionem largi et avari et prodigi
+mihi subscribe. Pater: Qui dat quibus dandum est,
+et retinet quibus retinendum est, largus est; qui
+prohibet quibus prohibendum non est, avarus est:
+qui dat quibus dandum est et quibus non est dandum,
+prodigus. Alius: Noli associari rei deficienti
+et ne proponas te rei crescenti. Alius: Magis valet
+<pb ed="PL" n="694D"/>
+parva beatitudo quam plena domus auro et argento.
+Alius: Utilia perquire magno sensu, non magna
+velocitate. Alius: Ne respicias ditiorem te ne in
+eum pecces, sed respice pauperiorem te et inde
+grates Deo redde. Alius: Non deneges Deum pro
+paupertate, pro divitiis noli superbire. Alius: Quisquis
+multa cupit, majorum fame tabescit. Alius:
+Si vis in hoc saeculo tantum habere quantum suffecerit
+naturae, non multa te decebit congregare; et
+si cupido satisfacere volueris animo, licet congregatis
+quaecunque in toto mundo ambitu continentur
+divitiis, sitis tamen ardebit habendi. Alius: Qui
+parce sua dispendit, diu durant ei possessa. Alius:
+<pb ed="PL" n="695A"/>
+Qui vult relinquere saeculum, videat ne aliquid retineat
+quod sit illius partium, quoniam tantumdem
+valent ac si paleis ignem extingueret. Alius: Qui
+pecuniam congregat multum laborat, vigiliis tabescit
+ne perdat, ad ultimum dolet quando perdit quod
+obtinuerat. Discipulus magistro: Laudas congregari
+pecuniam? Magister: Ita, acquire juste et in bono
+expende, nec in thesauro reconde. Alius: Ne desideres
+res alterius et ne doleas de amissis rebus,
+quoniam dolore nihil erit recuperabile, unde dicitur:
+</p>
+      </div>
+
+<div type="textpart" n="22">
+        <head>FABULA XX.</head>
+<p>Quidam habuit virgultum in quo rivulis fluentibus
+herba viridis erat, et pro habilitate loci conveniebant
+ibi volucres modulamine vocum cantus diversos
+exercentes. Quadam die dum in suo fatigatus
+<pb ed="PL" n="695B"/>
+quiesceret pomerio, quaedam avicula super arborem
+cantando delectabiliter sedit. Quam ut vidit et ejus
+cantum audivit, deceptam laqueo sumpsit. Ad quem
+avis: Cur tantum laborasti me capere, vel quod
+proficuum in mea captione sperasti habere. Ad haec
+homo: Solos cantus tuos audire cupio. Cui avis: Pro
+nihilo, quia nec prece nec pretio cantabo. At ille:
+Nisi cantaveris, ite comedam. Et avis: Quomodo comedes?
+Si comederis coctam aqua, quid valebit avis
+tam parva? Et etiam caro erit hispida. Si assata ero,
+multo minor fuero; sed si me habere dimiseris magnam
+utilitatem consequeris. At ille contra: Quam?
+Avis: Ostendam tibi tres sapientes manerias quas
+majoris pretii facies quam trium vitulorum carnes.
+At ille securus promissi avem permisit abire. Cui
+<pb ed="PL" n="695C"/>
+avis ait: Unum est de promissis, ne credas omnibus
+dictis; secundum, quod tuum erit semper habe;
+tertium, ne doleas de amissis. Hoc dicto, avicula
+arborem conscendit et dulci canore dicere coepit:
+Benedictus Dominus qui tuorum aciem oculorum
+clausit et sapientiam abstulit, quoniam si intestinorum
+plicas meorum perquisisses, unius ponderis
+unciae jacinctum invenisses. Haec audiens ille coepit
+flere et palmis pectus percutere, quoniam fidem dictis
+praebuerat aviculae. At avis ait illi: Cito oblitus
+es sensus quem tibi dixi. Nonne dixi tibi: Ne credas
+quicquid tibi dicetur? Quomodo credis quod in me
+sit jacinctus qui sit ponderis unius unciae, cum ego
+tota non sum tanti ponderis? Et non dixi tibi: Ne
+<pb ed="PL" n="695D"/>
+doleas de rebus amissis? Quare pro jacincto qui in
+me est doles? Talibus dictis rustico deriso avis in
+nemoris avia devolavit.</p>
+<p>Philosophus suum castigavit discipulum dicens:
+Quicquid invenies legas, sed non credas quicquid legeris.
+Ad haec discipulus: Credo non esse verum
+quicquid est in libris, nam simile huic legi in libris
+et proverbiis philosophorum: Multae sunt arbores,
+sed no omnes faciunt fructum; multi sunt fructus,
+sed non omnes comestibiles. Castigavit Arabs
+filium suum dicens: Fili, ne dimittas pro futuris
+praesentia, ne forsitan perdas utrumque, sicut evenit
+lupo de bobus promissis a rustico.
+</p>
+      </div>
+
+<div type="textpart" n="23">
+        <head>FABULA XXI.</head>
+<p>Dictum namque fuit de aratore quod boves illius
+<pb ed="PL" n="696A"/>
+recto tramite nollent incedere, quibus dixit: Lupi
+vos comedant! Quod lupus audiens acquievit, Cum
+dies declinaret et jam rusticus de aratro boves solvisset,
+venit ad eum lupus dicens: Da mihi boves
+quos promisisti. Ad haec arator: Si verbum dixi,
+non sacramento firmavi. Et lupus contra: Habere
+debeo quia concessisti. Dixerunt tandem quod irent
+ad judicium. Quod dum facerent vulpi obviaverunt,
+Quibus adeuntibus ait vulpes: Quo tenditis? Illi
+quod factum fuerat narraverunt vulpi. Quibus dixit:
+Pro nihilo alium quaeritis judicem, quoniam rectum
+vobis faciam judicium; sed prius permittite loqui
+consilio uni ex vobis et deinde alii, et si potero vos
+concordare sine judicio, sententia celabitur; sin autem,
+in commune detur. At ipsi concesserunt. Vulpis
+<pb ed="PL" n="696B"/>
+primum locuta cum aratore ait: Da mihi unam
+gallinam et uxori meae alteram, et habebis boves.
+Arator concessit, et hoc facto cum lupo loquitur dicens:
+Amice, audi: Meritis tuis procedentibus pro
+te debet, si qua est facundia, laborare. Tantum locuta
+sum cum rustico quod si boves illius dimiseris
+omnino quietos, dabit tibi caseum ad magnitudinem
+clypei factum. Hoc lupus concessit. Cui vulpes ait:
+Concede aratorem boves suos ducere, et ego ducam
+te ad locum ubi parantur illius casei, ut quem volueris
+de multis eligere possis. Sed lupus astutae
+vulpis deceptus verbis quietum abire permisit rusticum.
+Vulpes vero vagando huc et illuc quantum potuit
+lupum deviavit, quem veniente obscura nocte
+ad altum puteum deduxit, cui super puteum stanti
+<pb ed="PL" n="696C"/>
+formam lunae semiplenae in ima putei radiantis
+ostendit et inquit: Hic est caseus quem tibi promisi,
+descende si placet, et comede. Ad haec lupus: Descende
+primitus, et si sola deferre non poteris, ut te
+juvem faciam quod hortaris. Et hoc dicto viderunt
+cordam pendentem in putueo in cujus caput erat
+urceola ligata et in alio capite cordae altera urceola,
+et pendebant tali ingenio quod una surgente altera
+descendebat. Quod vulpes simul ac vidit quasi obsequens
+precibus lupi urceolam intravit et ad fundum
+venit. Lupus autem inde gavisus ait: Cur non
+affers mihi caseum? Vulpes ait: Nequeo prae magnitudine;
+sed intra aliam urceolam et veni sicut mihi
+spopondisti. Lupo intrante aliam urceolam, ponderis
+<pb ed="PL" n="696D"/>
+magnitudine ducta cito fundum petiit, altera surgente
+cum vulpe quae erat levior. Vulpecula tacto
+ore putei foras exiliit et in puteo lupum dimisit, et
+ita quia pro futuro praesens dimisit, lupus merito
+boves et caseum perdidit.</p>
+<p>Arabs castigavit filium suum: Ne credas omni
+consilio quod audies donec fuerit probatum in aliquo
+an sit utile, ne contingat tibi sicut latroni contigit
+qui consilio domini cujusdam domus credidit.
+Ad haec filius: Quomodo, pater, evenit ei? Pater:
+</p>
+      </div>
+
+<div type="textpart" n="24">
+        <head>FABULA XXII.</head>
+<p>Dictum est mihi quod quidam latro ad domum
+cujusdam divitis perrexit intentione furandi. Ascendens
+tectum ad fenestram per quam fumus exibat
+et si aliquis intus vigilaret auscultavit. Quod ut dominus
+<pb ed="PL" n="697A"/>
+domus comperit, suaviter suae uxori ait:
+Interroga alta voce unde venit mihi iste tam magnus
+census quem habeo; quod ut rem scias multum elabora.
+Tunc ipsa alta voce ait: Domine, unde tam
+magnum censum habuisti cum numquam mercator
+fueris? At ille: Quod Deus donavit serva et fac inde
+voluntatem tuam et non inquiras unde mihi tanta
+pecunia venerit. At ipsa sicut injunctum fuerat,
+magis et magis ut rem sciret instigabat. Demum
+quasi coactus precibus uxoris suae inquit dominus:
+Vide ne cuiquam secreta nostra detegas; latro fui.
+At ipsa ait: Mirum mihi videtur quomodo tam magnum
+censum latrocinio acquirere potuisti, quod
+numquam audivimus clamorem sive aliquam calumniam
+inde. At ipse ait: Quidam magister meus me
+<pb ed="PL" n="697B"/>
+carmen edocuit quod dicebam quando ascendebam
+super tectum et veniens ad fenestram accipiebam
+radium lunae manu et carmen meum septies dicebam,
+scilicet, <hi>saulem,</hi> et ita descendebam sine periculo.
+Quidquid pretiosum inveniebam in domo corrodens
+sumebam. Hoc facto iterum ad radium lunae veniebam,
+et eodem carmine septies dicto, cum omnibus
+in domo sumptis ascendebam, et quod sustuleram
+ad hospitium deferebam. Tali ingenio hunc quem
+possideo censum habeo. At mulier ait: Bene fecisti
+quod mihi talia dixisti, nam si quandoque filium
+habuero, ne pauper degat, hoc carmen docebo. At
+dominus inquit: Permitte me dormire quoniam
+somno aggravatus volo quiescere, et ut magis deciperet,
+quasi dormiens stertere coepit. Perceptis
+<pb ed="PL" n="697C"/>
+denique talibus verbis, fur inde gavisus et dicto
+septies carmine, et sumpto manu radio lunae, laxatis
+manibus et pedibus per fenestram in domum,
+magnum faciens sonum, cecidit et fracto crure et
+brachio congemuit. Ad dominus domus quasi nesciens
+inquit: Tu quis es qui ita cecidisti? Ad haec
+latro: Ego sum ille fur infelix qui tuis credidi fallacibus
+verbis.</p>
+<p>Ad hoc filius: Pater, tu benedicaris, quoniam
+dolosa edocuisti me vitare consilia. Philosophus:
+Cave consilium azimum donec sit fermentatum.
+Alius: Ne credas consilium monentis quod deneges
+alterius benefactum; qui denegat coram oculis cernentis
+omnia se accusat. Alius: Si fueris in aliquo
+<pb ed="PL" n="697D"/>
+bono ne pecces inde, quoniam saepissime maximum
+comminuitur bonum vel amittitur. Discipulus ad
+magistrum: Prohibuit philosophus benefactum negare.
+Ad hoc magister: Qui denegat benefactum,
+denegat Deum, et ille qui non obedit regi victori,
+est inobediens Deo. Discipulus: Ostende mihi rationem
+quomodo hoc esse possit. Magister: Nullum
+benefactum procedit de creatura ad creaturam nisi
+ex Deo procedat, et illi qui denegant benefactores,
+et ita denegant Deum. Alius: Custodi te a rege illo
+qui ferus est ut leo, cui est levis animus ut puer.
+Alius: Qui malum dicit de rege, ante tempus suum
+morietur. Alius: Diutius durare patitur Deus regnum
+regis in sua persona peccantis si bonus sit
+gentibus et mitis, quam faceret justo regi in sua
+<pb ed="PL" n="698A"/>
+persona si malus esset gentibus et crudelis. Alius.
+Tene rectam justitiam inter homines et diligent te,
+nec properes ulli reddere mutuum boni vel mali,
+quia diutius expectabit te amicus, et diutius timebit
+te inimicus.
+</p>
+      </div>
+
+<div type="textpart" n="25">
+        <head>FABULA XXIII.</head>
+<p>Plato retulit in libro de Prophetiis quod quidam
+rex erat in Graecia senex gentibus crudelis. Huic
+crevit maximum e multis partibus bellum, cujus ut
+sciret eventum, totius suae regionis et viciniae mandavit
+philosophos, quibus congregatis ait: Videte
+quoniam magnum mihi et vobis ingruat bellum,
+quod propter meum credo vobis evenire peccatum;
+sed si aliquid est in me quod sit reprehendendum,
+dicite et vestro judicio corrigere festinabo. Philosophus:
+<pb ed="PL" n="698B"/>
+De criminalibus in corpore vestro nullum
+scimus, nec quid nobis et vobis venturum sit cognoscimus;
+sed hic prope via trium dierum moratur
+quidam sapiens homo nomine Marianus, qui per
+Spiritum sanctum loquitur. Ad eum ergo de philosophis
+nostris aliquos legate, ipse vobis in tota vita
+vestra quid venturum sit per eos declarabit. His ita
+peractis septem philosophos ad eum misit, qui postquam
+ubi habitaverat intraverunt, urbem desertam
+illius maximam invenere partem; sed illis quaerentibus
+hospitium Mariani, dictum fuit quod ipse et
+multi de concivibus petissent heremum. Istis auditis
+perrexerunt ad eum. Quos ut vidit sapiens, dixit:
+Venite, venite, legati regis inobedientis. Deus enim
+<pb ed="PL" n="698C"/>
+in custodia ei diversas nationes subdidit, quarum
+non rectus gubernator sed immitis extitit. Deus qui
+illum et illius subditos de eadem materia creavit
+ejus immoderatam diu passus nequitiam multimodis
+correctionibus ut converteret ammonuit, sed tamdem
+ad malum ejus in illius necem inmisericordes barbaras
+suscitavit gentes: et hoc dicto tacuit sapiens
+homo. Quod audientes philosophi mirabantur et qui
+aderant universi. Die vero tertia philosophis quaerentibus
+licitum repatriandi, reverendus ille philosophico
+spiritu dixit: Revertimini quoniam mortuus
+est dominus vester, et Deus jam novum regem ibi
+posuit qui sit rectus gubernator et mitis gentibus
+subditis. Auditis talibus philosophi qui venerant,
+tribus cum praedicto sapiente remanentibus, quatuor
+<pb ed="PL" n="698D"/>
+repatriaverunt qui omnia ut eis dictum fuerat vera
+et constituta invenerunt.</p>
+<p>Arabs dixit filio suo: Ne moreris in civitate regis
+dispensa cujus erit major quam redditus.
+</p>
+      </div>
+
+<div type="textpart" n="26">
+        <head>FABULA XXIV.</head>
+<p>Dictum namque est quod quidam rex suorum
+communi assensu procerum cuidam suo familiari
+quem antea cognoverat in secularibus esse prudentem
+totius regni commisit habenas, qui provinciae
+redditus susciperet et causas tractaret. Cujus frater,
+alterius regni dives mercator, remotam incolebat
+civitatem, qui percepto de fratris sublimatione parato
+comitatu prout decuit ut fratrem viseret iter
+incepit, praemisso tandem nuncio ne subitus aut improvisus
+<pb ed="PL" n="699A"/>
+veniret, qui de adventu suo fratri referret.
+Civitati in qua frater aderat appropinquavit. Audito
+fratris adventu, frater occurrit et hylari vultu satis
+eum accurate suscepit. Transactis aliquot diebus
+proviso tempore et loco regis etiam fratrem suum
+advenisse inter caetera quae sciebat placere retulit.
+Cui rex: Si frater tuus tecum in meo regno remanere
+acquieverit, omnia tecum illi etiam rerum
+mearum custodiam communem esse concedo; quod
+si laborem renuerit, in hac civitate largas ei possessiones
+donabo et consuetudines et quae deberet mihi
+facere condonabo. Si vero demum tactus amore
+natalis soli repatriare voluerit, plura vestimentorum
+mutatoria, et quaecumque ei fuerint necessaria largire
+cum habundantia. Auditis sermonibus regis
+<pb ed="PL" n="699B"/>
+frater fratrem convenit, et quanta dominus promiserat
+ordine retractavit. Cui frater: Si vis ut
+tecum morer, ostende mihi quanti sunt redditus
+regis. Ipse vero omnes ostendit. Deinde interrogavit
+quas expensas rex faceret, quod ipse indicavit. Tunc
+ipse computavit cum fratre quia quantus erat redditus
+tanta erat et expensa, et dixit fratri: Amice,
+video tantam esse regis expensam quantus est redditus,
+et si consurrexerit bellum regi vestro, vel
+aliquid tale, unde procurabit ipse milites suos, vel
+unde inveniet eis nummos? Frater: Aliquo consilio
+acquiremus. Cui frater: Timeo ne census meus sit
+pars hujus consilii, et ideo vale, quia nolo amplius
+morari.</p>
+<p>Philosophus: Rex est similis igni, cui si nimis
+<pb ed="PL" n="699C"/>
+admotus fueris, cremaberis; si ex toto remotus, frigebis.
+Filius ad patrem: Si credidero verbis philosophi,
+numquam familiaris ero regi. Cui Pater:
+Fili, placere regi summa prudentia est. Filius:
+Pater, erudi me quomodo, si oportuerit me regi
+servire, ut prudens et bene doctus valeam placere.
+Pater: Ad hujusmodi instructionem multa essent
+necessaria quae modo ad memoriam non revocamus,
+et fortasse si praescriberentur tibi pusillo, in taedium
+verterentur, sed de multis pauca et quae si observaveris
+erunt utilia referemus. Ad quem filius: Et si
+erectis auribus multa cupio promissa mihi audiendi
+avidus vehementer efflagito. Pater: Qui vult regi
+esse familiaris, debet videre omni visu mentis quod
+<pb ed="PL" n="699D"/>
+cum venerit ad regem stare diu possit, nec unquam
+sedeat donec rex praecipiat, nec loquatur nisi cum
+opus fuerit, nec moretur cum rege nisi rex praeceperit
+morari, et fideliter consilium taceat. Semper
+sit intentus audire quod rex dicet, ne oporteat
+regem bis praeceptum repetere. Quodcumque praecepit
+rex faciat. Caveat ne mentiatur regi et sic
+erit ei obediens; ne umquam adsociet se homini
+quem rex odio habebit. Cum haec omnia et multa
+alia fecerit, forsitan de rege non magnum habebit
+proficuum. Filius: Nihil pejus contingit homini quam
+diu regi servire et nihil boni acquirere. Pater: Hoc
+multis jam evenit; et ideo praecepit philosophus ne
+quispiam nimis moretur in servitio regis. Philosophus:
+<pb ed="PL" n="700A"/>
+Qui servit regi sine fortuna, hoc saeculum
+perdit et aliud. Filius: O Pater, quare oblitus es
+dicere quomodo debet homo comedere coram rege?
+Pater: Non oblitus fui dicere, quia nulla est differentia
+comedere coram rege et alibi. Filius: Dic
+ergo quomodo ubique debeam comedere. Pater: Cum
+ablueris manus ut comedas, nihil tangas nisi prandium
+donec comedas. Ne comedas panem priusquam
+veniat aliud ferculum super mensam, ne dicaris impatiens;
+nec tantum bolum mittas in ore tuo ut micae
+defluant hinc et inde, ne dicaris gluto. Ne glutias
+bolum priusquam fuerit bene commasticatum in tuo
+ore, ne stranguleris; nec pocula sumas donec sit os
+vacuum, ne dicaris vinosus; nec loquaris dum aliquid
+in ore tenueris, ne aliquid intret de gutture in
+<pb ed="PL" n="700B"/>
+intimam arteriam ne sit tibi causa mortis. Si videris
+bolum qui placeat tibi in parapside coram sodali,
+non sumas, ne dicatur tibi prava rusticitas. Post
+prandium manus ablue quia physicum est et curabile;
+ob hoc enim multorum oculi deteriorantur
+quando post prandia manibus non ablutis terguntur.
+Filius: Si quis invitaverit me ad prandium, quomodo
+respondebo? Concedam statim an non? Pater:
+Fac sicut auctoritas Judaeorum praecipit. Dicit
+enim: Si quis invitaverit te ad prandium, videas
+personam invitantis. Si enim magna persona fuerit,
+statim concede; sin autem, secundum quod erit,
+secunda vel tertia vice. Hoc etiam refertur de Abraham.
+Quadam enim die dum coram sua staret janua,
+transeuntes sub humana specie vidit tres angelos
+<pb ed="PL" n="700C"/>
+quos ipse suam domum intrare honesto vultu rogavit,
+pedes lavare, cyborum refectionem sumere,
+lassos artus somno recreare. Ipsi vero, quoniam
+magna persona erat, acquieverunt ejus petitioni.
+Juvenis ad senem: Cum invitatus fuero ad prandium,
+parum vel nimis comedam? Cui senex: Nimis,
+quoniam si amicus tuus fuerit qui te invitavit, gaudebit
+multum; si autem inimicus, dolebit. Hoc audito
+risit puer, ad quem senex: Recordatus sum
+verbi quod audivi de Maimundo nigro. Quidam enim
+senex quaesivit ab eo quantum posset comedere.
+Cui ipse: De cujus prandio, de meo vel alterius?
+At ille: De tuo. Maimundus: Quantum magis possum.
+Senex: Tu modo recordaris verborum cujusdam
+<pb ed="PL" n="700D"/>
+gulosi, pigri, stulti, garruli et nugigeruli, et
+quicquid de illo dicitur amplius in eo invenitur. Juvenis:
+Multum placet mihi de eo audire, quia quicquid
+de eo est derisorium est, et si quid de ejus
+dictis vel factis mente retines, eloquere, et habebo
+pro munere. Senex.
+</p>
+      </div>
+
+<div type="textpart" n="27">
+        <head>FABULA XXV.</head>
+<p>Dominus servo praecepit quadam nocte ut clauderet
+januam; ipse vero desidia pressus surgere non
+potuit, et ideo dixit quia clausa erat. Mane autem
+facto Dominus dixit servo: Maimunde, aperi januam.
+Cui servus: Domine, sciebam quod volebas eam
+hodie esse apertam, et ideo nolui sero eam claudere.
+Tunc primum comperit dominus quod propter pigritiam
+<pb ed="PL" n="701A"/>
+dimiserat, et dixit: Surge, fac opus tuum,
+quia dies est et sol jam altus est. Cui servus: Si sol
+jam est altus, da mihi comedere. Cui dominus:
+Serve male, vis nocte comedere. Servus: Si nox
+est, permitte me dormire. Iterum dominus in nocte:
+Maimunde, surge et videas utrum pluat nec ne. Ipse
+vero advocavit canem qui jacebat extra januam, et
+cum venisset canis, palpavit pedes ejus, quibus inventis
+siccis, domino inquit: Domine, non pluit.
+Iterum dominus ad eum noctu an ignis esset in
+domo. Ipse vero vocato murilego, temptavit si calidus
+esset an non; cum invenisset eum frigidum
+ait: Non. Juvenis: Pigritiam audivi, modo garrulitatem
+ejus audire cupio. Senex: Dictum est quod
+dominus suus veniebat de foro laetus pro lucro, quia
+<pb ed="PL" n="701B"/>
+multum lucratus fuerat, et exivit servus Maimundus
+contra dominum suum, quem cum videret dominus,
+timuit ne aliquos rumores, ut mos suus erat, diceret,
+et dixit: Cave ne dicas mihi rumores malos.
+Servus: Canis nostra parva pipella mortua est. Cui
+dominus: Quomodo mortua est? Servus: Mulus
+noster exterritus fuit et rupit chamum suum, et dum
+fugeret, sub pedibus suis canem suffocavit. Dominus:
+Quid actum est de mulo? Servus: In puteum
+cecidit et mortuus est. Quomodo exterritus fuit
+mulus? Servus: Filius vester de solario cecidit ita
+quod mortuus est, et inde exterritus fuit mulus.
+Dominus: Quid agit genitrix ejus? Servus: Prae
+nimio dolore nati mortua est. Dominus: Quis custodit
+<pb ed="PL" n="701C"/>
+domum? Servus: Nullus, quoniam in cinerem
+versa est et quicquid in ea erat. Dominus: Quomodo
+combusta fuit? Servus: Eadem nocte qua domina
+mortua fuit, pedissequa quae vigilabat pro domina,
+oblita fuit candelam in thalamo et ita combusta fuit
+domus tota. Dominus: Pedissequa ubi est? Servus:
+Ipsa volebat ignem extinguere et cecidit super caput
+et mortua est. Dominus: Tu quomodo evasisti cum
+tam piger sis? Servus: Cum viderem pedissequam
+defunctam, effugi. Tunc Dominus valde contristatus
+ad vicinos suos venit orans eos ut reciperetur in
+alicujus domo et hospitaretur. Interea obviavit cuidam
+amico suo qui cum videret eum tristem interrogavit
+quare ita tristaretur. Ipse vero retulit omnia
+quae dixerat sibi servus. Amicus autem desolato retulit
+<pb ed="PL" n="701D"/>
+versus amico ut consolaretur eum, dicens:
+Amice, noli desolari quia multociens contingunt homini
+tam graves adversitatum inundationes, quod
+desideret eas etiam inhonesta morte finire, et statim
+eveniunt ei tanta commoda quod prorsus dulce sit
+ei praeteritarum reminisci adversitatum; sed haec
+humanarum rerum tam immensa fluctuatio variante
+meritorum ordine summi Rectoris distinguitur arbitrio.
+Haec et prophetae Job corroborantur exemplo,
+cujus animum non pessum dedit amissio rerum.
+Numquid etiam audisti quod dixit philosophus: Quis
+potest in hoc saeculo, cum mutabile sit, aliquid stabile
+habere? Arabicus filio suo: Fili, cum forte contigerit
+<pb ed="PL" n="702A"/>
+tibi aliquid adversi, noli nimis desolari nec nimis
+inde tristari, quoniam hoc est genus Deum negandi.
+Deum debes semper laudare tam de adversitate quam
+de prosperitate. Multa enim mala contingunt hominibus
+quae eveniunt eis ut majora mala effugiant, et
+multa contingunt quae in bono finiuntur, et ideo debes
+laudare Deum in omnibus et in eo confidere sicut
+dixit versificator: cum fueris in tristitia nihil inde
+sollicitus eris, sed horam in dispositione permitte et
+renuncia semper bonum futurum, et ita eris oblitus
+malorum, quia multa mala eveniunt quae in bono
+finiuntur. Philosophus: Hujus saeculi bona commixta
+sunt: non enim comedes mel sine veneno. Alius:
+Quaecumque in saeculo sunt, commutabilia sunt, et
+quae ex eis tibi sunt bona ventura, licet sis debilis,
+<pb ed="PL" n="702B"/>
+tamen habebis et mala viribus devitare non poteris.
+Alius: Quod pigro assequi desiderata donat, idem
+consequi cupita velociter negat. Alius: Se per venustatem
+saeculum dedecorat et per optantem se
+terra deglutit et vorat. Alius: Quasi in ictu oculi
+finit gloria mundi, et cura fragilis maneat non exoptantem
+se videt.</p>
+</div>
+
+<div type="textpart" n="28">
+        <head>FABULA XXVI.</head>
+<p>Proverbialiter dicunt Socratem seculares tumultus
+devitantem et agrestem vitam cupientem nemus incoluisse
+et tugurii loco dimidium inhabitasse dolium,
+cujus fundum vento opponebat et imbri, et quod
+erat apertum jocundo soli, quem venatores regis
+inventum dum intuerentur et illuderent pediculos
+<pb ed="PL" n="702C"/>
+suffocantem coeperunt avertere solis radiorum amenitatem.
+Quibus ille placido vultu: Quod mihi non
+datis, auferre non praesumatis. Talibus irati de lare
+quo degebat expellere voluerunt et inde via abducere,
+ne praetereuntis oculi domini tam vilis persona
+offenderet, quod non valentes minati sunt ei dicentes:
+Vide ne quid mali ex protervitatis studio tibi
+contingat, quia rex et dominus noster cum familiaribus
+suis et primatibus est hac parte transiturus.
+Illos autem in se latrantes philosophus intuens: Non
+est, inquit, vester dominus dominus meus, sed potius
+est mei servi servus. Quod audientes et novercali
+vultu eum respicientes, quidam detruncare proposuerunt.
+Minus improbi donec regis sententiam
+audirent, placere decreverunt. Dum vero in hunc
+<pb ed="PL" n="702D"/>
+modum detricarent, rex adveniens et quae causa
+litigii foret perquirens, quae gesta fuerant vel dicta
+famulis referentibus cognovit. Volens itaque rex
+an ficta fuissent cognoscere, ad philosophum properavit
+inquirens quid de se diceret. Sicut prius famulis,
+ita eum sibi sui servi servum esse asseruit,
+quorum sententiam verborum rex benigno affatu
+diligenter enodari sibi postulavit. Ad quem philosophus,
+servata vultus dignitate, leniter inquit: Voluntas
+quidem subjecta est et servit mihi, non ego
+sibi. Tu e converso subjectus es voluntati et sibi
+servis, non ipsa tibi, itaque servus es ejus qui mihi
+servit. Tunc rex, defixo paululum visu, sic incepit:
+<pb ed="PL" n="703A"/>
+Ut patet in verbis nihilum esse potentiam confiteris.
+Cui philosophus in angustam suae mentis sedem receptus
+ait: Scis ipse nimium tibi ambitionem mortalium
+rerum dominatam fuisse et materiam rebus
+gerendis te optavisse quod ne virtus tua, ut ipse fateris,
+consuesceret tacita; sed ob cupidinem gloriae,
+sicut rei sinceritas est, fecisti adipiscendae, quae
+quam sit exilis et totius vacua ponderis sit considera.
+Tuae praeterita gloriae potentia utpote quae jam
+nulla est, metuenda non est, sed neque futura, cujus
+eventus dubitabilis est et incertus. De praesenti
+constat quia ita parva est, ita momentanea et quae
+in ictu oculi adnullanda: ob hoc enim nulla sui
+parte est formidanda. Perceptis denique philosophi
+verbis, rex ait complicibus suis: Servus Dei est,
+<pb ed="PL" n="703B"/>
+videte ne quid molestum ei faciatis aut inhonestum.</p>
+<p>Discipulus magistro: Cum celeria ista sunt exilia,
+cur praeparamus tanta quasi durabilia? Magister:
+Quoniam vitae terminus est incertus. Philosophus:
+Operare pro futuro saeculo quasi nunc sis moriturus,
+et pro praesenti sicut semper victurus; melius enim
+est quod post tuam mortem a te quaesita habeant
+inimici, quam in vita egeas quod tibi subveniant
+inimici. Ob haec itaque cum honestate tibi omnia
+provide, quia brevis est cursus vitae. Alius: Saeculum
+est quasi fons instabilis cujus introitus est matris
+uterus, et ejusdem mors erit exitus. Versificator:
+<l> <hi>Mors est porta patens terrenis pervia cunctis,</hi> </l>
+<l rend="indent"> <hi>Sed quaero post hanc quae sit habenda domus.</hi> </l>
+Est domus delitiarum Deo famulantium, est et diversa
+<pb ed="PL" n="703C"/>
+poenas promerentium. Arabs ad Patrem: Pater,
+quomodo domum delitiarum et gloriam ejus
+lucrari potero? Pater. Quicquid melius et pretiosius
+habes repone in ea custodiendum et invenies, cum
+illuc veneris, tibi paratum. Filius: Quomodo possum
+in eam domum pecuniam praemittere cujus ostium
+non novi adire? Pater: Audi quod fecit filius consiliarii
+regis post obitum patris. Filius: Pater, fare,
+nec subterfugiam monitis obedire. Pater
+</p>
+      </div>
+
+<div type="textpart" n="29">
+        <head>FABULA XXVII.</head>
+<p>Rex quidam habuit sapientem consiliarium et familiarem
+qui tandem naturae legibus favens parvum
+reliquit haeredem bene disciplinatum et curialem,
+cui totam, quae magna erat, possessionem et divitiarum
+<pb ed="PL" n="703D"/>
+acervos subscripsit et morti cessit. Quo facto
+rex ad se puerum vocavit, et de patris occasu ne
+plus justo doleret ammonuit, et quaecumque pater illi
+regenda dederat testimonio firmavit, et insuper quod
+aetate ejus exigente in patris locum eum susciperet
+illi promisit. Inde vale dicto laetus juvenis ad propria
+remeavit, quem rex oblivioni tradidit, nec ipse ad
+regem remeare properavit. Longo temporis intervallo
+in eadem regione in qua puer erat coeperunt
+egere adeo quod cyborum inedia periclitarentur
+fame. Quod videns puer bonae indolis animo condoluit,
+condolens horrea deplevit et pauperibus distribuit,
+et de penu vinum extraxit et carnes quas egentibus
+erogavit. Crescente penuria, decrescens pecunia
+indigentibus non suffecit. Postea dato pro annona
+<pb ed="PL" n="704A"/>
+thesauro vitam fame vel siti laborantium quousque
+potuit sustinere non distulit nec suffecit. Hic idem
+de vestibus et pretiosis lapidibus egit, et sic transiit
+circulus anni in quo non paucos jam mortis nexibus
+irretitos liberavit. Erat autem in eadem regione quidam
+regis praescripti notarius qui livoris macula
+tactus puero invidebat, et graves inimicitias latenter
+exercebat, et regem erga puerum in iram exasperabat
+in his verbis: Domine, lenitas vestrae moralitatis
+in vestri filium consiliarii cui pater infinitam
+reliquit pecuniam, ne dicam stulte, nimium mollis
+fuit; modo namque nec vos nec ille pecuniam habetis
+quam inconsultus superflue dilapidavit. Rex vero
+talibus in iram commotus pro puero legavit cui talia
+dixit: Insipiens fili sapientis, iners artificiosi prodige
+<pb ed="PL" n="704B"/>
+largi, ut quid divitias sapienter congregatas et tibi
+ad servandum commissas dedisti perniciei? Ad haec
+puer visu in terram defixo, principis enim vultuositatem
+utpote torvis inflammatam luminibus verebatur:
+Domine, si pace vestra licet dicere non ut quibusdam
+videtur stultus patre sapiente vobis sum relictus,
+pater etenim meus thesaurum congregavit,
+congregatum unde fures rapere possint collocavit et
+mihi cui possetis auferre vel ignis comburere, sive
+aliquis casus eripere reliquit. Ego vero eumdem ibi
+collocavi ubi fideliter sibi servabitur et mihi. Rex
+autem quid inde fecisset rogavit. Puer vero quid et
+qualiter fecerat retaxavit. Comperta denique peritia
+juvenis remuneratum prius eum circunstantibus laudavit,
+patris servitium recompensavit. Qui ex inde
+<pb ed="PL" n="704C"/>
+lucrando novas et majores prioribus divitias acquisivit.
+Hoc modo quod pretiosus habuit filius consiliarii
+regis, in domo delitiarum thesaurisavit. Auditis
+sermonibus patris filius inquit: Juvenis iste
+sapienter egit et magnae speciem bonitatis in se futurum
+indicavit, et fecit sicut philosophus filio praecepit
+dicens: Fili, vende noc saeculum pro futuro et
+utrumque lucraberis, quod ita contingit. Alius filium
+corrigens dixit: Fili, pro futuro saeculo operare, antequam
+mors te segreget ab opere corporali. Alius:
+Vide ne dicipiant te saeculares delitiae, et irretitus
+fallaciis saecularibus mortis venturae obliviscaris, ne
+tibi contingat sicut latroni domum divitis ineunti.
+Cui filius: Ede, pater, quid accidit. Pater:</p>
+</div>
+
+<div type="textpart" n="30">
+        <head>FABULA XXVIII.</head>
+<p>
+          <pb ed="PL" n="704D"/>Domum divitis fur intravit, et diversis eam gazis
+plenam invenit. Hinc stupefactus de diversis diversa,
+de pretiosis pretiosiora eligere studendo curavit,
+et quia vilia relinquens in eligendo tempus
+consumpsit donec dies veniens quid facere vellet
+detexit. Experrecti de improviso vigiles domus in
+eligendo furem repperiunt, capiunt, inde loris et
+fustibus caesum in yma carceris detrudunt. Ad
+ultimum data sicut jam de confesso sententia amaras
+audiens hystorias capitalem sententiam subiit, qui
+si tam prope diem venturum praecogitasset, ne loris
+et fustibus caederetur, vel quod gravius extitit, ne
+capite privaretur praecavisset.</p>
+<p>Alius philosophus dixit: Hujus saeculi divitiae sunt
+<pb ed="PL" n="705A"/>
+transitoriae sicut hominis somnia dormientis, qui
+evigilans quaecunque habuerat in aperiendo oculos
+irrecuperabiliter perdit, sicut vulgo dicitur.
+</p>
+      </div>
+
+<div type="textpart" n="31">
+        <head>FABULA XXIX.</head>
+<p>Opilio quidam in somnis mille oves habuit, quas
+magno quidam cupiens emere ut carius venderet,
+sicut somnianti visum fuerat, pro unaquaque duos
+solidos dare volebat. Sed qui vendebat cum duobus
+solidis denarium de unaquaque plus poscebat. Illis
+de pretio contendentibus, hoc modo somnus evanuit;
+sed venditor, dum esse somnium comperit,
+non apertis oculis clamare coepit: Pro unaquaque
+mihi viginti quinque denarios tribue, et quotquot
+sunt tecum abduc.</p>
+<p>Hunc vero in modum transeuntia mundi gaudia
+<pb ed="PL" n="705B"/>
+sectantes et diversis ut retineant inhiantes de improviso
+veniens dies et finis vitae intercipit, et quaeque
+cupita, velint nolint, adimit. Item filius: Mortis
+nexus aliquo modo fugere poterimus? Pater: Minime,
+quoniam illius est incurabilis morsus, nec
+medicis artibus ejus amaras fugiemus manus. Filius:
+Quomodo ergo, ne nimis laedat, sustinebimus? Pater:
+Fac sicut dicit versificator:
+<l> <hi>Quod vitare nequis constanti suscipe mente;</hi> </l>
+<l rend="indent"> <hi>Sic quae dura fuit mors tibi mitis erit.</hi> </l>
+</p>
+      </div>
+
+<div type="textpart" n="32">
+        <head>FABULA XXX.</head>
+<p>Dictum est de quodam philosopho quod per antiquum
+transiens cimiterium laminam vidit marmoream
+cujusdam mortui cineribus superpositam, sed
+in ea versus inscripti verba sepulti praetereuntibus
+<pb ed="PL" n="705C"/>
+loquentis exprimebant hoc modo:
+<l> <hi>Tu prope qui transis, nec dicis aveto, resiste;</hi> </l>
+<l rend="indent"> <hi>Auribus in cordis haec mea verba tene.</hi> </l>
+<l> <hi>Sum quod eris, quod es ipse fui, derisor amarae</hi> </l>
+<l rend="indent"> <hi>Mortis dum licuit, pace juvante frui;</hi> </l>
+<l> <hi>Sed veniente nece postquam sum raptus amicis</hi> </l>
+<l rend="indent"> <hi>Atque meis famulis, orba parente domus</hi> </l>
+<l> <hi>Me contexit humo deploravitque jacentem,</hi> </l>
+<l rend="indent"> <hi>Inque meos cineres ultima dona dedit,</hi> </l>
+<l> <hi>Inde mei vultus corrodit terra nitorem,</hi> </l>
+<l rend="indent"> <hi>Quaeque fuit formae gloria magna cadit,</hi> </l>
+<l> <hi>Meque fuisse virum nequeas agnoscere, si jam</hi> </l>
+<l rend="indent"> <hi>Ad visum fuero forte retectus humo.</hi> </l>
+<l> <hi>Ergo Deum pro me cum pura mente precare,</hi> </l>
+<l rend="indent"> <hi>Quatinus aeterna det mihi pace frui,</hi> </l>
+<l> <hi>Et quicunque rogat pro me comportet id unum</hi> </l>
+<l rend="indent"> <hi>Ut mecum maneat in regione poli.</hi> </l>
+Relectis iterum et iterum versibus istis, saecularibus
+<pb ed="PL" n="705D"/>
+postpositis, factus est eremita philosophus.</p>
+<p>Iterum de Alexandro dictum est quod sepultura
+ejus foret aurea et in pervio omnibus atrio posita ad
+quem plurimi convenerunt philosophi de quibus
+unus ait: Alexander de auro fecit thesaurum, nunc
+e converso aurum de eo facit thesaurum. Alius:
+Heri totus ei non sufficiebat mundus, hodie quatuor
+solae sufficiunt ei ulnae; heri populo imperavit, hodie
+populus imperat illi. Alius: Heri multos populos
+potuit a morte liberare, hodie nec ejus jacula potuit
+<pb ed="PL" n="706A"/>
+devitare. Alius: Heri ducebat exercitus, hodie ducitur
+ab illis et datur sepulturae. Alius: Heri terram
+premebat, hodie eadem premitur ipse. Alius: Heri
+eum gentes timebant, hodie eum vilem deputant.
+Alius: Heri habuit amicos et inimicos, hodie habet
+omnes aequales. Sed de viginti duobus philosophis
+circumstantibus quid quisque de potentissimo rege
+dixerit memoriae longum est reducere.</p>
+<p>Iterum heremita philosophus hoc modo suam correxit
+animam: Anima mea, scias et cognoscas, dum
+potentia est in manu tua, quid operaris antequam de
+tuo movearis loco ad domum in qua manet justitia
+et ad portam judicii ubi leges in rotulo quicquid tua
+manus egit in hoc saeculo, ubi angeli a dextris et a
+sinistris discooperient et renuntiabunt consilium et
+<pb ed="PL" n="706B"/>
+quicquid fuerit a te excogitatum. Ante Deum veniet
+tuum judicium; una lance quicquid boni et alia quicquid
+mali egeris uno et eodem declarabitur examine.
+Omnes tui fratres et amici non invenient tuam redemptionem
+et te deserunt ac dimittunt: hodie itaque
+redemptionem accipe et bonum fac assidue et
+antequam veniat dies submonitorum ad Deum revertere,
+et non dicas, cras revertar et non morabor,
+quia sic crastinantem te impediet concupiscentia vel
+forsan detinebit dies extrema: itaque dierum saeculi
+reminiscere generationum annorum antiquorum qui
+omnes transierunt. Inde accipe sensum: ubi sunt
+reges, ubi principes, ubi divites qui thesauros thesaurisaverunt
+et inde superbi fuerunt? Modo sunt
+sicut qui non fuerunt; modo sunt finiti sicut qui non
+<pb ed="PL" n="706C"/>
+vixerunt; modo sunt sicut folium quod arbore decidit
+quo ulterius non redit. Non timeas, anima mea,
+non timeas; nimis de saeculi adversitatibus non oriatur
+timor tuus. Time tui diem judicii, paveas tuorum
+multitudinem peccatorum; memento tui Creatoris
+qui tuus est judex et testis.</p>
+<p>Alius heremita per vicos clamabat: Ne tradatis
+oblivioni durabilia pro habituris finem. Alius: Diligite
+animas vestras quantum et corpora, et perficietis.
+Alius: Nolite oblivisci quod non obliviscitur
+nostri et servite gubernatori. Alius: Timete Dominum,
+quia timor Domini est clavis ad omne bonum
+et ad percipiendam gloriam conductum. De quo Salomon:
+Deum time. Ad cuncta quae fiunt adducet
+Deus judicium pro omni errato, sive bonum sive
+<pb ed="PL" n="706D"/>
+malum sit. Ob hoc igitur immensam Dei omnipotentiam
+supplices exoramus quatinus vestris operibus
+bonis praecedentibus post districti diem judicii a
+dextris Filii ejus collocari et aeterna requie cum suis
+fidelibus mereamur perfrui in aula coelesti, praestante
+Domino nostro Jesu Christo cui est honor et
+gloria cum Patre et sancto Spiritu per infinita saeculorum
+saecula. Amen.</p>
+<p>Explicit Clericalis Disciplina translata a Petro
+Alfonso de Arabico in Latinum.
+</p>
+</div>
+</div></body></text></TEI>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epitaphium triplex</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">159</biblScope>
+        <biblScope unit="column" from="843D" to="844D"/>
+        <idno type="mlat-text">10651</idno>
+        <idno type="mlat-source">AucInc.EpiTri</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5614/10651"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. <hi>Ex veteri libro ms. D. Alex. Petavii senatoris Parisiensis.</hi> </head>
+<l>Septem milleno centum simul adde resecto,</l>
+<l>Tuncque scies annum, Regem subiisse Philippum</l>
+<l>Ingressum mortis dirae nulli renuentis,</l>
+<l>Augusto quartas Orbi signante Calendas,</l>
+<l>In feria dicta Sylvestri dobmate quarta.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>II. <hi>Ex alio ejusdem domini Petavii codice.</hi> </head>
+<l>Francorum summus latet hac tellure Philippus,</l>
+<l rend="indent">Rex fuit hic magni progenies Priami.</l> 
+<l>Corpore procerus, vultu stellante serenus</l>
+<l rend="indent">Imperio species congrua Romuleo.</l> 
+<l>Strenuus in bellis, regni defensor aviti,</l>
+<l rend="indent">Sollers consilio, providus eloquio.</l> 
+<pb ed="PL" n="843D"/>
+<l>Insignis pietate, trucis coercitor irae,</l>
+<l rend="indent">Verbis jocundus, moribus et placidus.</l> 
+<pb ed="PL" n="844C"/>
+<l>Augusti ternis conscendit in aetra Kalendis,</l>
+<l rend="indent">Annis sceptra novem vigies et bis agens.</l> 
+</div>
+
+<div type="textpart" n="3">
+        <head>III.</head>
+<l>Rex fueram praedives opum, linguaque disertus,</l>
+<l>Progenies regum, virtute potens, genus altum.</l> 
+<l>Gloria magna mihi, qua tenditur aemula virtus.</l> 
+<l>Hac tumulatus humo naturae debita solvi,</l>
+<l>Ac cinis in cinerem sensi datus ecce quid essem.</l> 
+<l>Heus! quid honor, quid opes, quid gloria, quidve</l>
+<l>[potestas?</l> 
+<l>Ast petii, Benedicte, tuam specialius aedem,</l>
+<l>Aetheream concede rogo precibus mihi sedem.</l> 
+<l>Julius exactis dum lucibus iret ad assem,</l>
+<l>Spiritus Augustas cessit meus ante Kalendas.</l> 
+<pb ed="PL" n="844D"/>
+<l>Qui legis haec, meritam minui mihi Judicis iram</l>
+<l>Exige, sed precibus faveas his, Christe Redemptor.</l> 
+
+</div>
+</div></body></text></TEI>

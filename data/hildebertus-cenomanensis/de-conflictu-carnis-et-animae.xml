@@ -1,0 +1,765 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>De conflictu carnis et animae</title>
+      <author><persName>Hildebertus Cenomanensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Hildebertus Cenomanensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">171</biblScope>
+        <biblScope unit="column" from="989A" to="1004A"/>
+        <idno type="mlat-text">10921</idno>
+        <idno type="mlat-source">HilCen.DeCoCaE</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2111/5882/10921"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>MONITUM.</head>
+<p>Librum hunc de querimonia et conflictu carnis et spiritus, seu animae, primus, quem sciam, typis commendatum
+publici juris fecit an. 1684 R. P. Jac. Homeyus, Augustinianus, communitatis, ut aiunt, Bituricensis.
+Hunc autem eruerat e ms. codice Regio, num. 223, quem nobis videre non licuit; licuit autem
+alterum ex eadem bibliotheca Regia, num. 4103, quem cum San-Victorino, numero 272 et Peroniano bibliothecae
+monasterii Sancti Taurini Ebroicensis, num. 19, diligenter contulimus, et cujus varias lectiones
+infra referimus. Quin vero liber iste sit vere Hildebertinus dubitaverit nemo, qui in aliorum ejus operum,
+sive sint epistolae, sive sint sermones, vel mediocriter fuerit lectione versatus. Id enim et phrases, et
+modi loquendi, et ipsi sensus pene iidem ubique, et eamdem Hildeberti facundiam sapientes, indubitanter
+evincunt. Hunc autem inter opuscula dubia Hugonis Dufoliet recensuit eruditissimus Dupinius in Indice
+auctorum ecclesiasticorum saeculi XII, suae Historiae part. II, pag. 951. Quod sane vir perspicacissimus non
+fecisset, si copiam habuisset manuscripti nostri Corbeiensis, satis ampli, in fol., sexcentorum ad minus
+annorum, ubi continentur opera istius Hugonis, inter quae nullum omnino reperitur quod, nec vel titulo,
+ad conflictum hunc carnis et spiritus accedat. Porro tantum abest ut fuerit monachus Corbeiensis, ut nec
+unquam monachum fuisse, nec Benedictinum ipsa ejus opuscula clament, sed ubique canonicum regularem
+Sancti Augustini, cujus capite <hi>De temperantia</hi> sibi et suis regulam tenendam asserit. Quod vero ad hunc
+librum attinet, primum illi locum assignavit Homeyus inter fragmenta opusculorum Hildeberti, cujus nullum
+in Supplemento suo Patrum evulgavit, quod non in manuscriptis Hildeberti, et quidem bene multis et
+optimis, non invenerimus. Illum autem sub titulo <hi>Conflictus carnis et animae,</hi> potius quam <hi>spiritus,</hi> censuimus
+evulgandum, cum illam in feminino genere, non illum in masculino semper interloquentem introducat.
+Hoc autem forte opusculum edidit Hildebertus post devastationem ecclesiae Cenomanensi, domibusque
+et praediis episcopalibus a consulibus Cenomanensibus, Guillelmi Rufi assentatoribus, <hi>gladiis,</hi> ut loquitur, <hi>et
+igne</hi> illatam, et dum praefati jussu regis in teterrimo carcere pedes manusque ferro constrictus teneretur.
+Unde librum hunc ad solatium suum partim prosa, partim metro composuit, sicut Boetius in angustiis
+positus suum <hi>De consolatione philosophiae</hi> librum olim ediderat. Hinc Hildebertus librum hunc sic incipit.</p>
+<p>
+            <pb ed="PL" n="989A"/>Incendio domus mea corruerat, et reficiendi sollicitus
+anhelabam; ligna caedi praeceperam, quadrari,
+et expensas operi provideri; totus eram in
+hoc, et omissis pontificalibus negotiis, quo in loco
+ponerem fundamenta, quantum palatia extenderem,
+nunc intuitu, nunc arundine metiebar. Quae dum
+curiosus geometer insisterem, quaedam ante meos
+oculos, lugentis habitum gerens, et velut praeter votum
+aliquid accidisset, similis conquerenti. Forma
+ejus inenarrabilis, incognita magnitudo, mira ei vivacitas,
+et quam crederes immortalitatem <emph>945</emph> 
+polliceri. Vultus non semper idem; terram tristis,
+coelum intuebatur hilarior; coelos ea tenerius respicere,
+<pb ed="PL" n="990A"/>
+coelos desiderare, et invita mecum morari
+videbatur. Ipsa quidem primo nive candidior apparuit,
+et regiis apta complexibus, inaestimabilem, sed
+precariam, sed aliunde, sicut opinor, acquisitam
+praeferebat venustatem; dehinc autem quibusdam
+visa est squallere sordibus, quibus abluendis aquas
+esse necessarias minime dubitares. In manu ejus libellum,
+in libello autem poeticum illud scriptum
+fuisse reminiscor:
+<l> <hi>Gaudeas an doleas, cupias metuasve, quid ad rem?</hi> </l>
+          </p>
+<p>Obstupui, fateor, et quid diceret, quid ageret, sub
+silentio praestolari disposui. Tum illa: Miror, inquit,
+te sic oblitum mei sic longaevae sodalitatis immemorem,
+<pb ed="PL" n="991A"/>
+nullum mihi domicilium providere, hospitam
+tamen esse me noveras, et quod apostolico
+didiceras testimonio,  « manentem hic non habere
+civitatem <note>(Hebr. XIII, 14)</note>. »  Haec enim domus, in
+qua taediosas et carcerales patior angustias, quod
+solvenda sit, novi; quando autem, non novi: ex
+luto compacta est, et materiae privilegio ruinam
+profitetur. Casu pendet ancipiti quidquid ex hujusmodi
+construitur apparatu. Ego quidem luteum ingressa
+tentorium, non statim leges ejus intellexi,
+non attendi ruinas imminentes. Ignoravi enim quam
+servili conditione domina premeretur, quae continuos
+incursus illorum sustineret hostium, quos evadere,
+gloriose triumphare est. Tandem autem, more
+hospitis, quae secreta domini diuturnior edocet
+<pb ed="PL" n="991B"/>
+conversatio, magis magisque singula patuerunt,
+displicuerunt universa, confusas ibi leges, et praeposteros
+animadverti principatus, servire scilicet
+matremfamilias, pedissequamque dominari. Pedissequa
+male potens, tam imperiosis incantationibus
+meam fascinaverat libertatem, ut obedirem quaelibet
+imperanti, sequerer ad omnia praecedentem. Ea
+nimirum procax, et sincero suspecta praeposito,
+suis a me [ <hi>id est</hi> praeter me] lenociniis infames admisit
+amatores, et dum substernor flagitio quod
+suggessit, ipsa quoque flagitium non evasit. Ex quo
+itaque tam probrosum mihi foedus innotuit, pudere
+coepit illusionis, hospitii taedere; nec tamen legendi
+fas erat, et admissos evadere corruptores. Indolui,
+fateor, et tristissimum exosa dominium, tibi, cui
+<pb ed="PL" n="991C"/>
+neminem aeque familiarem habeo, duras relegi meae
+confusionis historias. Nunquid non recolis quam lacrymabili
+querimonia dudum te flagitaverim? Quibus
+anxia gemitibus male perditam deploraverim <emph>946</emph> 
+ libertatem? Fortasse tibi tua quoque suspiria
+exciderunt, nec recordaris quam largo fletu sepultam
+amiseris hilaritatem, quoties inter caetera cubiculi
+tui secreta miserabilem tibi servitutem retractabam.
+Attende, quaeso, quid supplicanti promiseris,
+qua spe lacrymarum siccaveris ubertatem; cum
+remotis procul arbitris, quid paterer, aut quid in
+futurum metuerem, talibus tibi questibus indicabam:
+<l>Angustae fragilisque domus, jam jamque ruentis,</l>
+<l rend="indent">Hospita, servili conditione premor:</l>
+<l>
+<pb ed="PL" n="991D"/>Et tanquam gravibus vinclis, seu carcere clausae,</l>
+<l rend="indent">Spem libertatis vix superesse licet.</l> 
+<l>Triste jugum cervice gero, gravibusque catenis,</l>
+<l rend="indent">Proh dolor! ad mortem non moritura trahor.</l> 
+<l>
+<pb ed="PL" n="992A"/>Magna satis, reminiscor enim, sperare solebam,</l>
+<l rend="indent">Dum non alter amans, Christe, sed unus eras.</l> 
+<l>Integritas, species, vestis nova, digna fuere</l>
+<l rend="indent">Sublimis sponsi dote, favore, toro.</l> 
+<l>Dos celebris, favor aeternus, torus immaculatus,</l>
+<l rend="indent">Fructus in his, et honor, paxque perennis erat.</l> 
+<l>Tota placens, quia tota recens, quia candida cultu,</l>
+<l rend="indent">Sperabam coelos pacta pudore Deum,</l>
+<l>Ad superos iter arripui, via multa patebat,</l>
+<l rend="indent">Qui comitaretur, quique praeiret, erat.</l> 
+<l>Hei mihi! quam docilis falli, quam prompta subire</l>
+<l rend="indent">Turpia, quam velox ad mea damna fui!</l> 
+<l>Hospitium sponsus mira fabricaverat arte,</l>
+<l rend="indent">Quo suscepta, brevi tempore casta fui.</l> 
+<l>Nam mihi versutus, sed origine clarus adulter</l>
+<l rend="indent">
+<pb ed="PL" n="992B"/>Illusit; famula subreserante fores.</l> 
+<l>Illius lenocinio periisse pudorem,</l>
+<l rend="indent">Flagitiisque ream succubuisse fleo.</l> 
+<l>Si male contemptum sponsi suspiro favorem,</l>
+<l rend="indent">Ad primumque gemens mente recurro virum,</l>
+<l>Mussitat, obloquitur, praesentibus imperat uti</l>
+<l rend="indent">Deliciis, opibus, nomine lactat heram.</l> 
+<l>His perversa modis, coeptum pervertit honestum,</l>
+<l rend="indent">Et miseram, quo vult, imperiosa trahit.</l> 
+<l>Hospitii lex ista mei est, his exsul ad horam</l>
+<l rend="indent">Obligor; hoc foedus solvet amara dies.</l> 
+<l>Egrediar, sed nescio quo, sed nescio quando;</l>
+<l rend="indent">Et fortasse dies iste supremus erit.</l> 
+<l>Est igitur ponenda domus, qua libera tristi</l>
+<l rend="indent">
+<pb ed="PL" n="992C"/>Carcere, perpetuo jure manere queam</l>
+<l>Talia deflenti te respondisse recordor,</l>
+<l rend="indent">Singultu voces impediente tuas.</l> 
+<l>Chara comes, depone metum, desiste querelis,</l>
+<l rend="indent">Ecce quod affectas, quaeque precaris agam.</l> 
+<l>Quos igitur quadres lapides? Quae ligna secari</l>
+<l rend="indent">Praecipis? In manibus virga quid ista facit?</l> 
+<l>Quam suspiro domum non sculpto marmore surgit,</l>
+<l rend="indent">Nec mista sabulo calce ligatur opus.</l> 
+<l>Non abies trabibus, non sunt ea saxa columnis</l>
+<l rend="indent">Apta, nihil prorsus quod veterescat habet</l>
+<l>Omnis enim . . . . sed vana cano, sed inania ventis</l>
+<l rend="indent">Verba, precesque ferunt, vivit in aede lapis.</l> 
+<l>Ut video monitus, mens curis plena refundit:</l>
+<l rend="indent">Non satis hoc tempus, ad mea vota facit.</l>
+          </p>
+<p>His deploratis obmutuit, aliquid amplius, ut
+<pb ed="PL" n="992D"/>
+opinor, locutura, nisi me susceptis occupatum negotiis
+circumjectu comperisset oculorum. Occupatus
+enim eram, nec a coeptis praesentibus accusatrix
+<pb ed="PL" n="993A"/>
+oratio totum revocabat affectum. Quaenam
+tamen foret haec, admirari tacitus coepi, <emph>947</emph> quae
+mea se jactaret familiaritate, quae fastidiret
+carcerem, quae palatia somniaret. Tandem reductis
+ad eam luminibus, tali moestam percunctor
+alloquio. Multa mihi quaesitu digna tuus offert habitus,
+multa vultus moestitudo; nihil horum negligenter,
+opinor, transeundum: si tamen quae sis,
+aut quod nomen tibi sit, prius te monstrante didicero.
+Haec abs te doceri desiderans, vigilantissimum
+paciscor auditorem; arrectae aures, et defixus in te
+oculus animum disciplinam suscepisse nuntiabunt;
+et ne supersint aliqua distractae mentis indicia,
+virgam hanc projicio, diffusum recolligo spiritum,
+clientibus edico diurnarum libertatem ferarium;
+<pb ed="PL" n="993B"/>
+quidquid est id quo sollicitus detinebar, in crastinum
+differtur. Age ergo, et dum vacat, prius quae
+sis, deinde quidquid male te habet, explicare non
+differas. Ad haec illa velut indignata, quia eam non
+statim cognoverim, et oculis et voce meam sic increpavit
+tarditatem: Quaerebar equidem quod hospitae
+mihi, jamjamque tabernaculum peregrinationis
+hujus egressurae, nullam prorsus domum praeparares,
+nullum provideres refugium. Caeterum gravior querela
+restabat et justior, quia tibi sic elapsa est coaetanea
+familiaritatis memoria, tanquam si, juxta
+poetarum deliramenta, supernorum recordationem
+infernalis tibi Lethes extorsit. Quaeris etiam quae
+sim, velut oblivio meritorum parva tibi videatur injuria,
+nisi et ipse fatearis tuum te ignorare cultorem.
+<pb ed="PL" n="993C"/>
+Hei mihi! quo abierunt nata tecum obsequia?
+Quo illa declinavit sodalitas, quae humano, nec incoepta,
+nec solvenda est arbitrio? Quorsum foedus
+evanuit, quod dictavit natura, quod secretissima lex
+ordinavit, quod ante ortum percussimus, quod matri
+prius innotuit, quam filiis? Quis apud instabiles
+amicos, et fortunam explorantes, tam infidam expertus
+est fidem? Denique non nosse me, quae nunquam
+fuerim sine te, quid est aliud quam vivere
+bestiam, et hominem diffiteri? Ostende, si potes,
+quid egeris sine me, quid disposueris ignorante me;
+novi cogitationis tui, novi secreta cubiculi tui; si
+scribis, articulos moveo; si loqueris, os aperio;
+statuta domus et expensae, pariterque delinquentium
+<pb ed="PL" n="993D"/>
+leges famulorum inveniuntur penes me, promulgantur
+ex me. Quod si diligentius tua tibi obsequitur
+familia, meae noveris esse reverentiae, non
+fidei clientelae; fides ejus me recedente recedet; et
+qui sepeliendus veram inde somniabas amicitiam,
+nec simulatam sepultus invenies; nihil eorum manus
+evadet, qui nunc tibi blandiuntur, nunc assident
+aegrotanti. Attamen ne nullum ab eis speres <emph>948</emph> 
+<pb ed="PL" n="994A"/>
+obsequium, hi te sepelient ad ostendendum quoque
+vacui contemptum cadaveris; aeque recedent et a
+pectore memoria, et ab oculo sepultura. Fortassis
+autem flebunt, non quia tam cito, sed quia tam sero
+abs te discesserim; flebunt quidem; caeterum non
+tam propter te, quam quia quae diripiant, non invenient
+circa te; flebunt, inquam; sed si eos populus
+aspexerit, si viderit ille quem putabunt successorem.
+Nec mireris eos quibus fortasse durus fuisti
+dominus, marcida et languente sollicitudine tuis
+ministraturos exsequiis; ex quo egredior, veris
+etiam amicis afferes taedium, vermibus alimentum.
+Nemo tibi tam proximus est, quem non taedeat aspecti
+post triduum cadaveris. Offensionis materia
+est tam infelicis amici reliquias intueri. Agnoscis
+<pb ed="PL" n="994B"/>
+igitur me, qui nunquam domum, nunquam cubiculum
+ingrederis sine me? agnoscis, inquam, tam
+praesentem tibi socium, tam amicum, tam unitum?
+Agnoscis eam quae totum te implet, totum regit et
+possidet? Agnosce, sodes, agnosce me, cujus est
+quod nondum in famem contabescis. Inhumanus
+es, si tot ac tanta diffiteris obsequia; supra bestiam
+desipis, si tam proxime proximum ignoras. Quod si
+ratio sic exstincta est apud te, sic strangulata benignitas,
+quid aliud restat, nisi ut et virtutis funus
+debitis prosequamur exsequiis?
+<l>Heu! quam turpe nefas, quam reprimendum,</l>
+<l>Quam discors animae, quamque pudendum!</l> 
+<l>Mundi cura, movens pectoris aestum,</l>
+<l>Infestare docet jus et honestum.</l> 
+<l>
+<pb ed="PL" n="994C"/>Res abjecta nimis, parque pudori</l>
+<l>Virtus est homini, crimen honori,</l>
+<l>Virtus vilis apex, dos sine fructu,</l>
+<l>Vix impune places, vix sine luctu.</l> 
+<l>Tu venale bonum, iners, onerosa</l>
+<l>Merx, tantum superis ambitiosa,</l>
+<l>Disponi facilis, dura resumi,</l>
+<l>Vanescis veluti virgula fumi.</l> 
+<l>Non est cui placeas simplice voto,</l>
+<l>Qui laesam doleat teste remoto,</l>
+<l>Qui te gratis amet, vel tueatur,</l>
+<l>Qui patrocinium polliceatur.</l> 
+<l>Laus sublimis, opes, crimen egestas,</l>
+<l>Praepollet facinus, sordet honestas.</l> 
+<l>
+<pb ed="PL" n="994D"/>Ha! nunc innocuis jura minantur,</l>
+<l>Ausi flagitium sceptra lucrantur,</l>
+<l>Ha! quam sollicito quisque labore,</l>
+<l>Occursat medico, carnis amore.</l> 
+<l>De morbis animae nulla querela;</l>
+<l>Aegrotam sequitur tarda medela.</l> 
+<l>Quo tam fida comes sim reditura,</l>
+<l>Quam tristem calicem tunc bibitura,</l>
+<l>
+<pb ed="PL" n="995A"/>Non attendis homo; quodque fateris,</l>
+<l>Nec nosti sociam, nec revereris.</l> 
+<l>Sic nunc, sic etiam sunt tibi nota,</l>
+<l>Nec prosunt animae tot sua vota,</l>
+<l>Esto praemonitus, aedibus istis</l>
+<l>Succedet propere mansio tristis.</l>
+          </p>
+<p>Et egregie, inquam, novi te, pudetque <emph>949</emph> 
+tarditatis meae, qua ad cognoscendum unicam
+[ <hi>vel</hi> amicam] meam familiaribus indiciis oportuit
+excitari, ex quibus et hoc agnovi, quid tibi
+serenitatem vultus excusserit, quam desideras
+mansionem. Novi enim quod interior homo noster
+in amaritudine est, et, sicut ait Apostolus,
+ « Ingemiscens parturit, donec liberetur a servitute
+corruptionis, et transeat in libertatem gloriae filiorum
+<pb ed="PL" n="995B"/>
+Dei <note>(Rom. VIII, 21)</note>. »  Idem quoque, quia terrestris
+domus ista corrumpitur, domum quaerit incorruptibilem,
+ « domum non manufactam, sed
+aeternam in excelsis <note>(II Cor. V, 1)</note>; »  quae scilicet,
+quam beata sit, et quam festivo resultet gaudio,
+nec praesentis est temporis, nec nostrae facultatis
+est evolvere. Porro illud edisseras velim, cur istum
+quem circumfers humunculum tam graviter accuses,
+cujusve pedissequae lenociniis, et delusam te
+doleas, et corruptam. Nec modo id percunctor,
+quare tibi vetus hoc et ruinosum displiceat ergastulum,
+vel cur ab his excarcerari desideres angustiis.
+Scio enim, et bene scio, quod amplissimam speres
+mansionem, quod promissa tibi sit civitas spatiosissima
+<pb ed="PL" n="995C"/>
+et speciosissima, latissima et laetissima, sacratissima
+et secretissima, ordinatissima et pacatissima,
+firmissima et tutissima, opulentissima et
+luminosissima; ejus suspensa desiderio, carnales
+fastidis officinas; demum suspiras in diem, mihi
+submurmurans:  « Cupio dissolvi, et esse cum Christo <note>(Phil. I, 23)</note>;
+»  cum Christo esse multo melius.
+Hinc autem specialiter moveor, quia totam corruptionis
+tuae causam exteriori ascribis homini, visa
+sic ex carnis familiaritate conqueri ac dolere,
+quemadmodum Hercules ex toxicato novercae indumento.
+Sed aliter ille mortem, aliter tu carnali tegimine
+sortita es corruptelam; ille nimirum nullam
+viam nocendi, nullam veneni originem vestimento
+ministravit; quod Alcidem prosterneret,
+<pb ed="PL" n="995D"/>
+aliunde accessit, non processit ab Alcide. Tu autem
+ad ea quae tibi ipsi sunt noxia, ita ministro uteris
+corpore, sicut servo dominus, sicut artifex instrumento.
+Nunquid non ipsa professa es hunc
+<pb ed="PL" n="996A"/>
+asseclam tuum vivificari ex te, moveri ad omnia
+per te, saniem esse ac cinerem sine te? Annon
+tuum est, ratione quae potiora sunt eligere, velle ac
+nolle, amare et odisse, atque pro his affectibus ad
+ea quae sunt bona seu mala movere ac circumferre
+fidelem servum tuum? Quis tam desperate delirat,
+ut januas domus aut facinoris arguat, aut flagitii,
+quia per eas dominus egreditur ad sacrilegium,
+egreditur ad furtum? Cur itaque tui fuco criminis
+alienam inficis innocentiam? Quid est quod praesentis
+tam male de malo meo, tuum autem tam
+paterne dissimulas, <emph>950</emph> tam triste commemoras,
+tam misericorditer excusas? Attamen Salomonem
+legisti, de his quae bona sua, seu mala aliter pensant,
+aliter aliena, sic dicentem:  « Pondus et pondus,
+<pb ed="PL" n="996B"/>
+statera et statera [ <hi>Vulg.</hi> mensura et mensura],
+utrumque abominabile est ante Deum <note>(Prov. XX,
+10)</note>. »  Quaenam itaque sit adversum me querimonia,
+vel quomodo carneum hoc hospitium spiritualem
+inquinet puritatem, sollicitus audire desidero. Plurima
+sunt quae tibi de me melius innotescunt; ea
+quaecunque sunt discere malo atque corrigere, quam
+mihi de falsa blandiri atque applaudere justitia.
+Ego enim meum errorem libenter audio, sed ab eo
+qui errorem recitat non libenter; amicus ille est, et
+quaerit abolere vitium, non insultare vitioso. Si quae
+ergo tibi ratio suffragatur, in medium veniat, nec
+dilatio cruciet exspectantem; longa enim omnis
+mora, qua doctrina differtur honestatis. Tunc illa
+velut ad patientiam me provocans, tali sollicitum
+<pb ed="PL" n="996C"/>
+demulsit cantilena.
+<l>Multa duces Latii pro libertate tulere,</l>
+<l>Exsilio sobolem, gladio caput exposuere.</l> 
+<l>Felices, si triste jugum sic excuteretur,</l>
+<l>Nec miseros quidquam miserabilius sequeretur.</l> 
+<l>Sed grave servitium male libera colla premebat,</l>
+<l>Et dominos centum sua crimina quisque ferebat.</l> 
+<l>Vivere sub vera si libertate placeret,</l>
+<l>Non homini, sed peccato servire puderet.</l> 
+<l>Illud enim transit, et saltem morte levatur,</l>
+<l>Hoc est aeternum, nec finem fine lucratur.</l> 
+<l>Quid dices igitur non aequa mente ferendum,</l>
+<l>Dummodo detractes dominum, jugumque tremendum?</l> 
+<l>
+<pb ed="PL" n="996D"/>Hunc Dominum ne quando feras, me ferre memento,</l>
+<l>Sitque tibi Petri patientia pro documento.</l> 
+<l>Contulerat Petro petra summum pontificatum,</l>
+<l>
+<pb ed="PL" n="997A"/>Et gregis excubias, et coeli clavigeratum.</l> 
+<l>Petrus apostolico jam sublimatus honore,</l>
+<l>Clarebat merito, signis, virtutibus, ore,</l>
+<l>Reddita jam claudo vestigia, vita Thabitae:</l>
+<l>Saphira jam luerat crimen discrimine vitae:</l>
+<l>Jam morbos vestis, jam morbos umbra fugarat,</l>
+<l>Jamque paralyticos oratio sacra levarat.</l> 
+<l>Huic tamen, huic Petro placuit correctio Pauli,</l>
+<l>Nec Paulo Petrus objecit crimina Sauli.</l> 
+<l>Ergo dum doceo quae corruptela trahatur,</l>
+<l>Quae mihi mors ex te; patienter utrumque feratur.</l> 
+<l>Moribus alludit non aegre ferre docentem,</l>
+<l>Hunc aspernari fecundat crimine mentem.</l>
+          </p>
+<p>Sicut video, minus aegre decantatam sustinuisti
+querimoniam, idque tibi rugam traxit, quod carnali
+<pb ed="PL" n="997B"/>
+huic hospitio, tot calamitates meas ascripserim,
+quod illud turpium arguerim voluptatum, quod ejus
+atramento oblitam illacrymaverim libertatem. Quorum
+te auctorem dici ideo stomacharis et obstupescis;
+quia videor tibi non aliter ad ea ministro uti
+corpore, quam vel dominus servo, vel artifex instrumento.
+Caeterum longe alia senserunt <emph>951</emph> et sanxerunt
+Christianae fidei splendidissimi fundatores.
+Facile disces consideratis eorum testimoniis, quis
+in culpa prior sit, quantum reatus alteri singulariter,
+quantum utrique conveniat imputandum; et
+ne talium te primordia calamitatum velut ignota
+praetereant, et paulo altius, nisi taedeat, inchoabo.
+Antequam vitalis edictum jejunii mortifero solveretur
+edulio, cultores paradisi nullam in paradiso
+<pb ed="PL" n="997C"/>
+pertulere molestiam, nihilque erat ex carne quod
+animam infestaret, nihil ex anima quod offenderet
+Creatorem; nihil, inquam, nihil omnino, quo vel
+eorum minuerentur deliciae, vel innocentia frangeretur.
+De quorum profectu et gloria, pariter et justitia
+Augustinus De civitate Dei:  « Vivebat,
+inquit, homo in paradiso sicut volebat, quandiu
+hoc volebat quod Deus jusserat; vivebat fruens
+Deo, ex quo bono erat bonus; vivebat sine ulla
+egestate, ita semper vivere habens in potestate. » 
+Idem quoque contra Julianum:  « Absit, ait, ut credamus
+aliquid fuisse unde sensum nostrum, sive
+intrinsecus, sive extrinsecus, aut dolor pungeret,
+aut labor fatigaret, aut pudor confunderet, aut ardor
+<pb ed="PL" n="997D"/>
+ureret, aut algor stringeret, aut horror offenderet! » 
+Ecce vides illis habitatoribus paradisi nihil
+intrinsecus innatum, nihil oblatum extrinsecus,
+<pb ed="PL" n="998A"/>
+quod vel a gloria creaturae, vel a reverentia declinaret
+Creatoris. Caeterum adversus istam carnis ac
+spiritus concordiam, adversus confluentes undique
+beatitudines, forinsecae quaedam insurrexerunt illecebrae;
+serpens scilicet callidior omnibus animantibus,
+pomumque pulchrum visu, et ad vescendum
+suave.</p>
+<p>His hostibus et fragilior natura tentata est, et
+sexus ad resistendum debilior; tentata est enim
+caro nostra, tentata est mulier, et in eadem persona
+explorata est conditio, quae vel fame cederet,
+vel simplicitate falleretur. Laboriosum fuit tot
+persuasionibus unam circumveniri et feminam, cum
+adversus eam et cibus ageret, et astutia peroraret.
+Caro itaque novis delectata et excitata consiliis,
+<pb ed="PL" n="998B"/>
+novam sibi ascivit audaciam; qua ipsa jam provocata
+ad edendum, spiritum provocavit ad consensum.
+Inde factum catholica testatur auctoritas, ut
+ex subigente carne, et subacto spiritu velut ex
+marito et conjuge, primum illud gigneretur delictum,
+quo nec infans mundus asseritur, cujus est
+unius diei vita super <emph>952</emph> terram. Ex eo igitur
+tempore, perennem cum carne familiaritatem carnales
+illecebrae pepigerunt. Vetus haec, et in paradiso
+ coepta societas, stabilis et tam firma cohaesit,
+ut adhuc ejus vinculis tota astricta teneatur
+posteritas. Vix de voluptate triumphat, de quo
+semel voluptas triumphavit; unde ei difficile resistitur,
+quoniam facta est in primo conflictu superior:
+hostes enim ex successibus animantur, aliamque
+<pb ed="PL" n="998C"/>
+trahit victoriam fuisse victorem. Praeterea si
+quid usu jucundum est, ad id sane gratuito declinatur
+; hinc est quod caro carnalia suspirat oblectamenta,
+quorum quanto experientia gratior est,
+tanto intemperantior appetitus. Hanc membrorum
+legem nec baptismus oblitterat, nec tempus destruit,
+nec voluntas abradit: indissolubili scripta est atramento,
+ejusque decretum filii non sponte perferunt,
+cui parentes sponte se subdiderunt. Illius
+quidem reatui sacra medetur ablutio; sed quod ipsa
+permaneat, gemitus et querimoniae sanctarum testantur
+animarum. « Raptus usque ad tertium coelum,
+et audiens arcana verba, quae non licet homini
+loqui <note>(II Cor. XII, 4)</note>, » -- « sentire se tamen conqueritur
+<pb ed="PL" n="998D"/>
+hanc legem in membris suis, repugnantem
+legi mentis suae, et captivum eum trahentem sub
+lege peccati <note>(Rom. VII, 23)</note>. » </p>
+<p>
+            <pb ed="PL" n="999A"/>De hac eadem lege familiaris ille tuus Augustinus
+ contra haereticum Julianum sic loquitur:
+ « Lex ista peccati, quae in membris est corporis
+mortis hujus, et remissa est generatione spiritali,
+et manet in carne mortali; remissa scilicet, quia
+reatus ejus solutus est sacramento, quo renascuntur
+infideles; manet autem, quia operantur desideria,
+contra quae dimicant et fideles. »  Ut igitur Aristotelem
+sophismatibus, argutiis Ulyssem, Simonem
+ fallaciis antecedas, frustra tamen persuadere
+conaberis hoc te liberam lenocinio, cujus veneres,
+et naturae debito sustinentur, et refrenantur auxilio
+gratiae. De ejus tamen reatu nulla mihi adversum
+te querimonia; de morbo etenim conqueri, cui
+plenum in sacro fonte provisum est remedium, salutiferae
+<pb ed="PL" n="999B"/>
+est derogare medicinae. De quotidianis autem
+infestationibus tuis, de dissoluta pudentia tua
+si dolere me negavero, secreti gemitus, et trahentia
+fletum suspiria, quorum melior testis nullus est
+quam populus, mendacem me conclamabunt.
+Queror enim, tuoque gravis onere, non quod volo
+faciens, sed quod nolo illud agens, cum Paulo quotidie
+deploro: <emph>953</emph>  « Infelix ego homo, quis me
+liberabit de corpore mortis hujus? »  <note>(Rom. VII, 24.)</note> </p>
+<p>Hanc profecto ea aetate penitus ignoravi, quia pariter
+et stimulus peccati, et usus delituit rationis.
+Virgo sponsa de sponso virgine gloriabar, qui quando
+vellet ad illas me vocaret nuptias, ubi sedet paranymphus
+apostolorum chorus, ubi psaltes est David,
+ubi organa resonant angelorum. Parabatur, et
+<pb ed="PL" n="999C"/>
+sperabatur mihi quietus ille custosque pudoris thalamus,
+ubi casta proles est, nec mariti gratiam
+furatur ignium multitudo, ubi nullus repudii libellus,
+ubi tam pudice sponsam sibi sponsus astringit,
+ut ignoret et amplexus concupiscentiam, et contactus
+corruptelam. Me miseram! Dum talis ad
+solemnia talium succingerer nuptiarum, factus es
+mihi tu, tu, inquam, mihi factus es  « lapis offensionis,
+et petra scandali <note>(I Petr. II, 8;)</note> » -- « Factus
+es coluber in via, et cerastes in semita <note>(Gen. XLIX,
+17)</note>. »  Ex quo enim consopitum evigilavit arbitrium,
+sicut sues volutabro, sic se tibi libidinum contemptus
+obtulit, sic involvit; eis te nimis hospitalem,
+nimis officiosum praestitisti; totus earum
+<pb ed="PL" n="999D"/>
+congratulatus es adventui; diffuse morigeratus priscae
+illi amicitiae, quam cum ipsis et sub ficu pepigeras,
+et decreto firmaveras inconcusso. Hujus foederatae
+tuae memores, sicut ad sentinam stillicida,
+<pb ed="PL" n="1000A"/>
+sic undique ad hanc infimam et infirmam carnis
+lasciviam concurrere didicerunt; unde et aliae quidem
+per corporeos sensus, aliae vero per occursantes
+cogitationum imagines irregressibiles ad te fecerunt
+irruptionem; turbatum inde carnale hoc
+luteumque diversorium, quemdam versati coeni fetorem
+in me, proh pudor! exhalavit; nec potui non
+sentire pestilentem auram exagitati volutabri, communem
+mihi cum spurcis porcis inhabitans mansionem.
+Praeterea carcer iste ex ea compactus est materia,
+cui facile inhaereat admotarum flamma voluptatum.
+Quis igitur ejus incarceratum calefieri dubitet,
+in quem cineres et favillas vicinum jaculatur
+incendium? Vides igitur quae concupiscentia, quasi
+masculam moveat carnem, qua improbitate consensum
+<pb ed="PL" n="1000B"/>
+spiritus talis sibi maritus extorqueat, quae progenies
+ab utroque generetur. Vides, inquam, quomodo
+fetor afflet alienus, quos vapores ex admoto
+sustineam incendio. Vides hoc, et indignaris si de
+frixorio carnis conqueror, in quo pinguedinis meae
+vigor exsiccatus est, et  « ossa mea sicut cremium
+aruerunt <note>(Psal. CI, 4, sec. LXX)</note>. »  Quid mirum, si
+de lascivia tua, in qua cum lutulentis suibus
+ingredi vereor, egredi volo?  « Volo enim, cupioque
+dissolvi, et esse cum Christo <note>(Philipp. XII, 3)</note>; »  quia
+cum Christo esse, multo melius. Porro meliores
+animas id affectasse reperies, easque <emph>954</emph> testimonium
+meis assertionibus, et experimento perhibuisse,
+et verbo. Quid enim David aliud petebat, cum diceret:
+<pb ed="PL" n="1000C"/>
+ « Tribulationes cordis mei multiplicatae sunt,
+de necessitatibus meis erue me <note>(Psal. XXIV, 12)</note>, » 
+nisi ut naturaliter concupiscentem adversus spiritum
+carnem, quia voluntas non poterat, gratia refrenaret?
+Quid apertius eo quod dicit Apostolus:
+ « Caro concupiscit adversus spiritum, spiritus adsersus
+carnem? »  <note>(Galat. V, 19.)</note> Hic itaque tuus adversum
+me conflictus, quot et quantum beatos actus
+meos evacuet, aut quae gaudia frequentibus molestiis
+interrumpat, supradictis addere non taedebit. Ac
+ne male deliciosus prosam fastidias longiorem, promissa
+mea metrico persolvam compendio. Illud
+autem quod dicis meum esse ratione quae sunt
+potiora eligere, velle ac nolle, amare et odisse, atque
+propriis affectibus ad ea quae bona sunt,
+<pb ed="PL" n="1000D"/>
+seu mala, movere, ac circumferre fidelem servum
+meum; si vigilantius attendas, ingratitudinis et impatientiae
+arguit te, cui totum illud non aliter ad
+salutem operatur aut famulatur, quam vel aegre
+<pb ed="PL" n="1001A"/>
+dicta, vel superbae conjugi severior et morosa
+mariti correctio. Inde etenim adversus occursantium
+venena voluptatum, quaedam tibi mandata praeveniunt,
+describuntur noxia, salutaria nuntiantur. Si
+ergo inter hujus vitae limites, appetitum coerceas,
+bona et convertibilis valetudo perennem
+promittit et jurat apud te mansionem. Si vero vel
+concessa recuses, vel immineas interdictis, neque
+te corruptibile hoc  « induet incorruptionem, neque
+immortale hoc immortalitatem <note>(I Cor. XV, 53)</note>; »  de
+quo si nondum tibi satisfactum est, alio tempore
+plenius respondebo sciscitanti.
+<l>Vis animae humanae septem tibi vindicat actus.</l> 
+<l>Vivificat, sentit, varias amplectitur artes,</l>
+<l>Corrigit excessus, virtutibus instat, in ipsam</l>
+<l>
+<pb ed="PL" n="1001B"/>Dirigit intuitum Deitatem, gaudet in illa.</l> 
+<l>Seminibus quoque primus inest, animalia bruta</l>
+<l>Participant alium, duo, nostrae proprietatis</l>
+<l>Tres sunt, et [ <hi>f.</hi> ad] superum, superi tamen ante feruntur.</l> 
+<l>Ex actu primo vegetantur corpora, crescunt,</l>
+<l>Provenit inde vigor, nexus, complexio, motus</l>
+<l>Et status, et species, et convenientia quaedam.</l> 
+<l>Ex alio tangit, videt, audit, gustat, odorat,</l>
+<l>Odit, amat, petit apta sibi, contraria vitat,</l>
+<l>Solvitur in somnos, in somnia mente vagatur,</l>
+<l>Praeteriti meminit, venturis instat, agitque</l>
+<l>Plurima, quae non sensu, sed ratione geruntur.</l> 
+<l>Tertius ingenuas, aliasque perambulat artes</l>
+<l>Quaeque vel ingenium, vel disciplina ministrat,</l>
+<l>
+<pb ed="PL" n="1001C"/>Colligit, et vario provectu mentibus haeret.</l> 
+<l>Quartus ab illicitis, necnon quoscunque reatus</l>
+<l>Abjurare docet; extunc agnoscere sese</l>
+<l>Incipit, inque novum niti, ac transire decorem.</l> 
+<l>Discimus ex quinto naturae lege teneri,</l>
+<l>Res inconcessas virtutis amore cavere,</l>
+<l>Concessis aliquot, et sine teste carere.</l> 
+<l>Sextus in aspectum solis, lucisque supremae,</l>
+<l>Pene parem superis animam rapit immaculatam</l>
+<l> <emph>955</emph> Septimus astringit, stabilique subarctat amore,</l>
+<l>Collataque Deo, quam dotem jam speculetur,</l>
+<l>Quos thalamos, quis cultus eam, quae festa serenent.</l> 
+<l>Quis dicat: Speciosa veni; dixere beatae</l>
+<l>
+<pb ed="PL" n="1001D"/>Majoresque animae, nec eis tamen aut ea virtus,</l>
+<l>Aut ea lingua fuit, quibus hoc aperire liceret,</l>
+<l>Excedit sensum, meritumque recondita merces.</l>
+          </p>
+<p>Hos actus si negas carnis impediri desideriis,
+<pb ed="PL" n="1002A"/>
+profecto vel penitus infra hominem defecisti, vel
+supra hominem profecisti, qui solus tam libere beatus
+es, ut eam nescias concupiscentiam, quae adversus
+praefatos actus, et numeroso militat exercitu,
+et diverso triumphat affectu; neque enim in omnes
+animas par licentia est ei, sed unaquaeque sicut
+occursantibus aut resistit, aut favet illecebris, ita
+suam vel conservat, vel amittit libertatem. Ipsi
+quoque actus non eodem tempore omnes, nec omni
+infestantur molestia; alii quippe in ortu quasi
+seges in gramine praefocantur; alii vero jam provecti,
+velut in spicis grana, quae fervor nimius exurit,
+marcescunt. Est etiam quod illos impugnet
+intrinsecus, quod extrinsecus illos evacuet: quae ut
+tibi manifestius innotescant, infestationes ac ruinas
+<pb ed="PL" n="1002B"/>
+singulorum, prout mihi desursum dabitur, aperire
+non taedebit. Primus itaque noster actus vivificatio
+est; secundus, sensus; tertius, ars; quartus, correctio;
+quintus, virtus; sextus, contemplatio; septimus,
+quies. Haec illis nomina indidit vim singulorum
+perscrutata diligentius antiquitas. Eorum primus,
+quanto carni gratior est, tanto a carnis inquietudine
+securior; caro enim vivificationis amat
+officium, tantamque cum eo pepigit pacem, ut si
+quid ei contrarium noverit, et implacabili abhorreat
+odio, et curiosa sollicitudine adversetur. Hinc
+est quod illi quoque qui cum Paulo clamant:  « Cupio
+dissolvi, et esse cum Christo <note>(Philipp. I, 23)</note>, » 
+mortem tamen ideo formidant, quia caro naturaliter
+hoc animae laetatur officio. Christus mori venerat,
+<pb ed="PL" n="1002C"/>
+et tamen dicebat:  « Pater, si fieri potest, transeat
+a me calix iste <note>(Matth. XXVI, 38)</note>. »  Idem quoque,
+cum remotus a discipulis prolixius oraret, usque ad
+sudorem sanguinis anxietate passionis commovit
+semetipsum; in cujus profecto verbo, nihil <emph>956</emph> 
+aliud intelligendum reverenda tradidit auctoritas,
+nisi quamdam carnis convivificationem, quae sic
+inerat lege naturae, ut tamen bonum non impediret
+obedientiae. Quae cum ita sint, tantum tuum amorem,
+tamque germanum foedus plerumque supervenientes
+irrumpunt molestiae, quibus caro excitata ad
+vivificationis odium, spiritum sollicitat ad consensum;
+ea quippe sicut illecebrarum desiderio, sic
+anxietate sollicitudinum perniciose commovetur,
+<pb ed="PL" n="1002D"/>
+quibus dum venatrix illa deliciarum diu subesse,
+diuque fatigari formidat, paulatim taedere incipit
+vitae, placetque vivificationis abjurare gratiam, cujus
+obsequia permistis amarescunt incommodis. Inde
+<pb ed="PL" n="1003A"/>
+fit ut ea vitae odiis accensa, quasdam velut faculas
+in hospitem vaporet animam, quibus ipsa quoque
+eodem concaleat, et coaestuet incendio. Sentinae fetorem
+vix aut nunquam navis gubernator evadet,
+minus est affectum, quo summe plena est corporis
+navicula, ad rectum spiritum minime pervenire,
+quo perfusus ipse tam carnaliter carnis morigeratur
+imperiis, ut per eam vivificationem impugnare
+magnum putet obsequium, cui vivere magnum putet
+supplicium. Nascitur inde turpis et ridiculosus mortis
+appetitus, ac nequam progenies, quae more viperae
+suos plerumque suffocat, et exstinguit genitores.
+Nonnullos tua quoque tempora habuerunt,
+quos vel in aquas, vel ad laqueum amissae dolor
+egit pecuniae. Nam de veteribus quid loquar, quorum
+<pb ed="PL" n="1004A"/>
+simili provocati insania, veridicis assertionibus
+ poetae nequaquam tacuerunt? Nunquid non
+recolis idem te attestatum, cum affectae mortis originem
+suppositis decantares versiculis?
+<l>Cum placeat carni quod vivificatur, ametque</l>
+<l>Hoc animae obsequium, tamen evenit ut diuturnis</l>
+<l>Fracta malis, vitam fastidiat, abdicet annos,</l>
+<l>Malit obire semel, quam saepius, atque suprema</l>
+<l>Morte rapi, quam tot pereuntibus esse superstes.</l> 
+<l>Sed licet his instet, non est homicida voluntas,</l>
+<l>Donec declinet faveatque uxorius illi</l>
+<l>Spiritus, hoc stimulis, et blanda lite subacto,</l>
+<l>Gignitur excessus, quia dum caro clamat, eamque</l>
+<l>Spiritus exaudit, consensu culpa creatur,</l>
+<l>Inque creando nefas, caro fit vir, spiritus uxor.</l> 
+
+</p>
+        </div>
+      </div></body></text></TEI>

@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Quaestio</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">170</biblScope>
+        <biblScope unit="column" from="543C" to="546A"/>
+        <idno type="mlat-text">10886</idno>
+        <idno type="mlat-source">AucInc.Quaest2</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5847/10886"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Quaestio</head>
+<p>
+          <pb ed="PL" n="543C"/> <emph>323</emph> Domino Ruperto Tuitiensium abbati, omni
+morum et doctrinae sapientia insigni, esuriens scientiam
+inter sexaginta veri Salomonis reginas in die jucunditatis
+et laetitiae coronari; ad vos, o abbatum venerande,
+plus corde quam facie cognoscendus scribo,
+<pb ed="PL" n="543D"/>
+ac vobis plus oneri quam servitio ero; quod non ex
+temeritate vel arrogantia, sed ex charitatis vestrae
+prudentia et bonitate praesumo.  N. N. me paternitatem
+vestram gravaturum arbitratus sum, si a vobis
+illa in charitate quaererem, quae aliis ultro cum
+benevolentia erogatis. Videtur si quae parvitas mea
+in Scripturis sacris ignorat, vestram adeo doctam
+sapientiam interrogare, cujus argumentum in magnis
+et jure laudandis operibus, ex parte cognovi.
+Precor ergo vos per Virginis Filium, ut nobis rescribere
+dignemini, si virginitatis amittat palmam, qui,
+vel quae propriis aut alienis manibus, vel qualibet
+alia arte praeter naturalem coitum sibi semen elicuerit.
+<pb ed="PL" n="544C"/>
+Vel si in proposito virginitatis corrupta consecrari
+debeat vel possit.</p>
+<p>Haec sunt, venerande Pater, quae mihi de animae
+salute, et consilio a charitate vestra expediri cupio,
+in quo non solum mihi, sed et multis utriusque
+<pb ed="PL" n="544D"/>
+sexus, qui mecum ista efflagitant, proderitis, et si
+quae sunt, quae his rebus dubitationem generant,
+vestra diligentia subtiliter enodet, quae et brevitatis
+gratia praetereunda putavi, et quia disertum interrogo
+qui hoc facilius quam ego advertere nostis.
+Peto etiam si dilectioni vestrae placet, ut apologeticos
+vestros, quos illustribus scripsistis viris, nobis
+mittere velitis, quoniam cum in Matthaeo locus ille
+venisset: <hi>Fiat voluntas tua, sicut <note>(Matth. VI)</note>
+          </hi>, etc.,
+invenimus calumniatoris vestri sententiam, quam
+tota libertate praeceptor meus respuit, et in vestram
+pedibus ut dicitur ingressus est. Verum quanquam
+uterque nostrum libros eosdem vestros, dum adhuc
+<pb ed="PL" n="545A"/>
+essetis Leodii legissemus (nam illuc propter vos et
+opera vestra de Stabulans veneramus), tamen eorum
+sententiam non facile totam tenere potuimus; sed
+hoc memoriter habemus, subtili vos ratione et rationabili
+subtilitate vicisse, nullam in voluntate Dei
+
+<pb ed="PL" n="546A"/>
+diversitatem vel duplicitatem accidere. Si haec vobis
+quidem parva, mihi vero grandia meruero, animabitis
+me forsitan illa quaerere de quibus dignum sit
+vestram excellentiam respondere, in quibus mea et
+mei similium tenuitas possit proficere. Valete.
+
+</p>
+      </div>
+</div></body></text></TEI>

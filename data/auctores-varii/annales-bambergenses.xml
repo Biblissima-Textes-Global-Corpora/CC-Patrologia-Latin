@@ -1,0 +1,1491 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Annales Bambergenses</title>
+      <author><persName>Auctores varii</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctores varii</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">173</biblScope>
+        <biblScope unit="column" from="1363" to="1380A"/>
+        <idno type="mlat-text">11012</idno>
+        <idno type="mlat-source">AucVar.AnnBam</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/870/5973/11012"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p>
+            <pb ed="PL" n="1363"/> <hi>Heimo presbyter, coenobii Sancti Michaelis Babenbergensis monachus</hi>, <hi>vir scriptis inter aequales clarus
+et Ottoni episcopo ut dicunt charus, a Bernhardo episcopo primo Pomeranorum apostolo edoctus, anno
+1135 chronographiam edidit, qua computationem temporum inde ab initio mundi ad suam usque aetatem emendaret.
+Rebus sextae aetatis regerendis cyclos paschales adhibuit, quibus notitias ad sua usque tempora ex Bernoldo
+praecipue et annalibus Wirzeburgensibus excerpta ascripsit. Cyclos ipsos usque ad an. 1595 produxit,
+Qua de re ita fatur:</hi>  « Denique a passione Domini usque in annum Domini 1135, qui est decimus regni
+Lotharii III, transierunt lunares cicli 59 et 15 anni, cicli solares 40 et 16 anni, cicli magni pascales duo
+<pb ed="PL" n="1365"/>
+et 72 anni, cicli indictionum a nativitate Christi 77 et anni 13. Caeterum ultra hunc annum adjeci 460
+annos adhuc forte futuros ad completionem tertii magni cicli pascalis, in quibus successurae posteritati
+statum futurorum temporum discere et assignare relinquo, suppliciter rogans omnes ista lecturos, ut
+mei peccatoris humilisque presbiteri Heimonis, qui haec qualiacunque non ad novitatis ostentationem,
+sed ad veritatis investigationem et juniorum excitationem elaboravi, dignentur apud Dominum Jesum
+Christum in bono reminisci. » <hi>In fine cycli addit:</hi> </p>
+<p> « Sic finitur tertius magnus paschalis ciclus a passione Domini. Post ejus completionem, si cui forte
+tunc placuerit, superaddat illi, quantum sibi collibuerit.--Et tu, frater dilectissime Burcarde, ne cesses
+orare pro me, ut ereptus de lacu miseriae et de luto fecis mundanae, hujus regni et societatis sanctorum
+particeps fieri merear.
+<l>Omne tulit punctum qui miscuit utile dulci. » </l>
+          </p>
+<p> <hi>Liber, defuncto post quadriennium Heimone, bibliothecae Sancti Michaelis illatus, ibique per quadraginta
+circiter annos adnotationibus historicis auctus est, sed hodie latet. Exstant tamen alii duo codices, quorum</hi> </p>
+<p>1) <hi>Alter ex Babenbergensi circa annum 1180 descriptus, in monasterio a sancto Ottone Babenbergensi episcopo
+condito Ensdorfensi, ad Vilsam fluvium prope Ambergam sito, per tria saltem saecula servatus
+notisque historicis auctus est, deinde in Maurimonasterium prope Tabernas translatus, hodie in bibliotheca
+universitatis Argentoratensis servatur, ubi eum an. 1841 evolvi.</hi> </p>
+<p>2) <hi>Alter regius Monacensis inter Latinos in folio majore numero 2 signatus, ante aliquot saecula ex Augustensi
+ecclesia bibliothecae electorali Bawaricae illatus esse videtur; siquidem continuationem Heimonis Augustanam
+quam infra edituri sumus, praetereaque annales Augustanos tomo scriptorum tertio primum in lucem
+prolatos exhibet. Evolvi eum an. 1833. Quibus ita usus sum, ut ex chronographia Heimonis usque ad exitum
+saeculi undecimi paucis tantum notitiis propositis, reliquas usque ad an. 1135 omnes, tum annales Babenbergenses
+et Ensdorfenses, ultimo vero loco Augustanos sisterem, quibus ad reliquos Sueviae annales transitus
+paratur.</hi> </p>
+</div>
+      <div type="textpart" n="2">
+        <head>EX CHRONOGRAPHIA HEIMONIS.</head>
+        <pb ed="PL" n="1365sq"/>
+        <head>I.--EX CODICE ENSDORFENSI.</head>
+
+<pb ed="PL" n="1365A"/>
+<div type="textpart" n="1">
+          <head>1006.</head>
+          <p>
+ Episcopium Babenberg a rege Heinrico
+secundo constituitur, Eberhardus ibi primus episcopus
+preficitur [cf. Ann. Witzburg.].</p>
+        </div>
+<div type="textpart" n="2">
+          <head>1012.</head>
+          <p>
+ Domus sancti Petri et sancti Georgii Babenberg
+dedicatur.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>1040.</head>
+          <p>
+ Eberhardus primus episcopus Babenberg
+obiit.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>1096.</head>
+          <p>
+ Facta est expedicio contra Sarracenos
+sub duce Gotfrido de Loven.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>1098.</head>
+          <p>
+ Capta est Jerusalem.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>1100.</head>
+          <p>
+ [Hoc anno ordo sancti Bernhardi sumpsit
+inicium <hi>manu saec. XIV.</hi> ]
+</p>
+          <p>Paschalis secundus papa 161<hi rend="superscript">u</hi>
+            <hi rend="superscript">s</hi> sedit annis 19.
+Hic pium Ottonem consecravit 4. Idus Maii in sancta
+<pb ed="PL" n="1365B"/>
+die pentecostes, et pallium ei cum aliis privilegiis
+dedit.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>1106.</head>
+          <p>
+ Heinricus quartus imperator obiit. Cui successit
+filius ejus Heinricus quintus, et regnavit post
+eum annis 20.
+<pb ed="PL" n="1366A"/>
+</p>
+        </div>
+<div type="textpart" n="8">
+          <head>1119. </head>
+          <p>
+Gelasius secundus sedit anno uno.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>1120.</head>
+          <p>
+ Calistus secundus papa sedit annis 5.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>1121.</head>
+          <p>
+ [ Monasterium nostrum hic in Enstorf cepit
+edificari.]</p>
+        </div>
+<div type="textpart" n="11">
+          <head>1124.</head>
+          <p>
+ [ Hic dedicatum est a venerabili Ottone
+Babenbergensi episcopo fundatore.]--[ <hi>Watkunus,
+de claustro sancti Blasii monachus, primus huic loco
+preficitur vir bone vite abbas saec. XIII. ex.</hi> ]</p>
+        </div>
+<div type="textpart" n="12">
+          <head>1125.</head>
+          <p>
+ Honorius II. papa 164<hi rend="superscript">u</hi>
+          <hi rend="superscript">s</hi> sedit annis 5.
+</p>
+          <p>Heinricus V imperator obiit 9 Kal. Junii. Cui
+successit circa Kalendas Septembris Lotharius tercius,
+dux Saxoniae.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>1130.</head>
+          <p>
+ Petrus filius Leonis, et Gregorius diaconus
+Sancti Angeli, pro papatu contendere ceperunt.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>1133.</head>
+          <p>
+ Eclypsis solis facta est 4. Non. Augusti
+luna 16.
+<pb ed="PL" n="1366B"/>
+</p>
+        </div>
+<div type="textpart" n="15">
+          <head>1135. </head>
+          <p>
+Hoc anno ista collectio et digestio cyclorum
+ab initio mundi usque huc facta est.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="3">
+        <head>II.--EX CODICE AUGUSTANO.</head>
+<div type="textpart" n="1">
+          <head>1006.</head>
+          <p>
+ Episcopium Babenberg a rege Heinrico
+<pb ed="PL" n="1367A"/>
+constituitur, et Eberhardus ibi primus episcopus
+praeficitur.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>1012.</head>
+          <p>
+ Domus sancti Petri et sancti Georgii Babinberg
+dedicatur.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>1024.</head>
+          <p>
+ Heinricus secundus imperator obiit 2. Idus
+Julii, cui successit Kounradus 7. Idus Septembris,
+et regnavit annos fere 15.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>1039.</head>
+          <p>
+ Chunigunt imperatrix uxor Heinrici secundi
+obiit 5. Nonas Marcii. Eodem anno Chounradus imperator
+obiit 2. Nonas Junii, cui successit filius
+ejus Heinricus tercius, et regnavit annos 17.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>1036.</head>
+          <p>
+ Heinricus tercius imperator obiit 3. Nonas
+Octobris, et filius ejus Heinricus quartus regnavit
+annos 50.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>1099.</head>
+          <p>
+ Hoc anno prior expeditio Jerosolimitana
+<pb ed="PL" n="1367B"/>
+facta est a Gofredo duce Phlandriae, multisque
+Franciae et Teotonicae principibus, unde quidam:
+</p>
+          <l> <hi>Anno milleno centeno sed minus uno</hi> </l>
+<l> <hi>Jerusalem Franci capiunt virtute potenti.</hi> </l>
+        </div>
+<div type="textpart" n="7">
+          <head>1105.</head>
+          <p>
+ Heinricus rex, filius Heinrici quarti imperatoris,
+contra patrem armatur: ubique luctus et
+pavor.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>1106.</head>
+          <p>
+ Heinricus quartus imperator obiit, cui successit
+<pb ed="PL" n="1368A"/>
+filius ejus Heinricus quintus, et regnavit post
+eum annis 20.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>1108.</head>
+          <p>
+ Heinricus rex adhuc puer, Italiam indeque
+Romam cum maximo exercitu intrans, Paschalem
+papam quia inique potestati suae restitit, captivatum
+vinculis injecit; dimissus autem, investituras episcopatuum
+eundem regem primus resignare coegit.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>1117.</head>
+          <p>
+ Terremotus magnus ubique terrarum, semel
+in die, semel in nocte est factus.*</p>
+        </div>
+<div type="textpart" n="11">
+          <head>1126.</head>
+          <p>
+ Heinricus quintus imperator 8. Kal. Junii
+obiit, cui successit circa Kal. Septembris Lotharius
+tercius genere Saxo, et regnavit annis 11.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>1131.</head>
+          <p>
+ Lotharius rex cum expeditione Italiam intrat,
+et Augustam totam in suburbio ferro et igne
+vastat.
+<pb ed="PL" n="1368B"/>
+</p>
+        </div>
+<div type="textpart" n="13">
+          <head>1133. </head>
+          <p>
+Hermannus Augustensis episcopus obiit.
+Waltherus eligitur 14. Kalendas Aprilis. Eodem anno
+tenebrae factae sunt 3. Nonas Augusti.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>1134.</head>
+          <p>
+ Waltherus in Saligenstat episcopus ordinatur
+5. Idus Septembris.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>1135.</head>
+          <p>
+ Hoc anno ista collectio et digestio ciclorum
+ab initio mundi usque huc facta est.
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="4">
+        <head>ANNALES BABENBERGENSES.</head>
+
+<pb ed="PL" n="1367"/>
+<div type="textpart" n="1">
+          <head>1137. </head>
+<p>
+            <pb ed="PL" n="1367Bsq"/>Lotharius tercius imperator obiit 3. Non.
+Dec. [ <hi>Watkunus abbas obiit, cui Ditwinus subrogatur
+saec. XIII. ex.</hi> ]</p>
+        </div>
+<div type="textpart" n="2">
+          <head>1138.</head>
+          <p>
+ Cunradus III. rex constituitur 6. Kal.
+Martii.
+<pb ed="PL" n="1367C"/>
+</p>
+        </div>
+<div type="textpart" n="3">
+          <head>1139. </head>
+          <p>
+Heimo, auctor istius operis, obiit 2. Kal.
+Aug.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>1140.</head>
+          <p>
+ [1139] Otto octavus Babenbergensis aecclesiae
+pius episcopus, plenus operibus bonis et elemosinis,
+celo gaudente terra plorante supernam Jerusalem
+ascendit 2. Kal. Jul.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>1142.</head>
+          <p>
+ Richenza imperatrix obiit.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>1144.</head>
+          <p>
+ Eberhardus, piae memoriae praepositus majoris
+aecclesiae, obiit.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>1146.</head>
+          <p>
+ Egilbertus nonus aepiscopus, vir misericordiae
+et pietatis, ad Christum migravit; cui ipsa
+die dominus Eberhardus, Sancti Jacobi praepositus,
+omni sapiencia, probitate et religione conspicuus,
+unanimi tocius cleri et populi electione substituitur;
+cujus primo anno sanctus Heinricus ab Eugenio
+<pb ed="PL" n="1367D"/>
+papa canonizatus est.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>1147.</head>
+          <p>
+ Expeditio 1147º. [*Expeditio ad Jerusalem
+sub rege Cunrado.]</p>
+        </div>
+<div type="textpart" n="9">
+          <head>1149.</head>
+          <p>
+ [*Cunradus rex repatriavit.]
+<pb ed="PL" n="1368Bsq"/>
+</p>
+        </div>
+<div type="textpart" n="10">
+          <head>1153. </head>
+          <p>
+Cunradus III. rex obiit 16 Kal. Martii. Fridericus
+successit 4. Non. ejusdem.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>1155.</head>
+          <p>
+ **Otto palatinus obiit [ <hi>fundator hujus cenobii
+felicis recordationis saec. XV.</hi> ].</p>
+        </div>
+<div type="textpart" n="12">
+          <head>1158.</head>
+          <p>
+ **Victor et Alexander in apostolica sede
+<pb ed="PL" n="1368C"/>
+discordes erant.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>1170.</head>
+          <p>
+ Eberhardus decimus episcopus, vir misericordiae
+et pietatis, migravit ad Christum Cui ipsa
+die Hermannus praepositus unanimi tocius cleri et
+populi electione substituitur.
+</p>
+          <p>*Helmricus abbas quartus hujus loci obiit. Boto
+subrogatur.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>1173.</head>
+          <p>
+ **Heilica palatina obiit [ <hi>fundatrix hujus
+cenobii pie memorie et omni laude digna saec. XV.</hi> ].</p>
+        </div>
+<div type="textpart" n="15">
+          <head>1177.</head>
+          <p>
+ Hermannus undecimus episcopus obiit. Otto
+regali prosapia ortus, majoris quoque aecclesiae praepositus,
+subrogatur. Generalis synodus 514 episcoporum
+sub Alexandro papa agitur. In qua etiam
+memoratus Otto se suosque successores a domno
+papa consecrari debere praerogative, dominica Judica
+<pb ed="PL" n="1368D"/>
+consecratus obtinuit.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>1180.</head>
+          <p>
+ [ <hi>Hoc anno mutatus est marchionatus Styrie
+in ducatum. Eodem anno Otto de Scheyria fit dux
+Wawarie. saec. XV.</hi> ]
+</p>
+        </div>
+      </div>
+
+<div type="textpart" n="5">
+        <head>ANNALES ENSDORFENSES</head>
+
+<pb ed="PL" n="1369"/>
+<p>
+          <pb ed="PL" n="1369A"/>1184? Otto dux Bawarie obiit.</p>
+<div type="textpart" n="1">
+          <head>1189.</head>
+          <p>
+ Expedicio sub imperatore Friderico.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>1190.</head>
+          <p>
+ Fridericus imperator aquis suffocatus est.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>1196.</head>
+          <p>
+. . . Oct. obiit Fridericus palatinus piae memoriae.
+[ . . . <hi>Babarus obiit saec. XV. filius fundatoris
+nostri saec. XV. ex.</hi> ]</p>
+        </div>
+<div type="textpart" n="4">
+          <head>1197.</head>
+          <p>
+ Heinricus VI. imperator obiit. 4. Kal.
+Octobr..</p>
+        </div>
+<div type="textpart" n="5">
+          <head>1198.</head>
+          <p>
+ Phylippus rex constituitur, et Otto de Saxonia
+ei opponitur.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>1201.</head>
+          <p>
+ Terre motus factus est ad horam nonam
+4. Non. Mai.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>1202.</head>
+          <p>
+ Poto abbas quintus obiit; praefuit annis 33.
+Albero subrogatur.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>1203.</head>
+          <p>
+ Albero abbas obiit. Rudiger subrogatur.
+<pb ed="PL" n="1369B"/>
+</p>
+        </div>
+<div type="textpart" n="9">
+          <head>1206. </head>
+          <p>
+[ <hi>Hoc anno ordo fratrum Minorum sumpsit
+inicium saec. XV.</hi> ]</p>
+        </div>
+<div type="textpart" n="10">
+          <head>1208.</head>
+          <p>
+ Phylippus rex Babenberc occiditur ab Ottone
+palatino.</p>
+        </div>
+<div type="textpart" n="11">
+          <head>1209.</head>
+          <p>
+ Idem Otto a marschalco de Kalentine jugulatur.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>1210.</head>
+          <p>
+ Otto de Saxonia mortuo Phylippo consensu
+principum ab Innocentio papa coronatur, et post
+unum annum de regno dejicitur, et Fridericus filius
+Heinrici imperatoris rex constituitur.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>1216.</head>
+          <p>
+ [ <hi>Hoc anno ordo Predicatorum sumpsit inicium
+saec. XV.</hi> ]</p>
+        </div>
+<div type="textpart" n="14">
+          <head>1218.</head>
+          <p>
+ [ <hi>Hoc anno Strawbing construitur saec. XV.</hi> ]</p>
+        </div>
+<div type="textpart" n="15">
+          <head>1220.</head>
+          <p>
+ [ <hi>Hoc anno Abach erigitur saec. XV.</hi> ]</p>
+        </div>
+<div type="textpart" n="16">
+          <head>1224.</head>
+          <p>
+ [ <hi>Hoc anno Landawe construitur saec.
+<pb ed="PL" n="1369C"/>
+XV.</hi> ]</p>
+        </div>
+<div type="textpart" n="17">
+          <head>1225.</head>
+          <p>
+ Heinricus filius Friderici imperatoris
+cum filia Liupoldi ducis Austrie Nurnberc celebravit
+nuptias.</p>
+        </div>
+<div type="textpart" n="18">
+          <head>1227.</head>
+          <p>
+ Cunradus episcopus Ratisponensis obiit.
+Gotfridus praepositus subrogatur.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>1228.</head>
+          <p>
+ [ <hi>Otto filius Ludwici ducis Bawarie accingitur
+gladio Struwinge saec. XIII. ex. XIV.</hi> ]</p>
+        </div>
+<div type="textpart" n="20">
+          <head>1229.</head>
+          <p>
+ [ <hi>Ludwicus dux nascitur saec. XIII ex. XIV.</hi> ]</p>
+        </div>
+<div type="textpart" n="21">
+          <head>1231.</head>
+          <p>
+ Luodwicus dux Bawarie Chelheim occiditur.
+Liupoldus dux Austrie obiit.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>1235.</head>
+          <p>
+ [ <hi>Hainricus dux nascitur saec. XIII. ex.
+XIV.</hi> ]</p>
+        </div>
+<div type="textpart" n="23">
+          <head>1241.</head>
+          <p>
+ Tatararii destruere conantur totam ecclesiam.
+<pb ed="PL" n="1369D"/>
+--Facta est eclipsis solis 2. Non. Octobris
+circa horam nonam, et obscuratus est sol, et tenebre
+facte sunt per totam terram, et stelle apparuerunt
+manifeste.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>1242.</head>
+          <p>
+ [ <hi>Hoc anno Albertus comes de Pogen obiit
+manus saec. XV</hi> ].
+<pb ed="PL" n="1370A"/>
+</p>
+        </div>
+<div type="textpart" n="25">
+          <head>1246. </head>
+          <p>
+Ipso anno dux Austrie in die sancti Viti occisus
+est.
+</p>
+          <p>Hoc anno lantgravius Tuoringie suscepit regnum
+Romanorum, et a domno apostolico et ab aliis principibus
+spiritualibus sublimatus est in regem, et cruce
+signatus est super omnes qui imperatori consentiebant
+ cum suis fautoribus, et promovit expeditionem
+cum exercitu magno super regem filium imperatoris;
+et congressi, accepit triumphum victorie,
+et regnavit potenter domno apostolico per omnia eidem
+favente; et facta est maxima strages ei interfectio
+hominum in regnis universis; apud regiam
+civitatem Nurenberch homines frigore et nuditate
+et fame matres et parvuli miserabiliter perierunt.</p>
+</div>
+<div type="textpart" n="26">
+          <head>1247. </head>
+<p>
+            <pb ed="PL" n="1370B"/>Et idem rex in omnipotentia sua regnans,
+obiit in ebdomada prima quadragesime ipsius
+anni.</p>
+        </div>
+<p>Hoc anno cessaverunt divina in Ratisponensi dyocesi
+a domno apostolico et legato et episcopo Ratisponensi
+a legato confirmato.</p>
+<div type="textpart" n="27">
+          <head>1250.</head>
+          <p>
+ Fridericus imperator obiit.</p>
+        </div>
+<div type="textpart" n="28">
+          <head>1251.</head>
+          <p>
+ Rex Kunradus apud Ratisponam vix evasit
+mortem.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>1254.</head>
+          <p>
+ Kunradus rex filius Friderici, qui duxerat filiam
+Ottenis ducis Wawarie, obiit.
+</p>
+          <p>[ <hi>Otto dux Bavarie obiit saec. XIII. ex.</hi> ]. Muchs.</p>
+        </div>
+<div type="textpart" n="30">
+          <head>1255.</head>
+          <p>
+ [ <hi>Ludwicus et Hainricus duces Wawarie accinguntur
+gladio saec. XIII. ex. XIV.</hi> ] Chunradus
+abbas obiit. Heroldus subrogatur, Michahelis.
+<pb ed="PL" n="1370C"/>
+</p>
+        </div>
+<div type="textpart" n="31">
+          <head>1256. </head>
+          <p>
+Maria hic ducissa Brabancie occisa
+est. Duo reges sunt electi apud Franchenfurt, a majori
+parte rex Anglie, a tribus autem electoribus
+marchio Brandenburgensis, ubi etiam infinita multitudo
+principum convenerat.
+</p>
+          <p> Maria ducissa interfecta est a duce Ludwico
+marito suo. Hec scripta sunt manu Kunradi cantoris
+de Gewangesek. Fridericus.</p>
+        </div>
+<div type="textpart" n="32">
+          <head>1267.</head>
+          <p>
+ Rex Boemie habuit prelium cum ducibus
+Waubarie, et ipsam Baubariam rapinis et incendiis
+devastavit.</p>
+        </div>
+<div type="textpart" n="33">
+          <head>1269.</head>
+          <p>
+ Filius regis Chunradi in Gallia occiditur.</p>
+        </div>
+<div type="textpart" n="34">
+          <head>1271.</head>
+          <p>
+ Anna ducissa obiit. Rex Boemie cum rege
+Ungarie certamen iniit, et magna strages facta est
+<pb ed="PL" n="1370D"/>
+in Austria et etiam in Ungaria.</p>
+        </div>
+<div type="textpart" n="35">
+          <head>1273.</head>
+          <p>
+ Hoc anno venerabilis comes Rudolfus in octava
+Mychaelis electus est in regem Romanorum,
+dignus nominis et honoris. Heroldus abbas noster
+Kastello preficitur, Alhardus de Priveninge subrogatur
+Marie Magdalene.
+<pb ed="PL" n="1371A"/>
+</p>
+        </div>
+<div type="textpart" n="36">
+          <head>1275. </head>
+          <p>
+Hoc anno papa Gregorius X<hi rend="superscript">u</hi>
+          <hi rend="superscript">s</hi> apud Lugdunum
+Gallie concilium celebravit, regique Rudolfo
+obediri a christianis omnibus sub anathemate ordinavit.</p>
+        </div>
+<div type="textpart" n="37">
+          <head>1276.</head>
+          <p>
+ Domnus Alhardus abbatiam resignavit.
+Gerungus monachus noster subintravit dominica
+Reminiscere.</p>
+        </div>
+<div type="textpart" n="38">
+          <head>1278.</head>
+          <p>
+ Leo episcopus Ratisponensis obiit; domnus
+Heinricus canonicus substituitur. Hoc anno illustris
+rex Romanorum Rudolfus, manens in Austria quam
+sibi ante biennium faventibus ejusdem terre optimatibus
+subjugaverat, summo Deo permittente, nec non
+rege Ungarie cum multo suorum Sarracenorum
+exercitu adjuvante, condicto die et loco adversarium
+suum regem Bohemie cum exercitu suo innumero
+<pb ed="PL" n="1371B"/>
+gladio stravit, et de hoste suo victoriam rex
+serenissimus reportavit.</p>
+        </div>
+<div type="textpart" n="39">
+          <head>1280.</head>
+          <p>
+ Hoc anno 17. Kal. Decembris obiit venerabilis
+dominus, Magnus Albertus, quondam Ratisponensis
+ecclesiae episcopus, magister in theologia.</p>
+        </div>
+<div type="textpart" n="40">
+          <head>1281.</head>
+          <p>
+ Hoc tempore comparavimus donationem
+ecclesie Wolfespach cum advocacia judicio et piscacione
+et silva et agris, 85 libris.</p>
+        </div>
+<div type="textpart" n="41">
+          <head>1282.</head>
+          <p>
+ Hoc anno in die sancti Achatii in
+meridie sole radiante scissa est turris a summo usque
+deorsum, concussaque capella et scissa in aliqua
+parte, et semoto altari sancti Blasii ictu fulminis
+est divisum.</p>
+        </div>
+<div type="textpart" n="42">
+          <head>3.</head>
+          <p>
+ feria pentecostes venit.
+<pb ed="PL" n="1371C"/>
+</p>
+        </div>
+<div type="textpart" n="43">
+          <head>1285. </head>
+          <p>
+Gerungus abbas destituitur. Ruedgerus
+subrogatur de Sancto Emerando post ascensionem
+Domini 3. feria, qui mansit 10 diebus. Item
+eodem anno Eberhardus preficitur in die sancti Dvonisii.</p>
+        </div>
+<div type="textpart" n="44">
+          <head>1288.</head>
+          <p>
+ Hoc anno apud Coloniam magna strages
+facta est inter episcopum Coloniensem et ducem
+Brabantensem, et ceciderunt una die octo milia hominum,
+ipse quoque episcopus et sui capitanei et
+comites occiduntur.</p>
+        </div>
+<div type="textpart" n="45">
+          <head>1289.</head>
+          <p>
+ Eberhardus abbas obiit.</p>
+        </div>
+<div type="textpart" n="46">
+          <head>1290.</head>
+          <p>
+ Heinricus dux obiit. Libhardus decem diebus
+post obitum Eberhardi nondum plene elapsis in abbatem
+eligitur unanimi deliberatione et consensu,
+<pb ed="PL" n="1371D"/>
+adeo prosperum habens successum, quod in quinque
+diebus continuatim succedentibus eligitur, ac Ratispone
+confirmatur et consecratur jocunde, laudabiliter,
+feliciter et honeste.</p>
+        </div>
+<div type="textpart" n="47">
+          <head>1291.</head>
+          <p>
+ Hujus tempore missa beate Virginis privilegio
+sanctitur celebrari. Minhardus custos curiam
+solventem talentum redemit; domnus Libhardus
+<pb ed="PL" n="1372A"/>
+abbas medietatem addidit fratribus singulis diebus
+pro consolatione.</p>
+        </div>
+<div type="textpart" n="48">
+          <head>1293.</head>
+          <p>
+ Luodwicus dux obiit. Hic dedit nobis ecclesiam
+Vilshoven pro melioranda prebenda et agenda
+sollempniter anniversaria die sua.</p>
+        </div>
+<div type="textpart" n="49">
+          <head>1294.</head>
+          <p>
+ Libhardus abbatiam resignavit, et consilio
+domni episcopi domnus Engelmarus, prior Altahensis
+ecclesie, nostre ecclesie preficitur; Udalrici venit.
+Hic unanimi fratrum deliberatione et consensu instituit,
+ut prebenda defuncti fratris per ejusdem
+anni circulum pro remedio anime ejus pauperibus
+erogetur</p>
+        </div>
+<div type="textpart" n="50">
+          <head>1296.</head>
+          <p>
+ Heinricus de Rotenekke episcopus obiit; cui
+summus prepositus domnus Chunradus de Lupurch
+ die quinta sollemniter subrogatur.
+<pb ed="PL" n="1372B"/>
+</p>
+        </div>
+<div type="textpart" n="51">
+          <head>1298. </head>
+          <p>
+Minhardus custos et monachus nostre congregationis,
+vir bone indolis et multe devotionis
+quique multum bene ante ecclesie nostre fecit, in
+abbatem eligitur, domni Chunradi episcopi Ratisponensis
+et Engelmari quondam abbatis nostri consilio
+mediante. Preficitur itaque per omnia canonice, rite,
+laudabiliter et honeste.</p>
+        </div>
+<div type="textpart" n="52">
+          <head>1299.</head>
+          <p>
+ Hoc anno inimici Christi, scilicet Judei,
+fere per totum mundum cremati sunt, adeo ut pauci
+evaderent christiani, Christi sanguinem ulciscentes.
+Eodem quoque anno Albertus dux Austrie cum
+exercitu Ungarorum regem Romanorum, videlicet
+Adolfum, dolose est agressus circa Renum, et ipsum
+regem interfecit et regnum sibi usurpavit.
+<pb ed="PL" n="1372C"/>
+</p>
+        </div>
+<div type="textpart" n="53">
+          <head>1300. </head>
+          <p>
+Hoc anno maxima pestilentia animalium
+et maxime vaccarum per totum mundum suborta
+est.</p>
+        </div>
+<div type="textpart" n="54">
+          <head>1305.</head>
+          <p>
+ Mortuo Meinhardo abbate, Wernherus abbas
+in Munster subrogatur.</p>
+        </div>
+<div type="textpart" n="55">
+          <head>1309.</head>
+          <p>
+ Mortuo Wernhero abbate, Fridericus prior
+hujus ecclesie substituitur.</p>
+        </div>
+<div type="textpart" n="56">
+          <head>1310.</head>
+          <p>
+ Friderico abaciam resignante, Albertus
+monachus Sancti Emmerammi subrogatur.</p>
+        </div>
+<div type="textpart" n="57">
+          <head>1314.</head>
+          <p>
+ Hoc anno scilicet die Luce ewangeliste
+duo reges in Franchenfurt sunt electi, a majori
+parte dux Ludwicus Wawarie, a minori parte Fridericus
+dux Austrie, qui ambo a suis electoribus
+in reges sunt consecrati, et uterque se per omnes
+<pb ed="PL" n="1372D"/>
+annos regem Romanorum scribebat.</p>
+        </div>
+<div type="textpart" n="58">
+          <head>1319.</head>
+          <p>
+ Hoc anno Rudolfus dux Wawarie obiit.</p>
+        </div>
+<div type="textpart" n="59">
+          <head>1322.</head>
+          <p>
+ Hoc anno in vigilia sancti Michelis archangeli
+ predicti duo electi, scilicet rex Ludwicus dux
+Wabrie, et Fridericus dux Austrie, juxta civitatem
+Muldorf congressi sunt in prelium, et Fridericus dux
+Austrie cum suis optimatibus detentus est a rege
+<pb ed="PL" n="1373A"/>
+Romanorum Ludwico, et ibi ex utraque parte multi
+sunt interempti.</p>
+        </div>
+<div type="textpart" n="60">
+          <head>1328.</head>
+          <p>
+ Hoc anno Ludwicus rex Romanorum cum
+copioso exercitu ivit Romam, ubi consilio Romanorum
+ut dicitur deceptus, papam vel pocius antipapam
+instituit, qui ipsum in regem Romanorum consecravit;
+qui tamen post non multum temporis
+properavit ad Johannem papam XXII. qui plus quam
+18 annis Avinione sederat, cujus gracie resignato
+papatu se tradidit puniendum.</p>
+        </div>
+<div type="textpart" n="61">
+          <head>1332.</head>
+          <p>
+ Hoc anno Ludwicus imperator obsedit
+Straubing post Udalrici.</p>
+        </div>
+<div type="textpart" n="62">
+          <head>1334.</head>
+          <p>
+ Alberto abbatia resignante, Ulricus, prepositus
+et monachus hujus cenobii, preficitur; et vix
+ad medium annum supervixit. Eodem anno secundus
+<pb ed="PL" n="1373B"/>
+Ulricus, prior et monachus hujus cenobii, subrogatur.</p>
+        </div>
+<div type="textpart" n="63">
+          <head>1337.</head>
+          <p>
+ Hoc anno Ratispona fuit a quibusdam perfidis
+civibus clanculo suffossa et Ludwico cesari
+tradita; set Dei gracia et beatorum pontificum
+Wolfgangi et Erhardi meritis a tanto periculo sunt
+salvati.</p>
+        </div>
+<div type="textpart" n="64">
+          <head>1338.</head>
+          <p>
+ Hoc anno volavit multitudo locustarum.
+Eodem anno cremati sunt Judei in Straubing.</p>
+        </div>
+<div type="textpart" n="65">
+          <head>1340.</head>
+          <p>
+ Hoc anno obiit domnus Nycolaus Ratisponensis
+episcopus 5. Ydus Octobris. Quo sepulto in
+sue diocesis monasterio dicto Obern-Altach ordinis
+sancti Benedicti, domnus Hainricus de Lapide in
+possessionibus episcopii exaltatus est auxilio Ludwici
+cesaris et quorundam secularium dominorum, qui
+<pb ed="PL" n="1373C"/>
+castra episcopii sibi tradiderunt sine consensu tocius
+capituli, set precipue domni Friderici purkravii
+de Nuernberch et domni de Homberch, quorum utrique
+majorem capituli consensum in episcopi electione
+habebant. Eodem anno obiit circa festum Lucie
+virginis Johannes unicus et novissimus heres inferioris
+Wabarie; cujus ducatum possedit Ludwicus
+cesar, dux superioris Wabarie.</p>
+        </div>
+<div type="textpart" n="66">
+          <head>1342.</head>
+          <p>
+ Hoc anno tanta inundatio pluvie facta est,
+ita ut omnes fructus terre devastaret in vigilia
+Braxedis.
+</p>
+          <p>Hoc anno obiit venerabilis domnus Nykolaus, Ratisponensis
+episcopus, in die Gereonis.</p>
+<p>Hoc anno circa dominicam Esto mihi Ludwicus
+cesar Johannem ducem Karinthie, filium regis Bohemie,
+<pb ed="PL" n="1373D"/>
+de genitalium inpotencia infamatum, expulit
+a ducatu et a provincia Tyrol, ablatam quoque
+uxorem copulavit filio suo Ludwico marchioni Brandenwurgensi.</p>
+        </div>
+<div type="textpart" n="67">
+          <head>1347.</head>
+          <p>
+ Hoc anno Lwdbicus imperator obiit in
+die Maximiliani. Et eodem anno duo reges Romanorum
+sunt electi, scilicet comes Guntherus
+<pb ed="PL" n="1374A"/>
+de Swartzpurg et Karolus rex Bohemie; a majori
+parte comes de Swartzpurg electus, set per
+toxicum infectus obiit. Karolus regnavit, bene
+rexit, clerum dilexit.</p>
+        </div>
+<div type="textpart" n="68">
+          <head>1348.</head>
+          <p>
+ Hoc anno terre motus factus est in conversione
+sancti Pauli, qui Villach dejecit.</p>
+        </div>
+<div type="textpart" n="69">
+          <head>1349.</head>
+          <p>
+ Hoc anno facta est pestilencia magna in
+toto mundo. Eodem anno surrexerunt homines dicentes
+se penitere peccata sua, euntes cum vexillis
+et cum flagellis percucientes se, et perambulabant
+omnes regiones.</p>
+        </div>
+<div type="textpart" n="70">
+          <head>1350.</head>
+          <p>
+ Anno Domini 1350. Ludwicus marckrafius
+congregavit exercitum magnum et intravit Brandenburgam
+contra ducem Saxonie, qui elegerat
+quendam molendinatorem pro marckgravio in terra
+<pb ed="PL" n="1374B"/>
+que vocatur Marck, quoniam marckravius terre illius
+fuit amissus magis quam triginta annos, et dicebant
+ipsum revixisse.</p>
+        </div>
+<div type="textpart" n="71">
+          <head>1361.</head>
+          <p>
+ Hoc anno circa festum sancti Georgii martyris
+imperatrix uxor Karoli peperit filium, scilicet
+Wenczeslaum, in civitate Nuerenberch; ad cujus
+baptismum Karolus imperator omnes principes Alamannie
+convocavit, qui et venerunt. Et celebravit
+ibi honorabiliter imperialem curiam, et ibi ostendit
+reliquias imperiales. Eodem anno in vigilia Mathei
+apostoli obiit Ludwicus marckgrafius dux Bawarie.</p>
+        </div>
+<div type="textpart" n="72">
+          <head>1364.</head>
+          <p>
+ Hoc anno in die Bonifacii Stephanus dux
+Wabarie et filii sui Stephanus et Fridericus obsederunt
+civitatem Mueldorf, cupientes eam expugnare.
+<pb ed="PL" n="1374C"/>
+Et in die beati Augustini ab obsidio cum magno
+exercitu recesserunt in Prawnowe. Cum quibus
+Rudpertus comes palatinus et dux Wabarie, purkravius
+de Nurnberch et quam plures et innumerabiles;
+et volebant pugnasse cum Rudolfo duci Austrie, qui
+dedit fugam de Ried ad partes suas.</p>
+        </div>
+<div type="textpart" n="73">
+          <head>1368.</head>
+          <p>
+ Ulrico abbacia resignante, Fridericus infirmarius
+ecclesie nostre substituitur, Barbare virginis
+et martiris.
+</p>
+          <l>Anno milleno ter centum ter quater uno</l>
+<l>Austria quos pavit, hos ense Babaria stravit,</l>
+<l>Martiris in festo Theodori; sic memor esto.</l> 
+<l>Gamelstorf villa felicior ergo sit illa.</l> 
+<l>
+<pb ed="PL" n="1374D"/>Sunt M, C trinum, duplex X, l quoque binum.</l> 
+<l>Wenczeslayque jugum cadit Austria sub Wabarinum.</l> 
+<l>Ut valeas esse monachus, tibi crede necesse</l>
+<l>Rostrum porcinum, et dorsum fac asininum,</l>
+<l>Osque columbinum, cor ovinum, crusque bovinum.</l> 
+</div>
+      </div>
+
+<div type="textpart" n="6">
+        <head>ANNALES AUGUSTANI MINORES.</head>
+
+<pb ed="PL" n="1375"/>
+<div type="textpart" n="1">
+          <head>1137. </head>
+<p>
+            <pb ed="PL" n="1375A"/>Lotharius tercius imperator 2. Nonas Decembris
+obiit. Cunradus genere Suevus forimsito
+ anno eligitur, et regnavit annis 14. Hic prius
+a quibusdam contra Lotharium in regem electus,
+in Italiam fugere compulsus, postmodum rex efficitur.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>1146.</head>
+          <p>
+ Hac tempestate quidam in specie bona,
+griseorum scilicet habitu, Augustam intrans, zodorum
+et psalmistam se nominat, et in principe demoniorum
+multa signa fatiens totam in se convertit
+Alamanniam.</p>
+        </div>
+<div type="textpart" n="3">
+          <head>1147.</head>
+          <p>
+ Chuonradus rex et Ludewicus rex Francie
+cum multis christianis Jerosolimam et contra Sarracenos
+proficiscentes, nichil proficiunt.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>1150.</head>
+          <p>
+ Rex a Jerosolimis revertitur, multis christianis
+<pb ed="PL" n="1375B"/>
+a barbaris captis et occisis.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>1152.</head>
+          <p>
+ Kuonradus rex obiit. Fredericus filius fratris
+sui eligitur. Walterus episcopus senio confectus
+deponitur. De electione episcopi dissensio inter canonicos
+et ministeriales ecclesie orta, coram Frederico
+rege canonicis est adjudicata. Cujus etiam
+interventu Chuonradus natione Suevus eligitur.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>1156.</head>
+          <p>
+ Fredericus rex cum expeditione Romam
+pergens, ab Adriano papa imperator consecratur.
+Magister Arnoldus a papa suspendi praecipitur. Spoletum
+ab imperatore capitur et vastatur. Mediolanum
+hostis regni pronuntiatur.
+</p>
+          <p>Discordia inter episcopum et canonicos Augustenses
+oritur; papa ab utrisque appellatur.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>1158.</head>
+          <p>
+ Fridericus imperator iterum cum expeditione
+<pb ed="PL" n="1375C"/>
+Italiam perlustrans, Cremam obsidet et capit,
+Mediolanum in deditionem recipit. Scisma inter
+sacerdotium et regnum oritur.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>1162.</head>
+          <p>
+ Fredericus imperator Italiam tertio cum
+expeditione vastans, Mediolanum, quia pactum frustraverat,
+funditus evertit in Kalendis Marcii, scismate
+adhuc durante.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>1164.</head>
+          <p>
+ Pugna inter Fridericum ducem, filium regis
+Chunradi, et Welfonem juniorem in Tuingen.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>1166.</head>
+          <p>
+ Fredericus imperator quarto cum maxima
+expeditione Romam usque progressus, post infinitam
+Romanorum caedem ecclesiam sancti Petri invasit
+et destruxit, ac ibidem mense Augusto castra
+figente, maxima clades, nostris inaudita seculis,
+<pb ed="PL" n="1375D"/>
+Teutonicos invadens, Welfonem et Fridericum duces,
+et pene omnes occidit principes. Eodem anno
+tota Italia imperatori rebellis, et cum paucissimis
+per montem Cillenii eum fugere coegit.
+<pb ed="PL" n="1376A"/>
+</p>
+        </div>
+<div type="textpart" n="11">
+          <head>1167. </head>
+          <p>
+Cuonradus Augustensis episcopus obiit:
+Hartwicus eligitur in Kalendis Novembribus, secunda
+fere hora noctis quae est omnium sanctorum,
+imperatore adhuc in Italia manente.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>1169.</head>
+          <p>
+ Arnoldus Maguntinus archiepiscopus in Kalendis
+Julii Maguntiae in ecclesia sancti Jacobi occiditur.
+Rudolfus et Cristanus discorditer eliguntur.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>1174.</head>
+          <p>
+ Fridericus imperator quintam expeditionem
+per montem Cillenii in Italiam ducens, Sicusim
+unde prius clanculum recesserat incendit, Astam
+ in deditionem recipit. Paleam, que Alexandria,
+obsidet nec capit; in vigilia pasche cum
+maxima clade suorum ab ea recedit, scismate adhuc
+durante.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>1177.</head>
+          <p>
+ Scisma quod 19 annos duraverat, papa
+<pb ed="PL" n="1376B"/>
+Alexandro et imperatore Friderico Venetiis convenientibus
+terminatur. Suburbium Auguste, ecclesia
+sancti Mauricii et ecclesia sancti Petri igne sunt
+consumptae.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>1179.</head>
+          <p>
+. . . . Hartwicus episcopus ma. . . ecclesiarum
+novis super. . . . . ravit hoc ipso cui
+interfuerunt 290. . . episcopi.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>1181.</head>
+          <p>
+ Heinricus dux Bawariae et Saxoniae, quia
+reus majestatis dicebatur, sine difficultate imperii
+deponitur. Otto palatinus dux efficitur.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>1183.</head>
+          <p>
+ Imperator pentecosten Ratispone cum Ottone
+duce celebrat. Idem Otto dux post paucos dies
+in castro Phullendorf obiit. Longobardi in Constantia
+in gratiam recipiuntur. Ecclesia sancti Oudalrici
+Augustae combusta est.
+<pb ed="PL" n="1376C"/>
+</p>
+        </div>
+<div type="textpart" n="18">
+          <head>1184. </head>
+          <p>
+Hartwicus Augustensis episcopus 8. Kal.
+Februarii obiit. Udelscalcus eodem die eligitur.
+Eodem anno filii imperatoris, quorum alter rex,
+alter dux fuit, militiae cingulo Maguntiae potiuntur
+in pentecosten, patre et matre praesentibus. Eodem
+anno Cristanus archiepiscopus Maguntinus obiit.
+Chunradus restituitur.</p>
+        </div>
+<div type="textpart" n="19">
+          <head>1185.</head>
+          <p>
+ Filio imperatoris Heinrico regi Constantia
+filia Siculi regis Augustae in palatio episcopi 4. Kal.
+Novembris juramento firmatur. Sequenti anno</p>
+        </div>
+<div type="textpart" n="20">
+          <head>1186.</head>
+          <p>
+ nuptiae Mediolani celebrantur.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>1187.</head>
+          <p>
+ Ecclipsis solis ab hora sexta in horam nonam
+est facta. Eodem anno gens barbarorum Salhadino
+duce Jerosolimam et dominicam crucem capit.
+Eodem anno imperator et filius ejus dux cum multis
+<pb ed="PL" n="1376D"/>
+principibus zelo Christi crucem in ultionem ejus
+Maguntiae 6. Kal. Aprilis accipiunt. Philippus Coloniensis
+archiepiscopus in gratiam ibi recipitur.
+<pb ed="PL" n="1377A"/>
+</p>
+        </div>
+<div type="textpart" n="22">
+          <head>1188. </head>
+          <p>
+Heinricus prius dux, non recepto ducatu,
+in gratiam redit.</p>
+        </div>
+<div type="textpart" n="23">
+          <head>1208.</head>
+          <p>
+ Hoc anno 11. Kal. Julii rex Philippus in
+Babenberc occiditur.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>1237.</head>
+          <p>
+ Hoc anno factus est terre motus magnus,
+ita ut concuterentur templa et structura lapidae 16.
+Kal. Octobris in die sanctorum martirum Luciani
+et Gemelliane post diluculum ante primam missam.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>1241.</head>
+          <p>
+ Hoc anno factae sunt tenebre Nonis Octobris,
+die dominico post meridiem, Fidis virginis.</p>
+        </div>
+<div type="textpart" n="26">
+          <head>1246.</head>
+          <p>
+ Hoc anno matrimonium inter domnum Conradum
+Romanorum in regem electum, et filiam ducis
+Bawarie contractum est.
+</p>
+          <p>Hoc anno Nonis Augusti, die videlicet sancti
+<pb ed="PL" n="1377B"/>
+Oswaldi regis illustris, Conradus Romanorum in
+regem electus cum domno Heinrico lantgravio Thuringiae,
+ordinatis et instructis utrimque aciebus,
+prope Frankenfurt bello congressus, in fugam cum
+suis versus est; et sequenti anno</p>
+        </div>
+<div type="textpart" n="27">
+          <head>1247.</head>
+          <p>
+ predictus lantgravius Thuringiae mortuus
+est. Post cujus obitum domnus Wilhelmus comes
+Hollandie in regem electus est. Siboto Augustanus
+episcopus episcopatum resignavit, succedente
+sibi filio comitis de Dilingen.</p>
+        </div>
+<div type="textpart" n="28">
+          <head>1256.</head>
+          <p>
+ Hoc anno Ludowicus dux Bawarie occidit
+uxorem suam Mariam, filiam ducis Brabentie, die
+Antonii 16. Kal. Febr.
+</p>
+          <p>Valde negligens est clerus hujus ecclesie, qui
+acta imperatorum et principum in presenti genealogia
+<pb ed="PL" n="1377C"/>
+sic vacare permittit, predecessorum vestigia in
+procedendo nullatenus inmitando, quis usque modo
+satis eleganter et diserte scripserunt.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>1271.</head>
+          <p>
+ Hoc anno venerabili domino Hartmanno
+comite de Diligen regente episcopatum Augustensem,
+et ecclesia Romana post decessum Clementis
+pape quarti carente tunc anno quarto pontifice, in
+Suevia et per omnes circumjacentes provintias tanta
+fames invaluit, ut in eadem civitate modius tritici
+pro 4 libris, modius siguli pro 3 libris et 4 solidis,
+medius ordei pro 35 solidis, modius avene pro 24
+solidis denariorum Augustensium venderentur, et
+plurimi pauperes famis angustiati miseria quasi
+exanimes, et plures inveniebantur mortui in plateis.
+</p>
+          <p>
+            <pb ed="PL" n="1377D"/>1278 Hoc anno feria sexta septimo Kalend. Septembris
+facta est pugna inter dominum Ruodolfum
+de Habsburk regem Romanorum ex una, et dominum
+Otacrum regem Bohemie ex altera parte, juxta
+civitatem Marchegge, occisusque est rex Bohemiae
+et ceciderunt cum eo. . . . . milia.</p>
+        </div>
+<div type="textpart" n="30">
+          <head>1279.</head>
+          <p>
+ Hoc anno feria septima hebdomade pentecostes
+<pb ed="PL" n="1378A"/>
+<note>(Mai. 27)</note> hora matutina exortus est ignis
+sevissimus ex domo institoris juxta vicum Stezenbach,
+de quo plurime domus trans Licum purum et
+omnes intermedie domus tam intra muros quam in
+suburbio harene cremabantur, et non solum structure
+lignee, verum etiam octo domus lapidee sunt
+exuste, in quibus homines promiscui sexus plures
+quam centum perierunt, quorum alii suffocati, alii
+omnino combusti reperiebantur.--Eodem anno
+tanta fuit habundantia frugum, quod modius siliginis
+pro 4 solidis Augustensibus vendebatur.</p>
+        </div>
+<div type="textpart" n="31">
+          <head>1285.</head>
+          <p>
+ Hoc anno Tartari Ungariam invaserunt
+circa purificationem, et terram per totam quadragesimam
+potenter occupantes, infinitos populos occidunt.
+Tandem a principibus Hungarie quasi totus
+<pb ed="PL" n="1378B"/>
+eorum exercitus interimitur. Pestilentia pecudum
+solito major per totam estatem duravit, ita ut in
+Augusta non decima pars vaccarum remaneret viva.
+Eodem etiam anno cesar in Wetfelaria combustus
+est Nonas Julii sabbato in die Willibaldi. Judei
+quoque in Monako tempore autumpnali pro occisione
+cujusdam pueri promiscui sexus 132 comburuntur.</p>
+        </div>
+<div type="textpart" n="32">
+          <head>1288.</head>
+          <p>
+ Hoc anno domnus Wolfhardus electus ecclesie
+Augustensis, vacante sede Moguntina per
+domnum Hugonem filium comitis silvestris et domnum
+Wernherum de Lewenstein canonicos, transmissos
+ex parte capituli Moguntinensis ecclesie, in
+monasterio sancte Marie Augustensis cum magna
+<pb ed="PL" n="1378C"/>
+sollempnitate in episcopum confirmatur 15. Kal.
+Septembris.</p>
+        </div>
+<div type="textpart" n="33">
+          <head>1296.</head>
+          <p>
+ Hoc anno 6. Kal. Maii fraudulenter obsessum
+est castrum quod dicitur Mergartau a
+Baveris, scilicet a C. de Haldenberch. Qui eodem
+anno patruum suum dictum de Losbach fraudulenter
+occidit in Lausperch.</p>
+        </div>
+<div type="textpart" n="34">
+          <head>1298.</head>
+          <p>
+ Hoc anno Adolfus Romanorum rex per
+domnum Albertum ducem Austrie in bello cum multis
+aliis interemptus est juxta Wormaciam, in campo
+qui dicitur Haselbuhel secunda die mensis Julii.
+Idem etiam Albertus mox in regem electus, 10 annis
+cum magna potestate regnavit, ac demum interfectus
+crudeli morte decessit.</p>
+        </div>
+<div type="textpart" n="35">
+          <head>1302.</head>
+          <p>
+ Eclipsis lune universalis Felicis in Januario
+<pb ed="PL" n="1378D"/>
+die dominico <note>( <hi>Jan.</hi> 14.)</note> ad noctem sub matutinis
+fratrum.</p>
+        </div>
+<div type="textpart" n="36">
+          <head>1308.</head>
+          <p>
+ Hoc anno Albertus rex Romanorum per
+Johannem fratuelem suum tribus vulneribus transfixus,
+morte subitanea et improvisa vitam finivit in
+die apostolorum Philippi et Jacobi <note>( <hi>Mai.</hi> 1.)</note>
+        </p>
+        </div>
+<div type="textpart" n="37">
+          <head>1310.</head>
+          <p>
+ Eclipsis solis valida in fine Januarii quod est
+<pb ed="PL" n="1379A"/>
+in vigilia Brigide, circa horam vespertinam,
+die sabbati.</p>
+        </div>
+<div type="textpart" n="38">
+          <head>1311.</head>
+          <p>
+ Anno Domini 1311 in die Egidii <note>( <hi>Sept.</hi> 1.)</note>
+hora vespertina venit grando super Augustam, et
+ceciderunt lapides globosi et magni quasi vitella
+ovorum, ex quorum impetu fracta fuerunt pro magna
+parte omnia tecta domorum de scindulis facta.
+Et vitra in fenestris ecclesiarum versus aquilonem
+totaliter comminuta fuerunt. Fructus arborum percussi
+et excussi quasi omnes. Item in ortis gramina
+et olera omnino destructa, et capita caulium usque
+ad magudarim amputata. Mira dico: quidam civis
+invenit in pomario suo sub arbore quadam 30 passeres
+percussos et mortuos. Similiter in agris bene
+100 grues inventi sunt mortui, qui portabantur in
+<pb ed="PL" n="1379B"/>
+foro Perlaici ad vendendum. Eodem anno karistia
+<pb ed="PL" n="1380A"/>
+magna fuit. In tempore messis vendebatur modius
+siliginis in Augusta pro 26 solidis. Et post messem
+cepit crescere pretium annone de septimana in septimanam,
+ita quod circa festum Michahelis modius
+siguli dabatur pro 42 solidis denariorum.</p>
+        </div>
+<div type="textpart" n="39">
+          <head>1312.</head>
+          <p>
+ Eclipsis solis particularis sexta die Julii,
+quod est in octava apostolorum Petri et Pauli, ante
+horam prandii, feria quinta.</p>
+        </div>
+<div type="textpart" n="40">
+          <head>1321.</head>
+          <p>
+ Eclipsis solis universalis et tenebre super
+faciem terre per totam Alemanniam in Junio in die
+Johannis et Pauli, sub missa magna, feria sexta
+<note>( <hi>Jun.</hi> 26)</note>.</p>
+        </div>
+<div type="textpart" n="41">
+          <head>1457.</head>
+          <p>
+ Intoxicatus est dulcissimus rex Ladizlaus,
+Ungarie et Bohemie rex, in Praga innocenter; qui
+vix 18 annos complevit.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

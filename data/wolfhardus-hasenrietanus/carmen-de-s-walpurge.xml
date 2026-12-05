@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Carmen de S. Walpurge</title>
+      <author><persName>Wolfhardus Hasenrietanus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Wolfhardus Hasenrietanus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">129</biblScope>
+        <biblScope unit="column" from="897B" to="898B"/>
+        <idno type="mlat-text">9320</idno>
+        <idno type="mlat-source">WolHas.CaDeSWa</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1613/4293/9320"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Carmen de S. Walpurge</head>
+
+<l>
+<pb ed="PL" n="897B"/>Filia regis erat, sed egenam se faciebat</l>
+<l>Dives ut in Christo regnaret semper in ipso;</l>
+<l>Quam sit chara Deo monstrant miracula crebro;</l>
+<l>
+<pb ed="PL" n="898B"/>Quae meritis ejus confert de virgine natus,</l>
+<l>Ex ejus tumba manat sacra pectoris unda</l>
+<l>Servae namque Dei lux splenduit illa . . . .</l> 
+
+</div>
+</div></body></text></TEI>

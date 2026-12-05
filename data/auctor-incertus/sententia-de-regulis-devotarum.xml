@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Sententia de regulis devotarum</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">88</biblScope>
+        <biblScope unit="column" from="1071A" to="1072A"/>
+        <idno type="mlat-text">8312</idno>
+        <idno type="mlat-source">AucInc.SeDeReD</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/3301/8312"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Sententia de regulis devotarum</head>
+<p>
+          <pb ed="PL" n="1071A"/>Nemo ad eas vadat visitandas nisi qui habebit ibi
+matrem, vel sororem, aut filiam, et propinquas, et
+consobrinas, sive matrem filiorum suorum. Si autem
+necessitas fuerit ut videant eas, ut antequam renuntiarent
+saeculo, intrarent in monasterium, paterna
+debetur eis haereditas: aut aliqua causa manifesta
+est, mittent cum eis probatae virum aetatis ac vitae:
+videbunt eas, ut pariter revertentur. Nemo vadat ad
+illas, nisi quos supra diximus. Si eas videre voluerint,
+<pb ed="PL" n="1072A"/>
+primum facient renuntiare patri monasterii, et
+ille mittet ad seniores, qui in ministerium virginum
+delegati sunt: qui occurrentes eis, et cum ipsis videbunt
+quas necesse habuerint, cum omni disciplina
+et timore Dei. Cumque eas viderint, non eis loquentur
+de rebus saecularibus. Quicunque de his mandatis
+praeterierit, absque ulla recrastinatione negligentiae
+atque contemptus, aget publice poenitentiam, ut
+possidere valeamus regna coelorum.
+</p>
+</div>
+</div></body></text></TEI>

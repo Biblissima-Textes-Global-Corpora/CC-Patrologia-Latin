@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola ad Odericum Vindocinensem</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">151</biblScope>
+        <biblScope unit="column" from="697A" to="698B"/>
+        <idno type="mlat-text">10410</idno>
+        <idno type="mlat-source">AucInc.EpAdOdV</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5376/10410"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola ad Odericum Vindocinensem</head>
+<p>
+          <pb ed="PL" n="697A"/>Domno suo abbati O. frater R. orationes in
+Christo.</p>
+<p>Pater charissime, scire vos volumus quod codicem
+de quo audivistis, pretio magno a Martino, qui est
+modo praesul, comitissa emit. Una vice libri causa
+<pb ed="PL" n="697B"/>
+centum oves illi dedit; altera vice causa ipsius libri
+unum modium frumenti, et alterum sigalis, et tertium
+<pb ed="PL" n="698A"/>
+de milio. Iterum hac eadem causa centum oves;
+altera vice quasdam pelles martirinas. Cumque separavit
+se a comite, quatuor libratas, ovium emendi
+causa, ab illa accepit. Postquam autem requisivit
+<pb ed="PL" n="698B"/>
+denarios, ille conqueri coepit de libro. Illa statim
+dimisit illi quod sibi debebat.
+
+</p>
+      </div>
+</div></body></text></TEI>

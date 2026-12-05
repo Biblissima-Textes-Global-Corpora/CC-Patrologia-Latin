@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Praelocutio in concilio Ravennate</title>
+      <author><persName>Joannes IX</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Joannes IX</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">131</biblScope>
+        <biblScope unit="column" from="39B" to="40B"/>
+        <idno type="mlat-text">9337</idno>
+        <idno type="mlat-source">JoaIx.PrInCoR</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1622/4309/9337"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>
+<pb ed="PL" n="39B"/> <hi>Praelocutio pontificis.</hi> 
+</head>
+<p>Quia, divina inspirante misericordia, vestra nobiscum
+convenit fraternitas, ut nutu sancti Spiritus,
+qui suis nunquam deest fidelibus, communi omnium
+vestrum consultu, fratres charissimi, ea quae necessaria
+sanctae Dei Ecclesiae praevidimus, una cum
+spirituali filio nostro, gloriosissimo videlicet imperatore
+Lamberto, et vestro sancto collegio, et quae
+nocivo surculo pullulare conabantur in agro sanctae
+Ecclesiae, canonico sarculo eradicare studeamus,
+quae capitulatim annotata sunt, si omnibus placent,
+in conspectu omnium legantur, examinentur, et
+examinata manibus omnium pro futura memoria
+roborentur, ne ulli unquam sine status sui periculo
+eadem violare liceat, sed rata et firma in perpetuum
+<pb ed="PL" n="40B"/>
+consistant ad statum et munimen sanctae Dei
+Ecclesiae, ad salvationem omnium fidelium per Dei
+misericordiam.</p>
+<p>
+            <emph> <hi>Responsio.</hi> </emph>
+          </p>
+        <p>Immensas Deo Salvatori nostro laudes referimus,
+qui talem vos praefecit Ecclesiae ejus opportunitatem
+decernere, ut omne ab ea zizanium eradicare conemini,
+prout in hac S. synodo cunctis nationibus
+apertis declaratur indiciis. Capitula etiam quae pro
+generali omnium cautela ad robur et munimen
+sanctae Ecclesiae conscripta sunt, si vestrae placet
+pietati, legantur, qualiter per ea omnes doceamur
+quae observare, vel quae cavere debeamus, ne in aliquo
+a regulis sanctorum Patrum, quod Deus avertat,
+deviare inveniamur.
+</p>
+</div>
+</div></body></text></TEI>

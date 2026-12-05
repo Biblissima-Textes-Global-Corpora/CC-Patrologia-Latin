@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Epistola</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1846">1846</date>
+        <biblScope unit="volume">50</biblScope>
+        <biblScope unit="column" from="1213A" to="1214A"/>
+        <idno type="mlat-text">7540</idno>
+        <idno type="mlat-source">AucInc.Episto43</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/2554/7540"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Epistola</head>
+<p>
+          <pb ed="PL" n="1213A"/>Domino sancto ac venerabili fratri et compresbytero
+nostro Philoni Eucherius episcopus salutem in
+Domino dicit.</p>
+<p>Quaeso charitatem et dilectionem tuam, quam habes
+perfectam in Domino, ut digneris te fatigare usque
+ad monasterium Insulae Barbarae, et videas et
+exhorteris fratrem nostrum Maximum abbatem, qui
+praeest ipsi monasterio, quia pervenit ad nos quod
+velit ex eo discedere, et fratres suos deserere, eo
+quod multi propter metum gentium oblationes suas
+subtraxerint, quas pro Dei intuitu dare consuerant.
+Sed si nos vivimus et sani revertimur, tantum illi
+<pb ed="PL" n="1214A"/>
+vel monachis suis in Dei nomine disponimus ministrare,
+ut nihil egere videantur. Hoc tamen specialius
+peto ab ipso fratre nostro, ut domum pensilem
+quam jussimus fieri nobis praeparet et membranas.
+Quia, si Deus annuit, Quadragesimam in Insula cum
+ipso tenere disponimus, ut opus coeptum ibidem pariter
+residentes expediamus. Interim trecentos modios
+annonae et ducentos modios vini, ducentas libras
+casei et centum libras olei, ordina ipsi dari, ut
+cum per nostram oblatiunculam ipse una cum congregatione
+sua reficitur, nobis reditus cum sospitate
+ipsis orantibus a Domino tribuatur.
+
+</p>
+      </div>
+</div></body></text></TEI>

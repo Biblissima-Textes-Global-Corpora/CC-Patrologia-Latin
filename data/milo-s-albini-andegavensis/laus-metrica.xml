@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Laus metrica</title>
+      <author><persName>Milo S. Albini Andegavensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Milo S. Albini Andegavensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">163</biblScope>
+        <biblScope unit="column" from="27C" to="28C"/>
+        <idno type="mlat-text">10789</idno>
+        <idno type="mlat-source">MiSAlAn.LauMet</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2159/5751/10789"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Laus metrica</head>
+
+<l>
+<pb ed="PL" n="27C"/>Magnificandus et omnicotendus ubique timendus,</l>
+<l>Justitiae fidem qui Petri continet aedem,</l>
+<l>Nomine Paschalis venerandus vir specialis,</l>
+<l>Lux, decus Ecclesiae, caput orbis, imago Sophiae,</l>
+<l>Examen juris, pia forma sequenda futuris,</l>
+<l>Cujus ad adventum terror fregit Beneventum.</l> 
+<l>Sit per eum salvus quem Virginis edidit alvus.</l> 
+<l>Si genus et speciem dialectica cuncta novaret,</l>
+<l>Magnus Aristoteles si scire suum repararet.</l> 
+<l>Tullius et Plato si surgant fonte renato;</l>
+<l>
+<pb ed="PL" n="28C"/>Si de Parnasso transferret carmina Naso,</l>
+<l>Magnificandus ut es, vix dignum laude sonarent</l>
+<l>Nobilitate tui generis nimis es specialis,</l>
+<l>Moribus et vita magis es quam pontificalis</l>
+<l>Roma caput mundi si praemunita fuisset,</l>
+<l>Sedis apostolicae tibi pridem jura dedisset,</l>
+<l>Justitiae legi tua vox nihil ante tulisset.</l> 
+<l>In Samio summo bivio sic vita regatur.</l> 
+<l>Ne leve laeva levet, levitatem dextra sequatur.</l> 
+
+</div>
+</div></body></text></TEI>

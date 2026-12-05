@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta</title>
+      <author><persName>Rotbertus Londinensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Rotbertus Londinensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">141</biblScope>
+        <biblScope unit="column" from="1441A" to="1442A"/>
+        <idno type="mlat-text">9910</idno>
+        <idno type="mlat-source">RotLon.Charta10</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1828/4878/9910"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta</head>
+<p>
+          <pb ed="PL" n="1441A"/>Notum sit omnibus, tam praesentibus quam futuris
+per succedentia tempora fidelibus, quod ego
+Rotbertus, abbas Gemmeticensium prius, postmodum
+vero sanctae Landoniorum sedis praesul factus,
+dederim librum hunc sanctae Mariae in hoc mihi
+commisso monachorum Sancti Petri coenobio, ad
+honorem sanctorum quorum hic mentio agitur, et
+ob memoriale mei, ut hic in perpetuum habeatur.
+<pb ed="PL" n="1442A"/>
+Quem si quis vi, vel dolo, seu quoquo modo isti
+loco subtraxerit, animae suae, propter quod fecerit,
+detrimentum patiatur, atque de libro viventium deleatur,
+et cum justis non scribatur; et severissima
+excommunicatione damnetur, qui vel unum de palliis
+quae dedi isti loco, subtraxerit, sive alia ornamenta,
+candelabra argentea, seu aurum de tabula.
+Amen.
+</p>
+</div>
+</div></body></text></TEI>

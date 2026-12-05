@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Confessio Ebbonis</title>
+      <author><persName>Ebbo Rhemensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Ebbo Rhemensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1852">1852</date>
+        <biblScope unit="volume">116</biblScope>
+        <biblScope unit="column" from="9D" to="12A"/>
+        <idno type="mlat-text">9065</idno>
+        <idno type="mlat-source">EbbRhe.ConEbb</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1539/4042/9065"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Confessio Ebbonis</head>
+<p>
+          <pb ed="PL" n="9D"/>Ego Ebo indignus episcopus, recognoscens fragilitatem
+meam et pondera peccatorum meorum, testes
+confessores meos, Aiulfum videlicet archiepiscopum,
+et Badaradum episcopum, necnon et Modoinum episcopum,
+constitui mihi judices delictorum meorum,
+<pb ed="PL" n="10D"/>
+et puram ipsis confessionem dedi, quaerens remedium
+poenitendi, et salutem animae meae, ut recederem
+ab officio et ministerio pontificali, quo me recognosco
+esse indignum, et alienum me reddens pro
+reatibus meis, in quibus peccasse secreto ipsis confessus
+<pb ed="PL" n="11A"/>
+sum. Eo scilicet modo, ut ipsi sint testes alium
+succedendi et consecrandi subrogandique in loco
+meo qui digne praeesse et prodesse possit Ecclesiae,
+cui hactenus indigne praefui. Et ut inde ultra nullam
+<pb ed="PL" n="12A"/>
+repetitionem aut interpellationem auctoritate
+canonica facere valeam, manu propria mea subscribens
+firmavi. Ebo quondam episcopus subscripsi.
+</p>
+</div>
+</div></body></text></TEI>

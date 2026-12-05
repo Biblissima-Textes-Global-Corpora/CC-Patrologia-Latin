@@ -1,0 +1,1574 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Gesta episcoporum Tullensium</title>
+      <author><persName>Auctor incertus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Auctor incertus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">157</biblScope>
+        <biblScope unit="column" from="447" to="476A"/>
+        <idno type="mlat-text">10581</idno>
+        <idno type="mlat-source">AucInc.GeEpTu</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/869/5545/10581"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"><citeStructure match="./div[@type='textpart']" use="@n" unit="textpart2" delim="."/></citeStructure>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1" subtype="editorial-note">
+          <head>NOTA.</head>
+<p>Tullensium episcoporum brevis Historia usque ad a. 1107, quo Pibo episcopus obiit, producta quin uni
+eidemque debeatur scriptori non video cur dubitemus. Eadem namque narrandi ratio, idem dicendi
+genus ubique occurrit, et codices quos novimus omnes, si unum mancum excipias, hunc attingunt annum.
+Qui vero Adsoni, Widrico aliisque scriptoribus Tullensibus libri partem tribuerunt, historiam ex illorum
+scriptis, ut post videbimus, interpolatam ante oculos habuerunt.--Gestorum auctor, qui saec. XII
+incipiente vixisse videtur, procul dubio Tullensis sive monachus sive clericus, quae antea de rebus Tullensibus
+scripta erant, una brevi serie comprehendit et quantum potuit supplevit. Adsonis librum De vita et
+miraculis sancti Mansueti, Vitas sancti Apri, sancti Gerardi, auctore Widrico, sancti Brunonis,
+auctore Wiberto partim exscripsit, partim lectores ad eas remisit; fortasse etiam Vitam Udonis ante
+oculos habuit, quam pro parte Gestis his inseruit. Praeterea ubique potissimum diplomata et chartas
+adhibuit, donationes et fundationes enotavit. Quibus ubi destitutus erat fontibus, traditionem quamdam
+secutus esse videtur. Quo factum est ut priorum episcoporum Historia satis sit incerta et erroribus gravibus
+foedata, praesertim vero temporum ratio ita turbata, ut certum stabilire ordinem sit difficillimum.
+Ideo ne catalogos quidem antiquiores auctor habuisse videtur. Adso quidem jam <hi>Gesta praecedentium
+Leucorum urbis antistitum</hi> affert, quae tamen, sive fuerint deperdita, sive iisdem erroribus
+repleta, nostrum nihil fere docuerunt; certe de primis episcopis nonnisi Adsonis librum fide indignum
+exscripsit. Postea quoque ubi res bene compertas habere potuit, brevitate studens multas easque
+graviores res praetermisit, ita ut etiam Pibonis acta nonnisi breviter perstringat et quas cum Heinrico IV
+imperatore habuit contentiones vix verbo tangat.</p>
+<p>Sincera haec episcoporum Tullensium Acta ex codice Camberonensi edidit Martene Thes. III, p. 991.
+Eumdem, ut videtur.</p>
+<p>1) Hagae comitum Nro. 274ª. invenit Bethmannus noster atque cum editis contulit. Librum membr. in
+4<hi rend="superscript">t</hi>º saeculo XIII nitide et satis accurate scriptum huic editioni fundamento posui.</p>
+<p>2) Codicem olim S. Mansueti Tullensis, quem Martene vidit, Calmet <note>(I. Probb. p. 83--166)</note> exprimi
+fecit, Nanceii in bibliotheca viri Cl Noel notarii publici asservatum in usus nostros converti. Codex
+membr. in 4<hi rend="superscript">t</hi>º s. XII scriptus, jam foliis 134 constat et textum multis locis auctum et interpolatum, praeterea
+integras S. Mansueti, Apri, Gerardi, Brunonis Vitas habet insertas. Quo factum est ut magis rerum
+Tullensium scriptorum collectionem quam gesta exhibere videatur. Liber jam Martenii tempore in fine
+mutilus in Brunonis Vita, 1, 12 deficit.</p>
+<p>3) Parisiis in bibliotheca regia inter Baluzii collectanea Armoire V, paq. 5, Nr. 2 alterius codicis sancti
+Mansueti apographum asservatur, quod cum 2 in multis convenit, interdum vero solum veram lectionem
+servavit neque Vitas illas integras inseruit. Quorum loco alia partim ex iisdem vitis partim aliunde hausta
+addita sunt. Neque tamen hunc textum uberiorem, sed breviorem codicis Hagensis genuinum auctoris
+esse opus persuasum habeo. Nam eodem modo ejusmodi historias auctas esse saepe vidimus; cur vero
+librarius haec omisisset, intellegi nequit. Accedit quod plerumque fontes satis notos in his additamentis
+adhibitos videmus, Vitas sancti Gerardi, Brunonis, quas Gestorum auctor se exscribere nolle diserte
+dicit. Ita fortasse etiam quae in Udonis historia adduntur ex ipsius vita, Riquini jussu scripta, sunt inserta.</p>
+<p>His subsidiis fulta editio nostra textum exhibet puriorem, quem adnotationibus necessariis illustrare
+conatus sum.</p>
+<p>
+            <emph>G. WAITZ.</emph>
+</p>
+</div>
+      <div type="textpart" n="2">
+        <head>APPEND. AD PIBONEM. INCIPIT CATALOGUS PONTIFICUM TULLENSIUM A BEATO MANSUETO ET DEINCEPS.</head>
+
+<pb ed="PL" n="447"/>
+<p>
+          <pb ed="PL" n="447A"/>Licet sanctorum omnium virtutes et exempla
+merito semper sint recolenda et memoriae commendanda
+juxta scripturae vocem: <hi>Sapientiam sanctorum
+narrant omnes populi, et laudem eorum nuntiat
+ecclesia <note>(Eccli. XLIV, 15)</note>
+          </hi>: illorum tamen crebrius
+nobis sunt gesta revolvenda, quorum reliquias possidemus.
+Igitur quia de actis pontificum Leucorum,
+prout Dominus dederit, scribere ad memoriam posterorum
+decernimus, ab ipso primo ejusdem civitatis
+patre ac praesule exordium sumamus.</p>
+<div type="textpart" n="1">
+          <head>2.</head>
+          <p>
+ Fuit  idem venerandus pater, sicut relatu
+majorum didicimus, nobili Scotorum genere
+ oriundus; sed divina providente clementia, quae
+cuncta mirabiliter praeordinat atque disponit, a
+suis finibus exul factus est, quatinus in regione superna
+<pb ed="PL" n="447B"/>
+colonus fieret, et illos qui a patria regni
+caelestis erant exules, supernorum civium efficeret
+coheredes. Nec mirum ergo, si dominus et Salvator
+omnium, qui omnes vult salvos fieri et ad
+agnitionem veritatis venire, tantum doctorem de remotis
+terrae partibus vocatum, ad seminanda verbi
+divini semina et illustranda caeca barbarorum corda
+destinavit; qui et per semetipsum de supernis
+descendens sedibus, genus humanum originali
+et actuali delicto astrictum visitare dignatus est.
+Tempore namque, quo beati Petri apostolorum principis
+praedicatione et apostolatu Romana fulgebat
+Ecclesia, duce Christo illuc perductus est beatus
+Mansuetus, seque doctrinae apostolicae subdidit.
+A quo documentis fidei catholicae imbutus, atque
+<pb ed="PL" n="447C"/>
+scientia divinorum eloquiorum pleniter institutus,
+ad praefatam urbem pontificali benedictione consecratus,
+velut lampas fulgida ad repellendas erroris
+tenebras directus est. Ubi quantum vitae sanctitate
+et praedicationis refulserit instantia, non sufficit
+sterilis enarrare lingua. Non solum enim ad superandam
+gentilium ferocitatem copiosa ewangelicae
+fidei claruit doctrina, sed etiam tanta virtutum meruit
+illustrari gratia, ut filium principis civitatis
+ejusdem suis precibus suscitatum a morte restitueret
+incolumem vitae. Quo miraculo territus pater, devotae
+fidei Christi collum summisit, omnique errore diaboli
+ excluso, cum filio et omni paganorum multitudine
+a sancto Mansueto baptismatis meruit purificari
+lavacro. Emundata igitur omni idolorum superstitiosa
+<pb ed="PL" n="447D"/>
+ac vana spurcitia, edificavit ibi Domino
+<pb ed="PL" n="448A"/>
+templum in honore perpetuae Virginis genitricis
+ejus sanctique protomartyris Stephani, aliasque
+circumquaque ecclesias, ordinatis presbyteris et
+diaconibus, ubi glorificaretur admirabilis Deus in
+sanctis suis usque in praesentem diem. Impossibile
+vero est cuncta scribendo perstringere, quae tantus
+ac talis vir in corpore positus gessit, vel quanta
+docuit, quantamque credentium multitudinem per
+evangelium in Christo genuit, necnon qualiter in
+custodiendo grege dominico et sibi credito digne
+docendo ac sancte vivendo vigilavit. Sed hoc tantum
+brevitatis compendio ponimus, ne talis lucerna
+per indebitum silentium nostrum velut sub modio
+posita lateret, sed luceret omnibus qui in domo Dei
+sunt. Peracto enim ammirandae vitae cursu, et
+<pb ed="PL" n="448B"/>
+ecclesia in Christo confirmata, reliquit ipse gloriosus
+Domini sacerdos praesentis seculi naufragium,
+petens perpetuae quietis portum, coronatus a Christo
+in perpetuum. Sanctissimum namque corpus illius
+sepultum non longe a praedicta civitate, tenetur in
+ecclesia, quae ab ipso fundata dicitur et nomine beati
+apostoli Petri dedicata, quamque et praesentia suarum
+reliquiarum decorat et innumerabilibus virtutibus
+illustrat. Ubi quisque aliquid cum fide
+petiturus accedit, procul dubio se impetrasse gratulatur.
+Cujus humili supplicatione flagitemus auxilium,
+et suo patrocinio ac pastorali defensione nos
+in praesenti tueatur ab adversitatibus universis, et
+peracto istius vitae certamine, ad remunerationis
+bravium faciat feliciter pervenire, miserante gratia
+<pb ed="PL" n="448C"/>
+Redemptoris nostri, qui talem suis ovibus praeposuit
+pastorem, quippe cum coaeterno Patre et Spiritu
+sancto aequalis Deitatis obtinet Trinitatem per
+infinita saeculorum saecula. Amen.</p>
+        </div>
+<div type="textpart" n="2">
+          <head>3.</head>
+          <p>
+ Post excessum igitur praedicti sanctissimi pontificis
+et egregii doctoris quis ei in sede episcopali
+successerit, memoremus. Primus post eum domnus
+Amon <note>( <hi>c.</hi> 400?)</note> cathedrae pontificalis adeptus est
+dignitatem; qui cum eodem videlicet suo praedecessore
+beato Mansueto requiescit in ecclesia
+praefata sanctissimi apostolorum principis Petri.
+Quorum meritis, id est sancti Mansueti atque praelibati
+beati Amonis, plurimi cecitatis, leprae ac febris
+ceterorumque languorum egritudine detenti,
+redduntur sanitati. Ad quorum patrocinia multi reges
+<pb ed="PL" n="448D"/>
+et principes venire consueverant, atque eorum locum
+<pb ed="PL" n="449A"/>
+ex proprio ditabant. Erat enim illic confluens turba
+advenientium et innumera multitudo pauperum, quibus
+unde viverent erat a fidelibus constitutum; unde
+usque hodie dicitur: <hi>Ad matriculam domni Mansueti
+et domni Amonis.</hi> </p>
+        </div>
+<div type="textpart" n="3">
+          <head>4.</head>
+          <p>
+ Post quem adeptus est pontificatus honorem
+vir egregius nomine Alcha. Qui proprii vocabuli
+usus privilegio, supra sibi commissum gregem
+sollicito vigilavit studio. Alchos enim Eolice albus
+dicitur Latiali notamine, quia ipse virtutum
+omnigenum decore dealbatus, verbis et exemplis oves
+sibi creditas duxit ad amoenum,
+</p>
+          <p>Pastor ovile bonus, qua vellere praevius albo,</p>
+<p>Virginis agnus ovis grexque omnis candidus intrat.</p>
+        </div>
+<div type="textpart" n="4">
+          <head>5.</head>
+          <p>
+ Eo ergo de terrea calamitate exempto.
+<pb ed="PL" n="449B"/>
+Celsinus factus est episcopus. Qui summa celsitudine
+divinarum gratiarum exaltatus, terris emicuit
+coelestium virtutum operibus, et quia fideli mente
+conplexus est Dominum excelsum super omnes
+gentes, idcirco ab ipso exaltatus est in cornu populi
+sui.</p>
+        </div>
+<div type="textpart" n="5">
+          <head>6.</head>
+          <p>
+ Quo vitae hujus excessu facto cum Deo <note>( <hi>c.</hi> 470)</note>,
+Auspicius in praedicta sede extitit ordinatus,
+vir bonitate praeclarus, circa suos sollicita circumspectione
+dum vixit perspicax. Quocirca sempiternam
+a Christo remunerationem meruit, et consortium
+supernorum civium cum electis pastoribus est
+adeptus.</p>
+        </div>
+<div type="textpart" n="6">
+          <head>7.</head>
+          <p>
+ Inde sequens est Ursus, qui in tantum suorum
+sectatus est vestigia, quo credatur cum illis sempiterna
+<pb ed="PL" n="449C"/>
+perfrui gloria.</p>
+        </div>
+<div type="textpart" n="7">
+          <head>8.</head>
+          <p>
+ His ita transactis, largiflua omnipotentis Dei
+miseratione disponente ac locum ipsum misericorditer
+respiciente, sanctissimus vir et ammirandae vitae
+confessor domnus Aper ad culmen ejusdem pontificii
+<note>( <hi>c.</hi> 500)</note>, sicut in libro vitae ejus legitur, raptus
+fuisse dinoscitur potius quam electus. Qui primi
+praecessoris sui domni Mansueti imitatus exempla,
+non solum doctrinae copia, sed et mirabilium virtutum
+effulsit efficatia. Quod si quis nosse desiderat,
+librum vitae ejus perlegat; et illic pleniter inveniet.
+Hic septem annis pontificali sede functus est,
+<pb ed="PL" n="450A"/>
+ejusque sacratissimi corporis depositio 17 Kal. Octobris
+caelebratur in ejusdem civitatis suburbio, in
+ecclesia quam ipse cepit construere a fundamento.
+Quique, ut in libris auctoralibus reperitur, temporibus
+Adriani crudelissimi imperatoris fuisse cognoscitur.
+Qui omnes totius orbis sub se judices suo
+nomine vocari censuit. Cujus quarto anno beatus
+Aper episcopus ordinatus, undecimo hominem
+exuit.</p>
+        </div>
+<div type="textpart" n="8">
+          <head>9.</head>
+          <p>
+ Omittentes ergo ea quae de eo jam ab aliis
+scripta novimus, successorum ejus et gesta in quantum
+novimus et nomina inseramus. Successit vero
+illi domnus Albinus  episcopus vir egregius
+omnique bonitate conspicuus. Is desiderabile votum
+sui praecessoris adimplevit, et ecclesiam, quam coeperat
+<pb ed="PL" n="450B"/>
+sanctus Aper, sagaci studio peredificavit. Atque
+inibi fideles viros, sub apostolorum victuros exemplo,
+aggregans, apostolicum praeceptum de eodem cenobio
+nactus est a summis pontificibus atque martyribus
+Stephano et Fabiano, ut in antiquissimis
+repperitur thomocartis.</p>
+        </div>
+<div type="textpart" n="9">
+          <head>10.</head>
+          <p>
+ Post quem Trisoricus cathedra episcopali
+est sublimatus. Ipse quoque non inferior superioribus,
+pro posse in divinae religionis fervore sibi creditas
+oves sagaciter pavit divini eloquii pabulo, et
+ad superna duxit atria imitabilium virtutum
+exemplo.</p>
+        </div>
+<div type="textpart" n="10">
+          <head>11.</head>
+          <p>
+ Deinde Dulcitius communi voluntate parique
+plebis clerique consilio episcopus est ordinatus
+.
+<pb ed="PL" n="450C"/>
+</p>
+        </div>
+<div type="textpart" n="11">
+          <head>12. </head>
+          <p>
+Post hunc extitit Praemon. Hic divini juvaminis
+auxilio praemunitus, contra spirituales nequitias
+viriliter certando bellavit, atque subditorum
+mentes evincere Christi hostes studiose praemonuit.
+Qui scilicet praefati patres qua religione qualive
+modo in hac sede vixerunt atque in Dei messe laboraverunt,
+plurimum restat a nobis praetermissum,
+quod pridem ab antiquioribus habetur neglectum.</p>
+        </div>
+<div type="textpart" n="12">
+          <head>13.</head>
+          <p>
+ Abstracto autem ab hac luce praescripto Praemone,
+Autmundus ordinatus est episcopus. Cujus
+affabili bonitate multi suo tempore diligentes ac requirentes
+Deum, odio coeperunt habere saeculum.
+<pb ed="PL" n="451A"/>
+Inter quos fuerunt mirae sanctitatis viri Pihentius
+et Agentius necnon et sancta Columba et reliqui
+quam plurimi, qui cum praedicto domno Autmundo
+obsecundantes Deo, in pace facti sunt. Is memoriam
+Christi confessoris Apri sollicita devotione excoluit;
+cujus et coenobium in divina religione augmentavit,
+et in ejus veneratione nonnulla scripta ac responsoria
+ad posterorum recordationem exaravit.</p>
+        </div>
+<div type="textpart" n="13">
+          <head>14.</head>
+          <p>
+ Deinde pontificatus culmen adipisci meruit
+Eutulanus <note>( <hi>c.</hi> 600)</note>; cujus diebus locum quem
+tenebat terrarum possessionibus coepit magnificare
+Dominus; inter quas Luciacus  ibi est adquisitus.
+Quo episcopali cathedra residente, quaedam
+Dei famula, atque in augmentandis ecclesiis Dei
+ devota, nomine Praetoria, dedit ad praescriptam
+<pb ed="PL" n="451B"/>
+sedem sanctae Mariae Dei genitricis semperque virginis
+et sancti prothomartyris Stephani, ecclesiam
+sancti Maximini villamque Videliacum et aliam
+villam eodem nomine nuncupatam, Buchuliacum
+quoque necnon et abbatiam sancti Pientii et alium
+locum, qui dicitur Ardinio sive Titiliacum, et
+Brueriacum, sicut in ejus carta continetur
+.</p>
+        </div>
+<div type="textpart" n="14">
+          <head>15.</head>
+          <p>
+ Post domnum Eutulanum adeptus est culmen
+pontificalis honoris vir egregius et admirandae
+ sanctitatis, et non modicam curam dominici
+<pb ed="PL" n="451C"/>
+gregis gerens, omnibusque amabilis, regibus scilicet
+ac ducibus, quod postea rei probavit eventus et
+augmentatio suae sedis demonstrat attentius, domnus
+<pb ed="PL" n="452A"/>
+Teufridus <note>( <hi>c.</hi> 630)</note>. Qui inter plurima pietatis
+opera apud gloriosissimum regem Dagobertum,
+interventu venerandae genitricis ipsius Chimechildis
+reginae, adquisivit ad locum, cui venerandus
+pontifex praeerat, villam nuncupatam Bladenau
+ cum suis adjacentibus villis, videlicet Cotanicurtem
+ex integro, Montis et Montenonis,
+Gaiacum, Fredoni mansum. Adquisivit etiam
+praelibatus praesul alias villas ad supradictam sedem,
+scilicet Bladenau, aspicientes super fluvium Arufiam
+sitas, Vennam scilicet cum ecclesia, Medulfi
+mansum, Gebeni villare et multa alia, sicut in cartis
+ejus repperitur.</p>
+        </div>
+<div type="textpart" n="15">
+          <head>16.</head>
+          <p>
+ Quem in ordine pontificalis dignitatis est subsequutus
+Leudinus episcopus <note>( <hi>c.</hi> 660)</note>. Qui vere
+<pb ed="PL" n="452B"/>
+lucerna Domini posita super candelabrum circumcirca
+resplenduit, finitimus ac longinquis per sanctae
+religionis exemplum.</p>
+        </div>
+<div type="textpart" n="16">
+          <head>17.</head>
+          <p>
+ Post quem Eborinus extitit episcopus
+<note>( <hi>c.</hi> 665)</note>. Qui juxta Hieremiae vaticinium [non <hi>add.</hi> 3]
+rubicundior ebore antiquo, quamvis in pace positus
+martyrii rubore caruerit per cruoris effusionem,
+tamen voto et desiderio martyrii adeptus est sortem
+per sanctae fidei confessionem.</p>
+        </div>
+<div type="textpart" n="17">
+          <head>18.</head>
+          <p>
+ Cui successit Ermenteus episcopus. Qui vere
+ bonus animarum pastor, nequam mercennarii carens
+<pb ed="PL" n="452C"/>
+timore, armentum coelestis regis pascens superni
+pabuli dulcedine, pro viribus eruit ab infernalium
+luporum incursione.
+<pb ed="PL" n="453A"/>
+</p>
+        </div>
+<div type="textpart" n="18">
+          <head>19. </head>
+          <p>
+Et huic extitit succiduus Magnardus episcopus.
+Hic magnus apud Deum virtutum meritis,
+magnus etiam in populis bonorum actuum
+exemplis, ab Omnipotente est in terris magnificatus
+pontificali munere, et in coelis coronatus gloria et
+honore. Cujus venerabile corpus tumulatum est in
+cimiterio sancti Apri; jacet transpositum in sinistro
+latere juxta altare sancti martyris Christofori.
+</p>
+          <p>Post hunc Dodo factus est episcopus <note>( <hi>c.</hi> 700)</note>.
+Qui fidei indutus lorica, et sanctae spei tectus galea,
+caritatis etiam nuptiali veste amictas, viriliter decertavit
+in hujus mundi laboriosa pugna; ideoque
+victoriosus repedavit ad supernum regem in coelesti
+receptus aula.</p>
+</div>
+<div type="textpart" n="19">
+          <head>20. </head>
+<p>
+            <pb ed="PL" n="453B"/>Deinde Garibaldus filius Volfaudi  est
+a cunctis electus idoneus pontificii <note>( <hi>c.</hi> 710)</note>. Ipse
+dedit ecclesiae cui praeerat, de sua hereditate quicquid
+habebat. Acquisivit etiam multa alia, sicut in
+ejus cartis habetur. Hujus etiam temporibus
+Deodatus vir summae sanctitatis, olim Nevernensis
+episcopus, renuntians saeculo, in saltu Vosago
+locum conversandi a praefato praesule optinuit.</p>
+        </div>
+<div type="textpart" n="20">
+          <head>21.</head>
+          <p>
+ Huncque subsecutus est Godo episcopus
+<note>( <hi>c.</hi> 750?)</note> vir venerandus, cujus temporibus, populorum
+urgente scelere, urbs Leucha est igne concremata;
+sed is praesul et emunitatem suae civitatis
+et recuperationem cartarum quas ignis consumpserat
+suae ecclesiae apud Pipinum adquisivit regem. Is
+vita obiens, jussit se tumulari in ecclesia cujusdam
+<pb ed="PL" n="454A"/>
+sui praedii nomine Castellum; cujus sepulcrum
+usque hodie demonstratur ibidem.</p>
+        </div>
+<div type="textpart" n="21">
+          <head>22.</head>
+          <p>
+ Quo vita decedente, extitit domnus Bodo
+episcopus, cujus vita laudabilis per omnia memoria
+ posterorum permanet digna. Qui inter
+cetera bonitatis studia quae incessanter gerebat,
+edificavit monasterium in honore beatissimae Dei
+genitricis Mariae et beati Petri apostolorum principis,
+constituens inibi Deo sacratas feminas ad
+serviendum illi; quibus praeposuit filiam suam nomine
+Teutbergam, quod ad honorem nominis sui
+usque hodie Bodonis monasterium vocatur.
+Ipsumque locum cum omnibus, quae ibi adquirere
+potuit, ecclesiae cui praeerat in possessionem jure
+dereliquit; et exinde apostolicum privilegium a
+<pb ed="PL" n="454B"/>
+magno doctore Gregorio ejusque praecessore Agapito
+ suscipere meruit. Dedit etiam in pago
+Odernensi eidem ecclesiae villas, quae vocantur
+Nasius et Nasitus , de suae proprietatis rebus.
+Idemque contulit sancto Stephano locum
+Stivajum  sibi a suis parentibus derelictum,
+ubi monasterium in honore beati Petri apostoli construxit
+super fluvium Murt, et duodecim canonicos
+ ibidem aggregavit. Eodem modo monasterium
+Offonis villae  in honore sancti Leodegarii
+jure perpetuo sibi ad servitium Dei concessum
+suae jam dictae sedi tradidit. Post sanctorum ergo
+operum exercitia, consummato praesentis saeculi labore,
+sepultus est in cimiterio beati Mansueti
+pontificis. Unde postea translatus ad Ludunum
+<pb ed="PL" n="455A"/>
+urbem, mira ibi fidelium veneratur devotione. Cujus
+vitae dies ultima 3 iduum Septembris fuit.</p>
+        </div>
+<div type="textpart" n="22">
+          <head>23.</head>
+          <p>
+ Jacob vero episcopus, qui post domnum
+Bodonem in cathedra resedit episcopali <note>( <hi>c.</hi> 756)</note>,
+adquisivit abbatiam sancti Deodati apud Pipinum
+piissimum regem. Cujus tempore sanctus
+Hildulfus achiepiscopus Trevirorum saeculi
+honore relicto, in saltu Vosago cenobium construxit
+Medianum, praefati praesulis suffragante consensu
+et solatio. Idem vero Jacob Christi pontifex
+mortem subiens, requiescit in cripta sancti
+Benigni martyris ecclesiae Divionensis, habens
+ ad capud altare in honore sancti Mansueti
+confessoris.</p>
+        </div>
+<div type="textpart" n="23">
+          <head>24.</head>
+          <p>
+ Postquem domnus Borno fuit episcopus <note>( <hi>c.</hi> 770)</note>,
+<pb ed="PL" n="455B"/>
+vir venerabilis atque adeo religiosus, ut ab omnibus
+vir vocaretur apostolicus. Quo praesulante sedi Leucae,
+eadem urbs demum igne conflagravit,
+peccatis exigentibus; sed ipse impetravit a Karolo
+rege restaurationem cartarum igne crematarum,
+atque ab eodem rege adquisivit abbatiam de Offonis
+villa. Obiit autem in pace 11 Kal. Aprilis.</p>
+        </div>
+<div type="textpart" n="24">
+          <head>25.</head>
+          <p>
+ Hujus successor extitit Wanincus episcopus
+<note>( <hi>c.</hi> 800)</note>, erga ecclesiam Dei vir studiosissimus.
+Hic tum in adornandis subjectorum moribus,
+tum in ornamentis ecclesiae construendis, curam
+semper habuit indefessam, et beato fine transiens,
+excessit a saeculo Kal. Januarii. Sepultusque est
+in cimiterio sancti Apri.</p>
+        </div>
+<div type="textpart" n="25">
+          <head>26.</head>
+          <p>
+ Huic Frotarius vir sanctissimus, primum
+<pb ed="PL" n="455C"/>
+abbas cenobii sancti pontificis Apri, post
+idoneus episcopatus successit (813). Quique
+praefatum coenobium et divinae religionis augmento
+sublimavit, et rerum exteriorum supplemento non
+modice adornavit. Is adquisivit a Ludovico
+et Lothario imperatoribus immunitatem comitatus et
+thelonei et restitutionem cartarum concrematarum
+et forestem cum banno quam Ermundies dicunt.
+Rexit autem ecclesiam eamdem annis 35, ordinatus
+est 11 Kal. Aprilis, mundo est exemptus 11 Kal.
+Jun. Corpus vero illius in cimiterio sancti Apri retinetur,
+infra claustrum, in introitu monasterii.</p>
+        </div>
+<div type="textpart" n="26">
+          <head>27.</head>
+          <p>
+ Deinde adeptus est praesulatum domnus Arnulfus
+<pb ed="PL" n="456A"/>
+pontifex (847), ortus ex pago Aureliensi,
+patre Alnaldo, matre vero Flammola, vir sanctae
+et magnae religionis atque in doctrina verbi Dei
+studiosissimus, et quasi columna immobilis fundamenta
+sanctae fortiter tenens immo fastigium sustentans
+ecclesiae, inter adversa fluctuantis seculi
+discrimina nec prosperitatibus valuit extolli nec adversitatibus
+a rectitudinis tramite deviare. Namque
+ tempore quo is venerandus presul Tullensem
+regebat ecclesiam, fuit rex Lotharius, qui dicebatur
+junior, qui permulta strenue gessit, quippe qui
+erat regio satus genere; sed antiqui hostis depravatus
+astutia, non recto calce finivit bene cepta. Accipiens
+namque uxorem nomine Zeutbergam clarissimis,
+uti decebat, ortam natalibus, concubinam
+<pb ed="PL" n="456B"/>
+quandam nomine Waldradam ceco dilexit amore,
+adeo ut, quod nefas erat, ab eo conjunx legitima
+videretur derelicta. Quod multi qui tunc pontificali
+praediti videbantur honore audientes, proh nefas!
+partim timore, partim injusto amore, silentio ceperunt
+tegere. Quod ubi comperit jam praedictus
+athleta fortis et pontifex domnus Arnulfus, maluit
+pro Christi nomine temporalibus atque caducis
+destitui bonis, et ad ultimum, si necesse foret, discrimen
+pati vitae praesentis, quam ut ab eo deficeret
+congrua rectitudo pastoris. Ideoque praedictum regem
+super hoc scelere persepe arguens, cum revocare
+nequiret, pastorali religavit sententia, donec
+resipisceret. Quapropter ab ipso rege suisque in
+malum fautoribus venerabilis praesul suaque ecclesia
+<pb ed="PL" n="456C"/>
+abbatiis prorsus ad tempus spoliata remansit.
+Sed Dei favente clementia, post excessum vitae regis
+insani, tam per ipsum quamque per venerabilem
+Arnaldum successorem ipsius atque nepotem,
+abbatiis quibus fuerat spoliata praefata ecclesia,
+alioque honore partim est recuperata. Hujus
+tempore subdiderunt se ecclesiae sancti Stephani
+ingenui homines quam plurimi ex Ingolini curte et
+Mauri villa. Sedit autem idem vir venerandus in
+sede praesulatus annis 25, recessit quoque ab hac
+valle lacrimarum 15 Kal. Decembris, sepultusque
+est juxta corpus sancti Apri in cripta sancti
+Aniani sanctorumque martyrum Cornelii et Cypriani;
+<pb ed="PL" n="457A"/>
+nunc autem est transpositus secus altare
+sancti Petri apostolorum principis.</p>
+        </div>
+<div type="textpart" n="27">
+          <head>28.</head>
+          <p>
+ Post quem domnus Arnaldus episcopus, Deo
+favente, suscipiens ecclesiam (872), secutus avunculi
+sui praedicti pontificis vestigia, rexit eam pio moderamine
+annis 23. Qui quamvis in cura gregis
+atque profectu ecclesiae sibi commissae non parvo
+studio elaboraret, praecipue tamen orationi intentus,
+et curae egenorum extitit larga manu beneficus.
+Hic adquisivit ecclesiam et 4 mansos Frabodi
+curte, et a rege Karolo 7 mansos in Oscado, et
+6 mansos in Waldini villa et in Cretenau et in
+Rusb. Sepultus igitur habetur in praedicta cripta
+ad Sanctum Aprum, decedens ab hujus saeculi
+erumnis Nonas decembris <note>(894, <hi>Dec.</hi> 5)</note>, nunc vero
+<pb ed="PL" n="457B"/>
+jacet transpositus juxta altare sancti primi apostolorum
+Petri.</p>
+        </div>
+<div type="textpart" n="28">
+          <head>29.</head>
+          <p>
+ Cujus post obitum irruperunt ecclesiam
+rapaces lupi, sicut in ovile a pastore relicto, quorum
+morsibus non minima afflicta est laceratione,
+et cum adhuc vita sperari posset, peccatis impedientibus,
+tota civitas concrematione incendii funditus
+visa est desolari; sed Domini immensa pietas,
+qui delinquentes perire non vult, si ad eum toto
+corde redierint, condolens ecclesiae suae dispendio,
+et considerans gregis sui detrimenta, ne velut
+errabundus relinqueretur in deserto, domnum Lugdelmum
+ magnae sagacitatis virum, eidem urbi in
+tristitia sedenti reponere dignatus est pastorem
+(895). Qui quanta fortiter illic adversus tam
+<pb ed="PL" n="457C"/>
+flebilem et lacrimosam vastationem egerit, ipsa
+ejusdem templi atque urbis restauratio patefecit.
+Non tantum enim ad pristinum decus secundum
+suum posse ecclesiam restituit, sed etiam ampliori
+et altiori fastigio eam sublimare honorifice studuit,
+necnon et decore clericorum nobiliumque laicorum
+atque patrimoniis terrenarum rerum, quantum valuit,
+ditavit. Adquisivit etiam abbatiolam sancti
+Pientii, quam Pretoria Dei fidelissima dederat,
+et villam quae Videliacus dicitur, quam ad mensam
+canonicorum tradidit, eo tenore ut diatim missa
+omnium fidelium defunctorum ad ejus memoriam
+celebraretur. Monetam etiam civitatis et teloneum
+cum immunitate comitatus a rege Ludovino
+impetrans, necnon et mercatum civitatis ecclesiae
+<pb ed="PL" n="457D"/>
+suae subdidit. Insuper adquisivit ab Everelmo
+regali medico in Isciaco mansos 4 et dimidium
+<pb ed="PL" n="458A"/>
+cum ecclesia, octo quoque mansos in Bella
+villa et in Rauserias et in Melarido et in Merbachia
+ cum ecclesia. Nactus est quoque a rege
+Arnulfo ecclesiam de Gundulfi villa, et in pago
+Liuvensi 20 mansos in villis quae dicuntur Wandra,
+Savia, Retines, et capellam de Arvia; et a
+rege Zendebaldo impetravit silvam ecclesiae sancti
+Stephani sitam in Gundulfi villa liberam esse ab
+omni banno, et homines sancti Stephani esse liberos
+a custodia forestis ejusdem villae. Cujus sanctitatem
+et opera felicia, si per omnia scriberemus,
+magnum libri textum efficeremus. Hic itaque decem
+annis pontificali regimine potitus, undecimo
+gravi brachii dolore est percussus. Quo ingravescente
+et penetrante vitalia, praesentem vitam mutavit
+<pb ed="PL" n="458B"/>
+alia, seque in civitate sepeliri mandavit, multis
+mirantibus, cum nullus hoc ante fecerit; qui
+jam pridem sepulturam suam apud monasterium
+sancti Apri in suburbio delegerat. Hujus beatae
+memoriae transitus, quo a mundo excessit, 3 Idus
+Septembris fuit, sepultusque est intra suae sedis
+ecclesiam ante altare sancti Martini.</p>
+        </div>
+<div type="textpart" n="29">
+          <head>30.</head>
+          <p>
+ Post cujus excessum (906) hujus sedis cathedram,
+nolentibus regni primatibus, domnus
+Drogo nobilissimis ortus natalibus, tum vi, tum ingenio,
+tum consensu civium occupavit; sed post
+communi omnium voto nobiliter rexit. Ut enim
+superbia sanguinis, ita subtilitate singularis ingenii
+illinc rebus publicis, hinc spiritualibus negotiis insudabat.
+Quare omnibus ita se habilem praebuerat,
+<pb ed="PL" n="458C"/>
+ut cunctorum amorem venerationemque difficile
+solubilem sibi ascisceret. Hic de suo proprio contulit
+huic sedi villam Domni Martini cum ecclesia,
+eamque ad canonicorum stipem delegavit, et
+reimpetravit a Karolo rege Bodonis monasterii
+abbatiam, diu suis antecessoribus ablatam. Atque
+ex praecepto Ludowici regis abbaciam Pauliniacensem
+ tenuit. Adquisivit etiam a Sigiberto quodam
+milite in Bertrici curte mansum unum cum ecclesia,
+et medietatem ecclesiae Domni Apri, et terciam
+partem ecclesiae sancti Hylarii in Vermense, et
+farinarium unum cum piscatione, et quicquid in
+ea villa potuit habere; et a Karolo rege impetravit
+forestem regiam quae dicitur Ermundies. Ejus
+tempore seva Danorum pestis, Hungrorum rabiei
+<pb ed="PL" n="458D"/>
+juncta, carceribus suae nativae habitationis egressa,
+multarum regionum finibus devastatis, post cedem
+<pb ed="PL" n="459A"/>
+Germaniae Galliam Belgicam incendit. Quorum nuntio
+perterriti cenobitae sancti praesulis Apri, veneranda
+ejus pignora in urbem deferunt, demumque ne
+a praefato pontifice vi retineretur furtim referunt,
+atque per longa annorum curricula abscondunt. Hic
+ergo divinae religioni insistens, 7 annis sacerdotio
+infulatus 5 Kal. Februarii rebus est humanis exutus,
+atque ante altare beati Petri apostoli infra civitatem
+est tumulatus.</p>
+        </div>
+<div type="textpart" n="30">
+          <head>31.</head>
+          <p>
+ Cui pastor et amor gregis domnus Gauzlinus
+successit (922), vir summe catholicus atque
+monasticae religionis cultor devotissimus. Qui Francorum
+nobili sanguine ortus, in palatio inter regni
+proceres est altus, atque mox futurus pontifex, super
+multos sui generis coetaneos enituit geminae
+<pb ed="PL" n="459B"/>
+scientiae dono. Omnium ergo votis pontificali infula
+sublimatus, 16 Kal. Aprilis est, Christo favente,
+ordinatus, dulcedinemque suae prosapiae benivolentia
+clementissimi cordis serenitateque adeo jocundi vultus
+et lenitate sermonis sedule superabat, totus
+in vigiliis, in elemosinis intentus. Qui ad cumulum
+bonorum suorum, 14 ordinationis suae anno, nutu
+Dei regulam sancti Benedicti hujus regni habitatoribus
+omnibus ignotam, diu quesitam, proculque
+inventam, sancti Apri instituit loco. Cenobium sanctae
+Dei genitricis Mariae Buxeriis a fundamentis
+construxit, chorum ancillarum Dei inibi constituit,
+rebus et praediis ac ornamentis decoravit. Ob cujus
+facti meritum suo successori praesuli Gerardo est a Deo
+praemonstratum eum martyri Apollinari in celesti
+<pb ed="PL" n="459C"/>
+gloria sociatum. Cujus gloriosi facti occasionem
+operae precium reor posteris tradere ad rememorationem
+.</p>
+        </div>
+<div type="textpart" n="31">
+          <head>32.</head>
+          <p>
+ Denique Hardradus praefati pontificis
+Gauzlini frater germanus, in militari studio vir
+quam maxime strenuus, in bonitate morum cunctis
+percarus, quadam vice super Murt fluvium venationis
+excercitationi insistebat. Contigit itaque, ut
+canes ejus aprum ferocem insequerentur, quorum
+coactus latratibus, mortem contiguam idem aper
+effugere nitebatur. Qui diu per quaeque avia discucurrit,
+tandemque in montem supra Buxeriis villam
+situm fugitando pervenit. Quo pertingens, sub quadam
+spinosa arbore fixit gressum, moxque subsequens
+latrando grex canum, divina virtute celerem
+<pb ed="PL" n="459D"/>
+continuit gradum. Fera sub arbore stabat intrepida,
+vis latrantium a longe subsistebat muta et stupida,
+nec ullatenus audebat proximare ad spineti vicina.
+Praedictus miles equitando insequitur, rem insolitam
+<pb ed="PL" n="460A"/>
+sibi contigisse demiratur; equo desiliens, frutectum
+ingreditur, altare dirutum cum circumvicinis edificiis
+contemplatur. Ergo rem veneratus divinam,
+feramque sinens abire securam, ad propria celer
+repedat, fratri suo pontifici acta et inventa nuntiat.
+Domnus autem praesul certos nuntios dirigens,
+et a majoris aetatis senibus, quomodo se res habuerat
+exquirens, didicit ab antiquo ecclesiam sanctae
+Dei genitricis inibi constructam, sed vetustate consumente
+ et incuria neglegente desolatam. Astruebant
+etiam, noctu inibi quam sepe divina luminaria
+splendere, et loca proxima sua claritate perfundere.
+Quod pernoscens praesul venerabilis, permaxime
+letatur. Et quia mons praelibatus ad Metense
+pertinebat episcopium, petiit a Teodorico praesule
+<pb ed="PL" n="460B"/>
+ qui et Sixtus vocabatur, illum sibi dari
+per concambium, conferens illi sancti Petri
+apostoli baculum venerabile, quem beatus Mansuetus
+secum detulerat a Romana urbe. Adepto itaque
+monte, ecclesiam restruxit, ac super stipitem
+ praefatae arboris altare in honore beatae Mariae
+stabilivit. Quoniam ejusdem Dei genitricis
+precibus inibi sanabantur infirmi diversis detenti languoribus,
+et vota vulgaris populi ibidem confluebant
+sepius, divina inspirante clementia dignum duxit,
+ne diutius careret cultibus. Cepit vero cogitare,
+quatinus in eodem oratorio, si Deo donante inveniri
+possent, sanctimonialium virginum societas fieret,
+quae sub regula sancti Benedicti obsequiis perpetuae
+Virginis deserviret. Quod sane factum per divinam
+<pb ed="PL" n="460C"/>
+clementiam meruit provectum. Nam Deo praeordinante
+invenit quasdam sanctimoniales, velut oves
+errantes, sed tamen aeternae vitae pascua querentes,
+in Dei dilectione ferventes, et ad serviendum
+illi locum remotum desiderantes; quarum miseratione
+permotus, consultu domni abbatis Archemboldi,
+qui praeerat coenobio sancti Apri, ceterorumque
+ fidelium, jam dictam cellulam eis ad
+habitandum delegavit, praeficiens eis Rothildim
+abbatissam, quae earum regeret vitam. Atque ut
+ibidem liberius possent rebus vacare spiritualibus,
+providit illis, unde viverent de episcopii possessionibus,
+ecclesiam videlicet in eadem villa Buxeria
+cum decimis et omnibus ad eam pertinentibus, nec
+non capellam Porcherae curtis cum omni decimatione.
+<pb ed="PL" n="460D"/>
+Tale ergo fertur habuisse exordium Buxeriense
+cenobium, quod Deo juvante in dies sumit incrementum.</p>
+        </div>
+<div type="textpart" n="32">
+          <head>33.</head>
+          <p>
+ Venerandi autem hujus pontificis temporibus
+<pb ed="PL" n="461A"/>
+adeo antiqua prodigia renovantur, dum tricesimo
+ ejus praesulatus anno, cruces apparuerunt
+in vestibus, quas Omnipotens, ut in historia
+ecclesiastica legimus, ad infidelium confutandam
+incredulitatem sinit apparere mortalibus. Is
+adquisivit sedi, cui pontificabatur, alodium in
+Boiaco ab Angelberto, et a Fulmaro silvam
+in Brieri valle. Quique a rege Ottone adeptus
+est abbatiam Medii monasterii, ea lege ut Fredericus
+dux, dum adviveret, advocatiam retineret, ac
+pontifex praebendam loci ordinaret, postque finem
+ducis tota abbatia ad episcopum perveniret. Teloneum
+quoque civitatis et comitatum per praeceptum
+regis Heinrici optinuit abbatiamque Pauliniacensem
+et Derversem atque de Offonis villa
+<pb ed="PL" n="461B"/>
+solide possedit. Isdem per concambium dedit
+Archado episcopo Linguonensi abbatiam de Varennis,
+et econtra Archadus dedit Tullensi
+episcopo quicquid in Bosonis monte et Ursacii
+villa et Sejonz videbatur habere. Adeptus est
+etiam a Rotgero comite Amboldi villam
+in pago Ordonensi , et ab Eva comitissa
+Angeriacam  villam cum capella, et Molisiacam,
+et villam quae dicitur Girinvicinus, et Nordalli
+vadum, et partem in Buchuliaco, et Radaldi
+villam, et Sionni villam, et ecclesiam
+quae dicitur in villa Blaseius, et partem ecclesiae
+in Rameii villa, quae solvit 5 solidos; et ab Angelranno
+<pb ed="PL" n="462A"/>
+ duos mansos in villa quae dicitur Portus,
+et ab Hanone ecclesiam de villa Bladini. Hic
+tempore Ottonis imperatoris probavit cum 12 ingenuis
+hominibus contra abbatissam de Andelach,
+Bodonis monasterium esse subjectum ecclesiae sancti
+Stephani, et ab eodem imperatore nactus est
+medietatem telonei de monte sancti Eliphii.
+Idem impetravit ab Heinrico rege per adjutorium
+Ebahardi comitis, quicquid ipse rex possidebat
+in Gundulfi villa. Qui felix vir in semel arrepto
+proposito boni operis jugiter omnibus mirabilem
+extendens animositatem, post in Christi militia
+multiplices labores, quadrienni languore, ut alter
+Job a Domino probatus, 44 sui episcopatus anno,
+7 Idus Septembris (962) caelicas recessit ad sedes.
+<pb ed="PL" n="462B"/>
+Delatus ergo a clero et populo in Buxeriensi coenobio,
+dignissimam, sicut vivens jusserat, accepit
+sepulturam, inter choros virginum, quas illic plures
+numero vitae districtioris aggregaverat, longis seculis
+in Dei laudibus excolendam.</p>
+        </div>
+<div type="textpart" n="33">
+          <head>34.</head>
+          <p>
+ Interea domno Gauzlino Tullensis sedis
+pontifice rebus humanis exemto, qui morum illustris
+sanctimonio, angelorum, ut credimus, in caelis
+est ascitus consortio, plebs Leucha graviter merebat
+tanti orbata pastoris solatio. Erat tunc temporis
+venerandus Bruno Aggripinae ecclesiae summus pontifex,
+qui in tota Germania sibique finitimis partibus
+imperiales agebat vices, utpote Magni Ottonis augusti
+<pb ed="PL" n="463A"/>
+germanus frater. Ipse autem praenominatus
+princeps tum forte aberat, quia fines Italicos causa
+urgente adierat. Moestus ergo Leuchorum populus,
+consilio viduatus pastoris, ad memoratum archipraesulem
+Brunonem legatos dirigit, desolationem
+sui humili suggestione intimat, utque sibi succurratur
+suppliciter expostulat, ne velut grex errabundus,
+pastore perdito, dispereat. Is vero clementis compassione
+animi eorum et lamentationi condolens,
+ipsamque urbem, Franciae regno confinem, Romano
+nuperrime adjunctam imperio perpendens, summa
+mentis angebatur sollicitudine, cogitans, quem eidem
+ecclesiae idoneum juxta canonum scita potuisset
+pontificem eligere, secundum divinae religionis
+cultum cum bonitate morum sapientiae sale conditum
+<pb ed="PL" n="463B"/>
+et in scientiae secularis studio excercitatum.
+Sed Deus, qui in bonis semper dispositionibus
+piorum assistit effectibus, ejus non permisit animum
+diutinis agitari curarum fluctibus, suoque inspiravit
+ consilio, venerabilem Gerardum huic praeficiendum
+officio asciscere, quem constabat utilem
+superni dono conditoris in cunctis existere. Ea tempestate
+idem Dei famulus cellarii obedientia impeditus,
+pro quodam non maximo excessu in levioris
+culpae nexu infra claustralia erat septa constitutus,
+ibique lacrymarum ac orationum holocausto sese
+immolabat attentius; quem ideo caelestis dispensatio
+hac parva permisit temptari afflictione, ut cunctis
+palam innotesceret hic vir eximius, cujus foret meriti
+ante oculos divinae contemplationis. Religiosus
+<pb ed="PL" n="463C"/>
+ergo pontifex Bruno ad sese primos cleri convocat,
+eis coepiscopi sui domni Gauzlini transitum flebilem
+notificat, quemque illi successorem dignum
+subroget, familiariter consultat. Mox decanus divinae
+amator religionis, sani prudens consilii, ejus consultibus
+haec reddidit: <hi>Si, domine praesul, meo dignaris
+tantillo credere dicto, fratrem Gerardum huic
+gradui prae ceteris idoneum veridico assero testimonio,
+quem vera humilitate subjectum, promta obedientia
+clarum, longanimi patientia certissime attestor
+probatum.</hi> Insuper ejus diutinam in poenitentia perseverantiam
+intimat, Deique nutu ad sibi credendum
+mentem praesulis non tarde inclinat. Tunc decanus
+praelibatus beatum Gerardum a claustri
+<pb ed="PL" n="463D"/>
+poenitentia rapit, ad domum propriam insperato
+adducit, balneatum vestibus nitidis ex suo induit,
+mirantique, quid novi portenderet, eum fore episcopum
+praedicit. Sed vir Domini in humilitatis fundamento
+firmiter stabilitus, huic ordinationi cunctis
+obnitebatur viribus, magisque elegit pristinum poenitentiae
+otium repetere, quam hujus laboriosae
+<pb ed="PL" n="464A"/>
+praelationis praegravari pondere. Tamen plurimum
+reclamans, plurimum repugnans, coram jam dicto
+archipraesule deducitur, et sub jussione obedientiae
+pontificalem apicem suscipere compellitur. Dum
+ergo annus incarn. dom. 963 curreret, Leucham
+urbem adducitur, obviisque populorum turmis cum
+hymnisonis laudibus excipitur, ac, sicut mos exigebat,
+praesulari sede intronizatur. Itaque fit mira
+exultatio in commixto populo, omnes tripudiant pro
+pastore adepto, cunctorum terguntur lacrimae hujus
+ingressu novo. Omnes sibi divino nutu datum adseverant,
+atque in ejus ordinationis assensu plausibiliter
+insonant. O si quem gesta ejus delectat audire,
+librum vitae et actuum ejus, qui apud sepulcrum
+ejus retinetur, perlegat, et illic pleniter inveniet.
+<pb ed="PL" n="464B"/>
+</p>
+        </div>
+<div type="textpart" n="34">
+          <head>35. </head>
+          <p>
+Huic ergo viam universae carnis ingresso
+(994), domnus Stephanus successor ejus extitit,
+nobili Parisiensium stirpe editus, de Lineri villa
+antiqua propagine ortus. Qui in Metelahc 
+cenobio 8 Kal. Julii pontificali unguine consecratus,
+modico temporis spatio, anno scilicet et
+semis, regimine potitus, 4 Idus Martii (996) vita
+excessit apud Bodonis monasterium, et juxta beati
+apostolorum principis Petri altare est tumulatus
+apud Medianense coenobium.</p>
+        </div>
+<div type="textpart" n="35">
+          <head>36.</head>
+          <p>
+ Sed haec eadem Leucorum civitas suo rectore
+destituta, nequaquam diutius est, Deo disponente,
+pessumdari permissa. Nam votis utriusque
+fidelium ordinis, aspirante clementia divinae majestatis,
+triumphatoris invicti, domni videlicet
+<pb ed="PL" n="464C"/>
+Ottonis tercii augusti, decreto statuente, domnus
+Bertoldus nobilissimis Alemannorum natalibus
+ortus, in sancta religione conspicuus, per Dei providentiam
+electus, in hac sede est 5 Idus Octobris
+pontifex ordinatus. Qui praedecessoris sui domni
+Gerardi mores et instituta pro posse imitatus, non
+valet explicari, quantae bonitatis et munificentiae
+operibus ad propriam decorandam sedem fuerit
+comprobatus. Nam diligenter clerum instituens,
+viros prudentes familiari dilectione prae ceteris
+amplectens, eorumque consilio in omnibus nitens,
+urbem rebus auxit, sapientia decoravit, provida
+dispensatione munivit. Quis autem queat ullo rationis
+affatu pandere, quam prudens et cautus fuerit
+<pb ed="PL" n="464D"/>
+in omni sua re disponenda, quae et quanta suae ecclesiae
+acquisierit ornamenta, quibus aedificiis claustram
+sui cleri adornaverit, quibus emolumentis
+suam sedem amplificaverit? Verum pauca perstringamus
+de pluribus, cum singula percurrere sufficiat
+nullus. Hic adquisivit a Theodorico duce Askeim
+villam et Alraldi curtem et Monoldi villam,
+<pb ed="PL" n="465A"/>
+dans in concambium Vamplenam villam et reliquas
+quas domnus Geraldus praesul a duce Beatrice
+pro Barro monte acceperat. Adeptus est ecclesiam
+de Sorciaco ab Hugone clerico, et praedium
+Dominica via dictum, et ecclesiam quae dicitur
+Castellum, et alodium Baddonviler dictum, et
+ecclesiam et castellare de Pauniaco , et praedium
+de Pauniaca villa, et terciam partem silvae de
+Haseio praedium de Marceio, et partem Odelrici
+in villis de Wasleio et de Longort et de Laio et
+de Orcadis. Idem impetravit ab imperatore
+Heinrico et bannum venationis super Mosam
+fluvium (1011), a Segintensi comitatu usque
+Sorciacum. Ipse reimpetravit ab eodem imperatore
+ reddi ecclesiae suae villam in Halsacio
+<pb ed="PL" n="465B"/>
+ sitam quae vocatur Berchem, et theloneum
+et districtum minae. Adquisivit etiam ab
+Emma comitissa praedium quod dicitur Fontiniacum,
+et a praefato imperatore quicquid in Caulei villa
+videbatur habere. Cenobium quoque in honore
+sancti Salvatoris in saltu Vosago construxit, quod
+diversis ecclesiasticis ornamentis decentissime locupletavit,
+et stipem ex his quae adquisierat ad viginti
+monachorum coetum inibi delegavit. Ecclesiam
+beati baptistae Johannis, quae dicitur ad Fontes,
+necnon basilicam venerandi pontificis Vedasti
+intra suam sedem edificavit, cum ecclesia sanctae
+Genovefae virginis (1018). In saltu Vosago restruxit
+Bodonis monasterium, necnon sancti Deodati
+cenobium. Valvas suae sedis miro polivit decore,
+<pb ed="PL" n="465C"/>
+altare summum incomparabiliter exornavit auri ac
+gemmarum fulgore, innumerabilia vasorum adquisivit
+genera pulcritudine et multitudine nullo
+precio taxanda. Quique ut apes prudentissima
+undecumque perquirens, quomodo ecclesiae suae sedis
+posset prodesse, pernoscensque, qualiter nequam
+et detestabiles homines suo praedecessori
+domno Gerardo fuissent injuriati, eos usquequaque
+ob vindictam sanctae ecclesiae est persecutus,
+ac ipsorum foveas, ubi velut crudeles ferae abscondebantur,
+funditus evertit; castrum scilicet de
+Reuvalt et de Pauniaco, omnem quoque illorum
+odiosam progeniem ita adnullavit, ut nemini
+<pb ed="PL" n="465D"/>
+ex ipsis diutius pullulare possibile sit. Hic ergo 22
+<pb ed="PL" n="466A"/>
+annis pontificali honore potitus, non est facile narratu,
+quid utilitatis ejus desiderabilis vita contulerit,
+quid detrimenti ejus praesenti seculo lugenda
+mors effecerit, quia ad ipsius enarrandos actus omnis
+lingua succumbit, majusque dispendium praebuit
+ejus obitus inconsolabiliter flebilis, quam, si fas est
+dici, profuisset illius vita omni mundo exoptabilis.
+Itaque 8 Kal. Septembris beato fine hominem exiens,
+ita suo casu propriam sedem pessumdedit, ut de eo
+ab omnibus possit veridice protestari:  « Bertoldus
+cunctis succiduis sibi incomparabilis. »  Sepultus
+autem est in medio suae pontificalis ecclesiae, inconsolabilem
+relinquens fletum omni nostrae patriae.</p>
+        </div>
+<div type="textpart" n="36">
+          <head>37.</head>
+          <p>
+ Quem subsecutus est domnus Herimannus nobili
+Agrippinensium genere procreatus, litterarum
+<pb ed="PL" n="466B"/>
+studiis, ut decet nobiles, adprime eruditus. Qui 13
+Kal. Januarii pontificali sacratus unctione, in sibi
+ a Deo injuncto munere septennali vixit tempore.
+Ipse corpus beati Amonis a coenobio gloriosi
+Mansueti transtulit et in ecclesia episcopalis sedis,
+ubi nunc honorifice veneratur, collocavit. [Is
+quamquam nichil praediorum suae ecclesiae adquisierit,
+praeventus brevitate temporis, tamen eam diversis
+pro posse suo decoravit ornamentis. Nam sedi
+domus sancti Stephani contulit non minimam auri
+quantitatem, de quo disposuerat fieri miri decoris
+calicem. Singulis etiam abbatiis suae dioeceseos
+argenteas adtribuit coronas, amplians eas palliorum
+diversitate numerosa. Ipse perfecit castrum Rodortei
+  a suo praedecessore inchoatum, Domnique
+<pb ed="PL" n="466C"/>
+Martini castellum a fundamentis construxit firmum,
+custodiae circumvicinorum praediorum utillimum.
+Quique ecclesiam sibi a Deo commissam ita sapienti
+gubernamine rexit, ut integram pacem a
+cunctis circumvicinis hujus sedis adversariis habuerit;
+nec quisquam ejus praecessorum ac successorum
+in tanta tranquillitate hunc episcopatum
+gubernavit]. In qua etsi nichil proprio sudore
+adquisivit, tamen suppeditante Dei gratia nichil
+detrimenti de his quae possidebat pertulit. Ab hac
+ergo terrea mole exemptus Kal. Aprilis apud sanctum
+Gereonem est honorabiliter Coloniae tumulatus,
+in cujus cenobio fuerat a puero sapientiae divinae et
+<pb ed="PL" n="466D"/>
+humanae lacte sapienter educatus.
+<pb ed="PL" n="467A"/>
+</p>
+        </div>
+<div type="textpart" n="37">
+          <head>38. </head>
+          <p>
+Viam igitur universae carnis ingresso pontifice
+Herimanno (1026), successit venerabilis Bruno,
+qui postea in Romana urbe apostolatus functus honore
+Leo nonus nomen accepit. Quapropter si aliquem
+fidelem audire delectat quae et quanta in
+episcopatu Leuchorum gesserit, et quomodo in Romana
+urbe pontifex factus se habuerit, librum de
+vita et virtutibus, qui in ecclesia beati Apri habetur,
+perlegat, et illic pleniter inveniet.</p>
+        </div>
+<div type="textpart" n="38">
+          <head>39.</head>
+          <p>
+ Quoniam gesta priscorum pontificum hujus
+sedis, prout contigit, scripta cognovimus, videtur
+nobis incongruum, ut acta venerabilis Udonis, qui
+fuit in hac sede successor, sanctissimae memoriae
+papae noni Leonis sub silentii sera occultemus
+; sed ad cognitionem sequentium recordationi
+<pb ed="PL" n="467B"/>
+tradamus servanda. Fuit hic ex nobilissima parentum
+ stirpe ortus, ex utraque parte regali
+stemmate clarus. Pater ejus dictus est comes
+Riquinus, ex Reubariorum regione ortus; mater
+vero ejus, Mathildis nomine, ex Alemannia duxit
+genus. Ambo ab avitis parentibus praediorum reditibus
+et divitiarum amplitudine praediti, divinae religionis
+calore fervidi, non multum flectentes animos
+ad disponendos honores hujus seculi. Hunc itaque
+puerulum fere decennem Deo dicatum glorioso Leuchae
+sedis praesuli Brunoni tradiderunt divinis litteris
+imbuendum, ac venerandae congregationi
+domus sancti Stephani canonice adnectendum.
+<pb ed="PL" n="467C"/>
+Qui sub domni Walteri, postea praedictae congregationis
+<pb ed="PL" n="468A"/>
+decani, doctrinae bonae eruditus, ad sufficientiam
+instructus, omissis puerilibus, immo juvenilibus
+nugis, sollicite vacabat psalmis et orationibus.
+De sumptibus sibi a parentibus quamvis admodum
+satis ad mensuram decretis parce vivebat,
+et si qua sibi exinde resederant, indigentibus erogabat,
+ac cum columbina simplicitate prudentiae
+serpentis insistebat. Gloriosus ergo pontifex
+Bruno cernens eum in utilitate sanctae ecclesiae ita
+ad alta crescere, intimo laetabatur corde, atque
+cogitabat eum qualitercumque quolibet honore exaltare.
+Nam Gebizone primicerio humanis rebus exempto,
+istum promovit ad honorem ejusdem primiceriatus,
+quamvis tunc primum adhuc imberbis
+intraret adolescentiae gradus.
+<pb ed="PL" n="468B"/>
+</p>
+        </div>
+<div type="textpart" n="39">
+          <head>40. </head>
+          <p>
+Virginitatem suam regi caelorum voverat, pro
+qua retinenda ejus majestatem indefessis precibus
+exorabat. Huic Deo placitae et sanctae voluntati
+nequam non defuit temptator, qui eum noctu et diu
+ insistendo, a sancto nitebatur avellere proposito.
+Itaque secundum humanam fragilitatem suum animum
+ad ejus pravam suggestionem obsequendam
+inclinaverat; et nisi Dominus adjuvisset, paulo
+minus ejus anima in inferno habitaverat. Nam divina
+praeventus gratia, in diutinum incidit languorem, nec
+hostis antiquus in eum malignam praevaluit adimplere
+suggestionem. Sed ut Deus omnipotens ostenderet,
+hanc se ei infirmitatem causa correctionis transmisisse,
+<pb ed="PL" n="468C"/>
+in somnis per sanctum Johannem evangelistam
+<pb ed="PL" n="469A"/>
+dignatur admonere, quatinus a perversa resipisceret
+voluntate. Cui et dixit: <hi>Scias te, frater,
+ideo talia pati, quia votum quod Deo voveras infringere
+disposuisti; sed si in promisso fideliter perseverare
+volueris, et desiderata sanitate citius donaberis,
+et divina gratia in cunctis tuis actibus foveberis.</hi> 
+Quod cum in somnis haec se observaturum
+Deo annuente promisisset, erat ei simile quod
+quasi tres subscriptiones praesagas futurorum sibi
+traderet, et in os ad comedendum imponeret, quarum
+memoriam semper in animo retinuit, nec ulli
+suorum familiarium, nisi in ultimo vitae fine, notificare
+voluit. Tamen earum seriem post dicemus,
+cum locus oportunus evenerit. Affirmabat autem hujusmodi
+visionem ea nocte sibi apparuisse, qua
+<pb ed="PL" n="469B"/>
+suo venerabili patri domno praesuli Brunoni in somnis
+visum est, beatum Petrum apostolum cum
+prothomartyre Stephano se infulatum ad principale
+altare apud Wormaciam deducere honorifice, et ei
+quinque calices aureos ad praesagium rerum sequentium
+tradere.</p>
+        </div>
+<div type="textpart" n="40">
+          <head>41.</head>
+          <p>
+ Non multo post idem gloriosus Bruno apud praedictam
+urbem Wormaciam ad apostolicam sedem est
+promotus (1049), et istum de quo loquimur venerabilem
+Udonem Romam duxit, cum quibusdam suis
+familiaribus, quique in omnibus prae ceteris servitio
+adhaesit, idcirco illum in majori familiaritatis
+amicitia connexit. Biennio autem fere exacto
+(1050), domnus apostolicus antiquam patriam primamque
+sedem revisere voluit, et interventu ejusdem
+<pb ed="PL" n="469C"/>
+Udonis congregationi fratrum sancti Stephani
+ecclesiam de Tranculfi villa et praedium de Mundrivalle
+restituit, et eisdem canonicis privilegium libertatis
+apostolica excommunicatione subnixum corroboravit.
+Demum domnus apostolicus cernens
+eum in sancta religione de virtute in virtutem proficere,
+disposuit eum, praecedente cleri plebisque
+electione, in hujus sedis praesulatus officio sibi subrogare
+(1051), ac legatione ad Henricum tertium
+Romani imperii rectorem directa, illum sibi successorem
+substituere.</p>
+        </div>
+<div type="textpart" n="41">
+          <head>42.</head>
+          <p>
+ Adepto ergo honore pontificatus, ita coepit
+esse in cunctis agendis rebus strenuus, veluti fuisset
+a primaevo in his disponendis sagaciter institutus.
+Ventum erat Treverim 15 Kalendas Septembris ad
+<pb ed="PL" n="469D"/>
+sacrae ordinationis benedictionem, ubi Deus ei clementer
+ostendit suae pietatis dispositionem. Nam, ut
+moris est, posito super humeros ejus sanctorum
+<pb ed="PL" n="470A"/>
+evangeliorum libro, trium praedictarum praedictionum,
+quas in somnis viderat, exemplaria veridico
+recognovit oraculo. Siquidem primo loco a legente
+est recitatum divini eloquii exemplum: <hi>Numquam
+legistis in scripturis: Lapidem quem reprobaverunt
+aedificantes, hic factus est in caput anguli? A
+Domino factum est istud, et est mirabile in oculis
+nostris <note>(Matth. XXI, 42)</note>
+          </hi>. Deinde secundum exemplum
+est dictum de prologo evangelii Lucae evangelistae: <hi>Serviens Domino sine crimine.</hi> 
+ Tertium autem
+fuit in eodem evangelista de Zacharia et Elisabeth: <hi>Incedentes in omnibus mandatis 
+ Domini sine querela <note>(Luc. I, 6)</note>
+          </hi>.
+Horum ergo verborum exemplaria
+sibi a Domino reminiscens dudum praemonstrata,
+veluti apes prudentissima dapes florum indefesse
+<pb ed="PL" n="470B"/>
+animo revolvebat. Quamlibet enim a quibusdam
+quasi pro nimia simplicitate reprobaretur, tamen
+incessanter satagebat, ut in divino servitio sine
+crimine ac sine querela secundum humanam possibilitatem
+ante Dei oculos inveniretur.</p>
+        </div>
+<div type="textpart" n="42">
+          <head>43.</head>
+          <p>
+ Studebat etiam mores sui praedecessoris
+domni Bertoldi in multiplicandis reditibus et ornamentis
+ecclesiae suae sedis pro posse imitari, atque
+hostes patriae non timebat pro defensione pauperum
+et ecclesiarum inimicos fieri. Adquisivit quoque
+ab Haimone comite ecclesiam quandam ad servitium
+fratrum congregationis sancti Stephani, quam
+eis pro annuali die suae ordinationis perpetualiter
+rememorando contradidit. In destruendo castello
+Vallicolor , in quo annullando suus antecessor
+<pb ed="PL" n="470C"/>
+venerabilis Bruno sine fine laboraverat, ita multimodo
+precatu et pretio per circumvicinos compatriotas
+effecit, quod bis cum armis bellicis a
+fundamentis dejecit. Monasterium sancti Gengulfi
+jam diu pene dirutum, et etiam igne combustum, in
+congruum reparavit statum, atque ornamentis ecclesiasticis
+et necessariis subsidiis ac aedificiis ampliatum,
+fecit divino servitio et sanctae religioni
+locum aptum, ubi laudabiliter viget canonicali
+more superna servitus, et Christo annuente vigebit
+in perpetuum, ut speramus. Praedium sancti Aniani
+cum suis appenditiis in suburbio suae civitatis situm
+ab Indensi abbate regali auctoritate gloriosi Henrici
+tertii Romanorum imperatoris per commutationem
+accepit. Pro quo etiam quasdam res hereditario
+<pb ed="PL" n="470D"/>
+jure sibi a parentibus concessas legitime delegavit,
+ubi disposuerat aedificia monachorum usui
+apta divina suppeditante gratia construere, ac fratres
+<pb ed="PL" n="471A"/>
+sanctae religionis amore ferventes ad 24 ibidem
+congregare, et de propriis reditibus suae hereditatis,
+quibus plurimum abundabat, ei congrue necessarios
+sumptus ordinare. Cujusmodi autem fuerit
+rerum ibidem ab eo destinatarum dispositio, continet
+apostolicum privilegium Alexandri papae, quod
+in sancti prothomartyris Stephani retinetur archarismo.
+Sed morte praeventus nequivit ad unguem
+suum perducere desiderium, quod cuicumque suo
+successori, cui Deus velle et posse dederit, reliquit
+perducere ad effectum.</p>
+        </div>
+<div type="textpart" n="43">
+          <head>44.</head>
+          <p>
+ Itaque urbs Leucha suo tempore multis adversitatibus
+ a circumvicinis compatriotis et
+extraneis aggravata, non tantum doluit de laboribus,
+quos eo vivente est perpessa, quantum flevit, quod
+<pb ed="PL" n="471B"/>
+hujusmodi sagacitatis et fervoris erga utilitatem suae
+ecclesiae virum non fuit diu possidere digna. Nam,
+ut jam diximus, castellam Vallicolor, quod pene
+40 annis Leuchorum ecclesiam vehementer afflixerat,
+se vivente destructum dimisit, quamvis
+eodem quo praesentem vitam transiit fraude quorundam
+restructum fuerit; omnes inimicos suae sedis
+aut victos aut pacatos in suo fine habuit; quicquid
+ad pontificalem praebendam pertinebat, sicut antecessor
+suus Bertoldus praesul tenuerat, suo successori
+solide habendum reliquit. Ergo sicut superna
+fuit voluntas pridie Idus Julii (1069), 18 suae ordinationis
+anno, ab hac luce subtractus est, et in
+suae sedis ecclesia ante altare sancti Blasii est honorifice
+tumulatus.
+<pb ed="PL" n="471C"/>
+</p>
+        </div>
+<div type="textpart" n="44">
+          <head>45. </head>
+          <p>
+Domno Udone de medio facto, venerabilis
+Pibo ad eandem sedem mox successit ordinandus.
+Qui parentibus non infimis, scilicet patre Thietmaro,
+matre vero Dudicha progenitus, de terra
+Saxonum oriundus extitit. Qui ab aetate primaeva
+litterarum disciplinae traditus, sub magistro Annone
+postea futuro Agrippinensium praesule, scolarum
+excercicium transigens, divinae institutionis atque
+mundanae peritia adprime emicuit. Dein vero jam
+adolescentulus in Halvertetensi ecclesia efficitur
+canonicus, ubi omnem callem prudentiae cum modesta
+fortitudinis operatione inter coaequaevos ita
+praecucurrit, ut cuncta officia ipsius ecclesiae
+paulatim susciperet, laudabiliter perageret, quin
+<pb ed="PL" n="471D"/>
+etiam honores ecclesiae cunctos praeter pontificium
+<pb ed="PL" n="472A"/>
+adeo probabilius disponeret, ut exinde sublatus in
+regali palatio primum capellanus, postmodum factus
+sit cancellarius. Ibi etiam quantus fuerit principibus
+regni satis apparuit.</p>
+        </div>
+<div type="textpart" n="45">
+          <head>46.</head>
+          <p>
+ Qui Omnipotentis occulta dispositione conceditur
+antistes et ordinatur Tullensi ecclesiae (1070).
+Cujus aedificium non solum imperfectum, sed etiam
+ruinosum reperiens, non minimum condoluit,
+immo repedare cogitavit; quia, quod mentem ejus
+dirius angebat, sine intermissione ingemiscens,
+de consolatione animarum sibi commissarum desperabat,
+quoniam qua populum doceret lingua
+prorsus ignorabat. Sed divina virtus circa ipsum
+dignabatur gloriosum ostendere miraculum, cum
+jam sexagenarius parvo quidem tempore loquelam
+<pb ed="PL" n="472B"/>
+ inauditam didicerit, qua plebem Christi
+satis intelligibiliter et a malis desistere et quaeque
+bona perficere edocens, pervigili cura gubernare
+satageret. Porro quam infatigabilem in Dei famulatu
+se exhibuerit, in divini officii nocturnis horis
+ quam assiduus fuerit, in celebritate sacrosancti
+mysterii, interius corde mactato, exterius
+quam sollemnis extiterit, in sacris ordinationibus
+pontificii quam angelicus apparuerit, sicut nec de
+memoria qui viderunt labi, ita nec futuris mortalibus
+facile poterit innotesci. Hic nimirum in elemosinis
+fuerat misericordissimus, in peregrinorum vel
+hospitum susceptione hilarissimus, vinctis et aegrotis
+visitator piissimus, in viduarum vel pupillorum defensione
+justissimus, postremo in dilectione Dei et
+<pb ed="PL" n="472C"/>
+proximi perseverabat ferventissimus. Sicque Dei
+gratia perfusus, quoscumque genere vel fatuitate
+tenuiores in clero considerabat, non tam verbis paternae
+consolationis, quam etiam rebus sustentabat
+.</p>
+        </div>
+<div type="textpart" n="46">
+          <head>47.</head>
+          <p>
+ Civitatem cum suburbio ceterisque suis appenditiis,
+quae a diebus sui praedecessoris quasi deserta
+fuerant, quemadmodum locupletaverit, aedificia
+suo tempore constructa demonstrant. Quotiens enim
+episcopio bellum imminebat, quam pluribus.
+mensae suae victualibus distractis, ecclesiae pacem a
+tyrannis irruentibus circumquaque comparabat.
+Primo igitur aditu praedictae sancti Stephani basilicae
+turrim cum gemellis campanaribus, sub qua
+<pb ed="PL" n="472D"/>
+praesul idem juxta aram sanctae Mariae Magdalenae
+<pb ed="PL" n="473A"/>
+honorifice sepultus requiescit, a fundamentis construxit,
+sed nec minus celsitudine ejusdem media
+tria altaria, medium quidem gloriosae Dei genitricis
+Mariae, dextrum vero apostolis omnibus, tertium a
+sinistris martyribus sanctis, sed et pigneribus multis
+reliquiarum impositis, devotus consecravit. Item
+laquearia ejusdem monasterii mystico opere fulgentia,
+picturam quoque dominicae majestatis imminentem
+altari praecipuo arte vel scemate decoravit
+preciosissimo. Coronam similiter argenteam aurea
+varietate micantem, quae speciosa amplitudine
+medio sinu dependet basilicae fabricare jussit.
+Sacrorum etiam vasorum numero calicem ex auro
+purissimo preciosissimis ornatum lapidibus adauxit.
+Item campanar exstruens ligneum, summa tecti
+<pb ed="PL" n="473B"/>
+crepidine prominens, plumbeis operuit laminis;
+cancellum quoque simili curavit tegere metallo. Quis
+umquam tanti pontificis gesta possit rememorare
+ per singula? Qui profecto quod legerat: <hi>Ociositas inimica est animae,</hi> 
+ semper mente retinens,
+aut in augmentandis ecclesiae ornamentis
+restruendisque sacris aedificiis insudando, aut
+publicis ordinationibus universae parrochiae suae
+sollicitando numquam inventus est ociosus.</p>
+        </div>
+<div type="textpart" n="47">
+          <head>48.</head>
+          <p>
+ Sed quoniam nec minis nec blandiciis regiae
+potestatis a fide et obedientia sanctae Romanae sedis
+venerabilis Pibo flecti nequibat, inter innumera
+tantae persecutionis damna, quae sedulo perferebat,
+curtem Tullensis ecclesiae juri debitam Bercheim
+ nomine, honore quondam et frugalitate opinatissimam,
+<pb ed="PL" n="473C"/>
+quam per fideles regis diebus amiserat
+multis, ante vitae suae terminum ecclesiae restituit
+per quinquennium. Denique videns praedictus pastor
+imperialem persecutionem minime minui, sed
+nonnullos episcoporum per omne Theutonicorum
+regnum adhaerentes regi de inobedientia Romanae
+sedis condemnari, non tamen de sui constantia
+ambigebat, immo instinctu divino propter peccatorum
+suorum poenitentiam locum dominicae passionis
+adire cupiens, cum comite Conrardo
+multisque regni principibus, ducente Deo, Hierosolymam
+pervenit (1085), ubi quaeque sanctissima
+dominicae conversationis loca non minus corpore
+quam corde contrito perlustrans, ante Domini monumentum
+pro reatuum suorum venia lacrimarum
+<pb ed="PL" n="473D"/>
+uberrimis imbribus profusis, orationibus diutissimis
+incumbendo, pro animabus etiam sibi commissis
+Dominum exorabat. Inibi supplex episcopus sociis
+audientibus devovit, si quando Deus repatriare
+sibi concederet, ilico monacus fieret. Constantinopolitana
+<pb ed="PL" n="474A"/>
+igitur urbe regrediens (1087), a gloriosissimo
+Graecorum imperatore, qui valde ipsum diligebat,
+non parvam dominicae crucis portionem impetravit,
+quam cum sacris reliquiarum pigneribus dorsalibusque
+preciosissimis multisque alterius modi
+donariis ecclesiae suae devotus contulit. Jussit
+ergo crucem magnam ex auro purissimo gemmisque
+radiantibus artificiose fabricari, in qua vitalis ligni
+margaritum cunctis opibus preciosius condigne
+imponeretur ad comportandum, utque superpositi
+tamen claritate lapidis oculis intuentium evidenter
+appareat, et fidelium cordibus compunctionem
+afferat pariter et salutem. Quid plura? Deinde
+mundi relictis omnibus, jam consecratur monachus;
+quod tamen fiebat clanculo in Divionensi coenobio.
+<pb ed="PL" n="474B"/>
+</p>
+        </div>
+<div type="textpart" n="48">
+          <head>49. </head>
+          <p>
+Postquam autem plebs Tullensis tanto se
+orbatam patrono persensit, incomparabiliter lugens
+quod sanius potuit consilium caelitus sumpsit, summumque
+Romanae sedis pastorem per legatos adiens,
+desolationis suae seriem et quod desiderabat patefecit,
+et eo usque supplicationibus lacrimosis ante
+ipsum incubuit, donec piae petitioni ipsorum papa
+sanctissimus ignoscens, proprium pastorem, quem
+repetebant, vel sicut erat monachum reddi juberet,
+quin immo apostolica auctoritate compelleret. Hac
+ergo gratia divinae miserationis suscepta, Omnipotenti
+apostolorumque principibus laudes non indebitas
+persolventes, Divionense monasterium laeti
+adgrediuntur, reverentissimum Pibonem quasi redivivum
+cum gratiarum actione recipiunt, et majore
+<pb ed="PL" n="474C"/>
+admodum quam prima exultatione Leuchorum sedi
+solemniter reinthronizato, a maximo usque ad
+minimum fideli obedientia, quoad vixit, clerus cum
+populo pariter obsequuntur, et sicut vera religione
+monachus, ita sollicita dispensatione permansit
+ episcopus venerabilis Pibo dilectus et Deo
+et hominibus.</p>
+        </div>
+<div type="textpart" n="49">
+          <head>50.</head>
+          <p>
+ Nec illud silentio praetereundum censuimus,
+quod saepe dictus pater, quamdiu superstes foret,
+pro consecrationis suae die, sed nec minus post vitae
+praesentis metam, pro depositionis annuali luce
+celebriter memoranda ecclesiam de Bue fratribus
+suis contulerit. Tribus similiter altaribus in turre
+ consecratis idem benignissimus pater de propriis
+redditibus, videlicet de theloneo, 30 solidos eo tenore
+<pb ed="PL" n="474D"/>
+concessit, quod singulis annis pro dedicationis celebritate
+ex his 10 solidi fratribus deservirent, alios
+autem 20 solidos quilibet frater haberet, qui inibi
+sedulo serviens, nocturnum lumen cum lineis velamentis
+altaribus semper subministret; et ad supradictum
+<pb ed="PL" n="475A"/>
+canonicorum servitium medietatem vini,
+quod dicebatur de taberna episcopi, cujus summa
+40 modiis constat [non minus contradidit]. Alodium
+etiam in Geminoldi villa comparavit, quod
+sanctae Mariae Magdalenae, penes cujus altare extremae
+resurrectionis diem praestolatur, ad luminaria
+<pb ed="PL" n="476A"/>
+sufficiens donavit. Qui tandem oves sibi commissas,
+quas jam diuturna pace foverat, summo
+pastori commendans, anno ordinationis suae 38,
+ab incarnatione Domini 1107, 8 Kal. Decembris
+venerabilis Pibo maturus senio beato fine requievit
+in Christo.
+
+</p>
+        </div>
+      </div>
+</div></body></text></TEI>

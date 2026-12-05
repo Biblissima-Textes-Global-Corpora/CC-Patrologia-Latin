@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta</title>
+      <author><persName>Goffridus Vindocinensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Goffridus Vindocinensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1854">1854</date>
+        <biblScope unit="volume">162</biblScope>
+        <biblScope unit="column" from="1095A" to="1096A"/>
+        <idno type="mlat-text">10741</idno>
+        <idno type="mlat-source">GofVin.Charta16</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2093/5703/10741"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta</head>
+<p>
+          <pb ed="PL" n="1095A"/>Notum facimus tam futuris quam praesentibus
+quod domnus Goffridus, Vindocinensis abbas, ante
+omnes et super omnes alios abbates, hujus loci qui
+Fons Ebraldi dicitur familiaritatem habet et beneficium;
+et cum ipse obierit per singulos annos ejus
+solemniter celebrabimus anniversarium. De fratribus
+autem Vindocinensis monasterii de quibus breve
+habuerimus, tantum faciemus, quantum pro nobismetipsis.
+Ipse vero domnus abbas partem telonei
+quam apud Sanctum Florentium veterem habebat
+<pb ed="PL" n="1096A"/>
+de sale nostro dominico, capitulo suo annuente, nobis
+donavit, et in perpetuum concessit.</p>
+<p>Facta sunt autem haec in capitulo. Fontis Ebraldi
+praesentibus D. Goffrido abbate Vindocinensi et
+domno Roberto de Arbrissello, magistro nostro, annuentibus
+sororibus cunctis, an. 1114 Incarnation.
+Dom., indictione VI.</p>
+<p>Concessio autem hujus telonei facta est in capitulo
+Vindocinensi VI Non. Augusti.
+</p>
+</div>
+</div></body></text></TEI>

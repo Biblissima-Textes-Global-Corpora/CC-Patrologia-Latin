@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Carmina</title>
+      <author><persName>Fardulfus Sandionysianus</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Fardulfus Sandionysianus</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1851">1851</date>
+        <biblScope unit="volume">99</biblScope>
+        <biblScope unit="column" from="823C" to="826A"/>
+        <idno type="mlat-text">8655</idno>
+        <idno type="mlat-source">FarSan.Carmin14</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1453/3632/8655"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. <hi>Versus S. Dionysii aedibus inscripti.</hi> </head>
+<l>
+<pb ed="PL" n="823C"/>Culmina cernenti lectori littera prome;</l>
+<l rend="indent">Fardulfus Carolo condidit ista suo.</l> 
+<l>Quem quondam, propriae fuerat dum sceptra secutus</l>
+<l rend="indent">Gentis, in adversas fata tulere vias.</l> 
+<l>Attamen hic fidei dominis servavit honorem,</l>
+<l rend="indent">His regni quamvis ultima meta foret.</l> 
+<l>Tandem rectoris Caroli felicibus armis</l>
+<l rend="indent">Cessit, et in melius fors sibi cessit iter.</l> 
+<l>Huic quoque dum fidei salvaret munera regi,</l>
+<l rend="indent">Rex sibi praecelsus plurima dona dedit.</l> 
+<l>Inter quae sancti Dionysi rector ut aulae</l>
+<l rend="indent">Fieret indulsit pacificus Carolus.</l> 
+<l>
+<pb ed="PL" n="824B"/>Hanc benefactori construxit providus aedem,</l>
+<l rend="indent">In qua cum famulis gaudeat ipse suis.</l> 
+<l>Ipse suis servis, fidei quos vincula nectunt,</l>
+<l rend="indent">
+<pb ed="PL" n="824C"/>Laetitiam princeps praebeat armipotens.</l> 
+<l>More tamen veterum consurgere jussit avorum</l>
+<l rend="indent">Culmina, praefulgent regis honore domus:</l>
+<l>Ut quoties regni praeclara palatia lustrat,</l>
+<l rend="indent">Fardulfi famuli sit memor ille sui.</l> 
+</div>
+
+<div type="textpart" n="2">
+        <head>II. <hi>Alii Fardulfi versus.</hi> </head>
+<l>Hanc tibi, praecursor Domini, Fardulfus opimam</l>
+<l>Condidit ornatam divinis cultibus aulam,</l>
+<l>Vota tibi reddens, supplex quae voverat olim,</l>
+<l>Exsilii primum coepit dum nosse laborem.</l> 
+<l>
+<pb ed="PL" n="825A"/>Annuit his Carolus dictis pulcherrimus heros,</l>
+<l>Quem placidum voluit vestris sibi reddere Christus</l>
+<l>Promeritis famulum, magnis et honoribus auxit.</l> 
+<l>Nunc sibi solvendi voti est concessa potestas.</l> 
+</div>
+
+<div type="textpart" n="3">
+        <head>III. <hi>Alii ejusdem versus.</hi> </head>
+<l>Nunc igitur nobis dum cessa est copia fandi,</l>
+<l rend="indent">
+<pb ed="PL" n="826A"/>Nomen amicitiae crescat ubique suae,</l>
+<l>Crescat et audaci assiduum sub pectore votum,</l>
+<l rend="indent">Quod sibi longaevum addet in orbe diem.</l> 
+<l>Addit et aeternam per praemia plurima palmam,</l>
+<l rend="indent">Quam sibi perpetuus servet in arce Deus.</l> 
+
+</div>
+</div></body></text></TEI>

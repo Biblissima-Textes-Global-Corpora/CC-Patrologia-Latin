@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Charta</title>
+      <author><persName>Albertus Miciacensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Albertus Miciacensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">139</biblScope>
+        <biblScope unit="column" from="585A" to="586A"/>
+        <idno type="mlat-text">9755</idno>
+        <idno type="mlat-source">AlbMic.Charta8</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1756/4726/9755"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Charta</head>
+<p>
+          <pb ed="PL" n="585A"/>In nomine Christi, ego Albertus, abbas abbatiae
+sanctorum Stephani protomartyris et Christi
+confessoris Maximini, notum volo fieri cunctis curam
+gerentibus sanctae Dei Ecclesiae quia antequam
+ordinem suscepissem monasticum, erat mihi quidam
+alodus ex materna haereditate, non ex alicujus
+beneficio, quem sancto Petro in Gemmetico monasterio,
+ubi habitum suscepi, dedi pro remedio animae
+meae filiique mei Arnulfi Turonensis archiepiscopi,
+et parentum meorum, ut sanctus supradictus
+intercessor sit pro nobis apud Deum. Est autem ipse
+alodus in pago Bellemensi, quem vocant Domna-Maria,
+<pb ed="PL" n="586A"/>
+quem sancto Petro dedi cum appendiciis
+suis. Jussi autem fieri hanc chartam, ne aliquis post
+me possit sancto Petro abstrahere. Quod si aliquis
+praesumpserit, cum Juda proditore, Anna et Caipha
+damnationem accipiat. Haec autem chartula ut firmior
+sit, eam subter firmavi, et parentibus meis corroborandam
+obtuli. S. Alberti abbatis. S. Radbodi
+Saïensis episcopi. S Arnulfi Turonensis archiepiscopi.
+ S. Ribaldi. S. Gisleberti. S. Roberti regis.
+ S. Willelmi Bellemensis. S. Richardi comitis Normannorum.
+</p>
+</div>
+</div></body></text></TEI>

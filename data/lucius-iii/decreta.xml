@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Decreta</title>
+      <author><persName>Lucius III</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Lucius III</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1855">1855</date>
+        <biblScope unit="volume">201</biblScope>
+        <biblScope unit="column" from="1377A" to="1378B"/>
+        <idno type="mlat-text">11605</idno>
+        <idno type="mlat-source">LucIii.Decret15</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/2368/6557/11605"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>I. <hi>Ad magistrum et fratres militiae S. Jacobi.--De cohabitatione clericorum et mulierum.</hi> </head>
+
+<pb ed="PL" n="1377A"/>
+<p>Vestra duxit devotio inquirendum ut consulamus
+fratribus vestris parochiales ecclesias adeuntibus,
+quorum clerici concubinas habent, de hoc enim
+diversae videntur sacrorum canonum sententiae
+emanasse; alicubi enim dicitur: Nullus audiat missam
+presbyteri, qui indubitanter concubinam habet;
+alibi non potest aliquis, quantumcunque pollutus,
+Dei sacramento polluere, quae purgatoria sunt cunctarum
+cogitationum, etc. Quia omnia in fide Christi
+purgantur. Caeterum aliud est quando crimen notorium
+non diffitetur presbyter, vel de ipso canonice
+est condemnatus; aliud est cum penitus est occultum,
+<pb ed="PL" n="1377B"/>
+vel adhuc ab Ecclesia toleratur. Item a talium
+officiis abstinere ut peccandi licentia aliis auferatur,
+et ad dignae poenitentiae fructum attrahantur. Aliud si
+<pb ed="PL" n="1378A"/>
+tanquam innocentium ministeria reputantur. Sine
+dubitatione itaque teneatis, quod a clericis, et presbyteris,
+quanquam fornicariis, quandiu adhuc celantur,
+nec opus evidentiam habet, licite audiantur
+divina officia, et alia suscipiantur ecclesiastica sacramenta.</p>
+</div>
+
+<div type="textpart" n="2">
+        <head>II. <hi>Ad Norvicensem episcopum.</hi> </head>
+<p>Quaesitum est a nobis ex parte tua, si judex ordinarius,
+vel alius, cui judex delegatus mandavit
+partes citari vel ut exsequatur sententiam, delegato
+judici teneatur obedire. Cum autem non sua, sed
+delegantis vice fungantur, et cum jurisdictio delegatur,
+omnia delegari quae ad jurisdictionem faciunt
+videantur, merito delegatus potest tam ordinarium,
+<pb ed="PL" n="1378B"/>
+quam alium cui mandaverit cogere ad efficiendum
+quod praecipitur, et ei qui obedire contempserit poenam
+infligere competentem.
+</p>
+</div>
+</div></body></text></TEI>

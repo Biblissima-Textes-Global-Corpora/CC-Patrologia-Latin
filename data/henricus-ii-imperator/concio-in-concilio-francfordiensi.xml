@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>Concio in concilio Francfordiensi</title>
+      <author><persName>Henricus II imperator</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Henricus II imperator</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1853">1853</date>
+        <biblScope unit="volume">140</biblScope>
+        <biblScope unit="column" from="383D" to="386A"/>
+        <idno type="mlat-text">9832</idno>
+        <idno type="mlat-source">HeIiIm.CoInCoF</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1793/4803/9832"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>Concio in concilio Francfordiensi</head>
+<p>
+          <pb ed="PL" n="383D"/>Domini, et Patres a mea parvitate huc asciti convenistis,
+et quamobrem vos ascierim, aperiam, precorque
+omnium clementiam ut in his quae divina
+<pb ed="PL" n="384D"/>
+gratia mihi, ut spero, inspiravit, pro ejus amore
+faveatis. Nam, quia in sobole habenda nulla mihi
+spes superest, Christum haeredem elegi, episcopatum
+<pb ed="PL" n="385A"/>
+in Bavemberh, cum licentia episcopi mei facere
+hactenus concupivi, et hodie perficere statui. Ob hoc
+serenissimam pietatem vestram interpello, ne, ejus
+absentia qui apud me voluit obtinere quod mihi
+non licuit concedere, propositum meum valeat impediri.
+Ecce baculus, in quo mutuae confirmationis
+signum clarescit, quod non propter Dominum, sed
+ob dignitatis nullatenus adipiscendae dolorem fugerit.
+<pb ed="PL" n="386A"/>
+Moveat corda omnium praesentium quod augmentum
+S. Matris Ecclesiae cum nugigerula legatione annullare
+praesumit. Ecce ad haec conjugis meae praesentis,
+et unici fratris mei et cohaeredis larga benevolentia
+aspirat; meque placita sibi redditione illis restituere
+uterque pro certo sciat: sique episcopus venire
+et promissa dignatur suscipere, paratum me ad
+omne quod vobis placuerit inveniet.
+</p>
+</div>
+</div></body></text></TEI>

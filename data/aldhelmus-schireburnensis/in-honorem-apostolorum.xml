@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader xmlns="http://www.tei-c.org/ns/1.0">
+  <fileDesc>
+    <titleStmt>
+      <title>In honorem apostolorum</title>
+      <author><persName>Aldhelmus Schireburnensis</persName></author>
+      <editor>Jacques-Paul Migne</editor>
+      <respStmt>
+        <resp>Restructuring of the Corpus Corporum (University of Zurich, mlat.uzh.ch) TEI file: citeStructure, normalised page breaks, identifiers</resp>
+        <name>Thibault Clérice</name>
+      </respStmt>
+    </titleStmt>
+    <publicationStmt>
+      <p>Original encoding by Ph. Roelli for the Corpus Corporum project (University of Zurich); restructured for Dapytains with citeStructure, physical (Migne column) citation and identifier alignment.</p>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>
+        <author>Aldhelmus Schireburnensis</author>
+        <title level="m">Patrologiae cursus completus. Series Latina</title>
+        <editor role="editor">Jacques-Paul Migne</editor>
+        <pubPlace>Parisiis</pubPlace>
+        <date when="1850">1850</date>
+        <biblScope unit="volume">89</biblScope>
+        <biblScope unit="column" from="297A" to="298A"/>
+        <idno type="mlat-text">8348</idno>
+        <idno type="mlat-source">AldSch.InHoAp</idno>
+        <ref target="https://mlat.uzh.ch/browser?path=38/1370/3335/8348"/>
+      </bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <refsDecl n="default">
+      <citeStructure match="/TEI/text/body/div[@type='edition']/div[@type='textpart']" use="@n" unit="textpart"/>
+    </refsDecl>
+    <refsDecl n="physical">
+      <citeStructure match="/TEI/text/body//dap:self-closing(pb[@ed='PL'])" use="@n" unit="column"/>
+    </refsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage><language ident="lat">Latin</language></langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change who="Thibault Clérice" when="2026-12-05">Downloaded from mlat.uzh.ch; div1-n converted to nested textpart divs (n numbered), pb normalised to pb[@ed='PL'] with column+section siglum (zero padding removed), empty header elements dropped.</change>
+  </revisionDesc>
+</teiHeader><text><body><div type="edition"><div type="textpart" n="1">
+        <head>In honorem apostolorum</head>
+
+<l>
+<pb ed="PL" n="297A"/>Hic celebranda rudis florescit gloria templi,</l>
+<l>Limpida quae sacri signat vexilla triumphi;</l>
+<l>Hic Petrus et Paulus, tenebrosi lumina mundi,</l>
+<l>Praecipui Patres populi qui frena gubernant,</l>
+<l>Carminibus crebris alma venerantur in aula.</l> 
+<l>Claviger aetherius, portam qui pandis in aethra,</l>
+<l>Candida coelorum recludens regna Tonantis,</l>
+<l>Exaudi clemens populorum vota precantum,</l>
+<l>Marcida qui riguis humectant imbribus ora;</l>
+<l>Suscipe singultus commissa piacla gementum,</l>
+<l>Qui prece fragranti torrent peccamina vitae.</l> 
+<l>
+<pb ed="PL" n="298A"/>Maximus en doctor Paulus, vocitatus ab axe</l>
+<l>Saulus, qui dictus mutato nomine Paulus,</l>
+<l>Cum cuperes Christo priscos praeponere ritus,</l>
+<l>Post tenebras claram coepisti cernere lucem;</l>
+<l>Vocibus orantum nunc aures pande benignas,</l>
+<l>Et tutor tremulis cum Petro porrige dextram,</l>
+<l>Sacra frequentantes aulae qui limina lustrant;</l>
+<l>Quatenus hic scelerum detur indulgentia perpes,</l>
+<l>Larga de pietate fluens et fonte superno,</l>
+<l>Dignis qui nunquam populis torpescit in aevum.</l> 
+
+</div>
+</div></body></text></TEI>
